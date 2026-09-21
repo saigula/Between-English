@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "checks": [
+    "Recent related practice overrides old scheduled baseline when computing delay",
+    "A due calendar entry without a true 72-hour interval is not labeled delayed transfer"
+  ]
+}

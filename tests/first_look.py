@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright
+from browser_fixture import ROOT,load
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
+ ctx=b.new_context(viewport={'width':1440,'height':1050},device_scale_factor=1,reduced_motion='reduce')
+ page=ctx.new_page();errors=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ load(page)
+ page.screenshot(path=str(ROOT/'qa/desktop-home.png'),full_page=True)
+ print('title:',page.title(),'h1:',page.locator('h1').inner_text(),'errors:',errors)
+ page.locator('[data-brief="c01"]').first.click();page.wait_for_timeout(200)
+ page.screenshot(path=str(ROOT/'qa/desktop-brief.png'),full_page=True)
+ page.locator('[data-start="c01"]').click();page.wait_for_timeout(200)
+ page.screenshot(path=str(ROOT/'qa/desktop-task.png'),full_page=True)
+ print('task options:',page.locator('[data-answer]').count())
+ page.locator('[data-answer="ask"]').click();page.locator('[data-next]').click()
+ page.wait_for_timeout(100)
+ page.screenshot(path=str(ROOT/'qa/desktop-pick.png'),full_page=True)
+ print('pick',page.locator('[data-answer]').count())
+ mobile=b.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1,reduced_motion='reduce')
+ pg=mobile.new_page();load(pg)
+ pg.screenshot(path=str(ROOT/'qa/mobile-home.png'),full_page=True)
+ pg.locator('[data-brief="c01"]').first.click();pg.locator('[data-start="c01"]').click();pg.wait_for_timeout(150)
+ pg.screenshot(path=str(ROOT/'qa/mobile-task.png'),full_page=True)
+ print('mobile horizontal:',pg.evaluate('document.documentElement.scrollWidth > innerWidth'),'errors:',errors)
+ b.close()

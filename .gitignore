@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.egg-info/
+
+# Build output and tool caches
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.vite/
+tools/audio-cache/
+
+# Local test output and temporary exports
+qa/sample-test-export.json
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating-system metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+.DocumentRevisions-V100/
+.Spotlight-V100/
+.TemporaryItems/
+.Trashes/
+
+# Patch and merge leftovers
+*.orig
+*.rej
