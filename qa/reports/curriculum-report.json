@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "Early transfer remains exposed after reload; modal is inert and Escape restores focus",
+    "Completed prerequisites plus elapsed time admit a genuinely unexposed transfer",
+    "Unsubmitted assessment choice restores after native reload",
+    "Pagehide pauses real audio; reload never autoplays",
+    "First draft stays immutable; archived paused practice resumes without erasing the source",
+    "Practice action reachable at 320px and landscape; 200% root font and reduced motion cause no horizontal overflow"
+  ],
+  "errors": [],
+  "environment": "Native file:// desktop Chrome; simulated elapsed timestamps and viewport sizes, not real multi-day learners or phone hardware"
+}

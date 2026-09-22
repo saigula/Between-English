@@ -1,0 +1,2108 @@
+[
+  {
+    "id": "practical-1",
+    "title": "给下午留一点空白",
+    "enTitle": "A little space in the afternoon",
+    "goal": "practical",
+    "level": 1,
+    "description": "一条关于时间安排的语音。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "I usually make a long list on Sunday night.",
+        "zh": "我通常会在星期天晚上列一张很长的清单。",
+        "note": "usually 表示经常发生，不等于每次都发生。"
+      },
+      {
+        "id": "s2",
+        "en": "By Monday afternoon, I am already behind.",
+        "zh": "到了星期一下午，我就已经落后于计划了。",
+        "note": "be behind 在此指进度落后，不是空间位置。"
+      },
+      {
+        "id": "s3",
+        "en": "This week, I am trying something different.",
+        "zh": "这周，我在尝试一种不同的做法。",
+        "note": "am trying 强调当前这段时间的尝试。"
+      },
+      {
+        "id": "s4",
+        "en": "I choose one important task and leave some time free.",
+        "zh": "我选择一项重要任务，并留出一些空闲时间。",
+        "note": "leave + 宾语 + 形容词：让某物保持某种状态。"
+      },
+      {
+        "id": "s5",
+        "en": "If something unexpected happens, I can change the plan.",
+        "zh": "如果发生意料之外的事情，我可以调整计划。",
+        "note": "if 从句说明条件，can 说明可采取的行动。"
+      },
+      {
+        "id": "s6",
+        "en": "A shorter list helps me finish what matters.",
+        "zh": "更短的清单帮助我完成真正重要的事情。",
+        "note": "what matters 指重要的事情。"
+      }
+    ],
+    "words": [
+      {
+        "term": "behind",
+        "meaning": "此处：落后于进度"
+      },
+      {
+        "term": "unexpected",
+        "meaning": "意料之外的"
+      },
+      {
+        "term": "matters",
+        "meaning": "此处：重要；有关系"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "说话者原来的问题是什么？",
+        "options": [
+          "每天忘记列清单",
+          "清单太长，进度跟不上",
+          "周日没有时间工作"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "这周怎样安排？",
+        "options": [
+          "每天增加三件事",
+          "只工作到中午",
+          "选一件重要任务，并留空闲"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "为什么留出空闲？",
+        "options": [
+          "为了应对意外变化",
+          "为了把所有工作取消",
+          "为了周一去旅行"
+        ],
+        "answer": 0,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "travel-1",
+    "title": "去旅馆的那趟车",
+    "enTitle": "The bus to the guesthouse",
+    "goal": "travel",
+    "level": 1,
+    "description": "从一段说明中确认交通安排。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "The bus to the guesthouse leaves from the stop outside the station.",
+        "zh": "去旅馆的公交车从车站外的站点出发。",
+        "note": "outside the station 修饰站点位置。"
+      },
+      {
+        "id": "s2",
+        "en": "It comes every twenty minutes during the day.",
+        "zh": "白天每二十分钟一班。",
+        "note": "every + 时间间隔，指频率。"
+      },
+      {
+        "id": "s3",
+        "en": "You can buy a ticket from the driver, but you need cash.",
+        "zh": "你可以向司机买票，但是需要现金。",
+        "note": "but 后面是容易漏听的重要限制。"
+      },
+      {
+        "id": "s4",
+        "en": "The journey takes about fifteen minutes if the traffic is light.",
+        "zh": "如果交通顺畅，车程大约十五分钟。",
+        "note": "时间是有条件的估计，不是承诺。"
+      },
+      {
+        "id": "s5",
+        "en": "Get off at the library and walk across the road.",
+        "zh": "在图书馆站下车，然后走到马路对面。",
+        "note": "get off 指下车；across 是从一边到另一边。"
+      },
+      {
+        "id": "s6",
+        "en": "The guesthouse is next to a small bakery.",
+        "zh": "旅馆在一家小面包店旁边。",
+        "note": "next to 表示紧挨着。"
+      }
+    ],
+    "words": [
+      {
+        "term": "guesthouse",
+        "meaning": "小旅馆"
+      },
+      {
+        "term": "cash",
+        "meaning": "现金"
+      },
+      {
+        "term": "get off",
+        "meaning": "下车"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "白天多久一班？",
+        "options": [
+          "十五分钟",
+          "二十分钟",
+          "三十分钟"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "向司机买票需要什么？",
+        "options": [
+          "现金",
+          "护照复印件",
+          "提前预约"
+        ],
+        "answer": 0,
+        "evidence": "s3"
+      },
+      {
+        "id": "q3",
+        "prompt": "应该在哪里下车？",
+        "options": [
+          "面包店门口",
+          "车站出口",
+          "图书馆"
+        ],
+        "answer": 2,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "settle-1",
+    "title": "包裹放在哪里",
+    "enTitle": "Where to leave the parcel",
+    "goal": "settle",
+    "level": 1,
+    "description": "听懂邻居留下的包裹说明。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "I will be at work when the parcel arrives.",
+        "zh": "包裹送到时，我会在工作。",
+        "note": "when 从句说明时间。"
+      },
+      {
+        "id": "s2",
+        "en": "Please do not leave it outside the front door.",
+        "zh": "请不要把它放在前门外。",
+        "note": "听清否定 do not 很重要。"
+      },
+      {
+        "id": "s3",
+        "en": "If I am not home, my neighbour can take it.",
+        "zh": "如果我不在家，我的邻居可以代收。",
+        "note": "take it 在这里指代收包裹。"
+      },
+      {
+        "id": "s4",
+        "en": "She lives in the flat on the second floor.",
+        "zh": "她住在二楼的公寓。",
+        "note": "on the second floor 是位置线索。"
+      },
+      {
+        "id": "s5",
+        "en": "Please leave a note telling me where it is.",
+        "zh": "请留一张便条，告诉我包裹在哪里。",
+        "note": "telling me ... 补充便条需要表达的信息。"
+      },
+      {
+        "id": "s6",
+        "en": "I will collect it when I get back this evening.",
+        "zh": "今晚回来后，我会去取。",
+        "note": "collect 此处是取走，不是收藏。"
+      }
+    ],
+    "words": [
+      {
+        "term": "parcel",
+        "meaning": "包裹"
+      },
+      {
+        "term": "neighbour",
+        "meaning": "邻居"
+      },
+      {
+        "term": "collect",
+        "meaning": "此处：领取"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "不应该把包裹放在哪里？",
+        "options": [
+          "邻居家",
+          "门外",
+          "楼上的公寓"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "谁可以代收？",
+        "options": [
+          "邻居",
+          "房东的司机",
+          "工作人员"
+        ],
+        "answer": 0,
+        "evidence": "s3"
+      },
+      {
+        "id": "q3",
+        "prompt": "收件人什么时候取？",
+        "options": [
+          "今天中午",
+          "明天早上",
+          "今晚回来后"
+        ],
+        "answer": 2,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "work-1",
+    "title": "一条清楚的进度更新",
+    "enTitle": "A clear progress update",
+    "goal": "work",
+    "level": 1,
+    "description": "工作消息里分别说清完成项和待办项。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "The first version of the page is ready.",
+        "zh": "页面的第一版已经准备好了。",
+        "note": "ready 表示可供查看，不等于所有工作已完成。"
+      },
+      {
+        "id": "s2",
+        "en": "I have checked the main buttons on my laptop.",
+        "zh": "我已经在笔记本电脑上检查了主要按钮。",
+        "note": "have checked 说明已完成的检查。"
+      },
+      {
+        "id": "s3",
+        "en": "I have not tested it on a phone yet.",
+        "zh": "我还没有在手机上测试。",
+        "note": "not ... yet 表示截至目前尚未完成。"
+      },
+      {
+        "id": "s4",
+        "en": "I will do that tomorrow morning and send you the results.",
+        "zh": "我会在明天上午测试，并把结果发给你。",
+        "note": "that 指上一句的手机测试。"
+      },
+      {
+        "id": "s5",
+        "en": "Please tell me if the instructions are unclear.",
+        "zh": "如果说明不清楚，请告诉我。",
+        "note": "if 引出需要回应的条件。"
+      },
+      {
+        "id": "s6",
+        "en": "It is easier to fix a small problem now than a large one later.",
+        "zh": "现在修复小问题，比以后处理大问题更容易。",
+        "note": "easier ... than ... 用于比较。"
+      }
+    ],
+    "words": [
+      {
+        "term": "version",
+        "meaning": "版本"
+      },
+      {
+        "term": "yet",
+        "meaning": "尚；还，用于否定等语境"
+      },
+      {
+        "term": "unclear",
+        "meaning": "不清楚的"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "已检查了什么？",
+        "options": [
+          "手机上的所有页面",
+          "电脑上的主要按钮",
+          "全部设备上的支付"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "什么时候测试手机？",
+        "options": [
+          "今晚",
+          "下周一",
+          "明天上午"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "希望对方反馈什么？",
+        "options": [
+          "说明是否清楚",
+          "手机的价格",
+          "新按钮的数量"
+        ],
+        "answer": 0,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "exam-1",
+    "title": "图书馆的新安排",
+    "enTitle": "A change at the library",
+    "goal": "exam",
+    "level": 1,
+    "description": "短通知的信息定位练习；不是正式考题。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "The library will close one hour earlier on Friday.",
+        "zh": "星期五图书馆会提前一小时关闭。",
+        "note": "earlier 表示比平时更早。"
+      },
+      {
+        "id": "s2",
+        "en": "The building needs some repairs before the weekend.",
+        "zh": "大楼在周末前需要进行一些维修。",
+        "note": "before 指维修相关的时间范围。"
+      },
+      {
+        "id": "s3",
+        "en": "Students can return books through the box near the entrance.",
+        "zh": "学生可以把书归还到入口附近的还书箱。",
+        "note": "through the box 描述归还方式。"
+      },
+      {
+        "id": "s4",
+        "en": "However, the computers will not be available after four.",
+        "zh": "不过，四点以后不能使用电脑。",
+        "note": "however 后提供不同设施的限制。"
+      },
+      {
+        "id": "s5",
+        "en": "Anyone who needs a quiet place can use room twelve.",
+        "zh": "需要安静场所的人可以使用十二号房间。",
+        "note": "who 从句限定 anyone。"
+      },
+      {
+        "id": "s6",
+        "en": "The usual opening hours will return on Monday.",
+        "zh": "正常开放时间将在星期一恢复。",
+        "note": "return 在这里指恢复。"
+      }
+    ],
+    "words": [
+      {
+        "term": "repairs",
+        "meaning": "维修"
+      },
+      {
+        "term": "available",
+        "meaning": "可用的"
+      },
+      {
+        "term": "entrance",
+        "meaning": "入口"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "周五为什么提前关闭？",
+        "options": [
+          "需要维修",
+          "组织考试",
+          "没有工作人员"
+        ],
+        "answer": 0,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "四点以后不能使用什么？",
+        "options": [
+          "还书箱",
+          "十二号房间",
+          "电脑"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "正常时间何时恢复？",
+        "options": [
+          "星期六",
+          "星期一",
+          "星期五晚上"
+        ],
+        "answer": 1,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "media-1",
+    "title": "窗边的一株植物",
+    "enTitle": "The plant by the window",
+    "goal": "media",
+    "level": 1,
+    "description": "听一段日常观察，抓住变化。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "I bought a small plant for my desk last month.",
+        "zh": "我上个月为书桌买了一株小植物。",
+        "note": "for my desk 表示用途或放置目的。"
+      },
+      {
+        "id": "s2",
+        "en": "At first, I kept it in a dark corner.",
+        "zh": "起初，我把它放在一个阴暗的角落。",
+        "note": "at first 为后面的变化作铺垫。"
+      },
+      {
+        "id": "s3",
+        "en": "The leaves began to turn yellow, although I watered it often.",
+        "zh": "尽管我经常浇水，叶子还是开始变黄。",
+        "note": "although 表示让步关系。"
+      },
+      {
+        "id": "s4",
+        "en": "A friend suggested moving it closer to the window.",
+        "zh": "一位朋友建议把它移到更靠近窗户的地方。",
+        "note": "suggest doing；不把 suggest 后机械接 to do。"
+      },
+      {
+        "id": "s5",
+        "en": "After a week, I noticed two new leaves.",
+        "zh": "一周后，我注意到两片新叶。",
+        "note": "after a week 是观察时间。"
+      },
+      {
+        "id": "s6",
+        "en": "Sometimes a small change is more useful than doing more of the same thing.",
+        "zh": "有时，小小的改变比重复做更多同样的事更有用。",
+        "note": "more useful than 是比较；不是普遍效果证明。"
+      }
+    ],
+    "words": [
+      {
+        "term": "corner",
+        "meaning": "角落"
+      },
+      {
+        "term": "although",
+        "meaning": "尽管"
+      },
+      {
+        "term": "suggested",
+        "meaning": "建议了"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "起初植物放在哪里？",
+        "options": [
+          "窗边",
+          "阴暗角落",
+          "朋友家"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "朋友建议做什么？",
+        "options": [
+          "增加浇水",
+          "移近窗户",
+          "换一株植物"
+        ],
+        "answer": 1,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "后来观察到什么？",
+        "options": [
+          "两片新叶",
+          "窗户坏了",
+          "植物变得更黄"
+        ],
+        "answer": 0,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "practical-2",
+    "title": "计划改变，也能从容应对",
+    "enTitle": "A plan with room to change",
+    "goal": "practical",
+    "level": 2,
+    "description": "听懂原因、转折和一项有条件的安排。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "I used to fill every evening with things I thought I should do.",
+        "zh": "我曾经把每个晚上都排满那些我认为应该做的事情。",
+        "note": "used to 描述过去习惯；不是 be used to。"
+      },
+      {
+        "id": "s2",
+        "en": "There was always another course to finish or another skill to practise.",
+        "zh": "总有另一门课程要完成，或另一项技能要练习。",
+        "note": "another 表示又一个；两个 to do 表达待完成事项。"
+      },
+      {
+        "id": "s3",
+        "en": "When an ordinary day became unexpectedly busy, the whole plan fell apart.",
+        "zh": "当普通的一天意外变忙，整个计划就散架了。",
+        "note": "fell apart 是计划无法继续执行的比喻。"
+      },
+      {
+        "id": "s4",
+        "en": "Now I keep one task that matters and a smaller version for difficult days.",
+        "zh": "现在我保留一项重要任务，并为难以执行的日子准备较小版本。",
+        "note": "a smaller version 指同一任务的缩小版，而非新目标。"
+      },
+      {
+        "id": "s5",
+        "en": "If I have enough time, I listen to a short talk and write a summary.",
+        "zh": "如果时间足够，我会听一段简短讲话并写摘要。",
+        "note": "if 条件 + 行动；summary 是用自己的话概括。"
+      },
+      {
+        "id": "s6",
+        "en": "If I only have ten minutes, I explain one useful idea without looking at my notes.",
+        "zh": "如果只有十分钟，我就不看笔记地解释一个有用的观点。",
+        "note": "without looking at ... 表示撤掉提示后的动作。"
+      },
+      {
+        "id": "s7",
+        "en": "The aim is not to make every day perfect, but to know how to begin again.",
+        "zh": "目的不是让每一天都完美，而是知道如何重新开始。",
+        "note": "not ... but ... 对比真正目的；how to begin again 是内容。"
+      },
+      {
+        "id": "s8",
+        "en": "A plan is useful only if it still works when real life gets in the way.",
+        "zh": "只有当现实生活带来干扰时仍能执行，计划才是有用的。",
+        "note": "only if 强调必要条件；get in the way 指造成妨碍。"
+      }
+    ],
+    "words": [
+      {
+        "term": "used to",
+        "meaning": "过去常常"
+      },
+      {
+        "term": "fell apart",
+        "meaning": "此处：无法维持；散架"
+      },
+      {
+        "term": "summary",
+        "meaning": "摘要"
+      },
+      {
+        "term": "without",
+        "meaning": "没有；不借助"
+      },
+      {
+        "term": "get in the way",
+        "meaning": "造成阻碍"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "旧计划为什么容易失败？",
+        "options": [
+          "课程都太简单",
+          "一天突然忙起来就无法执行",
+          "没有购买笔记本"
+        ],
+        "answer": 1,
+        "evidence": "s3"
+      },
+      {
+        "id": "q2",
+        "prompt": "只有十分钟时做什么？",
+        "options": [
+          "解释一个观点，不看笔记",
+          "继续买课程",
+          "把计划重写一遍"
+        ],
+        "answer": 0,
+        "evidence": "s6"
+      },
+      {
+        "id": "q3",
+        "prompt": "作者想改变的主要是什么？",
+        "options": [
+          "每天做到完美",
+          "把所有兴趣取消",
+          "建立能重新开始的安排"
+        ],
+        "answer": 2,
+        "evidence": "s7"
+      }
+    ],
+    "selected": [
+      "s6",
+      "s7"
+    ],
+    "transfer": {
+      "prompt": "你今晚只有十五分钟。用英语说明完整任务、缩小后的任务，以及重新开始的安排。",
+      "checklist": [
+        "说明了时间变化",
+        "给出一个缩小但具体的动作",
+        "交代何时或如何继续"
+      ],
+      "example": "If I have enough time, I will listen to the whole talk. Tonight I only have fifteen minutes, so I will explain one idea and continue tomorrow."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "travel-2",
+    "title": "改签，不只听懂一个时间",
+    "enTitle": "A change of route",
+    "goal": "travel",
+    "level": 2,
+    "description": "区分发车时间、到达时间与替代方案。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "Our train was cancelled just as we arrived at the station.",
+        "zh": "我们刚到车站时，所乘列车就被取消了。",
+        "note": "just as 表示两件事差不多同时发生。"
+      },
+      {
+        "id": "s2",
+        "en": "At first, I thought we would have to buy new tickets.",
+        "zh": "起初，我以为我们必须买新票。",
+        "note": "thought 后的内容是当时想法，不一定属实。"
+      },
+      {
+        "id": "s3",
+        "en": "The member of staff explained that our tickets were valid on the next service.",
+        "zh": "工作人员解释说，我们的票仍可用于下一班。",
+        "note": "valid on 此处指可用于指定交通班次。"
+      },
+      {
+        "id": "s4",
+        "en": "It would leave at half past three, but it would stop at several more stations.",
+        "zh": "下一班三点半出发，但会多停几站。",
+        "note": "转折之后解释额外时间的原因。"
+      },
+      {
+        "id": "s5",
+        "en": "That meant we would arrive about forty minutes later than planned.",
+        "zh": "这意味着我们会比计划晚到约四十分钟。",
+        "note": "later than planned 比计划晚；不是行程只要四十分钟。"
+      },
+      {
+        "id": "s6",
+        "en": "Before leaving the desk, I asked whether we needed to change platforms.",
+        "zh": "离开服务台前，我询问是否需要换站台。",
+        "note": "whether 引出需要确认的问题。"
+      },
+      {
+        "id": "s7",
+        "en": "I also called the guesthouse to let them know we might miss the usual check-in time.",
+        "zh": "我也给旅馆打电话，说明我们可能错过通常的入住时间。",
+        "note": "might 说明可能，不是确定会迟到。"
+      },
+      {
+        "id": "s8",
+        "en": "Understanding the new departure time was only part of the problem.",
+        "zh": "弄清新发车时间只是问题的一部分。",
+        "note": "part of 强调还需要协调后续安排。"
+      }
+    ],
+    "words": [
+      {
+        "term": "cancelled",
+        "meaning": "取消了"
+      },
+      {
+        "term": "valid",
+        "meaning": "有效的；可使用的"
+      },
+      {
+        "term": "platforms",
+        "meaning": "站台"
+      },
+      {
+        "term": "departure",
+        "meaning": "出发"
+      },
+      {
+        "term": "check-in",
+        "meaning": "入住登记"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "旧车票怎么办？",
+        "options": [
+          "可用于下一班",
+          "只能退票",
+          "必须买新票"
+        ],
+        "answer": 0,
+        "evidence": "s3"
+      },
+      {
+        "id": "q2",
+        "prompt": "预计晚到多久？",
+        "options": [
+          "十五分钟",
+          "三十分钟",
+          "约四十分钟"
+        ],
+        "answer": 2,
+        "evidence": "s5"
+      },
+      {
+        "id": "q3",
+        "prompt": "为什么联系旅馆？",
+        "options": [
+          "确认早餐价格",
+          "可能错过通常入住时间",
+          "找回遗失车票"
+        ],
+        "answer": 1,
+        "evidence": "s7"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "settle-2",
+    "title": "租住说明里的责任",
+    "enTitle": "Who takes care of it?",
+    "goal": "settle",
+    "level": 2,
+    "description": "听懂谁负责什么，以及怎样报告问题。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "When I moved into the flat, the manager gave me a short welcome guide.",
+        "zh": "搬进公寓时，管理员给了我一份简短入住指南。",
+        "note": "when 从句交代背景。"
+      },
+      {
+        "id": "s2",
+        "en": "It explained how to report a repair and which number to call outside office hours.",
+        "zh": "指南说明如何报修，以及非办公时间拨打哪个号码。",
+        "note": "how 和 which 引出两种需要定位的信息。"
+      },
+      {
+        "id": "s3",
+        "en": "I assumed that someone would collect rubbish from outside my door.",
+        "zh": "我原以为会有人从门外收走垃圾。",
+        "note": "assumed 是未经核实的假设。"
+      },
+      {
+        "id": "s4",
+        "en": "In fact, residents have to take it to the shared bins behind the building.",
+        "zh": "事实上，住户需要把垃圾送到楼后共用垃圾桶。",
+        "note": "in fact 纠正前句；have to 表示要求。"
+      },
+      {
+        "id": "s5",
+        "en": "The guide also asked us to keep the entrance clear for other people.",
+        "zh": "指南还要求我们让入口保持畅通，方便他人。",
+        "note": "keep + 宾语 + 形容词。"
+      },
+      {
+        "id": "s6",
+        "en": "Rather than guessing, I wrote down three questions and checked them with the manager.",
+        "zh": "我没有继续猜测，而是写下三个问题并向管理员确认。",
+        "note": "rather than 对比两种行动。"
+      },
+      {
+        "id": "s7",
+        "en": "A few clear questions saved several small misunderstandings later.",
+        "zh": "几个清楚的问题避免了之后的一些小误会。",
+        "note": "saved 在这里表示避免造成，而非存钱。"
+      }
+    ],
+    "words": [
+      {
+        "term": "residents",
+        "meaning": "住户"
+      },
+      {
+        "term": "assumed",
+        "meaning": "假设；想当然地认为"
+      },
+      {
+        "term": "shared",
+        "meaning": "共用的"
+      },
+      {
+        "term": "rather than",
+        "meaning": "而不是"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "非办公时间的联系方式在哪里？",
+        "options": [
+          "入住指南里",
+          "朋友的账本里",
+          "车票上"
+        ],
+        "answer": 0,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "垃圾需要送到哪里？",
+        "options": [
+          "自己门外",
+          "楼后共用垃圾桶",
+          "管理员桌上"
+        ],
+        "answer": 1,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "作者怎样处理不确定处？",
+        "options": [
+          "继续猜",
+          "忽略指南",
+          "写下问题并核实"
+        ],
+        "answer": 2,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "work-2",
+    "title": "不是延期，而是有条件的交付",
+    "enTitle": "What is actually ready?",
+    "goal": "work",
+    "level": 2,
+    "description": "分清已完成、尚未验证与交付条件。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "We finished the main feature yesterday, but that does not mean the release is ready.",
+        "zh": "昨天我们完成了主要功能，但这并不表示版本可以发布。",
+        "note": "not mean 区分实现与发布状态。"
+      },
+      {
+        "id": "s2",
+        "en": "The team still needs to test it with larger files and slower connections.",
+        "zh": "团队仍需用较大文件和较慢连接来测试。",
+        "note": "still needs to 表示尚未完成的要求。"
+      },
+      {
+        "id": "s3",
+        "en": "In my update, I separated what we had checked from what we were only assuming.",
+        "zh": "在更新中，我把已检查的内容和只是做出的假设分开。",
+        "note": "separate A from B；checked 与 assuming 对照。"
+      },
+      {
+        "id": "s4",
+        "en": "If those tests pass, we can send a trial version to a small group on Thursday.",
+        "zh": "如果这些测试通过，我们可以在星期四向一小组用户发送试用版。",
+        "note": "if 是交付前提；不是无条件承诺。"
+      },
+      {
+        "id": "s5",
+        "en": "If they fail, we will fix the most serious issue before choosing a new date.",
+        "zh": "如果未通过，我们会先修复最严重的问题，再选择新日期。",
+        "note": "before 说明顺序。"
+      },
+      {
+        "id": "s6",
+        "en": "I asked everyone to report the exact steps that caused a problem, not just say it was broken.",
+        "zh": "我请大家报告造成问题的具体步骤，而不只是说它坏了。",
+        "note": "not just 强调需要更具体的信息。"
+      },
+      {
+        "id": "s7",
+        "en": "A useful update tells people what they can rely on and what still needs a decision.",
+        "zh": "有用的更新让人知道什么可以依赖，以及什么仍需决定。",
+        "note": "rely on 指依赖已确认的内容。"
+      }
+    ],
+    "words": [
+      {
+        "term": "release",
+        "meaning": "此处：发布版本"
+      },
+      {
+        "term": "assuming",
+        "meaning": "假设；未经证实地认为"
+      },
+      {
+        "term": "trial version",
+        "meaning": "试用版"
+      },
+      {
+        "term": "rely on",
+        "meaning": "依靠；信赖"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "什么已经完成？",
+        "options": [
+          "全部风险测试",
+          "主要功能",
+          "正式全球发布"
+        ],
+        "answer": 1,
+        "evidence": "s1"
+      },
+      {
+        "id": "q2",
+        "prompt": "周四试用的前提是什么？",
+        "options": [
+          "测试通过",
+          "所有人都请假",
+          "重新做页面"
+        ],
+        "answer": 0,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "反馈应该包含什么？",
+        "options": [
+          "只说好不好",
+          "只提供评分",
+          "具体触发步骤"
+        ],
+        "answer": 2,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s4",
+      "s7"
+    ],
+    "transfer": {
+      "prompt": "测试尚未完成，但同事问你明天能否发布。用两到三句英语说清已完成项、条件和失败时安排。",
+      "checklist": [
+        "没有把假设当成已完成",
+        "使用了明确的条件",
+        "说明下一步"
+      ],
+      "example": "The main feature is ready, but we still need to test it. If the tests pass, we can release it tomorrow. Otherwise, we will fix the issue first."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "exam-2",
+    "title": "相关，不等于原因",
+    "enTitle": "What the survey can tell us",
+    "goal": "exam",
+    "level": 2,
+    "description": "用原文限制判断一项结论。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "A small survey found that students who used a quiet room completed more reading.",
+        "zh": "一项小型调查发现，使用安静房间的学生完成了更多阅读。",
+        "note": "survey 是调查，不自动意味着实验。"
+      },
+      {
+        "id": "s2",
+        "en": "At first glance, this seems to show that the room improved their study habits.",
+        "zh": "乍看之下，这似乎说明房间改善了学习习惯。",
+        "note": "seems to 表示表面解释，而非确定结论。"
+      },
+      {
+        "id": "s3",
+        "en": "However, the students chose the room themselves rather than being assigned to it.",
+        "zh": "然而，学生是自行选择房间，而不是被分配进去。",
+        "note": "rather than 对比研究条件。"
+      },
+      {
+        "id": "s4",
+        "en": "Those who were already motivated may have been more likely to use it.",
+        "zh": "本就有动力的学生可能更愿意使用它。",
+        "note": "may have been 保留解释的不确定性。"
+      },
+      {
+        "id": "s5",
+        "en": "The survey therefore cannot establish that the room caused the difference.",
+        "zh": "因此，这项调查不能确定是房间造成了差异。",
+        "note": "cannot establish 限定证据能支持什么。"
+      },
+      {
+        "id": "s6",
+        "en": "It can still help researchers decide what to investigate next.",
+        "zh": "它仍可以帮助研究者决定下一步研究什么。",
+        "note": "不能证明因果不等于毫无信息价值。"
+      },
+      {
+        "id": "s7",
+        "en": "The important question is not whether the result sounds convincing, but what the evidence supports.",
+        "zh": "重要的不是结果听起来是否令人信服，而是证据支持什么。",
+        "note": "not whether ... but what ... 对照两个判断尺度。"
+      }
+    ],
+    "words": [
+      {
+        "term": "survey",
+        "meaning": "调查"
+      },
+      {
+        "term": "assigned",
+        "meaning": "被分配"
+      },
+      {
+        "term": "establish",
+        "meaning": "确立；证实"
+      },
+      {
+        "term": "evidence",
+        "meaning": "证据"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "学生如何进入安静房间？",
+        "options": [
+          "随机分配",
+          "自行选择",
+          "被强制要求"
+        ],
+        "answer": 1,
+        "evidence": "s3"
+      },
+      {
+        "id": "q2",
+        "prompt": "调查不能证明什么？",
+        "options": [
+          "有人使用房间",
+          "阅读量不同",
+          "房间导致了差异"
+        ],
+        "answer": 2,
+        "evidence": "s5"
+      },
+      {
+        "id": "q3",
+        "prompt": "作者认为调查还有什么用？",
+        "options": [
+          "帮助决定下一步研究",
+          "证明所有房间一样",
+          "保证提高成绩"
+        ],
+        "answer": 0,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "media-2",
+    "title": "为什么保留一张旧地图",
+    "enTitle": "A map that no longer guides me",
+    "goal": "media",
+    "level": 2,
+    "description": "追踪叙述者态度的变化。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "I found an old paper map while clearing a drawer last weekend.",
+        "zh": "上周末整理抽屉时，我找到一张旧纸地图。",
+        "note": "while 引出同时发生的动作。"
+      },
+      {
+        "id": "s2",
+        "en": "Several streets had changed since I last used it, so it was no longer useful for directions.",
+        "zh": "从上次使用到现在，好几条街已经改变，所以它不再适合指路。",
+        "note": "had changed 指发现时已经发生的变化。"
+      },
+      {
+        "id": "s3",
+        "en": "Yet I hesitated before throwing it away.",
+        "zh": "但扔掉之前，我犹豫了。",
+        "note": "yet 引出和前句预期不同的反应。"
+      },
+      {
+        "id": "s4",
+        "en": "A blue line showed the route I had walked on my first day in the city.",
+        "zh": "一条蓝线标出了我到这座城市第一天走过的路线。",
+        "note": "route 是行走路径。"
+      },
+      {
+        "id": "s5",
+        "en": "Looking at it, I remembered being lost and asking a stranger for help.",
+        "zh": "看着它，我想起自己迷路后向陌生人求助。",
+        "note": "remember doing 回忆做过的事。"
+      },
+      {
+        "id": "s6",
+        "en": "The map no longer told me where to go, but it reminded me how far I had come.",
+        "zh": "地图不再告诉我往哪走，却提醒我已经走了多远。",
+        "note": "how far 有距离与经历的双重意味。"
+      },
+      {
+        "id": "s7",
+        "en": "I kept it, not as a guide, but as a record of a beginning.",
+        "zh": "我把它留下，不是作为指南，而是作为一个起点的记录。",
+        "note": "not as ... but as ... 说明用途变化。"
+      }
+    ],
+    "words": [
+      {
+        "term": "drawer",
+        "meaning": "抽屉"
+      },
+      {
+        "term": "hesitated",
+        "meaning": "犹豫了"
+      },
+      {
+        "term": "route",
+        "meaning": "路线"
+      },
+      {
+        "term": "reminded",
+        "meaning": "提醒；使想起"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "地图为何不适合指路了？",
+        "options": [
+          "纸张太小",
+          "街道已改变",
+          "没有颜色"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "蓝线记录什么？",
+        "options": [
+          "公交线路",
+          "下次旅行计划",
+          "初到城市的步行路线"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "最终保留地图的原因？",
+        "options": [
+          "记录一段开始",
+          "用来导航",
+          "准备出售"
+        ],
+        "answer": 0,
+        "evidence": "s7"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "practical-3",
+    "title": "把建议变成自己的判断",
+    "enTitle": "Before following good advice",
+    "goal": "practical",
+    "level": 3,
+    "description": "区分建议的适用条件与个人取舍。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "Advice often sounds most convincing when it leaves out the conditions under which it worked.",
+        "zh": "建议省略其有效条件时，往往听起来最有说服力。",
+        "note": "under which 回指 conditions，说明适用条件。"
+      },
+      {
+        "id": "s2",
+        "en": "Someone may recommend a routine that suited their schedule but would be impossible alongside yours.",
+        "zh": "有人推荐的日常安排可能适合其时间表，却无法兼容你的生活。",
+        "note": "alongside yours 指与自己的安排同时存在。"
+      },
+      {
+        "id": "s3",
+        "en": "Before adopting a new method, I try to identify the problem it is supposed to solve.",
+        "zh": "采用新方法之前，我尝试明确它原本要解决的问题。",
+        "note": "be supposed to 表示预期作用，不保证效果。"
+      },
+      {
+        "id": "s4",
+        "en": "I then change one part of my routine and keep a simple record of what happens.",
+        "zh": "然后我只改变日常安排的一部分，并简单记录结果。",
+        "note": "one part 控制变化范围。"
+      },
+      {
+        "id": "s5",
+        "en": "If the result improves, that gives me a reason to continue, though not proof that the method will always work.",
+        "zh": "结果改善给了我继续的理由，但不是方法永远有效的证明。",
+        "note": "though 后保留结论边界。"
+      },
+      {
+        "id": "s6",
+        "en": "If it does not, I look at the conditions before blaming either the advice or myself.",
+        "zh": "若未改善，我先检查条件，而不急于责怪建议或自己。",
+        "note": "either ... or ... 连接两种归责。"
+      },
+      {
+        "id": "s7",
+        "en": "The point is to borrow an idea without surrendering the responsibility to judge it.",
+        "zh": "关键是借用想法，但不放弃判断它的责任。",
+        "note": "without surrendering 指保留责任。"
+      }
+    ],
+    "words": [
+      {
+        "term": "convincing",
+        "meaning": "有说服力的"
+      },
+      {
+        "term": "adopting",
+        "meaning": "采用"
+      },
+      {
+        "term": "surrendering",
+        "meaning": "放弃；交出"
+      },
+      {
+        "term": "conditions",
+        "meaning": "条件"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "建议容易省略什么？",
+        "options": [
+          "作者名字",
+          "有效的条件",
+          "所有步骤"
+        ],
+        "answer": 1,
+        "evidence": "s1"
+      },
+      {
+        "id": "q2",
+        "prompt": "作者怎样试新方法？",
+        "options": [
+          "同时改变所有安排",
+          "不保存任何记录",
+          "只改变一部分并记录"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "改善的结果能说明什么？",
+        "options": [
+          "有理由继续观察",
+          "永远有效",
+          "人人都应照做"
+        ],
+        "answer": 0,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "travel-3",
+    "title": "行程之外的选择",
+    "enTitle": "When the route stops making sense",
+    "goal": "travel",
+    "level": 3,
+    "description": "听懂多个约束之间的取舍。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "We had planned the journey around a coastal walk that appeared straightforward on the map.",
+        "zh": "我们围绕一条海岸步道安排了旅行，地图上它看起来并不复杂。",
+        "note": "appeared 描述当时观感。"
+      },
+      {
+        "id": "s2",
+        "en": "By the time we reached the village, heavy rain had made part of the path unsafe.",
+        "zh": "我们到达村庄时，大雨已使部分步道变得不安全。",
+        "note": "by the time + 过去式，主句说明此前的结果。"
+      },
+      {
+        "id": "s3",
+        "en": "The visitor centre suggested a shorter route, although it would not take us to the viewpoint we had hoped to see.",
+        "zh": "游客中心建议较短路线，但它不会到达我们原本想看的观景点。",
+        "note": "although 引出替代方案的代价。"
+      },
+      {
+        "id": "s4",
+        "en": "One of us wanted to wait, while another was concerned about the last bus back.",
+        "zh": "有人想等待，另一个人则担心回程末班车。",
+        "note": "while 对比不同考虑。"
+      },
+      {
+        "id": "s5",
+        "en": "Rather than treating the original plan as a promise we had to keep, we listed the constraints that still mattered.",
+        "zh": "我们不把原计划当成必须兑现的承诺，而是列出仍然重要的限制。",
+        "note": "rather than 对比处理方式；constraints 是限制条件。"
+      },
+      {
+        "id": "s6",
+        "en": "We chose the shorter walk and left enough time to return before dark.",
+        "zh": "我们选择短路线，留出足够时间在天黑前返回。",
+        "note": "enough time to ... 表示足以完成后续动作。"
+      },
+      {
+        "id": "s7",
+        "en": "The trip was different from what we had imagined, but the change did not make it a failure.",
+        "zh": "旅程不同于想象，但变化没有让它变成失败。",
+        "note": "what we had imagined 指原先设想。"
+      }
+    ],
+    "words": [
+      {
+        "term": "straightforward",
+        "meaning": "直接明了的"
+      },
+      {
+        "term": "viewpoint",
+        "meaning": "观景点"
+      },
+      {
+        "term": "constraints",
+        "meaning": "限制条件"
+      },
+      {
+        "term": "before dark",
+        "meaning": "天黑前"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "原路线的问题？",
+        "options": [
+          "票卖完了",
+          "部分路段因雨不安全",
+          "地图没有村庄"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "替代路线的代价？",
+        "options": [
+          "错过观景点",
+          "不能返回",
+          "费用翻倍"
+        ],
+        "answer": 0,
+        "evidence": "s3"
+      },
+      {
+        "id": "q3",
+        "prompt": "最终选择考虑了什么？",
+        "options": [
+          "必须完全照原计划",
+          "只看距离",
+          "约束与天黑前返回"
+        ],
+        "answer": 2,
+        "evidence": "s5"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "settle-3",
+    "title": "通知上没写完的问题",
+    "enTitle": "Reading between the notices",
+    "goal": "settle",
+    "level": 3,
+    "description": "听懂不同服务通知的范围。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "A notice in our building announced that access to the courtyard would be restricted during repairs.",
+        "zh": "楼里通知说维修期间庭院通行会受限制。",
+        "note": "restricted 不等于在所有时段完全禁止。"
+      },
+      {
+        "id": "s2",
+        "en": "It gave the dates but said little about deliveries or the entrance used by residents with bicycles.",
+        "zh": "通知给出了日期，却没说明配送或骑车住户的入口安排。",
+        "note": "said little about 指说明不足。"
+      },
+      {
+        "id": "s3",
+        "en": "Several neighbours interpreted the notice differently, and the messages in our group became increasingly confused.",
+        "zh": "几位邻居作了不同理解，群里的信息越来越混乱。",
+        "note": "interpreted 是理解或解读，不是原始通知本身。"
+      },
+      {
+        "id": "s4",
+        "en": "I contacted the manager with two specific questions instead of forwarding another guess.",
+        "zh": "我联系管理员问了两个具体问题，而不是继续转发猜测。",
+        "note": "instead of 后接动名词。"
+      },
+      {
+        "id": "s5",
+        "en": "She confirmed that the side entrance would remain open, except during a short inspection on Tuesday.",
+        "zh": "她确认侧门会保持开放，但周二短暂检查期间除外。",
+        "note": "except 引出重要例外。"
+      },
+      {
+        "id": "s6",
+        "en": "I shared her reply with the date attached, so people could distinguish the update from earlier messages.",
+        "zh": "我附上日期分享她的回复，让大家区分新信息和早先消息。",
+        "note": "with ... attached 描述附带条件。"
+      },
+      {
+        "id": "s7",
+        "en": "Knowing which details were confirmed turned out to be more useful than having a confident opinion about everything.",
+        "zh": "弄清哪些细节已确认，结果比对一切都自信地下结论更有用。",
+        "note": "turned out to be 表示后来看来的结果。"
+      }
+    ],
+    "words": [
+      {
+        "term": "restricted",
+        "meaning": "受限制的"
+      },
+      {
+        "term": "interpreted",
+        "meaning": "解读"
+      },
+      {
+        "term": "inspection",
+        "meaning": "检查"
+      },
+      {
+        "term": "confirmed",
+        "meaning": "已确认的"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "通知起初缺少什么？",
+        "options": [
+          "日期",
+          "建筑名字",
+          "配送和特殊入口细节"
+        ],
+        "answer": 2,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "侧门何时例外关闭？",
+        "options": [
+          "周二短暂检查时",
+          "整个维修期",
+          "每天晚上"
+        ],
+        "answer": 0,
+        "evidence": "s5"
+      },
+      {
+        "id": "q3",
+        "prompt": "分享回复为什么附日期？",
+        "options": [
+          "方便区分新旧信息",
+          "为了统计邻居年龄",
+          "说明自行车颜色"
+        ],
+        "answer": 0,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "work-3",
+    "title": "把一次演示交给真正的用户",
+    "enTitle": "Beyond the successful demonstration",
+    "goal": "work",
+    "level": 3,
+    "description": "理解交付标准，而不被演示效果带走。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "The demonstration went smoothly because we knew exactly which inputs to use and which screens to avoid.",
+        "zh": "演示顺利，是因为我们清楚该用哪些输入、避开哪些页面。",
+        "note": "because 解释成功条件，也暴露其局限。"
+      },
+      {
+        "id": "s2",
+        "en": "That was useful for explaining the idea, but it was not evidence that the product was ready for ordinary users.",
+        "zh": "这有助于解释想法，但不能证明产品已适合普通用户。",
+        "note": "evidence that ... 表示支持某个结论的证据。"
+      },
+      {
+        "id": "s3",
+        "en": "Before the next trial, we defined a small task that someone unfamiliar with the system could complete without our help.",
+        "zh": "下一次试用前，我们定义了一项不熟悉系统的人也能独立完成的小任务。",
+        "note": "unfamiliar with ... 修饰 someone。"
+      },
+      {
+        "id": "s4",
+        "en": "We recorded where they hesitated, what they misunderstood, and whether they could recover from an error.",
+        "zh": "我们记录他们在哪里犹豫、误解什么，以及能否从错误中恢复。",
+        "note": "三个并列宾语强调可观察结果。"
+      },
+      {
+        "id": "s5",
+        "en": "The most valuable feedback was not a request for another feature, but an explanation of why an existing step made no sense.",
+        "zh": "最有价值的反馈不是要求新功能，而是解释现有步骤为何令人困惑。",
+        "note": "not ... but ... 对比不同反馈价值。"
+      },
+      {
+        "id": "s6",
+        "en": "We revised that step before expanding the scope, even though the change looked modest in a presentation.",
+        "zh": "尽管演示中看起来变化不大，我们仍先修改该步骤，再扩大范围。",
+        "note": "even though 表示让步；before 说明顺序。"
+      },
+      {
+        "id": "s7",
+        "en": "A reliable release begins when success no longer depends on the person who built it standing beside the user.",
+        "zh": "当成功不再依赖开发者站在用户身边时，可靠的发布才开始成立。",
+        "note": "depends on + 宾语；standing 描述陪同条件。"
+      }
+    ],
+    "words": [
+      {
+        "term": "demonstration",
+        "meaning": "演示"
+      },
+      {
+        "term": "hesitated",
+        "meaning": "犹豫"
+      },
+      {
+        "term": "recover",
+        "meaning": "恢复"
+      },
+      {
+        "term": "scope",
+        "meaning": "范围"
+      },
+      {
+        "term": "modest",
+        "meaning": "幅度不大的"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "演示顺利的一个原因？",
+        "options": [
+          "覆盖所有输入",
+          "知道该避开哪些页面",
+          "用户已付款"
+        ],
+        "answer": 1,
+        "evidence": "s1"
+      },
+      {
+        "id": "q2",
+        "prompt": "新试用任务怎样设计？",
+        "options": [
+          "必须由开发者陪同",
+          "功能越多越好",
+          "陌生用户可独立完成"
+        ],
+        "answer": 2,
+        "evidence": "s3"
+      },
+      {
+        "id": "q3",
+        "prompt": "扩大范围前先做什么？",
+        "options": [
+          "修改令人困惑的步骤",
+          "录更长宣传片",
+          "增加全部功能"
+        ],
+        "answer": 0,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "exam-3",
+    "title": "一个结论，两个解释",
+    "enTitle": "Two explanations for one result",
+    "goal": "exam",
+    "level": 3,
+    "description": "判断研究中尚未排除的解释。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "An article reported that employees who attended a voluntary workshop received better performance reviews later that year.",
+        "zh": "一篇文章报道，参加自愿工作坊的员工在当年稍后获得更好的绩效评价。",
+        "note": "voluntary 是重要研究条件。"
+      },
+      {
+        "id": "s2",
+        "en": "The headline attributed the difference entirely to the training, but the report offered reasons to be more cautious.",
+        "zh": "标题将差异完全归因于培训，但正文提供了需要谨慎的理由。",
+        "note": "attributed A to B：将 A 归因于 B。"
+      },
+      {
+        "id": "s3",
+        "en": "Participants had generally received stronger reviews even before the workshop took place.",
+        "zh": "参加者在工作坊之前通常就有更好的评价。",
+        "note": "even before 指基线差异。"
+      },
+      {
+        "id": "s4",
+        "en": "Managers also knew who had attended, which may have influenced how they interpreted later behaviour.",
+        "zh": "管理者也知道谁参加过，这可能影响其解读后续行为。",
+        "note": "may have 保留另一解释。"
+      },
+      {
+        "id": "s5",
+        "en": "Neither observation proves that the workshop was ineffective.",
+        "zh": "这两点都不能证明工作坊无效。",
+        "note": "neither 排除两项观察都能直接证明无效的说法。"
+      },
+      {
+        "id": "s6",
+        "en": "They do mean that the available evidence cannot tell us how much of the difference was caused by the training itself.",
+        "zh": "它们确实意味着现有证据无法确定多少差异由培训本身造成。",
+        "note": "do mean 的 do 是强调。"
+      },
+      {
+        "id": "s7",
+        "en": "A careful summary should preserve that distinction rather than replacing one absolute claim with another.",
+        "zh": "严谨摘要应保留这种区分，而不是用另一个绝对断言取代原断言。",
+        "note": "rather than 说明应避免的错误。"
+      }
+    ],
+    "words": [
+      {
+        "term": "voluntary",
+        "meaning": "自愿的"
+      },
+      {
+        "term": "attributed",
+        "meaning": "归因于"
+      },
+      {
+        "term": "ineffective",
+        "meaning": "无效的"
+      },
+      {
+        "term": "distinction",
+        "meaning": "区别"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "参加者此前表现如何？",
+        "options": [
+          "通常已经更强",
+          "完全相同",
+          "报告没有任何记录"
+        ],
+        "answer": 0,
+        "evidence": "s3"
+      },
+      {
+        "id": "q2",
+        "prompt": "哪项可能影响后来评价？",
+        "options": [
+          "办公楼颜色",
+          "管理者知道谁参加过",
+          "活动的照片大小"
+        ],
+        "answer": 1,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "谨慎结论是什么？",
+        "options": [
+          "培训必然无效",
+          "全部差异来自培训",
+          "无法确定培训造成多少差异"
+        ],
+        "answer": 2,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  },
+  {
+    "id": "media-3",
+    "title": "推荐列表之外的一本书",
+    "enTitle": "Outside the recommendation list",
+    "goal": "media",
+    "level": 3,
+    "description": "理解个人故事如何支持一个有限观点。",
+    "segments": [
+      {
+        "id": "s1",
+        "en": "Most of the books I read last year came from recommendations based on what I had enjoyed before.",
+        "zh": "我去年读的大多数书来自基于过去喜好的推荐。",
+        "note": "based on 说明推荐依据。"
+      },
+      {
+        "id": "s2",
+        "en": "The suggestions were convenient and often accurate, yet I began to notice how rarely they surprised me.",
+        "zh": "推荐方便且常常合适，但我开始注意到它们很少令我意外。",
+        "note": "yet 引出便利之外的观察。"
+      },
+      {
+        "id": "s3",
+        "en": "One afternoon, I borrowed a book from a shelf I would normally have ignored.",
+        "zh": "一天下午，我从平时会忽略的书架借了一本书。",
+        "note": "would normally have ignored 表达平常倾向。"
+      },
+      {
+        "id": "s4",
+        "en": "I did not enjoy every chapter, and some of the arguments remained difficult to follow.",
+        "zh": "并非每章我都喜欢，有些论证仍很难跟上。",
+        "note": "not every 不等于一个都不喜欢。"
+      },
+      {
+        "id": "s5",
+        "en": "However, it introduced questions I had not previously thought to ask.",
+        "zh": "不过，它带来了我此前没想到要问的问题。",
+        "note": "had not previously thought to ... 表示先前未想到。"
+      },
+      {
+        "id": "s6",
+        "en": "That experience did not persuade me to abandon recommendations; it persuaded me to leave some choices open.",
+        "zh": "这经历没有让我放弃推荐，而是让我给一些选择保留开放空间。",
+        "note": "两个 persuade 形成对照。"
+      },
+      {
+        "id": "s7",
+        "en": "A useful system can help us find what we already value without deciding everything we might come to value next.",
+        "zh": "有用的系统可以帮助找到我们已看重的东西，而不决定未来可能看重的一切。",
+        "note": "might come to value 表示未来逐渐形成的重视。"
+      }
+    ],
+    "words": [
+      {
+        "term": "recommendations",
+        "meaning": "推荐"
+      },
+      {
+        "term": "arguments",
+        "meaning": "此处：论证"
+      },
+      {
+        "term": "abandon",
+        "meaning": "放弃"
+      },
+      {
+        "term": "previously",
+        "meaning": "此前"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "推荐的局限在于？",
+        "options": [
+          "从来不准确",
+          "很少带来意外发现",
+          "无法找到旧书"
+        ],
+        "answer": 1,
+        "evidence": "s2"
+      },
+      {
+        "id": "q2",
+        "prompt": "借来的书怎样？",
+        "options": [
+          "每一章都简单",
+          "作者没读完一句",
+          "有些内容难懂但带来新问题"
+        ],
+        "answer": 2,
+        "evidence": "s4"
+      },
+      {
+        "id": "q3",
+        "prompt": "作者最终决定？",
+        "options": [
+          "彻底不用推荐",
+          "只读同一类书",
+          "保留一些开放选择"
+        ],
+        "answer": 2,
+        "evidence": "s6"
+      }
+    ],
+    "selected": [
+      "s1",
+      "s4"
+    ],
+    "transfer": {
+      "prompt": "把这篇的一个关键安排换成你自己的情况，用英语写两句话。",
+      "checklist": [
+        "说明了具体对象或事情",
+        "保留了原因、时间或条件",
+        "没有照抄全部原文"
+      ],
+      "example": "First, explain what has changed. Then say what you will do next."
+    },
+    "source": "本项目原创短文；合成样音；未标定等级"
+  }
+]

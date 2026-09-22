@@ -1,0 +1,324 @@
+{
+  "methods": 12,
+  "units": 54,
+  "steps": 272,
+  "gradedSteps": 156,
+  "audioFiles": 61,
+  "allAudioDecodable": false,
+  "routes": 2,
+  "routeStages": [
+    10,
+    10
+  ],
+  "forms": 3,
+  "assessmentItems": 36,
+  "contentRevision": "0.3.2",
+  "audio": [
+    {
+      "id": "practical-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "travel-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "settle-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "work-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "exam-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "media-1",
+      "segments": 6,
+      "decoded": false
+    },
+    {
+      "id": "practical-2",
+      "segments": 8,
+      "decoded": false
+    },
+    {
+      "id": "travel-2",
+      "segments": 8,
+      "decoded": false
+    },
+    {
+      "id": "settle-2",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "work-2",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "exam-2",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "media-2",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "practical-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "travel-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "settle-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "work-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "exam-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "media-3",
+      "segments": 7,
+      "decoded": false
+    },
+    {
+      "id": "A-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "A-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "A-3",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "A-4",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "B-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "B-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "B-3",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "B-4",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "C-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "C-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "C-3",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "C-4",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "sound-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "sound-1-pair",
+      "segments": 2,
+      "decoded": false
+    },
+    {
+      "id": "sound-1-new",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "sound-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "sound-2-pair",
+      "segments": 2,
+      "decoded": false
+    },
+    {
+      "id": "sound-2-new",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "intensive-1",
+      "segments": 4,
+      "decoded": false
+    },
+    {
+      "id": "intensive-2",
+      "segments": 4,
+      "decoded": false
+    },
+    {
+      "id": "extensive-1-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "extensive-1-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "extensive-2-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "extensive-2-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "shadow-1",
+      "segments": 2,
+      "decoded": false
+    },
+    {
+      "id": "shadow-2",
+      "segments": 2,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-1-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-1-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-1-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-2-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-2-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "dialogue-2-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "chunks-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "chunks-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "retell-1",
+      "segments": 3,
+      "decoded": false
+    },
+    {
+      "id": "retell-2",
+      "segments": 3,
+      "decoded": false
+    },
+    {
+      "id": "travel-dialogue-2-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "travel-dialogue-2-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "travel-dialogue-2-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "travel-listen-2",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "work-dialogue-2-0",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "work-dialogue-2-1",
+      "segments": 1,
+      "decoded": false
+    },
+    {
+      "id": "work-dialogue-2-2",
+      "segments": 1,
+      "decoded": false
+    }
+  ],
+  "note": "Schema, graph, text hashes and media checks; not teacher or human listening approval."
+}

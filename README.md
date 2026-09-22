@@ -1,98 +1,65 @@
-# 句间 Between · 第一版交互原型
+# 句间 Between
 
-**版本：0.1.0｜题库：2026.09-v1**
+多方法英语学习平台，当前内容版本 0.3.2。12 种方法、54 个单元、272 个步骤，两条各 10 阶段课程，61 条预制合成音频、36 道可选短测。Playful Illustration 风格，保留一次一步的安静练习界面。
 
-用英语完成一件小事，而不只是判断一个句子是否正确。本原型用完全预设的情景、分支与判断规则，验证“沟通目标 → 尝试 → 后果 → 修复 → 迁移复测”的体验。
+直接用浏览器打开根目录 **index.html** 即可离线使用。程序、教材和音频均在文件内，不使用 CDN、运行时 AI、语音合成、录音或上传接口。
 
-## 立即使用
+## 开发入口
 
-打开 `index.html` 即可运行。页面已内嵌程序、插图和英语样音，不需要安装依赖、不需要账户、不需要 API Key，也不需要联网生成。
-
-优先在电脑的普通浏览器中测试。部分聊天软件、文件管理器或手机附件预览不会执行网页脚本：遇到这种情况，请将文件交给实际浏览器打开，而不是停留在附件预览中。
-
-手机测试也可以使用静态服务器：在本目录运行 `python3 -m http.server 8000`，电脑访问 `http://localhost:8000`；同一局域网的手机可通过电脑的局域网 IP 访问同一端口。需要让手机访问时，检查本机防火墙与网络权限。服务器只提供静态文件，练习记录仍由各自浏览器本地保存。
-
-本次没有部署公网访问地址，也没有封装或提交微信小程序、iOS、Android 安装包。
-
-## 已有内容
-
-- 6 个主题场景：转角咖啡馆、慢行车站、共享工坊、周末市集、独立工作室、屋顶花园。
-- 6 类沟通动作：问清需求、抓住细节、说明顺序、修复误会、说清原因、表达把握。
-- 24 个日常任务 + 12 个迁移任务，共 36 个任务、108 个交互步骤。
-- 4 种交互：回应选择、对象交接、步骤排序、词块组织。
-- 57 条去重后的预置英语样音，全部在构建阶段生成并打包。
-- 首次回答、错误后的修复、提示、示范、文字帮助、语音播放分别记录。
-- 暂停继续、本地存档、JSON 导出/导入、原型反馈与清空确认。
-- 到期复测与即时演示分开；演示不计正式成绩，但记录题目已见。
-
-## 建议第一次这样测
-
-先进入“拿对那只杯子”。第一次故意选择“我知道你要哪一只”，观察对方为什么仍不能继续；随后追问，选择正确杯子，再用词块确认交接。
-
-在下一次任务中主动打开提示，比较回执的条件记录。再到复习站体验一次“迁移演示”，确认它没有被计入正式成长统计。
-
-最后试一次中途暂停和继续，进入“测试与设置”写下评估并导出 JSON。导出记录可用于检查流程，不是标准化英语测评报告。
-
-## 必须知道的边界
-
-**没有实时 AI。** 没有对话生成、实时评分、语音识别、麦克风采集、用户账号、上传接口或付费服务。游戏中的“查询状态”“查看库存”等动作只改变虚构情景的预设状态，不会查询真实服务。
-
-**不是开放口语评测。** 所有表达限定在事先编写的选项和词块范围内。程序不会判断任意自然英语，也不把受限选择任务的成功等同于自由交流能力。
-
-**样音只是测试资源。** 当前为 eSpeak 离线合成音，不是人工录音；可理解度、节奏和自然度都需要人工检查。正式版建议使用经过审校的录音。播放失败可转文字，自动标记为辅助完成。
-
-**没有证明教学效果。** 本版本用于验证体验、规则和记录是否成立。还没有真实学习者的对照实验、长期回访或教师系统审校。3 天 / 7 天是简化测试日程，不是经过验证的个性化记忆算法。
-
-**本地存档不是云同步。** 清理浏览器、更换设备、移动 HTML 文件或隐私策略可能影响存档。建议定期导出 JSON。原生 `file:` 地址下的 localStorage 行为并没有跨浏览器一致保证；参考 MDN 的 Window.localStorage 文档。
-
-## 工程结构
-
-```text
-index.html                  已打包的单文件体验版
-index.dev.html              开发入口，读取 src/ 内的独立文件
-src/
-  content.js                数据文件的浏览器形式
-  audio.js                  内嵌样音，不调用运行时 TTS
-  visuals.js                图标、角色与场景插图
-  styles.css                响应式界面
-  engine.js                 确定性判断与证据条件
-  app.js                    状态、路由、界面、存档与复习安排
-data/
-  content.json              维护题库的主文件
-  audio-overrides.json      可用正式录音替换样音
-tools/
-  sync_content.py           同步 JSON 到浏览器文件
-  make_audio.py             构建阶段离线打包音频
-  build.py                  构建单文件 HTML
-  make_content.py           初始题库生成脚本；日常更新不要反复运行它
-docs/
-  DESIGN.md                 产品与教学逻辑说明
-  CONTENT_GUIDE.md          增补题库与音频的规则
-  TESTING.md                已测试范围、测试方法与未验证事项
-tests/                      确定性规则与浏览器测试
-qa/                         测试结果与部分截图
-AGENTS.md                   给后续开发代理的项目约束
-```
-
-## 继续开发
-
-主体验使用 HTML/CSS/JavaScript，不依赖 CDN 和前端框架。安装 Python 3 与 Node 后：
+需要 Node ≥22.12、Python ≥3.10；运行交付文件无需安装这些工具。
 
 ```bash
-# 修改 data/content.json 后同步
-python3 tools/sync_content.py
-
-# 重新打包（保留现有音频时不需要运行音频脚本）
-python3 tools/build.py
-
-# 确定性判断测试
-node tests/test_engine.cjs
+npm ci
+python3 -m venv .venv
+.venv/bin/python -m pip install -r tools/requirements-qa.txt
+.venv/bin/python -m playwright install chromium
+npm run dev
 ```
 
-新增语音时可在构建阶段运行 `tools/make_audio.py`。默认样音生成需要 eSpeak 与 ffmpeg；已存在的音频缓存会复用。也可以在 `data/audio-overrides.json` 中指定自己已取得使用权限的录音文件。
+Windows 使用 `.venv\Scripts\python.exe` 安装 Python 依赖。npm 命令会自动选择项目 .venv，也可用 PYTHON 指定解释器。
 
-若安装了 Python Playwright 与可用的 Chromium，可运行 `tests/test_browser.py` 和 `tests/test_all_paths.py`。当前测试环境的导航限制与存档替身说明见 `docs/TESTING.md`。
+打开终端显示的本机地址 `/index.dev.html`。开发服务器监听源码并重建，编辑后刷新页面；开发源映射定位到实际模块。默认仅监听 127.0.0.1:8000，可用 PORT 指定端口。
 
-## 内容来源
+| 命令 | 用途 |
+|---|---|
+| `npm run dev` | 构建、监听、本机预览 |
+| `npm run build` | 校验内容并生成根目录离线 index.html |
+| `npm run check` | 依赖边界、循环引用与格式检查 |
+| `npm test` | 纯规则和 UI 事件契约测试 |
+| `npm run test:browser` | 对现有构建运行浏览器回归 |
+| `npm run verify` | 构建、静态检查、规则、音频和全部浏览器路径 |
+| `npm run format` | 统一源码和 Node 工具格式 |
 
-本原型的情景、界面、规则和说明均为本次新编写，不直接复制 `byoungd/up` 的正文、模板或媒体。项目没有附带字体文件。日后正式发行前，仍应检查新增材料、录音和第三方依赖的使用权限。
+## 目录职责
+
+```text
+src/
+  main.js              唯一应用入口
+  app/                 组装、渲染、导航、页面状态和 HTML 外壳
+  domain/              无 DOM 的学习规则、推荐、课程、复习与存档校验
+  features/            catalog / profile / practice / assessment / review / audio / data
+  infrastructure/      浏览器存储、预制音频目录与播放器
+  shared/              共享界面组件
+  styles/              基础布局与 Playful 主题
+data/                  教材与音频元数据，日常内容编辑的源文件
+assets/audio/          原始预制 MP3，构建时内嵌
+tools/                 构建、开发服务器、内容／音频维护和验收工具
+tests/                 unit / browser / tooling
+qa/                    reports / screenshots / review；tmp 为忽略的临时数据
+docs/                  架构、产品、内容维护、验收说明
+build/                 自动生成的开发 bundle、CSS 和 source map，不提交
+index.html             保留路径的单文件离线交付
+index.dev.html         开发 bundle 入口，须先构建或运行 dev
+```
+
+先读 [架构与迭代指南](docs/ARCHITECTURE.md)，内容维护读 [CONTENT_GUIDE](docs/CONTENT_GUIDE.md)，验证边界读 [TESTING](docs/TESTING.md)。不要编辑 build 或交付 HTML 来修改功能。
+
+## 功能与证据
+
+基础／用途选择、主辅方法推荐、方法与材料筛选、课程先修和延迟新情境、逐步练习、区间音频、初稿修订、目标表达复习、可选短测、本地恢复与导入导出。
+
+标准题按预设答案核对；自由写作、复述、跟读保留作品和自查，不生成机器能力分数。首次尝试、帮助、跳过与接触历史独立保留。完成材料不等于能力认证，L0–L3 不是标定后的考试等级。
+
+存档继续使用 `between_multipath_v03`，本次结构迁移不改 schema、教材 ID 或文件入口。导入校验后仍需确认替换；损坏记录被保护。备份见「我的」。没有云同步，文件位置或浏览器改变可能影响本地记录。
+
+教师审校、真人听审、多日学习效果与手机硬件验收仍待外部完成，见 [ACCEPTANCE](docs/ACCEPTANCE.md)。GitHub Actions 已配置，是否远端实际运行以 CI 记录为准；本次不声称发布或真机验收。

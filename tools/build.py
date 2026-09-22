@@ -1,11 +1,15 @@
-"""Create a portable, no-dependency HTML file from source. No network access required."""
+"""Compile standard ES modules into the standalone, network-free release."""
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
-html=(ROOT/'index.dev.html').read_text()
-css=(ROOT/'src/styles.css').read_text()
-html=html.replace('<link rel="stylesheet" href="src/styles.css">','<style>'+css+'</style>')
-for name in ['content','audio','visuals','engine','app']:
-    script=(ROOT/'src'/f'{name}.js').read_text().replace('</script','<\\/script')
-    html=html.replace(f'<script src="src/{name}.js"></script>','<script>\n'+script+'\n</script>')
-(ROOT/'index.html').write_text(html)
-print('Portable index.html:',(ROOT/'index.html').stat().st_size,'bytes')
+import subprocess
+from check_content import check
+R=Path(__file__).resolve().parents[1]
+def build():
+ check()
+ subprocess.run(['node','tools/bundle.mjs'],cwd=R,check=True)
+ scripts=(R/'build/app.js').read_text().replace('</script','<\\/script')
+ styles=(R/'build/app.css').read_text()
+ shell=(R/'src/app/document.html').read_text()
+ (R/'index.html').write_text(shell.replace('<!-- STYLES -->','<style>'+styles+'</style>').replace('<!-- SCRIPTS -->','<script>'+scripts+'</script>'))
+ (R/'index.dev.html').write_text(shell.replace('<!-- STYLES -->','<link rel="stylesheet" href="build/app.css">').replace('<!-- SCRIPTS -->','<script src="build/app.js"></script>'))
+ print('Built offline index.html:',(R/'index.html').stat().st_size,'bytes')
+if __name__=='__main__':build()

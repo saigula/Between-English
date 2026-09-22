@@ -1,11 +1,24 @@
 {
-  "name": "between-english-prototype",
-  "version": "0.1.0",
+  "name": "between",
+  "version": "0.3.2",
   "private": true,
-  "description": "Offline, deterministic scenario-based English learning prototype",
+  "type": "module",
   "scripts": {
-    "test": "node tests/test_engine.cjs",
-    "build": "python3 tools/build.py",
-    "sync:content": "python3 tools/sync_content.py"
+    "dev": "node tools/dev.mjs",
+    "build": "node tools/python.mjs tools/build.py",
+    "check": "node tools/check-architecture.mjs && npm run format:check",
+    "test": "node tests/unit/engine.test.mjs && node tests/unit/actions.test.mjs && node tests/unit/compatibility.test.mjs",
+    "test:browser": "node tools/python.mjs tools/verify.py --browser-only",
+    "verify": "node tools/python.mjs tools/verify.py",
+    "format": "prettier --write src tools/*.mjs tests/unit package.json",
+    "format:check": "prettier --check src tools/*.mjs tests/unit package.json"
+  },
+  "devDependencies": {
+    "acorn": "8.15.0",
+    "esbuild": "0.25.12",
+    "prettier": "3.6.2"
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }

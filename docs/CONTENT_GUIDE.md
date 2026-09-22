@@ -1,85 +1,35 @@
-# 预设题库维护指南
+# 内容维护与扩展
 
-## 主文件与更新方式
+以 `data/content.json` 为主文件，运行 `npm run build`。构建会检查引用、答案索引、先修图、路线顺序、音频文本哈希、音频资产哈希与片段边界。不要直接编辑构建产物。
 
-`data/content.json` 是日常维护入口。`tools/make_content.py` 仅保存第一版内容的编写配方；运行它会重建初始题库，因此不要用它覆盖已经手工维护的 JSON。
+## 方法、课程与材料
 
-更新 JSON 后运行：
+`methods` 定义适用条件、技能和流程边界；`units.steps` 定义真实任务。新方法必须改变任务工作流。单元保持稳定 `id`，修改教材时递增 `contentRevision`；明确 `objective/prerequisites`。
+
+支持 listen、analysis、choice、dialogue、evidence、passage、recall、shadow、order、output、brief。选择与证据题 `answers` 为全部有效选项；对话每项反馈与后续语境一致。recall 的 `targets` 和复习卡 `targets` 收录合理目标形式，仍不是开放语义评分。output 永不自动评分。
+
+写作首稿标记 `draft:true`，修订标记 `revision:true`。首份提交保存在 firstText，编辑历史在 textHistory；参考例句不替代学习者作品。
+
+路线含 units、stages、entryRequirements、outcomes。stage 的 requires 只能指向之前的材料；transfer 材料定义 requires 和 delayDays。完整完成才累计路线，单步 revisited 不累计。间隔从最近先修完成／接触时间计算；提前接触目标材料后永久按已见处理。本机时钟和 JSON 可修改，不能用于考试取证。
+
+## 预制音频
+
+当前 61 条为 macOS Samantha 构建期合成音，统一响度，运行时只播放 MP3。新材料文本在 `data/audio-texts.json`；旧精听从 analysis segments 取文，短测从 listening stimulus 取文。生成需 macOS say 和 ffmpeg（或 imageio-ffmpeg）：
 
 ```bash
-python3 tools/sync_content.py
+python3 tools/build_audio.py --only travel-listen-2
 python3 tools/build.py
-node tests/test_engine.cjs
+python3 tools/check_content.py --decode
 ```
 
-新增 NPC 台词并需要语音时，在构建之前执行 `python3 tools/make_audio.py`。语音在制作阶段生成，不在用户练习时生成。
+不需要重新生成音频即可打开已交付页面。`make_audio.py` 是同一生成器的兼容入口，避免两套流水线覆盖。
 
-不改变任务含义的小型错字修订可以保留内容版本；会改变答案、难度或结构的更新，应使用新任务 ID 或正式设计历史记录迁移。目前跨内容版本导入默认拒绝，不会悄悄把旧答案当成新版本表现。
+替换录音：`python3 tools/replace_audio.py ID recording.wav bounds.json`。bounds 为按原脚本顺序排列的 start/end 秒数数组，段数须一致，不得重叠或越界。脚本先在临时目录转码验证再修改资源；后续合成会保留 supplied-recording。替换不自动代表人类听审通过，修改文本后须同步重录。元数据保存脚本哈希、音频哈希和审校状态。
 
-## 任务必须满足的规则
+## 本轮审校与后续签核
 
-一个任务固定三步，每步只使用 `choice`、`pick`、`order`、`build` 中的一种交互。增加其他交互需要扩展引擎和测试，不只往数据里写一个类型。
+`qa/reports/editorial-review.json` 记录全部 54 单元和 36 短测题的 AI 编辑审阅。修正 reading-1 结果证据错位、scan-2 预约解释、unless 过度概括，补充对话／复现多解、开放任务参考和具体依据。结构检查并不等于语言质量证明；人类教师未签核。
 
-任务必须有真实的局部目标。人物不能只问一个语法选择题，又在结果页假装发生了物品交接。
+外部验收用 `docs/ACCEPTANCE.md` 与 `qa/review/review-pack.html`。重点核对自然度、译文、答案完整性、干扰项、语用、难度和音频时间点。L0–L3 仅为内部复杂度标签，未经标定不能宣传成 CEFR 或考试等级。
 
-人物已知的信息、玩家已知的信息、需要补齐的信息应当一致。不能要求玩家通过猜测作者偏好才能完成。
-
-错误反馈要说明任务层面的缺口。避免把一种可接受的表达仅因不够礼貌或与范文不同就判错。
-
-迁移题更换情景、对象或沟通对象，但保留主要沟通动作。难度变化、词汇变化或全新规则太大，会使比较失去解释力。
-
-## 字段示例
-
-```json
-{
-  "id": "c05",
-  "skill": "clarify",
-  "scene": "market",
-  "tier": "main",
-  "title": "另一个需要问清的请求",
-  "person": "Noah",
-  "role": "市集摊主",
-  "brief": "只描述已知的背景，不提前泄露需要追问的答案。",
-  "goal": "问清一个关键条件，再交付。",
-  "minutes": 3,
-  "contentVersion": "2026.09-v1",
-  "steps": [],
-  "ending": "A reviewed, natural closing line."
-}
-```
-
-`steps` 必须填写完整的三个步骤。可复制同类型的现有任务，再逐项检查。不要只改名字和颜色，就声称获得全新的教学内容。
-
-## 表达判定
-
-选择题可以有多个 `ok: true` 选项。每个选项拥有自己的后果、解释和线索标签。
-
-词块题的 `answers` 是全部明确接受的组合；所有答案所用词块都要进入 `tokens`，并且同一个词块不能在一句中重复使用。若句子需要相同词出现多次，可重新按短语切块，或先扩展词块实例 ID 的引擎设计，不能绕开校验。
-
-对某个组合不接受时，要说明是“不在预设接受范围”，而不是假称语义模型判定它错误。
-
-## 场景与美术
-
-`visuals.js` 复用同一套图标、道具和场景模板。颜色与尺寸特征应与标签一致；新道具不得直接借用含义不同的图案导致教学误导。
-
-UI 的场景总数、主任务数、迁移任务数和总步骤数从题库计算。增加任务后仍应检查推荐顺序、空状态和筛选结果。
-
-## 音频替换
-
-可在 `data/audio-overrides.json` 中加入 NPC 台词到本地音频文件的映射，例如：
-
-```json
-{
-  "Could you bring me a cup?": "assets/audio/cafe-cup-request.mp3"
-}
-```
-
-路径必须位于项目目录内，当前打包器接受 MP3、WAV、OGG。先取得录音的使用权限，再重新运行音频打包与 HTML 构建。
-
-没有相应样音时，播放器会提示不可用；听辨任务提供文字替代并标为辅助。不能因为音频缺失，仍把结果记作无字幕听懂。
-
-## 每次更新前的审校
-
-先检查三步是否共同服务同一目标，再检查有效回答和干扰项，随后检查对象、顺序与接受表达。最后实际进入引擎运行，并至少故意答错一次、使用一次提示、暂停恢复一次。
-
-测试输出与学习效果是两回事。新增内容至少需要语言审校和目标学习者试用；自动通过不能代替这两个环节。
+模块迁移后不再维护 src/audio-*.js；构建插件直接从 manifest 和 MP3 生成内嵌目录。新增音频只更新资产和元数据，不需编辑 JavaScript 导入清单。工具路径与流程保持兼容。

@@ -1,2 +1,25 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f4ed"><meta name="description" content="句间：一个不接实时 AI 的英语情景任务原型。通过预设对话、实际行动与迁移复习，测试英语学习的新路径。"><title>句间 Between · 让英语推动故事</title><link rel="stylesheet" href="src/styles.css"></head><body><div id="app"><div class="loading">句间 · 正在展开小镇</div></div><div id="toast-root" aria-live="polite"></div><div id="modal-root"></div><script src="src/content.js"></script><script src="src/audio.js"></script><script src="src/visuals.js"></script><script src="src/engine.js"></script><script src="src/app.js"></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#6942cc" />
+    <meta name="color-scheme" content="light" />
+    <title>句间 Between · 多方法英语学习</title>
+    <link rel="stylesheet" href="build/app.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <input
+      id="import-file"
+      type="file"
+      accept="application/json,.json"
+      hidden
+    />
+    <noscript>此原型需要浏览器允许 JavaScript。</noscript>
+    <script src="build/app.js"></script>
+  </body>
+</html>

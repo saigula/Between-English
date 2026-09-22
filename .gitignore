@@ -25,7 +25,7 @@ coverage/
 tools/audio-cache/
 
 # Local test output and temporary exports
-qa/sample-test-export.json
+qa/tmp/sample-test-export.json
 *.log
 *.tmp
 *.temp
@@ -59,3 +59,11 @@ Icon?
 # Patch and merge leftovers
 *.orig
 *.rej
+
+# Generated browser QA state (never shipped as learner data)
+qa/tmp/test-state.json
+qa/tmp/export-test.json
+qa/tmp/upgrade-export.json
+
+# Ephemeral QA exports and local development logs
+qa/tmp/

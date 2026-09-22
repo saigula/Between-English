@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Production file works offline, preserves schema-3 native save and exposes no testing globals",
+    "npm dev build/watch/server serves the module application with usable navigation"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "environment": "Desktop Chrome; offline file:// and localhost development server"
+}
