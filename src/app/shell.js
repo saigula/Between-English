@@ -1,18 +1,11 @@
-export function createShell(ctx) {
-  const { btn, ic, brand, esc, Storage } = ctx;
-  const navItems = [
-    ["home", "home", "今日"],
-    ["methods", "methods", "方法"],
-    ["library", "book", "材料"],
-    ["review", "review", "复习"],
-    ["profile", "profile", "我的"],
-  ];
-  function nav(cls) {
-    return `<nav class="${cls}" aria-label="主导航">${navItems.map(([id, i, t]) => btn(ic(i) + `<span>${t}</span>`, "nav", "" + (ctx.view.page === id || (id === "methods" && ctx.view.page === "method") || (id === "home" && ctx.view.page === "plan") ? "active" : ""), `data-page="${id}" ${ctx.view.page === id ? 'aria-current="page"' : ""}`)).join("")}</nav>`;
-  }
-  function shell(body) {
-    return `<header class="app-header">${brand()}${nav("nav")}<div class="header-end"><span class="local-dot">本地学习空间</span>${btn(ic("help"), "about", "round", 'aria-label="版本与使用说明"')}</div></header><main class="page" id="main-content">${!ctx.storageOK ? `<div class="notice">${esc(Storage.message)} ${Storage.blocked ? btn("导出原存档", "export-original", "text-button") : btn("导出当前记录", "export", "text-button")}</div>` : ""}${body}</main>${nav("mobile-nav")}`;
-  }
-
-  return shell;
+import { routeLink, action, navigation, modal } from "../shared/ui.js";
+export function shell() {
+  return `<header class="site-header"><a class="wordmark" href="#/" aria-label="句间，返回首页">句间<span>BETWEEN</span><span class="wordmark-dot"></span></a>${navigation(
+    [
+      ["library", "声音馆"],
+      ["catalog", "全部音频"],
+      ["notebook", "我的摘录"],
+    ],
+    "主要导航",
+  )}<span class="header-caption">STAY WITH A STORY.</span></header><div class="storage-warning" id="storage-warning" role="status" hidden></div><main id="main"></main><footer class="site-footer"><span>句间 BETWEEN</span><span>A little closer, every listen.</span><a href="#/about">素材与数据说明 ↗</a></footer><section id="player" class="player-dock" aria-label="音频播放器" hidden><div class="dock-title"><span id="track-number"></span><a href="#" id="track-title"></a></div><div class="transport">${action("back", "−10", 'aria-label="后退十秒"', "text-button")}${action("play", "播放", 'id="play" aria-label="播放"', "play-button")}${action("forward", "+10", 'aria-label="前进十秒"', "text-button")}</div><div class="timeline"><label class="sr-only" for="seek">播放进度</label><input id="seek" type="range" min="0" max="1" step="0.1" value="0"><div><span id="elapsed">0:00</span><span id="duration">0:00</span></div></div><label class="speed"><span class="sr-only">播放速度</span><select id="speed"><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>${action("loop", "循环关闭", 'id="loop" aria-pressed="false"', "text-button")}<span id="audio-status" role="status"></span></section><div class="toast" id="toast" role="status" hidden></div><dialog id="word-dialog" aria-labelledby="word-title"><div id="word-content"></div><form method="dialog"><button class="button primary">关闭释义</button></form></dialog><dialog id="vocabulary-dialog" aria-labelledby="vocabulary-title"><h2 id="vocabulary-title">我的生词</h2><div id="vocabulary-content"></div><form method="dialog"><button class="button secondary">关闭生词本</button></form></dialog><input id="import-file" type="file" accept="application/json,.json" hidden>${modal("confirm-import", "替换当前听读记录？", `<p id="import-summary"></p><p>建议先导出当前备份。替换仅影响此版本；旧版课程记录保持不变。</p><div class="dialog-actions">${action("cancel-import", "保留当前记录", "", "button secondary")}${action("confirm-import", "确认替换", "", "button primary")}</div>`)}`;
 }

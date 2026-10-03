@@ -1,5 +1,5 @@
 {
-  "modules": 36,
+  "modules": 19,
   "cycles": 0,
   "checks": [
     "imports resolve",
@@ -7,97 +7,68 @@
     "pure domain",
     "layer direction",
     "no cross-feature imports",
-    "no legacy global coupling"
+    "literal dynamic imports and re-exports respect boundaries",
+    "no legacy global coupling",
+    "all source modules reachable",
+    "no legacy curriculum entries"
   ],
   "dependencies": {
     "src/app/bootstrap.js": [
-      "src/app/dialogs.js",
-      "src/features/audio/views.js",
-      "src/app/renderer.js",
-      "src/app/shell.js",
-      "src/app/view-state.js",
-      "src/domain/index.js",
-      "src/infrastructure/audio/catalog.js",
+      "src/shared/english.js",
+      "src/domain/learning.js",
+      "src/features/welcome/motion.js",
+      "src/infrastructure/catalog.js",
+      "src/infrastructure/storage.js",
+      "src/infrastructure/player.js",
+      "src/domain/session.js",
+      "src/features/welcome/views.js",
+      "src/features/library/views.js",
+      "src/features/room/views.js",
+      "src/features/notebook/views.js",
+      "src/features/about/views.js",
       "src/shared/ui.js",
-      "src/infrastructure/persistence/storage.js",
-      "src/infrastructure/audio/player.js",
-      "src/features/catalog/views.js",
-      "src/features/profile/views.js",
-      "src/features/review/views.js",
-      "src/features/practice/controller.js",
-      "src/features/practice/views.js",
-      "src/features/assessment/controller.js",
-      "src/app/events.js",
-      "src/app/navigation-events.js",
-      "src/features/profile/events.js",
-      "src/features/practice/events.js",
-      "src/features/audio/events.js",
-      "src/features/review/events.js",
-      "src/features/assessment/events.js",
-      "src/features/data/events.js"
+      "src/app/shell.js",
+      "src/app/router.js"
     ],
-    "src/app/dialogs.js": [],
-    "src/app/events.js": [],
-    "src/app/navigation-events.js": [],
-    "src/app/renderer.js": [],
-    "src/app/shell.js": [],
-    "src/app/view-state.js": [],
-    "src/domain/assessment.js": [
-      "src/domain/evaluation.js"
+    "src/app/router.js": [],
+    "src/app/shell.js": [
+      "src/shared/ui.js"
     ],
-    "src/domain/catalog.js": [],
-    "src/domain/constants.js": [],
-    "src/domain/curriculum.js": [
-      "src/domain/constants.js",
-      "src/domain/review.js"
+    "src/domain/learning.js": [],
+    "src/domain/library.js": [],
+    "src/domain/session.js": [],
+    "src/features/about/views.js": [
+      "src/shared/ui.js"
     ],
-    "src/domain/evaluation.js": [],
-    "src/domain/index.js": [
-      "src/domain/constants.js",
-      "src/domain/evaluation.js",
-      "src/domain/state.js",
-      "src/domain/assessment.js",
-      "src/domain/recommendation.js",
-      "src/domain/catalog.js",
-      "src/domain/curriculum.js",
-      "src/domain/practice.js",
-      "src/domain/review.js",
-      "src/domain/validation.js"
+    "src/features/library/illustration.js": [],
+    "src/features/library/views.js": [
+      "src/features/library/illustration.js",
+      "src/shared/ui.js",
+      "src/domain/session.js",
+      "src/domain/library.js"
     ],
-    "src/domain/practice.js": [
-      "src/domain/evaluation.js"
+    "src/features/notebook/views.js": [
+      "src/shared/ui.js"
     ],
-    "src/domain/recommendation.js": [
-      "src/domain/assessment.js"
+    "src/features/room/views.js": [
+      "src/shared/ui.js",
+      "src/domain/session.js",
+      "src/domain/learning.js"
     ],
-    "src/domain/review.js": [
-      "src/domain/constants.js",
-      "src/domain/evaluation.js"
+    "src/features/welcome/motion.js": [],
+    "src/features/welcome/views.js": [
+      "src/shared/ui.js"
     ],
-    "src/domain/state.js": [],
-    "src/domain/validation.js": [
-      "src/domain/state.js",
-      "src/domain/recommendation.js",
-      "src/domain/evaluation.js"
+    "src/infrastructure/catalog.js": [],
+    "src/infrastructure/player.js": [],
+    "src/infrastructure/storage.js": [
+      "src/domain/session.js"
     ],
-    "src/features/assessment/controller.js": [],
-    "src/features/assessment/events.js": [],
-    "src/features/audio/events.js": [],
-    "src/features/audio/views.js": [],
-    "src/features/catalog/views.js": [],
-    "src/features/data/events.js": [],
-    "src/features/practice/controller.js": [],
-    "src/features/practice/events.js": [],
-    "src/features/practice/views.js": [],
-    "src/features/profile/events.js": [],
-    "src/features/profile/views.js": [],
-    "src/features/review/events.js": [],
-    "src/features/review/views.js": [],
-    "src/infrastructure/audio/catalog.js": [],
-    "src/infrastructure/audio/player.js": [],
-    "src/infrastructure/persistence/storage.js": [],
     "src/main.js": [
       "src/app/bootstrap.js"
+    ],
+    "src/shared/english.js": [
+      "src/shared/ui.js"
     ],
     "src/shared/ui.js": []
   }

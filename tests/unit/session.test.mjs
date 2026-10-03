@@ -1,0 +1,415 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import {
+  emptyState,
+  emptySession,
+  validateState,
+  migrateV1,
+  saveAttempt,
+  toggleClip,
+  sessionFor,
+  paragraphCount,
+} from "../../src/domain/session.js";
+import {
+  toggleMark,
+  activeParagraph,
+  markAt,
+  wordKey,
+} from "../../src/domain/learning.js";
+import { createStorage, KEY } from "../../src/infrastructure/storage.js";
+import { parseRoute } from "../../src/app/router.js";
+const catalog = JSON.parse(readFileSync("data/chapters.json")).map((c) => ({
+  ...c,
+  duration: 1100,
+}));
+const memory = (initial = {}) => {
+  const map = new Map(Object.entries(initial));
+  return {
+    getItem: (k) => map.get(k) ?? null,
+    setItem: (k, v) => map.set(k, v),
+  };
+};
+test("state validation, bounds and independent empty instances", () => {
+  const s = emptyState();
+  s.sessions["alice-1"] = emptySession();
+  assert.equal(validateState(s, catalog), s);
+  assert.deepEqual(emptyState().sessions, {});
+  for (const invalid of [
+    null,
+    [],
+    {},
+    { ...s, active: "missing" },
+    { ...s, clips: [{ chapter: "alice-1", paragraph: -1 }] },
+    { ...s, clips: [null] },
+    { ...s, sessions: { "alice-1": { ...emptySession(), stage: 4 } } },
+    {
+      ...s,
+      sessions: { "alice-1": { ...emptySession(), position: Infinity } },
+    },
+  ])
+    assert.throws(() => validateState(invalid, catalog));
+});
+test("metadata-only catalogs preserve every paragraph-bound record boundary", () => {
+  const metadata = catalog.map(({ paragraphs, ...chapter }) => ({
+    ...chapter,
+    paragraphCount: paragraphs.length,
+  }));
+  assert.equal(paragraphCount(catalog[0]), paragraphCount(metadata[0]));
+  assert.equal(paragraphCount({ paragraphCount: "3" }), 0);
+  const state = emptyState();
+  const id = metadata[0].id;
+  const last = paragraphCount(metadata[0]) - 1;
+  const s = sessionFor(state, id);
+  s.passage = last;
+  s.marks.push({ start: 1, end: 2, paragraph: last });
+  s.drafts[last] = { first: "original", current: "revised" };
+  state.clips.push({ chapter: id, paragraph: last });
+  const disk = memory();
+  assert.equal(createStorage(metadata, disk).save(state), true);
+  assert.deepEqual(createStorage(metadata, disk).state, state);
+  const beyond = last + 1;
+  for (const mutate of [
+    (v) => (v.sessions[id].passage = beyond),
+    (v) => (v.sessions[id].marks[0].paragraph = beyond),
+    (v) => (v.sessions[id].drafts[beyond] = { first: null, current: "" }),
+    (v) => (v.clips[0].paragraph = beyond),
+  ]) {
+    const invalid = structuredClone(state);
+    mutate(invalid);
+    assert.throws(() => validateState(invalid, metadata));
+  }
+});
+test("migration preserves V1 note and position without touching old key", () => {
+  const old = JSON.stringify({
+    version: 1,
+    note: "original",
+    stage: 2,
+    position: 42,
+  });
+  const storage = memory({ between_listening_v1: old });
+  const repo = createStorage(catalog, storage);
+  assert.equal(repo.state.sessions["alice-1"].note, "original");
+  repo.save(repo.state);
+  assert.equal(storage.getItem("between_listening_v1"), old);
+  assert.equal(migrateV1(old, catalog).sessions["alice-1"].position, 42);
+  assert.throws(() => migrateV1('{"version":1}', catalog));
+});
+test("malformed, unavailable and conflicting storage never overwritten", () => {
+  const disk = memory({ [KEY]: "broken" });
+  const repo = createStorage(catalog, disk);
+  assert.equal(repo.save(emptyState()), false);
+  assert.equal(disk.getItem(KEY), "broken");
+  assert.equal(repo.raw, "broken");
+  const unavailable = createStorage(catalog, {
+    getItem() {
+      throw Error();
+    },
+  });
+  assert.equal(unavailable.blocked, true);
+  const shared = memory();
+  const a = createStorage(catalog, shared),
+    b = createStorage(catalog, shared);
+  a.state.active = "alice-1";
+  assert(a.save(a.state));
+  assert.equal(b.save(emptyState()), false);
+  assert.equal(JSON.parse(shared.getItem(KEY)).active, "alice-1");
+  const quota = memory();
+  quota.setItem = () => {
+    throw Error("Quota");
+  };
+  assert.equal(createStorage(catalog, quota).save(emptyState()), false);
+});
+test("first attempt is immutable and clips toggle without duplicates", () => {
+  const s = emptySession();
+  s.stage = 3;
+  s.drafts[0] = { first: null, current: "first" };
+  assert.throws(() => saveAttempt(s), /时间无效/);
+  assert.equal(s.drafts[0].first, null);
+  assert(saveAttempt(s, 1));
+  s.drafts[0].current = "revised";
+  saveAttempt(s, 2);
+  assert.equal(s.drafts[0].first, "first");
+  assert.equal(s.events.length, 2);
+  assert.deepEqual(
+    s.events.map((e) => e.at),
+    [1, 2],
+  );
+  const state = emptyState();
+  toggleClip(state, "alice-1", 0);
+  assert.equal(state.clips.length, 1);
+  toggleClip(state, "alice-1", 0);
+  assert.equal(state.clips.length, 0);
+});
+test("restore validates before write; route handles malformed IDs and deep links", () => {
+  const disk = memory();
+  const repo = createStorage(catalog, disk);
+  assert.throws(() => repo.replace({}));
+  assert.equal(disk.getItem(KEY), null);
+  repo.replace(emptyState());
+  assert.equal(repo.blocked, false);
+  assert.equal(parseRoute("#/room/alice-2?passage=3", catalog).passage, 3);
+  assert.equal(parseRoute("#/room/alice-2?passage=-1", catalog).passage, null);
+  assert.equal(parseRoute("#/room/nope", catalog).name, "missing");
+  assert.equal(parseRoute("", catalog).name, "welcome");
+});
+
+test("restore preserves concurrent records and unavailable storage", () => {
+  const disk = memory();
+  const repo = createStorage(catalog, disk);
+  const another = emptyState();
+  another.active = "alice-2";
+  const newer = JSON.stringify(another);
+  disk.setItem(KEY, newer);
+  assert.throws(() => repo.replace(emptyState()), /另一页面/);
+  assert.equal(repo.blocked, true);
+  assert.equal(disk.getItem(KEY), newer);
+  assert.equal(repo.save(emptyState()), false);
+
+  const broken = memory({ [KEY]: "broken" });
+  const recovering = createStorage(catalog, broken);
+  recovering.replace(emptyState());
+  assert.equal(recovering.blocked, false);
+  assert.equal(broken.getItem(KEY), JSON.stringify(emptyState()));
+
+  let writes = 0;
+  const unavailable = createStorage(catalog, {
+    getItem() {
+      throw Error("Unavailable");
+    },
+    setItem() {
+      writes++;
+    },
+  });
+  assert.throws(() => unavailable.replace(emptyState()), /Unavailable/);
+  assert.equal(writes, 0);
+  assert.equal(unavailable.blocked, true);
+
+  const quota = memory({ [KEY]: JSON.stringify(emptyState()) });
+  const full = createStorage(catalog, quota);
+  quota.setItem = () => {
+    throw Error("Quota");
+  };
+  assert.throws(() => full.replace(another), /Quota/);
+  assert.equal(quota.getItem(KEY), JSON.stringify(emptyState()));
+  assert.equal(full.blocked, true);
+});
+
+test("catalog filters keep real duration boundaries and resume actual sessions only", async () => {
+  const { filterChapters, startedChapters } = await import(
+    "../../src/domain/library.js"
+  );
+  const sample = [
+    {
+      id: "a",
+      collection: "alice",
+      title: "Rabbit",
+      titleZh: "兔子",
+      duration: 900,
+    },
+    {
+      id: "b",
+      collection: "wilde",
+      title: "Giant",
+      titleZh: "巨人",
+      duration: 1200,
+    },
+    {
+      id: "c",
+      collection: "wilde",
+      title: "Prince",
+      titleZh: "王子",
+      duration: 1201,
+    },
+  ];
+  assert.deepEqual(
+    filterChapters(sample, { length: "short" }).map((c) => c.id),
+    ["a"],
+  );
+  assert.deepEqual(
+    filterChapters(sample, { length: "medium" }).map((c) => c.id),
+    ["b"],
+  );
+  assert.deepEqual(
+    filterChapters(sample, { length: "long", q: "王子" }).map((c) => c.id),
+    ["c"],
+  );
+  assert.equal(
+    filterChapters(sample, { collection: "alice", q: "Giant" }).length,
+    0,
+  );
+  assert.deepEqual(startedChapters(sample, emptyState()), []);
+  const state = emptyState();
+  state.sessions = { a: emptySession(), c: emptySession() };
+  state.active = "c";
+  assert.deepEqual(
+    startedChapters(sample, state).map((c) => c.id),
+    ["c", "a"],
+  );
+  assert.equal(
+    parseRoute(
+      "#/catalog?length=invalid&q=%E5%B7%A8%E4%BA%BA&started=yes",
+      catalog,
+    ).length,
+    "all",
+  );
+  assert.equal(
+    parseRoute("#/notebook?view=attempts", catalog).view,
+    "attempts",
+  );
+});
+
+test("editorial discovery filters combine without mutating the catalog", async () => {
+  const { filterChapters } = await import("../../src/domain/library.js");
+  const data = [
+    { id: "a", duration: 901, topic: "fantasy", difficulty: "challenging" },
+    { id: "b", duration: 600, topic: "fable", difficulty: "lighter" },
+  ];
+  assert.deepEqual(
+    filterChapters(data, { sort: "shortest" }).map((c) => c.id),
+    ["b", "a"],
+  );
+  assert.equal(data[0].id, "a");
+  assert.equal(
+    filterChapters(data, {
+      topic: "fable",
+      difficulty: "lighter",
+      length: "short",
+    }).length,
+    1,
+  );
+  assert.equal(
+    filterChapters(data, { topic: "fantasy", difficulty: "lighter" }).length,
+    0,
+  );
+  assert.equal(
+    parseRoute("#/library?topic=fake&difficulty=fake", catalog).topic,
+    "all",
+  );
+});
+
+test("extended records preserve legacy v2 and reject malformed marks and words", () => {
+  const state = emptyState();
+  delete state.words;
+  state.sessions["alice-1"] = emptySession();
+  delete state.sessions["alice-1"].marks;
+  delete state.sessions["alice-1"].companion;
+  delete state.sessions["alice-1"].showTranscript;
+  assert.doesNotThrow(() => validateState(state, catalog));
+  const s = sessionFor(state, "alice-1");
+  assert.equal(s.companion, false);
+  assert.equal(s.showTranscript, true);
+  const c = { ...catalog[0], timing: { paragraphs: [{ start: 10, end: 20 }] } };
+  assert.equal(activeParagraph(c, 10), 0);
+  assert.equal(activeParagraph(c, 20), -1);
+  assert.equal(toggleMark(s, c, 12), true);
+  assert.equal(markAt(s, 19), 0);
+  assert.equal(toggleMark(s, c, 12), false);
+  assert.equal(toggleMark(s, c, 25), true);
+  assert.equal(s.marks[0].paragraph, null);
+  assert.doesNotThrow(() => validateState(state, catalog));
+  for (const marks of [
+    [{ start: 2, end: 1, paragraph: null }],
+    [{ start: 0, end: 1200, paragraph: null }],
+    ["bad"],
+    [
+      { start: 10, end: 20, paragraph: 0 },
+      { start: 10, end: 20, paragraph: 1 },
+    ],
+    [{ start: 10, end: 20, paragraph: c.paragraphs.length }],
+  ])
+    assert.throws(() =>
+      validateState(
+        { ...state, sessions: { "alice-1": { ...s, marks } } },
+        catalog,
+      ),
+    );
+  for (const words of [["tired", "tired"], ["<script>"], {}])
+    assert.throws(() => validateState({ ...state, words }, catalog));
+  for (const field of ["companion", "showTranscript"])
+    assert.throws(() =>
+      validateState(
+        { ...state, sessions: { "alice-1": { ...s, [field]: "true" } } },
+        catalog,
+      ),
+    );
+  assert.throws(() =>
+    validateState(
+      {
+        ...state,
+        sessions: {
+          "alice-1": {
+            ...s,
+            drafts: { "00": { first: "first", current: "current" } },
+          },
+        },
+      },
+      catalog,
+    ),
+  );
+});
+
+test("end-of-audio marks stay cancellable and invalid ranges do not mutate records", () => {
+  const s = emptySession();
+  const chapter = { ...catalog[0], duration: 30 };
+  for (let attempt = 0; attempt < 3; attempt++) {
+    assert.equal(toggleMark(s, chapter, 30), true);
+    assert.equal(markAt(s, 30, chapter.duration), 0);
+    assert.equal(toggleMark(s, chapter, 30), false);
+    assert.deepEqual(s.marks, []);
+  }
+  for (const position of [NaN, Infinity, -1, 33])
+    assert.equal(toggleMark(s, chapter, position), undefined);
+  assert.equal(toggleMark(s, { ...chapter, duration: 0 }, 0), undefined);
+  assert.equal(
+    toggleMark(
+      s,
+      { ...chapter, timing: { paragraphs: [{ start: 2, end: 50 }] } },
+      3,
+    ),
+    undefined,
+  );
+  assert.deepEqual(s.marks, []);
+  const aligned = {
+    ...chapter,
+    timing: { paragraphs: [{ start: 10, end: 20 }] },
+  };
+  assert.equal(toggleMark(s, aligned, 15), true);
+  assert.equal(markAt(s, 20, aligned.duration), -1);
+  assert.equal(toggleMark(s, aligned, 20.5), true);
+  assert.equal(s.marks.length, 2);
+  assert.equal(toggleMark(s, aligned, 16), false);
+  assert.equal(markAt(s, 16, aligned.duration), -1);
+  assert.deepEqual(s.marks, []);
+});
+
+test("every chapter retains new records, first recall and actual help events across storage", () => {
+  const chapters = JSON.parse(readFileSync("data/chapters.json"));
+  const disk = memory();
+  const repo = createStorage(chapters, disk);
+  const state = repo.state;
+  state.words.push("rabbit", "alice");
+  for (const c of chapters) {
+    const s = sessionFor(state, c.id);
+    s.companion = true;
+    s.showTranscript = false;
+    toggleMark(s, c, c.duration);
+    for (let stage = 0; stage < 4; stage++)
+      s.events.push({ type: "stage", stage, at: 1 });
+    for (const type of ["companion", "word-open", "play-range", "reveal"])
+      s.events.push({ type, stage: 3, at: 2 });
+    s.stage = 3;
+    s.drafts[0] = { current: "first", first: null };
+    assert.equal(saveAttempt(s, 3), true);
+    s.drafts[0].current = "later";
+    assert.equal(saveAttempt(s, 4), true);
+  }
+  assert.equal(repo.save(state), true);
+  const loaded = createStorage(chapters, disk);
+  assert.equal(loaded.blocked, false);
+  assert.deepEqual(loaded.state, state);
+  for (const c of chapters)
+    assert.equal(loaded.state.sessions[c.id].drafts[0].first, "first");
+  assert.equal(wordKey("Alice’s", { alice: {} }), "alice");
+  assert.equal(wordKey("Rabbit", { rabbit: {} }), "rabbit");
+});

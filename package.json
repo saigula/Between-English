@@ -1,13 +1,13 @@
 {
   "name": "between",
-  "version": "0.3.2",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node tools/dev.mjs",
     "build": "node tools/python.mjs tools/build.py",
     "check": "node tools/check-architecture.mjs && npm run format:check",
-    "test": "node tests/unit/engine.test.mjs && node tests/unit/actions.test.mjs && node tests/unit/compatibility.test.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
     "test:browser": "node tools/python.mjs tools/verify.py --browser-only",
     "verify": "node tools/python.mjs tools/verify.py",
     "format": "prettier --write src tools/*.mjs tests/unit package.json",

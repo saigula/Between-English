@@ -1,15 +1,12 @@
-# Between 0.3 project rules
+# Between Listening project rules
 
-- This is a multi-method English learning platform, not a personal listening recovery course.
-- Never infer a learner's present level from an old exam certificate; start with explicit choices and clearly bounded samples.
-- Keep profile, recommendation, method, material and practice responsibilities separate.
-- A new method must change the actual task workflow, not only its label or a number of repetitions.
-- One step per practice screen; one bottom primary action. Place secondary information behind optional disclosure.
-- Use the user-approved Playful Illustration direction: cream, violet, yellow and coral, rounded outlined shapes, original characters, clear quiet practice surfaces. No external fonts or asset/CDN dependencies.
-- No runtime AI, ASR, TTS, microphone or network requests. Content and audio are prebuilt.
-- Do not present self-report, free writing or spoken practice as machine-scored ability.
-- Preserve first attempts, help, skips and exposure history. Never manufacture delayed learning evidence.
-- Keep 0.3 storage separate from earlier versions. Validate imports and ask before replacement.
-- Maintain deterministic engine tests and run all unit paths after changing step controls.
-- Update docs/TESTING.md honestly. Managed-browser substitute tests do not prove file storage or real-device support.
-- Do not add fake users, learning streaks, scores or prefilled personal details to the shipped state.
+- Product: curated long-audio English learning. One story, listen → study → listen again → recall. Do not rebuild method catalogs, assessments, recommendation engines, streaks or scores.
+- Architecture: app composes routing and features; domain is pure; infrastructure owns browser audio/storage and content imports; shared contains presentation helpers only. Feature modules never import siblings or app.
+- Keep the literary Playful identity: cream paper, aubergine/violet, restrained coral/yellow, original portal illustration, serif English prose, quiet focused practice surfaces. No external fonts or CDN dependencies.
+- No runtime AI, ASR, TTS, microphone, tracking or API requests. Audio and text are curated and bundled.
+- Keep playback alive across routes. One primary progression action per practice screen. Secondary information belongs in disclosures.
+- Record actual actions only. Never infer ability from self-report, writing, playback progress or a historical certificate. Preserve the first saved recall attempt and help events.
+- Current storage: between_listening_v2. Read validated between_listening_v1 for migration; never modify historic keys. Corrupt/unavailable/conflicting storage must fail without overwriting. Validate backups and require explicit UI confirmation before replacing records.
+- Content needs source, license statement, attribution and region caveat. Do not invent transcripts, timestamps, readers or learning outcomes.
+- Run npm run verify for release. Tests must cover every chapter and learning stage, native persistence, import protection and responsive routes. Keep docs/TESTING.md evidence-bounded.
+- Ship no fake users, personal notes, streaks or prefilled progress. Test data belongs only in isolated browser contexts.

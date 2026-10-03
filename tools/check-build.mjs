@@ -1,0 +1,181 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import { createHash } from "node:crypto";
+
+const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
+const hash = (file) =>
+  createHash("sha256").update(fs.readFileSync(file)).digest("hex");
+const bytes = (file) => fs.statSync(file).size;
+const manifest = json("build/content-manifest.json");
+const assets = json("build/asset-manifest.json");
+const artwork = json("build/art-manifest.json");
+const chapters = json("data/chapters.json");
+const editorial = json("data/learning-editorial.json");
+const timings = json("data/timings.json");
+assert.equal(manifest.version, 1);
+assert.deepEqual(manifest.collections, json("data/collections.json"));
+assert.equal(manifest.art, artwork.publishedPath);
+assert.match(
+  manifest.art,
+  /^build\/art\/listening-portal\.[a-f0-9]{16}\.webp$/,
+);
+assert.equal(artwork.sourcePath, "assets/art/listening-portal.png");
+assert.equal(artwork.sourceSha256, hash(artwork.sourcePath));
+assert.equal(artwork.publishedSha256, hash(manifest.art));
+assert(manifest.art.endsWith(`.${artwork.publishedSha256.slice(0, 16)}.webp`));
+assert.equal(artwork.sourceBytes, bytes(artwork.sourcePath));
+assert.equal(artwork.publishedBytes, bytes(manifest.art));
+assert(artwork.pixelEquality, "Artwork must preserve source RGBA pixels");
+assert.match(artwork.rgbaSha256, /^[a-f0-9]{64}$/);
+const sourceImage = fs.readFileSync(artwork.sourcePath);
+assert.deepEqual(artwork.dimensions, [
+  sourceImage.readUInt32BE(16),
+  sourceImage.readUInt32BE(20),
+]);
+assert.equal(manifest.catalog.length, chapters.length);
+assert.deepEqual(
+  Object.keys(manifest.chapters),
+  chapters.map((c) => c.id),
+);
+
+function load(spec) {
+  assert.match(spec.path, /^build\/content\/[a-z0-9-]+\.[a-f0-9]{16}\.js$/);
+  const digest = hash(spec.path).slice(0, 16);
+  assert(spec.path.endsWith(`.${digest}.js`), "Stale content filename");
+  assert(spec.key.endsWith(`:${digest}`), "Stale content registration key");
+  const context = vm.createContext({
+    document: { currentScript: { src: `file:///${spec.path}` } },
+  });
+  vm.runInContext(fs.readFileSync(spec.path, "utf8"), context);
+  assert.deepEqual(Object.keys(context.__betweenContent), [spec.key]);
+  return JSON.parse(JSON.stringify(context.__betweenContent[spec.key]));
+}
+
+for (const [i, chapter] of chapters.entries()) {
+  const { paragraphs, ...metadata } = chapter;
+  metadata.paragraphCount = paragraphs.length;
+  if (chapter.id === "alice-1") metadata.preview = paragraphs[0];
+  assert.deepEqual(manifest.catalog[i], metadata);
+  const payload = load(manifest.chapters[chapter.id]);
+  assert.deepEqual(payload, {
+    id: chapter.id,
+    paragraphs,
+    timing: timings[chapter.id],
+    learning: {
+      ...editorial[chapter.id],
+      groups: editorial[chapter.id].groups.map((group, index) => ({
+        ...group,
+        start: timings[chapter.id].groups[index].start,
+        end: timings[chapter.id].groups[index].end,
+      })),
+    },
+  });
+}
+assert.deepEqual(load(manifest.dictionary), json("data/dictionary.json"));
+
+for (const [key, extension] of [
+  ["script", "js"],
+  ["style", "css"],
+]) {
+  const file = assets[key];
+  assert.match(file, new RegExp(`^build/app\\.[a-f0-9]{16}\\.${extension}$`));
+  assert(file.endsWith(`.${hash(file).slice(0, 16)}.${extension}`));
+  assert(fs.readFileSync("index.html", "utf8").includes(file));
+}
+assert(bytes("index.html") <= 4096, "HTML entry exceeded 4 KiB budget");
+assert(
+  bytes(assets.script) <= 100 * 1024,
+  "Startup JS exceeded 100 KiB budget",
+);
+assert(bytes(assets.style) <= 100 * 1024, "CSS exceeded 100 KiB budget");
+const inputs = Object.keys(json("build/metafile.json").inputs);
+assert(
+  !inputs.some((file) => file.startsWith("data/") || file.endsWith(".png")),
+  "Curated payload or artwork was bundled into startup JS",
+);
+assert(!fs.readFileSync(assets.script, "utf8").includes("data:image/"));
+
+const release = json("build/release-files.json");
+const releaseDir = process.argv[2] || "dist";
+const walk = (folder) =>
+  fs.readdirSync(folder, { withFileTypes: true }).flatMap((entry) => {
+    const file = path.join(folder, entry.name);
+    return entry.isDirectory() ? walk(file) : [file];
+  });
+const expectedFiles = [
+  "index.html",
+  assets.script,
+  assets.style,
+  "build/content-manifest.json",
+  "build/asset-manifest.json",
+  "build/art-manifest.json",
+  "build/release-files.json",
+  manifest.art,
+  manifest.dictionary.path,
+  "data/sources.json",
+  "docs/CONTENT.md",
+  ...Object.values(manifest.chapters).map((spec) => spec.path),
+  ...manifest.catalog.map((chapter) => chapter.audio),
+  ...walk("docs/licenses").filter((file) => !file.endsWith(".DS_Store")),
+];
+assert.deepEqual(
+  [...release].sort(),
+  [...new Set(expectedFiles)].sort(),
+  "Release allowlist must contain only current runtime content and provenance",
+);
+assert.deepEqual(
+  walk(releaseDir)
+    .map((file) => path.relative(releaseDir, file).split(path.sep).join("/"))
+    .sort(),
+  [...release].sort(),
+  "Portable release contains stale or unlisted files",
+);
+for (const file of release) {
+  assert(!file.startsWith("src/") && !file.startsWith("tests/"));
+  assert.equal(
+    hash(file),
+    hash(path.join(releaseDir, file)),
+    `Release copy changed: ${file}`,
+  );
+}
+const summary = {
+  entryBytes: bytes("index.html"),
+  startupScriptBytes: bytes(assets.script),
+  stylesheetBytes: bytes(assets.style),
+  startupCodeBytes:
+    bytes("index.html") + bytes(assets.script) + bytes(assets.style),
+  portalImageBytes: bytes(manifest.art),
+  dictionaryBytes: bytes(manifest.dictionary.path),
+  chapterChunksBytes: Object.values(manifest.chapters).reduce(
+    (total, spec) => total + bytes(spec.path),
+    0,
+  ),
+  audioBytes: manifest.catalog.reduce((total, c) => total + bytes(c.audio), 0),
+  publicationBytes: release.reduce((total, file) => total + bytes(file), 0),
+};
+fs.mkdirSync("qa/reports", { recursive: true });
+fs.writeFileSync(
+  "qa/reports/build-report.json",
+  JSON.stringify(
+    {
+      version: 1,
+      chapters: chapters.length,
+      contentHashesVerified: chapters.length + 1,
+      portableFilesVerified: release.length,
+      budgets: {
+        htmlBytes: 4096,
+        startupScriptBytes: 102400,
+        stylesheetBytes: 102400,
+      },
+      artwork,
+      summary,
+    },
+    null,
+    2,
+  ) + "\n",
+);
+console.log(
+  `Build passed: ${summary.entryBytes} B entry, ${summary.startupCodeBytes} B startup code, ${release.length} portable files.`,
+);

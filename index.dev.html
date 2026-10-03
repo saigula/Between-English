@@ -6,20 +6,26 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <meta name="theme-color" content="#6942cc" />
+    <meta name="theme-color" content="#f5f0e5" />
     <meta name="color-scheme" content="light" />
-    <title>句间 Between · 多方法英语学习</title>
+    <meta
+      name="description"
+      content="句间 Between：一间长音频英语听读室。先听、读懂、再听、背下来。"
+    />
+    <title>句间 Between · 声音标本馆</title>
     <link rel="stylesheet" href="build/app.css">
   </head>
   <body>
-    <div id="app"></div>
-    <input
-      id="import-file"
-      type="file"
-      accept="application/json,.json"
-      hidden
-    />
-    <noscript>此原型需要浏览器允许 JavaScript。</noscript>
-    <script src="build/app.js"></script>
+    <a class="skip-link" href="#main">跳转到内容</a>
+    <div id="app">
+      <main class="fatal" role="status">
+        <h1>正在打开句间。</h1>
+        <p>
+          若页面未能打开，请确认完整保留应用文件夹后刷新。已有记录不会被清除。
+        </p>
+      </main>
+    </div>
+    <noscript>请启用 JavaScript 使用离线听读室。</noscript
+    ><script defer src="build/app.js"></script>
   </body>
 </html>

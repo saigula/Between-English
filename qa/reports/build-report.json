@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "chapters": 17,
+  "contentHashesVerified": 18,
+  "portableFilesVerified": 46,
+  "budgets": {
+    "htmlBytes": 4096,
+    "startupScriptBytes": 102400,
+    "stylesheetBytes": 102400
+  },
+  "artwork": {
+    "version": 1,
+    "sourcePath": "assets/art/listening-portal.png",
+    "sourceSha256": "7e26f2eedeb9fe2b9a8d262c87f645274efdad8a441c45a675e767513f7230dd",
+    "publishedPath": "build/art/listening-portal.8d789a5dc3a3cba8.webp",
+    "publishedSha256": "8d789a5dc3a3cba8d181c5c3b318e07db8cc0e7983b163686130e17fc6df7e25",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "rgbaSha256": "2076787c923ab76eec4e0e129085b9c1c2adf9bd6f22992277ecd402844a3980",
+    "pixelEquality": true,
+    "sourceBytes": 3019665,
+    "publishedBytes": 1853822
+  },
+  "summary": {
+    "entryBytes": 1043,
+    "startupScriptBytes": 72870,
+    "stylesheetBytes": 60031,
+    "startupCodeBytes": 133944,
+    "portalImageBytes": 1853822,
+    "dictionaryBytes": 1237751,
+    "chapterChunksBytes": 298087,
+    "audioBytes": 134675924,
+    "publicationBytes": 138239322
+  }
+}

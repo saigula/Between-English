@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alice",
+    "title": "爱丽丝梦游仙境",
+    "titleEn": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "label": "连续故事",
+    "description": "一只兔子，一扇门，一整个不按常理出牌的世界。按章节慢慢听，让故事陪你走远一点。",
+    "tone": "violet",
+    "edition": "01",
+    "textSource": "https://www.gutenberg.org/ebooks/11",
+    "audioSource": "https://archive.org/details/alice_in_wonderland_librivox"
+  },
+  {
+    "id": "wilde",
+    "title": "王尔德的五个故事",
+    "titleEn": "The Happy Prince and Other Tales",
+    "author": "Oscar Wilde",
+    "label": "独立短篇",
+    "description": "关于温柔、自私与爱。五个有完整起落的故事，选一个，听完它，再留下一段。",
+    "tone": "coral",
+    "edition": "02",
+    "textSource": "https://www.gutenberg.org/ebooks/902",
+    "audioSource": "https://archive.org/details/hpot_librivox"
+  }
+]

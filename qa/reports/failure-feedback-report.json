@@ -1,0 +1,16 @@
+{
+  "nativeStorage": true,
+  "quota": {
+    "attemptFeedback": true,
+    "collectFeedback": true,
+    "priorRecordPreserved": true
+  },
+  "conflict": {
+    "attemptFeedback": true,
+    "collectFeedback": true,
+    "priorRecordPreserved": true
+  },
+  "rescueExport": true,
+  "importSelectionRace": true,
+  "errors": []
+}

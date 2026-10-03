@@ -1,9 +1,94 @@
 {
-  "checks": [
-    "Production file works offline, preserves schema-3 native save and exposes no testing globals",
-    "npm dev build/watch/server serves the module application with usable navigation"
-  ],
-  "errors": [],
-  "externalRequests": [],
-  "environment": "Desktop Chrome; offline file:// and localhost development server"
+  "http": {
+    "initialContentRequests": [],
+    "roomContentRequests": [
+      "/build/content/alice-1.89437e59e3069802.js",
+      "/build/content/dictionary.142efbb0c8e7511f.js"
+    ],
+    "playbackAcrossRoutes": true,
+    "contentReusedWithoutNewRequest": true,
+    "hashedScriptAndStyles": true,
+    "staticServerConditionalCache": {
+      "build/app.8071322bbf6a1261.js": {
+        "lastModified": "Sat, 03 Oct 2026 09:13:45 GMT",
+        "conditionalStatus": 304
+      },
+      "build/app.e173166861e24419.css": {
+        "lastModified": "Sat, 03 Oct 2026 09:13:45 GMT",
+        "conditionalStatus": 304
+      },
+      "build/content/alice-1.89437e59e3069802.js": {
+        "lastModified": "Sat, 03 Oct 2026 08:53:43 GMT",
+        "conditionalStatus": 304
+      },
+      "build/content/dictionary.142efbb0c8e7511f.js": {
+        "lastModified": "Sat, 03 Oct 2026 08:53:43 GMT",
+        "conditionalStatus": 304
+      }
+    },
+    "externalRequests": [],
+    "staleChapterCannotCommitRouteOrSession": true,
+    "recoverableResourceFailures": [
+      {
+        "kind": "404",
+        "path": "/build/content/alice-3.29338a3a52535429.js"
+      },
+      {
+        "kind": "404",
+        "path": "/build/content/dictionary.142efbb0c8e7511f.js"
+      },
+      {
+        "kind": "no-registration",
+        "path": "/build/content/alice-3.29338a3a52535429.js"
+      },
+      {
+        "kind": "no-registration",
+        "path": "/build/content/dictionary.142efbb0c8e7511f.js"
+      },
+      {
+        "kind": "connection-aborted",
+        "path": "/build/content/alice-3.29338a3a52535429.js"
+      },
+      {
+        "kind": "connection-aborted",
+        "path": "/build/content/dictionary.142efbb0c8e7511f.js"
+      },
+      {
+        "kind": "timeout",
+        "path": "/build/content/alice-3.29338a3a52535429.js",
+        "elapsedSeconds": 20.48
+      }
+    ],
+    "metadataValidatesImportBoundaries": [
+      "passage",
+      "mark",
+      "draft",
+      "clip"
+    ],
+    "validLastParagraphBackupDoesNotRequireTranscript": true,
+    "historyRestoredWithCatalogOnly": true,
+    "notebookOnlyLoadsReferencedTranscripts": [
+      "/build/content/dictionary.142efbb0c8e7511f.js",
+      "/build/content/alice-2.eab95200ad615a5b.js",
+      "/build/content/wilde-1.469c702700fdd08b.js"
+    ],
+    "exportKeepsSnapshotDuringImportRestore": true
+  },
+  "movedFile": {
+    "directoryRelocation": true,
+    "landingCreatesNoRecord": true,
+    "localIllustration": true,
+    "lazyChapterAndDictionary": true,
+    "bundledAudioPlays": true,
+    "nativeStorageReload": true,
+    "externalRequests": []
+  },
+  "pageErrors": [],
+  "intentionalResourceErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ]
 }
