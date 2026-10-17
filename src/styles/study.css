@@ -224,8 +224,18 @@ body[data-playing="true"] .transport-disc {
   display: flex;
   justify-content: center;
 }
-.room-transport .dock-bar {
+.room-transport .dock-return,
+.room-transport .dock-close {
   display: none;
+}
+.room-transport .dock-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.room-transport .volume input {
+  width: 80px;
 }
 .room-transport #track-number,
 .room-transport #track-title {
@@ -1204,6 +1214,10 @@ body[data-playing="true"] .listen-wave i {
   .room-transport .dock-title {
     display: none;
   }
+  .room-transport .dock-mute,
+  .room-transport .volume {
+    display: none;
+  }
   .room-transport .transport {
     gap: 2px;
   }
@@ -1402,4 +1416,7 @@ body[data-playing="true"] .listen-wave i {
   .listen-overview .marks-empty {
     margin-top: 5px;
   }
+}
+.room-transport input[type="range"] {
+  accent-color: var(--accent);
 }

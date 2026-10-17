@@ -9,12 +9,12 @@
     "contentReusedWithoutNewRequest": true,
     "hashedScriptAndStyles": true,
     "staticServerConditionalCache": {
-      "build/app.574f8261012a4859.js": {
-        "lastModified": "Sat, 17 Oct 2026 11:49:53 GMT",
+      "build/app.4f97f6d3901fea96.js": {
+        "lastModified": "Sat, 17 Oct 2026 12:17:52 GMT",
         "conditionalStatus": 304
       },
-      "build/app.78c1668c41922f0d.css": {
-        "lastModified": "Sat, 17 Oct 2026 11:49:53 GMT",
+      "build/app.927daba3c485e87d.css": {
+        "lastModified": "Sat, 17 Oct 2026 12:17:52 GMT",
         "conditionalStatus": 304
       },
       "build/content/alice-1.1ac9830cfbd712ba.js": {
@@ -56,7 +56,7 @@
       {
         "kind": "timeout",
         "path": "/build/content/alice-3.1a979f302c59e7c1.js",
-        "elapsedSeconds": 20.44
+        "elapsedSeconds": 20.43
       }
     ],
     "metadataValidatesImportBoundaries": [

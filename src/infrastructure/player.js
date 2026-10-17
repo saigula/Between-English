@@ -286,6 +286,16 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     jump(delta) {
       this.seek(this.position + delta);
     },
+    volume(value) {
+      if (!Number.isFinite(value)) return;
+      audio.volume = Math.max(0, Math.min(1, value));
+      if (audio.volume > 0) audio.muted = false;
+      return { volume: audio.volume, muted: audio.muted };
+    },
+    toggleMute() {
+      audio.muted = !audio.muted;
+      return { volume: audio.volume, muted: audio.muted };
+    },
     rate(value) {
       if ([0.75, 1, 1.25, 1.5].includes(value)) {
         sampleListening();

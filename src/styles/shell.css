@@ -258,119 +258,67 @@ body[data-realm="commute"] .site-footer {
   }
 }
 
-/* ---------- Floating players: one capsule, two colourings ---------- */
+/* ---------- Floating players ----------
+   Same layout idea: play controls | title, return, progress | volume and tools.
+   书斋 is a handscroll between two rollers; 行舟 is a canopy boat with a lantern.
+   The player keeps its own layer during page transitions and never animates with them. */
 #app > .player-dock {
   position: fixed;
   z-index: 30;
-  right: 20px;
-  bottom: 18px;
-  width: min(420px, calc(100vw - 32px));
+  right: 24px;
+  bottom: 20px;
+  width: min(760px, calc(100vw - 48px));
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "play main side"
+    "range range range";
   align-items: center;
-  gap: 4px 14px;
-  padding: 8px 16px 12px;
-  border-radius: 22px;
-  border: 1px solid var(--dock-line);
-  background: var(--dock-bg);
+  gap: 2px 16px;
+  padding: 10px 20px;
   color: var(--dock-ink);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 18px 40px -20px rgb(0 0 0 / 0.45);
+  cursor: grab;
+  user-select: none;
+  view-transition-name: player-dock;
+  --ink: var(--dock-ink);
+  --muted: var(--dock-muted);
+  --line: var(--dock-line);
+}
+::view-transition-group(player-dock),
+::view-transition-old(player-dock),
+::view-transition-new(player-dock) {
+  animation: none;
+}
+#app > .player-dock.is-dragging {
+  cursor: grabbing;
 }
 #app > .player-dock.is-moved {
   right: auto;
   bottom: auto;
 }
-#app > .player-dock[data-origin="study"] {
-  --dock-bg: color-mix(in srgb, var(--sheet) 94%, transparent);
-  --dock-ink: var(--ink);
-  --dock-muted: var(--muted);
-  --dock-line: var(--line);
-  --dock-play: var(--ink);
-  --dock-on-play: var(--bg);
-  --dock-mark: var(--accent);
-}
-#app > .player-dock[data-origin="commute"] {
-  --dock-bg: color-mix(in srgb, var(--night-2) 94%, transparent);
-  --dock-ink: var(--yuebai);
-  --dock-muted: color-mix(in srgb, var(--yuebai) 74%, var(--night));
-  --dock-line: var(--night-line);
-  --dock-play: var(--tenghuang);
-  --dock-on-play: var(--qihei);
-  --dock-mark: var(--tenghuang);
-  --ink: var(--yuebai);
-  --muted: color-mix(in srgb, var(--yuebai) 74%, var(--night));
-  --line: var(--night-line);
-  --bg: var(--night-2);
-  --sheet: var(--night-2);
-}
-:root:not([data-theme="dark"]) #app > .player-dock[data-origin="commute"] {
-  --dock-bg: color-mix(in srgb, var(--yuebai) 88%, transparent);
-  --dock-ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
-  --dock-muted: var(--dailan);
-  --dock-line: rgb(46 78 126 / 0.22);
-  --dock-mark: var(--zhe);
-  --ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
-  --muted: var(--dailan);
-  --line: rgb(46 78 126 / 0.22);
-  --bg: var(--yuebai);
-  --sheet: var(--yuebai);
-}
-.dock-bar {
-  grid-column: 1 / -1;
+#app > .player-dock .transport {
+  grid-area: play;
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-height: 34px;
+  gap: 4px;
 }
-.dock-grip {
-  flex: none;
-  width: 34px;
-  height: 22px;
-  border-radius: 6px;
-  background: radial-gradient(
-      circle,
-      var(--dock-muted) 1.4px,
-      transparent 1.8px
-    )
-    center / 7px 7px;
-  cursor: grab;
-  touch-action: none;
+.dock-main {
+  min-width: 0;
 }
-.is-dragging .dock-grip {
-  cursor: grabbing;
+#app > .player-dock .dock-main {
+  grid-area: main;
 }
-.dock-return {
-  margin-left: auto;
-  padding: 4px 12px;
-  border-radius: 999px;
-  border: 1px solid var(--dock-line);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--dock-mark);
-  text-decoration: none;
-  white-space: nowrap;
-}
-.dock-return:hover {
-  background: var(--dock-mark);
-  color: var(--dock-bg);
-}
-.dock-close {
-  width: 32px;
-  min-height: 32px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--dock-muted);
-  font-size: 18px;
-  line-height: 1;
+.dock-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
 }
 #app > .player-dock .dock-title {
-  grid-column: 1 / -1;
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: baseline;
+  gap: 8px;
+  flex: 1;
   min-width: 0;
   font-size: var(--text-control);
 }
@@ -382,19 +330,256 @@ body[data-realm="commute"] .site-footer {
   text-decoration: none;
   font-weight: 700;
 }
-#app > .player-dock #track-number {
-  font: italic 14px var(--serif);
-  color: var(--dock-mark);
+#app > .player-dock #playback-range {
+  display: none;
 }
-#app > .player-dock .play-button {
-  background: var(--dock-play);
-  color: var(--dock-on-play);
+#app > .player-dock .range-controls:not([hidden]) ~ #audio-status,
+#app > .player-dock:has(.range-controls:not([hidden])) #playback-range {
+  display: inline;
+  flex: none;
+  font-size: 11px;
+  color: var(--dock-muted);
 }
-#app > .player-dock .timeline input {
-  accent-color: var(--dock-mark);
+.dock-return {
+  flex: none;
+  padding: 2px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#app > .player-dock .timeline {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+#app > .player-dock .timeline > div {
+  display: contents;
+}
+#app > .player-dock #elapsed {
+  grid-column: 1;
+  grid-row: 1;
+}
+#app > .player-dock #seek {
+  grid-column: 2;
+  grid-row: 1;
+  min-height: 26px;
+}
+#app > .player-dock #duration {
+  grid-column: 3;
+  grid-row: 1;
+}
+#app > .player-dock .timeline span {
+  font: 600 11px var(--serif);
+  color: var(--dock-muted);
+}
+.dock-side {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dock-mute {
+  min-height: 34px;
+  padding: 2px 8px;
+  border: 1px solid var(--dock-line);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 12px;
+}
+.dock-mute[aria-pressed="true"] {
+  text-decoration: line-through;
+}
+.volume input {
+  width: 72px;
+  min-height: 26px;
+  vertical-align: middle;
+}
+#app > .player-dock .player-tools summary {
+  min-height: 34px;
+  font-size: 12px;
+  list-style: none;
 }
 #app > .player-dock .player-options {
-  bottom: 48px;
+  right: 0;
+  bottom: 44px;
+}
+.dock-close {
+  width: 30px;
+  min-height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--dock-muted);
+  font-size: 18px;
+  line-height: 1;
+}
+#app > .player-dock .range-controls {
+  grid-area: range;
+}
+#app > .player-dock .dock-side {
+  grid-area: side;
+}
+#app > .player-dock #audio-status {
+  grid-column: 1 / -1;
+}
+/* 书斋: a handscroll of rice paper between two wooden rollers. */
+#app > .player-dock[data-origin="study"] {
+  --dock-ink: var(--qihei);
+  --dock-muted: var(--mo);
+  --dock-line: rgb(22 24 35 / 0.18);
+  --bg: var(--xiangya);
+  --sheet: var(--xiangya);
+  --accent: var(--yanzhi);
+  margin: 0 14px;
+  border-radius: 2px;
+  background:
+    linear-gradient(
+      transparent 0 6px,
+      color-mix(in srgb, var(--zhe) 30%, transparent) 6px 7px,
+      transparent 7px calc(100% - 7px),
+      color-mix(in srgb, var(--zhe) 30%, transparent) calc(100% - 7px)
+        calc(100% - 6px),
+      transparent calc(100% - 6px)
+    ),
+    radial-gradient(
+      140% 120% at 20% 0%,
+      #fffdf6,
+      color-mix(in srgb, var(--xiangse) 18%, var(--xiangya))
+    );
+  box-shadow: 0 16px 36px -18px rgb(0 0 0 / 0.45);
+}
+#app > .player-dock[data-origin="study"]::before,
+#app > .player-dock[data-origin="study"]::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 14px;
+  border-radius: 7px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--zhe) 70%, var(--qihei)),
+    var(--zhe) 45%,
+    color-mix(in srgb, var(--zhe) 60%, var(--qihei))
+  );
+  box-shadow:
+    inset 0 6px 0 var(--qihei),
+    inset 0 -6px 0 var(--qihei);
+}
+#app > .player-dock[data-origin="study"]::before {
+  left: -14px;
+}
+#app > .player-dock[data-origin="study"]::after {
+  right: -14px;
+}
+#app > .player-dock[data-origin="study"] .play-button {
+  width: 46px;
+  height: 52px;
+  min-width: 0;
+  border-radius: 4px;
+  background: var(--yanzhi);
+  color: var(--xiangya);
+  writing-mode: vertical-rl;
+  font: 900 15px/1 var(--display);
+  letter-spacing: 2px;
+  transform: rotate(-3deg);
+  box-shadow: inset 0 0 0 2px
+    color-mix(in srgb, var(--xiangya) 35%, transparent);
+}
+#app > .player-dock[data-origin="study"] #track-title {
+  font: 800 16px var(--display);
+}
+#app > .player-dock[data-origin="study"] #track-number {
+  font: italic 14px var(--serif);
+  color: var(--yanzhi);
+}
+#app > .player-dock[data-origin="study"] .dock-return {
+  border: 1px solid var(--yanzhi);
+  color: var(--yanzhi);
+}
+#app > .player-dock[data-origin="study"] .dock-return:hover {
+  background: var(--yanzhi);
+  color: var(--xiangya);
+}
+#app > .player-dock[data-origin="study"] input[type="range"] {
+  accent-color: var(--yanzhi);
+}
+/* 行舟: a long canopy boat on rippling water, lit by a round lantern. */
+#app > .player-dock[data-origin="commute"] {
+  --dock-ink: var(--yuebai);
+  --dock-muted: color-mix(in srgb, var(--yuebai) 72%, var(--night));
+  --dock-line: var(--night-line);
+  --bg: var(--night-2);
+  --sheet: var(--night-2);
+  --accent: var(--tenghuang);
+  border-radius: 999px 999px 999px 999px / 60% 60% 999px 999px;
+  padding-left: 14px;
+  padding-right: 26px;
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 9px,
+      rgb(214 236 240 / 0.07) 9px 10px
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--zangqing) 55%, var(--night)),
+      var(--night)
+    );
+  border: 1px solid var(--night-line);
+  box-shadow:
+    0 18px 40px -18px rgb(0 0 0 / 0.6),
+    inset 0 -3px 0 color-mix(in srgb, var(--tenghuang) 50%, transparent);
+}
+:root:not([data-theme="dark"]) #app > .player-dock[data-origin="commute"] {
+  --dock-ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
+  --dock-muted: var(--dailan);
+  --dock-line: rgb(46 78 126 / 0.22);
+  --bg: var(--yuebai);
+  --sheet: var(--yuebai);
+  --accent: var(--zhe);
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 9px,
+      rgb(46 78 126 / 0.07) 9px 10px
+    ),
+    linear-gradient(180deg, #fff, var(--yuebai));
+  border-color: rgb(46 78 126 / 0.22);
+}
+#app > .player-dock[data-origin="commute"] .play-button {
+  width: 54px;
+  height: 54px;
+  min-width: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 45% 40%,
+    #ffe9a8,
+    var(--tenghuang) 60%,
+    var(--zhusha) 130%
+  );
+  color: var(--qihei);
+  font: 800 12px var(--display);
+  box-shadow: 0 0 22px -2px
+    color-mix(in srgb, var(--tenghuang) 80%, transparent);
+}
+#app > .player-dock[data-origin="commute"] #track-title {
+  font: 600 15px var(--sans);
+  letter-spacing: 0.5px;
+}
+#app > .player-dock[data-origin="commute"] #track-number {
+  font: italic 13px var(--serif);
+  color: var(--accent);
+}
+#app > .player-dock[data-origin="commute"] .dock-return {
+  background: var(--tenghuang);
+  color: var(--qihei);
+}
+#app > .player-dock[data-origin="commute"] input[type="range"] {
+  accent-color: var(--tenghuang);
 }
 @media (max-width: 800px) {
   #app > .player-dock {
@@ -402,10 +587,27 @@ body[data-realm="commute"] .site-footer {
     right: 8px;
     bottom: max(8px, env(safe-area-inset-bottom));
     width: auto;
-    padding: 6px 12px 8px;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "play main"
+      "side side"
+      "range range";
+    padding: 8px 14px;
   }
   #app > .player-dock.is-moved {
     right: auto;
-    width: min(420px, calc(100vw - 16px));
+    width: calc(100vw - 16px);
+  }
+  #app > .player-dock[data-origin="study"] {
+    margin: 0 10px;
+  }
+  .dock-side {
+    justify-content: flex-end;
+  }
+  .volume input {
+    width: 90px;
+  }
+  #app > .player-dock #playback-range {
+    display: none;
   }
 }

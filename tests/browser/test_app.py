@@ -260,9 +260,12 @@ with sync_playwright() as p:
  # The study player floats on other pages, drags, returns to its room, and keeps playing across 行舟.
  dock=page.locator('#player');assert dock.is_visible() and dock.get_attribute('data-origin')=='study'
  assert page.locator('#player-return').get_attribute('href').startswith('#/room/')
- grip=page.locator('#player .dock-grip').bounding_box();before=dock.bounding_box()
- page.mouse.move(grip['x']+10,grip['y']+6);page.mouse.down();page.mouse.move(200,220,steps=6);page.mouse.up()
- assert abs(dock.bounding_box()['x']-(200-(grip['x']+10-before['x'])))<3,dock.bounding_box()
+ grip=page.locator('#player #elapsed').bounding_box();before=dock.bounding_box()
+ page.mouse.move(grip['x']+4,grip['y']+4);page.mouse.down();page.mouse.move(200,220,steps=6);page.mouse.up()
+ assert abs(dock.bounding_box()['x']-(200-(grip['x']+4-before['x'])))<3,(dock.bounding_box(),grip,before)
+ page.locator('#volume').evaluate('e=>{e.value="0.4";e.dispatchEvent(new Event("input",{bubbles:true}))}');assert page.locator('#volume').input_value()=='0.4'
+ page.locator('#mute').click();assert page.locator('#mute').get_attribute('aria-pressed')=='true'
+ page.locator('#mute').click();assert page.locator('#mute').get_attribute('aria-pressed')=='false'
  route('commute');assert dock.is_visible() and page.locator('#play').get_attribute('aria-label')=='暂停'
  assert dock.get_attribute('data-origin')=='study' and page.locator('#player-return').get_attribute('href').startswith('#/room/')
  route('notebook');assert dock.is_visible()

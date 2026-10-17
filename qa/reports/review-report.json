@@ -13,25 +13,25 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.78c1668c41922f0d.css",
+          "path": "/build/app.927daba3c485e87d.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 107811,
+          "responseBodySize": 111706,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.574f8261012a4859.js",
+          "path": "/build/app.4f97f6d3901fea96.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 134204,
+          "responseBodySize": 135149,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 243063,
+      "landingResponseBodyBytes": 247903,
       "landingBudgetBytes": 409600,
-      "landingResponseBytesWithHeaders": 243699,
-      "textVisibleMs": 76,
+      "landingResponseBytesWithHeaders": 248539,
+      "textVisibleMs": 78,
       "roomRequests": [
         {
           "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
@@ -78,7 +78,7 @@
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 327680,
+              "decodedBodyBytes": 393216,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -101,25 +101,25 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.78c1668c41922f0d.css",
+          "path": "/build/app.927daba3c485e87d.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 107811,
+          "responseBodySize": 111706,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.574f8261012a4859.js",
+          "path": "/build/app.4f97f6d3901fea96.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 134204,
+          "responseBodySize": 135149,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 243063,
+      "landingResponseBodyBytes": 247903,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 243699,
-      "textVisibleMs": 83,
+      "landingResponseBytesWithHeaders": 248539,
+      "textVisibleMs": 88,
       "roomRequests": [
         {
           "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
@@ -182,13 +182,6 @@
       "deviceScaleFactor": 2,
       "landingRequests": [
         {
-          "path": "/build/app.78c1668c41922f0d.css",
-          "requestBodySize": 0,
-          "requestHeadersSize": 649,
-          "responseBodySize": 107811,
-          "responseHeadersSize": 210
-        },
-        {
           "path": "/index.html",
           "requestBodySize": 0,
           "requestHeadersSize": 749,
@@ -196,18 +189,25 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.574f8261012a4859.js",
+          "path": "/build/app.927daba3c485e87d.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 111706,
+          "responseHeadersSize": 210
+        },
+        {
+          "path": "/build/app.4f97f6d3901fea96.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 134204,
+          "responseBodySize": 135149,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 243063,
+      "landingResponseBodyBytes": 247903,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 243699,
-      "textVisibleMs": 75,
+      "landingResponseBytesWithHeaders": 248539,
+      "textVisibleMs": 76,
       "roomRequests": [
         {
           "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
@@ -254,7 +254,7 @@
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 131072,
+              "decodedBodyBytes": 1048576,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -277,25 +277,25 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.78c1668c41922f0d.css",
+          "path": "/build/app.927daba3c485e87d.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 107811,
+          "responseBodySize": 111706,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.574f8261012a4859.js",
+          "path": "/build/app.4f97f6d3901fea96.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 134204,
+          "responseBodySize": 135149,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 243063,
+      "landingResponseBodyBytes": 247903,
       "landingBudgetBytes": 1536000,
-      "landingResponseBytesWithHeaders": 243699,
-      "textVisibleMs": 76,
+      "landingResponseBytesWithHeaders": 248539,
+      "textVisibleMs": 87,
       "roomRequests": [
         {
           "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
@@ -914,7 +914,7 @@
     },
     {
       "case": "390x844/colors",
-      "textPairs": 38,
+      "textPairs": 39,
       "minimumRatio": 5.62
     },
     {
@@ -994,7 +994,7 @@
     },
     {
       "case": "667x375/colors",
-      "textPairs": 38,
+      "textPairs": 39,
       "minimumRatio": 5.62
     },
     {
@@ -1029,7 +1029,7 @@
     },
     {
       "case": "390/contextual-word-records",
-      "textPairs": 46,
+      "textPairs": 47,
       "minimumRatio": 5.62
     }
   ],

@@ -256,6 +256,14 @@ export async function bootstrap() {
   }
   // 书斋里没有底部播放条：唯一的播放器节点在听读室内嵌入左侧（手机为步骤栏），
   // 离开时放回原处。移动同一节点，播放与监听都不中断。
+  function showVolume(state) {
+    if (!state) return;
+    const quiet = state.muted || state.volume === 0;
+    $("mute").setAttribute("aria-pressed", String(quiet));
+    $("mute").setAttribute("aria-label", quiet ? "取消静音" : "静音");
+    $("mute").textContent = quiet ? "静音" : "音量";
+    $("volume").value = String(state.muted ? 0 : state.volume);
+  }
   function closeDock() {
     dockClosed = true;
     $("player").hidden = true;
@@ -273,33 +281,46 @@ export async function bootstrap() {
     const box = dock.getBoundingClientRect();
     const x = Math.max(8, Math.min(innerWidth - box.width - 8, dockPos.x));
     const y = Math.max(8, Math.min(innerHeight - box.height - 8, dockPos.y));
-    dock.style.left = `${x}px`;
-    dock.style.top = `${y}px`;
+    const style = getComputedStyle(dock);
+    dock.style.left = `${x - parseFloat(style.marginLeft || 0)}px`;
+    dock.style.top = `${y - parseFloat(style.marginTop || 0)}px`;
     dock.classList.add("is-moved");
   }
+  // 按住播放器任意空白处都能拖动；按钮、进度条、音量与链接照常使用。
   $("player").addEventListener("pointerdown", (e) => {
-    const grip = e.target.closest("[data-drag]");
     const dock = $("player");
-    if (!grip || dock.parentElement !== $("app")) return;
-    e.preventDefault();
+    if (
+      dock.parentElement !== $("app") ||
+      e.button !== 0 ||
+      e.target.closest(
+        "button, a, input, select, summary, label, .player-options",
+      )
+    )
+      return;
     const box = dock.getBoundingClientRect();
+    const start = { x: e.clientX, y: e.clientY };
     const dx = e.clientX - box.left;
     const dy = e.clientY - box.top;
-    dock.classList.add("is-dragging");
-    grip.setPointerCapture(e.pointerId);
+    let dragging = false;
     const move = (ev) => {
+      if (!dragging) {
+        if (Math.hypot(ev.clientX - start.x, ev.clientY - start.y) < 4) return;
+        dragging = true;
+        dock.classList.add("is-dragging");
+      }
+      ev.preventDefault();
       dockPos = { x: ev.clientX - dx, y: ev.clientY - dy };
       placeDock();
     };
     const end = () => {
       dock.classList.remove("is-dragging");
-      grip.removeEventListener("pointermove", move);
-      grip.removeEventListener("pointerup", end);
-      grip.removeEventListener("pointercancel", end);
+      removeEventListener("pointermove", move);
+      removeEventListener("pointerup", end);
+      removeEventListener("pointercancel", end);
     };
-    grip.addEventListener("pointermove", move);
-    grip.addEventListener("pointerup", end);
-    grip.addEventListener("pointercancel", end);
+    addEventListener("pointermove", move);
+    addEventListener("pointerup", end);
+    addEventListener("pointercancel", end);
   });
   addEventListener("resize", () => placeDock());
   function parkPlayer() {
@@ -994,6 +1015,7 @@ export async function bootstrap() {
       rerenderRoom();
     },
     "open-ui-dialog": () => $("ui-dialog").showModal(),
+    "toggle-mute": () => showVolume(player.toggleMute()),
     "close-player": () => {
       player.pause();
       closeDock();
@@ -1295,6 +1317,10 @@ export async function bootstrap() {
   });
   document.addEventListener("input", (event) => {
     const el = event.target;
+    if (el.id === "volume") {
+      showVolume(player.volume(Number(el.value)));
+      return;
+    }
     if (el.id === "seek") {
       player.seek(Number(el.value));
       return;
