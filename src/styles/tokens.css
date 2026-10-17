@@ -1,4 +1,27 @@
+/* 句间 · 两境 tokens. Every colour is a named traditional colour (see #/colors). */
 :root {
+  --xiangya: #fffbf0;
+  --qihei: #161823;
+  --mo: #50616d;
+  --mohui: #758a99;
+  --yanzhi: #9d2933;
+  --zhusha: #ff461f;
+  --zangqing: #2e4e7e;
+  --dailan: #425066;
+  --dianlan: #065279;
+  --yuebai: #d6ecf0;
+  --tenghuang: #ffb61e;
+  --zhe: #9c5333;
+  --xiangse: #f0c239;
+  --dai: #4a4266;
+  --ouhe: #e4c6d0;
+  --zhuqing: #789262;
+  --songhua: #bce672;
+  --yaqing: #424c50;
+  --shuangse: #e9f1f6;
+  --hupo: #ca6924;
+  --zheshi: #9c5333;
+
   --radius-control: 12px;
   --radius-card: 20px;
   --space-1: 4px;
@@ -8,36 +31,129 @@
   --space-6: 24px;
   --space-8: 32px;
   --space-12: 48px;
-  --paper: #f5f1e8;
-  --sheet: #fffcf5;
-  --ink: #2b2632;
-  --muted: #706872;
-  --line: #d8d0c4;
-  --violet: #7650b3;
-  --violet-dark: #432e63;
-  --lavender: #e2d8ee;
-  --coral: #eac3b4;
-  --yellow: #efd477;
-  --serif: Georgia, "Songti SC", "Noto Serif CJK SC", serif;
+  --space-16: 64px;
+  --gutter: clamp(16px, 4.5vw, 72px);
+
+  --bg: var(--xiangya);
+  --ink: var(--qihei);
+  --muted: var(--mo);
+  --line: rgb(22 24 35 / 0.14);
+  --accent: var(--yanzhi);
+  --on-accent: #fff;
+  --cinnabar: var(--zhusha);
+  --sheet: color-mix(in srgb, var(--ink) 3%, var(--bg));
+  --tint: color-mix(in srgb, var(--ink) 5%, var(--bg));
+  --tint-2: color-mix(in srgb, var(--ink) 11%, var(--bg));
+  --paper: var(--bg);
+  /* Legacy aliases still read by the study room. */
+  --violet: var(--accent);
+  --violet-dark: var(--ink);
+  --lavender: color-mix(in srgb, var(--yuebai) 70%, var(--bg));
+  --yellow: var(--tenghuang);
+  --commute-tint: var(--yuebai);
+  --commute-ink: var(--dailan);
+  --note-tint: var(--ouhe);
+  --note-ink: var(--dai);
+  --note-text: var(--qihei);
+  --done: var(--zhuqing);
+
+  /* Commute realm: always a night road, whatever the study theme. */
+  --night: color-mix(in srgb, var(--zangqing) 34%, var(--qihei));
+  --night-2: color-mix(in srgb, var(--zangqing) 52%, var(--qihei));
+  --night-line: rgb(214 236 240 / 0.16);
+
+  --serif: Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  --display:
+    "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia,
+    serif;
   --sans:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --ease: 180ms ease;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --text-body: 16px;
+  --text-control: 14px;
+  --text-meta: 12px;
+  color-scheme: light;
   font-family: var(--sans);
   color: var(--ink);
-  background: var(--paper);
+  background: var(--bg);
   font-synthesis: none;
+}
+:root[data-theme="dark"] {
+  --bg: var(--qihei);
+  --ink: var(--xiangya);
+  --muted: var(--mohui);
+  --line: rgb(255 251 240 / 0.16);
+  --accent: var(--zhusha);
+  --on-accent: var(--qihei);
+  --lavender: color-mix(in srgb, var(--dailan) 60%, var(--bg));
+  --commute-tint: var(--dailan);
+  --commute-ink: var(--yuebai);
+  --note-tint: var(--dai);
+  --note-ink: var(--ouhe);
+  --note-text: var(--xiangya);
+  color-scheme: dark;
+}
+body[data-realm="commute"] {
+  --glow-text: var(--tenghuang);
+  --panel: #0c1220;
+  --rule: var(--yuebai);
+  --sky: color-mix(in srgb, var(--zangqing) 70%, var(--night));
+  --water: #0e1626;
+  --bg: var(--night);
+  --ink: var(--yuebai);
+  --muted: color-mix(in srgb, var(--yuebai) 72%, var(--night));
+  --line: var(--night-line);
+  --accent: var(--tenghuang);
+  --on-accent: var(--qihei);
+  --sheet: var(--night-2);
+  --tint: color-mix(in srgb, var(--yuebai) 7%, var(--night));
+  --tint-2: color-mix(in srgb, var(--yuebai) 14%, var(--night));
+  color-scheme: dark;
+}
+[data-tone="dianlan"],
+[data-colour="dianlan"] {
+  --tone: var(--dianlan);
+  --tone-paper: var(--yuebai);
+  --tone-ink: #fff;
+}
+[data-tone="yanzhi"],
+[data-colour="yanzhi"] {
+  --tone: var(--yanzhi);
+  --tone-paper: var(--ouhe);
+  --tone-ink: #fff;
+}
+[data-colour="zhuqing"] {
+  --tone: var(--zhuqing);
+  --tone-paper: color-mix(in srgb, var(--songhua) 55%, #fff);
+  --tone-ink: var(--qihei);
+}
+[data-colour="zhe"] {
+  --tone: var(--zhe);
+  --tone-paper: color-mix(in srgb, var(--xiangse) 55%, #fff);
+  --tone-ink: #fff;
 }
 * {
   box-sizing: border-box;
 }
+html {
+  -webkit-text-size-adjust: 100%;
+}
 body {
   margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  transition:
+    background-color 500ms ease,
+    color 500ms ease;
 }
 button,
 input,
 textarea,
 select {
   font: inherit;
+  color: inherit;
 }
 a {
   color: inherit;
@@ -48,25 +164,20 @@ input,
 select,
 summary {
   touch-action: manipulation;
-}
-button {
-  cursor: pointer;
-}
-button,
-a {
   -webkit-tap-highlight-color: transparent;
 }
 button {
-  min-height: 44px;
+  cursor: pointer;
 }
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
-summary:focus-visible {
-  outline: 3px solid var(--violet);
-  outline-offset: 5px;
+summary:focus-visible,
+[tabindex]:not(h1):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
 }
 h1:focus {
   outline: none;
@@ -75,8 +186,8 @@ p {
   line-height: 1.9;
 }
 button:disabled {
-  opacity: 0.5;
-  cursor: wait;
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 img {
   display: block;
@@ -106,7 +217,7 @@ img {
   left: 16px;
   background: var(--sheet);
   padding: 15px;
-  z-index: 30;
+  z-index: 60;
 }
 .skip-link:focus {
   top: 10px;
@@ -122,30 +233,35 @@ textarea {
 }
 .eyebrow {
   display: block;
-  font-size: 10px;
+  font-size: var(--text-meta);
   line-height: 1.6;
   font-weight: 650;
   letter-spacing: 2px;
-  color: var(--violet-dark);
-}
-.violet {
-  --card: #ddd1ec;
-  --accent: #674593;
-}
-.coral {
-  --card: #edc9b9;
-  --accent: #8c4539;
-}
-.yellow {
-  --card: #eddd9e;
-  --accent: #7a6132;
+  color: var(--ink);
 }
 @media (prefers-reduced-motion: reduce) {
   *,
-  *:before,
-  *:after {
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* 行舟 in the light theme: a morning river instead of a night one. */
+:root:not([data-theme="dark"]) body[data-realm="commute"] {
+  --bg: var(--shuangse);
+  --ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
+  --muted: var(--dailan);
+  --line: rgb(46 78 126 / 0.2);
+  --sheet: color-mix(in srgb, var(--yuebai) 35%, #fff);
+  --tint: color-mix(in srgb, var(--yuebai) 60%, var(--shuangse));
+  --tint-2: var(--yuebai);
+  --glow-text: var(--zhe);
+  --panel: color-mix(in srgb, var(--yuebai) 50%, #fff);
+  --rule: var(--zangqing);
+  --sky: color-mix(in srgb, var(--yuebai) 70%, #fff);
+  --water: color-mix(in srgb, var(--dailan) 35%, var(--yuebai));
+  color-scheme: light;
 }

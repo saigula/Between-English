@@ -1,15 +1,18 @@
 {
+  "status": "passed",
   "nativeStorage": true,
   "quota": {
-    "attemptFeedback": true,
+    "noteFeedback": true,
     "collectFeedback": true,
     "priorRecordPreserved": true
   },
   "conflict": {
-    "attemptFeedback": true,
+    "noteFeedback": true,
     "collectFeedback": true,
     "priorRecordPreserved": true
   },
+  "historicFirstAndCurrentTextPreserved": true,
+  "historicTextSource": "isolated native localStorage fixture; not current UI output",
   "rescueExport": true,
   "importSelectionRace": true,
   "errors": []

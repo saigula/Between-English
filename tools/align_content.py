@@ -9,6 +9,34 @@ import difflib, hashlib, json, os, re, subprocess, sys
 R = Path(__file__).resolve().parents[1]
 CACHE = R / '.cache/alignment'
 MODEL = 'mlx-community/whisper-base.en-mlx'
+REVIEW_VERSION = 'review-2026-10-03-v1'
+
+
+def range_hash(boundary):
+    return hashlib.sha256(json.dumps(boundary, sort_keys=True, separators=(',', ':')).encode()).hexdigest() if boundary else None
+
+
+def review_records(boundaries, previous=(), source_unchanged=False):
+    records = []
+    for i, boundary in enumerate(boundaries):
+        digest = range_hash(boundary)
+        old = previous[i] if source_unchanged and i < len(previous) else None
+        if old and old.get('rangeSha256') == digest and old.get('version') == REVIEW_VERSION:
+            records.append(old)
+        else:
+            records.append({'status': 'pending' if boundary else 'unavailable',
+                            'reviewer': None, 'reviewedAt': None, 'version': REVIEW_VERSION,
+                            'boundaryToleranceSeconds': .25, 'rangeSha256': digest,
+                            'firstWordComplete': None, 'lastWordComplete': None})
+    return records
+
+
+def retain_reviewed_ranges(boundaries, previous, reviews):
+    # Human calibration remains authoritative for the same audio/text/version.
+    for i, old in enumerate(previous):
+        review = reviews[i] if i < len(reviews) else {}
+        if i < len(boundaries) and old and review.get('status') == 'reviewed' and review.get('version') == REVIEW_VERSION and review.get('rangeSha256') == range_hash(old) and review.get('firstWordComplete') is True and review.get('lastWordComplete') is True and review.get('reviewer') and review.get('reviewedAt'):
+            boundaries[i] = old
 
 
 def tokens(text):
@@ -114,9 +142,18 @@ def main():
             pcm = subprocess.check_output([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-i', str(R / chapter['audio']), '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'])
             result = mlx_whisper.transcribe(np.frombuffer(pcm, dtype=np.float32), path_or_hf_repo=MODEL, word_timestamps=True, language='en', verbose=None, condition_on_previous_text=False)
             raw.write_text(json.dumps(result, ensure_ascii=False))
-        reviews = output.get(chapter['id'], {}).get('anchorReviews', [])
+        old = output.get(chapter['id'], {})
+        reviews = old.get('anchorReviews', [])
         paragraphs, sections = align(chapter, json.loads(raw.read_text()), editorial[chapter['id']]['groups'], reviews)
-        output[chapter['id']] = {'method': 'ASR word anchors + source text and neighboring-word match', 'model': MODEL, 'humanReviewed': False, 'audioSha256': audio_hash, 'textSha256': hashlib.sha256(json.dumps(chapter['paragraphs'], ensure_ascii=False).encode()).hexdigest(), 'paragraphs': paragraphs, 'groups': sections, 'anchorReviews': reviews}
+        text_hash = hashlib.sha256(json.dumps(chapter['paragraphs'], ensure_ascii=False).encode()).hexdigest()
+        unchanged = old.get('audioSha256') == audio_hash and old.get('textSha256') == text_hash
+        if unchanged:
+            retain_reviewed_ranges(paragraphs, old.get('paragraphs', []), old.get('paragraphReviews', []))
+            retain_reviewed_ranges(sections, old.get('groups', []), old.get('groupReviews', []))
+        paragraph_reviews = review_records(paragraphs, old.get('paragraphReviews', []), unchanged)
+        group_reviews = review_records(sections, old.get('groupReviews', []), unchanged)
+        human_reviewed = all(r['status'] in ('reviewed', 'unavailable') for r in paragraph_reviews + group_reviews)
+        output[chapter['id']] = {'method': 'ASR word anchors + source text and neighboring-word match', 'model': MODEL, 'humanReviewed': human_reviewed, 'audioSha256': audio_hash, 'textSha256': text_hash, 'paragraphs': paragraphs, 'groups': sections, 'anchorReviews': reviews, 'paragraphReviews': paragraph_reviews, 'groupReviews': group_reviews}
         print(chapter['id'], 'paragraphs', sum(p is not None for p in paragraphs), '/', len(paragraphs), 'sections', sum(g is not None for g in sections), '/', len(sections), flush=True)
     (R / 'data/timings.json').write_text(json.dumps(output, ensure_ascii=False, indent=2) + '\n')
 
@@ -135,6 +172,20 @@ def self_check():
     assert align(chapter, result, [{'from': 0, 'to': 1}])[0] == [{'start': 0, 'end': 4}]
     assert tokens('Soo—oop of the e—e—evening') == ['soup', 'of', 'the', 'evening']
     assert tokens('[later editions continued as follows More text]') == []
+    boundary = {'start': 0, 'end': 3}
+    pending = review_records([boundary, None])
+    assert [r['status'] for r in pending] == ['pending', 'unavailable']
+    reviewed = {**pending[0], 'status': 'reviewed', 'reviewer': 'test fixture'}
+    assert review_records([boundary], [reviewed], True)[0] == reviewed
+    assert review_records([{'start': .1, 'end': 3}], [reviewed], True)[0]['status'] == 'pending'
+    assert review_records([boundary], [reviewed], False)[0]['status'] == 'pending'
+    signed = {**reviewed, 'reviewedAt': '2026-10-03T00:00:00Z', 'firstWordComplete': True, 'lastWordComplete': True}
+    generated = [{'start': .1, 'end': 3}]
+    retain_reviewed_ranges(generated, [boundary], [signed])
+    assert generated == [boundary]
+    generated = [{'start': .1, 'end': 3}]
+    retain_reviewed_ranges(generated, [boundary], [pending[0]])
+    assert generated[0]['start'] == .1
 
 
 if __name__ == '__main__':

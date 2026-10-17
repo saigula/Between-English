@@ -1,9 +1,15 @@
 import "./styles/tokens.css";
-import "./styles/app.css";
-import "./styles/components.css";
-import "./styles/discovery.css";
-import "./styles/landing.css";
+import "./styles/base.css";
+import "./styles/shell.css";
+import "./styles/home.css";
+import "./styles/hub.css";
+import "./styles/catalog.css";
+import "./styles/archive.css";
+import "./styles/commute.css";
 import "./styles/study.css";
+import "./styles/mascot.css";
+import { applyTheme } from "./shared/theme.js";
+applyTheme();
 import { bootstrap } from "./app/bootstrap.js";
 bootstrap().catch((error) => {
   console.error(error);

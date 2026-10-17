@@ -87,6 +87,13 @@ def route(page, path, name=None):
         wait_route(page, name)
 
 
+def stage(page, number):
+    page.locator(f'button[data-stage="{number}"]').click()
+    if page.locator('#confirm-read').evaluate('dialog => dialog.open'):
+        page.locator('[data-action="confirm-read"]').click()
+    assert page.locator(f'button[data-stage="{number}"]').get_attribute('aria-current') == 'step'
+
+
 def content_requests(requests):
     return [canonical for path in requests for canonical in CONTENT_PATHS
             if path == canonical or path.endswith(canonical)]
@@ -136,12 +143,15 @@ def check_initial_and_player(browser, base):
     assert saved(page) is None
     assert content_requests(requests) == [], content_requests(requests)
     route(page, 'library', 'library')
-    assert page.locator('.chapter-card').count() == len(CHAPTERS)
+    assert page.locator('[data-library-carousel]').count() == 1
+    assert page.locator('[data-carousel-slide]').count() == 5
+    assert page.locator('.chapter-card, #library-filter').count() == 0
     route(page, 'story/alice-1', 'story/alice-1')
     assert content_requests(requests) == [], content_requests(requests)
     assert saved(page) is None
     route(page, 'room/alice-1', 'room/alice-1')
-    page.wait_for_selector('#note')
+    assert page.locator('#note').count() == 0
+    assert page.locator('button[data-stage="0"]').get_attribute('aria-current') == 'step'
     page.wait_for_function('Number(document.querySelector("#seek").max)>1')
     assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['alice-1'], DICTIONARY])
     page.locator('#play').click()
@@ -279,6 +289,64 @@ def check_import_without_transcripts(browser, base):
     finish(context, errors)
 
 
+def check_word_context_import(browser, base):
+    original = json.dumps(history(), ensure_ascii=False)
+    candidate = history()
+    candidate['wordContexts'] = [{'chapter': 'alice-1', 'paragraph': 0,
+        'word': 'bank', 'sourceQuote': 'on the bank',
+        'sourceSentence': BY_ID['alice-1']['paragraphs'][0],
+        'meaning': None, 'partOfSpeech': None, 'senseId': None, 'addedAt': 1}]
+    invalid = json.loads(json.dumps(candidate))
+    invalid['wordContexts'][0].update(sourceQuote='bank of the moon',
+                                    sourceSentence='Alice sat at the bank of the moon.')
+    context, page, requests, errors = open_page(browser, base + '#/about', original)
+    wait_route(page, 'about')
+    assert content_requests(requests) == [] and saved(page) == original
+    page.locator('#import-file').set_input_files({'name': 'invented-context.json',
+        'mimeType': 'application/json', 'buffer': json.dumps(invalid).encode()})
+    page.wait_for_selector('#toast:not([hidden])')
+    assert '语境生词记录无效' in page.locator('#toast').inner_text()
+    assert content_requests(requests) == [CHAPTER_PATHS['alice-1']]
+    assert not page.locator('#confirm-import').is_visible() and saved(page) == original
+    page.locator('#import-file').set_input_files({'name': 'valid-context.json',
+        'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
+    page.wait_for_selector('#confirm-import[open]')
+    assert saved(page) == original
+    page.locator('[data-action="cancel-import"]').click()
+    assert saved(page) == original and not page.locator('#confirm-import').is_visible()
+    finish(context, errors)
+
+    context, page, requests, errors = open_page(browser, base + '#/about', original,
+                                               intentional=True)
+    wait_route(page, 'about')
+    assert content_requests(requests) == []
+    pattern = '**' + CHAPTER_PATHS['alice-1']
+    page.route(pattern, lambda intercepted: intercepted.fulfill(status=404, body='missing'))
+    page.locator('#import-file').set_input_files({'name': 'unavailable-context.json',
+        'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
+    page.wait_for_selector('#toast:not([hidden])')
+    assert '内容文件无法读取' in page.locator('#toast').inner_text()
+    assert not page.locator('#confirm-import').is_visible() and saved(page) == original
+    assert content_requests(requests) == [CHAPTER_PATHS['alice-1']]
+    page.unroute(pattern)
+    page.locator('#import-file').set_input_files({'name': 'recovered-context.json',
+        'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
+    page.wait_for_selector('#confirm-import[open]')
+    assert saved(page) == original
+    page.locator('[data-action="confirm-import"]').click()
+    page.wait_for_function('(key)=>JSON.parse(localStorage.getItem(key)).wordContexts?.length===1', arg=KEY)
+    wait_route(page, 'about')
+    assert state(page) == candidate
+    assert state(page)['sessions']['alice-2']['drafts']['0']['first'] == history()['sessions']['alice-2']['drafts']['0']['first']
+    assert content_requests(requests) == [CHAPTER_PATHS['alice-1'], CHAPTER_PATHS['alice-1']]
+    report['http']['wordContextImport'] = {
+        'loadsReferencedSourceBeforeConfirmation': True, 'inventedSourceRejectedWithoutWrite': True,
+        'explicitConfirmationAndCancelProtection': True, 'missingSourceRejectedWithoutWrite': True,
+        'retryAfterSourceRecovery': True, 'firstAttemptAndContextPreserved': True,
+        'fields': list(candidate['wordContexts'][0])}
+    finish(context, errors)
+
+
 def check_history_views(browser, base):
     original = json.dumps(history(), ensure_ascii=False)
     context, page, requests, errors = open_page(browser, base + '#/library', original)
@@ -286,7 +354,7 @@ def check_history_views(browser, base):
     assert content_requests(requests) == [] and saved(page) == original
     route(page, 'notebook?view=notes', 'notebook')
     assert 'personal note' in page.locator('.saved-notes').inner_text()
-    assert page.locator('.saved-notes [data-word="book"] rt').inner_text()
+    assert page.locator('.saved-notes [data-word="book"] rt').count() == 0
     assert content_requests(requests) == [DICTIONARY]
     route(page, 'notebook?view=attempts', 'notebook')
     assert 'first saved attempt' in page.locator('.attempt-list').inner_text()
@@ -347,18 +415,23 @@ def check_moved_file(browser):
         page.on('request', lambda request: urls.append(request.url))
         page.wait_for_selector('.landing-hero')
         assert saved(page) is None and content_requests(requests) == []
-        assert page.locator('.portal-frame img').evaluate('(el)=>el.complete && el.naturalWidth>0')
+        assert page.locator('.seal-scene .seal').is_visible()
         route(page, 'room/alice-1', 'room/alice-1')
         assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['alice-1'], DICTIONARY])
         page.locator('#play').click()
         page.wait_for_function('Number(document.querySelector("#seek").value)>.3')
         page.locator('#play').click()
+        stage(page, 1)
+        assert not page.locator('.full-transcript').evaluate('el => el.open')
+        page.locator('.room-tools > summary').click()
         page.locator('#note').fill('Moved offline record')
-        page.locator('[data-stage="1"]').click()
+        page.locator('.full-transcript > summary').click()
         assert page.locator('.paragraph').count() == len(BY_ID['alice-1']['paragraphs'])
+        page.locator('#word-mode').click()
         page.locator('.word-token[data-word="book"]').first.click()
         assert page.locator('#word-title').inner_text() == 'book'
         page.keyboard.press('Escape')
+        page.wait_for_function('!history.state?.betweenWord')
         page.reload()
         wait_route(page, 'room/alice-1')
         assert page.locator('#note').input_value() == 'Moved offline record'
@@ -391,6 +464,7 @@ try:
                 check_resource_failure(browser, base, kind, resource)
         check_resource_failure(browser, base, 'timeout', CHAPTER_PATHS['alice-3'])
         check_import_without_transcripts(browser, base)
+        check_word_context_import(browser, base)
         check_history_views(browser, base)
         check_export_snapshot_during_restore(browser, base)
         check_moved_file(browser)

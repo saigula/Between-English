@@ -67,3 +67,6 @@ qa/tmp/upgrade-export.json
 
 # Ephemeral QA exports and local development logs
 qa/tmp/
+
+# Personal-use audio candidates (never committed or shipped)
+content-private/

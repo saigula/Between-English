@@ -1,5 +1,5 @@
 {
-  "modules": 19,
+  "modules": 26,
   "cycles": 0,
   "checks": [
     "imports resolve",
@@ -14,14 +14,21 @@
   ],
   "dependencies": {
     "src/app/bootstrap.js": [
+      "src/shared/theme.js",
       "src/shared/english.js",
       "src/domain/learning.js",
       "src/features/welcome/motion.js",
+      "src/features/library/motion.js",
       "src/infrastructure/catalog.js",
       "src/infrastructure/storage.js",
       "src/infrastructure/player.js",
+      "src/infrastructure/recorder.js",
       "src/domain/session.js",
       "src/features/welcome/views.js",
+      "src/features/commute/views.js",
+      "src/domain/learning.js",
+      "src/domain/session.js",
+      "src/app/mascot.js",
       "src/features/library/views.js",
       "src/features/room/views.js",
       "src/features/notebook/views.js",
@@ -30,46 +37,70 @@
       "src/app/shell.js",
       "src/app/router.js"
     ],
+    "src/app/mascot.js": [],
     "src/app/router.js": [],
     "src/app/shell.js": [
       "src/shared/ui.js"
     ],
+    "src/domain/commute.js": [],
     "src/domain/learning.js": [],
     "src/domain/library.js": [],
-    "src/domain/session.js": [],
+    "src/domain/session.js": [
+      "src/domain/learning.js"
+    ],
     "src/features/about/views.js": [
       "src/shared/ui.js"
     ],
-    "src/features/library/illustration.js": [],
+    "src/features/commute/views.js": [
+      "src/shared/ui.js",
+      "src/shared/mascot.js",
+      "src/domain/commute.js",
+      "src/domain/session.js"
+    ],
+    "src/features/library/illustration.js": [
+      "src/shared/ui.js"
+    ],
+    "src/features/library/motion.js": [],
     "src/features/library/views.js": [
       "src/features/library/illustration.js",
       "src/shared/ui.js",
       "src/domain/session.js",
+      "src/shared/mascot.js",
       "src/domain/library.js"
     ],
     "src/features/notebook/views.js": [
-      "src/shared/ui.js"
+      "src/shared/ui.js",
+      "src/domain/session.js",
+      "src/domain/library.js",
+      "src/shared/mascot.js"
     ],
     "src/features/room/views.js": [
       "src/shared/ui.js",
       "src/domain/session.js",
+      "src/shared/mascot.js",
       "src/domain/learning.js"
     ],
     "src/features/welcome/motion.js": [],
     "src/features/welcome/views.js": [
-      "src/shared/ui.js"
+      "src/shared/ui.js",
+      "src/shared/mascot.js",
+      "src/domain/library.js"
     ],
     "src/infrastructure/catalog.js": [],
     "src/infrastructure/player.js": [],
+    "src/infrastructure/recorder.js": [],
     "src/infrastructure/storage.js": [
       "src/domain/session.js"
     ],
     "src/main.js": [
+      "src/shared/theme.js",
       "src/app/bootstrap.js"
     ],
     "src/shared/english.js": [
       "src/shared/ui.js"
     ],
+    "src/shared/mascot.js": [],
+    "src/shared/theme.js": [],
     "src/shared/ui.js": []
   }
 }

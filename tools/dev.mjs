@@ -1,6 +1,7 @@
 import { pythonExecutable } from "./python.mjs";
 import { context } from "esbuild";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
+import { once } from "node:events";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { options } from "./bundle.mjs";
@@ -40,16 +41,28 @@ const ctx = await context({
   ],
 });
 await ctx.watch();
-const { port } = await ctx.serve({
-  servedir: ".",
-  host: "127.0.0.1",
-  port: Number(process.env.PORT || 8000),
+const server = spawn(
+  pythonExecutable,
+  ["tools/serve.py", ".", "--port", String(Number(process.env.PORT || 8000))],
+  {
+    stdio: ["ignore", "pipe", "inherit"],
+  },
+);
+server.once("error", (error) => {
+  console.error(error);
+  process.exit(1);
 });
+server.once("exit", (code, signal) => {
+  if (!signal) process.exit(code ?? 1);
+});
+const [output] = await once(server.stdout, "data");
+const port = Number(output.toString().trim());
 console.log(
   `Between development: http://127.0.0.1:${port}/index.dev.html (refresh after edits)`,
 );
 for (const signal of ["SIGINT", "SIGTERM"])
   process.on(signal, async () => {
+    server.kill(signal);
     await ctx.dispose();
     process.exit(0);
   });

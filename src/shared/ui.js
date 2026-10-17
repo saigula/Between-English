@@ -33,3 +33,12 @@ export const navigation = (items, label, kind = "") =>
   `<nav class="${kind}" aria-label="${esc(label)}">${items.map(([to, label, current]) => `<a href="#/${to}" aria-current="${current ? "page" : "false"}">${label}</a>`).join("")}</nav>`;
 export const modal = (id, title, content) =>
   `<dialog id="${id}" aria-labelledby="${id}-title"><h2 id="${id}-title">${esc(title)}</h2>${content}</dialog>`;
+// 每部作品对应一组传统色；只用于呈现，不表达难度或进度。
+export const tone = (chapter) =>
+  chapter?.collection === "alice" ? "dianlan" : "yanzhi";
+export const seal = (text = "句<br>间", extra = "") =>
+  `<span class="seal" aria-hidden="true" ${extra}>${text}</span>`;
+export const wave = (count = 32, seed = 1) =>
+  `<span class="wave" aria-hidden="true">${Array.from({ length: count }, (_, i) => `<i style="--h:${Math.round(28 + 40 * Math.abs(Math.sin((i + seed) * 1.7)) + 28 * Math.abs(Math.sin((i + seed) * 0.43)))};--i:${i}"></i>`).join("")}</span>`;
+export const minutes = (seconds) =>
+  `${Math.floor(seconds / 60)}<small>分</small>${pad(Math.floor(seconds % 60))}<small>秒</small>`;

@@ -55,6 +55,28 @@ const range = (v, duration) =>
   v.start >= 0 &&
   v.end > v.start &&
   v.end <= duration;
+const filled = (v) => typeof v === "string" && v.trim().length > 0;
+const review = (v, available, version) =>
+  record(v) &&
+  v.version === version &&
+  Number.isFinite(v.boundaryToleranceSeconds) &&
+  v.boundaryToleranceSeconds >= 0 &&
+  v.boundaryToleranceSeconds <= 0.5 &&
+  (available
+    ? typeof v.rangeSha256 === "string" && /^[a-f0-9]{64}$/.test(v.rangeSha256)
+    : v.rangeSha256 === null) &&
+  (v.status === (available ? "pending" : "unavailable")
+    ? [v.reviewer, v.reviewedAt, v.firstWordComplete, v.lastWordComplete].every(
+        (field) => field === null,
+      )
+    : available &&
+      v.status === "reviewed" &&
+      filled(v.reviewer) &&
+      typeof v.reviewedAt === "string" &&
+      /(?:Z|[+-]\d{2}:\d{2})$/.test(v.reviewedAt) &&
+      Number.isFinite(Date.parse(v.reviewedAt)) &&
+      v.firstWordComplete === true &&
+      v.lastWordComplete === true);
 
 export async function loadChapter(id) {
   const chapter = catalog.find((c) => c.id === id);
@@ -67,6 +89,14 @@ export async function loadChapter(id) {
       !Array.isArray(data.paragraphs) ||
       data.paragraphs.length !== chapter.paragraphCount ||
       data.paragraphs.some((p) => typeof p !== "string" || !p.trim()) ||
+      !Array.isArray(data.meanings) ||
+      data.meanings.length !== chapter.paragraphCount ||
+      data.meanings.some(
+        (p) => !filled(p) || p.length > 20000 || !/[\u3400-\u9fff]/.test(p),
+      ) ||
+      !record(data.meaningSource) ||
+      data.meaningSource.kind !== "project-paragraph-meaning" ||
+      data.meaningSource.textSha256 !== data.timing?.textSha256 ||
       !record(data.learning) ||
       typeof data.learning.summary !== "string" ||
       !data.learning.summary.length ||
@@ -105,11 +135,100 @@ export async function loadChapter(id) {
       end = g.end;
     }
     if (cursor !== chapter.paragraphCount) throw Error("篇目分段不完整。");
+    const learning = data.learning,
+      timing = data.timing;
+    if (
+      !filled(learning.sourceVersion) ||
+      ["audioSha256", "textSha256"].some(
+        (key) =>
+          !/^[a-f0-9]{64}$/.test(learning[key] || "") ||
+          learning[key] !== timing[key],
+      ) ||
+      !Array.isArray(learning.passages) ||
+      !learning.passages.length ||
+      !Array.isArray(learning.contexts)
+    )
+      throw Error("学习注释来源不完整。");
+    for (const [ranges, reviews] of [
+      [timing.paragraphs, timing.paragraphReviews],
+      [timing.groups, timing.groupReviews],
+    ]) {
+      if (
+        !Array.isArray(ranges) ||
+        !Array.isArray(reviews) ||
+        ranges.length !== reviews.length ||
+        reviews.some(
+          (r, i) => !review(r, ranges[i] !== null, learning.sourceVersion),
+        )
+      )
+        throw Error("音频复核记录无效。");
+    }
+    const passageIds = new Set();
+    for (const p of learning.passages) {
+      const text = data.paragraphs[p?.paragraph],
+        anchor = timing.paragraphs[p?.paragraph];
+      if (
+        !record(p) ||
+        !filled(p.id) ||
+        passageIds.has(p.id) ||
+        !Number.isInteger(p.paragraph) ||
+        !text ||
+        !range(p, chapter.duration) ||
+        p.start !== anchor?.start ||
+        p.end !== anchor?.end ||
+        !review(p.review, true, learning.sourceVersion) ||
+        p.review.rangeSha256 !==
+          timing.paragraphReviews[p.paragraph].rangeSha256 ||
+        ["title", "objective", "rationale", "structure", "listening"].some(
+          (key) => !filled(p[key]),
+        ) ||
+        !Array.isArray(p.phrases) ||
+        !p.phrases.length ||
+        p.phrases.some(
+          (phrase) =>
+            !record(phrase) ||
+            !filled(phrase.quote) ||
+            !text.includes(phrase.quote) ||
+            !filled(phrase.meaning),
+        ) ||
+        !record(p.question) ||
+        !filled(p.question.prompt) ||
+        !filled(p.question.answer) ||
+        !Array.isArray(p.question.evidence) ||
+        !p.question.evidence.length ||
+        p.question.evidence.some((q) => !filled(q) || !text.includes(q)) ||
+        !record(p.output) ||
+        !["retell", "transfer", "shadow", "memorize"].includes(p.output.kind) ||
+        !filled(p.output.purpose) ||
+        !filled(p.output.prompt)
+      )
+        throw Error("教学片段无效。");
+      passageIds.add(p.id);
+    }
+    const contextIds = new Set();
+    for (const context of learning.contexts) {
+      if (
+        !record(context) ||
+        !filled(context.id) ||
+        contextIds.has(context.id) ||
+        !Number.isInteger(context.paragraph) ||
+        !data.paragraphs[context.paragraph]?.includes(context.quote) ||
+        ["word", "quote", "partOfSpeech", "meaning", "inlineMeaning"].some(
+          (key) => !filled(context[key]),
+        ) ||
+        context.inlineMeaning.length > 12 ||
+        !/^[a-z]+(?:'[a-z]+)?$/.test(context.word)
+      )
+        throw Error("语境词义无效。");
+      contextIds.add(context.id);
+    }
   });
   Object.assign(chapter, {
     paragraphs: payload.paragraphs,
     timing: payload.timing,
     learning: payload.learning,
+    meanings: payload.meanings,
+    meaningSource: payload.meaningSource,
   });
   return chapter;
 }

@@ -1,0 +1,411 @@
+/* Header, realm switch, footer and realm transitions. */
+.site-header {
+  position: relative;
+  z-index: 20;
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  height: 76px;
+  padding: 0 var(--gutter);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  transition: background-color 500ms ease;
+}
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.wordmark .seal {
+  --s: 32px;
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 400ms var(--ease-out);
+}
+.wordmark:hover .seal {
+  transform: rotate(-12deg) scale(1.08);
+}
+.wordmark-text {
+  font: 900 24px/1 var(--display);
+  letter-spacing: 1px;
+}
+.wordmark-en {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  color: var(--muted);
+}
+.realm-switch {
+  justify-self: center;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--tint);
+}
+.realm-switch a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 14px 6px 6px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--muted);
+  transition:
+    background-color 400ms ease,
+    color 400ms ease,
+    transform 400ms var(--ease-out);
+}
+.realm-switch a:hover {
+  transform: translateY(-1px);
+  color: var(--ink);
+}
+.nav-seal {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1.5px solid currentColor;
+  font: 900 15px/1 var(--display);
+  transform: rotate(-4deg);
+  transition:
+    background-color 400ms ease,
+    color 400ms ease,
+    transform 500ms var(--ease-out);
+}
+.realm-switch b {
+  font: 800 15px/1.2 var(--display);
+  letter-spacing: 1px;
+}
+.realm-switch small {
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+.realm-switch a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.realm-switch a[aria-current="page"] .nav-seal {
+  background: var(--zhusha);
+  border-color: var(--zhusha);
+  color: var(--xiangya);
+  transform: rotate(-10deg) scale(1.05);
+}
+body[data-realm="commute"] .realm-switch a[aria-current="page"] {
+  background: var(--tenghuang);
+  color: var(--qihei);
+}
+body[data-realm="commute"] .realm-switch a[aria-current="page"] .nav-seal {
+  background: var(--qihei);
+  border-color: var(--qihei);
+  color: var(--tenghuang);
+}
+.theme-toggle {
+  justify-self: end;
+  min-width: 44px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  padding: 0 14px;
+  font-size: 13px;
+}
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin: 96px var(--gutter) 0;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--text-meta);
+  color: var(--muted);
+}
+.footer-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--ink);
+}
+.footer-mark .seal {
+  --s: 22px;
+  font-size: 13px;
+}
+.footer-line {
+  font: italic 16px var(--serif);
+}
+.site-footer nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.site-footer .text-button {
+  font-size: var(--text-meta);
+  color: var(--muted);
+}
+.site-footer a {
+  text-underline-offset: 5px;
+}
+.has-player .site-footer {
+  padding-bottom: 140px;
+}
+.is-landing .site-header {
+  grid-template-columns: auto 1fr auto;
+}
+.is-landing .realm-switch {
+  display: none;
+}
+.is-ride .player-dock {
+  display: none !important;
+}
+body[data-realm="commute"] .site-footer {
+  padding-bottom: 28px;
+}
+/* Entering a realm: the new page spreads from the pressed door like ink. */
+@keyframes realm-reveal {
+  from {
+    clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+  to {
+    clip-path: circle(150vmax at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+}
+@keyframes realm-recede {
+  to {
+    transform: scale(0.94);
+    filter: blur(2px);
+  }
+}
+::view-transition-old(root) {
+  animation: realm-recede 700ms var(--ease-out) both;
+}
+::view-transition-new(root) {
+  animation: realm-reveal 760ms cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+@media (max-width: 800px) {
+  .site-header {
+    grid-template-columns: auto 1fr auto;
+    height: auto;
+    min-height: 64px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    gap: 10px 12px;
+  }
+  .wordmark-en {
+    display: none;
+  }
+  .realm-switch {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .theme-toggle {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .realm-switch a {
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 4px;
+  }
+  .realm-switch small {
+    display: none;
+  }
+  .nav-seal {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+  }
+  .realm-switch b {
+    font-size: 14px;
+  }
+  .is-landing .site-header {
+    grid-template-columns: auto 1fr;
+  }
+  .is-landing .theme-toggle {
+    grid-column: 2;
+    justify-self: end;
+  }
+}
+@media (max-width: 580px) {
+  .site-footer {
+    margin-top: 64px;
+  }
+  .has-player .site-footer {
+    padding-bottom: 168px;
+  }
+  .footer-line {
+    font-size: 14px;
+  }
+}
+
+/* ---------- Floating players: one capsule, two colourings ---------- */
+#app > .player-dock {
+  position: fixed;
+  z-index: 30;
+  right: 20px;
+  bottom: 18px;
+  width: min(420px, calc(100vw - 32px));
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 14px;
+  padding: 8px 16px 12px;
+  border-radius: 22px;
+  border: 1px solid var(--dock-line);
+  background: var(--dock-bg);
+  color: var(--dock-ink);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 40px -20px rgb(0 0 0 / 0.45);
+}
+#app > .player-dock.is-moved {
+  right: auto;
+  bottom: auto;
+}
+#app > .player-dock[data-origin="study"] {
+  --dock-bg: color-mix(in srgb, var(--sheet) 94%, transparent);
+  --dock-ink: var(--ink);
+  --dock-muted: var(--muted);
+  --dock-line: var(--line);
+  --dock-play: var(--ink);
+  --dock-on-play: var(--bg);
+  --dock-mark: var(--accent);
+}
+#app > .player-dock[data-origin="commute"] {
+  --dock-bg: color-mix(in srgb, var(--night-2) 94%, transparent);
+  --dock-ink: var(--yuebai);
+  --dock-muted: color-mix(in srgb, var(--yuebai) 74%, var(--night));
+  --dock-line: var(--night-line);
+  --dock-play: var(--tenghuang);
+  --dock-on-play: var(--qihei);
+  --dock-mark: var(--tenghuang);
+  --ink: var(--yuebai);
+  --muted: color-mix(in srgb, var(--yuebai) 74%, var(--night));
+  --line: var(--night-line);
+  --bg: var(--night-2);
+  --sheet: var(--night-2);
+}
+:root:not([data-theme="dark"]) #app > .player-dock[data-origin="commute"] {
+  --dock-bg: color-mix(in srgb, var(--yuebai) 88%, transparent);
+  --dock-ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
+  --dock-muted: var(--dailan);
+  --dock-line: rgb(46 78 126 / 0.22);
+  --dock-mark: var(--zhe);
+  --ink: color-mix(in srgb, var(--zangqing) 70%, var(--qihei));
+  --muted: var(--dailan);
+  --line: rgb(46 78 126 / 0.22);
+  --bg: var(--yuebai);
+  --sheet: var(--yuebai);
+}
+.dock-bar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 34px;
+}
+.dock-grip {
+  flex: none;
+  width: 34px;
+  height: 22px;
+  border-radius: 6px;
+  background: radial-gradient(
+      circle,
+      var(--dock-muted) 1.4px,
+      transparent 1.8px
+    )
+    center / 7px 7px;
+  cursor: grab;
+  touch-action: none;
+}
+.is-dragging .dock-grip {
+  cursor: grabbing;
+}
+.dock-return {
+  margin-left: auto;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--dock-line);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dock-mark);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.dock-return:hover {
+  background: var(--dock-mark);
+  color: var(--dock-bg);
+}
+.dock-close {
+  width: 32px;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--dock-muted);
+  font-size: 18px;
+  line-height: 1;
+}
+#app > .player-dock .dock-title {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: var(--text-control);
+}
+#app > .player-dock #track-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-decoration: none;
+  font-weight: 700;
+}
+#app > .player-dock #track-number {
+  font: italic 14px var(--serif);
+  color: var(--dock-mark);
+}
+#app > .player-dock .play-button {
+  background: var(--dock-play);
+  color: var(--dock-on-play);
+}
+#app > .player-dock .timeline input {
+  accent-color: var(--dock-mark);
+}
+#app > .player-dock .player-options {
+  bottom: 48px;
+}
+@media (max-width: 800px) {
+  #app > .player-dock {
+    left: 8px;
+    right: 8px;
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: auto;
+    padding: 6px 12px 8px;
+  }
+  #app > .player-dock.is-moved {
+    right: auto;
+    width: min(420px, calc(100vw - 16px));
+  }
+}

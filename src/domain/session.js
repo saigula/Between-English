@@ -1,10 +1,13 @@
-export const STAGES = ["先听", "读懂", "再听", "背下来"];
+import { wordContextKey } from "./learning.js";
+
+export const STAGES = ["先听", "读懂", "再听", "背诵"];
 export const emptyState = () => ({
   version: 2,
   active: null,
   sessions: {},
   clips: [],
   words: [],
+  wordContexts: [],
 });
 export const emptySession = () => ({
   position: 0,
@@ -14,6 +17,7 @@ export const emptySession = () => ({
   drafts: {},
   events: [],
   marks: [],
+  listenRanges: [],
   companion: false,
   showTranscript: true,
 });
@@ -37,6 +41,21 @@ export function validateState(value, catalog) {
   const ids = catalog.map((c) => c.id);
   if (value.active !== null && !ids.includes(value.active))
     throw Error("备份中的篇目不可用");
+  if (
+    value.reviewPrompts !== undefined &&
+    typeof value.reviewPrompts !== "boolean"
+  )
+    throw Error("复习提示选项无效");
+  if (value.prefs !== undefined) {
+    const p = value.prefs;
+    if (
+      !record(p) ||
+      Object.keys(p).some((k) => !["realm", "mascot"].includes(k)) ||
+      (p.realm !== undefined && !["study", "commute"].includes(p.realm)) ||
+      (p.mascot !== undefined && typeof p.mascot !== "boolean")
+    )
+      throw Error("偏好设置无效");
+  }
   for (const [id, s] of Object.entries(value.sessions)) {
     const c = catalog.find((c) => c.id === id);
     if (
@@ -76,6 +95,23 @@ export function validateState(value, catalog) {
         seenMarks.add(`${m.start}:${m.end}`);
       }
     }
+    if (s.listenRanges !== undefined) {
+      if (!Array.isArray(s.listenRanges) || s.listenRanges.length > 5000)
+        throw Error("收听区间无效");
+      let previousEnd = 0;
+      for (const range of s.listenRanges) {
+        if (
+          !record(range) ||
+          !Number.isFinite(range.start) ||
+          !Number.isFinite(range.end) ||
+          range.start < previousEnd ||
+          range.end <= range.start ||
+          range.end > c.duration
+        )
+          throw Error("收听区间无效");
+        previousEnd = range.end;
+      }
+    }
     for (const [p, d] of Object.entries(s.drafts))
       if (
         !/^(0|[1-9]\d*)$/.test(p) ||
@@ -99,6 +135,9 @@ export function validateState(value, catalog) {
           "word-open",
           "companion",
           "play-range",
+          "comprehension-reveal",
+          "output-skip",
+          "review",
         ].includes(e.type) ||
         !Number.isFinite(e.at) ||
         e.at < 0 ||
@@ -119,6 +158,84 @@ export function validateState(value, catalog) {
       ))
   )
     throw Error("生词记录无效");
+  if (value.wordContexts !== undefined) {
+    if (!Array.isArray(value.wordContexts) || value.wordContexts.length > 10000)
+      throw Error("语境生词记录无效");
+    const seenContexts = new Set();
+    for (const entry of value.wordContexts) {
+      if (!record(entry)) throw Error("语境生词记录无效");
+      const chapter = catalog.find((c) => c.id === entry.chapter);
+      const key = wordContextKey(entry);
+      if (
+        !chapter ||
+        !index(entry.paragraph, paragraphCount(chapter)) ||
+        typeof entry.word !== "string" ||
+        !/^[a-z]+(?:'[a-z]+)?$/.test(entry.word) ||
+        entry.word.length > 80 ||
+        (entry.offset !== undefined &&
+          (!Number.isInteger(entry.offset) ||
+            entry.offset < 0 ||
+            entry.offset > 20000)) ||
+        !text(entry.sourceQuote) ||
+        !entry.sourceQuote.trim() ||
+        !new RegExp(`\\b${entry.word}\\b`).test(
+          entry.sourceQuote.toLowerCase().replaceAll("’", "'"),
+        ) ||
+        (entry.sourceSentence !== undefined &&
+          (!text(entry.sourceSentence) ||
+            !entry.sourceSentence.trim() ||
+            !entry.sourceSentence.includes(entry.sourceQuote) ||
+            (chapter.paragraphs &&
+              !chapter.paragraphs[entry.paragraph].includes(
+                entry.sourceSentence,
+              )))) ||
+        !(
+          entry.meaning === null ||
+          (text(entry.meaning) && entry.meaning.trim())
+        ) ||
+        !(
+          entry.partOfSpeech === null ||
+          (text(entry.partOfSpeech) && entry.partOfSpeech.trim())
+        ) ||
+        !(
+          entry.senseId === null ||
+          (typeof entry.senseId === "string" &&
+            /^[a-z0-9:-]{1,120}$/.test(entry.senseId))
+        ) ||
+        !Number.isFinite(entry.addedAt) ||
+        entry.addedAt < 0 ||
+        seenContexts.has(key) ||
+        (chapter.paragraphs &&
+          !chapter.paragraphs[entry.paragraph].includes(entry.sourceQuote))
+      )
+        throw Error("语境生词记录无效");
+      if (entry.offset !== undefined && chapter.paragraphs) {
+        const paragraph = chapter.paragraphs[entry.paragraph];
+        const actual = [...paragraph.matchAll(/[A-Za-z]+(?:[’'][A-Za-z]+)?/g)]
+          .find((match) => match.index === entry.offset)?.[0]
+          .toLowerCase()
+          .replaceAll("’", "'");
+        if (
+          !(
+            actual === entry.word ||
+            (actual?.endsWith("'s") && actual.slice(0, -2) === entry.word)
+          )
+        )
+          throw Error("语境生词位置无效");
+        let start = paragraph.indexOf(entry.sourceQuote);
+        while (
+          start >= 0 &&
+          !(
+            entry.offset >= start &&
+            entry.offset < start + entry.sourceQuote.length
+          )
+        )
+          start = paragraph.indexOf(entry.sourceQuote, start + 1);
+        if (start < 0) throw Error("语境生词位置无效");
+      }
+      seenContexts.add(key);
+    }
+  }
   const seen = new Set();
   for (const c of value.clips) {
     if (!record(c)) throw Error("摘录记录无效");
@@ -158,9 +275,61 @@ export function migrateV1(raw, catalog) {
 export function sessionFor(state, id) {
   const s = (state.sessions[id] ||= emptySession());
   s.marks ||= [];
+  s.listenRanges ||= [];
   s.companion ??= false;
   s.showTranscript ??= true;
   return s;
+}
+
+export function mergeListeningRange(session, start, end, duration) {
+  if (
+    !Number.isFinite(duration) ||
+    duration <= 0 ||
+    !Number.isFinite(start) ||
+    !Number.isFinite(end) ||
+    start < 0 ||
+    end <= start ||
+    end > duration
+  )
+    return false;
+  const ranges = [...(session.listenRanges || []), { start, end }].sort(
+    (a, b) => a.start - b.start,
+  );
+  const merged = [];
+  for (const range of ranges) {
+    const last = merged.at(-1);
+    if (last && range.start <= last.end)
+      last.end = Math.max(last.end, range.end);
+    else merged.push({ ...range });
+  }
+  if (merged.length > 5000) return false;
+  session.listenRanges = merged;
+  return true;
+}
+
+export function hasListenedFully(session, duration) {
+  if (!Number.isFinite(duration) || duration <= 0) return false;
+  const ranges = session.listenRanges;
+  if (!Array.isArray(ranges) || !ranges.length || ranges.length > 5000)
+    return false;
+  // Native event sampling may miss a fraction of a second at either edge.
+  // Interior gaps remain unheard even when they are equally small.
+  const edgeTolerance = Math.min(0.25, duration / 100);
+  let end = 0;
+  for (const [i, range] of ranges.entries()) {
+    if (
+      !record(range) ||
+      !Number.isFinite(range.start) ||
+      !Number.isFinite(range.end) ||
+      range.start < 0 ||
+      range.end <= range.start ||
+      range.end > duration ||
+      range.start > (i === 0 ? edgeTolerance : end)
+    )
+      return false;
+    end = Math.max(end, range.end);
+  }
+  return end >= duration - edgeTolerance;
 }
 export function saveAttempt(session, at) {
   if (!Number.isFinite(at) || at < 0) throw Error("尝试时间无效");
@@ -176,4 +345,10 @@ export function toggleClip(state, chapter, paragraph) {
   );
   if (i < 0) state.clips.push({ chapter, paragraph });
   else state.clips.splice(i, 1);
+}
+
+// 可选偏好：上次使用的板块与是否显示吉祥物。只记录用户的实际选择。
+export function setPref(state, key, value) {
+  state.prefs = { ...(state.prefs || {}), [key]: value };
+  return state;
 }

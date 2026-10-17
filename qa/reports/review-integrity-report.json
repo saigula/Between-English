@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cases": [
+    "help-actions",
+    "panel-history",
+    "late-review-play"
+  ],
+  "errors": [],
+  "limits": [
+    "Isolated Chromium regression, not device or screen reader acceptance.",
+    "Native play is called; one returned Promise is delayed to test cancellation."
+  ]
+}

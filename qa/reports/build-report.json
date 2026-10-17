@@ -2,14 +2,14 @@
   "version": 1,
   "chapters": 17,
   "contentHashesVerified": 18,
-  "portableFilesVerified": 46,
+  "portableFilesVerified": 49,
   "budgets": {
     "htmlBytes": 4096,
-    "startupScriptBytes": 102400,
-    "stylesheetBytes": 102400
+    "startupScriptBytes": 147456,
+    "stylesheetBytes": 122880
   },
   "artwork": {
-    "version": 1,
+    "version": 2,
     "sourcePath": "assets/art/listening-portal.png",
     "sourceSha256": "7e26f2eedeb9fe2b9a8d262c87f645274efdad8a441c45a675e767513f7230dd",
     "publishedPath": "build/art/listening-portal.8d789a5dc3a3cba8.webp",
@@ -21,17 +21,64 @@
     "rgbaSha256": "2076787c923ab76eec4e0e129085b9c1c2adf9bd6f22992277ecd402844a3980",
     "pixelEquality": true,
     "sourceBytes": 3019665,
-    "publishedBytes": 1853822
+    "publishedBytes": 1853822,
+    "resize": "lanczos",
+    "variants": [
+      {
+        "width": 480,
+        "height": 320,
+        "path": "build/art/listening-portal-480.90f7b0a85a895250.webp",
+        "sha256": "90f7b0a85a895250bc353f81c88d717045b3f4e2546406d300f95db6ef0fee01",
+        "rgbaSha256": "138e86d67ad0bd2a55f1b6082f139633c541df54e1e417928bceeeeda8dc5d59",
+        "bytes": 163878,
+        "resizedPixelEquality": true
+      },
+      {
+        "width": 800,
+        "height": 533,
+        "path": "build/art/listening-portal-800.d0bff03cbea974ec.webp",
+        "sha256": "d0bff03cbea974ec8c315488200e7b98daaafae826c69b17e91e2cc6ecdb56db",
+        "rgbaSha256": "15da131e308735945ebaca156631d3b283d72e8ab5850ca648b7beea08452baa",
+        "bytes": 477816,
+        "resizedPixelEquality": true
+      },
+      {
+        "width": 1200,
+        "height": 800,
+        "path": "build/art/listening-portal-1200.bbb57ba837363f74.webp",
+        "sha256": "bbb57ba837363f740c2828cfbf5b4659d49ea4a9dbd32e54069f1596c2ccb3f9",
+        "rgbaSha256": "01caf73b9a14527290a7f93574ba70c6ca1b9361e81fa3f860de2c2b108c1fa6",
+        "bytes": 1124744,
+        "resizedPixelEquality": true
+      }
+    ]
   },
   "summary": {
-    "entryBytes": 1043,
-    "startupScriptBytes": 72870,
-    "stylesheetBytes": 60031,
-    "startupCodeBytes": 133944,
-    "portalImageBytes": 1853822,
+    "entryBytes": 1048,
+    "startupScriptBytes": 134204,
+    "stylesheetBytes": 107811,
+    "startupCodeBytes": 243063,
+    "portalFullImageBytes": 1853822,
+    "portalResponsiveImages": [
+      {
+        "width": 480,
+        "bytes": 163878,
+        "path": "build/art/listening-portal-480.90f7b0a85a895250.webp"
+      },
+      {
+        "width": 800,
+        "bytes": 477816,
+        "path": "build/art/listening-portal-800.d0bff03cbea974ec.webp"
+      },
+      {
+        "width": 1200,
+        "bytes": 1124744,
+        "path": "build/art/listening-portal-1200.bbb57ba837363f74.webp"
+      }
+    ],
     "dictionaryBytes": 1237751,
-    "chapterChunksBytes": 298087,
+    "chapterChunksBytes": 892028,
     "audioBytes": 134675924,
-    "publicationBytes": 138239322
+    "publicationBytes": 140717618
   }
 }

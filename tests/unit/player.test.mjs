@@ -1,9 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createPlayer } from "../../src/infrastructure/player.js";
+import {
+  emptySession,
+  mergeListeningRange,
+  hasListenedFully,
+} from "../../src/domain/session.js";
 
 class AudioFixture extends EventTarget {
-  currentTime = 0;
+  _currentTime = 0;
   duration = NaN;
   readyState = 0;
   paused = true;
@@ -12,12 +17,30 @@ class AudioFixture extends EventTarget {
   plays = 0;
   loads = 0;
   error = null;
+  seeking = false;
+  ended = false;
   constructor() {
     super();
     AudioFixture.current = this;
   }
   emit(name) {
     this.dispatchEvent(new Event(name));
+  }
+  get currentTime() {
+    return this._currentTime;
+  }
+  set currentTime(value) {
+    this._currentTime = value;
+    this.seeking = true;
+    this.emit("seeking");
+    this.seeking = false;
+    this.ended = false;
+    this.emit("seeked");
+  }
+  advance(seconds, wallSeconds = seconds / this.playbackRate, emit = true) {
+    this.clock(wallSeconds);
+    this._currentTime += seconds;
+    if (emit) this.emit("timeupdate");
   }
   metadata(duration) {
     this.duration = duration;
@@ -27,14 +50,18 @@ class AudioFixture extends EventTarget {
   load() {
     this.loads++;
     this.error = null;
-    this.currentTime = 0;
+    this._currentTime = 0;
     this.duration = NaN;
     this.readyState = 0;
+    this.emit("emptied");
   }
   async play() {
     this.plays++;
     this.paused = false;
+    this.ended = false;
+    this.readyState = 4;
     this.emit("play");
+    this.emit("playing");
   }
   pause() {
     const wasPlaying = !this.paused;
@@ -49,17 +76,32 @@ function fixture(t) {
   const previous = globalThis.Audio;
   globalThis.Audio = AudioFixture;
   const updates = [],
-    saves = [];
+    saves = [],
+    listens = [],
+    sessions = {};
+  let clock = 0;
+  t.mock.method(performance, "now", () => clock);
   const player = createPlayer(
     (s) => updates.push(s),
     (id, position) => saves.push({ id, position }),
+    (id, start, end) => {
+      listens.push({ id, start, end });
+      mergeListeningRange(
+        (sessions[id] ||= emptySession()),
+        start,
+        end,
+        audio.duration,
+      );
+    },
   );
+  const audio = AudioFixture.current;
+  audio.clock = (seconds) => (clock += seconds * 1000);
   t.after(() => {
     player.reset();
     if (previous === undefined) delete globalThis.Audio;
     else globalThis.Audio = previous;
   });
-  return { player, audio: AudioFixture.current, updates, saves };
+  return { player, audio, updates, saves, listens, sessions };
 }
 const chapter = { id: "a", duration: 100, audio: "assets/a.mp3" };
 
@@ -152,4 +194,186 @@ test("range playback stops at its end, replays, and rejects unavailable ranges",
   assert.equal(updates.at(-1).range, null);
   assert.equal(updates.at(-1).message, "");
   player.pause();
+});
+
+test("repeat stays within the selected range and resets on full playback or chapter change", async (t) => {
+  const { player, audio, updates } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.playRange(10, 20);
+  player.toggleRangeLoop();
+  audio.currentTime = 20.1;
+  audio.emit("timeupdate");
+  assert.equal(audio.currentTime, 10);
+  assert.equal(audio.paused, false);
+  assert.equal(audio.loop, false);
+  assert.equal(updates.at(-1).rangeLoop, true);
+  player.toggleRangeLoop();
+  audio.currentTime = 20;
+  audio.emit("timeupdate");
+  assert.equal(audio.paused, true);
+  player.clearRange();
+  assert.equal(updates.at(-1).rangeLoop, false);
+  await player.playRange(90, 100);
+  player.toggleRangeLoop();
+  audio.paused = true;
+  audio.currentTime = 100;
+  audio.emit("ended");
+  await Promise.resolve();
+  assert.equal(audio.currentTime, 90);
+  assert.equal(audio.paused, false);
+  player.load({ ...chapter, id: "b" });
+  assert.equal(updates.at(-1).range, null);
+  assert.equal(updates.at(-1).rangeLoop, false);
+});
+
+test("source replay waits for native metadata and fails on an audio error", async (t) => {
+  const { player, audio } = fixture(t);
+  player.load(chapter);
+  const loading = player.whenReady();
+  audio.metadata(100);
+  await loading;
+  player.load({ ...chapter, id: "b" });
+  const failed = player.whenReady();
+  audio.error = { code: 4 };
+  audio.emit("error");
+  await assert.rejects(failed, /未能加载/);
+});
+
+test("seeking to the end or receiving ended alone never proves a full listen", async (t) => {
+  const { player, audio, sessions, listens } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  player.seek(100);
+  audio.paused = true;
+  audio.ended = true;
+  audio.emit("ended");
+  assert.deepEqual(listens, []);
+  assert.equal(hasListenedFully(sessions.a || emptySession(), 100), false);
+  player.seek(0);
+  await player.toggle();
+  audio._currentTime = 100; // A discontinuity before a queued seek event.
+  audio.emit("timeupdate");
+  audio.emit("ended");
+  assert.deepEqual(listens, []);
+});
+
+test("a play request without native playing does not create listening evidence", (t) => {
+  const { player, audio, listens } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  audio.paused = false;
+  audio.readyState = 4;
+  audio.emit("play");
+  audio.advance(100);
+  audio.paused = true;
+  audio.ended = true;
+  audio.emit("ended");
+  assert.deepEqual(listens, []);
+});
+
+test("real continuous playback accumulates across route reloads and native ending", async (t) => {
+  const { player, audio, sessions } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.toggle();
+  audio.advance(40);
+  player.load(chapter, 0); // Revisiting the room must preserve current playback.
+  assert.equal(audio.loads, 1);
+  audio.advance(59.9);
+  audio.advance(0.1, 0.1, false);
+  audio.paused = true;
+  audio.ended = true;
+  audio.emit("ended");
+  assert.deepEqual(sessions.a.listenRanges, [{ start: 0, end: 100 }]);
+  assert.equal(hasListenedFully(sessions.a, 100), true);
+});
+
+test("seek gaps remain unheard while replaying them can complete coverage", async (t) => {
+  const { player, audio, sessions } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.toggle();
+  audio.advance(20);
+  audio.currentTime = 50; // Native seeking/seeked also reset continuity.
+  audio.advance(50);
+  assert.deepEqual(sessions.a.listenRanges, [
+    { start: 0, end: 20 },
+    { start: 50, end: 100 },
+  ]);
+  assert.equal(hasListenedFully(sessions.a, 100), false);
+  player.seek(20);
+  audio.advance(30);
+  assert.equal(hasListenedFully(sessions.a, 100), true);
+});
+
+test("native playback rate changes and final flush or pause retain actual advance", async (t) => {
+  const { player, audio, sessions } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.toggle();
+  audio.advance(15, 15, false);
+  audio.playbackRate = 1.5;
+  audio.emit("ratechange");
+  audio.advance(30, 20);
+  player.rate(0.75);
+  audio.emit("ratechange");
+  audio.advance(30, 40, false);
+  player.flush();
+  assert.deepEqual(sessions.a.listenRanges, [{ start: 0, end: 75 }]);
+  audio.advance(25, 25 / 0.75, false);
+  audio.pause();
+  assert.equal(hasListenedFully(sessions.a, 100), true);
+});
+
+test("range repetition and replay jumps count the played range without filling outside it", async (t) => {
+  const { player, audio, sessions } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.playRange(10, 20);
+  player.toggleRangeLoop();
+  audio.advance(10);
+  assert.equal(audio.currentTime, 10);
+  audio.advance(10);
+  assert.deepEqual(sessions.a.listenRanges, [{ start: 10, end: 20 }]);
+  assert.equal(hasListenedFully(sessions.a, 100), false);
+  player.toggleRangeLoop();
+  audio.advance(10);
+  assert.equal(audio.paused, true);
+  await player.toggle();
+  audio.advance(5);
+  player.pause();
+  assert.deepEqual(sessions.a.listenRanges, [{ start: 10, end: 20 }]);
+});
+
+test("waiting and chapter replacement cannot attribute gaps or old audio to a new chapter", async (t) => {
+  const { player, audio, sessions, listens } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  await player.toggle();
+  audio.advance(10);
+  audio.emit("waiting");
+  audio.advance(20); // No native playing event means no listening evidence.
+  audio.emit("playing");
+  audio.advance(10);
+  player.load({ ...chapter, id: "b" }, 60);
+  audio.readyState = 4;
+  audio.duration = 100;
+  audio._currentTime = 90;
+  audio.emit("playing");
+  audio.emit("timeupdate");
+  player.flush();
+  assert.equal(
+    listens.some(({ id }) => id === "b"),
+    false,
+  );
+  assert.deepEqual(sessions.a.listenRanges, [
+    { start: 0, end: 10 },
+    { start: 30, end: 40 },
+  ]);
+  audio.metadata(100);
+  await player.toggle();
+  audio.advance(40);
+  assert.deepEqual(sessions.b.listenRanges, [{ start: 60, end: 100 }]);
+  assert.equal(hasListenedFully(sessions.b, 100), false);
 });

@@ -24,20 +24,41 @@ export function parseRoute(hash, catalog) {
         : "all",
       q: (params.get("q") || "").slice(0, 120),
       started: params.get("started") === "yes",
+      view: params.get("view") === "covers" ? "covers" : "list",
     };
   if (name === "notebook")
     return {
       name,
-      view: ["notes", "attempts"].includes(params.get("view"))
+      view: ["words", "notes", "attempts"].includes(params.get("view"))
         ? params.get("view")
         : "clips",
     };
-  if (["library", "about", "ui", "welcome"].includes(name) || !name)
+  if (name === "commute") {
+    if (!id) return { name };
+    if (catalog.some((c) => c.id === id)) return { name, id };
+    return { name: "missing" };
+  }
+  if (["ui", "colors"].includes(name)) return { name: "colors" };
+  if (["library", "about", "welcome"].includes(name) || !name)
     return { name: name || "welcome" };
   if (["room", "story"].includes(name) && catalog.some((c) => c.id === id)) {
-    const raw = params.get("passage");
-    const passage = raw !== null && /^\d+$/.test(raw) ? Number(raw) : null;
-    return { name, id, passage };
+    const readIndex = (key) => {
+      const raw = params.get(key);
+      return raw !== null &&
+        /^(0|[1-9]\d*)$/.test(raw) &&
+        Number.isSafeInteger(Number(raw))
+        ? Number(raw)
+        : null;
+    };
+    const stage = readIndex("stage");
+    return {
+      name,
+      id,
+      passage: readIndex("passage"),
+      paragraph: readIndex("paragraph"),
+      stage: stage !== null && stage < 4 ? stage : null,
+      review: params.get("review") === "yes",
+    };
   }
   return { name: "missing" };
 }

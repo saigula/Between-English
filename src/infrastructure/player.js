@@ -1,4 +1,4 @@
-export function createPlayer(onUpdate, onSave) {
+export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   const audio = new Audio();
   audio.preload = "metadata";
   let chapter = null,
@@ -7,10 +7,61 @@ export function createPlayer(onUpdate, onSave) {
     persisted = 0,
     ready = false,
     range = null,
-    rangeTimer = null;
+    rangeLoop = false,
+    rangeTimer = null,
+    listenSample = null;
+  const canListen = () =>
+    chapter &&
+    ready &&
+    audio.readyState >= 3 &&
+    !audio.paused &&
+    !audio.seeking &&
+    !audio.ended;
+  const listeningPosition = () =>
+    Math.min(audio.currentTime, chapter.duration, range?.end ?? Infinity);
+  function beginListening() {
+    listenSample = canListen()
+      ? {
+          id: chapter.id,
+          position: listeningPosition(),
+          clock: performance.now(),
+          rate: audio.playbackRate,
+        }
+      : null;
+  }
+  function sampleListening() {
+    if (!listenSample) return;
+    if (!chapter || !ready || audio.seeking || listenSample.id !== chapter.id) {
+      listenSample = null;
+      return;
+    }
+    const position = listeningPosition();
+    const clock = performance.now();
+    const elapsed = (clock - listenSample.clock) / 1000;
+    const advance = position - listenSample.position;
+    // A seek must never turn skipped media into listening evidence. Native
+    // seeking events and our own seeks reset this anchor; the clock also
+    // rejects position discontinuities arriving before those native events.
+    if (
+      Number.isFinite(position) &&
+      elapsed >= 0 &&
+      advance > 0 &&
+      advance <= elapsed * listenSample.rate + 0.1
+    )
+      onListen(chapter.id, listenSample.position, position);
+    listenSample = canListen()
+      ? { id: chapter.id, position, clock, rate: audio.playbackRate }
+      : null;
+  }
+  function seekNative(position) {
+    sampleListening();
+    listenSample = null;
+    audio.currentTime = position;
+  }
   const update = () =>
     onUpdate({
       chapter,
+      ready,
       position: ready ? audio.currentTime : pending,
       duration: Number.isFinite(audio.duration)
         ? audio.duration
@@ -19,10 +70,12 @@ export function createPlayer(onUpdate, onSave) {
       rate: audio.playbackRate,
       loop: audio.loop,
       range,
+      rangeLoop,
       message,
     });
   function clearRange() {
     range = null;
+    rangeLoop = false;
     clearTimeout(rangeTimer);
     message = "";
   }
@@ -31,8 +84,16 @@ export function createPlayer(onUpdate, onSave) {
     if (!range || audio.paused) return;
     const remaining = range.end - audio.currentTime;
     if (remaining <= 0.025) {
-      audio.pause();
-      audio.currentTime = range.end;
+      if (rangeLoop) {
+        seekNative(range.start);
+        rangeTimer = setTimeout(
+          guardRange,
+          ((range.end - range.start) / audio.playbackRate) * 1000,
+        );
+      } else {
+        audio.pause();
+        seekNative(range.end);
+      }
       update();
     } else
       rangeTimer = setTimeout(
@@ -43,10 +104,20 @@ export function createPlayer(onUpdate, onSave) {
   audio.addEventListener("loadedmetadata", () => {
     ready = audio.readyState >= 1;
     if (!ready) return;
-    audio.currentTime = Math.min(pending, audio.duration);
+    seekNative(Math.min(pending, audio.duration));
     update();
   });
+  audio.addEventListener("playing", beginListening);
+  audio.addEventListener("seeking", () => (listenSample = null));
+  audio.addEventListener("seeked", beginListening);
+  audio.addEventListener("waiting", () => {
+    sampleListening();
+    listenSample = null;
+  });
+  for (const event of ["emptied", "abort"])
+    audio.addEventListener(event, () => (listenSample = null));
   audio.addEventListener("timeupdate", () => {
+    sampleListening();
     guardRange();
     update();
     if (ready && Math.abs(audio.currentTime - persisted) > 5) {
@@ -55,14 +126,30 @@ export function createPlayer(onUpdate, onSave) {
         onSave(chapter.id, audio.currentTime);
     }
   });
+  audio.addEventListener("ended", async () => {
+    sampleListening();
+    listenSample = null;
+    if (!range || !rangeLoop) return;
+    seekNative(range.start);
+    try {
+      await audio.play();
+    } catch {
+      message = "片段暂时无法重复播放，请重试";
+    }
+    update();
+  });
   for (const event of ["play", "pause", "ended", "ratechange"])
     audio.addEventListener(event, () => {
+      if (event === "pause" || event === "ratechange") sampleListening();
+      if (event === "pause") listenSample = null;
       guardRange();
       update();
       if (chapter && ready && audio.readyState >= 1)
         onSave(chapter.id, audio.currentTime);
     });
   audio.addEventListener("error", () => {
+    sampleListening();
+    listenSample = null;
     message =
       "音频无法读取。请确认 assets 文件夹与应用一同保留，再重新进入篇目。";
     update();
@@ -73,6 +160,8 @@ export function createPlayer(onUpdate, onSave) {
         if (!audio.error) return;
         position = ready ? audio.currentTime : pending;
       }
+      sampleListening();
+      listenSample = null;
       if (chapter && ready && audio.readyState >= 1)
         onSave(chapter.id, audio.currentTime);
       clearRange();
@@ -98,7 +187,7 @@ export function createPlayer(onUpdate, onSave) {
           (audio.currentTime >= range.end - 0.05 ||
             audio.currentTime < range.start)
         )
-          audio.currentTime = range.start;
+          seekNative(range.start);
         message = "";
         try {
           await audio.play();
@@ -108,6 +197,29 @@ export function createPlayer(onUpdate, onSave) {
         }
         update();
       }
+    },
+    whenReady() {
+      const id = chapter?.id;
+      if (ready) return Promise.resolve();
+      return new Promise((resolve, reject) => {
+        const finish = () => {
+          if (chapter?.id !== id || audio.error)
+            done(Error("音频未能加载，请重试。"));
+          else if (ready) done();
+        };
+        const done = (error) => {
+          clearTimeout(timeout);
+          audio.removeEventListener("loadedmetadata", finish);
+          audio.removeEventListener("error", finish);
+          error ? reject(error) : resolve();
+        };
+        const timeout = setTimeout(
+          () => done(Error("音频读取超时，请重试。")),
+          20000,
+        );
+        audio.addEventListener("loadedmetadata", finish);
+        audio.addEventListener("error", finish);
+      });
     },
     async playRange(start, end) {
       if (
@@ -129,7 +241,7 @@ export function createPlayer(onUpdate, onSave) {
       const nextRange = { start, end: Math.min(end, audio.duration) };
       if (start >= nextRange.end) return;
       range = nextRange;
-      audio.currentTime = start;
+      seekNative(start);
       let played = false;
       try {
         await audio.play();
@@ -148,6 +260,13 @@ export function createPlayer(onUpdate, onSave) {
       clearRange();
       update();
     },
+    toggleRangeLoop() {
+      if (!range) return;
+      rangeLoop = !rangeLoop;
+      message = rangeLoop ? "重复当前片段" : "片段播放，到结尾自动停止";
+      guardRange();
+      update();
+    },
     get position() {
       return ready ? audio.currentTime : pending;
     },
@@ -158,7 +277,7 @@ export function createPlayer(onUpdate, onSave) {
         pending = Math.max(0, Math.min(position, chapter.duration));
         update();
       } else if (Number.isFinite(audio.duration)) {
-        audio.currentTime = Math.max(0, Math.min(position, audio.duration));
+        seekNative(Math.max(0, Math.min(position, audio.duration)));
         if (chapter && audio.readyState >= 1)
           onSave(chapter.id, audio.currentTime);
         update();
@@ -168,7 +287,11 @@ export function createPlayer(onUpdate, onSave) {
       this.seek(this.position + delta);
     },
     rate(value) {
-      if ([0.75, 1, 1.25, 1.5].includes(value)) audio.playbackRate = value;
+      if ([0.75, 1, 1.25, 1.5].includes(value)) {
+        sampleListening();
+        audio.playbackRate = value;
+        if (listenSample) listenSample.rate = value;
+      }
     },
     loop() {
       clearRange();
@@ -176,6 +299,8 @@ export function createPlayer(onUpdate, onSave) {
       update();
     },
     reset() {
+      sampleListening();
+      listenSample = null;
       clearRange();
       ready = false;
       audio.pause();
@@ -184,9 +309,12 @@ export function createPlayer(onUpdate, onSave) {
       audio.load();
     },
     pause() {
+      sampleListening();
+      listenSample = null;
       audio.pause();
     },
     flush() {
+      sampleListening();
       if (chapter && ready && audio.readyState >= 1)
         onSave(chapter.id, audio.currentTime);
     },

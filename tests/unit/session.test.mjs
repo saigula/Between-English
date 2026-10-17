@@ -16,6 +16,10 @@ import {
   activeParagraph,
   markAt,
   wordKey,
+  contextFor,
+  wordContextKey,
+  toggleWordContext,
+  sourceQuoteFor,
 } from "../../src/domain/learning.js";
 import { createStorage, KEY } from "../../src/infrastructure/storage.js";
 import { parseRoute } from "../../src/app/router.js";
@@ -412,4 +416,243 @@ test("every chapter retains new records, first recall and actual help events acr
     assert.equal(loaded.state.sessions[c.id].drafts[0].first, "first");
   assert.equal(wordKey("Alice’s", { alice: {} }), "alice");
   assert.equal(wordKey("Rabbit", { rabbit: {} }), "rabbit");
+});
+
+test("context vocabulary preserves source and selected senses without changing legacy words", () => {
+  const chapters = JSON.parse(readFileSync("data/chapters.json"));
+  const editorial = JSON.parse(readFileSync("data/learning-editorial.json"));
+  const state = emptyState();
+  state.words.push("bank");
+  state.reviewPrompts = false;
+  for (const c of chapters) {
+    const annotation = editorial[c.id].contexts[0];
+    const entry = {
+      chapter: c.id,
+      paragraph: annotation.paragraph,
+      sourceQuote: annotation.quote,
+      sourceSentence: c.paragraphs[annotation.paragraph],
+      word: annotation.word,
+      meaning: annotation.meaning,
+      partOfSpeech: annotation.partOfSpeech,
+      senseId: annotation.id,
+      addedAt: 1,
+    };
+    assert.equal(toggleWordContext(state, entry), true);
+    assert.equal(toggleWordContext(state, entry), false);
+    assert.equal(toggleWordContext(state, entry), true);
+  }
+  const disk = memory();
+  const repo = createStorage(chapters, disk);
+  assert(repo.save(state));
+  assert.deepEqual(createStorage(chapters, disk).state, state);
+  assert.deepEqual(state.words, ["bank"]);
+  const entry = state.wordContexts[0];
+  for (const change of [
+    { chapter: "missing" },
+    { paragraph: -1 },
+    { sourceQuote: "Invented text" },
+    { sourceSentence: "Invented text" },
+    { meaning: 3 },
+    { senseId: "<script>" },
+    { addedAt: NaN },
+  ])
+    assert.throws(() =>
+      validateState(
+        { ...state, wordContexts: [{ ...entry, ...change }] },
+        chapters,
+      ),
+    );
+  assert.throws(() =>
+    validateState({ ...state, wordContexts: [entry, entry] }, chapters),
+  );
+  assert.throws(() =>
+    validateState({ ...state, reviewPrompts: "false" }, chapters),
+  );
+  const legacy = { ...state };
+  delete legacy.wordContexts;
+  delete legacy.reviewPrompts;
+  assert.doesNotThrow(() => validateState(legacy, chapters));
+});
+
+test("same word in different contexts never inherits another occurrence's meaning", () => {
+  const chapter = {
+    paragraphs: ["Watch the river from the bank; the bank lent me money."],
+    learning: {
+      contexts: [
+        { word: "bank", paragraph: 0, quote: "from the bank", meaning: "河岸" },
+        {
+          word: "bank",
+          paragraph: 0,
+          quote: "bank lent me money",
+          meaning: "银行",
+        },
+      ],
+    },
+  };
+  assert.equal(contextFor(chapter, 0, "bank"), null);
+  assert.equal(contextFor(chapter, 0, "bank", 25).meaning, "河岸");
+  assert.equal(contextFor(chapter, 0, "bank", 35).meaning, "银行");
+  assert.equal(contextFor(chapter, 0, "watch", 0), null);
+  const state = emptyState();
+  const first = {
+    chapter: "alice-1",
+    paragraph: 0,
+    word: "bank",
+    sourceQuote: "from the bank",
+  };
+  const second = { ...first, sourceQuote: "bank lent me money" };
+  toggleWordContext(state, first);
+  toggleWordContext(state, second);
+  assert.equal(state.wordContexts.length, 2);
+  assert.notEqual(wordContextKey(first), wordContextKey(second));
+});
+
+test("real repeated words retain independent occurrence positions and immutable first recall", () => {
+  const chapters = JSON.parse(readFileSync("data/chapters.json"));
+  const chapter = chapters[0];
+  const paragraph = chapter.paragraphs[8];
+  const offsets = [...paragraph.matchAll(/\bright\b/g)].map((m) => m.index);
+  assert.equal(offsets.length, 2);
+  const records = offsets.map((offset, i) => ({
+    chapter: chapter.id,
+    paragraph: 8,
+    word: "right",
+    offset,
+    sourceQuote: sourceQuoteFor(paragraph, offset),
+    sourceSentence: paragraph,
+    meaning: i === 0 ? "径直" : "正确的",
+    partOfSpeech: i === 0 ? "副词" : "形容词",
+    senseId: null,
+    addedAt: 1,
+  }));
+  for (const entry of records) {
+    assert(paragraph.includes(entry.sourceQuote));
+    assert(entry.sourceQuote.includes("right"));
+  }
+  assert.notEqual(records[0].sourceQuote, records[1].sourceQuote);
+  assert.notEqual(
+    wordContextKey({ ...records[0], sourceQuote: paragraph }),
+    wordContextKey({ ...records[1], sourceQuote: paragraph }),
+  );
+  const state = emptyState();
+  const s = sessionFor(state, chapter.id);
+  s.passage = 8;
+  s.drafts[8] = { first: null, current: "My first recall" };
+  saveAttempt(s, 1);
+  for (const entry of records) toggleWordContext(state, entry);
+  const disk = memory();
+  assert(createStorage(chapters, disk).save(state));
+  const restored = createStorage(chapters, disk).state;
+  assert.deepEqual(restored.wordContexts, records);
+  assert.equal(
+    restored.sessions[chapter.id].drafts[8].first,
+    "My first recall",
+  );
+  const metadata = chapters.map(({ paragraphs, ...c }) => ({
+    ...c,
+    paragraphCount: paragraphs.length,
+  }));
+  for (const offset of [null, true, "53", -1, 20001, offsets[0] + 0.5]) {
+    const invalid = { ...state, wordContexts: [{ ...records[0], offset }] };
+    assert.throws(() => validateState(invalid, chapters));
+    assert.throws(() => validateState(invalid, metadata));
+  }
+  for (const change of [
+    { offset: 0 },
+    { offset: offsets[0] + 1 },
+    { offset: paragraph.length },
+    { sourceQuote: records[1].sourceQuote },
+  ]) {
+    const invalid = { ...state, wordContexts: [{ ...records[0], ...change }] };
+    assert.doesNotThrow(() => validateState(invalid, metadata));
+    assert.throws(() => validateState(invalid, chapters));
+  }
+  const { offset, ...legacy } = records[0];
+  assert.doesNotThrow(() =>
+    validateState({ ...state, wordContexts: [legacy] }, chapters),
+  );
+  const segmenter = Intl.Segmenter;
+  try {
+    Intl.Segmenter = undefined;
+    const fallback = sourceQuoteFor(paragraph, offsets[1]);
+    assert(paragraph.includes(fallback) && fallback.includes("right"));
+  } finally {
+    Intl.Segmenter = segmenter;
+  }
+  assert.equal(sourceQuoteFor(paragraph, -1), "");
+  const archaic = chapters.find((c) => c.id === "alice-9").paragraphs[8];
+  assert.doesNotThrow(() =>
+    validateState(
+      {
+        ...state,
+        wordContexts: [
+          {
+            ...records[0],
+            chapter: "alice-9",
+            word: "tis",
+            offset: archaic.indexOf("Tis"),
+            sourceQuote: archaic,
+            sourceSentence: archaic,
+          },
+        ],
+      },
+      chapters,
+    ),
+  );
+});
+
+test("every chapter has source-bound teaching tasks and explicit audio review status", () => {
+  const chapters = JSON.parse(readFileSync("data/chapters.json"));
+  const editorial = JSON.parse(readFileSync("data/learning-editorial.json"));
+  const timings = JSON.parse(readFileSync("data/timings.json"));
+  for (const c of chapters) {
+    const entry = editorial[c.id];
+    const timing = timings[c.id];
+    assert(entry.passages.length);
+    assert.equal(entry.textSha256, timing.textSha256);
+    assert.equal(entry.audioSha256, timing.audioSha256);
+    assert.equal(timing.paragraphReviews.length, c.paragraphs.length);
+    assert.equal(timing.groupReviews.length, entry.groups.length);
+    for (const context of entry.contexts) {
+      assert(context.inlineMeaning.trim());
+      assert(context.inlineMeaning.length <= 12);
+    }
+    for (const p of entry.passages) {
+      assert(timing.paragraphs[p.paragraph]);
+      assert(p.objective && p.rationale && p.structure && p.listening);
+      assert(
+        p.question.prompt && p.question.answer && p.question.evidence.length,
+      );
+      for (const quote of p.question.evidence)
+        assert(c.paragraphs[p.paragraph].includes(quote));
+      for (const phrase of p.phrases)
+        assert(c.paragraphs[p.paragraph].includes(phrase.quote));
+      assert(
+        ["retell", "transfer", "shadow", "memorize"].includes(p.output.kind),
+      );
+      assert(p.output.purpose && p.output.prompt);
+      const review = timing.paragraphReviews[p.paragraph];
+      assert(["pending", "reviewed"].includes(review.status));
+      if (review.status === "pending") {
+        assert.equal(review.reviewer, null);
+        assert.equal(review.reviewedAt, null);
+        assert.equal(review.firstWordComplete, null);
+        assert.equal(review.lastWordComplete, null);
+      } else {
+        assert(review.reviewer.trim());
+        assert(Number.isFinite(Date.parse(review.reviewedAt)));
+        assert.equal(review.firstWordComplete, true);
+        assert.equal(review.lastWordComplete, true);
+      }
+    }
+  }
+  const alice = { ...chapters[0], learning: editorial["alice-1"] };
+  assert.match(contextFor(alice, 0, "bank").meaning, /河岸/);
+  assert.match(contextFor(alice, 0, "having").partOfSpeech, /动词/);
+  assert.match(contextFor(alice, 2, "watch").partOfSpeech, /名词/);
+  assert.match(contextFor(alice, 0, "tired").meaning, /厌烦/);
+  assert.equal(contextFor(alice, 0, "bank").inlineMeaning, "河岸");
+  assert.equal(contextFor(alice, 0, "having").inlineMeaning, "没事可做");
+  assert.equal(contextFor(alice, 2, "watch").inlineMeaning, "手表");
+  assert.equal(contextFor(alice, 0, "tired").inlineMeaning, "厌烦");
 });

@@ -6,6 +6,8 @@
 
 `dist` 包含 `index.html`、`build` 下当前版本的资源及清单、`assets/audio/listening` 下的录音、出处和许可证。它不需要源码、开发服务器或用户学习数据。不要只复制入口文件，也不要将工作区 `build/` 全部复制到正式站点，因为工作区会保留旧内容块供已打开的页面和开发缓存使用。
 
+原门户插画的源 PNG 保持不变；发布包保留同尺寸、RGBA 像素一致的完整无损 WebP，并附 480／800／1200 宽度派生图。首屏通过 srcset／sizes 选择实际资源，派生图与对应 Lanczos 缩放参考比较，不声称与原尺寸像素相同。真实图片、音频与首次访问加载统计见构建及交付报告，不能以 HTML 入口体积代替首屏资源成本。
+
 双击 `dist/index.html` 可离线运行。静态站点将 `dist` 作为站点目录；既可放在域名根目录，也可放在子目录，资源使用相对地址、路由使用 hash，不需要单页路由重写。服务器须提供 JS、CSS、WebP、MP3 的正确 MIME 类型，并支持音频 Range 请求；浏览器验证使用真实静态 HTTP 服务与搬到含空格路径后的 `file://` 包。
 
 ## 更新与缓存
@@ -25,4 +27,7 @@
 
 ## 证据
 
-`qa/reports/build-report.json` 记录资源体积、图像像素一致性、内容等值与预算；`architecture-report.json` 记录依赖图；`browser-report.json`、`delivery-report.json` 和 `failure-feedback-report.json` 记录各自的运行范围；`release-manifest.json` 在全部验证通过后记录源文件与发布文件哈希。详细测试边界见 `TESTING.md`。自动化工程验证不替代真人完整听审、屏幕阅读器或真实设备验收。
+`qa/reports/build-report.json` 记录资源体积、图像像素一致性、内容等值与预算；`architecture-report.json` 记录依赖图；`browser-report.json`、`delivery-report.json`、`failure-feedback-report.json`、`review-report.json`、`review-integrity-report.json` 和 `library-discovery-report.json` 记录各自的运行范围；`release-manifest.json` 在全部验证通过后记录源文件与发布文件哈希。详细测试边界见 `TESTING.md`。自动化工程验证不替代真人完整听审、屏幕阅读器或真实设备验收。
+
+
+2026-10-04：个人背诵录音使用浏览器麦克风/MediaRecorder和独立本机存储。正式网站使用HTTPS，并核验麦克风权限与录音格式；本地听读保持离线兼容，录音支持以实际浏览器能力为准。迁移/清理浏览器前，JSON听读备份与各条录音分别下载；JSON不会携带音频Blob。三端获取策略见 [AUDIO-DELIVERY.md](AUDIO-DELIVERY.md)，这份网页发布包不替代App或小程序接入与审核。

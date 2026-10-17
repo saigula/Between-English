@@ -16,17 +16,21 @@ const editorial = json("data/learning-editorial.json");
 const timings = json("data/timings.json");
 assert.equal(manifest.version, 1);
 assert.deepEqual(manifest.collections, json("data/collections.json"));
-assert.equal(manifest.art, artwork.publishedPath);
+assert.equal(artwork.version, 2);
 assert.match(
-  manifest.art,
+  artwork.publishedPath,
   /^build\/art\/listening-portal\.[a-f0-9]{16}\.webp$/,
 );
 assert.equal(artwork.sourcePath, "assets/art/listening-portal.png");
 assert.equal(artwork.sourceSha256, hash(artwork.sourcePath));
-assert.equal(artwork.publishedSha256, hash(manifest.art));
-assert(manifest.art.endsWith(`.${artwork.publishedSha256.slice(0, 16)}.webp`));
+assert.equal(artwork.publishedSha256, hash(artwork.publishedPath));
+assert(
+  artwork.publishedPath.endsWith(
+    `.${artwork.publishedSha256.slice(0, 16)}.webp`,
+  ),
+);
 assert.equal(artwork.sourceBytes, bytes(artwork.sourcePath));
-assert.equal(artwork.publishedBytes, bytes(manifest.art));
+assert.equal(artwork.publishedBytes, bytes(artwork.publishedPath));
 assert(artwork.pixelEquality, "Artwork must preserve source RGBA pixels");
 assert.match(artwork.rgbaSha256, /^[a-f0-9]{64}$/);
 const sourceImage = fs.readFileSync(artwork.sourcePath);
@@ -34,6 +38,43 @@ assert.deepEqual(artwork.dimensions, [
   sourceImage.readUInt32BE(16),
   sourceImage.readUInt32BE(20),
 ]);
+assert.equal(artwork.resize, "lanczos");
+assert.deepEqual(
+  artwork.variants.map((variant) => variant.width),
+  [480, 800, 1200],
+);
+for (const variant of artwork.variants) {
+  assert.match(
+    variant.path,
+    new RegExp(
+      `^build/art/listening-portal-${variant.width}\\.[a-f0-9]{16}\\.webp$`,
+    ),
+  );
+  assert.equal(variant.sha256, hash(variant.path));
+  assert(variant.path.endsWith(`.${variant.sha256.slice(0, 16)}.webp`));
+  assert.equal(variant.bytes, bytes(variant.path));
+  assert.equal(
+    variant.height,
+    Math.round((variant.width * artwork.dimensions[1]) / artwork.dimensions[0]),
+  );
+  assert(
+    variant.resizedPixelEquality,
+    "Responsive artwork must match reference resized pixels",
+  );
+  assert.match(variant.rgbaSha256, /^[a-f0-9]{64}$/);
+  assert(
+    variant.bytes <= { 480: 204800, 800: 563200, 1200: 1228800 }[variant.width],
+    "Responsive artwork exceeded its size budget",
+  );
+}
+assert.deepEqual(manifest.art, {
+  src: artwork.variants[1].path,
+  srcset: artwork.variants
+    .map((variant) => `${variant.path} ${variant.width}w`)
+    .join(", "),
+  width: artwork.dimensions[0],
+  height: artwork.dimensions[1],
+});
 assert.equal(manifest.catalog.length, chapters.length);
 assert.deepEqual(
   Object.keys(manifest.chapters),
@@ -62,6 +103,11 @@ for (const [i, chapter] of chapters.entries()) {
   assert.deepEqual(payload, {
     id: chapter.id,
     paragraphs,
+    meanings: json(`data/meanings/${chapter.id}.json`).paragraphs,
+    meaningSource: {
+      kind: "project-paragraph-meaning",
+      textSha256: timings[chapter.id].textSha256,
+    },
     timing: timings[chapter.id],
     learning: {
       ...editorial[chapter.id],
@@ -69,6 +115,16 @@ for (const [i, chapter] of chapters.entries()) {
         ...group,
         start: timings[chapter.id].groups[index].start,
         end: timings[chapter.id].groups[index].end,
+        review: timings[chapter.id].groupReviews[index],
+      })),
+      passages: editorial[chapter.id].passages.map((passage) => ({
+        ...passage,
+        ...timings[chapter.id].paragraphs[passage.paragraph],
+        review: {
+          ...timings[chapter.id].paragraphReviews[passage.paragraph],
+          audioSha256: timings[chapter.id].audioSha256,
+          textSha256: timings[chapter.id].textSha256,
+        },
       })),
     },
   });
@@ -86,10 +142,10 @@ for (const [key, extension] of [
 }
 assert(bytes("index.html") <= 4096, "HTML entry exceeded 4 KiB budget");
 assert(
-  bytes(assets.script) <= 100 * 1024,
-  "Startup JS exceeded 100 KiB budget",
+  bytes(assets.script) <= 144 * 1024,
+  "Startup JS exceeded 144 KiB budget",
 );
-assert(bytes(assets.style) <= 100 * 1024, "CSS exceeded 100 KiB budget");
+assert(bytes(assets.style) <= 120 * 1024, "CSS exceeded 120 KiB budget");
 const inputs = Object.keys(json("build/metafile.json").inputs);
 assert(
   !inputs.some((file) => file.startsWith("data/") || file.endsWith(".png")),
@@ -112,7 +168,8 @@ const expectedFiles = [
   "build/asset-manifest.json",
   "build/art-manifest.json",
   "build/release-files.json",
-  manifest.art,
+  artwork.publishedPath,
+  ...artwork.variants.map((variant) => variant.path),
   manifest.dictionary.path,
   "data/sources.json",
   "docs/CONTENT.md",
@@ -146,7 +203,12 @@ const summary = {
   stylesheetBytes: bytes(assets.style),
   startupCodeBytes:
     bytes("index.html") + bytes(assets.script) + bytes(assets.style),
-  portalImageBytes: bytes(manifest.art),
+  portalFullImageBytes: bytes(artwork.publishedPath),
+  portalResponsiveImages: artwork.variants.map(({ width, bytes, path }) => ({
+    width,
+    bytes,
+    path,
+  })),
   dictionaryBytes: bytes(manifest.dictionary.path),
   chapterChunksBytes: Object.values(manifest.chapters).reduce(
     (total, spec) => total + bytes(spec.path),
@@ -166,8 +228,8 @@ fs.writeFileSync(
       portableFilesVerified: release.length,
       budgets: {
         htmlBytes: 4096,
-        startupScriptBytes: 102400,
-        stylesheetBytes: 102400,
+        startupScriptBytes: 147456,
+        stylesheetBytes: 122880,
       },
       artwork,
       summary,

@@ -22,6 +22,25 @@ def stored(page):
     return page.evaluate('(key) => localStorage.getItem(key)', KEY)
 
 
+def stage(page, number):
+    page.locator(f'button[data-stage="{number}"]').click()
+    if page.locator('#confirm-read').evaluate('dialog => dialog.open'):
+        page.locator('[data-action="confirm-read"]').click()
+    assert page.locator(f'button[data-stage="{number}"]').get_attribute('aria-current') == 'step'
+
+
+def legacy_fixture():
+    # Historic text attempts are injected only into isolated native storage.
+    # The current recording UI does not create or revise these text records.
+    return {'version': 2, 'active': 'alice-1', 'words': [], 'clips': [],
+            'sessions': {'alice-1': {
+                'position': 0, 'stage': 0, 'note': 'The original isolated record.',
+                'passage': 0, 'events': [], 'marks': [], 'companion': False,
+                'showTranscript': True, 'drafts': {'0': {
+                    'first': 'The immutable first historic text attempt.',
+                    'current': 'The historic text revision, also preserved.'}}}}}
+
+
 with sync_playwright() as p:
     candidates = [os.environ.get('BETWEEN_BROWSER'), shutil.which('chromium'),
                   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
@@ -33,12 +52,17 @@ with sync_playwright() as p:
         errors = []
         page = context.new_page()
         page.on('pageerror', lambda error: errors.append(str(error)))
+        fixture = legacy_fixture()
+        page.add_init_script(f'localStorage.setItem({json.dumps(KEY)}, {json.dumps(json.dumps(fixture))});')
         page.goto(URL + '#/room/alice-1')
-        page.wait_for_selector('#note')
-        page.locator('[data-stage="3"]').click()
-        page.locator('#draft').fill('My first recalled sentence, entered in this isolated test.')
+        page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
+        assert page.locator('#note').count() == 0
+        stage(page, 1)
+        page.wait_for_selector('#note', state='attached')
+        page.locator('.room-tools > summary').click()
+        assert page.locator('#note').input_value() == fixture['sessions']['alice-1']['note']
         expected = stored(page)
-        assert json.loads(expected)['sessions']['alice-1']['drafts']['0']['first'] is None
+        assert json.loads(expected)['sessions']['alice-1']['drafts'] == fixture['sessions']['alice-1']['drafts']
 
         if fault == 'quota':
             # Fault only the native write boundary for this app's key. Reads,
@@ -59,7 +83,7 @@ with sync_playwright() as p:
             # the browser's actual storage, so the first page must reject it.
             peer = context.new_page()
             peer.goto(URL + '#/library')
-            peer.wait_for_selector('.chapter-card')
+            peer.wait_for_selector('.editor-pick')
             expected = peer.evaluate('''key => {
               const value = JSON.parse(localStorage.getItem(key));
               value.sessions['alice-1'].note = 'Saved by the other isolated page.';
@@ -68,13 +92,18 @@ with sync_playwright() as p:
               return raw;
             }''', KEY)
 
-        for action in ['attempt', 'collect']:
-            page.locator(f'[data-action="{action}"]').click()
-            message = page.locator('#toast').inner_text()
-            assert '尚未保存' in message and '导出备份' in message, (fault, action, message)
-            assert not any(claim in message for claim in ['尝试已保存', '摘录已更新']), message
-            assert page.locator('#storage-warning').is_visible(), fault
-            assert stored(page) == expected, (fault, action, 'existing records were overwritten')
+        unsaved_note = 'My unsaved study note, entered in this isolated test.'
+        page.locator('#note').fill(unsaved_note)
+        warning = page.locator('#storage-warning')
+        assert warning.is_visible() and '导出' in warning.inner_text() and '备份' in warning.inner_text(), fault
+        assert page.locator('#note').input_value() == unsaved_note
+        assert stored(page) == expected, (fault, 'note', 'existing records were overwritten')
+        page.locator('.full-transcript > summary').click()
+        page.locator('.full-transcript [data-action="collect"][data-paragraph="0"]').click()
+        message = page.locator('#toast').inner_text()
+        assert '尚未保存' in message and '导出备份' in message, (fault, 'collect', message)
+        assert '摘录已更新' not in message, message
+        assert warning.is_visible() and stored(page) == expected, (fault, 'collect')
         if fault == 'quota':
             assert page.evaluate('window.failureWrites') >= 1
         else:
@@ -88,7 +117,8 @@ with sync_playwright() as p:
             target = Path(directory) / 'backup.json'
             event.value.save_as(target)
             rescued = json.loads(target.read_text())
-        assert rescued['sessions']['alice-1']['drafts']['0']['first'].startswith('My first recalled')
+        assert rescued['sessions']['alice-1']['note'] == unsaved_note
+        assert rescued['sessions']['alice-1']['drafts'] == fixture['sessions']['alice-1']['drafts']
         assert rescued['clips'] == [{'chapter': 'alice-1', 'paragraph': 0}]
         assert stored(page) == expected
         assert not errors, (fault, errors)
@@ -99,7 +129,10 @@ with sync_playwright() as p:
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.goto(URL + '#/room/alice-1')
-    page.wait_for_selector('#note')
+    page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
+    stage(page, 1)
+    page.wait_for_selector('#note', state='attached')
+    page.locator('.room-tools > summary').click()
     page.locator('#note').fill('The original isolated record.')
     first = json.loads(stored(page))
     second = json.loads(stored(page))
@@ -147,9 +180,12 @@ with sync_playwright() as p:
 
 (R / 'qa/reports').mkdir(parents=True, exist_ok=True)
 (R / 'qa/reports/failure-feedback-report.json').write_text(json.dumps({
+    'status': 'passed',
     'nativeStorage': True,
-    'quota': {'attemptFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
-    'conflict': {'attemptFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
+    'quota': {'noteFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
+    'conflict': {'noteFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
+    'historicFirstAndCurrentTextPreserved': True,
+    'historicTextSource': 'isolated native localStorage fixture; not current UI output',
     'rescueExport': True,
     'importSelectionRace': True,
     'errors': errors,

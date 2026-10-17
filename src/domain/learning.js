@@ -15,6 +15,36 @@ export function markAt(session, position, duration = Infinity) {
     (m) => position >= m.start && position < m.end,
   );
 }
+export function paragraphsForMark(chapter, mark) {
+  if (
+    !mark ||
+    !Number.isFinite(mark.start) ||
+    !Number.isFinite(mark.end) ||
+    mark.start < 0 ||
+    mark.end <= mark.start
+  )
+    return [];
+  const exists = (i) =>
+    Number.isInteger(i) &&
+    i >= 0 &&
+    typeof chapter.paragraphs?.[i] === "string" &&
+    chapter.paragraphs[i].trim().length > 0;
+  const overlaps = (range) =>
+    range &&
+    Number.isFinite(range.start) &&
+    Number.isFinite(range.end) &&
+    range.start >= 0 &&
+    range.end > range.start &&
+    range.start < mark.end &&
+    range.end > mark.start;
+  const timed = chapter.timing?.paragraphs || [];
+  if (
+    exists(mark.paragraph) &&
+    (!timed[mark.paragraph] || overlaps(timed[mark.paragraph]))
+  )
+    return [mark.paragraph];
+  return timed.flatMap((range, i) => (exists(i) && overlaps(range) ? [i] : []));
+}
 export function toggleMark(session, chapter, position) {
   if (
     !Number.isFinite(position) ||
@@ -64,4 +94,59 @@ export function wordKey(word, dictionary) {
     : key.endsWith("'s") && Object.hasOwn(dictionary, key.slice(0, -2))
       ? key.slice(0, -2)
       : key;
+}
+
+export function contextFor(chapter, paragraph, word, offset = null) {
+  const key = word.toLowerCase().replaceAll("’", "'");
+  const text = chapter.paragraphs?.[paragraph] || "";
+  const matches = (chapter.learning?.contexts || []).filter((entry) => {
+    if (entry.paragraph !== paragraph || entry.word !== key) return false;
+    if (offset === null) return true;
+    let start = text.indexOf(entry.quote);
+    while (start >= 0) {
+      if (offset >= start && offset < start + entry.quote.length) return true;
+      start = text.indexOf(entry.quote, start + 1);
+    }
+    return false;
+  });
+  return matches.length === 1 ? matches[0] : null;
+}
+
+export const wordContextKey = (entry) =>
+  `${entry.chapter}:${entry.paragraph}:${entry.word}:${entry.sourceQuote}:${entry.offset ?? ""}`;
+
+export function sourceQuoteFor(text, offset) {
+  if (
+    typeof text !== "string" ||
+    !Number.isInteger(offset) ||
+    offset < 0 ||
+    offset >= text.length
+  )
+    return "";
+  if (typeof Intl !== "undefined" && Intl.Segmenter) {
+    for (const sentence of new Intl.Segmenter("en", {
+      granularity: "sentence",
+    }).segment(text))
+      if (
+        offset >= sentence.index &&
+        offset < sentence.index + sentence.segment.length
+      )
+        return sentence.segment.trim();
+  }
+  // ponytail: older browsers retain a source excerpt; Intl.Segmenter provides whole sentences when available.
+  return text.slice(Math.max(0, offset - 80), offset + 160).trim();
+}
+
+export function toggleWordContext(state, entry) {
+  state.wordContexts ||= [];
+  const key = wordContextKey(entry);
+  const i = state.wordContexts.findIndex(
+    (saved) => wordContextKey(saved) === key,
+  );
+  if (i >= 0) {
+    state.wordContexts.splice(i, 1);
+    return false;
+  }
+  state.wordContexts.push({ ...entry });
+  return true;
 }

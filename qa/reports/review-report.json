@@ -1,0 +1,1076 @@
+{
+  "status": "passed",
+  "resources": [
+    {
+      "viewportWidth": 390,
+      "deviceScaleFactor": 1,
+      "landingRequests": [
+        {
+          "path": "/index.html",
+          "requestBodySize": 0,
+          "requestHeadersSize": 749,
+          "responseBodySize": 1048,
+          "responseHeadersSize": 209
+        },
+        {
+          "path": "/build/app.78c1668c41922f0d.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 107811,
+          "responseHeadersSize": 210
+        },
+        {
+          "path": "/build/app.574f8261012a4859.js",
+          "requestBodySize": 0,
+          "requestHeadersSize": 634,
+          "responseBodySize": 134204,
+          "responseHeadersSize": 217
+        }
+      ],
+      "serverSupportsByteRanges": true,
+      "landingResponseBodyBytes": 243063,
+      "landingBudgetBytes": 409600,
+      "landingResponseBytesWithHeaders": 243699,
+      "textVisibleMs": 76,
+      "roomRequests": [
+        {
+          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 646,
+              "responseBodySize": 38600,
+              "responseHeadersSize": 216
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 38600,
+              "encodedBodyBytes": 38600,
+              "complete": true,
+              "encodedResponseBytes": 38816
+            }
+          ],
+          "assetBytes": 38600
+        },
+        {
+          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 649,
+              "responseBodySize": 1237751,
+              "responseHeadersSize": 218
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 1237751,
+              "encodedBodyBytes": 1237751,
+              "complete": true,
+              "encodedResponseBytes": 1237969
+            }
+          ],
+          "assetBytes": 1237751
+        },
+        {
+          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "completedResponseSizes": null,
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 327680,
+              "encodedBodyBytes": 0,
+              "complete": false
+            }
+          ],
+          "assetBytes": 5124992
+        }
+      ],
+      "audioActuallyPlayed": true,
+      "externalRequests": []
+    },
+    {
+      "viewportWidth": 1440,
+      "deviceScaleFactor": 1,
+      "landingRequests": [
+        {
+          "path": "/index.html",
+          "requestBodySize": 0,
+          "requestHeadersSize": 749,
+          "responseBodySize": 1048,
+          "responseHeadersSize": 209
+        },
+        {
+          "path": "/build/app.78c1668c41922f0d.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 107811,
+          "responseHeadersSize": 210
+        },
+        {
+          "path": "/build/app.574f8261012a4859.js",
+          "requestBodySize": 0,
+          "requestHeadersSize": 634,
+          "responseBodySize": 134204,
+          "responseHeadersSize": 217
+        }
+      ],
+      "serverSupportsByteRanges": true,
+      "landingResponseBodyBytes": 243063,
+      "landingBudgetBytes": 819200,
+      "landingResponseBytesWithHeaders": 243699,
+      "textVisibleMs": 83,
+      "roomRequests": [
+        {
+          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 646,
+              "responseBodySize": 38600,
+              "responseHeadersSize": 216
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 38600,
+              "encodedBodyBytes": 38600,
+              "complete": true,
+              "encodedResponseBytes": 38816
+            }
+          ],
+          "assetBytes": 38600
+        },
+        {
+          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 649,
+              "responseBodySize": 1237751,
+              "responseHeadersSize": 218
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 1237751,
+              "encodedBodyBytes": 1237751,
+              "complete": true,
+              "encodedResponseBytes": 1237969
+            }
+          ],
+          "assetBytes": 1237751
+        },
+        {
+          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "completedResponseSizes": null,
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 1048576,
+              "encodedBodyBytes": 0,
+              "complete": false
+            }
+          ],
+          "assetBytes": 5124992
+        }
+      ],
+      "audioActuallyPlayed": true,
+      "externalRequests": []
+    },
+    {
+      "viewportWidth": 390,
+      "deviceScaleFactor": 2,
+      "landingRequests": [
+        {
+          "path": "/build/app.78c1668c41922f0d.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 107811,
+          "responseHeadersSize": 210
+        },
+        {
+          "path": "/index.html",
+          "requestBodySize": 0,
+          "requestHeadersSize": 749,
+          "responseBodySize": 1048,
+          "responseHeadersSize": 209
+        },
+        {
+          "path": "/build/app.574f8261012a4859.js",
+          "requestBodySize": 0,
+          "requestHeadersSize": 634,
+          "responseBodySize": 134204,
+          "responseHeadersSize": 217
+        }
+      ],
+      "serverSupportsByteRanges": true,
+      "landingResponseBodyBytes": 243063,
+      "landingBudgetBytes": 819200,
+      "landingResponseBytesWithHeaders": 243699,
+      "textVisibleMs": 75,
+      "roomRequests": [
+        {
+          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 646,
+              "responseBodySize": 38600,
+              "responseHeadersSize": 216
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 38600,
+              "encodedBodyBytes": 38600,
+              "complete": true,
+              "encodedResponseBytes": 38816
+            }
+          ],
+          "assetBytes": 38600
+        },
+        {
+          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 649,
+              "responseBodySize": 1237751,
+              "responseHeadersSize": 218
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 1237751,
+              "encodedBodyBytes": 1237751,
+              "complete": true,
+              "encodedResponseBytes": 1237969
+            }
+          ],
+          "assetBytes": 1237751
+        },
+        {
+          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "completedResponseSizes": null,
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 131072,
+              "encodedBodyBytes": 0,
+              "complete": false
+            }
+          ],
+          "assetBytes": 5124992
+        }
+      ],
+      "audioActuallyPlayed": true,
+      "externalRequests": []
+    },
+    {
+      "viewportWidth": 390,
+      "deviceScaleFactor": 3,
+      "landingRequests": [
+        {
+          "path": "/index.html",
+          "requestBodySize": 0,
+          "requestHeadersSize": 749,
+          "responseBodySize": 1048,
+          "responseHeadersSize": 209
+        },
+        {
+          "path": "/build/app.78c1668c41922f0d.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 107811,
+          "responseHeadersSize": 210
+        },
+        {
+          "path": "/build/app.574f8261012a4859.js",
+          "requestBodySize": 0,
+          "requestHeadersSize": 634,
+          "responseBodySize": 134204,
+          "responseHeadersSize": 217
+        }
+      ],
+      "serverSupportsByteRanges": true,
+      "landingResponseBodyBytes": 243063,
+      "landingBudgetBytes": 1536000,
+      "landingResponseBytesWithHeaders": 243699,
+      "textVisibleMs": 76,
+      "roomRequests": [
+        {
+          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 646,
+              "responseBodySize": 38600,
+              "responseHeadersSize": 216
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 38600,
+              "encodedBodyBytes": 38600,
+              "complete": true,
+              "encodedResponseBytes": 38816
+            }
+          ],
+          "assetBytes": 38600
+        },
+        {
+          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "completedResponseSizes": [
+            {
+              "requestBodySize": 0,
+              "requestHeadersSize": 649,
+              "responseBodySize": 1237751,
+              "responseHeadersSize": 218
+            }
+          ],
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 1237751,
+              "encodedBodyBytes": 1237751,
+              "complete": true,
+              "encodedResponseBytes": 1237969
+            }
+          ],
+          "assetBytes": 1237751
+        },
+        {
+          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "completedResponseSizes": null,
+          "observedTransfers": [
+            {
+              "decodedBodyBytes": 458752,
+              "encodedBodyBytes": 0,
+              "complete": false
+            }
+          ],
+          "assetBytes": 5124992
+        }
+      ],
+      "audioActuallyPlayed": true,
+      "externalRequests": []
+    }
+  ],
+  "layouts": [
+    {
+      "case": "320x568/welcome",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/library",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/catalog",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/story/alice-1",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/notebook",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/notebook?view=words",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/notebook?view=notes",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/notebook?view=attempts",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/about",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/commute",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/commute/wilde-3",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/colors",
+      "viewport": 320,
+      "page": 320,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "320x568/stage-0",
+      "viewport": 320,
+      "page": 320,
+      "content": 294,
+      "contentScroll": 294
+    },
+    {
+      "case": "320x568/stage-1",
+      "viewport": 320,
+      "page": 320,
+      "content": 294,
+      "contentScroll": 294
+    },
+    {
+      "case": "320x568/stage-2",
+      "viewport": 320,
+      "page": 320,
+      "content": 294,
+      "contentScroll": 294
+    },
+    {
+      "case": "320x568/stage-3",
+      "viewport": 320,
+      "page": 320,
+      "content": 294,
+      "contentScroll": 294
+    },
+    {
+      "case": "320/editing-contracted-viewport",
+      "viewport": 320,
+      "page": 320,
+      "content": 294,
+      "contentScroll": 294
+    },
+    {
+      "case": "390x844/welcome",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/library",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/catalog",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/story/alice-1",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/notebook",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/notebook?view=words",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/notebook?view=notes",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/notebook?view=attempts",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/about",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/commute",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/commute/wilde-3",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/colors",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "390x844/stage-0",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390x844/stage-1",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390x844/stage-2",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390x844/stage-3",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390/editing-contracted-viewport",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "667x375/welcome",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/library",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/catalog",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/story/alice-1",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/notebook",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/notebook?view=words",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/notebook?view=notes",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/notebook?view=attempts",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/about",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/commute",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/commute/wilde-3",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/colors",
+      "viewport": 667,
+      "page": 667,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "667x375/stage-0",
+      "viewport": 667,
+      "page": 667,
+      "content": 641,
+      "contentScroll": 641
+    },
+    {
+      "case": "667x375/stage-1",
+      "viewport": 667,
+      "page": 667,
+      "content": 641,
+      "contentScroll": 641
+    },
+    {
+      "case": "667x375/stage-2",
+      "viewport": 667,
+      "page": 667,
+      "content": 641,
+      "contentScroll": 641
+    },
+    {
+      "case": "667x375/stage-3",
+      "viewport": 667,
+      "page": 667,
+      "content": 641,
+      "contentScroll": 641
+    },
+    {
+      "case": "667/editing-contracted-viewport",
+      "viewport": 667,
+      "page": 667,
+      "content": 641,
+      "contentScroll": 641
+    },
+    {
+      "case": "200%-CSS-zoom/welcome",
+      "viewport": 1280,
+      "page": 1280,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "200%-CSS-zoom/library",
+      "viewport": 1280,
+      "page": 1280,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "200%-CSS-zoom/catalog",
+      "viewport": 1280,
+      "page": 1280,
+      "content": null,
+      "contentScroll": null
+    },
+    {
+      "case": "200%-CSS-zoom/room/alice-1",
+      "viewport": 1280,
+      "page": 1280,
+      "content": 267,
+      "contentScroll": 267
+    },
+    {
+      "case": "200%-CSS-zoom/word-panel",
+      "viewport": 1280,
+      "page": 1280,
+      "content": 267,
+      "contentScroll": 267
+    },
+    {
+      "case": "390/contextual-vocabulary",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390/personal-dictionary-choice",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390/same-word-independent-uses",
+      "viewport": 390,
+      "page": 390,
+      "content": 364,
+      "contentScroll": 364
+    },
+    {
+      "case": "390/contextual-word-records",
+      "viewport": 390,
+      "page": 390,
+      "content": null,
+      "contentScroll": null
+    }
+  ],
+  "contrast": [
+    {
+      "case": "320x568/welcome",
+      "textPairs": 6,
+      "minimumRatio": 6.71
+    },
+    {
+      "case": "320x568/library",
+      "textPairs": 19,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/catalog",
+      "textPairs": 28,
+      "minimumRatio": 5.6
+    },
+    {
+      "case": "320x568/story/alice-1",
+      "textPairs": 12,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/notebook",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/notebook?view=words",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/notebook?view=notes",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/notebook?view=attempts",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/about",
+      "textPairs": 18,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/commute",
+      "textPairs": 7,
+      "minimumRatio": 6.85
+    },
+    {
+      "case": "320x568/commute/wilde-3",
+      "textPairs": 7,
+      "minimumRatio": 4.97
+    },
+    {
+      "case": "320x568/colors",
+      "textPairs": 38,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "320x568/stage-0",
+      "textPairs": 12,
+      "minimumRatio": 6.84
+    },
+    {
+      "case": "320x568/stage-1",
+      "textPairs": 106,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "320x568/stage-2",
+      "textPairs": 104,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "320x568/stage-3",
+      "textPairs": 18,
+      "minimumRatio": 6.21
+    },
+    {
+      "case": "390x844/welcome",
+      "textPairs": 6,
+      "minimumRatio": 6.71
+    },
+    {
+      "case": "390x844/library",
+      "textPairs": 19,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/catalog",
+      "textPairs": 28,
+      "minimumRatio": 5.6
+    },
+    {
+      "case": "390x844/story/alice-1",
+      "textPairs": 12,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/notebook",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/notebook?view=words",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/notebook?view=notes",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/notebook?view=attempts",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/about",
+      "textPairs": 18,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/commute",
+      "textPairs": 7,
+      "minimumRatio": 6.85
+    },
+    {
+      "case": "390x844/commute/wilde-3",
+      "textPairs": 7,
+      "minimumRatio": 4.97
+    },
+    {
+      "case": "390x844/colors",
+      "textPairs": 38,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "390x844/stage-0",
+      "textPairs": 13,
+      "minimumRatio": 6.84
+    },
+    {
+      "case": "390x844/stage-1",
+      "textPairs": 106,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "390x844/stage-2",
+      "textPairs": 104,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "390x844/stage-3",
+      "textPairs": 18,
+      "minimumRatio": 6.21
+    },
+    {
+      "case": "667x375/welcome",
+      "textPairs": 6,
+      "minimumRatio": 6.71
+    },
+    {
+      "case": "667x375/library",
+      "textPairs": 19,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/catalog",
+      "textPairs": 31,
+      "minimumRatio": 5.6
+    },
+    {
+      "case": "667x375/story/alice-1",
+      "textPairs": 12,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/notebook",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/notebook?view=words",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/notebook?view=notes",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/notebook?view=attempts",
+      "textPairs": 11,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/about",
+      "textPairs": 18,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/commute",
+      "textPairs": 7,
+      "minimumRatio": 6.85
+    },
+    {
+      "case": "667x375/commute/wilde-3",
+      "textPairs": 7,
+      "minimumRatio": 4.97
+    },
+    {
+      "case": "667x375/colors",
+      "textPairs": 38,
+      "minimumRatio": 5.62
+    },
+    {
+      "case": "667x375/stage-0",
+      "textPairs": 11,
+      "minimumRatio": 6.84
+    },
+    {
+      "case": "667x375/stage-1",
+      "textPairs": 105,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "667x375/stage-2",
+      "textPairs": 103,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "667x375/stage-3",
+      "textPairs": 17,
+      "minimumRatio": 6.21
+    },
+    {
+      "case": "390/contextual-vocabulary",
+      "textPairs": 110,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "390/personal-dictionary-choice",
+      "textPairs": 111,
+      "minimumRatio": 5.85
+    },
+    {
+      "case": "390/contextual-word-records",
+      "textPairs": 46,
+      "minimumRatio": 5.62
+    }
+  ],
+  "contrastFailures": [],
+  "interaction": {
+    "coreTextVisibleWithoutImage": true,
+    "reducedMotionJourney": true,
+    "wordModeSingleTabStop": true,
+    "wordModeTabReachesPrimaryProgression": true,
+    "escapeReturnsWordFocus": true,
+    "wordPanelKeepsReadingPosition": true,
+    "manualReviewSurvivesActualParagraphBoundary": true,
+    "followResumesWithinContentOnly": true,
+    "rangeLoopsAtItsOwnBoundary": true,
+    "fullPlaybackAndChapterSwitchClearRange": true,
+    "firstChapterContextMeaningsAndSavedQuotes": [
+      "bank",
+      "having",
+      "watch",
+      "tired of"
+    ],
+    "inlineEditorialMeaningsRemainReadable": true,
+    "historyBackClosesWordPanelWithoutMovingText": true,
+    "unselectedDictionaryWordCannotBeCollected": true,
+    "explicitDictionarySensePersists": true,
+    "sameParagraphWordUsesSaveAndRemoveIndependently": true,
+    "reviewPreferencePersistsAcrossReload": true,
+    "legacyFirstAttemptSurvivesCurrentRecordingView": true,
+    "recordReturnsToOriginalParagraph": true,
+    "recordReplaysOriginalRangeAcrossChapters": true
+  },
+  "limits": [
+    "Viewport contraction is not an OS soft keyboard test.",
+    "CSS zoom is a browser layout check, not a device or screen reader test.",
+    "Local HTTP loading does not predict production network performance.",
+    "Incomplete media encodedBodyBytes=0 is missing encoded-byte evidence, not zero audio traffic.",
+    "Audio time advances do not prove human reviewed alignment or learning gains."
+  ],
+  "rangeServerCheck": {
+    "server": "shared tools/serve.py local single Range server",
+    "realClosedAndOpenEndRanges": true,
+    "invalidRangesReturn416": true
+  }
+}

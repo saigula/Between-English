@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "layouts": [
+    {
+      "name": "320",
+      "width": 320,
+      "scrollWidth": 320
+    },
+    {
+      "name": "390",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "name": "short-landscape",
+      "width": 667,
+      "scrollWidth": 667
+    },
+    {
+      "name": "shelf/short",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "shelf/wonderland",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "shelf/fables",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "shelf/long",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/fantasy",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/fable",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/love",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/short",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/standalone",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/sequence",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/lighter",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/layered",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "category/challenging",
+      "width": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "categories": [
+    {
+      "id": "short",
+      "href": "#/catalog?length=short",
+      "count": 9,
+      "picks": [
+        "alice-11",
+        "alice-2",
+        "alice-8"
+      ],
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-5",
+        "alice-6",
+        "alice-8",
+        "alice-11",
+        "alice-12",
+        "wilde-2",
+        "wilde-3"
+      ]
+    },
+    {
+      "id": "wonderland",
+      "href": "#/catalog?topic=fantasy",
+      "count": 12,
+      "picks": [
+        "alice-1",
+        "alice-7",
+        "alice-9"
+      ],
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-3",
+        "alice-4",
+        "alice-5",
+        "alice-6",
+        "alice-7",
+        "alice-8",
+        "alice-9",
+        "alice-10",
+        "alice-11",
+        "alice-12"
+      ]
+    },
+    {
+      "id": "fables",
+      "href": "#/catalog?collection=wilde",
+      "count": 5,
+      "picks": [
+        "wilde-1",
+        "wilde-2",
+        "wilde-3"
+      ],
+      "actualChapters": [
+        "wilde-1",
+        "wilde-2",
+        "wilde-3",
+        "wilde-4",
+        "wilde-5"
+      ]
+    },
+    {
+      "id": "long",
+      "href": "#/catalog?length=long",
+      "count": 4,
+      "picks": [
+        "wilde-4",
+        "alice-10",
+        "wilde-5"
+      ],
+      "actualChapters": [
+        "alice-10",
+        "wilde-1",
+        "wilde-4",
+        "wilde-5"
+      ]
+    },
+    {
+      "id": "fantasy",
+      "href": "#/catalog?topic=fantasy",
+      "count": 12,
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-3",
+        "alice-4",
+        "alice-5",
+        "alice-6",
+        "alice-7",
+        "alice-8",
+        "alice-9",
+        "alice-10",
+        "alice-11",
+        "alice-12"
+      ]
+    },
+    {
+      "id": "fable",
+      "href": "#/catalog?topic=fable",
+      "count": 4,
+      "actualChapters": [
+        "wilde-1",
+        "wilde-3",
+        "wilde-4",
+        "wilde-5"
+      ]
+    },
+    {
+      "id": "love",
+      "href": "#/catalog?topic=love",
+      "count": 1,
+      "actualChapters": [
+        "wilde-2"
+      ]
+    },
+    {
+      "id": "short",
+      "href": "#/catalog?length=short",
+      "count": 9,
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-5",
+        "alice-6",
+        "alice-8",
+        "alice-11",
+        "alice-12",
+        "wilde-2",
+        "wilde-3"
+      ]
+    },
+    {
+      "id": "standalone",
+      "href": "#/catalog?collection=wilde",
+      "count": 5,
+      "actualChapters": [
+        "wilde-1",
+        "wilde-2",
+        "wilde-3",
+        "wilde-4",
+        "wilde-5"
+      ]
+    },
+    {
+      "id": "sequence",
+      "href": "#/catalog?collection=alice",
+      "count": 12,
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-3",
+        "alice-4",
+        "alice-5",
+        "alice-6",
+        "alice-7",
+        "alice-8",
+        "alice-9",
+        "alice-10",
+        "alice-11",
+        "alice-12"
+      ]
+    },
+    {
+      "id": "lighter",
+      "href": "#/catalog?difficulty=lighter",
+      "count": 1,
+      "actualChapters": [
+        "wilde-3"
+      ]
+    },
+    {
+      "id": "layered",
+      "href": "#/catalog?difficulty=layered",
+      "count": 4,
+      "actualChapters": [
+        "wilde-1",
+        "wilde-2",
+        "wilde-4",
+        "wilde-5"
+      ]
+    },
+    {
+      "id": "challenging",
+      "href": "#/catalog?difficulty=challenging",
+      "count": 12,
+      "actualChapters": [
+        "alice-1",
+        "alice-2",
+        "alice-3",
+        "alice-4",
+        "alice-5",
+        "alice-6",
+        "alice-7",
+        "alice-8",
+        "alice-9",
+        "alice-10",
+        "alice-11",
+        "alice-12"
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Browser viewport and keyboard checks do not replace device, screen reader or human listening acceptance.",
+    "Native Chromium mouse-wheel input is not a phone touch gesture test.",
+    "MP3 prefix decoding and native playback do not prove full-content alignment or learning gains."
+  ],
+  "audioFiles": {
+    "count": 17,
+    "totalBytes": 134675924,
+    "mediaDurationSeconds": 16833.79,
+    "recordings": [
+      {
+        "chapter": "alice-1",
+        "path": "assets/audio/listening/alice-chapter-01.mp3",
+        "bytes": 5124992,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 640.58,
+        "catalogDurationSeconds": 640.61
+      },
+      {
+        "chapter": "alice-2",
+        "path": "assets/audio/listening/alice-chapter-02.mp3",
+        "bytes": 5886455,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 735.76,
+        "catalogDurationSeconds": 735.68
+      },
+      {
+        "chapter": "alice-3",
+        "path": "assets/audio/listening/alice-chapter-03.mp3",
+        "bytes": 8512448,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1064.02,
+        "catalogDurationSeconds": 1064.03
+      },
+      {
+        "chapter": "alice-4",
+        "path": "assets/audio/listening/alice-chapter-04.mp3",
+        "bytes": 9544016,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1192.96,
+        "catalogDurationSeconds": 1192.98
+      },
+      {
+        "chapter": "alice-5",
+        "path": "assets/audio/listening/alice-chapter-05.mp3",
+        "bytes": 6473687,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 809.17,
+        "catalogDurationSeconds": 809.18
+      },
+      {
+        "chapter": "alice-6",
+        "path": "assets/audio/listening/alice-chapter-06.mp3",
+        "bytes": 6206820,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 775.81,
+        "catalogDurationSeconds": 775.83
+      },
+      {
+        "chapter": "alice-7",
+        "path": "assets/audio/listening/alice-chapter-07.mp3",
+        "bytes": 8371136,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1046.35,
+        "catalogDurationSeconds": 1046.3
+      },
+      {
+        "chapter": "alice-8",
+        "path": "assets/audio/listening/alice-chapter-08.mp3",
+        "bytes": 6392576,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 799.03,
+        "catalogDurationSeconds": 799.04
+      },
+      {
+        "chapter": "alice-9",
+        "path": "assets/audio/listening/alice-chapter-09.mp3",
+        "bytes": 7264466,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 908.02,
+        "catalogDurationSeconds": 908.05
+      },
+      {
+        "chapter": "alice-10",
+        "path": "assets/audio/listening/alice-chapter-10.mp3",
+        "bytes": 10947200,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1368.36,
+        "catalogDurationSeconds": 1368.38
+      },
+      {
+        "chapter": "alice-11",
+        "path": "assets/audio/listening/alice-chapter-11.mp3",
+        "bytes": 4959296,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 619.87,
+        "catalogDurationSeconds": 619.99
+      },
+      {
+        "chapter": "alice-12",
+        "path": "assets/audio/listening/alice-chapter-12.mp3",
+        "bytes": 6179840,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 772.44,
+        "catalogDurationSeconds": 772.46
+      },
+      {
+        "chapter": "wilde-1",
+        "path": "assets/audio/listening/wilde-story-01.mp3",
+        "bytes": 10552256,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1318.99,
+        "catalogDurationSeconds": 1319.04
+      },
+      {
+        "chapter": "wilde-2",
+        "path": "assets/audio/listening/wilde-story-02.mp3",
+        "bytes": 6890816,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 861.31,
+        "catalogDurationSeconds": 861.31
+      },
+      {
+        "chapter": "wilde-3",
+        "path": "assets/audio/listening/wilde-story-03.mp3",
+        "bytes": 4800320,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 600.0,
+        "catalogDurationSeconds": 600.07
+      },
+      {
+        "chapter": "wilde-4",
+        "path": "assets/audio/listening/wilde-story-04.mp3",
+        "bytes": 12542528,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1567.78,
+        "catalogDurationSeconds": 1567.87
+      },
+      {
+        "chapter": "wilde-5",
+        "path": "assets/audio/listening/wilde-story-05.mp3",
+        "bytes": 14027072,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 1753.34,
+        "catalogDurationSeconds": 1753.35
+      }
+    ]
+  },
+  "difficultyComputedBorders": {
+    "challenging": {
+      "color": "rgb(74, 66, 102)",
+      "width": "1px",
+      "style": "solid",
+      "size": 12
+    },
+    "lighter": {
+      "color": "rgb(120, 146, 98)",
+      "width": "1px",
+      "style": "solid",
+      "size": 12
+    },
+    "layered": {
+      "color": "rgb(202, 105, 36)",
+      "width": "1px",
+      "style": "solid",
+      "size": 12
+    }
+  },
+  "routeCleanup": {
+    "detachedKeyboardClickAndResizeHandlersInactive": true,
+    "threeRevisitsSingleKeyAdvancesOneSlide": true
+  },
+  "browsingCreatesNoProgressOrAudio": true,
+  "ordinaryMotionFirstText": {
+    "opacity": 1,
+    "text": "掉进兔子洞"
+  },
+  "nativePlaybackAcrossRoutes": {
+    "instances": 1,
+    "plays": 1,
+    "source": "http://127.0.0.1:58691/assets/audio/listening/alice-chapter-01.mp3",
+    "paused": false,
+    "chapters": [
+      "alice-1"
+    ]
+  }
+}
