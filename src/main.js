@@ -8,6 +8,7 @@ import "./styles/archive.css";
 import "./styles/commute.css";
 import "./styles/study.css";
 import "./styles/mascot.css";
+import "./styles/mobile.css";
 import { applyTheme } from "./shared/theme.js";
 applyTheme();
 import { bootstrap } from "./app/bootstrap.js";

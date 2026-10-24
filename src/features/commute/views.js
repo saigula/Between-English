@@ -66,7 +66,17 @@ ${last ? `<section class="commute-resume"><div><span class="eyebrow">上一程 �
 </div>`;
 }
 
-export function commutePlayer({ chapter: c, showText }) {
+// 歌词式原文：每句一行，按字幕时间排；没有句级时间时退回段落。
+const lyricLines = (c) =>
+  c.timing?.sentences?.length
+    ? c.timing.sentences.map((s) => ({ ...s }))
+    : (c.paragraphs || []).map((text, paragraph) => ({
+        text,
+        paragraph,
+        start: c.timing?.paragraphs?.[paragraph]?.start ?? null,
+      }));
+
+export function commutePlayer({ chapter: c, showText, english }) {
   return `<div class="commute-player${showText ? " show-text" : ""}" data-tone="${tone(c)}" data-playing="false" style="--p:0">
 <header class="cp-top">${routeLink("commute", "← 行舟", "cp-back")}<div class="cp-title"><span class="eyebrow">${esc(c.book.label)} · 车次 ${pad(c.number)}</span><h1 tabindex="-1">${esc(c.titleZh)}</h1><p lang="en">${esc(c.title)}</p></div>${routeLink(`room/${c.id}`, "书斋 ↗", "cp-study")}</header>
 <div class="cp-stage">
@@ -74,8 +84,17 @@ export function commutePlayer({ chapter: c, showText }) {
  <button id="cp-disc" class="cp-disc" data-action="commute-text" aria-expanded="${!!showText}" aria-controls="cp-text" aria-label="显示或收起当前原文"><span class="disc-face"><span class="disc-label"><b>${pad(c.number)}</b><small>${esc(c.book.author)}</small></span></span>${mascot("lie", 'style="--m:76px"')}</button>
  <div class="cp-text" id="cp-text" data-action="commute-text"><span class="eyebrow">此刻的原文</span><p id="cp-line" lang="en"><span>开始播放后，这里会跟着声音出现原文。</span></p><span class="cp-hint">点光盘收起</span></div>
 </div>
+<div class="cp-lyrics" id="cp-lyrics" tabindex="0" aria-label="原文，随声音滚动；点一行跳到那里">
+ <ol>${lyricLines(c)
+   .map(
+     (line, i) =>
+       `<li data-line="${i}"${Number.isFinite(line.start) ? ` data-action="cp-seek-line" data-start="${line.start}"` : ""}><p lang="en">${english ? english(line.text, { chapter: c, paragraph: line.paragraph }) : esc(line.text)}</p></li>`,
+   )
+   .join("")}</ol>
+</div>
+<div class="cp-progress"><label class="sr-only" for="cp-seek">播放进度</label><input id="cp-seek" type="range" min="0" max="${c.duration}" step="0.1" value="0"></div>
 <div class="cp-times"><span id="cp-elapsed">0:00</span><span class="cp-tap">点光盘看原文</span><span id="cp-remaining">-${time(c.duration)}</span></div>
 <div class="cp-controls">${action("back", '<span aria-hidden="true">↺</span><small>10</small>', 'aria-label="后退十秒"', "cp-skip")}${action("play", '<span class="cp-icon" aria-hidden="true"></span>', 'id="cp-toggle" data-state="paused" aria-label="播放"', "cp-play")}${action("forward", '<span aria-hidden="true">↻</span><small>10</small>', 'aria-label="前进十秒"', "cp-skip")}</div>
-${action("commute-mark", "<span>没听懂</span>", 'id="commute-mark" aria-pressed="false"', "cp-mark")}
+<div class="cp-foot">${action("loop", '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/></svg>', 'aria-pressed="true" aria-label="整篇循环"', "cp-loop")}${action("commute-mark", "<span>没听懂</span>", 'id="commute-mark" aria-pressed="false"', "cp-mark")}</div>
 </div>`;
 }

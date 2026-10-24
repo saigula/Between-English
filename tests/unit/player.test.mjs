@@ -380,3 +380,28 @@ test("waiting and chapter replacement cannot attribute gaps or old audio to a ne
   assert.deepEqual(sessions.b.listenRanges, [{ start: 60, end: 100 }]);
   assert.equal(hasListenedFully(sessions.b, 100), false);
 });
+
+test("whole-chapter loop is on by default and keeps the final listening sample", async (t) => {
+  const { player, audio, sessions, updates } = fixture(t);
+  player.load(chapter);
+  audio.metadata(100);
+  assert.equal(updates.at(-1).loop, true);
+  await player.toggle();
+  audio.advance(99.9);
+  audio.advance(0.1, 0.1, false);
+  audio.paused = true;
+  audio.ended = true;
+  audio.emit("ended");
+  await Promise.resolve();
+  assert.deepEqual(sessions.a.listenRanges, [{ start: 0, end: 100 }]);
+  assert.equal(audio.currentTime, 0);
+  assert.equal(audio.paused, false);
+  player.loop();
+  assert.equal(updates.at(-1).loop, false);
+  audio.advance(100);
+  audio.paused = true;
+  audio.ended = true;
+  audio.emit("ended");
+  await Promise.resolve();
+  assert.equal(audio.paused, true);
+});

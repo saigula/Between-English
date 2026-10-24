@@ -928,7 +928,7 @@ body[data-playing="true"] .listen-wave i {
   font: inherit;
   line-height: inherit;
   text-align: inherit;
-  cursor: text;
+  cursor: pointer;
   user-select: text;
 }
 .word-token ruby {
@@ -986,6 +986,11 @@ body[data-playing="true"] .listen-wave i {
   font: 26px var(--serif);
 }
 #word-dialog p {
+  margin: 12px 0;
+}
+.word-choice {
+  display: grid;
+  gap: 6px;
   margin: 12px 0;
 }
 #word-dialog select {

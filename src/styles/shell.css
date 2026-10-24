@@ -526,7 +526,8 @@ main {
   font: 800 7.5px/1 var(--sans);
 }
 .dock-loop[aria-pressed="true"] {
-  color: var(--accent);
+  /* 循环默认开启，这个按下态常驻：压暗一点，保证在浅色纸面上的对比度。 */
+  color: color-mix(in srgb, var(--accent) 76%, var(--ink));
   background: color-mix(in srgb, var(--accent) 16%, transparent);
   box-shadow: 0 0 14px -3px var(--accent);
 }

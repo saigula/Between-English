@@ -191,6 +191,9 @@ with sync_playwright() as p:
  page.locator('[data-action="speed"][data-rate="1.2"]').click();page.wait_for_function("document.querySelector('[data-rate=\"1.2\"]').getAttribute('aria-pressed')==='true'")
  assert page.locator('#speed-now').inner_text()=='1.2×'
  page.locator('.player-tools summary').click()
+ assert page.locator('#loop').get_attribute('aria-pressed')=='true'  # 整篇循环默认开启
+ page.locator('#loop').click();assert page.locator('#loop').get_attribute('aria-pressed')=='false'
+ assert page.locator('#loop-tip').inner_text()=='循环关闭' and page.locator('#loop-tip').is_visible()
  page.locator('#loop').click();assert page.locator('#loop').get_attribute('aria-pressed')=='true'
  assert page.locator('#loop-tip').inner_text()=='循环开启' and page.locator('#loop-tip').is_visible()
  assert page.locator('[data-action="reveal"]').count()==0

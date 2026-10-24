@@ -11,7 +11,10 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     range = null,
     rangeLoop = false,
     rangeTimer = null,
-    listenSample = null;
+    listenSample = null,
+    // 整篇循环默认开启。不用原生 audio.loop：原生回绕会丢掉结尾最后一次采样，
+    // 让完整播放证据永远差一点；改为在 ended 先记下收尾，再从头播放。
+    wholeLoop = true;
   const canListen = () =>
     chapter &&
     ready &&
@@ -70,7 +73,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
         : chapter?.duration || 0,
       paused: audio.paused,
       rate: audio.playbackRate,
-      loop: audio.loop,
+      loop: wholeLoop,
       range,
       rangeLoop,
       message,
@@ -131,6 +134,16 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   audio.addEventListener("ended", async () => {
     sampleListening();
     listenSample = null;
+    if (!range && wholeLoop && chapter) {
+      seekNative(0);
+      try {
+        await audio.play();
+      } catch {
+        message = "整篇循环暂时无法继续，请手动播放";
+      }
+      update();
+      return;
+    }
     if (!range || !rangeLoop) return;
     seekNative(range.start);
     try {
@@ -239,7 +252,6 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
         return;
       }
       clearRange();
-      audio.loop = false;
       const nextRange = { start, end: Math.min(end, audio.duration) };
       if (start >= nextRange.end) return;
       range = nextRange;
@@ -307,7 +319,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     },
     loop() {
       clearRange();
-      audio.loop = !audio.loop;
+      wholeLoop = !wholeLoop;
       update();
     },
     reset() {

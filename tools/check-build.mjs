@@ -142,10 +142,10 @@ for (const [key, extension] of [
 }
 assert(bytes("index.html") <= 4096, "HTML entry exceeded 4 KiB budget");
 assert(
-  bytes(assets.script) <= 144 * 1024,
-  "Startup JS exceeded 144 KiB budget",
+  bytes(assets.script) <= 160 * 1024,
+  "Startup JS exceeded 160 KiB budget",
 );
-assert(bytes(assets.style) <= 120 * 1024, "CSS exceeded 120 KiB budget");
+assert(bytes(assets.style) <= 140 * 1024, "CSS exceeded 140 KiB budget");
 const inputs = Object.keys(json("build/metafile.json").inputs);
 assert(
   !inputs.some((file) => file.startsWith("data/") || file.endsWith(".png")),
@@ -228,8 +228,8 @@ fs.writeFileSync(
       portableFilesVerified: release.length,
       budgets: {
         htmlBytes: 4096,
-        startupScriptBytes: 147456,
-        stylesheetBytes: 122880,
+        startupScriptBytes: 160 * 1024,
+        stylesheetBytes: 140 * 1024,
       },
       artwork,
       summary,

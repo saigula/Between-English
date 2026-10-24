@@ -90,6 +90,7 @@ export async function bootstrap() {
     ferryBoard = null,
     ferryPages = {},
     lastLot = null,
+    lyricsHold = 0,
     tipTimer;
   document.querySelector("#app").innerHTML = shell();
   const $ = (id) => document.getElementById(id);
@@ -229,6 +230,35 @@ export async function bootstrap() {
           ? englishFor(line, chapter, p)
           : "<span>开场或停顿，原文稍后出现。</span>";
     }
+    // 歌词式原文：当前句点亮并滚到中间；用户刚手动滑过就先不抢位置。
+    const lyrics = $("cp-lyrics");
+    const index = chapter.timing?.sentences?.length
+      ? activeSentence(chapter, status.position)
+      : p;
+    if (lyrics && index >= 0) {
+      const lit = lyrics.querySelector("li.is-current");
+      const line = lyrics.querySelector(`li[data-line="${index}"]`);
+      if (lit !== line) {
+        lit?.classList.remove("is-current");
+        line?.classList.add("is-current");
+        if (line && Date.now() > lyricsHold)
+          lyrics.scrollTo({
+            top:
+              line.offsetTop - lyrics.clientHeight / 2 + line.offsetHeight / 2,
+            behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+              ? "auto"
+              : "smooth",
+          });
+      }
+    }
+    const seek = $("cp-seek");
+    if (seek && document.activeElement !== seek) {
+      seek.max = String(duration);
+      seek.value = String(status.position);
+    }
+    root
+      .querySelector(".cp-loop")
+      ?.setAttribute("aria-pressed", String(status.loop));
     const s = sessionFor(state, chapter.id);
     const mark = $("commute-mark");
     if (mark) {
@@ -326,9 +356,12 @@ export async function bootstrap() {
       d.left > f.right
     )
       return;
-    if (d.left - f.left >= 220)
+    // 收起的小像只占一角：窄屏上旁边留得下一百多像素就让字绕开，
+    // 不再为它垫出整条空白。
+    const room = dockCollapsed ? 120 : 220;
+    if (d.left - f.left >= room)
       body.setProperty("--fine-r", `${Math.ceil(f.right - d.left + 12)}px`);
-    else if (f.right - d.right >= 220)
+    else if (f.right - d.right >= room)
       body.setProperty("--fine-l", `${Math.ceil(d.right - f.left + 12)}px`);
     else
       body.setProperty("--dock-pad", `${Math.ceil(innerHeight - d.top + 8)}px`);
@@ -369,6 +402,10 @@ export async function bootstrap() {
           b.parentElement.scrollLeft = b.offsetLeft - 16;
       });
     const landing = $(`ferry-${board}`);
+    // 竖屏只停靠当前渡口；桌面仍是一整幅可横向划动的江面。
+    $("main")
+      .querySelectorAll(".landing")
+      .forEach((l) => l.toggleAttribute("data-current", l === landing));
     if (!landing || !scroll) return;
     const river = landing.closest(".ferry-river");
     river.scrollTo({
@@ -565,6 +602,8 @@ export async function bootstrap() {
       );
     if (route.name === "commute" && playback?.chapter?.id === chapter?.id)
       updateCommute(playback);
+    // 换页后页脚高度与类名都变了，按新页面重新让位给浮动播放器。
+    fitFooter();
     document.title = `${chapter?.titleZh || { welcome: "听一个故事", colors: "色谱", commute: "行舟", library: "书斋", catalog: "万卷", notebook: "札记", about: "关于句间" }[route.name] || "页面未找到"} · 句间 Between`;
   }
   async function navigate() {
@@ -829,7 +868,7 @@ export async function bootstrap() {
     const annotation = selectedContext?.annotation;
     const personal = savedContext();
     $("word-content").innerHTML =
-      `<h2 id="word-title">${esc(key)}</h2>${selectedContext ? `<p class="word-source" lang="en">${esc(selectedContext.sourceQuote)}</p><p class="context-meaning">${personal?.meaning ? `${personal.partOfSpeech ? esc(personal.partOfSpeech) + " · " : ""}${esc(personal.meaning)}` : annotation ? `${esc(annotation.partOfSpeech)} · ${esc(annotation.meaning)}` : "本句尚无编辑语境注释。请展开词典，明确选择适合原句的义项后再收藏。"}</p>` : "<p>此记录没有原句来源。词典义项供查阅，不作为本句释义。</p>"}<details class="disclosure dictionary-details"><summary>完整离线词典与义项选择</summary>${entry ? `<p>${esc(entry.phonetic)}</p><p class="word-senses preserve-space">${esc(entry.senses.join("\n"))}</p><p class="word-definition preserve-space">${esc(entry.definition)}</p>${selectedContext ? `<label for="word-sense">选定本句义项</label><select id="word-sense"><option value="">请选择，系统不自动判断</option>${annotation ? `<option value="editorial" ${!personal || personal.senseId?.startsWith("editorial:") ? "selected" : ""}>语境注释：${esc(annotation.meaning)}</option>` : ""}${entry.senses.map((sense, i) => `<option value="${i}" ${personal?.senseId === `dictionary:${i}` ? "selected" : ""}>${esc(sense)}</option>`).join("")}</select>` : ""}` : "<p>离线词典暂未收录此拼写。</p>"}</details>${action("toggle-word", saved ? "取消生词" : "收录生词", `${!saved && selectedContext && !annotation && !personal ? "disabled" : ""}`, "button secondary")}<p class="fine-print">语境注释、完整词典与个人选义分别保存；未选义的旧收藏不再显示默认简释。</p>`;
+      `<h2 id="word-title">${esc(key)}</h2>${selectedContext ? `<p class="word-source" lang="en">${esc(selectedContext.sourceQuote)}</p><p class="context-meaning">${personal?.meaning ? `${personal.partOfSpeech ? esc(personal.partOfSpeech) + " · " : ""}${esc(personal.meaning)}` : annotation ? `${esc(annotation.partOfSpeech)} · ${esc(annotation.meaning)}` : "本句尚无编辑语境注释。在下方选定适合原句的义项，再收录。"}</p>` : "<p>此记录没有原句来源。词典义项供查阅，不作为本句释义。</p>"}${entry && selectedContext ? `<div class="word-choice"><label for="word-sense">选定本句义项</label><select id="word-sense"><option value="">请选择，系统不自动判断</option>${annotation ? `<option value="editorial" ${!personal || personal.senseId?.startsWith("editorial:") ? "selected" : ""}>语境注释：${esc(annotation.meaning)}</option>` : ""}${entry.senses.map((sense, i) => `<option value="${i}" ${personal?.senseId === `dictionary:${i}` ? "selected" : ""}>${esc(sense)}</option>`).join("")}</select></div>` : ""}<details class="disclosure dictionary-details"><summary>完整离线词典</summary>${entry ? `<p>${esc(entry.phonetic)}</p><p class="word-senses preserve-space">${esc(entry.senses.join("\n"))}</p><p class="word-definition preserve-space">${esc(entry.definition)}</p>` : "<p>离线词典暂未收录此拼写。</p>"}</details>${action("toggle-word", saved ? "取消生词" : "收录生词", `${!saved && selectedContext && !annotation && !personal ? "disabled" : ""}`, "button secondary")}<p class="fine-print">语境注释、完整词典与个人选义分别保存；未选义的旧收藏不再显示默认简释。</p>`;
     if (!$("word-dialog").open) {
       wordLocation = location.hash;
       wordHistory = true;
@@ -852,8 +891,25 @@ export async function bootstrap() {
   }
   const handlers = {
     "retry-route": navigate,
+    "cp-seek-line": (b) => {
+      lyricsHold = 0;
+      player.seek(Number(b.dataset.start));
+    },
     word: async (b) => {
-      if (b.classList.contains("word-token") && !wordMode) return;
+      // 行舟原文里，别的句子整行是跳转键；只有正在播放的那句可以点词。
+      const line = b.closest(".cp-lyrics li");
+      if (line && !line.classList.contains("is-current")) {
+        handlers["cp-seek-line"](line);
+        return;
+      }
+      // 点按任何阶段的原文单词都能查词、收生词；拖选文字时不打断。
+      // 键盘的单词停靠点仍只在选词模式里出现。
+      if (
+        b.classList.contains("word-token") &&
+        !wordMode &&
+        getSelection()?.isCollapsed === false
+      )
+        return;
       const request = navigation;
       wordOpener = b;
       try {
@@ -1498,7 +1554,7 @@ export async function bootstrap() {
       showVolume(player.volume(Number(el.value)));
       return;
     }
-    if (el.id === "seek") {
+    if (el.id === "seek" || el.id === "cp-seek") {
       player.seek(Number(el.value));
       return;
     }
@@ -1655,6 +1711,7 @@ export async function bootstrap() {
       type,
       (event) => {
         if (event.target.closest("#room-content")) pauseFollow();
+        if (event.target.closest("#cp-lyrics")) lyricsHold = Date.now() + 4000;
       },
       { passive: true },
     );

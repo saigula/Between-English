@@ -10,6 +10,7 @@ commands.append([sys.executable,'-u','tests/browser/test_review.py'])
 commands.append([sys.executable,'-u','tests/browser/test_review_integrity.py'])
 commands.append([sys.executable,'-u','tests/browser/test_library_discovery.py'])
 commands.append([sys.executable,'-u','tests/browser/test_learning_flow.py'])
+commands.append([sys.executable,'-u','tests/browser/test_mobile.py'])
 for cmd in commands:
  print('Running',' '.join(cmd),flush=True);subprocess.run(cmd,cwd=R,check=True)
 if '--browser-only' not in sys.argv:

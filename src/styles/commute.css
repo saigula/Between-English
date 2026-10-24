@@ -880,6 +880,12 @@ body.is-ride {
     60% 10%
   );
 }
+/* 歌词式原文、细进度条与循环键只在手机竖屏出现（见 mobile.css）。 */
+.cp-lyrics,
+.cp-progress,
+.cp-loop {
+  display: none;
+}
 .cp-mark {
   width: 100%;
   min-height: 58px;
