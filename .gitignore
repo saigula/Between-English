@@ -73,3 +73,8 @@ content-private/
 
 # Mascot design sources live in the sibling project ../吉祥物 (moved out 2026-10-25)
 assets/吉祥物/
+
+# Copyrighted reference media for private study only; never committed or shipped
+assets/老友記/
+# WebP exports of the mascot art pack (tools/mascot_assets.py); the shipped mascot is inline SVG
+assets/art/mascot/

@@ -1,0 +1,41 @@
+Why Does Navigation Suggest an Odd Route?
+
+You are driving home on a road you know well. Your phone, which has calmly sent you the same way for weeks, suddenly says, "In four hundred metres, turn right." Right? Turning right takes you into a narrow side street, past a school, round two corners, and back onto the main road a kilometre later. It feels wrong. Is the app broken? Does it know something you don't? Or does it simply not care about the things you care about?
+
+The honest answer is: usually a little of each. To see why, we need to look at how a navigation app chooses a route, what it knows, and what it cannot know.
+
+To a navigation system, a map is not a picture. It is a network. Every junction is a point, and every stretch of road between two junctions is a link. Each link carries information: how long it is, which way traffic can go, what the speed limit is, what kind of road it is, and which turns are allowed at each end. A large city can contain millions of these links.
+
+When you ask for directions, the app's job is to find a chain of links from where you are to where you want to go. But "the best chain" means nothing until someone decides what "best" means.
+
+This is the first key idea. Route planning is always about making some cost as small as possible. Each link is given a number, and the app looks for the route with the smallest total. That cost could be distance. But for most apps, most of the time, the main cost is estimated travel time. That one choice explains a great many odd routes. A route that is two kilometres longer but four minutes faster is, by the app's definition, better. It is not trying to be short. It is trying to be quick.
+
+The cost can include other things too: a toll, a ferry, a motorway you have asked to avoid. Some systems also add a small extra cost to certain kinds of turns, such as turning across a busy stream of oncoming traffic, because these turns can mean long waits. Delivery companies have taken this idea seriously for years. The parcel company UPS, for example, has long planned its drivers' routes to avoid many of these turns wherever it can.
+
+Once every link has a cost, finding the cheapest route is a well-studied problem in mathematics. In 1959, the Dutch computer scientist Edsger Dijkstra published a famous method for solving it. The idea is to spread outwards from the starting point, step by step, always extending the cheapest path found so far, until you reach the destination. Modern apps use much faster methods built on similar ideas, so that they can search enormous networks in a fraction of a second, and search again whenever conditions change.
+
+So the search itself is rarely the problem. The hard part is the numbers: knowing how long each link will really take.
+
+To estimate travel time, apps combine several kinds of information. There is the fixed information in the map: length, speed limit, type of road. There is history: how fast traffic has usually moved on this road, at this hour, on this day of the week. And there is live information. Many apps use location data from phones that are running the service, usually collected in a form that is meant not to identify individual people, to see how fast vehicles are moving right now. If many phones on a stretch of motorway are suddenly moving at walking speed, something has happened there. Some apps also add reports from drivers, information from road authorities, or data from sensors in the road.
+
+There is one more twist. The app has to estimate not how busy a road is now, but how busy it will be when you get there. A junction twenty minutes ahead may be clear now and jammed by the time you arrive. So route planning is partly a forecast, and forecasts can be wrong.
+
+With all this in mind, we can sort odd routes into a few kinds.
+
+The first kind is the route that looks odd but is right. The app can see slow traffic on your usual way, perhaps an accident or a closed lane two kilometres ahead, where you cannot see it yet. Today, the side street really is faster. From your seat, the turn looks strange, because you can only see the part of the problem that is in front of you.
+
+The second kind is the near tie. Often, two or three routes have almost the same estimated time: twenty-three minutes against twenty-four. The app has to pick one, and a small change in the data, a few slow cars here or there, can tip it from one to the other. The new route is not much better. It has simply won by a minute or less, in a calculation that is itself uncertain. To the driver, it feels like a dramatic decision. To the system, it was close to a coin toss.
+
+The third kind is the route based on wrong information. The map may not yet know about a new road layout, a closed bridge, or a turn that is no longer allowed. Your location can be wrong too. Among tall buildings, satellite signals bounce off walls, and your phone may briefly believe you are on a parallel street. The app then corrects your route for a mistake that exists only in its own data.
+
+The fourth kind is the route that is correct by the app's definition, but not by yours. The app may be making the travel time as short as possible, while you care about other things: a road you find less stressful, a place to stop for coffee, a street where it is easier to park, fewer sharp turns in the rain. Unless you have told it, and often there is no way to tell it, it cannot weigh what it does not know.
+
+There is also a problem that appears only when many people follow the same advice. If thousands of drivers are each sent onto the same faster side street, that street can fill with traffic it was never designed for. Some quiet neighbourhoods have found themselves on busy commuter routes. In early 2018, the small town of Leonia, in New Jersey, close to one of the busiest bridges into New York City, closed about sixty of its streets to drivers from outside the town during rush hours, after navigation apps had sent large numbers of commuters through it. The rule calmed traffic on those streets, but it also brought complaints from local businesses and from people visiting the town. It showed that the best route for each driver is not always best for the place they are driving through.
+
+Some systems try to take this into account, for example by spreading drivers across several routes, or by giving extra weight to main roads. How much each app does this, and how well it works, is not always made public.
+
+None of this means you should ignore your navigation app. On unfamiliar roads, and in changing traffic, it often knows far more than you do. But it helps to remember what kind of thing it is. It is not a local person who knows the area. It is a calculation: a network of links, a set of time estimates, a forecast, and a definition of "best" that someone else chose.
+
+So, when it suggests a strange turn, you can ask a few quick questions. Is there something ahead that I can't see? Is the time saved large, or just a minute? Could the map, or my location, be wrong? And is the app solving my problem, or only its own version of it?
+
+Sometimes the right answer is to take the turn. Sometimes it is to keep going the way you know. Either way, you are no longer just following a voice. You are making a decision with it.

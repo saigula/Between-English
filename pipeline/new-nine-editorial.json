@@ -1,0 +1,135 @@
+{
+  "_note": "項目編輯為九篇新稿撰寫的分段大意與背誦選段；短語釋義取自各篇《制作說明》的語境詞組表，概覽取自「聽完能複述的一句話」，簡介取自「獨特鉤子」。靜態編輯草案，未經教師或學習者效果驗證。",
+  "C01": {
+    "groups": [[0, 3, "一句古方，和接下任務的屠呦呦"], [3, 8, "瘧疾、523項目與一次次失敗"], [8, 11, "重讀「不加熱」，改用低溫乙醚"], [11, 14, "線索不是答案：191號樣品與試藥"], [14, 17, "眾人之功、功勞討論與諾貝爾獎"], [17, 20, "今天的抗藥性：線索是研究的開始"]],
+    "passage": {
+      "paragraph": 7,
+      "title": "結果總不穩定",
+      "objective": "用短句說清「一次有效、再試變弱」為什麼還不算藥。",
+      "rationale": "本段用一連串短句推進：發現、希望、重複、落空，最後落到一個判斷，適合整段背誦。",
+      "structure": "At first, it looked promising. → But when the team repeated the experiment, ... → A plant that works once and fails the next time is not yet a medicine.",
+      "listening": "聽 But 之後語氣的轉折，以及 not yet a medicine / only a question 兩處收束的重音。",
+      "phrases": [{"quote": "The results would not stay still", "meaning": "結果總不穩定"}],
+      "question": {"prompt": "為什麼說青蒿此時「還不是藥」？", "answer": "第一次試驗有效，重複時效果卻弱得多，結果不穩定，所以只是一個問題。", "evidence": ["the effect was much weaker", "is not yet a medicine"]},
+      "output": {"kind": "memorize", "purpose": "記住用短句推進一個研究轉折的方式。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C02": {
+    "groups": [[0, 2, "冰箱上的全家福，先埋下線索"], [2, 9, "多出來的手套與胡亂推測"], [9, 16, "「問你爸」：電話裡揭開謎底"], [16, 19, "十秒自拍：用手套標出位置"], [19, 23, "圍巾往事與延續下來的家規"]],
+    "passage": {
+      "paragraph": 18,
+      "title": "回看照片",
+      "objective": "用一組否定句和一個長句，重新描述同一張照片。",
+      "rationale": "本段把前文的線索（邊緣站位、喘氣、手插口袋）重新解釋一遍，是故事意義翻轉的地方。",
+      "structure": "Dad was not blurred. He was not cut in half. → He was standing exactly where he had meant to stand, ..., right next to the thing he had left there to find his way back.",
+      "listening": "聽兩個短否定句的停頓，再聽長句裡逗號分出的四個畫面。",
+      "phrases": [{"quote": "out of breath", "meaning": "氣喘吁吁"}, {"quote": "find his way back", "meaning": "找回原處"}],
+      "question": {"prompt": "那隻手套在照片裡起了什麼作用？", "answer": "它是爸爸事先放下的位置標記，讓他跑回來時正好停在畫面裡。", "evidence": ["right next to the thing he had left there to find his way back"]},
+      "output": {"kind": "memorize", "purpose": "記住用否定句排除、再用長句描述的寫法。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C03": {
+    "groups": [[0, 2, "錄音裡的自己為什麼陌生"], [2, 7, "氣息、聲帶振動與口腔塑形"], [7, 11, "傳出去的是壓力波"], [11, 17, "外耳中耳放大，耳蝸分頻"], [17, 20, "大腦憑經驗補全，與學語言"], [20, 25, "回到開頭：骨傳導與收束"]],
+    "passage": {
+      "paragraph": 8,
+      "title": "傳出去的不是空氣",
+      "objective": "用 not ... but ... 和一個比喻解釋聲波怎樣傳播。",
+      "rationale": "本段先糾正直覺，再用球場人浪作比喻，是全文最核心的概念。",
+      "structure": "What travels is not the air itself, but a pattern of pressure. → ... the way a wave passes around a stadium full of people, while every person stays in their own seat.",
+      "listening": "聽 not ... but ... 的對比重音，以及 squeezing and spreading 的節奏。",
+      "phrases": [{"quote": "a pattern of pressure", "meaning": "壓力模式"}],
+      "question": {"prompt": "說話時，從嘴裡飛到對方耳邊的是什麼？", "answer": "不是空氣本身，而是一種壓力模式，一波擠壓與舒張在空氣中傳過去。", "evidence": ["What travels is not the air itself, but a pattern of pressure."]},
+      "output": {"kind": "memorize", "purpose": "記住用對比句加比喻解釋一個概念。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C04": {
+    "groups": [[0, 3, "午夜日落：落了，卻沒黑"], [3, 6, "日落與暮光，赤道與高緯度"], [6, 9, "緯度加地軸傾斜，與午夜太陽"], [9, 12, "十二月的反面，與旅人的感受"]],
+    "contexts": [
+      {"paragraph": 0, "word": "sets", "quote": "the sun sets in late June", "partOfSpeech": "動詞", "meaning": "（太陽）落下；sets 此處指日落。", "inlineMeaning": "落下"},
+      {"paragraph": 0, "word": "unusual", "quote": "notice something unusual", "partOfSpeech": "形容詞", "meaning": "不尋常的事；unusual 指和平常不一樣。", "inlineMeaning": "不尋常"},
+      {"paragraph": 0, "word": "angle", "quote": "at a low angle", "partOfSpeech": "名詞", "meaning": "以很低的角度；angle 是角度。", "inlineMeaning": "角度"},
+      {"paragraph": 0, "word": "sliding", "quote": "sliding along the edge of the sky", "partOfSpeech": "動詞", "meaning": "沿著天邊滑行；slide 指平穩地滑動。", "inlineMeaning": "滑行"}
+    ],
+    "passage": {
+      "paragraph": 0,
+      "title": "午夜的日落",
+      "objective": "用 rather than 描述太陽「斜著滑落」的畫面。",
+      "rationale": "開篇段落畫面清楚、句子不長，最後一句製造懸念，適合背誦。",
+      "structure": "The sun goes down slowly, at a low angle, sliding along the edge of the sky rather than dropping out of it. → And then the night you were waiting for does not arrive.",
+      "listening": "聽 sliding along / dropping out of 的對比，以及最後一句 does not arrive 的落點。",
+      "phrases": [{"quote": "at a low angle", "meaning": "以很低的角度"}, {"quote": "the edge of the sky", "meaning": "天邊"}],
+      "question": {"prompt": "在雷克雅未克看六月日落，有什麼不尋常？", "answer": "太陽在午夜前後以很低的角度沿天邊慢慢滑下，等著的夜晚卻沒有來。", "evidence": ["at around midnight", "the night you were waiting for does not arrive"]},
+      "output": {"kind": "memorize", "purpose": "記住用分詞短語描寫動態畫面。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C05": {
+    "groups": [[0, 3, "認得的詞，到櫃檯前卻說不出"], [3, 6, "再認與回想，以及一項實驗"], [6, 10, "先蓋住再想：把空白當信息"]],
+    "passage": {
+      "paragraph": 7,
+      "title": "先蓋住，再想",
+      "objective": "用一串祈使句說明一個可以照做的複習方法。",
+      "rationale": "本段是全文的具體做法，句子短、步驟清楚，背下來就能直接用。",
+      "structure": "cover it. Look at the meaning ... and ask, \"What would I say here?\" Wait a few seconds. Let it be a little hard.",
+      "listening": "聽每個祈使句開頭的動詞，以及 If the word comes / If it does not 的對照。",
+      "phrases": [{"quote": "Let it be a little hard", "meaning": "讓它有點難"}],
+      "question": {"prompt": "想不起來的那一刻為什麼不算白費？", "answer": "因為你剛好知道了缺口在哪裡，接下來看到的答案往往更清楚。", "evidence": ["That moment of not finding it is not wasted.", "You have just learned exactly where the gap is"]},
+      "output": {"kind": "memorize", "purpose": "記住用祈使句給出步驟的說法。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C06": {
+    "groups": [[0, 5, "雌龜夜裡上岸，築巢產卵"], [5, 7, "沙溫決定性別"], [7, 10, "破殼、集體上升與夜間湧出"], [10, 13, "朝最亮的地平線爬，人造光的麻煩"], [13, 18, "狂游、迎浪與地磁地圖"], [18, 21, "返鄉築巢、存活率與保護現狀"], [21, 23, "足跡停在大海開始的地方"]],
+    "passage": {
+      "paragraph": 9,
+      "title": "從沙裡湧出",
+      "objective": "用時間順序描述幼龜在夜裡一起湧出沙面。",
+      "rationale": "本段短小，有因果（熱沙讓它們變慢）和一個清楚的畫面，適合背誦。",
+      "structure": "Hot sand during the day seems to slow them down; when the sand cools, ..., they become active again. → Then, within a few minutes, dozens of hatchlings may burst out of the sand together.",
+      "listening": "聽分號前後的對照，以及 burst out of 的連讀。",
+      "phrases": [{"quote": "burst out of", "meaning": "從……湧出"}],
+      "question": {"prompt": "幼龜通常什麼時候湧出沙面？為什麼？", "answer": "通常在夜裡；白天沙很熱會讓它們變慢，沙涼下來後它們才活躍起來。", "evidence": ["Hot sand during the day seems to slow them down", "usually at night"]},
+      "output": {"kind": "memorize", "purpose": "記住用分號連接對照情況的寫法。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C07": {
+    "groups": [[0, 2, "奇怪的右轉：是誰錯了"], [2, 7, "地圖是網絡，最好就是成本最小"], [7, 10, "難在數字：估算和預測通行時間"], [10, 15, "四類奇怪的路線"], [15, 17, "很多人聽同一建議時的群體效應"], [17, 20, "怎樣和導航一起做決定"]],
+    "passage": {
+      "paragraph": 12,
+      "title": "幾乎打平",
+      "objective": "用對比句說明「對司機很戲劇、對系統像擲硬幣」。",
+      "rationale": "本段用具體數字和兩個視角的對照解釋一個抽象概念，結尾句式工整。",
+      "structure": "The app has to pick one, and a small change in the data ... can tip it from one to the other. → To the driver, it feels like a dramatic decision. To the system, it was close to a coin toss.",
+      "listening": "聽 twenty-three minutes against twenty-four 的數字，以及結尾兩句 To the ... 的平行節奏。",
+      "phrases": [{"quote": "tip it from one to the other", "meaning": "讓天平倒向另一邊"}, {"quote": "a coin toss", "meaning": "擲硬幣"}],
+      "question": {"prompt": "「幾乎打平」時，新路線真的好很多嗎？", "answer": "不是，它只贏了一分鐘或更少，而且這個計算本身就不確定。", "evidence": ["The new route is not much better.", "It has simply won by a minute or less"]},
+      "output": {"kind": "memorize", "purpose": "記住用平行句對照兩個視角。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C08": {
+    "groups": [[0, 2, "一張什麼都有的集市照片"], [2, 6, "裁切的定義與三次裁切"], [6, 8, "取捨分量，也丟掉上下文"], [8, 10, "紀實照片的真實與畫框之外"]],
+    "passage": {
+      "paragraph": 7,
+      "title": "被丟掉的上下文",
+      "objective": "說清裁切讓畫面更乾淨，也讓它對現場不那麼忠實。",
+      "rationale": "本段先列出被裁掉的東西，再用 cleaner, but also smaller 收束，表達取捨。",
+      "structure": "But every crop also throws something away, ... → The red stool, the man with the newspaper, the bus: they were telling us ... → Without them, the moment becomes cleaner, but also smaller, ...",
+      "listening": "聽冒號前三個名詞的列舉，以及 cleaner, but also smaller 的轉折。",
+      "phrases": [{"quote": "less faithful to", "meaning": "對……不那麼忠實"}],
+      "question": {"prompt": "被裁掉的凳子、看報的人和公車原本告訴了我們什麼？", "answer": "它們告訴我們身在哪裡、是一天中的什麼時候，以及街上有多擁擠。", "evidence": ["they were telling us where we were, what time of day it was, and how crowded the street felt"]},
+      "output": {"kind": "memorize", "purpose": "記住先列舉、再轉折的說明方式。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  },
+  "C09": {
+    "groups": [[0, 2, "《山海經》裡寥寥幾筆的鳥"], [2, 5, "炎帝的女兒溺於東海"], [5, 8, "銜枝填海：說不通的計劃與留白"], [8, 11, "陶淵明、成語與第三種讀法"], [11, 13, "她只喊自己的名字"]],
+    "passage": {
+      "paragraph": 9,
+      "title": "成語的兩層意思",
+      "objective": "用 It can be ... It can also be ... 說明一個成語的雙重意味。",
+      "rationale": "本段短，把故事和今天的用法連起來，結尾一問一答清楚。",
+      "structure": "People still use it to describe someone who keeps going against enormous odds, ... → It can be praise. It can also be a gentle warning. → The phrase can carry both.",
+      "listening": "聽引號裡的 Jingwei fills the sea，以及 admirable / wasting her life 的對比。",
+      "phrases": [{"quote": "a set phrase", "meaning": "成語、固定說法"}, {"quote": "against enormous odds", "meaning": "面對巨大困難"}],
+      "question": {"prompt": "今天人們用「精衛填海」來形容什麼樣的人？", "answer": "面對巨大困難仍堅持下去的人；它可以是稱讚，也可以是溫和的提醒。", "evidence": ["someone who keeps going against enormous odds", "It can be praise. It can also be a gentle warning."]},
+      "output": {"kind": "memorize", "purpose": "記住用 It can be ... It can also be ... 表達兩面。", "prompt": "先跟讀，再合上原文背出這一段。"}
+    }
+  }
+}

@@ -1,1527 +1,633 @@
 {
-  "alice-1": {
-    "summary": "爱丽丝追着白兔掉进地洞，在地下大厅发现通往花园的小门。她喝饮料缩小，却够不到钥匙，又尝试吃蛋糕改变身高。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 10,
-        "gist": "爱丽丝追随白兔，掉入漫长的地洞"
-      },
-      {
-        "from": 10,
-        "to": 15,
-        "gist": "地下大厅的小门通往美丽花园"
-      },
-      {
-        "from": 15,
-        "to": 24,
-        "gist": "饮料让她缩小，却够不到钥匙"
-      },
-      {
-        "from": 24,
-        "to": 30,
-        "gist": "她尝试吃蛋糕改变身高"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-1-p0",
-        "paragraph": 0,
-        "title": "从厌倦说起",
-        "objective": "区分身体疲倦与对某事厌烦，读出爱丽丝为什么想离开河岸。",
-        "rationale": "开场具有完整情境；tired of 和 having nothing to do 可迁移到日常表达，嵌套修饰增加阅读负担。",
-        "phrases": [
-          {
-            "quote": "get very tired of sitting",
-            "meaning": "开始十分厌烦坐着；tired of 表示对某事厌烦。"
-          },
-          {
-            "quote": "on the bank",
-            "meaning": "在河岸上；bank 此处是河岸。"
-          },
-          {
-            "quote": "having nothing to do",
-            "meaning": "没事可做；having 是 have 的 -ing 形式，nothing to do 是它的宾语。"
-          }
-        ],
-        "structure": "主干是 Alice was beginning to get very tired；of 后有 sitting 与 having 两个并列的 -ing 短语。冒号后补充她看书的情境。",
-        "listening": "回听时把 tired of、on the bank、nothing to do 作为意义组；留意 and of 引出的第二个厌烦原因。此提示是听辨任务，具体发音与边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝厌烦什么？这里的 bank 指什么？",
-          "answer": "她厌烦坐在姐姐身边、又没有事情可做；bank 指河岸。",
-          "evidence": [
-            "get very tired of sitting by her sister on the bank, and of having nothing to do"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "把短语用于自己的真实情境。",
-          "prompt": "用一句英语说一件你厌烦的事，可借用 I am tired of ...；换成自己的内容，不必照抄原句。"
-        }
-      },
-      {
-        "id": "alice-1-p2",
-        "paragraph": 2,
-        "title": "白兔的手表",
-        "objective": "从 but when 后找出真正引起爱丽丝好奇的动作。",
-        "rationale": "转折交代追兔的原因，watch 的名词义清楚；长句适合拆分理解，再用短句复述。",
-        "phrases": [
-          {
-            "quote": "took a watch out of its waistcoat-pocket",
-            "meaning": "从背心口袋掏出一块手表；watch 此处是名词，不是“观察”。"
-          },
-          {
-            "quote": "burning with curiosity",
-            "meaning": "充满强烈的好奇心。"
-          }
-        ],
-        "structure": "but when 引出“兔子掏表”的时间从句，主句是 Alice started to her feet。for 后补充原因，后面的 she ran 描述行动。",
-        "listening": "先听转折 but when，再留意 took、looked、hurried 的动作序列。先按意义组回听，不要求第一次跟完整个长句。具体首尾待耳听复核。",
-        "question": {
-          "prompt": "是什么使爱丽丝站起并追上白兔？",
-          "answer": "白兔从背心口袋掏表让她惊讶并充满好奇；她从未见过有这种口袋和手表的兔子。",
-          "evidence": [
-            "the Rabbit actually took a watch out of its waistcoat-pocket",
-            "she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "把一个长句中的原因和动作整理成短叙述。",
-          "prompt": "用两三句英语说出白兔做了什么、爱丽丝为什么追它；可以换词。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-1-p0-tired-0",
-        "paragraph": 0,
-        "word": "tired",
-        "quote": "get very tired of sitting",
-        "partOfSpeech": "形容词短语",
-        "meaning": "开始十分厌烦坐着；tired of 表示对某事厌烦。",
-        "inlineMeaning": "厌烦"
-      },
-      {
-        "id": "alice-1-p0-bank-1",
-        "paragraph": 0,
-        "word": "bank",
-        "quote": "on the bank",
-        "partOfSpeech": "名词",
-        "meaning": "在河岸上；bank 此处是河岸。",
-        "inlineMeaning": "河岸"
-      },
-      {
-        "id": "alice-1-p0-having-2",
-        "paragraph": 0,
-        "word": "having",
-        "quote": "having nothing to do",
-        "partOfSpeech": "动词 -ing 形式",
-        "meaning": "没事可做；having 是 have 的 -ing 形式，nothing to do 是它的宾语。",
-        "inlineMeaning": "没事可做"
-      },
-      {
-        "id": "alice-1-p2-watch-0",
-        "paragraph": 2,
-        "word": "watch",
-        "quote": "took a watch out of its waistcoat-pocket",
-        "partOfSpeech": "名词",
-        "meaning": "从背心口袋掏出一块手表；watch 此处是名词，不是“观察”。",
-        "inlineMeaning": "手表"
-      },
-      {
-        "id": "alice-1-p2-curiosity-1",
-        "paragraph": 2,
-        "word": "curiosity",
-        "quote": "burning with curiosity",
-        "partOfSpeech": "名词",
-        "meaning": "充满强烈的好奇心。",
-        "inlineMeaning": "好奇心"
-      }
-    ],
-    "audioSha256": "fca40613cd198eb2b3e3b36e087b6cbaf22be8d143951d744670973a3c26d0d1",
-    "textSha256": "eeeff685bb0bff1853e83bfb48dcc1d20cdfa1859b1c25db8527c74fdbead0e5"
-  },
-  "alice-2": {
-    "summary": "爱丽丝变得巨大，哭出一池眼泪；随后又缩小，落进自己的泪水。她遇到老鼠和其他动物，说起猫狗却吓到了它们。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 7,
-        "gist": "爱丽丝长得巨大，哭出眼泪池"
-      },
-      {
-        "from": 7,
-        "to": 14,
-        "gist": "她困惑于身份和记忆的变化"
-      },
-      {
-        "from": 14,
-        "to": 18,
-        "gist": "缩小后，她落进自己的泪水"
-      },
-      {
-        "from": 18,
-        "to": 26,
-        "gist": "她与老鼠交谈，却提起猫狗"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-2-p24",
-        "paragraph": 24,
-        "title": "安抚老鼠",
-        "objective": "读出条件承诺与对方的反应。",
-        "rationale": "邀请、条件承诺和反应构成完整小场景，适合练习修复一次交谈；人称代词需要回看。",
-        "phrases": [
-          {
-            "quote": "Do come back again",
-            "meaning": "请一定回来；Do 放在祈使句前加强恳请。"
-          },
-          {
-            "quote": "with passion",
-            "meaning": "带着强烈情绪；这里指老鼠气愤，不是爱情。"
-          }
-        ],
-        "structure": "we won’t ... if ... 是带条件的承诺；When the Mouse heard this 后，it turned round 与 swam 描述反应。",
-        "listening": "分辨 won’t 的否定和 if 引出的条件；回听老鼠回应的 then，追踪下一步安排。具体音变与边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝作了什么承诺？老鼠随后怎样回应？",
-          "answer": "她承诺不再谈猫狗（如果老鼠不喜欢）；老鼠转身游回来，提议上岸后讲自己的经历。",
-          "evidence": [
-            "we won’t talk about cats or dogs either, if you don’t like them",
-            "it turned round and swam slowly back to her"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "用条件承诺照顾交谈对象的偏好。",
-          "prompt": "写一句英语回应朋友不想聊的话题，可用 We won’t talk about ... if ...；无需模仿老鼠的语气。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-2-p24-do-0",
-        "paragraph": 24,
-        "word": "do",
-        "quote": "Do come back again",
-        "partOfSpeech": "助动词",
-        "meaning": "请一定回来；Do 放在祈使句前加强恳请。",
-        "inlineMeaning": "请一定"
-      },
-      {
-        "id": "alice-2-p24-passion-1",
-        "paragraph": 24,
-        "word": "passion",
-        "quote": "with passion",
-        "partOfSpeech": "名词",
-        "meaning": "带着强烈情绪；这里指老鼠气愤，不是爱情。",
-        "inlineMeaning": "气愤"
-      }
-    ],
-    "audioSha256": "b9925b8397aa6d2a60f24c73ebca8a6a865b575a7695619bff752a7dd6e58e57",
-    "textSha256": "4ad785df1088bb1c1028ca02cc7f1a4dba4df36761efc17e94218720813ab897"
-  },
-  "alice-3": {
-    "summary": "湿透的动物用奇怪的赛跑晾干身体，人人都得到奖品。老鼠讲故事，爱丽丝却误解了它；她提起猫咪后，动物纷纷离开。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 14,
-        "gist": "湿透的动物讨论怎样把身体弄干"
-      },
-      {
-        "from": 14,
-        "to": 21,
-        "gist": "渡渡鸟组织没有规则的赛跑"
-      },
-      {
-        "from": 21,
-        "to": 30,
-        "gist": "人人获奖，爱丽丝分发奖品"
-      },
-      {
-        "from": 30,
-        "to": 41,
-        "gist": "老鼠讲故事，她却想到尾巴"
-      },
-      {
-        "from": 41,
-        "to": 48,
-        "gist": "提起猫咪后，动物们纷纷离开"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-3-p17",
-        "paragraph": 17,
-        "title": "做给你看",
-        "objective": "理解 the best way to ... is to ... 的表达框架。",
-        "rationale": "渡渡鸟的短答独立表达一个做事方法；不需背下历史名词，容易迁移到解释操作。",
-        "phrases": [
-          {
-            "quote": "the best way to explain it is to do it",
-            "meaning": "解释它的最好办法就是做给人看。"
-          }
-        ],
-        "structure": "the best way 是主语；to explain it 修饰 way；is 后的 to do it 表示这个办法的内容。括号内是叙述者对读者的插话。",
-        "listening": "回听时区分两个 to 短语：to explain it 和 to do it；注意括号中的声音属于叙述者。边界待耳听复核。",
-        "question": {
-          "prompt": "渡渡鸟打算怎样解释赛跑？",
-          "answer": "它认为最好的解释方式就是实际做一次。",
-          "evidence": [
-            "the best way to explain it is to do it"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "用一个句型解释熟悉的学习或操作方法。",
-          "prompt": "用 The best way to ... is to ... 说一个你愿意尝试的做法。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-3-p17-way-0",
-        "paragraph": 17,
-        "word": "way",
-        "quote": "the best way to explain it is to do it",
-        "partOfSpeech": "名词",
-        "meaning": "解释它的最好办法就是做给人看。",
-        "inlineMeaning": "解释的办法"
-      }
-    ],
-    "audioSha256": "7be5be9ce9c68ecf24f57c14d4c4f4065e5ff78017c2513415c311b3f50b6405",
-    "textSha256": "54707319fde5d4954ede29bb11038946f0adb6a055a7bd641db90f6f05f23dbe"
-  },
-  "alice-4": {
-    "summary": "白兔把爱丽丝错认成女仆。她进屋喝下饮料，长大到挤满房间；吃下小蛋糕逃出后，又遇见小狗和蘑菇上的毛毛虫。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 5,
-        "gist": "白兔让爱丽丝去屋里取东西"
-      },
-      {
-        "from": 5,
-        "to": 13,
-        "gist": "喝下饮料，她长大到挤满房间"
-      },
-      {
-        "from": 13,
-        "to": 30,
-        "gist": "屋外众人设法赶走巨大的她"
-      },
-      {
-        "from": 30,
-        "to": 35,
-        "gist": "小蛋糕使她缩小，逃进树林"
-      },
-      {
-        "from": 35,
-        "to": 42,
-        "gist": "她遇到小狗，又发现蘑菇上的毛毛虫"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-4-p34",
-        "paragraph": 34,
-        "title": "先后有序的计划",
-        "objective": "识别两个行动目标和顺序。",
-        "rationale": "两件事和先后顺序清楚，适合由原故事迁移到安排日常任务；I’ve got to 表示需要做。",
-        "phrases": [
-          {
-            "quote": "I’ve got to do",
-            "meaning": "我必须／需要做；have got to 表示必要性。"
-          },
-          {
-            "quote": "find my way",
-            "meaning": "找到自己的路／设法到达。"
-          }
-        ],
-        "structure": "The first thing ... is to ... 与 the second thing is to ... 平行；said Alice ... 是插入的说话人信息。",
-        "listening": "先抓 first 与 second，再分别听 grow 和 find；不要让插入的叙述打断两个目标。边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝的第一件事和第二件事分别是什么？",
-          "answer": "先恢复合适的大小，再找到通往花园的路。",
-          "evidence": [
-            "is to grow to my right size again",
-            "the second thing is to find my way into that lovely garden"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "把先后顺序用在自己的计划中。",
-          "prompt": "用两句英语说今天要先做什么、再做什么，可借用 The first thing ... / The second thing ...。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-4-p34-got-0",
-        "paragraph": 34,
-        "word": "got",
-        "quote": "I’ve got to do",
-        "partOfSpeech": "动词短语",
-        "meaning": "我必须／需要做；have got to 表示必要性。",
-        "inlineMeaning": "必须做"
-      },
-      {
-        "id": "alice-4-p34-way-1",
-        "paragraph": 34,
-        "word": "way",
-        "quote": "find my way",
-        "partOfSpeech": "名词",
-        "meaning": "找到自己的路／设法到达。",
-        "inlineMeaning": "找到路"
-      }
-    ],
-    "audioSha256": "af6b966655ef47979289568a602d8dd5bad5c34fa720553076336787a48d293a",
-    "textSha256": "ec6f91e70af4b88cbf8fdc9f38413cf1eb65591c8a9f2e08fcf3f394cf444a9a"
-  },
-  "alice-5": {
-    "summary": "毛毛虫追问爱丽丝是谁，还让她背诗。它告诉她蘑菇能改变身高；爱丽丝试吃后变成细长脖子，被鸽子当作蛇，最终调回合适大小。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 24,
-        "gist": "毛毛虫追问身份，爱丽丝感到困惑"
-      },
-      {
-        "from": 24,
-        "to": 43,
-        "gist": "她背诵的诗句变得荒诞不经"
-      },
-      {
-        "from": 43,
-        "to": 53,
-        "gist": "毛毛虫说明蘑菇改变身高的作用"
-      },
-      {
-        "from": 53,
-        "to": 60,
-        "gist": "试吃蘑菇后，脖子长得异常"
-      },
-      {
-        "from": 60,
-        "to": 75,
-        "gist": "鸽子把她当作会偷蛋的蛇"
-      },
-      {
-        "from": 75,
-        "to": 78,
-        "gist": "她终于调回适合行动的身高"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-5-p47",
-        "paragraph": 47,
-        "title": "两边、两种变化",
-        "objective": "跟踪蘑菇两边带来的相反结果。",
-        "rationale": "同一段包含等待、离开和关键指示；make + 人 + 动词可迁移，taller/shorter 对照易验证。",
-        "phrases": [
-          {
-            "quote": "make you grow taller",
-            "meaning": "使你长高；make 后接宾语与不带 to 的动词。"
-          },
-          {
-            "quote": "the other side",
-            "meaning": "另一边；这里和 One side 对应。"
-          }
-        ],
-        "structure": "One side will make you grow taller 与 the other side will make you grow shorter 并列；will + make 表示后续作用。",
-        "listening": "重点听 One side / the other side 和 taller / shorter 两组对照。先听懂指示，再回听叙述部分；边界待耳听复核。",
-        "question": {
-          "prompt": "毛毛虫说蘑菇两边各有什么作用？",
-          "answer": "一边使爱丽丝长高，另一边使她变矮。",
-          "evidence": [
-            "One side will make you grow taller, and the other side will make you grow shorter"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "保留对照关系，用自己的话说明规则。",
-          "prompt": "用两句英语转述蘑菇的作用，不要求复现叙述者的全部描写。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-5-p47-make-0",
-        "paragraph": 47,
-        "word": "make",
-        "quote": "make you grow taller",
-        "partOfSpeech": "使役动词",
-        "meaning": "使你长高；make 后接宾语与不带 to 的动词。",
-        "inlineMeaning": "使你长高"
-      },
-      {
-        "id": "alice-5-p47-other-1",
-        "paragraph": 47,
-        "word": "other",
-        "quote": "the other side",
-        "partOfSpeech": "限定词",
-        "meaning": "另一边；这里和 One side 对应。",
-        "inlineMeaning": "另一边"
-      }
-    ],
-    "audioSha256": "acf4832422211f6219d45d4079c14f2835babfc318ea1651cd31ace6fec90435",
-    "textSha256": "52cbd0d69239a2ec14b6b900be28317ee643536aba88febb380d7613aa5c436f"
-  },
-  "alice-6": {
-    "summary": "爱丽丝走进充满胡椒的厨房，带走公爵夫人的婴儿，却发现它变成了猪。柴郡猫为她指路，她随后前往三月兔的家。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 18,
-        "gist": "两名仆人在门外传递邀请"
-      },
-      {
-        "from": 18,
-        "to": 35,
-        "gist": "厨房充满胡椒，公爵夫人抱着婴儿"
-      },
-      {
-        "from": 35,
-        "to": 49,
-        "gist": "爱丽丝带走婴儿，却见它变成猪"
-      },
-      {
-        "from": 49,
-        "to": 74,
-        "gist": "柴郡猫谈论方向与疯狂"
-      },
-      {
-        "from": 74,
-        "to": 80,
-        "gist": "猫逐渐消失，她走向三月兔的家"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-6-p50",
-        "paragraph": 50,
-        "title": "问路的礼貌开头",
-        "objective": "理解 would 引出的礼貌请求和嵌入问句。",
-        "rationale": "这段有称呼、试探与一个完整请求；问路框架可迁移，文学角色称呼不必套用到日常。",
-        "phrases": [
-          {
-            "quote": "Would you tell me, please",
-            "meaning": "请问您能告诉我吗；would 使请求更委婉。"
-          },
-          {
-            "quote": "which way I ought to go",
-            "meaning": "我应该往哪个方向走。"
-          }
-        ],
-        "structure": "Would you tell me 是主问句；which way I ought to go 是宾语从句，采用 I ought to go 的陈述语序。",
-        "listening": "把称呼与主请求分开回听；重点辨认 which way 和 from here，把信息听完整。具体语气与边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝想问猫什么？",
-          "answer": "她想知道从这里应该往哪个方向走。",
-          "evidence": [
-            "which way I ought to go from here"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "在真实场景里请求方向信息。",
-          "prompt": "假设你想去车站，用一句委婉英语向路人问方向。可借用 Would you tell me ...。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-6-p50-would-0",
-        "paragraph": 50,
-        "word": "would",
-        "quote": "Would you tell me, please",
-        "partOfSpeech": "情态动词",
-        "meaning": "请问您能告诉我吗；would 使请求更委婉。",
-        "inlineMeaning": "委婉请求"
-      },
-      {
-        "id": "alice-6-p50-ought-1",
-        "paragraph": 50,
-        "word": "ought",
-        "quote": "which way I ought to go",
-        "partOfSpeech": "情态动词短语",
-        "meaning": "我应该往哪个方向走。",
-        "inlineMeaning": "应该走"
-      }
-    ],
-    "audioSha256": "44ae62f6024e5eede7173bf03d7a06bcd52ffe923ec3d4d70768ffb6db1f774e",
-    "textSha256": "1ec39feeb36f8c5524b1f4f326951296072e4e8ff9031180395017c053c11887"
-  },
-  "alice-7": {
-    "summary": "爱丽丝加入疯帽匠与三月兔的茶会，听到谜语、停滞的时间和睡鼠的故事。混乱的谈话让她离席，后来终于进入花园。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 10,
-        "gist": "茶会上的主人并不欢迎新客人"
-      },
-      {
-        "from": 10,
-        "to": 22,
-        "gist": "谜语和语言游戏让谈话绕圈"
-      },
-      {
-        "from": 22,
-        "to": 38,
-        "gist": "帽匠展示奇怪的怀表"
-      },
-      {
-        "from": 38,
-        "to": 63,
-        "gist": "帽匠解释时间为何停在六点"
-      },
-      {
-        "from": 63,
-        "to": 96,
-        "gist": "睡鼠讲井底三姐妹的故事"
-      },
-      {
-        "from": 96,
-        "to": 105,
-        "gist": "爱丽丝离开茶会，终于走进花园"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-7-p9",
-        "paragraph": 9,
-        "title": "提出交谈边界",
-        "objective": "理解 not to 与 make personal remarks 的组合。",
-        "rationale": "一个清楚的回应即可表达交谈边界；语气较直接，适合比较而非照搬所有社交场景。",
-        "phrases": [
-          {
-            "quote": "make personal remarks",
-            "meaning": "对别人本人评头论足。"
-          },
-          {
-            "quote": "with some severity",
-            "meaning": "带着些严厉的语气。"
-          }
-        ],
-        "structure": "should learn 后接 not to make ...，否定的是 make；it’s very rude 对行为作评价。",
-        "listening": "回听时留意 not 的位置，按 learn / not to make personal remarks 分组；本任务不判断学习者的发音。边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝认为应当学会不做什么？",
-          "answer": "应当学会不对别人评头论足，因为这很无礼。",
-          "evidence": [
-            "learn not to make personal remarks",
-            "it’s very rude"
-          ]
-        },
-        "output": {
-          "kind": "shadow",
-          "purpose": "练习按意义组跟读一个短回应。",
-          "prompt": "先播放原音，自己轻声跟读这两句；可只记下不顺畅的部分。应用不录音、不评分。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-7-p9-personal-0",
-        "paragraph": 9,
-        "word": "personal",
-        "quote": "make personal remarks",
-        "partOfSpeech": "形容词",
-        "meaning": "对别人本人评头论足。",
-        "inlineMeaning": "对人评头论足"
-      },
-      {
-        "id": "alice-7-p9-severity-1",
-        "paragraph": 9,
-        "word": "severity",
-        "quote": "with some severity",
-        "partOfSpeech": "名词",
-        "meaning": "带着些严厉的语气。",
-        "inlineMeaning": "严厉"
-      }
-    ],
-    "audioSha256": "ff8b10e41b89fd131cf6b02e189ad52197eada17db1e8dbdc2afc1538e5b536d",
-    "textSha256": "a14d79ea2d3f5585cd364e7d4fdf451927f1e29b5b78f7430ed95d2440ad0f9d"
-  },
-  "alice-8": {
-    "summary": "花园里的园丁忙着给白玫瑰涂红。王后邀请爱丽丝参加混乱的槌球赛，柴郡猫现身，众人又为如何砍掉它的头而争论。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 11,
-        "gist": "园丁把种错的白玫瑰涂成红色"
-      },
-      {
-        "from": 11,
-        "to": 29,
-        "gist": "王后的队伍来到花园"
-      },
-      {
-        "from": 29,
-        "to": 42,
-        "gist": "爱丽丝加入王后的槌球比赛"
-      },
-      {
-        "from": 42,
-        "to": 57,
-        "gist": "球场一片混乱，柴郡猫突然出现"
-      },
-      {
-        "from": 57,
-        "to": 71,
-        "gist": "众人为如何砍掉猫头发生争论"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-8-p9",
-        "paragraph": 9,
-        "title": "解释错误与担心",
-        "objective": "区分发生过的错误与担心的后果。",
-        "rationale": "因果清楚：种错颜色、怕被发现、急忙补救；方言拼写与长段落增加负担，宜先用短句复述。",
-        "phrases": [
-          {
-            "quote": "by mistake",
-            "meaning": "由于弄错；不是故意。"
-          },
-          {
-            "quote": "ought to have been",
-            "meaning": "本应该是（但实际不是）。"
-          }
-        ],
-        "structure": "ought to have been 指未实现的原本要求；if the Queen was to find it out ... 表示园丁设想的后果。afore 为旧式／方言 before。",
-        "listening": "先听 red 与 white 的对照，再听 if 引出的担心；The Queen! 的喊声打断说明。具体边界待耳听复核。",
-        "question": {
-          "prompt": "园丁为什么涂玫瑰？他们担心什么？",
-          "answer": "他们误种了白玫瑰，本应种红玫瑰；担心女王发现后把他们斩首。",
-          "evidence": [
-            "ought to have been a red rose-tree, and we put a white one in by mistake",
-            "if the Queen was to find it out, we should all have our heads cut off"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "把长解释压成原因、担心、补救三项。",
-          "prompt": "用三句英语说明园丁的错误、担心和做法；允许简化古旧用语。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-8-p9-mistake-0",
-        "paragraph": 9,
-        "word": "mistake",
-        "quote": "by mistake",
-        "partOfSpeech": "名词",
-        "meaning": "由于弄错；不是故意。",
-        "inlineMeaning": "弄错"
-      },
-      {
-        "id": "alice-8-p9-ought-1",
-        "paragraph": 9,
-        "word": "ought",
-        "quote": "ought to have been",
-        "partOfSpeech": "情态动词短语",
-        "meaning": "本应该是（但实际不是）。",
-        "inlineMeaning": "本应该是"
-      }
-    ],
-    "audioSha256": "4b73f2a544177b55456bf3349a60baf12029a2996e6ad5552a9748812d89c573",
-    "textSha256": "067f95673321f9e05c21c38eaa5c2a178dfa3dc28a3527a811990afd464a662c"
-  },
-  "alice-9": {
-    "summary": "公爵夫人不断给谈话附加寓意，随后被王后赶走。爱丽丝由鹰头狮带去见假海龟，听它讲海底学校与荒诞的课程。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 28,
-        "gist": "公爵夫人为每句话寻找寓意"
-      },
-      {
-        "from": 28,
-        "to": 38,
-        "gist": "王后赶走公爵夫人，继续比赛"
-      },
-      {
-        "from": 38,
-        "to": 51,
-        "gist": "鹰头狮带爱丽丝去见假海龟"
-      },
-      {
-        "from": 51,
-        "to": 69,
-        "gist": "假海龟回忆海底学校"
-      },
-      {
-        "from": 69,
-        "to": 92,
-        "gist": "课程名称和上课时间都很荒诞"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-9-p6",
-        "paragraph": 6,
-        "title": "两条原因",
-        "objective": "跟踪 first because 和 secondly because 的理由结构。",
-        "rationale": "叙述先列两条原因，再给出顾及礼貌的行动，能练习从复杂句提取理由；文学评价不等于社交建议。",
-        "phrases": [
-          {
-            "quote": "rest her chin upon Alice’s shoulder",
-            "meaning": "把下巴搁在爱丽丝肩上；rest 此处为放置／倚靠。"
-          },
-          {
-            "quote": "she bore it",
-            "meaning": "她忍受了这种不适；bore 是 bear 的过去式。"
-          }
-        ],
-        "structure": "first, because ... 与 secondly, because ... 给出两条原因；However 引出“虽不舒服仍忍受”的转折。",
-        "listening": "抓 first、secondly、However 三个路标词；在两条原因之间暂停自行总结。边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝为什么不喜欢靠近公爵夫人？她为什么仍忍受？",
-          "answer": "她觉得公爵夫人很丑，而且尖下巴正好压在她肩上，让她不舒服；她不想失礼。",
-          "evidence": [
-            "the Duchess was very ugly",
-            "it was an uncomfortably sharp chin",
-            "she did not like to be rude"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "保留两条原因和转折，不要求原句措辞。",
-          "prompt": "用自己的英语概括两条原因，再补一句她为何没有离开；可用 First / Second / However。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-9-p6-rest-0",
-        "paragraph": 6,
-        "word": "rest",
-        "quote": "rest her chin upon Alice’s shoulder",
-        "partOfSpeech": "动词",
-        "meaning": "把下巴搁在爱丽丝肩上；rest 此处为放置／倚靠。",
-        "inlineMeaning": "搁在肩上"
-      },
-      {
-        "id": "alice-9-p6-bore-1",
-        "paragraph": 6,
-        "word": "bore",
-        "quote": "she bore it",
-        "partOfSpeech": "动词过去式",
-        "meaning": "她忍受了这种不适；bore 是 bear 的过去式。",
-        "inlineMeaning": "忍受"
-      }
-    ],
-    "audioSha256": "f60567b49c5140c324006d434b144a017843a2129dfe40b90b82305d9c0f5b68",
-    "textSha256": "1203fd8f65a198e7c13525d06e5be1d7bc7c92c2d19640209cbc9888c3e5e0d9"
-  },
-  "alice-10": {
-    "summary": "假海龟和鹰头狮介绍龙虾四对舞，唱歌并讨论海底习俗。爱丽丝讲述经历、背诵诗句，最后被催着赶去旁听审判。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 20,
-        "gist": "假海龟介绍龙虾四对舞的动作"
-      },
-      {
-        "from": 20,
-        "to": 28,
-        "gist": "歌声描绘蜗牛与龙虾的舞会"
-      },
-      {
-        "from": 28,
-        "to": 48,
-        "gist": "两位伙伴解释海底的奇怪习俗"
-      },
-      {
-        "from": 48,
-        "to": 71,
-        "gist": "爱丽丝被要求讲经历和背诗"
-      },
-      {
-        "from": 71,
-        "to": 81,
-        "gist": "假海龟唱汤之歌，众人赶去审判"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-10-p49",
-        "paragraph": 49,
-        "title": "从哪里开始讲",
-        "objective": "理解讲述的起点和 because 的理由。",
-        "rationale": "独立的短回应说明叙事范围，适合复述和安排讲故事的起点；身份变化属于本故事的幻想语境。",
-        "phrases": [
-          {
-            "quote": "it’s no use going back",
-            "meaning": "再回溯也没有用；no use 后接 -ing。"
-          }
-        ],
-        "structure": "I could tell you 表示可以讲述；beginning from ... 补充起点；because 从句解释为何不回到昨天。",
-        "listening": "留意 morning 与 yesterday 的时间对照；用 because 后的句子确认理由。边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝愿意从何时开始讲？为什么不从昨天开始？",
-          "answer": "从今天早晨开始，因为她说自己昨天还是另一个人。",
-          "evidence": [
-            "beginning from this morning",
-            "because I was a different person then"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "用转述说明一个人的选择和理由。",
-          "prompt": "用两句英语转述她的选择与理由；不用把“另一个人”理解成现实能力评估。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-10-p49-use-0",
-        "paragraph": 49,
-        "word": "use",
-        "quote": "it’s no use going back",
-        "partOfSpeech": "名词",
-        "meaning": "再回溯也没有用；no use 后接 -ing。",
-        "inlineMeaning": "没有用"
-      }
-    ],
-    "audioSha256": "3b10c05f19efe2bf35ac148acc70e81ccf91de02f36938802dcd08c807d736ae",
-    "textSha256": "049ad72551c29c1872066b3632242ace8953bc8c7e750d54036613b72625c424"
-  },
-  "alice-11": {
-    "summary": "红心王国审理馅饼失窃案。帽匠和厨娘的证词让法庭更加混乱，爱丽丝一边逐渐长大，一边等待，最后被叫上证人席。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 13,
-        "gist": "爱丽丝观察审理馅饼案的法庭"
-      },
-      {
-        "from": 13,
-        "to": 28,
-        "gist": "帽匠作为第一位证人接受盘问"
-      },
-      {
-        "from": 28,
-        "to": 61,
-        "gist": "爱丽丝长大，证词越来越混乱"
-      },
-      {
-        "from": 61,
-        "to": 72,
-        "gist": "厨娘的证词又引起争吵"
-      },
-      {
-        "from": 72,
-        "to": 74,
-        "gist": "法庭终于叫到爱丽丝作证"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-11-p4",
-        "paragraph": 4,
-        "title": "观察与疑问",
-        "objective": "从 before 的时间关系理解爱丽丝为什么困惑。",
-        "rationale": "一个短观察和提问可独立理解，适合训练先看发生什么、再说明疑点；法庭专词可在完整词典补查。",
-        "phrases": [
-          {
-            "quote": "put down",
-            "meaning": "写下／记录下来；不是放下某物。"
-          }
-        ],
-        "structure": "before the trial’s begun 给出时间条件；can’t have anything to put down 表示她认为此时还无事可记，不是在作能力测评。",
-        "listening": "回听 what 与 before，区分观察到的写字和她提出的疑问。具体缩略形式与边界待耳听复核。",
-        "question": {
-          "prompt": "爱丽丝为什么疑惑陪审员在写字？",
-          "answer": "审判还没开始，她认为他们还没有可记录的事情。",
-          "evidence": [
-            "They can’t have anything to put down yet, before the trial’s begun"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "用短句连接观察与解释。",
-          "prompt": "用两句英语说陪审员在做什么、爱丽丝为什么疑惑。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-11-p4-put-0",
-        "paragraph": 4,
-        "word": "put",
-        "quote": "put down",
-        "partOfSpeech": "动词短语",
-        "meaning": "写下／记录下来；不是放下某物。",
-        "inlineMeaning": "写下"
-      }
-    ],
-    "audioSha256": "d80d1b74b625d754a7b065ca3827c0afe141c7c7d9081f5fbaccc4f309904a50",
-    "textSha256": "eae467f5a9dc2c4fd9229a818f7b76cd93612ada122f6b99ac69d21551d6de17"
-  },
-  "alice-12": {
-    "summary": "爱丽丝在法庭质疑荒唐证据和判决，与国王王后争辩。扑克牌向她飞来时，她从梦中醒来，把经历告诉姐姐；姐姐也沉入想象。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 12,
-        "gist": "爱丽丝打翻陪审席，开始作证"
-      },
-      {
-        "from": 12,
-        "to": 22,
-        "gist": "国王试图用规则赶走爱丽丝"
-      },
-      {
-        "from": 22,
-        "to": 39,
-        "gist": "白兔提出一封含糊的信作为证据"
-      },
-      {
-        "from": 39,
-        "to": 55,
-        "gist": "诗句被强行解释成犯罪证据"
-      },
-      {
-        "from": 55,
-        "to": 63,
-        "gist": "爱丽丝反对荒唐判决"
-      },
-      {
-        "from": 63,
-        "to": 71,
-        "gist": "她从梦中醒来，姐姐回味这个故事"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "alice-12-p1",
-        "paragraph": 1,
-        "title": "道歉后的补救",
-        "objective": "找出道歉、行动和联想之间的关系。",
-        "rationale": "人物先道歉再补救，叙述给出她联想到金鱼的理由；回忆与当前事件需要区分。",
-        "phrases": [
-          {
-            "quote": "I beg your pardon",
-            "meaning": "请原谅我；这里是在为意外道歉。"
-          },
-          {
-            "quote": "kept running in her head",
-            "meaning": "一直在她脑海里反复出现。"
-          }
-        ],
-        "structure": "for 引出她急着把人放回去的原因；that they must be collected ... 是 idea 的内容；or they would die 是她的联想。",
-        "listening": "先抓 beg your pardon 和 began picking them up，再听 for 后的回忆原因。边界待耳听复核。",
-        "question": {
-          "prompt": "她道歉后做了什么？是什么联想使她着急？",
-          "answer": "她赶快把陪审员捡起放回去；先前打翻金鱼缸的事故使她以为他们不快点放回去就会死。",
-          "evidence": [
-            "began picking them up again as quickly as she could",
-            "the accident of the goldfish kept running in her head"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "分别说明实际行动和人物的想法。",
-          "prompt": "用两三句英语说她做了什么、为什么着急；可简化嵌套句。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "alice-12-p1-pardon-0",
-        "paragraph": 1,
-        "word": "pardon",
-        "quote": "I beg your pardon",
-        "partOfSpeech": "名词",
-        "meaning": "请原谅我；这里是在为意外道歉。",
-        "inlineMeaning": "请原谅"
-      },
-      {
-        "id": "alice-12-p1-running-1",
-        "paragraph": 1,
-        "word": "running",
-        "quote": "kept running in her head",
-        "partOfSpeech": "动词 -ing 形式",
-        "meaning": "一直在她脑海里反复出现。",
-        "inlineMeaning": "脑海中反复出现"
-      }
-    ],
-    "audioSha256": "63d55510466a58f8622381418f22dfc1e68779471ae1e8c7b06e81e437510f3e",
-    "textSha256": "fdea2b3cd946bea7f5f1682660817228ebd246ce9cb99d49d68c66d711cf25fa"
-  },
-  "wilde-1": {
-    "summary": "燕子遇见快乐王子的雕像，替他把宝石和金箔送给穷人。冬天来临，燕子死去，王子的铅心破裂；这两样被人丢弃的东西得到珍惜。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 14,
-        "gist": "王子的雕像与远行的燕子出现"
-      },
-      {
-        "from": 14,
-        "to": 25,
-        "gist": "燕子停在雕像下，发现王子流泪"
-      },
-      {
-        "from": 25,
-        "to": 38,
-        "gist": "王子请燕子把红宝石送给穷人"
-      },
-      {
-        "from": 38,
-        "to": 58,
-        "gist": "燕子替他送出眼睛上的蓝宝石"
-      },
-      {
-        "from": 58,
-        "to": 68,
-        "gist": "燕子留下，帮助分送金箔"
-      },
-      {
-        "from": 68,
-        "to": 74,
-        "gist": "寒冬带走燕子，王子的心也碎了"
-      },
-      {
-        "from": 74,
-        "to": 85,
-        "gist": "人们拆掉雕像，珍贵之物被重新发现"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "wilde-1-p7",
-        "paragraph": 7,
-        "title": "燕子留下的原因",
-        "objective": "区分朋友离开与燕子留下两条时间线。",
-        "rationale": "一段交代人物关系与因果，可用作短复述；拟人化的 Reed 指芦苇而非一个现实人物。",
-        "phrases": [
-          {
-            "quote": "had stayed behind",
-            "meaning": "留了下来；behind 此处不是落在后面。"
-          },
-          {
-            "quote": "Reed",
-            "meaning": "芦苇；故事把它拟人化。"
-          }
-        ],
-        "structure": "had gone 与 had stayed 是在 flew 所叙事件之前的情况；for 引出燕子留下的原因；he 指燕子，her 指拟人化的芦苇。",
-        "listening": "分清 His friends 与 he 的主语变化，先听 gone away / stayed behind 的对照。边界待耳听复核。",
-        "question": {
-          "prompt": "燕子的朋友去了哪里？它为什么留下？",
-          "answer": "朋友六周前去了埃及；燕子因为爱上了芦苇而留下。",
-          "evidence": [
-            "His friends had gone away to Egypt six weeks before",
-            "he had stayed behind, for he was in love with the most beautiful Reed"
-          ]
-        },
-        "output": {
-          "kind": "retell",
-          "purpose": "用自己的话讲清人物选择和原因。",
-          "prompt": "用两三句英语说明朋友与燕子作了不同的选择，以及燕子的原因。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "wilde-1-p7-behind-0",
-        "paragraph": 7,
-        "word": "behind",
-        "quote": "had stayed behind",
-        "partOfSpeech": "副词",
-        "meaning": "留了下来；behind 此处不是落在后面。",
-        "inlineMeaning": "留下"
-      },
-      {
-        "id": "wilde-1-p7-reed-1",
-        "paragraph": 7,
-        "word": "reed",
-        "quote": "Reed",
-        "partOfSpeech": "名词",
-        "meaning": "芦苇；故事把它拟人化。",
-        "inlineMeaning": "芦苇"
-      }
-    ],
-    "audioSha256": "e93cfa921d4c1bac946a72c087aa6144bd45954786d1ed9018638cd1767f19a3",
-    "textSha256": "cbd3445d5b7c5b5b849ce32cfe036a14b2d5fa1683e8df194ac7b02aaaf9e49a"
-  },
-  "wilde-2": {
-    "summary": "学生为没有红玫瑰而烦恼，夜莺以歌声和生命换来一朵。学生拿花邀女孩跳舞却被拒绝，丢掉玫瑰，重新埋头书本。",
-    "groups": [
-      {
-        "from": 0,
-        "to": 12,
-        "gist": "学生苦于没有红玫瑰，夜莺听见心声"
-      },
-      {
-        "from": 12,
-        "to": 26,
-        "gist": "夜莺四处寻找能开红花的玫瑰树"
-      },
-      {
-        "from": 26,
-        "to": 39,
-        "gist": "她决定以自己的生命换取玫瑰"
-      },
-      {
-        "from": 39,
-        "to": 52,
-        "gist": "夜莺整夜歌唱，让鲜血染红花瓣"
-      },
-      {
-        "from": 52,
-        "to": 56,
-        "gist": "学生发现玫瑰，拿去邀请女孩"
-      },
-      {
-        "from": 56,
-        "to": 62,
-        "gist": "女孩拒绝礼物，学生丢掉玫瑰"
-      }
-    ],
-    "sourceVersion": "review-2026-10-03-v1",
-    "passages": [
-      {
-        "id": "wilde-2-p0",
-        "paragraph": 0,
-        "title": "一个带条件的承诺",
-        "objective": "听清跳舞约定的条件与当前障碍。",
-        "rationale": "一句引述与转折构成完整矛盾，适合从文学场景迁移到转述安排；would 是过去视角的未来。",
-        "phrases": [
-          {
-            "quote": "would dance with me if I brought her red roses",
-            "meaning": "如果我带来红玫瑰，她就会和我跳舞；这是转述她的条件。"
-          }
-        ],
-        "structure": "said that 引出转述；would dance 与 if I brought 配合过去视角；but 后说明花园里没有红玫瑰的现实障碍。",
-        "listening": "先听 if 条件，再听 but 之后的 no red rose；注意 roses / rose 的单复数对照。边界待耳听复核。",
-        "question": {
-          "prompt": "她答应跳舞的条件是什么？学生面临什么障碍？",
-          "answer": "学生要带来红玫瑰，但他的花园里没有红玫瑰。",
-          "evidence": [
-            "if I brought her red roses",
-            "in all my garden there is no red rose"
-          ]
-        },
-        "output": {
-          "kind": "transfer",
-          "purpose": "用自己的话转述一个带条件的安排。",
-          "prompt": "设想朋友说“如果明天有空就一起散步”，用一句英语转述这项安排；不要求仿照文学措辞。"
-        }
-      }
-    ],
-    "contexts": [
-      {
-        "id": "wilde-2-p0-would-0",
-        "paragraph": 0,
-        "word": "would",
-        "quote": "would dance with me if I brought her red roses",
-        "partOfSpeech": "情态动词",
-        "meaning": "如果我带来红玫瑰，她就会和我跳舞；这是转述她的条件。",
-        "inlineMeaning": "将会（过去视角）"
-      }
-    ],
-    "audioSha256": "6ccfc57759efbb444d6c041150b6fcf4dd20f488962f541afbc550a6feb6e1dd",
-    "textSha256": "a9b3d1817da6b85ab751c43f489dbd764a9436905ee462c5005b4628539e4478"
-  },
-  "wilde-3": {
-    "summary": "巨人不许孩子进入花园，花园便困在寒冬。他被孩子唤回的春天打动，拆掉围墙。多年后，一个特别的小男孩再次出现，带他走向安宁。",
+  "c01-23": {
+    "summary": "青蒿素不是古方直接給出的答案，而是一個可檢驗的細節加上大量試驗與團隊工作的結果。",
     "groups": [
       {
         "from": 0,
         "to": 3,
-        "gist": "孩子喜欢在巨人的花园里玩耍"
+        "gist": "一句古方，和接下任務的屠呦呦"
       },
       {
         "from": 3,
-        "to": 9,
-        "gist": "巨人归来，筑墙把孩子赶走"
+        "to": 8,
+        "gist": "瘧疾、523項目與一次次失敗"
       },
       {
-        "from": 9,
-        "to": 13,
-        "gist": "其他地方入春，花园却仍是寒冬"
+        "from": 8,
+        "to": 11,
+        "gist": "重讀「不加熱」，改用低溫乙醚"
       },
       {
-        "from": 13,
+        "from": 11,
+        "to": 14,
+        "gist": "線索不是答案：191號樣品與試藥"
+      },
+      {
+        "from": 14,
         "to": 17,
-        "gist": "孩子回来，春天也重返花园"
+        "gist": "眾人之功、功勞討論與諾貝爾獎"
       },
       {
         "from": 17,
+        "to": 20,
+        "gist": "今天的抗藥性：線索是研究的開始"
+      }
+    ],
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "6baa22e77cb12f62b0d5cd1dbdcd7a112a9d25a5dfadae714e9eaf06cec6809f",
+    "textSha256": "d6cbafae4b9ae70ad63e61991a8392eb3605fed3ab1edd69072965e4b9cb3c69",
+    "passages": [
+      {
+        "id": "c01-23-p8",
+        "paragraph": 7,
+        "title": "結果總不穩定",
+        "objective": "用短句說清「一次有效、再試變弱」為什麼還不算藥。",
+        "rationale": "本段用一連串短句推進：發現、希望、重複、落空，最後落到一個判斷，適合整段背誦。",
+        "structure": "At first, it looked promising. → But when the team repeated the experiment, ... → A plant that works once and fails the next time is not yet a medicine.",
+        "listening": "聽 But 之後語氣的轉折，以及 not yet a medicine / only a question 兩處收束的重音。",
+        "phrases": [
+          {
+            "quote": "The results would not stay still",
+            "meaning": "結果總不穩定"
+          }
+        ],
+        "question": {
+          "prompt": "為什麼說青蒿此時「還不是藥」？",
+          "answer": "第一次試驗有效，重複時效果卻弱得多，結果不穩定，所以只是一個問題。",
+          "evidence": [
+            "the effect was much weaker",
+            "is not yet a medicine"
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住用短句推進一個研究轉折的方式。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
+  },
+  "c02-19": {
+    "summary": "爸爸用自己的手套標記畫面邊緣，好讓自拍時跑到正確位置。",
+    "groups": [
+      {
+        "from": 0,
+        "to": 2,
+        "gist": "冰箱上的全家福，先埋下線索"
+      },
+      {
+        "from": 2,
+        "to": 9,
+        "gist": "多出來的手套與胡亂推測"
+      },
+      {
+        "from": 9,
+        "to": 16,
+        "gist": "「問你爸」：電話裡揭開謎底"
+      },
+      {
+        "from": 16,
+        "to": 19,
+        "gist": "十秒自拍：用手套標出位置"
+      },
+      {
+        "from": 19,
         "to": 23,
-        "gist": "巨人帮助男孩，拆墙欢迎孩子"
-      },
-      {
-        "from": 23,
-        "to": 32,
-        "gist": "多年后，特别的小男孩再次出现"
+        "gist": "圍巾往事與延續下來的家規"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "0bd75cd6a15f379d787c750593cdbfbe56975647f7d807e29b36bf68f95abc8a",
+    "textSha256": "b798f9f842b2c2328e486fb076b23a5fa2ddd602c8b84c7fa1211b2687166664",
     "passages": [
       {
-        "id": "wilde-3-p9",
-        "paragraph": 9,
-        "title": "失去玩耍的地方",
-        "objective": "理解 nowhere、but 与 used to 表达的处境。",
-        "rationale": "段落完整说明孩子的处境和替代办法失败的原因；可练习用原因解释情绪，古典背景不冒充现代口语教材。",
+        "id": "c02-19-p19",
+        "paragraph": 18,
+        "title": "回看照片",
+        "objective": "用一組否定句和一個長句，重新描述同一張照片。",
+        "rationale": "本段把前文的線索（邊緣站位、喘氣、手插口袋）重新解釋一遍，是故事意義翻轉的地方。",
+        "structure": "Dad was not blurred. He was not cut in half. → He was standing exactly where he had meant to stand, ..., right next to the thing he had left there to find his way back.",
+        "listening": "聽兩個短否定句的停頓，再聽長句裡逗號分出的四個畫面。",
         "phrases": [
           {
-            "quote": "nowhere to play",
-            "meaning": "没有地方玩耍。"
+            "quote": "out of breath",
+            "meaning": "氣喘吁吁"
           },
           {
-            "quote": "used to wander",
-            "meaning": "过去常常徘徊；used to + 动词原形表示过去习惯。"
+            "quote": "find his way back",
+            "meaning": "找回原處"
           }
         ],
-        "structure": "but 引出道路不适合玩耍的原因；when their lessons were over 是时间从句；were there 的过去时表达对旧日的回想。",
-        "listening": "抓 nowhere、but 和 How happy we were，区分现在的困境与过去的回忆。边界待耳听复核。",
         "question": {
-          "prompt": "孩子为什么不愿在路上玩？他们后来做什么？",
-          "answer": "道路尘土多且布满硬石头；放学后他们沿高墙徘徊，回忆花园里的快乐。",
+          "prompt": "那隻手套在照片裡起了什麼作用？",
+          "answer": "它是爸爸事先放下的位置標記，讓他跑回來時正好停在畫面裡。",
           "evidence": [
-            "the road was very dusty and full of hard stones",
-            "wander round the high wall when their lessons were over"
+            "right next to the thing he had left there to find his way back"
           ]
         },
         "output": {
-          "kind": "retell",
-          "purpose": "把困难、失败的办法和后续行动整理出来。",
-          "prompt": "用两三句英语概括孩子的处境，不必逐字复现描述。"
+          "kind": "memorize",
+          "purpose": "記住用否定句排除、再用長句描述的寫法。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
         }
       }
     ],
-    "contexts": [
-      {
-        "id": "wilde-3-p9-nowhere-0",
-        "paragraph": 9,
-        "word": "nowhere",
-        "quote": "nowhere to play",
-        "partOfSpeech": "副词",
-        "meaning": "没有地方玩耍。",
-        "inlineMeaning": "没地方玩"
-      },
-      {
-        "id": "wilde-3-p9-used-1",
-        "paragraph": 9,
-        "word": "used",
-        "quote": "used to wander",
-        "partOfSpeech": "动词短语",
-        "meaning": "过去常常徘徊；used to + 动词原形表示过去习惯。",
-        "inlineMeaning": "过去常常"
-      }
-    ],
-    "audioSha256": "07b93a838d333038d4969b4e7f7a656c0c0675e98dd76c8bde3a2c3bbda72a5f",
-    "textSha256": "ffd33aa71f62e16185ed05dfe94dca9911629db5552e2557425443aa7ad1cd11"
+    "contexts": []
   },
-  "wilde-4": {
-    "summary": "红雀讲述汉斯与磨坊主的友谊：磨坊主口头慷慨，却不断要求汉斯为他劳动。汉斯冒雨请医生后遇难，听故事的水鼠仍不愿反省。",
+  "c03-23": {
+    "summary": "聲音以壓力波傳播，經鼓膜、聽小骨、耳蝸毛細胞變成電信號，再由大腦憑經驗理解；自己聽自己多了一條骨傳導路線。",
     "groups": [
       {
         "from": 0,
+        "to": 2,
+        "gist": "錄音裡的自己為什麼陌生"
+      },
+      {
+        "from": 2,
+        "to": 7,
+        "gist": "氣息、聲帶振動與口腔塑形"
+      },
+      {
+        "from": 7,
+        "to": 11,
+        "gist": "傳出去的是壓力波"
+      },
+      {
+        "from": 11,
+        "to": 17,
+        "gist": "外耳中耳放大，耳蝸分頻"
+      },
+      {
+        "from": 17,
+        "to": 20,
+        "gist": "大腦憑經驗補全，與學語言"
+      },
+      {
+        "from": 20,
+        "to": 25,
+        "gist": "回到開頭：骨傳導與收束"
+      }
+    ],
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "bec2519dcba6f2a9acae60edc48af6a13631efc2e0e68b0f5d0ad41ed6077547",
+    "textSha256": "a424ea78f6d802e2113e38b796e8c09721e6ba70a98ceafc581ea1de2c7198f2",
+    "passages": [
+      {
+        "id": "c03-23-p9",
+        "paragraph": 8,
+        "title": "傳出去的不是空氣",
+        "objective": "用 not ... but ... 和一個比喻解釋聲波怎樣傳播。",
+        "rationale": "本段先糾正直覺，再用球場人浪作比喻，是全文最核心的概念。",
+        "structure": "What travels is not the air itself, but a pattern of pressure. → ... the way a wave passes around a stadium full of people, while every person stays in their own seat.",
+        "listening": "聽 not ... but ... 的對比重音，以及 squeezing and spreading 的節奏。",
+        "phrases": [
+          {
+            "quote": "a pattern of pressure",
+            "meaning": "壓力模式"
+          }
+        ],
+        "question": {
+          "prompt": "說話時，從嘴裡飛到對方耳邊的是什麼？",
+          "answer": "不是空氣本身，而是一種壓力模式，一波擠壓與舒張在空氣中傳過去。",
+          "evidence": [
+            "What travels is not the air itself, but a pattern of pressure."
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住用對比句加比喻解釋一個概念。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
+  },
+  "c04-19": {
+    "summary": "日落不等於天黑；雷克雅未克緯度高、六月北半球傾向太陽，太陽只淺淺沉到地平線下，整夜停留在最亮的暮光階段。",
+    "groups": [
+      {
+        "from": 0,
+        "to": 3,
+        "gist": "午夜日落：落了，卻沒黑"
+      },
+      {
+        "from": 3,
+        "to": 6,
+        "gist": "日落與暮光，赤道與高緯度"
+      },
+      {
+        "from": 6,
+        "to": 9,
+        "gist": "緯度加地軸傾斜，與午夜太陽"
+      },
+      {
+        "from": 9,
         "to": 12,
-        "gist": "水鼠与红雀争论什么是友谊"
-      },
-      {
-        "from": 12,
-        "to": 30,
-        "gist": "汉斯勤劳善良，磨坊主常来索取"
-      },
-      {
-        "from": 30,
-        "to": 51,
-        "gist": "磨坊主承诺送车，却先索要好处"
-      },
-      {
-        "from": 51,
-        "to": 80,
-        "gist": "汉斯不断替磨坊主干活"
-      },
-      {
-        "from": 80,
-        "to": 94,
-        "gist": "风雨之夜，汉斯出门请医生"
-      },
-      {
-        "from": 94,
-        "to": 113,
-        "gist": "汉斯遇难，水鼠仍拒绝故事的寓意"
+        "gist": "十二月的反面，與旅人的感受"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "c6c209d1564695b5bed34117dbe958b173a46354749fe14da3362a699cb9af16",
+    "textSha256": "ad091345867772b676ca267b124d8512776b57a89f8c5ceb70158f045fc22373",
     "passages": [
       {
-        "id": "wilde-4-p84",
-        "paragraph": 84,
-        "title": "请求一盏灯",
-        "objective": "读出请求的理由与担忧的后果。",
-        "rationale": "一个请求包含环境和危险两项理由，适合改写为现代礼貌请求；原文 must 语气强，不直接当礼貌范例。",
+        "id": "c04-19-p1",
+        "paragraph": 0,
+        "title": "午夜的日落",
+        "objective": "用 rather than 描述太陽「斜著滑落」的畫面。",
+        "rationale": "開篇段落畫面清楚、句子不長，最後一句製造懸念，適合背誦。",
+        "structure": "The sun goes down slowly, at a low angle, sliding along the edge of the sky rather than dropping out of it. → And then the night you were waiting for does not arrive.",
+        "listening": "聽 sliding along / dropping out of 的對比，以及最後一句 does not arrive 的落點。",
         "phrases": [
           {
-            "quote": "I will start off at once",
-            "meaning": "我会马上出发；start off 是启程。"
+            "quote": "at a low angle",
+            "meaning": "以很低的角度"
           },
           {
-            "quote": "fall into the ditch",
-            "meaning": "掉进沟里。"
+            "quote": "the edge of the sky",
+            "meaning": "天邊"
           }
         ],
-        "structure": "as 引出请求的理由；so dark that ... 表示天很黑以至于他害怕；I might fall ... 是 afraid 的内容，might 表示他担心的可能性。",
-        "listening": "把 start off at once 与 lend me your lantern 分开听，再回听 as 后的安全理由。边界待耳听复核。",
         "question": {
-          "prompt": "汉斯为什么要借灯？",
-          "answer": "夜晚很黑，他担心会跌进沟里。",
+          "prompt": "在雷克雅未克看六月日落，有什麼不尋常？",
+          "answer": "太陽在午夜前後以很低的角度沿天邊慢慢滑下，等著的夜晚卻沒有來。",
           "evidence": [
-            "the night is so dark that I am afraid I might fall into the ditch"
+            "at around midnight",
+            "the night you were waiting for does not arrive"
           ]
         },
         "output": {
-          "kind": "transfer",
-          "purpose": "在请求中说明现实理由。",
-          "prompt": "改成一个现代礼貌请求，用一句英语借手电筒，并说明路太黑；可用 Could I borrow ... because ...。"
+          "kind": "memorize",
+          "purpose": "記住用分詞短語描寫動態畫面。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
         }
       }
     ],
     "contexts": [
       {
-        "id": "wilde-4-p84-start-0",
-        "paragraph": 84,
-        "word": "start",
-        "quote": "I will start off at once",
-        "partOfSpeech": "动词短语",
-        "meaning": "我会马上出发；start off 是启程。",
-        "inlineMeaning": "出发"
+        "id": "c04-19-p0-sets-0",
+        "paragraph": 0,
+        "word": "sets",
+        "quote": "the sun sets in late June",
+        "partOfSpeech": "動詞",
+        "meaning": "（太陽）落下；sets 此處指日落。",
+        "inlineMeaning": "落下"
       },
       {
-        "id": "wilde-4-p84-ditch-1",
-        "paragraph": 84,
-        "word": "ditch",
-        "quote": "fall into the ditch",
-        "partOfSpeech": "名词",
-        "meaning": "掉进沟里。",
-        "inlineMeaning": "沟"
+        "id": "c04-19-p0-unusual-1",
+        "paragraph": 0,
+        "word": "unusual",
+        "quote": "notice something unusual",
+        "partOfSpeech": "形容詞",
+        "meaning": "不尋常的事；unusual 指和平常不一樣。",
+        "inlineMeaning": "不尋常"
+      },
+      {
+        "id": "c04-19-p0-angle-2",
+        "paragraph": 0,
+        "word": "angle",
+        "quote": "at a low angle",
+        "partOfSpeech": "名詞",
+        "meaning": "以很低的角度；angle 是角度。",
+        "inlineMeaning": "角度"
+      },
+      {
+        "id": "c04-19-p0-sliding-3",
+        "paragraph": 0,
+        "word": "sliding",
+        "quote": "sliding along the edge of the sky",
+        "partOfSpeech": "動詞",
+        "meaning": "沿著天邊滑行；slide 指平穩地滑動。",
+        "inlineMeaning": "滑行"
       }
-    ],
-    "audioSha256": "0aae98fe922d279e208167ad32061563e20232ae3c4b614c3ddb0ace16f76967",
-    "textSha256": "2b8ddedcd2d9b26b28b99f5be07ed1627541a9fa7d742fb91c35be6645bbd5ac"
+    ]
   },
-  "wilde-5": {
-    "summary": "一支火箭在王室婚礼前夸耀自己，却因流泪受潮未能升空。被丢进沟里后，它继续向动物吹嘘；最终偶然燃放，仍以为自己轰动全场。",
+  "c05-18": {
+    "summary": "認得一個詞（再認）和不看提示說得出它（回想）是兩回事；把複習方向反過來，先蓋住再想。",
     "groups": [
       {
         "from": 0,
+        "to": 3,
+        "gist": "認得的詞，到櫃檯前卻說不出"
+      },
+      {
+        "from": 3,
+        "to": 6,
+        "gist": "再認與回想，以及一項實驗"
+      },
+      {
+        "from": 6,
         "to": 10,
-        "gist": "王室婚礼准备了一场烟花表演"
+        "gist": "先蓋住再想：把空白當信息"
+      }
+    ],
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "50db7e43acacba448fa7496d6ba648437a3247100469cc1b322134f87cd6910b",
+    "textSha256": "51af1b2ffc8e94a7433ed7b5d77d3610fdf9196a489487b7d65e2bf68396eea2",
+    "passages": [
+      {
+        "id": "c05-18-p8",
+        "paragraph": 7,
+        "title": "先蓋住，再想",
+        "objective": "用一串祈使句說明一個可以照做的複習方法。",
+        "rationale": "本段是全文的具體做法，句子短、步驟清楚，背下來就能直接用。",
+        "structure": "cover it. Look at the meaning ... and ask, \"What would I say here?\" Wait a few seconds. Let it be a little hard.",
+        "listening": "聽每個祈使句開頭的動詞，以及 If the word comes / If it does not 的對照。",
+        "phrases": [
+          {
+            "quote": "Let it be a little hard",
+            "meaning": "讓它有點難"
+          }
+        ],
+        "question": {
+          "prompt": "想不起來的那一刻為什麼不算白費？",
+          "answer": "因為你剛好知道了缺口在哪裡，接下來看到的答案往往更清楚。",
+          "evidence": [
+            "That moment of not finding it is not wasted.",
+            "You have just learned exactly where the gap is"
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住用祈使句給出步驟的說法。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
+  },
+  "c06-24": {
+    "summary": "蠵龜幼龜靠光、浪和地磁場離開沙灘進入大西洋環流，多年後許多會回到出生地附近築巢；人造光會讓它們迷路。",
+    "groups": [
+      {
+        "from": 0,
+        "to": 5,
+        "gist": "雌龜夜裡上岸，築巢產卵"
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "gist": "沙溫決定性別"
+      },
+      {
+        "from": 7,
+        "to": 10,
+        "gist": "破殼、集體上升與夜間湧出"
       },
       {
         "from": 10,
-        "to": 25,
-        "gist": "烟花们闲谈，火箭高傲地插话"
+        "to": 13,
+        "gist": "朝最亮的地平線爬，人造光的麻煩"
       },
       {
-        "from": 25,
-        "to": 47,
-        "gist": "火箭夸耀身份，宣称自己格外敏感"
+        "from": 13,
+        "to": 18,
+        "gist": "狂游、迎浪與地磁地圖"
       },
       {
-        "from": 47,
-        "to": 60,
-        "gist": "火箭流泪受潮，错过婚礼燃放"
+        "from": 18,
+        "to": 21,
+        "gist": "返鄉築巢、存活率與保護現狀"
       },
       {
-        "from": 60,
-        "to": 86,
-        "gist": "被丢进沟里，它继续向动物吹嘘"
-      },
-      {
-        "from": 86,
-        "to": 96,
-        "gist": "孩子捡到火箭，把它放进火堆"
-      },
-      {
-        "from": 96,
-        "to": 105,
-        "gist": "火箭终于升空，却没有观众"
+        "from": 21,
+        "to": 23,
+        "gist": "足跡停在大海開始的地方"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "967770c47809cc9f8a23e0624350f06d616a7847c90935f76afdc4a5034d7c54",
+    "textSha256": "f1ec514c110ae348ec83a9be03302434b23c7b3b2fa3c46030366ddb3076b3b3",
     "passages": [
       {
-        "id": "wilde-5-p7",
-        "paragraph": 7,
-        "title": "谁在说真话",
-        "objective": "区分叙述者的事实描述与众人的赞美。",
-        "rationale": "同一段并置演奏很差和一片称赞，讽刺依据可从文本验证；airs 在音乐语境指曲调。",
+        "id": "c06-24-p10",
+        "paragraph": 9,
+        "title": "從沙裡湧出",
+        "objective": "用時間順序描述幼龜在夜裡一起湧出沙面。",
+        "rationale": "本段短小，有因果（熱沙讓它們變慢）和一個清楚的畫面，適合背誦。",
+        "structure": "Hot sand during the day seems to slow them down; when the sand cools, ..., they become active again. → Then, within a few minutes, dozens of hatchlings may burst out of the sand together.",
+        "listening": "聽分號前後的對照，以及 burst out of 的連讀。",
         "phrases": [
           {
-            "quote": "two airs",
-            "meaning": "两支曲调；air 此处不是空气。"
-          },
-          {
-            "quote": "had ever dared to tell him so",
-            "meaning": "这里与 no one 合用，表示从无人敢告诉他实情；so 指他吹得很差。"
+            "quote": "burst out of",
+            "meaning": "從……湧出"
           }
         ],
-        "structure": "but 转折连接“很差”与“不敢说”；because 指原因；whatever he did 表示不管怎样众人都称赞。",
-        "listening": "把叙述者的 very badly 和人物说的 Charming 对照回听；先依据原文区分事实与评价。边界待耳听复核。",
         "question": {
-          "prompt": "国王真的吹得好吗？为什么众人仍称赞？",
-          "answer": "叙述者说他吹得很差，但没人敢告诉他，因为他是国王。",
+          "prompt": "幼龜通常什麼時候湧出沙面？為什麼？",
+          "answer": "通常在夜裡；白天沙很熱會讓它們變慢，沙涼下來後它們才活躍起來。",
           "evidence": [
-            "He played very badly",
-            "no one had ever dared to tell him so, because he was the King"
+            "Hot sand during the day seems to slow them down",
+            "usually at night"
           ]
         },
         "output": {
-          "kind": "retell",
-          "purpose": "用文本证据说明讽刺，而不只重复人物评价。",
-          "prompt": "用两三句英语说明国王的实际表现与他听到的评价为什么不同。"
+          "kind": "memorize",
+          "purpose": "記住用分號連接對照情況的寫法。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
         }
       }
     ],
-    "contexts": [
+    "contexts": []
+  },
+  "c07-24": {
+    "summary": "導航是在一個道路網絡上最小化「成本」（多半是預計時間），而時間是靠歷史、實時與預測估出來的；奇怪路線可能是看見了你看不見的、幾乎打平、數據錯誤，或它的「最好」不是你的「最好」。",
+    "groups": [
       {
-        "id": "wilde-5-p7-airs-0",
-        "paragraph": 7,
-        "word": "airs",
-        "quote": "two airs",
-        "partOfSpeech": "复数名词",
-        "meaning": "两支曲调；air 此处不是空气。",
-        "inlineMeaning": "曲调"
+        "from": 0,
+        "to": 2,
+        "gist": "奇怪的右轉：是誰錯了"
       },
       {
-        "id": "wilde-5-p7-dared-1",
-        "paragraph": 7,
-        "word": "dared",
-        "quote": "had ever dared to tell him so",
-        "partOfSpeech": "动词过去式",
-        "meaning": "这里与 no one 合用，表示从无人敢告诉他实情；so 指他吹得很差。",
-        "inlineMeaning": "敢"
+        "from": 2,
+        "to": 7,
+        "gist": "地圖是網絡，最好就是成本最小"
+      },
+      {
+        "from": 7,
+        "to": 10,
+        "gist": "難在數字：估算和預測通行時間"
+      },
+      {
+        "from": 10,
+        "to": 15,
+        "gist": "四類奇怪的路線"
+      },
+      {
+        "from": 15,
+        "to": 17,
+        "gist": "很多人聽同一建議時的群體效應"
+      },
+      {
+        "from": 17,
+        "to": 20,
+        "gist": "怎樣和導航一起做決定"
       }
     ],
-    "audioSha256": "81ff651b3faebaed3d60240ea0548bc05dfed4de931619a92c5e99b611b94bae",
-    "textSha256": "8761fef0b498446837efea66bb2c17d0df08b2d4f286280e7196ee52924b7f15"
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "b88ea357e69367f1a2abe7e28d6a440498c3c229d9bb3ef2cf8928da1c11cdf5",
+    "textSha256": "b82d4d9ff016c80b434449d68efa72ffcba7880a2bea5a6e393dfd58bdd20437",
+    "passages": [
+      {
+        "id": "c07-24-p13",
+        "paragraph": 12,
+        "title": "幾乎打平",
+        "objective": "用對比句說明「對司機很戲劇、對系統像擲硬幣」。",
+        "rationale": "本段用具體數字和兩個視角的對照解釋一個抽象概念，結尾句式工整。",
+        "structure": "The app has to pick one, and a small change in the data ... can tip it from one to the other. → To the driver, it feels like a dramatic decision. To the system, it was close to a coin toss.",
+        "listening": "聽 twenty-three minutes against twenty-four 的數字，以及結尾兩句 To the ... 的平行節奏。",
+        "phrases": [
+          {
+            "quote": "tip it from one to the other",
+            "meaning": "讓天平倒向另一邊"
+          },
+          {
+            "quote": "a coin toss",
+            "meaning": "擲硬幣"
+          }
+        ],
+        "question": {
+          "prompt": "「幾乎打平」時，新路線真的好很多嗎？",
+          "answer": "不是，它只贏了一分鐘或更少，而且這個計算本身就不確定。",
+          "evidence": [
+            "The new route is not much better.",
+            "It has simply won by a minute or less"
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住用平行句對照兩個視角。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
+  },
+  "c08-18": {
+    "summary": "裁切讓重點更清楚，但每次都丟掉上下文；藝術上是取捨，紀實照片則關乎真實。",
+    "groups": [
+      {
+        "from": 0,
+        "to": 2,
+        "gist": "一張什麼都有的集市照片"
+      },
+      {
+        "from": 2,
+        "to": 6,
+        "gist": "裁切的定義與三次裁切"
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "gist": "取捨分量，也丟掉上下文"
+      },
+      {
+        "from": 8,
+        "to": 10,
+        "gist": "紀實照片的真實與畫框之外"
+      }
+    ],
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "dbc681e10ccfacb29a6a12a9e95676244f998e54bcfb97af1858c75faa379516",
+    "textSha256": "09ded338ad73e9143aace3ea6a22fd09e31c8fb2fd5c35754c73c4d841e1a18e",
+    "passages": [
+      {
+        "id": "c08-18-p8",
+        "paragraph": 7,
+        "title": "被丟掉的上下文",
+        "objective": "說清裁切讓畫面更乾淨，也讓它對現場不那麼忠實。",
+        "rationale": "本段先列出被裁掉的東西，再用 cleaner, but also smaller 收束，表達取捨。",
+        "structure": "But every crop also throws something away, ... → The red stool, the man with the newspaper, the bus: they were telling us ... → Without them, the moment becomes cleaner, but also smaller, ...",
+        "listening": "聽冒號前三個名詞的列舉，以及 cleaner, but also smaller 的轉折。",
+        "phrases": [
+          {
+            "quote": "less faithful to",
+            "meaning": "對……不那麼忠實"
+          }
+        ],
+        "question": {
+          "prompt": "被裁掉的凳子、看報的人和公車原本告訴了我們什麼？",
+          "answer": "它們告訴我們身在哪裡、是一天中的什麼時候，以及街上有多擁擠。",
+          "evidence": [
+            "they were telling us where we were, what time of day it was, and how crowded the street felt"
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住先列舉、再轉折的說明方式。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
+  },
+  "c09-01": {
+    "summary": "精衛填海出自《山海經》，原文只寫了她做什麼，不寫結果與感受，所以後人讀出了意志、傻氣和悲傷三種意思。",
+    "groups": [
+      {
+        "from": 0,
+        "to": 2,
+        "gist": "《山海經》裡寥寥幾筆的鳥"
+      },
+      {
+        "from": 2,
+        "to": 5,
+        "gist": "炎帝的女兒溺於東海"
+      },
+      {
+        "from": 5,
+        "to": 8,
+        "gist": "銜枝填海：說不通的計劃與留白"
+      },
+      {
+        "from": 8,
+        "to": 11,
+        "gist": "陶淵明、成語與第三種讀法"
+      },
+      {
+        "from": 11,
+        "to": 13,
+        "gist": "她只喊自己的名字"
+      }
+    ],
+    "sourceVersion": "review-2026-10-03-v1",
+    "audioSha256": "d24b21c9551b4734522d67f1d425c27373d934ecf96384ee4a29e6e206e9d8c5",
+    "textSha256": "40fcd191b7cda780b40a309adc1340196f6d0e03aac6c82f67a2d39fcead542a",
+    "passages": [
+      {
+        "id": "c09-01-p10",
+        "paragraph": 9,
+        "title": "成語的兩層意思",
+        "objective": "用 It can be ... It can also be ... 說明一個成語的雙重意味。",
+        "rationale": "本段短，把故事和今天的用法連起來，結尾一問一答清楚。",
+        "structure": "People still use it to describe someone who keeps going against enormous odds, ... → It can be praise. It can also be a gentle warning. → The phrase can carry both.",
+        "listening": "聽引號裡的 Jingwei fills the sea，以及 admirable / wasting her life 的對比。",
+        "phrases": [
+          {
+            "quote": "a set phrase",
+            "meaning": "成語、固定說法"
+          },
+          {
+            "quote": "against enormous odds",
+            "meaning": "面對巨大困難"
+          }
+        ],
+        "question": {
+          "prompt": "今天人們用「精衛填海」來形容什麼樣的人？",
+          "answer": "面對巨大困難仍堅持下去的人；它可以是稱讚，也可以是溫和的提醒。",
+          "evidence": [
+            "someone who keeps going against enormous odds",
+            "It can be praise. It can also be a gentle warning."
+          ]
+        },
+        "output": {
+          "kind": "memorize",
+          "purpose": "記住用 It can be ... It can also be ... 表達兩面。",
+          "prompt": "先跟讀，再合上原文背出這一段。"
+        }
+      }
+    ],
+    "contexts": []
   }
 }
