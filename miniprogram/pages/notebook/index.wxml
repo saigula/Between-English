@@ -1,0 +1,20 @@
+<view class="page">
+  <text class="eyebrow">REALM 肆 · NOTES</text>
+  <view class="title">札记</view>
+  <view wx:if="{{blocked}}" class="card warn">本机记录无法读取，已暂停保存以免覆盖。请在 Web 版导出备份后再处理。</view>
+  <view class="eyebrow section">生词 · {{words.length}}</view>
+  <view wx:for="{{words}}" wx:key="key" class="card">
+    <text class="en word">{{item.word}}</text>
+    <text class="muted"> · {{item.meaning}}</text>
+    <view class="en quote">{{item.quote}}</view>
+    <text class="muted src">{{item.source}}</text>
+  </view>
+  <text wx:if="{{!words.length}}" class="muted">在听读室点原文中的词，选定义项后收录。</text>
+  <view class="eyebrow section">未听懂的标记</view>
+  <view wx:for="{{marks}}" wx:key="id" class="card" data-id="{{item.id}}" bindtap="open">
+    <view>{{item.title}}</view>
+    <text class="muted">{{item.list}}</text>
+  </view>
+  <text wx:if="{{!marks.length}}" class="muted">先听时点「没听懂」，这里会列出来。</text>
+  <view class="eyebrow section">摘录 · {{clips}} 段</view>
+</view>

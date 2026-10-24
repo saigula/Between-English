@@ -1,0 +1,62 @@
+/* 古风底色：象牙纸、墨、朱砂。与 Web 版 tokens.css 的命名色一致。 */
+page {
+  --xiangya: #fffbf0;
+  --ink: #1f2430;
+  --muted: #5b6270;
+  --zhusha: #c0392b;
+  --zhe: #9c5333;
+  --tenghuang: #ffb61e;
+  --line: rgba(31, 36, 48, 0.12);
+  --sheet: #f6efe0;
+  background: var(--xiangya);
+  color: var(--ink);
+  font-family: "Songti SC", "Noto Serif SC", serif;
+  font-size: 30rpx;
+  line-height: 1.6;
+}
+.page {
+  padding: 24rpx 32rpx 48rpx;
+}
+.eyebrow {
+  font: 600 22rpx/1.4 sans-serif;
+  letter-spacing: 4rpx;
+  color: var(--zhusha);
+}
+.title {
+  margin: 8rpx 0 24rpx;
+  font-size: 56rpx;
+  font-weight: 900;
+}
+.muted {
+  color: var(--muted);
+}
+.card {
+  margin-bottom: 20rpx;
+  padding: 24rpx 28rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 24rpx;
+  background: var(--sheet);
+}
+.seal {
+  display: inline-block;
+  padding: 2rpx 10rpx;
+  border-radius: 6rpx;
+  background: var(--zhusha);
+  color: var(--xiangya);
+  font-size: 22rpx;
+}
+.chip {
+  display: inline-block;
+  margin: 0 12rpx 12rpx 0;
+  padding: 8rpx 22rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 999rpx;
+  font-size: 24rpx;
+}
+.chip.on {
+  background: var(--ink);
+  color: var(--xiangya);
+}
+.en {
+  font-family: Georgia, "Times New Roman", serif;
+}

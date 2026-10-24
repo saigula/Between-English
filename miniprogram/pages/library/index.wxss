@@ -1,0 +1,36 @@
+.resume { margin-top: 28rpx; }
+.resume-title { font-size: 36rpx; font-weight: 800; }
+.shelf-head { display: block; margin: 40rpx 0 16rpx; }
+.bookcase {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rpx;
+  padding: 28rpx 12rpx 12rpx;
+  border-radius: 12rpx;
+  background: #6b3d27;
+}
+.shelf {
+  padding: 14rpx 10rpx 0;
+  border-bottom: 18rpx solid #1f2430;
+  background: #f3e6cf;
+}
+.shelf-label { font-size: 22rpx; line-height: 1.3; min-height: 64rpx; }
+.books { display: flex; justify-content: center; align-items: flex-end; gap: 6rpx; min-height: 220rpx; }
+.book {
+  display: flex;
+  justify-content: center;
+  width: 44rpx;
+  height: 200rpx;
+  padding: 12rpx 0;
+  border-radius: 4rpx 4rpx 0 0;
+  background: var(--zhe);
+}
+.book-title {
+  writing-mode: vertical-rl;
+  max-height: 176rpx;
+  overflow: hidden;
+  padding: 6rpx 2rpx;
+  background: var(--xiangya);
+  font-size: 20rpx;
+}
+.empty { font-size: 22rpx; }

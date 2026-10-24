@@ -1,0 +1,20 @@
+{
+  "description": "句间 Between 微信小程序骨架。用微信开发者工具「导入项目」选择本目录。",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "appid": "touristappid",
+  "projectname": "between-english",
+  "libVersion": "3.6.0",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "urlCheck": true,
+    "ignoreUploadUnusedFiles": true
+  },
+  "packOptions": {
+    "ignore": [{ "type": "file", "value": "README.md" }]
+  },
+  "condition": {}
+}

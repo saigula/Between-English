@@ -1,0 +1,22 @@
+<view class="page">
+  <text class="eyebrow">REALM 壹 · STUDY</text>
+  <view class="title">书斋</view>
+  <text class="muted">坐下来，把一个故事听懂、读透、背下来。</text>
+  <view wx:if="{{resume}}" class="card resume" data-id="{{resume.id}}" bindtap="open">
+    <text class="eyebrow">接着上次听</text>
+    <view class="resume-title">{{resume.titleZh}}</view>
+    <text class="muted">已听到 {{resume.at}}</text>
+  </view>
+  <view class="eyebrow shelf-head">THE BOOKCASE · 九门书橱</view>
+  <view class="bookcase">
+    <view wx:for="{{boards}}" wx:key="id" class="shelf">
+      <view class="shelf-label"><text class="seal">{{item.label}}</text> {{item.title}}</view>
+      <view class="books">
+        <view wx:for="{{item.books}}" wx:for-item="book" wx:key="id" class="book" data-id="{{book.id}}" bindtap="open">
+          <text class="book-title">{{book.titleZh}}</text>
+        </view>
+        <text wx:if="{{!item.books.length}}" class="muted empty">待上架</text>
+      </view>
+    </view>
+  </view>
+</view>

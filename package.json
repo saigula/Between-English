@@ -11,7 +11,8 @@
     "test:browser": "node tools/python.mjs tools/verify.py --browser-only",
     "verify": "node tools/python.mjs tools/verify.py",
     "format": "prettier --write src tools/*.mjs tests/unit package.json",
-    "format:check": "prettier --check src tools/*.mjs tests/unit package.json"
+    "format:check": "prettier --check src tools/*.mjs tests/unit package.json",
+    "export:miniprogram": "node tools/export-miniprogram.mjs"
   },
   "devDependencies": {
     "acorn": "8.15.0",
