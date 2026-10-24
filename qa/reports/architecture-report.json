@@ -1,5 +1,5 @@
 {
-  "modules": 26,
+  "modules": 27,
   "cycles": 0,
   "checks": [
     "imports resolve",
@@ -26,7 +26,6 @@
       "src/domain/session.js",
       "src/features/welcome/views.js",
       "src/features/commute/views.js",
-      "src/domain/learning.js",
       "src/domain/session.js",
       "src/app/mascot.js",
       "src/features/library/views.js",
@@ -35,12 +34,17 @@
       "src/features/about/views.js",
       "src/shared/ui.js",
       "src/app/shell.js",
-      "src/app/router.js"
+      "src/app/router.js",
+      "src/app/dock.js"
     ],
+    "src/app/dock.js": [],
     "src/app/mascot.js": [],
-    "src/app/router.js": [],
+    "src/app/router.js": [
+      "src/domain/library.js"
+    ],
     "src/app/shell.js": [
-      "src/shared/ui.js"
+      "src/shared/ui.js",
+      "src/infrastructure/player.js"
     ],
     "src/domain/commute.js": [],
     "src/domain/learning.js": [],
@@ -55,7 +59,8 @@
       "src/shared/ui.js",
       "src/shared/mascot.js",
       "src/domain/commute.js",
-      "src/domain/session.js"
+      "src/domain/session.js",
+      "src/domain/learning.js"
     ],
     "src/features/library/illustration.js": [
       "src/shared/ui.js"

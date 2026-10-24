@@ -13,77 +13,77 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.927daba3c485e87d.css",
+          "path": "/build/app.3673df79ef5c9f9c.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 111706,
+          "responseBodySize": 128344,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.4f97f6d3901fea96.js",
+          "path": "/build/app.f96235f5fa78af14.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 135149,
+          "responseBodySize": 147194,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 247903,
+      "landingResponseBodyBytes": 276586,
       "landingBudgetBytes": 409600,
-      "landingResponseBytesWithHeaders": 248539,
-      "textVisibleMs": 78,
+      "landingResponseBytesWithHeaders": 277222,
+      "textVisibleMs": 93,
       "roomRequests": [
         {
-          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "path": "/build/content/c04-19.49077aeaffad65f7.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
-              "requestHeadersSize": 646,
-              "responseBodySize": 38600,
+              "requestHeadersSize": 645,
+              "responseBodySize": 23250,
               "responseHeadersSize": 216
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 38600,
-              "encodedBodyBytes": 38600,
+              "decodedBodyBytes": 23250,
+              "encodedBodyBytes": 23250,
               "complete": true,
-              "encodedResponseBytes": 38816
+              "encodedResponseBytes": 23466
             }
           ],
-          "assetBytes": 38600
+          "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "path": "/build/content/dictionary.143d1d94241ac8af.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1237751,
+              "responseBodySize": 1541943,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1237751,
-              "encodedBodyBytes": 1237751,
+              "decodedBodyBytes": 1541943,
+              "encodedBodyBytes": 1541943,
               "complete": true,
-              "encodedResponseBytes": 1237969
+              "encodedResponseBytes": 1542161
             }
           ],
-          "assetBytes": 1237751
+          "assetBytes": 1541943
         },
         {
-          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 393216,
+              "decodedBodyBytes": 589824,
               "encodedBodyBytes": 0,
               "complete": false
             }
           ],
-          "assetBytes": 5124992
+          "assetBytes": 1494144
         }
       ],
       "audioActuallyPlayed": true,
@@ -101,68 +101,68 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.927daba3c485e87d.css",
+          "path": "/build/app.3673df79ef5c9f9c.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 111706,
+          "responseBodySize": 128344,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.4f97f6d3901fea96.js",
+          "path": "/build/app.f96235f5fa78af14.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 135149,
+          "responseBodySize": 147194,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 247903,
+      "landingResponseBodyBytes": 276586,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 248539,
-      "textVisibleMs": 88,
+      "landingResponseBytesWithHeaders": 277222,
+      "textVisibleMs": 86,
       "roomRequests": [
         {
-          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "path": "/build/content/c04-19.49077aeaffad65f7.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
-              "requestHeadersSize": 646,
-              "responseBodySize": 38600,
+              "requestHeadersSize": 645,
+              "responseBodySize": 23250,
               "responseHeadersSize": 216
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 38600,
-              "encodedBodyBytes": 38600,
+              "decodedBodyBytes": 23250,
+              "encodedBodyBytes": 23250,
               "complete": true,
-              "encodedResponseBytes": 38816
+              "encodedResponseBytes": 23466
             }
           ],
-          "assetBytes": 38600
+          "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "path": "/build/content/dictionary.143d1d94241ac8af.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1237751,
+              "responseBodySize": 1541943,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1237751,
-              "encodedBodyBytes": 1237751,
+              "decodedBodyBytes": 1541943,
+              "encodedBodyBytes": 1541943,
               "complete": true,
-              "encodedResponseBytes": 1237969
+              "encodedResponseBytes": 1542161
             }
           ],
-          "assetBytes": 1237751
+          "assetBytes": 1541943
         },
         {
-          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
@@ -171,7 +171,7 @@
               "complete": false
             }
           ],
-          "assetBytes": 5124992
+          "assetBytes": 1494144
         }
       ],
       "audioActuallyPlayed": true,
@@ -189,77 +189,77 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.927daba3c485e87d.css",
+          "path": "/build/app.3673df79ef5c9f9c.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 111706,
+          "responseBodySize": 128344,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.4f97f6d3901fea96.js",
+          "path": "/build/app.f96235f5fa78af14.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 135149,
+          "responseBodySize": 147194,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 247903,
+      "landingResponseBodyBytes": 276586,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 248539,
-      "textVisibleMs": 76,
+      "landingResponseBytesWithHeaders": 277222,
+      "textVisibleMs": 89,
       "roomRequests": [
         {
-          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "path": "/build/content/c04-19.49077aeaffad65f7.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
-              "requestHeadersSize": 646,
-              "responseBodySize": 38600,
+              "requestHeadersSize": 645,
+              "responseBodySize": 23250,
               "responseHeadersSize": 216
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 38600,
-              "encodedBodyBytes": 38600,
+              "decodedBodyBytes": 23250,
+              "encodedBodyBytes": 23250,
               "complete": true,
-              "encodedResponseBytes": 38816
+              "encodedResponseBytes": 23466
             }
           ],
-          "assetBytes": 38600
+          "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "path": "/build/content/dictionary.143d1d94241ac8af.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1237751,
+              "responseBodySize": 1541943,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1237751,
-              "encodedBodyBytes": 1237751,
+              "decodedBodyBytes": 1541943,
+              "encodedBodyBytes": 1541943,
               "complete": true,
-              "encodedResponseBytes": 1237969
+              "encodedResponseBytes": 1542161
             }
           ],
-          "assetBytes": 1237751
+          "assetBytes": 1541943
         },
         {
-          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1048576,
+              "decodedBodyBytes": 393216,
               "encodedBodyBytes": 0,
               "complete": false
             }
           ],
-          "assetBytes": 5124992
+          "assetBytes": 1494144
         }
       ],
       "audioActuallyPlayed": true,
@@ -277,77 +277,77 @@
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.927daba3c485e87d.css",
+          "path": "/build/app.3673df79ef5c9f9c.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 111706,
+          "responseBodySize": 128344,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.4f97f6d3901fea96.js",
+          "path": "/build/app.f96235f5fa78af14.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 135149,
+          "responseBodySize": 147194,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 247903,
+      "landingResponseBodyBytes": 276586,
       "landingBudgetBytes": 1536000,
-      "landingResponseBytesWithHeaders": 248539,
-      "textVisibleMs": 87,
+      "landingResponseBytesWithHeaders": 277222,
+      "textVisibleMs": 80,
       "roomRequests": [
         {
-          "path": "/build/content/alice-1.1ac9830cfbd712ba.js",
+          "path": "/build/content/c04-19.49077aeaffad65f7.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
-              "requestHeadersSize": 646,
-              "responseBodySize": 38600,
+              "requestHeadersSize": 645,
+              "responseBodySize": 23250,
               "responseHeadersSize": 216
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 38600,
-              "encodedBodyBytes": 38600,
+              "decodedBodyBytes": 23250,
+              "encodedBodyBytes": 23250,
               "complete": true,
-              "encodedResponseBytes": 38816
+              "encodedResponseBytes": 23466
             }
           ],
-          "assetBytes": 38600
+          "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.142efbb0c8e7511f.js",
+          "path": "/build/content/dictionary.143d1d94241ac8af.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1237751,
+              "responseBodySize": 1541943,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1237751,
-              "encodedBodyBytes": 1237751,
+              "decodedBodyBytes": 1541943,
+              "encodedBodyBytes": 1541943,
               "complete": true,
-              "encodedResponseBytes": 1237969
+              "encodedResponseBytes": 1542161
             }
           ],
-          "assetBytes": 1237751
+          "assetBytes": 1541943
         },
         {
-          "path": "/assets/audio/listening/alice-chapter-01.mp3",
+          "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 458752,
+              "decodedBodyBytes": 589824,
               "encodedBodyBytes": 0,
               "complete": false
             }
           ],
-          "assetBytes": 5124992
+          "assetBytes": 1494144
         }
       ],
       "audioActuallyPlayed": true,
@@ -377,7 +377,7 @@
       "contentScroll": null
     },
     {
-      "case": "320x568/story/alice-1",
+      "case": "320x568/story/c04-19",
       "viewport": 320,
       "page": 320,
       "content": null,
@@ -426,7 +426,7 @@
       "contentScroll": null
     },
     {
-      "case": "320x568/commute/wilde-3",
+      "case": "320x568/commute/c05-18",
       "viewport": 320,
       "page": 320,
       "content": null,
@@ -496,7 +496,7 @@
       "contentScroll": null
     },
     {
-      "case": "390x844/story/alice-1",
+      "case": "390x844/story/c04-19",
       "viewport": 390,
       "page": 390,
       "content": null,
@@ -545,7 +545,7 @@
       "contentScroll": null
     },
     {
-      "case": "390x844/commute/wilde-3",
+      "case": "390x844/commute/c05-18",
       "viewport": 390,
       "page": 390,
       "content": null,
@@ -615,7 +615,7 @@
       "contentScroll": null
     },
     {
-      "case": "667x375/story/alice-1",
+      "case": "667x375/story/c04-19",
       "viewport": 667,
       "page": 667,
       "content": null,
@@ -664,7 +664,7 @@
       "contentScroll": null
     },
     {
-      "case": "667x375/commute/wilde-3",
+      "case": "667x375/commute/c05-18",
       "viewport": 667,
       "page": 667,
       "content": null,
@@ -734,7 +734,7 @@
       "contentScroll": null
     },
     {
-      "case": "200%-CSS-zoom/room/alice-1",
+      "case": "200%-CSS-zoom/room/c04-19",
       "viewport": 1280,
       "page": 1280,
       "content": 267,
@@ -784,16 +784,16 @@
     },
     {
       "case": "320x568/library",
-      "textPairs": 19,
+      "textPairs": 17,
       "minimumRatio": 5.62
     },
     {
       "case": "320x568/catalog",
-      "textPairs": 28,
+      "textPairs": 19,
       "minimumRatio": 5.6
     },
     {
-      "case": "320x568/story/alice-1",
+      "case": "320x568/story/c04-19",
       "textPairs": 12,
       "minimumRatio": 5.62
     },
@@ -828,34 +828,34 @@
       "minimumRatio": 6.85
     },
     {
-      "case": "320x568/commute/wilde-3",
-      "textPairs": 7,
+      "case": "320x568/commute/c05-18",
+      "textPairs": 3,
       "minimumRatio": 4.97
     },
     {
       "case": "320x568/colors",
-      "textPairs": 38,
-      "minimumRatio": 5.62
+      "textPairs": 46,
+      "minimumRatio": 5.3
     },
     {
       "case": "320x568/stage-0",
-      "textPairs": 12,
-      "minimumRatio": 6.84
+      "textPairs": 20,
+      "minimumRatio": 5.62
     },
     {
       "case": "320x568/stage-1",
-      "textPairs": 106,
-      "minimumRatio": 5.85
+      "textPairs": 60,
+      "minimumRatio": 5.62
     },
     {
       "case": "320x568/stage-2",
-      "textPairs": 104,
-      "minimumRatio": 5.85
+      "textPairs": 58,
+      "minimumRatio": 5.62
     },
     {
       "case": "320x568/stage-3",
-      "textPairs": 18,
-      "minimumRatio": 6.21
+      "textPairs": 26,
+      "minimumRatio": 5.62
     },
     {
       "case": "390x844/welcome",
@@ -864,16 +864,16 @@
     },
     {
       "case": "390x844/library",
-      "textPairs": 19,
+      "textPairs": 17,
       "minimumRatio": 5.62
     },
     {
       "case": "390x844/catalog",
-      "textPairs": 28,
+      "textPairs": 19,
       "minimumRatio": 5.6
     },
     {
-      "case": "390x844/story/alice-1",
+      "case": "390x844/story/c04-19",
       "textPairs": 12,
       "minimumRatio": 5.62
     },
@@ -908,34 +908,34 @@
       "minimumRatio": 6.85
     },
     {
-      "case": "390x844/commute/wilde-3",
-      "textPairs": 7,
+      "case": "390x844/commute/c05-18",
+      "textPairs": 3,
       "minimumRatio": 4.97
     },
     {
       "case": "390x844/colors",
-      "textPairs": 39,
-      "minimumRatio": 5.62
+      "textPairs": 46,
+      "minimumRatio": 5.3
     },
     {
       "case": "390x844/stage-0",
-      "textPairs": 13,
-      "minimumRatio": 6.84
+      "textPairs": 21,
+      "minimumRatio": 5.62
     },
     {
       "case": "390x844/stage-1",
-      "textPairs": 106,
-      "minimumRatio": 5.85
+      "textPairs": 60,
+      "minimumRatio": 5.62
     },
     {
       "case": "390x844/stage-2",
-      "textPairs": 104,
-      "minimumRatio": 5.85
+      "textPairs": 58,
+      "minimumRatio": 5.62
     },
     {
       "case": "390x844/stage-3",
-      "textPairs": 18,
-      "minimumRatio": 6.21
+      "textPairs": 26,
+      "minimumRatio": 5.62
     },
     {
       "case": "667x375/welcome",
@@ -944,16 +944,16 @@
     },
     {
       "case": "667x375/library",
-      "textPairs": 19,
+      "textPairs": 17,
       "minimumRatio": 5.62
     },
     {
       "case": "667x375/catalog",
-      "textPairs": 31,
+      "textPairs": 22,
       "minimumRatio": 5.6
     },
     {
-      "case": "667x375/story/alice-1",
+      "case": "667x375/story/c04-19",
       "textPairs": 12,
       "minimumRatio": 5.62
     },
@@ -988,48 +988,48 @@
       "minimumRatio": 6.85
     },
     {
-      "case": "667x375/commute/wilde-3",
-      "textPairs": 7,
+      "case": "667x375/commute/c05-18",
+      "textPairs": 3,
       "minimumRatio": 4.97
     },
     {
       "case": "667x375/colors",
-      "textPairs": 39,
-      "minimumRatio": 5.62
+      "textPairs": 46,
+      "minimumRatio": 5.3
     },
     {
       "case": "667x375/stage-0",
-      "textPairs": 11,
-      "minimumRatio": 6.84
+      "textPairs": 19,
+      "minimumRatio": 5.62
     },
     {
       "case": "667x375/stage-1",
-      "textPairs": 105,
-      "minimumRatio": 5.85
+      "textPairs": 59,
+      "minimumRatio": 5.62
     },
     {
       "case": "667x375/stage-2",
-      "textPairs": 103,
-      "minimumRatio": 5.85
+      "textPairs": 57,
+      "minimumRatio": 5.62
     },
     {
       "case": "667x375/stage-3",
-      "textPairs": 17,
-      "minimumRatio": 6.21
+      "textPairs": 25,
+      "minimumRatio": 5.62
     },
     {
       "case": "390/contextual-vocabulary",
-      "textPairs": 110,
-      "minimumRatio": 5.85
+      "textPairs": 64,
+      "minimumRatio": 5.62
     },
     {
       "case": "390/personal-dictionary-choice",
-      "textPairs": 111,
-      "minimumRatio": 5.85
+      "textPairs": 65,
+      "minimumRatio": 5.62
     },
     {
       "case": "390/contextual-word-records",
-      "textPairs": 47,
+      "textPairs": 52,
       "minimumRatio": 5.62
     }
   ],
@@ -1046,10 +1046,10 @@
     "rangeLoopsAtItsOwnBoundary": true,
     "fullPlaybackAndChapterSwitchClearRange": true,
     "firstChapterContextMeaningsAndSavedQuotes": [
-      "bank",
-      "having",
-      "watch",
-      "tired of"
+      "sets",
+      "unusual",
+      "angle",
+      "sliding"
     ],
     "inlineEditorialMeaningsRemainReadable": true,
     "historyBackClosesWordPanelWithoutMovingText": true,
