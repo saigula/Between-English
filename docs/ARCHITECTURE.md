@@ -18,6 +18,7 @@ domain → domain only
 - `app/bootstrap.js`：组合数据、路由、播放器与视图，集中处理用户动作。全局点击委托，不在页面重绘时重复注册监听器。
 - `app/router.js`：纯 hash 路由解析，支持离线文件、前进后退、目录列表／封面视图、我的学习分类，以及合法篇目和段落深链。`paragraph` 返回原文、`passage` 返回输出练习，复习入口明确携带 `review=yes`；未知页面有返回入口。
 - `app/shell.js`：导航、常驻播放器、备份确认对话框与状态反馈。
+- `app/dock.js`：唯一播放器节点的位置、收起成小像、拖动、页脚让位与音量显示（2026-10-25 从 bootstrap 拆出）；播放本身仍由 `infrastructure/player.js` 负责。
 - `domain/session.js`：状态结构、边界校验、旧版迁移、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键、原文语境定位与个人语境生词增删；`domain/library.js`：目录筛选、实际继续记录和少量保存来源去重，不推断用户能力或复习到期。
 - `infrastructure/player.js`：唯一 HTMLAudioElement 实例；跨页保留播放，切篇暂停并保存，错误反馈和定期进度保存。片段播放复用同一实例，到结尾停止或只重复当前范围；整篇循环与片段重复分开，清除范围或切章时取消旧片段状态。
 - `infrastructure/storage.js`：原生 localStorage、写入冲突检测、配额失败处理、导出下载。损坏记录进入只读保护；不会清理浏览器全站数据。
@@ -26,7 +27,7 @@ domain → domain only
 - `features/commute`：途中板块与分段播放器视图；`domain/commute.js` 纯函数切分片段与计算下一步；`app/commute.js` 在唯一播放器上驱动「重复—留白—下一段」，留白计时器是它唯一的计时器。
 - `features/library`：轻量声音馆、独立完整目录与篇目详情；其 `motion.js` 只控制手动推荐轮播和焦点，不启动音频或写存储，由 app 挂载并清理。编辑推荐与分类在纯 domain/library 中声明，现有筛选函数计算计数与目录结果。`room`：先听／读懂／再听／试着用；`notebook`：统一的生词、摘录、手记、首次／当前尝试与来源返回；`about`：方法、来源、备份与色谱。功能模块不互相导入，由 app 组合共用状态与播放器。
 - `shared/ui.js`：统一转义、时间格式和按钮／链接、SVG 图标、文本框、卡片、弹窗、导航片段。用户文本进入 HTML 必须转义。`shared/english.js` 只渲染连续英文词 span，以及应用层注入的当前语境／个人选义；不读取存储、不决定收藏或词义，不使用全局词典 `short` 推断本句释义。选词模式的 role、单一 Tab 入口、方向键和面板交互由 app 管理。
-- `styles/tokens.css`：传统色、语义变量与两境配色；`base.css`：共享控件；`shell.css`：页眉、板块切换、页脚与进入板块的过渡；`home.css`：入口；`hub.css`：书斋；`catalog.css`：全部音频与篇目；`archive.css`：我的学习、关于与色谱；`commute.css`：途中；`study.css`：单主滚动工作区、查词面板和播放器。按以上顺序加载，专用页面样式在共享样式之后。规范见 `docs/UI-SYSTEM.md`。
+- `styles/tokens.css`：传统色、语义变量与两境配色；`base.css`：共享控件；`shell.css`：页眉、板块切换、页脚与进入板块的过渡；`home.css`：入口；`hub.css`：书斋；`catalog.css`：全部音频与篇目；`archive.css`：我的学习、关于与色谱；`commute.css`：途中；`study.css`：单主滚动工作区、查词面板和播放器；`mobile.css`：手机竖屏专用排版（听读室贴底播放条、三乘三书橱、单渡口江面、歌词式行舟播放页、竖屏页脚），只写在窄屏媒体查询里，桌面不受影响。按以上顺序加载，专用页面样式在共享样式之后。规范见 `docs/UI-SYSTEM.md`。
 
 ## 数据合同
 
@@ -52,9 +53,9 @@ domain → domain only
 
 听读室使用正文工作区的单一主要滚动，按 visualViewport 可用高度布局；笔记与完整工具折叠。播放高亮持续更新，但手动滚动会暂停跟随；恢复按钮只调整正文 scrollTop，不调用整页自动定位或抢焦点。查词面板为正文的非模态原生 dialog，完整词典二级展开，开启／关闭与系统返回协调并返回词或合适控件。默认文本可选择，不添加每词 Tab 停靠点；显式选词模式才启用单一入口和方向键导航。这些机制仍需与人工真机／读屏结果分别理解。
 
-`tools/build.py` 先校验原文、分组、时间轴、词典覆盖、出处与音频哈希，再生成清单和资源，最后在临时目录组装发布包并验证后替换 `dist`。发布名单 `build/release-files.json` 排除源码、测试数据与过期构建文件。`tools/check-build.mjs` 验证全部 17 篇及词典与源数据一致、所有文件哈希、发布复制一致和体积预算：HTML ≤4 KiB、启动 JS ≤144 KiB、CSS ≤120 KiB。预算同时限制实际启动代码，不能只缩小 HTML。
+`tools/build.py` 先校验原文、分组、时间轴、词典覆盖、出处与音频哈希，再生成清单和资源，最后在临时目录组装发布包并验证后替换 `dist`。发布名单 `build/release-files.json` 排除源码、测试数据与过期构建文件。`tools/check-build.mjs` 验证全部篇目及词典与源数据一致、所有文件哈希、发布复制一致和体积预算：HTML ≤4 KiB、启动 JS ≤160 KiB、CSS ≤140 KiB。预算同时限制实际启动代码，不能只缩小 HTML。
 
-完整交付为 `dist` 目录，含入口、独立资源、17 段录音以及来源与许可证。根目录入口仅供已构建的源码工作区使用。实际体积由 `qa/reports/build-report.json` 记录，发布说明见 `docs/RELEASE.md`。
+完整交付为 `dist` 目录，含入口、独立资源、全部录音以及来源与许可证。根目录入口仅供已构建的源码工作区使用。实际体积由 `qa/reports/build-report.json` 记录，发布说明见 `docs/RELEASE.md`。
 
 GitHub Actions 执行 `npm run verify`，成功后上传完整静态发布包，另上传验证证据。测试涵盖全部篇目和阶段、原生持久化与导入保护，以及 HTTP 和搬移后的离线包。构建产物不导入任何旧课程／测评模块。
 
@@ -66,3 +67,5 @@ GitHub Actions 执行 `npm run verify`，成功后上传完整静态发布包，
 `infrastructure/recorder.js` 使用浏览器 MediaRecorder 与 IndexedDB。只在用户点录音后请求麦克风，停止、离开或进入后台释放 tracks；授权迟到不能在已离开的页面启动录制。每次录音以 add 保存到独立的 `between_recitations_v1/takes`，附篇目/段落/原音与文本哈希；首次标记在同一个原生事务中决定，追加不会覆盖首次。quota/损坏/不可用保留旧库，新录音只暂存在内存并可下载；卸载前使用浏览器原生未保存提醒。JSON 听读备份不包含录音 Blob，录音须另行下载。没有云存储、ASR 或发音分。
 
 启动脚本的预算随用户指定的完整录音与学习流程调整为 128 KiB（此前100 KiB），2026-10-16 又随用户要求新增的「途中」板块与色谱页调整为 144 KiB；2026-10-17 用户要求书斋、行舟、万卷、札记四个板块各有独立的古风视觉与动效，样式表预算由 100 KiB 调整为 120 KiB；实际大小仍在构建报告核验，不将正文、释义、词典或声音打进启动脚本。每篇中文释义随原章按需读取，源文本哈希变更会使构建和读取失败；不会拿简介补位成完整释义。
+
+2026-10-25：用户要求手机竖屏单独排版（听读室、书橱、九渡、行舟播放页、页脚），启动脚本预算 144→160 KiB、样式表 120→140 KiB。竖屏规则集中在 `mobile.css`，不改桌面样式；行舟播放页的原地更新移到 `features/commute/views.js` 的 `updateCommutePlayback`，与听读室的 `updateRoomPlayback` 同一模式。整篇循环默认开启，由 `player.js` 在 `ended` 后从头播放而不是用原生 `audio.loop`，以免丢掉结尾的连续播放采样。

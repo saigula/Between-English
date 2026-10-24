@@ -37,8 +37,8 @@ import {
   commutePlayer,
   ferryPanel,
   lotSlip,
+  updateCommutePlayback,
 } from "../features/commute/views.js";
-import { activeParagraph, activeSentence } from "../domain/learning.js";
 import { setPref } from "../domain/session.js";
 import { mountMascots } from "./mascot.js";
 import { library, story, browse } from "../features/library/views.js";
@@ -48,6 +48,7 @@ import { about, colors } from "../features/about/views.js";
 import { time, pad, routeLink, esc, action } from "../shared/ui.js";
 import { shell } from "./shell.js";
 import { parseRoute } from "./router.js";
+import { createDock } from "./dock.js";
 export async function bootstrap() {
   let local;
   try {
@@ -83,17 +84,13 @@ export async function bootstrap() {
     pendingStage = null,
     commuteText = false,
     playOrigin = null,
-    dockClosed = false,
-    dockCollapsed = false,
-    dockPos = null,
-    tokenPos = null,
     ferryBoard = null,
     ferryPages = {},
     lastLot = null,
-    lyricsHold = 0,
-    tipTimer;
+    lyricsHold = 0;
   document.querySelector("#app").innerHTML = shell();
   const $ = (id) => document.getElementById(id);
+  const dock = createDock($);
   function notify(message) {
     $("toast").textContent = message;
     $("toast").hidden = false;
@@ -136,8 +133,8 @@ export async function bootstrap() {
       if (!status.paused && recorder.state.activeId) recorder.pause();
       if (!status.chapter) return;
       const back = `#/${playOrigin === "commute" ? "commute" : "room"}/${status.chapter.id}`;
-      $("player").hidden = dockClosed;
-      document.body.classList.toggle("has-player", !dockClosed);
+      $("player").hidden = dock.closed;
+      document.body.classList.toggle("has-player", !dock.closed);
       $("player").dataset.origin = playOrigin || "study";
       $("track-title").textContent = status.chapter.titleZh;
       $("track-title").href = back;
@@ -197,78 +194,16 @@ export async function bootstrap() {
   function updateCommute(status) {
     const root = $("main").querySelector(".commute-player");
     if (!root || !chapter) return;
-    const duration = status.duration || chapter.duration || 1;
-    root.style.setProperty(
-      "--p",
-      Math.max(0, Math.min(1, status.position / duration)).toFixed(4),
+    updateCommutePlayback(
+      root,
+      chapter,
+      sessionFor(state, chapter.id),
+      status,
+      englishFor,
+      Date.now() > lyricsHold,
     );
-    root.dataset.playing = String(!status.paused);
-    const set = (id, text) => {
-      const el = $(id);
-      if (el && el.textContent !== text) el.textContent = text;
-    };
-    set("cp-elapsed", time(status.position));
-    set("cp-remaining", `-${time(Math.max(0, duration - status.position))}`);
-    const toggle = $("cp-toggle");
-    if (toggle) {
-      toggle.setAttribute("aria-label", status.paused ? "播放" : "暂停");
-      toggle.dataset.state = status.paused ? "paused" : "playing";
-    }
-    const sentence =
-      chapter.timing?.sentences?.[activeSentence(chapter, status.position)];
-    const p = sentence
-      ? sentence.paragraph
-      : activeParagraph(chapter, status.position);
-    const line = sentence ? sentence.text : chapter.paragraphs?.[p];
-    const text = $("cp-line");
-    const key = sentence ? `${p}:${sentence.start}` : String(p);
-    if (text && text.dataset.line !== key) {
-      text.dataset.line = key;
-      text.dataset.paragraph = String(p);
-      text.innerHTML =
-        p >= 0 && line
-          ? englishFor(line, chapter, p)
-          : "<span>开场或停顿，原文稍后出现。</span>";
-    }
-    // 歌词式原文：当前句点亮并滚到中间；用户刚手动滑过就先不抢位置。
-    const lyrics = $("cp-lyrics");
-    const index = chapter.timing?.sentences?.length
-      ? activeSentence(chapter, status.position)
-      : p;
-    if (lyrics && index >= 0) {
-      const lit = lyrics.querySelector("li.is-current");
-      const line = lyrics.querySelector(`li[data-line="${index}"]`);
-      if (lit !== line) {
-        lit?.classList.remove("is-current");
-        line?.classList.add("is-current");
-        if (line && Date.now() > lyricsHold)
-          lyrics.scrollTo({
-            top:
-              line.offsetTop - lyrics.clientHeight / 2 + line.offsetHeight / 2,
-            behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-              ? "auto"
-              : "smooth",
-          });
-      }
-    }
-    const seek = $("cp-seek");
-    if (seek && document.activeElement !== seek) {
-      seek.max = String(duration);
-      seek.value = String(status.position);
-    }
-    root
-      .querySelector(".cp-loop")
-      ?.setAttribute("aria-pressed", String(status.loop));
-    const s = sessionFor(state, chapter.id);
-    const mark = $("commute-mark");
-    if (mark) {
-      const on = markAt(s, status.position, chapter.duration) >= 0;
-      mark.setAttribute("aria-pressed", String(on));
-      mark.querySelector("span").textContent = on
-        ? "已标记 · 再点取消"
-        : "没听懂";
-    }
   }
+
   const english = (text, source = {}) =>
     englishMarkup(
       text,
@@ -317,80 +252,6 @@ export async function bootstrap() {
       toggle.setAttribute("aria-pressed", String(!off));
     }
   }
-  // 书斋里没有底部播放条：唯一的播放器节点在听读室内嵌入左侧（手机为步骤栏），
-  // 离开时放回原处。移动同一节点，播放与监听都不中断。
-  function showVolume(state) {
-    if (!state) return;
-    const quiet = state.muted || state.volume === 0;
-    $("mute").setAttribute("aria-pressed", String(quiet));
-    $("mute").setAttribute("aria-label", quiet ? "取消静音" : "静音");
-    $("mute").textContent = quiet ? "取消静音" : "静音";
-    $("player").dataset.quiet = String(quiet);
-    $("volume").value = String(state.muted ? 0 : state.volume);
-  }
-  // 收起：书斋卷成奏折，行舟化作系在岸边的小船；点一下再展开。
-  function collapseDock(on) {
-    dockCollapsed = on;
-    $("loop-tip").hidden = true;
-    $("player").classList.toggle("is-collapsed", on);
-    $("player")
-      .querySelectorAll("details[open]")
-      .forEach((d) => (d.open = false));
-    placeDock();
-    (on ? $("dock-token") : $("dock-collapse")).focus({ preventScroll: true });
-  }
-  // 播放器浮在页面上，页脚末行只为真正挡住它的部分让位：
-  // 播放器靠在一侧且旁边还放得下一行字，就把字挪到旁边；否则才垫出播放器本身的高度。
-  function fitFooter() {
-    const dock = $("player");
-    const fine = document.querySelector(".footer-fine");
-    const body = document.body.style;
-    for (const name of ["--fine-l", "--fine-r", "--dock-pad"])
-      body.removeProperty(name);
-    if (dock.hidden || dock.parentElement !== $("app") || !fine) return;
-    const d = dock.getBoundingClientRect();
-    const f = fine.getBoundingClientRect();
-    if (
-      d.bottom < innerHeight - 18 - f.height ||
-      d.right < f.left ||
-      d.left > f.right
-    )
-      return;
-    // 收起的小像只占一角：窄屏上旁边留得下一百多像素就让字绕开，
-    // 不再为它垫出整条空白。
-    const room = dockCollapsed ? 120 : 220;
-    if (d.left - f.left >= room)
-      body.setProperty("--fine-r", `${Math.ceil(f.right - d.left + 12)}px`);
-    else if (f.right - d.right >= room)
-      body.setProperty("--fine-l", `${Math.ceil(d.right - f.left + 12)}px`);
-    else
-      body.setProperty("--dock-pad", `${Math.ceil(innerHeight - d.top + 8)}px`);
-  }
-  new ResizeObserver(fitFooter).observe($("player"));
-  // 音量与播放工具一次只开一个；点到别处就合上。
-  $("player").addEventListener(
-    "toggle",
-    (e) => {
-      if (e.target.open)
-        $("player")
-          .querySelectorAll("details[open]")
-          .forEach((d) => d !== e.target && (d.open = false));
-    },
-    true,
-  );
-  function showTip(text, event, anchor) {
-    const box = anchor.getBoundingClientRect();
-    const tip = $("loop-tip");
-    tip.textContent = text;
-    tip.style.left = `${Math.round(event.clientX || box.left + box.width / 2)}px`;
-    tip.style.top = `${Math.round(event.clientY || box.top)}px`;
-    tip.hidden = false;
-    tip.classList.remove("is-shown");
-    void tip.offsetWidth;
-    tip.classList.add("is-shown");
-    clearTimeout(tipTimer);
-    tipTimer = setTimeout(() => (tip.hidden = true), 1400);
-  }
   // 渡口签牌：亮起所选渡口，并把江面划到那里。
   function showFerry(board, scroll) {
     ferryBoard = board;
@@ -415,98 +276,10 @@ export async function bootstrap() {
         : "smooth",
     });
   }
-  function closeDock() {
-    dockClosed = true;
-    $("player").hidden = true;
-    document.body.classList.remove("has-player");
-  }
-  // 浮动播放器可以按住把手拖到任何位置；只在听读室之外生效。
-  // 展开的播放条与收起的小像各记各的位置，切换时互不挪动。
-  function placeDock() {
-    const dock = $("player");
-    const pos = dockCollapsed ? tokenPos : dockPos;
-    fitFooter();
-    if (!pos || dock.parentElement !== $("app")) {
-      dock.style.removeProperty("left");
-      dock.style.removeProperty("top");
-      dock.classList.remove("is-moved");
-      return;
-    }
-    const box = dock.getBoundingClientRect();
-    const x = Math.max(8, Math.min(innerWidth - box.width - 8, pos.x));
-    const y = Math.max(8, Math.min(innerHeight - box.height - 8, pos.y));
-    const style = getComputedStyle(dock);
-    dock.style.left = `${x - parseFloat(style.marginLeft || 0)}px`;
-    dock.style.top = `${y - parseFloat(style.marginTop || 0)}px`;
-    dock.classList.add("is-moved");
-    fitFooter();
-  }
-  // 按住播放器任意空白处都能拖动；按钮、进度条、音量与链接照常使用。
-  // 收起后的小像本身就是把手：移动超过 4 像素算拖动，否则松手即展开。
-  $("player").addEventListener("pointerdown", (e) => {
-    const dock = $("player");
-    if (
-      dock.parentElement !== $("app") ||
-      e.button !== 0 ||
-      (e.target.closest(
-        "button, a, input, select, summary, label, .player-options",
-      ) &&
-        !e.target.closest(".dock-token"))
-    )
-      return;
-    const box = dock.getBoundingClientRect();
-    const start = { x: e.clientX, y: e.clientY };
-    const dx = e.clientX - box.left;
-    const dy = e.clientY - box.top;
-    let dragging = false;
-    const move = (ev) => {
-      if (!dragging) {
-        if (Math.hypot(ev.clientX - start.x, ev.clientY - start.y) < 4) return;
-        dragging = true;
-        dock.classList.add("is-dragging");
-      }
-      ev.preventDefault();
-      const at = { x: ev.clientX - dx, y: ev.clientY - dy };
-      if (dockCollapsed) tokenPos = at;
-      else dockPos = at;
-      placeDock();
-    };
-    const end = () => {
-      // 拖动后紧跟的那次 click 不算展开。
-      if (dragging) {
-        addEventListener("click", swallow, true);
-        setTimeout(() => removeEventListener("click", swallow, true));
-      }
-      dock.classList.remove("is-dragging");
-      removeEventListener("pointermove", move);
-      removeEventListener("pointerup", end);
-      removeEventListener("pointercancel", end);
-    };
-    addEventListener("pointermove", move);
-    addEventListener("pointerup", end);
-    addEventListener("pointercancel", end);
-  });
-  const swallow = (e) => {
-    e.stopPropagation();
-    e.preventDefault();
-  };
-  addEventListener("resize", () => placeDock());
-  function parkPlayer() {
-    if ($("player").parentElement !== $("app"))
-      $("app").insertBefore($("player"), $("toast"));
-    placeDock();
-  }
-  function seatPlayer() {
-    const slot = $("main").querySelector(".room-transport");
-    if (slot && $("player").parentElement !== slot) {
-      slot.append($("player"));
-      placeDock();
-    }
-  }
   let unmountPage = () => {};
   function render() {
     unmountPage();
-    parkPlayer();
+    dock.park();
     const views = {
       welcome,
       colors,
@@ -542,7 +315,7 @@ export async function bootstrap() {
         english,
       }) ||
       `<section class="not-found"><h1 tabindex="-1">这条小路暂时走不通。</h1><p>篇目可能已调整，回书斋重新选一段。</p>${routeLink("library", "返回书斋", "button primary")}</section>`;
-    seatPlayer();
+    dock.seat();
     const ferry = $("main").querySelector(".ferry-tabs [aria-pressed='true']");
     if (ferry) showFerry(ferry.dataset.board, true);
     $("main").dataset.route = route.id
@@ -603,7 +376,7 @@ export async function bootstrap() {
     if (route.name === "commute" && playback?.chapter?.id === chapter?.id)
       updateCommute(playback);
     // 换页后页脚高度与类名都变了，按新页面重新让位给浮动播放器。
-    fitFooter();
+    dock.fitFooter();
     document.title = `${chapter?.titleZh || { welcome: "听一个故事", colors: "色谱", commute: "行舟", library: "书斋", catalog: "万卷", notebook: "札记", about: "关于句间" }[route.name] || "页面未找到"} · 句间 Between`;
   }
   async function navigate() {
@@ -656,7 +429,7 @@ export async function bootstrap() {
     }
     if (loads.length) {
       unmountPage();
-      parkPlayer();
+      dock.park();
       $("main").dataset.route = "loading";
       $("main").setAttribute("aria-busy", "true");
       $("main").innerHTML =
@@ -671,7 +444,7 @@ export async function bootstrap() {
         await Promise.all(loads);
       } catch (error) {
         if (request !== navigation) return;
-        parkPlayer();
+        dock.park();
         $("main").dataset.route = "error";
         $("main").setAttribute("aria-busy", "false");
         $("main").innerHTML =
@@ -685,7 +458,7 @@ export async function bootstrap() {
     // 只有打开新的听读室或行舟播放页时，才换成那一边的播放器与音频。
     if (route.name === "room" || (route.name === "commute" && chapter)) {
       playOrigin = route.name === "room" ? "study" : "commute";
-      dockClosed = false;
+      dock.reopen();
       if (playback?.chapter) {
         $("player").hidden = false;
         $("player").dataset.origin = playOrigin;
@@ -1204,10 +977,10 @@ export async function bootstrap() {
       rerenderRoom();
     },
     "open-ui-dialog": () => $("ui-dialog").showModal(),
-    "toggle-mute": () => showVolume(player.toggleMute()),
+    "toggle-mute": () => dock.showVolume(player.toggleMute()),
     "close-player": () => {
       player.pause();
-      closeDock();
+      dock.close();
     },
     "commute-text": () => {
       commuteText = !commuteText;
@@ -1313,15 +1086,15 @@ export async function bootstrap() {
     forward: () => player.jump(10),
     loop: (b, event) => {
       player.loop();
-      showTip(
+      dock.showTip(
         b.getAttribute("aria-pressed") === "true" ? "循环开启" : "循环关闭",
         event,
         b,
       );
     },
     speed: (b) => player.rate(Number(b.dataset.rate)),
-    "collapse-player": () => collapseDock(true),
-    "expand-player": () => collapseDock(false),
+    "collapse-player": () => dock.collapse(true),
+    "expand-player": () => dock.collapse(false),
     "draw-lot": (b) => {
       const pool = catalog.filter((c) => c.id !== lastLot);
       const c = pool[Math.floor(Math.random() * pool.length)] || catalog[0];
@@ -1551,7 +1324,7 @@ export async function bootstrap() {
   document.addEventListener("input", (event) => {
     const el = event.target;
     if (el.id === "volume") {
-      showVolume(player.volume(Number(el.value)));
+      dock.showVolume(player.volume(Number(el.value)));
       return;
     }
     if (el.id === "seek" || el.id === "cp-seek") {

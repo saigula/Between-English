@@ -10,6 +10,11 @@ import {
 import { mascot } from "../../shared/mascot.js";
 import { FERRY_PAGE, ferryPage } from "../../domain/commute.js";
 import { hasListenedFully } from "../../domain/session.js";
+import {
+  activeParagraph,
+  activeSentence,
+  markAt,
+} from "../../domain/learning.js";
 
 const rideState = (c, state) => {
   const s = state.sessions[c.id];
@@ -97,4 +102,85 @@ export function commutePlayer({ chapter: c, showText, english }) {
 <div class="cp-controls">${action("back", '<span aria-hidden="true">↺</span><small>10</small>', 'aria-label="后退十秒"', "cp-skip")}${action("play", '<span class="cp-icon" aria-hidden="true"></span>', 'id="cp-toggle" data-state="paused" aria-label="播放"', "cp-play")}${action("forward", '<span aria-hidden="true">↻</span><small>10</small>', 'aria-label="前进十秒"', "cp-skip")}</div>
 <div class="cp-foot">${action("loop", '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/></svg>', 'aria-pressed="true" aria-label="整篇循环"', "cp-loop")}${action("commute-mark", "<span>没听懂</span>", 'id="commute-mark" aria-pressed="false"', "cp-mark")}</div>
 </div>`;
+}
+
+// 行舟播放器：整篇播放，只在原处更新圆环、时间、当前句与标记，不重绘页面。
+// follow 为 false 时（用户刚手动滑过原文）只点亮当前句，不抢滚动位置。
+export function updateCommutePlayback(
+  root,
+  chapter,
+  session,
+  status,
+  english,
+  follow = true,
+) {
+  const duration = status.duration || chapter.duration || 1;
+  root.style.setProperty(
+    "--p",
+    Math.max(0, Math.min(1, status.position / duration)).toFixed(4),
+  );
+  root.dataset.playing = String(!status.paused);
+  const set = (id, text) => {
+    const el = root.querySelector(`#${id}`);
+    if (el && el.textContent !== text) el.textContent = text;
+  };
+  set("cp-elapsed", time(status.position));
+  set("cp-remaining", `-${time(Math.max(0, duration - status.position))}`);
+  const toggle = root.querySelector("#cp-toggle");
+  if (toggle) {
+    toggle.setAttribute("aria-label", status.paused ? "播放" : "暂停");
+    toggle.dataset.state = status.paused ? "paused" : "playing";
+  }
+  const sentence =
+    chapter.timing?.sentences?.[activeSentence(chapter, status.position)];
+  const p = sentence
+    ? sentence.paragraph
+    : activeParagraph(chapter, status.position);
+  const line = sentence ? sentence.text : chapter.paragraphs?.[p];
+  const text = root.querySelector("#cp-line");
+  const key = sentence ? `${p}:${sentence.start}` : String(p);
+  if (text && text.dataset.line !== key) {
+    text.dataset.line = key;
+    text.dataset.paragraph = String(p);
+    text.innerHTML =
+      p >= 0 && line
+        ? english(line, chapter, p)
+        : "<span>开场或停顿，原文稍后出现。</span>";
+  }
+  // 歌词式原文：当前句点亮并滚到中间；用户刚手动滑过就先不抢位置。
+  const lyrics = root.querySelector("#cp-lyrics");
+  const index = chapter.timing?.sentences?.length
+    ? activeSentence(chapter, status.position)
+    : p;
+  if (lyrics && index >= 0) {
+    const lit = lyrics.querySelector("li.is-current");
+    const line = lyrics.querySelector(`li[data-line="${index}"]`);
+    if (lit !== line) {
+      lit?.classList.remove("is-current");
+      line?.classList.add("is-current");
+      if (line && follow)
+        lyrics.scrollTo({
+          top: line.offsetTop - lyrics.clientHeight / 2 + line.offsetHeight / 2,
+          behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "auto"
+            : "smooth",
+        });
+    }
+  }
+  const seek = root.querySelector("#cp-seek");
+  if (seek && document.activeElement !== seek) {
+    seek.max = String(duration);
+    seek.value = String(status.position);
+  }
+  root
+    .querySelector(".cp-loop")
+    ?.setAttribute("aria-pressed", String(status.loop));
+  const mark = root.querySelector("#commute-mark");
+  if (mark) {
+    const on = markAt(session, status.position, chapter.duration) >= 0;
+    mark.setAttribute("aria-pressed", String(on));
+    mark.querySelector("span").textContent = on
+      ? "已标记 · 再点取消"
+      : "没听懂";
+  }
 }
