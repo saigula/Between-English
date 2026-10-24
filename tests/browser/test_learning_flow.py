@@ -66,7 +66,7 @@ def context_page(browser, base, viewport={'width':1440,'height':1000}, init=None
     page.on('pageerror', lambda error: REPORT['pageErrors'].append(str(error)))
     page.on('request', lambda request: REPORT['externalRequests'].append(request.url)
             if request.url.startswith(('https:','http:')) and not request.url.startswith(base.split('/index.html')[0]) else None)
-    page.goto(base+'#/room/alice-1');ready(page,'room/alice-1')
+    page.goto(base+'#/room/c01-23');ready(page,'room/c01-23')
     page.wait_for_function('Number(document.querySelector("#seek").max)>1')
     return context,page
 
@@ -95,25 +95,25 @@ try:
     assert page.locator('#note').count()==0 and page.evaluate('qaMicCalls')==0
     page.locator('#play').click()
     page.wait_for_function('Number(document.querySelector("#seek").value)>1')
-    route(page,'library');route(page,'room/alice-1')
+    route(page,'library');route(page,'room/c01-23')
     assert page.locator('#play').get_attribute('aria-label')=='暂停'
     page.locator('#play').click()
-    listened=state(page)['sessions']['alice-1']['listenRanges']
+    listened=state(page)['sessions']['c01-23']['listenRanges']
     assert listened and sum(r['end']-r['start'] for r in listened)<10,listened
     seek(page,CHAPTERS[0]['duration']-.5)
     stage(page,1,confirm=False)
     assert page.locator('#confirm-read').evaluate('e=>e.open')
-    assert state(page)['sessions']['alice-1']['stage']==0
+    assert state(page)['sessions']['c01-23']['stage']==0
     page.locator('[data-action="cancel-read"]').click()
     assert page.locator('button[data-stage="0"]').get_attribute('aria-current')=='step'
     page.locator('[data-action="next"]').click()
     assert page.locator('#confirm-read').evaluate('e=>e.open')
     page.keyboard.press('Escape')
     # Create marks only through native seeking and the actual mark action.
-    anchors=[(i,r) for i,r in enumerate(TIMINGS['alice-1']['paragraphs']) if r]
+    anchors=[(i,r) for i,r in enumerate(TIMINGS['c01-23']['paragraphs']) if r]
     for i,r in anchors[:7]:
         seek(page,r['start']+.3);page.locator('#mark-current').click()
-    assert len(state(page)['sessions']['alice-1']['marks'])==7
+    assert len(state(page)['sessions']['c01-23']['marks'])==7
     page.locator('#companion').check()
     assert page.locator('.mark-row').count()==3
     page.locator('[data-action="mark-page"][data-page="1"]').click()
@@ -125,9 +125,9 @@ try:
     assert not page.locator('.full-transcript').evaluate('e=>e.open')
     page.locator('[data-action="select-mark"]').first.click()
     page.wait_for_function('document.querySelector("#play").getAttribute("aria-label")==="暂停"')
-    assert page.locator('.selected-mark .paragraph-meaning[data-meaning-status="provided"]').count()>=1, (page.locator('.selected-mark').inner_text(),state(page)['sessions']['alice-1']['marks'])
+    assert page.locator('.selected-mark .paragraph-meaning[data-meaning-status="provided"]').count()>=1, (page.locator('.selected-mark').inner_text(),state(page)['sessions']['c01-23']['marks'])
     first_index=int(page.locator('.selected-mark .paragraph').first.get_attribute('data-paragraph'))
-    meaning=json.loads((R/f'data/meanings/alice-1.json').read_text())['paragraphs'][first_index]
+    meaning=json.loads((R/f'data/meanings/c01-23.json').read_text())['paragraphs'][first_index]
     assert page.locator('.selected-mark .paragraph-meaning p').first.inner_text()==meaning
     page.locator('#play').click()
     page.locator('.full-transcript > summary').click()
@@ -138,27 +138,27 @@ try:
     assert page.locator('.transcript .paragraph').count()==len(CHAPTERS[0]['paragraphs'])
     assert page.locator('#show-transcript').count()==0
     route(page,'notebook?view=notes')
-    page.get_by_role('link',name='回到篇目继续编辑 ↗').click();ready(page,'room/alice-1')
+    page.get_by_role('link',name='回到篇目继续编辑 ↗').click();ready(page,'room/c01-23')
     assert page.locator('button[data-stage="1"]').get_attribute('aria-current')=='step'
     page.locator('.room-tools > summary').click()
     assert page.locator('#note').input_value()=='Isolated marked-study note'
-    route(page,'room/alice-1')
+    route(page,'room/c01-23')
     stage(page,2)
     target=anchors[0][1];seek(page,target['start']+.3)
     page.wait_for_selector('.paragraph[data-paragraph="0"].is-current')
     assert page.locator('#resolve-current').is_visible()
-    before=len(state(page)['sessions']['alice-1']['marks'])
+    before=len(state(page)['sessions']['c01-23']['marks'])
     page.locator('#play').click();page.wait_for_function('Number(document.querySelector("#seek").value)>'+str(target['start']+1))
-    assert len(state(page)['sessions']['alice-1']['marks'])==before
+    assert len(state(page)['sessions']['c01-23']['marks'])==before
     page.locator('[data-action="resolve-current"]').click()
-    assert len(state(page)['sessions']['alice-1']['marks'])==before-1
+    assert len(state(page)['sessions']['c01-23']['marks'])==before-1
     assert page.locator('#resolve-current').is_hidden()
     page.locator('#play').click()
     stage(page,3)
     assert page.locator('#draft').count()==0 and page.locator('.recall-knowledge').count()==1
     assert page.locator('#memorization-original').is_hidden() and page.evaluate('qaMicCalls')==0
     page.locator('[data-action="reveal"]').click();assert page.locator('#memorization-original').is_visible()
-    assert state(page)['sessions']['alice-1']['events'][-1]['type']=='reveal'
+    assert state(page)['sessions']['c01-23']['events'][-1]['type']=='reveal'
     page.locator('[data-action="reveal"]').click();assert page.locator('#memorization-original').is_hidden()
     record(page);first=takes(page);assert len(first)==1 and first[0]['bytes']>0 and first[0]['isFirst']
     record(page);second=takes(page);assert len(second)==2 and first[0] in second
@@ -187,14 +187,14 @@ try:
     with TemporaryDirectory() as folder:
       file=Path(folder)/download.value.suggested_filename;download.value.save_as(file)
       assert file.stat().st_size==first[0]['bytes']
-    page.reload();ready(page,'room/alice-1');page.wait_for_selector('.recording-item')
+    page.reload();ready(page,'room/c01-23');page.wait_for_selector('.recording-item')
     assert takes(page)==second and page.locator('.recording-item').count()==2
     # A navigation stops an actual take and retains its original chapter/paragraph.
     page.locator('[data-action="record-start"]').click();page.wait_for_selector('#record-elapsed')
     page.wait_for_function('document.querySelector("#record-elapsed").textContent!=="0:00"')
     route(page,'library');page.wait_for_function('qaStreams.every(s=>s.getTracks().every(t=>t.readyState==="ended"))')
-    route(page,'room/alice-1');page.wait_for_function('document.querySelectorAll(".recording-item").length===3')
-    assert takes(page)[0] in takes(page) and all(t['chapter']=='alice-1' for t in takes(page))
+    route(page,'room/c01-23');page.wait_for_function('document.querySelectorAll(".recording-item").length===3')
+    assert takes(page)[0] in takes(page) and all(t['chapter']=='c01-23' for t in takes(page))
     REPORT['recordingCases']+=['two immutable native takes','first take retained','native blob playback and original comparison',
       'download matches recorded blob','IndexedDB survives reload','navigation stops tracks and saves pinned take']
     REPORT['recordingCases'].append('pending native recording play remains exclusive with bottom original player')
@@ -219,7 +219,7 @@ try:
     context,page=context_page(browser,base);stage(page,3)
     page.wait_for_function('document.querySelector("[data-action=record-start]")?.disabled===false')
     page.evaluate("""() => new Promise((resolve,reject)=>{const open=indexedDB.open('between_recitations_v1',1);open.onsuccess=()=>{const db=open.result;const tx=db.transaction('takes','readwrite');tx.objectStore('takes').add({id:'broken-legacy',chapter:'unknown',blob:new Blob(['original corrupt bytes'])});tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>reject(tx.error)}})""")
-    before=takes(page);page.reload();ready(page,'room/alice-1');page.wait_for_selector('.record-error')
+    before=takes(page);page.reload();ready(page,'room/c01-23');page.wait_for_selector('.record-error')
     record(page);assert takes(page)==before and '仅暂存本页' in page.locator('.recording-item').inner_text()
     REPORT['recordingCases'].append('corrupt existing media preserved with downloadable new take');context.close()
     # Delay permission fulfillment only; the returned stream is still native.
@@ -229,14 +229,14 @@ try:
     page.wait_for_function('typeof qaReleasePermission === "function"')
     route(page,'library');page.evaluate('qaReleasePermission()')
     page.wait_for_function('qaStreams.every(s=>s.getTracks().every(t=>t.readyState==="ended"))')
-    route(page,'room/alice-1');assert page.locator('[data-action="record-stop"]').count()==0 and takes(page)==[]
+    route(page,'room/c01-23');assert page.locator('[data-action="record-stop"]').count()==0 and takes(page)==[]
     REPORT['recordingCases'].append('late permission cannot capture after navigation');context.close()
     # Positive completion uses a clearly seeded fixture, not a seek-generated claim.
     context,page=context_page(browser,base)
-    fixture=state(page);fixture['sessions']['alice-1']['listenRanges']=[{'start':0,'end':CHAPTERS[0]['duration']}]
+    fixture=state(page);fixture['sessions']['c01-23']['listenRanges']=[{'start':0,'end':CHAPTERS[0]['duration']}]
     page.evaluate('(value)=>localStorage.setItem("between_listening_v2",JSON.stringify(value))',fixture)
-    page.reload();ready(page,'room/alice-1');stage(page,1,confirm=False)
-    assert not page.locator('#confirm-read').evaluate('e=>e.open') and state(page)['sessions']['alice-1']['stage']==1
+    page.reload();ready(page,'room/c01-23');stage(page,1,confirm=False)
+    assert not page.locator('#confirm-read').evaluate('e=>e.open') and state(page)['sessions']['c01-23']['stage']==1
     context.close()
     for width,height in [(1440,1000),(390,844),(320,568),(667,375)]:
       context,page=context_page(browser,base,{'width':width,'height':height})

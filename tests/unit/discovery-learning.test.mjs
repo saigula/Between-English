@@ -8,7 +8,6 @@ import {
   filterChapters,
   DIFFICULTIES,
   EDITOR_RECOMMENDATIONS,
-  DISCOVERY_CATEGORIES,
 } from "../../src/domain/library.js";
 import { emptyState, emptySession } from "../../src/domain/session.js";
 import { parseRoute } from "../../src/app/router.js";
@@ -42,13 +41,13 @@ test("discovery starts or resumes directly and never embeds the complete catalog
   );
   assert(!fresh.includes("chapter-card"));
   assert(!fresh.includes("library-filter"));
-  assert(fresh.includes('href="#/room/alice-1"'));
+  assert(fresh.includes('href="#/room/c01-23"'));
   const state = emptyState();
-  state.active = "wilde-3";
+  state.active = "c05-18";
   state.sessions[state.active] = { ...emptySession(), position: 27 };
   const returning = library(context(state));
   assert(
-    returning.indexOf('href="#/room/wilde-3"') <
+    returning.indexOf('href="#/room/c05-18"') <
       returning.indexOf('data-carousel-slide="0"'),
   );
   assert(returning.includes("已听到 0:27"));
@@ -57,7 +56,7 @@ test("discovery starts or resumes directly and never embeds the complete catalog
 test("editorial picks reference real material and viewing them preserves progress", () => {
   assert.deepEqual(
     EDITOR_RECOMMENDATIONS.map(({ chapter }) => chapter),
-    ["alice-1", "wilde-3", "wilde-2", "wilde-1", "alice-7"],
+    ["c02-19", "c09-01", "c04-19", "c01-23", "c07-24"],
   );
   for (const { chapter, reason } of EDITOR_RECOMMENDATIONS) {
     assert(catalog.some((c) => c.id === chapter));
@@ -65,7 +64,7 @@ test("editorial picks reference real material and viewing them preserves progres
     assert(reason.trim().length > 0);
   }
   const state = emptyState();
-  state.active = "wilde-3";
+  state.active = "c05-18";
   state.sessions[state.active] = { ...emptySession(), position: 27 };
   state.sessions[state.active].drafts[0] = {
     first: "first attempt",
@@ -76,41 +75,24 @@ test("editorial picks reference real material and viewing them preserves progres
   assert.deepEqual(state, before);
 });
 
-test("discovery categories contain real chapters and retain all three material difficulty levels", () => {
+test("catalog categories are the nine boards and difficulty stays a filter", () => {
   assert.deepEqual(DIFFICULTIES, {
     lighter: "简单",
     layered: "较难",
     challenging: "困难",
   });
-  assert.equal(DISCOVERY_CATEGORIES.length, 9);
-  assert.equal(
-    new Set(DISCOVERY_CATEGORIES.map(({ id }) => id)).size,
-    DISCOVERY_CATEGORIES.length,
-  );
   const before = structuredClone(catalog);
-  const counts = {};
-  for (const { id, filters } of DISCOVERY_CATEGORIES) {
-    const matches = filterChapters(catalog, filters);
-    assert(matches.length > 0, `${id} has actual material`);
-    counts[id] = matches.length;
-    for (const c of matches) {
-      if (filters.topic) assert.equal(c.topic, filters.topic);
-      if (filters.collection) assert.equal(c.collection, filters.collection);
-      if (filters.difficulty) assert.equal(c.difficulty, filters.difficulty);
-      if (filters.length === "short") assert(c.duration <= 900);
-    }
+  const html = browse(context());
+  const chips = [...html.matchAll(/data-category="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(chips, ["all", ...collections.map((b) => b.id)]);
+  assert(html.includes('id="difficulty-filter"'));
+  assert(html.includes('id="length-filter"'));
+  assert(!html.includes('id="collection-filter"'));
+  for (const b of collections) {
+    const matches = filterChapters(catalog, { collection: b.id });
+    for (const c of matches) assert.equal(c.collection, b.id);
   }
-  assert.deepEqual(counts, {
-    fantasy: 12,
-    fable: 4,
-    love: 1,
-    short: 9,
-    standalone: 5,
-    sequence: 12,
-    lighter: 1,
-    layered: 4,
-    challenging: 12,
-  });
+  assert.equal(new Set(catalog.map((c) => c.difficulty)).size >= 2, true);
   assert.deepEqual(catalog, before);
 });
 
@@ -124,7 +106,7 @@ test("catalog defaults to a compact list and cover view preserves all chosen fil
   assert(!compact.includes('class="chapter-cover"'));
   assert.match(compact, /<details class="catalog-advanced disclosure"\s*>/);
   const hash =
-    "#/catalog?collection=wilde&length=short&q=%E5%B7%A8%E4%BA%BA&view=covers";
+    "#/catalog?collection=c02&length=short&q=%E6%89%8B%E5%A5%97&view=covers";
   const covered = browse(context(emptyState(), hash));
   assert(covered.includes('data-catalog-view="covers"'));
   assert(covered.includes('class="paper-cover"'));
@@ -133,9 +115,9 @@ test("catalog defaults to a compact list and cover view preserves all chosen fil
   )[1];
   const query = new URLSearchParams(link);
   for (const [key, value] of Object.entries({
-    collection: "wilde",
+    collection: "c02",
     length: "short",
-    q: "巨人",
+    q: "手套",
     view: "list",
   }))
     assert.equal(query.get(key), value);
@@ -145,21 +127,21 @@ test("catalog defaults to a compact list and cover view preserves all chosen fil
 test("review suggestions only use saved sources, deduplicate, cap and preserve records", () => {
   const state = emptyState();
   assert.deepEqual(reviewPassages(catalog, state), []);
-  state.sessions["alice-1"] = emptySession();
-  state.sessions["alice-1"].drafts[0] = {
+  state.sessions["c01-23"] = emptySession();
+  state.sessions["c01-23"].drafts[0] = {
     first: "my first words",
     current: "later",
   };
-  state.sessions["alice-1"].drafts[1] = { first: null, current: "unsaved" };
+  state.sessions["c01-23"].drafts[1] = { first: null, current: "unsaved" };
   state.clips = [0, 1, 2, 3].map((paragraph) => ({
-    chapter: "alice-1",
+    chapter: "c01-23",
     paragraph,
   }));
-  state.wordContexts = [{ chapter: "alice-1", paragraph: 0, word: "bank" }];
+  state.wordContexts = [{ chapter: "c01-23", paragraph: 0, word: "bank" }];
   const before = structuredClone(state);
   assert.deepEqual(
     reviewPassages(catalog, state),
-    [0, 1, 2].map((paragraph) => ({ chapter: "alice-1", paragraph })),
+    [0, 1, 2].map((paragraph) => ({ chapter: "c01-23", paragraph })),
   );
   assert.equal(
     (library(context(state)).match(/data-action="review-passage"/g) || [])
@@ -201,7 +183,7 @@ test("context words retain their selected meaning and legacy words never invent 
   state.words = ["bank"];
   state.wordContexts = [
     {
-      chapter: "alice-1",
+      chapter: "c01-23",
       paragraph: 0,
       sourceQuote: "on the bank",
       word: "bank",
@@ -218,18 +200,18 @@ test("context words retain their selected meaning and legacy words never invent 
   assert(!html.includes("bank · 银行"));
   assert.equal(parseRoute("#/notebook?view=words", catalog).view, "words");
   const route = parseRoute(
-    "#/room/alice-1?paragraph=2&stage=1&review=yes",
+    "#/room/c01-23?paragraph=2&stage=1&review=yes",
     catalog,
   );
   assert.equal(route.paragraph, 2);
   assert.equal(route.stage, 1);
   assert.equal(route.review, true);
   assert.equal(
-    parseRoute("#/room/alice-1?paragraph=9007199254740992&stage=4", catalog)
+    parseRoute("#/room/c01-23?paragraph=9007199254740992&stage=4", catalog)
       .paragraph,
     null,
   );
-  assert.equal(parseRoute("#/room/alice-1?stage=4", catalog).stage, null);
+  assert.equal(parseRoute("#/room/c01-23?stage=4", catalog).stage, null);
   assert(
     story({ ...context(), chapter: catalog[0] }).includes(
       'class="story-page" data-tone="dianlan"',

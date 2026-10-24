@@ -97,7 +97,7 @@ function load(spec) {
 for (const [i, chapter] of chapters.entries()) {
   const { paragraphs, ...metadata } = chapter;
   metadata.paragraphCount = paragraphs.length;
-  if (chapter.id === "alice-1") metadata.preview = paragraphs[0];
+  if (i === 0) metadata.preview = paragraphs[0];
   assert.deepEqual(manifest.catalog[i], metadata);
   const payload = load(manifest.chapters[chapter.id]);
   assert.deepEqual(payload, {

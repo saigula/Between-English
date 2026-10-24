@@ -1,7 +1,9 @@
 /* Header, realm switch, footer and realm transitions. */
+/* The header stays frozen at the top so the four realms are always one tap away. */
 .site-header {
-  position: relative;
-  z-index: 20;
+  position: sticky;
+  top: 0;
+  z-index: 25;
   container-type: inline-size;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
@@ -10,7 +12,8 @@
   height: 76px;
   padding: 0 var(--gutter);
   border-bottom: 1px solid var(--line);
-  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(12px);
   transition: background-color 500ms ease;
 }
 .wordmark {
@@ -120,52 +123,129 @@ body[data-realm="commute"] .realm-switch a[aria-current="page"] .nav-seal {
   font-size: 13px;
 }
 
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
 main {
+  flex: 1 0 auto;
+  width: 100%;
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 var(--gutter);
 }
+/* 卷尾: the page ends like the bottom roller of a hanging scroll, with a colophon.
+   The last line steps aside from the floating player, or clears only its height. */
 .site-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 16px 24px;
-  margin: 96px var(--gutter) 0;
-  padding: 28px 0;
-  border-top: 1px solid var(--line);
+  position: relative;
+  margin-top: 96px;
+  padding: 0 var(--gutter) 18px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 46px,
+      rgb(255 251 240 / 0.035) 46px 47px
+    ),
+    color-mix(in srgb, var(--qihei) 90%, var(--zangqing));
+  color: color-mix(in srgb, var(--xiangya) 72%, var(--qihei));
   font-size: var(--text-meta);
-  color: var(--muted);
+}
+.has-player .site-footer {
+  padding-bottom: max(18px, var(--dock-pad, 0px));
+}
+.has-player .footer-fine {
+  padding: 14px var(--fine-r, 0) 0 var(--fine-l, 0);
+}
+.footer-rod {
+  position: absolute;
+  inset: -7px 10px auto;
+  height: 14px;
+  border-radius: 7px;
+  background: linear-gradient(
+    color-mix(in srgb, var(--zhe) 70%, #fff),
+    var(--zhe) 45%,
+    color-mix(in srgb, var(--zhe) 55%, var(--qihei))
+  );
+  box-shadow:
+    -10px 0 0 -2px var(--qihei),
+    10px 0 0 -2px var(--qihei),
+    0 6px 10px -4px rgb(0 0 0 / 0.45);
+}
+.footer-body {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px 40px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 44px 0 26px;
 }
 .footer-mark {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  color: var(--ink);
-}
-.footer-mark .seal {
-  --s: 22px;
-  font-size: 13px;
-}
-.footer-line {
-  font: italic 16px var(--serif);
-}
-.site-footer nav {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 14px;
+}
+.footer-mark .seal {
+  --s: 44px;
+  flex: none;
+  font-size: 22px;
+}
+.footer-mark b {
+  display: block;
+  font: 900 15px/1.4 var(--display);
+  letter-spacing: 3px;
+  color: var(--xiangya);
+}
+.footer-line {
+  font: italic 15px var(--serif);
+}
+.footer-verse {
+  display: flex;
+  gap: 0;
+  margin: 0;
+  font: 700 14px/1.3 var(--display);
+  letter-spacing: 6px;
+  color: var(--xiangya);
+}
+.footer-verse span {
+  writing-mode: vertical-rl;
+  padding: 0 12px;
+  border-left: 1px solid color-mix(in srgb, var(--zhusha) 60%, transparent);
+}
+.footer-verse span:last-child {
+  border-right: 1px solid color-mix(in srgb, var(--zhusha) 60%, transparent);
+}
+.footer-verse span:nth-child(even) {
+  padding-top: 18px;
+}
+.site-footer nav {
+  justify-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 20px;
 }
 .site-footer .text-button {
   font-size: var(--text-meta);
-  color: var(--muted);
+  color: inherit;
+}
+.site-footer .text-button:hover {
+  background: rgb(255 251 240 / 0.08);
 }
 .site-footer a {
+  color: var(--xiangya);
   text-underline-offset: 5px;
+  text-decoration-color: var(--zhusha);
 }
-.has-player .site-footer {
-  padding-bottom: 140px;
+.footer-fine {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 14px;
+  border-top: 1px dashed rgb(255 251 240 / 0.16);
+  text-align: center;
+  letter-spacing: 2px;
+  line-height: 1.6;
 }
 .is-landing .site-header {
   grid-template-columns: auto 1fr auto;
@@ -175,9 +255,6 @@ main {
 }
 .is-ride .player-dock {
   display: none !important;
-}
-body[data-realm="commute"] .site-footer {
-  padding-bottom: 28px;
 }
 /* Entering a realm: the new page spreads from the pressed door like ink. */
 @keyframes realm-reveal {
@@ -246,36 +323,62 @@ body[data-realm="commute"] .site-footer {
     justify-self: end;
   }
 }
+@media (max-width: 800px) {
+  .footer-body {
+    grid-template-columns: 1fr auto;
+    padding-top: 36px;
+  }
+  .site-footer nav {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
 @media (max-width: 580px) {
   .site-footer {
     margin-top: 64px;
   }
-  .has-player .site-footer {
-    padding-bottom: 168px;
+  .footer-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .footer-verse {
+    justify-self: center;
+    font-size: 12px;
+    letter-spacing: 4px;
+  }
+  .footer-verse span {
+    padding: 0 7px;
+  }
+  .footer-mark .seal {
+    --s: 36px;
+    font-size: 18px;
   }
   .footer-line {
-    font-size: 14px;
+    font-size: 13px;
+  }
+  .footer-fine {
+    letter-spacing: 1px;
   }
 }
 
 /* ---------- Floating players ----------
-   Same layout idea: play controls | title, return, progress | volume and tools.
+   One compact bar: play controls | title and progress | icon tools.
    书斋 is a handscroll between two rollers; 行舟 is a canopy boat with a lantern.
+   Collapsed, 书斋 rolls up into an unopened memorial and 行舟 becomes a boat moored to a bollard.
    The player keeps its own layer during page transitions and never animates with them. */
 #app > .player-dock {
   position: fixed;
   z-index: 30;
   right: 24px;
-  bottom: 20px;
-  width: min(760px, calc(100vw - 48px));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  width: min(560px, calc(100vw - 48px));
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   grid-template-areas:
     "play main side"
     "range range range";
   align-items: center;
-  gap: 2px 16px;
-  padding: 10px 20px;
+  gap: 2px 12px;
+  padding: 8px 14px;
   color: var(--dock-ink);
   cursor: grab;
   user-select: none;
@@ -298,9 +401,6 @@ body[data-realm="commute"] .site-footer {
 }
 #app > .player-dock .transport {
   grid-area: play;
-  display: flex;
-  align-items: center;
-  gap: 4px;
 }
 .dock-main {
   min-width: 0;
@@ -311,7 +411,7 @@ body[data-realm="commute"] .site-footer {
 .dock-head {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   min-width: 0;
 }
 #app > .player-dock .dock-title {
@@ -320,7 +420,6 @@ body[data-realm="commute"] .site-footer {
   gap: 8px;
   flex: 1;
   min-width: 0;
-  font-size: var(--text-control);
 }
 #app > .player-dock #track-title {
   min-width: 0;
@@ -328,23 +427,20 @@ body[data-realm="commute"] .site-footer {
   text-overflow: ellipsis;
   white-space: nowrap;
   text-decoration: none;
-  font-weight: 700;
 }
 #app > .player-dock #playback-range {
   display: none;
 }
-#app > .player-dock .range-controls:not([hidden]) ~ #audio-status,
 #app > .player-dock:has(.range-controls:not([hidden])) #playback-range {
   display: inline;
   flex: none;
   font-size: 11px;
-  color: var(--dock-muted);
 }
 .dock-return {
   flex: none;
-  padding: 2px 12px;
+  padding: 1px 10px;
   border-radius: 999px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -353,7 +449,7 @@ body[data-realm="commute"] .site-footer {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 #app > .player-dock .timeline > div {
   display: contents;
@@ -365,7 +461,7 @@ body[data-realm="commute"] .site-footer {
 #app > .player-dock #seek {
   grid-column: 2;
   grid-row: 1;
-  min-height: 26px;
+  min-height: 24px;
 }
 #app > .player-dock #duration {
   grid-column: 3;
@@ -375,74 +471,289 @@ body[data-realm="commute"] .site-footer {
   font: 600 11px var(--serif);
   color: var(--dock-muted);
 }
-.dock-side {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.dock-mute {
-  min-height: 34px;
-  padding: 2px 8px;
-  border: 1px solid var(--dock-line);
-  border-radius: 999px;
-  background: transparent;
-  font-size: 12px;
-}
-.dock-mute[aria-pressed="true"] {
-  text-decoration: line-through;
-}
-.volume input {
-  width: 72px;
-  min-height: 26px;
-  vertical-align: middle;
-}
-#app > .player-dock .player-tools summary {
-  min-height: 34px;
-  font-size: 12px;
-  list-style: none;
-}
-#app > .player-dock .player-options {
-  right: 0;
-  bottom: 44px;
-}
-.dock-close {
-  width: 30px;
-  min-height: 30px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--dock-muted);
-  font-size: 18px;
-  line-height: 1;
+#app > .player-dock .dock-side {
+  grid-area: side;
 }
 #app > .player-dock .range-controls {
   grid-area: range;
 }
-#app > .player-dock .dock-side {
-  grid-area: side;
-}
 #app > .player-dock #audio-status {
   grid-column: 1 / -1;
+}
+/* Icon controls. */
+.dock-side {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.dock-icon {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  min-height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  list-style: none;
+  cursor: pointer;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    box-shadow 300ms ease;
+}
+.dock-icon::-webkit-details-marker {
+  display: none;
+}
+.dock-icon svg {
+  width: 19px;
+  height: 19px;
+}
+.dock-icon:hover,
+.player-pop[open] > .dock-icon {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 9%, transparent);
+}
+.dock-skip small {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-top: 1px;
+  font: 800 7.5px/1 var(--sans);
+}
+.dock-loop[aria-pressed="true"] {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  box-shadow: 0 0 14px -3px var(--accent);
+}
+.i-mute,
+[data-quiet="true"] .i-wave {
+  display: none;
+}
+[data-quiet="true"] .i-mute {
+  display: inline;
+}
+[data-quiet="true"] #volume-toggle {
+  color: var(--accent);
+}
+/* Pop-up panels open above their icon. */
+.player-pop {
+  position: relative;
+}
+.pop-panel {
+  position: absolute;
+  z-index: 18;
+  right: -6px;
+  bottom: calc(100% + 12px);
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: 0 18px 40px -16px rgb(0 0 0 / 0.5);
+  cursor: default;
+  animation: pop-in 220ms var(--ease-out);
+}
+.pop-panel::after {
+  content: "";
+  position: absolute;
+  right: 17px;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  border: inherit;
+  border-width: 0 1px 1px 0;
+  border-radius: 0 0 2px;
+  rotate: 45deg;
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+}
+.volume-panel {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 58px;
+  padding: 14px 4px 6px;
+  right: -12px;
+}
+.volume-panel::after {
+  right: 23px;
+}
+.volume input {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 28px;
+  height: 116px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.dock-mute {
+  min-height: 28px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+}
+.dock-mute[aria-pressed="true"] {
+  color: var(--accent);
+  font-weight: 700;
+}
+.player-options {
+  width: 272px;
+}
+.pop-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+.pop-title b {
+  font: italic 700 16px var(--serif);
+  letter-spacing: 0;
+  color: var(--accent);
+}
+/* Seven speeds on a ruler, like stops on a bamboo flute. */
+.speed-row {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  margin-top: 10px;
+  padding: 4px 4px 10px;
+  border-radius: 10px;
+  background:
+    linear-gradient(var(--line), var(--line)) 8px calc(100% - 5px) /
+      calc(100% - 16px) 1px no-repeat,
+    var(--tint);
+}
+.speed-chip {
+  position: relative;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font: 600 12px var(--serif);
+}
+.speed-chip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  width: 1px;
+  height: 5px;
+  background: var(--muted);
+}
+.speed-chip[data-rate="1"]::after {
+  height: 8px;
+  bottom: -9px;
+}
+.speed-chip:hover {
+  color: var(--ink);
+}
+.speed-chip[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 800;
+}
+.pop-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.range-controls {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+}
+#audio-status {
+  grid-column: 1 / -1;
+  font-size: var(--text-meta);
+}
+#audio-status:empty {
+  display: none;
+}
+/* The loop tip appears where it was pressed, like a small seal stamped and lifted. */
+.loop-tip {
+  position: fixed;
+  z-index: 60;
+  translate: -50% calc(-100% - 14px);
+  padding: 5px 12px;
+  border-radius: 4px;
+  background: var(--zhusha);
+  color: var(--xiangya);
+  font: 800 12px/1.4 var(--display);
+  letter-spacing: 2px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 8px 18px -8px rgb(0 0 0 / 0.5);
+}
+.loop-tip::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 4px);
+  bottom: -4px;
+  width: 8px;
+  height: 8px;
+  background: inherit;
+  rotate: 45deg;
+}
+.loop-tip.is-shown {
+  animation: tip-float 1400ms var(--ease-out) forwards;
+}
+@keyframes tip-float {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.85) rotate(-4deg);
+  }
+  14% {
+    opacity: 1;
+    transform: rotate(-2deg);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) rotate(-2deg);
+  }
 }
 /* 书斋: a handscroll of rice paper between two wooden rollers. */
 #app > .player-dock[data-origin="study"] {
   --dock-ink: var(--qihei);
   --dock-muted: var(--mo);
-  --dock-line: rgb(22 24 35 / 0.18);
+  --dock-line: rgb(22 24 35 / 0.16);
   --bg: var(--xiangya);
   --sheet: var(--xiangya);
+  --tint: color-mix(in srgb, var(--xiangse) 16%, var(--xiangya));
   --accent: var(--yanzhi);
+  --on-accent: var(--xiangya);
   margin: 0 14px;
   border-radius: 2px;
   background:
     linear-gradient(
-      transparent 0 6px,
-      color-mix(in srgb, var(--zhe) 30%, transparent) 6px 7px,
-      transparent 7px calc(100% - 7px),
-      color-mix(in srgb, var(--zhe) 30%, transparent) calc(100% - 7px)
-        calc(100% - 6px),
-      transparent calc(100% - 6px)
+      transparent 0 5px,
+      color-mix(in srgb, var(--zhe) 30%, transparent) 5px 6px,
+      transparent 6px calc(100% - 6px),
+      color-mix(in srgb, var(--zhe) 30%, transparent) calc(100% - 6px)
+        calc(100% - 5px),
+      transparent calc(100% - 5px)
     ),
     radial-gradient(
       140% 120% at 20% 0%,
@@ -476,25 +787,15 @@ body[data-realm="commute"] .site-footer {
   right: -14px;
 }
 #app > .player-dock[data-origin="study"] .play-button {
-  width: 46px;
-  height: 52px;
-  min-width: 0;
-  border-radius: 4px;
+  border-radius: 5px;
   background: var(--yanzhi);
   color: var(--xiangya);
-  writing-mode: vertical-rl;
-  font: 900 15px/1 var(--display);
-  letter-spacing: 2px;
   transform: rotate(-3deg);
   box-shadow: inset 0 0 0 2px
     color-mix(in srgb, var(--xiangya) 35%, transparent);
 }
 #app > .player-dock[data-origin="study"] #track-title {
-  font: 800 16px var(--display);
-}
-#app > .player-dock[data-origin="study"] #track-number {
-  font: italic 14px var(--serif);
-  color: var(--yanzhi);
+  font: 800 15px var(--display);
 }
 #app > .player-dock[data-origin="study"] .dock-return {
   border: 1px solid var(--yanzhi);
@@ -507,17 +808,19 @@ body[data-realm="commute"] .site-footer {
 #app > .player-dock[data-origin="study"] input[type="range"] {
   accent-color: var(--yanzhi);
 }
-/* 行舟: a long canopy boat on rippling water, lit by a round lantern. */
+/* 行舟: a canopy boat on rippling water, lit by a round lantern. */
 #app > .player-dock[data-origin="commute"] {
   --dock-ink: var(--yuebai);
   --dock-muted: color-mix(in srgb, var(--yuebai) 72%, var(--night));
   --dock-line: var(--night-line);
   --bg: var(--night-2);
   --sheet: var(--night-2);
+  --tint: color-mix(in srgb, var(--yuebai) 8%, var(--night-2));
   --accent: var(--tenghuang);
+  --on-accent: var(--qihei);
   border-radius: 999px 999px 999px 999px / 60% 60% 999px 999px;
-  padding-left: 14px;
-  padding-right: 26px;
+  padding-left: 10px;
+  padding-right: 20px;
   background:
     repeating-linear-gradient(
       180deg,
@@ -539,8 +842,10 @@ body[data-realm="commute"] .site-footer {
   --dock-muted: var(--dailan);
   --dock-line: rgb(46 78 126 / 0.22);
   --bg: var(--yuebai);
-  --sheet: var(--yuebai);
+  --sheet: #fff;
+  --tint: var(--shuangse);
   --accent: var(--zhe);
+  --on-accent: #fff;
   background:
     repeating-linear-gradient(
       180deg,
@@ -551,10 +856,8 @@ body[data-realm="commute"] .site-footer {
   border-color: rgb(46 78 126 / 0.22);
 }
 #app > .player-dock[data-origin="commute"] .play-button {
-  width: 54px;
-  height: 54px;
-  min-width: 0;
-  border-radius: 50%;
+  width: 48px;
+  height: 48px;
   background: radial-gradient(
     circle at 45% 40%,
     #ffe9a8,
@@ -562,17 +865,12 @@ body[data-realm="commute"] .site-footer {
     var(--zhusha) 130%
   );
   color: var(--qihei);
-  font: 800 12px var(--display);
   box-shadow: 0 0 22px -2px
     color-mix(in srgb, var(--tenghuang) 80%, transparent);
 }
 #app > .player-dock[data-origin="commute"] #track-title {
-  font: 600 15px var(--sans);
+  font: 600 14px var(--sans);
   letter-spacing: 0.5px;
-}
-#app > .player-dock[data-origin="commute"] #track-number {
-  font: italic 13px var(--serif);
-  color: var(--accent);
 }
 #app > .player-dock[data-origin="commute"] .dock-return {
   background: var(--tenghuang);
@@ -580,6 +878,191 @@ body[data-realm="commute"] .site-footer {
 }
 #app > .player-dock[data-origin="commute"] input[type="range"] {
   accent-color: var(--tenghuang);
+}
+/* ---------- Collapsed tokens ---------- */
+.dock-token {
+  display: none;
+  touch-action: none;
+}
+#app > .player-dock.is-collapsed {
+  left: auto;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  grid-template-columns: auto;
+  grid-template-areas: none;
+  border: 0 !important;
+  border-radius: 0;
+  background: none !important;
+  box-shadow: none !important;
+}
+#app > .player-dock.is-collapsed::before,
+#app > .player-dock.is-collapsed::after,
+#app > .player-dock.is-collapsed > :not(.dock-token) {
+  display: none;
+}
+#app > .player-dock.is-collapsed .dock-token {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 80px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  animation: token-in 650ms var(--ease-out);
+}
+@keyframes token-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6) translateY(16px);
+  }
+}
+.token-art {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 8px 8px rgb(0 0 0 / 0.25));
+}
+[data-origin="study"] .token-boat,
+[data-origin="commute"] .token-scroll {
+  display: none;
+}
+.token-label {
+  position: absolute;
+  bottom: -14px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--muted);
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.dock-token:hover .token-label,
+.dock-token:focus-visible .token-label {
+  opacity: 1;
+}
+.dock-token:hover .token-art {
+  transform: translateY(-3px);
+  transition: transform 300ms var(--ease-out);
+}
+/* The rolled memorial: yellow silk, wooden ends, a vermilion band and tag. */
+.t-knob {
+  fill: color-mix(in srgb, var(--zhe) 55%, var(--qihei));
+}
+.t-paper {
+  fill: color-mix(in srgb, var(--xiangse) 70%, var(--xiangya));
+  stroke: var(--zhe);
+  stroke-width: 1.4;
+}
+.t-fold {
+  stroke: var(--zhe);
+  stroke-width: 0.8;
+  opacity: 0.35;
+}
+.t-band {
+  fill: var(--yanzhi);
+}
+.t-tail {
+  fill: none;
+  stroke: var(--yanzhi);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform-origin: 48px 48px;
+  animation: tail-sway 2.6s ease-in-out infinite alternate;
+}
+.t-tag {
+  fill: var(--xiangya);
+  stroke: var(--yanzhi);
+}
+.t-tag-text {
+  fill: var(--yanzhi);
+  font: 900 10px var(--display);
+  text-anchor: middle;
+}
+.t-roll {
+  transform-origin: 48px 32px;
+  animation: roll-rock 3.4s ease-in-out infinite;
+}
+@keyframes roll-rock {
+  50% {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+}
+@keyframes tail-sway {
+  from {
+    transform: rotate(-8deg);
+  }
+  to {
+    transform: rotate(8deg);
+  }
+}
+/* The moored boat: bow towards you, roped to a bollard on the jetty. */
+.t-pier {
+  fill: color-mix(in srgb, var(--zhe) 70%, var(--qihei));
+}
+.t-post {
+  fill: color-mix(in srgb, var(--zhe) 45%, var(--qihei));
+}
+.t-rope {
+  fill: none;
+  stroke: var(--xiangse);
+  stroke-width: 1.6;
+  stroke-dasharray: 2.4 1.2;
+  transform-origin: 17px 35px;
+  animation: rope-sway 3s ease-in-out infinite;
+}
+.t-canopy {
+  fill: color-mix(in srgb, var(--zhe) 50%, var(--xiangse));
+}
+.t-mouth {
+  fill: var(--qihei);
+}
+.t-rib {
+  stroke: color-mix(in srgb, var(--zhe) 70%, var(--qihei));
+  stroke-width: 1;
+}
+.t-hull {
+  fill: color-mix(in srgb, var(--zhe) 70%, var(--qihei));
+}
+.t-lamp {
+  fill: var(--tenghuang);
+  filter: drop-shadow(0 0 3px var(--tenghuang));
+}
+.t-float {
+  transform-origin: 64px 52px;
+  animation: boat-bob 3s ease-in-out infinite;
+}
+.t-water {
+  fill: none;
+  stroke: color-mix(in srgb, var(--dianlan) 60%, var(--yuebai));
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  animation: water-drift 2.4s linear infinite;
+}
+@keyframes boat-bob {
+  50% {
+    transform: translateY(2.5px) rotate(2deg);
+  }
+}
+@keyframes rope-sway {
+  50% {
+    transform: rotate(3deg);
+  }
+}
+@keyframes water-drift {
+  to {
+    transform: translateX(-12px);
+  }
+}
+body[data-playing="true"] .t-lamp {
+  animation: lamp 1.6s ease-in-out infinite alternate;
+}
+@keyframes lamp {
+  to {
+    fill: #ffe9a8;
+  }
 }
 @media (max-width: 800px) {
   #app > .player-dock {
@@ -589,25 +1072,31 @@ body[data-realm="commute"] .site-footer {
     width: auto;
     grid-template-columns: auto minmax(0, 1fr);
     grid-template-areas:
-      "play main"
-      "side side"
+      "main main"
+      "play side"
       "range range";
-    padding: 8px 14px;
+    gap: 0 8px;
+    padding: 8px 12px 6px;
   }
   #app > .player-dock.is-moved {
     right: auto;
     width: calc(100vw - 16px);
   }
+  #app > .player-dock.is-collapsed.is-moved {
+    width: auto;
+  }
   #app > .player-dock[data-origin="study"] {
     margin: 0 10px;
   }
-  .dock-side {
+  #app > .player-dock[data-origin="commute"] {
+    border-radius: 26px;
+    padding: 8px 14px 6px;
+  }
+  #app > .player-dock .dock-side {
     justify-content: flex-end;
   }
-  .volume input {
-    width: 90px;
-  }
-  #app > .player-dock #playback-range {
-    display: none;
+  #app > .player-dock .play-button {
+    width: 42px;
+    height: 42px;
   }
 }

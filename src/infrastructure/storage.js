@@ -1,13 +1,30 @@
-import { emptyState, migrateV1, validateState } from "../domain/session.js";
+import {
+  emptyState,
+  migrateV1,
+  retireMissing,
+  validateState,
+} from "../domain/session.js";
 export const KEY = "between_listening_v2";
+// 归档迁移前的原始记录只写入一次，之后从不改写。
+export const ARCHIVE_KEY = "between_listening_v2_before_archive";
 export function createStorage(catalog, storage) {
   let blocked = false,
     message = "",
+    notice = "",
+    unarchived = null,
     raw = null,
     legacyRaw = null;
   let state = emptyState();
   const conflictMessage =
     "另一页面修改了记录，已暂停保存。请先导出本页备份，再刷新读取新记录。";
+  function write(next) {
+    const serialized = JSON.stringify(next);
+    if (unarchived !== null && storage.getItem(ARCHIVE_KEY) === null)
+      storage.setItem(ARCHIVE_KEY, unarchived);
+    storage.setItem(KEY, serialized);
+    raw = serialized;
+    unarchived = null;
+  }
   function checkConflict() {
     if (storage.getItem(KEY) !== raw) throw Error(conflictMessage);
   }
@@ -23,14 +40,25 @@ export function createStorage(catalog, storage) {
       }
     }
   } catch {
-    blocked = true;
-    message =
-      "本地记录异常或存储不可用。为保护数据，已暂停自动保存。请先导出原始记录。";
+    const kept = raw === null ? null : retireMissing(safeParse(raw), catalog);
+    if (kept) {
+      state = kept;
+      unarchived = raw;
+      const r = kept.retired;
+      notice = `已把引用已下架篇目的旧记录（${Object.keys(r.sessions).length} 篇进度、${r.clips.length} 段摘录、${r.wordContexts.length} 条语境生词）移入归档，原始数据完整保留，自动保存已恢复。`;
+    } else {
+      blocked = true;
+      message =
+        "本地记录异常或存储不可用。为保护数据，已暂停自动保存。请先导出原始记录。";
+    }
   }
   return {
     state,
     get message() {
       return message;
+    },
+    get notice() {
+      return notice;
     },
     get blocked() {
       return blocked;
@@ -43,9 +71,7 @@ export function createStorage(catalog, storage) {
       try {
         validateState(next, catalog);
         checkConflict();
-        const serialized = JSON.stringify(next);
-        storage.setItem(KEY, serialized);
-        raw = serialized;
+        write(next);
         message = "已保存到此浏览器";
         return true;
       } catch (error) {
@@ -61,9 +87,7 @@ export function createStorage(catalog, storage) {
       validateState(next, catalog);
       try {
         checkConflict();
-        const serialized = JSON.stringify(next);
-        storage.setItem(KEY, serialized);
-        raw = serialized;
+        write(next);
         blocked = false;
         message = "已恢复备份";
       } catch (error) {
@@ -76,6 +100,13 @@ export function createStorage(catalog, storage) {
       }
     },
   };
+}
+function safeParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
 }
 export function download(name, content, type = "application/json") {
   const url = URL.createObjectURL(new Blob([content], { type }));

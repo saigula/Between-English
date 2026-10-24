@@ -34,12 +34,12 @@ def stage(page, number):
 
 def help_count(page):
     return sum(e['type'] == 'reveal' and e['stage'] == 3
-               for e in state(page)['sessions']['alice-1']['events'])
+               for e in state(page)['sessions']['c02-19']['events'])
 
 
 def open_bank(page):
     page.locator('[data-action="toggle-word-mode"]').click()
-    page.locator('.word-token[data-word="bank"]').first.click()
+    page.locator('.word-token[data-word="picture"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
 
 
@@ -57,9 +57,9 @@ with sync_playwright() as p:
         page = context.new_page()
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
-        page.goto(URL + '#/' + ('library' if case == 'panel-history' else 'room/alice-1'))
+        page.goto(URL + '#/' + ('library' if case == 'panel-history' else 'room/c02-19'))
         if case == 'help-actions':
-            wait_route(page, 'room/alice-1')
+            wait_route(page, 'room/c02-19')
             stage(page, 3)
             assert page.locator('#draft, [data-action="attempt"]').count() == 0
             original = page.locator('#memorization-original')
@@ -70,6 +70,9 @@ with sync_playwright() as p:
             assert original.is_visible() and reveal.get_attribute('aria-expanded') == 'true'
             assert help_count(page) == 1
             open_bank(page)
+            # No editor context for this word: the learner opens the dictionary and picks a sense.
+            page.locator('#word-content .dictionary-details summary').click()
+            page.locator('#word-sense').select_option('0')
             page.locator('[data-action="toggle-word"]').click()
             page.wait_for_function('JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
             page.wait_for_timeout(100)  # Drain redraw tasks before checking actual action history.
@@ -84,19 +87,19 @@ with sync_playwright() as p:
         elif case == 'panel-history':
             wait_route(page, 'library')
             page.locator('[data-carousel-slide][data-active="true"] a').click()
-            wait_route(page, 'room/alice-1')
+            wait_route(page, 'room/c02-19')
             stage(page, 1)
             page.locator('.full-transcript > summary').click()
             open_bank(page)
             page.locator('.room-heading a').click()  # Real link must remove the temporary panel entry.
-            wait_route(page, 'story/alice-1')
+            wait_route(page, 'story/c02-19')
             assert not page.locator('#word-dialog').evaluate('e => e.open')
             page.go_back()
-            wait_route(page, 'room/alice-1')
+            wait_route(page, 'room/c02-19')
             page.go_back()
             wait_route(page, 'library')
         else:
-            wait_route(page, 'room/alice-1')
+            wait_route(page, 'room/c02-19')
             stage(page, 1)
             page.locator('.room-tools > summary').click()
             page.locator('#note').fill('Isolated late-play regression note')
@@ -112,12 +115,12 @@ with sync_playwright() as p:
             }''')
             page.locator('[data-action="review-range"]').click()
             page.wait_for_function('typeof window.releaseReviewPlay === "function"')
-            route(page, 'room/alice-2')
-            assert state(page)['active'] == 'alice-2'
+            route(page, 'room/c05-18')
+            assert state(page)['active'] == 'c05-18'
             page.evaluate('window.releaseReviewPlay()')
             page.wait_for_timeout(100)
-            assert state(page)['active'] == 'alice-2'
-            assert page.locator('#track-title').get_attribute('href') == '#/room/alice-2'
+            assert state(page)['active'] == 'c05-18'
+            assert page.locator('#track-title').get_attribute('href') == '#/room/c05-18'
         assert not errors, (case, errors)
         report['cases'].append(case)
         context.close()

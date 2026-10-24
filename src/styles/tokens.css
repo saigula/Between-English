@@ -134,6 +134,46 @@ body[data-realm="commute"] {
   --tone-paper: color-mix(in srgb, var(--xiangse) 55%, #fff);
   --tone-ink: #fff;
 }
+/* 九大板块各配一种传统色，只用于辨认板块。 */
+[data-board] {
+  --tone-ink: #fff;
+}
+[data-board="c01"] {
+  --tone: var(--dianlan);
+}
+[data-board="c02"] {
+  --tone: var(--yanzhi);
+}
+[data-board="c03"] {
+  --tone: var(--zangqing);
+}
+[data-board="c04"] {
+  --tone: var(--hupo);
+}
+[data-board="c05"] {
+  --tone: var(--dai);
+}
+[data-board="c06"] {
+  --tone: var(--zhuqing);
+}
+[data-board="c07"] {
+  --tone: var(--yaqing);
+}
+[data-board="c08"] {
+  --tone: var(--zhe);
+}
+[data-board="c09"] {
+  --tone: var(--zhusha);
+  --tone-ink: var(--qihei);
+}
+:root {
+  --header-h: 76px;
+}
+@media (max-width: 800px) {
+  :root {
+    --header-h: 118px;
+  }
+}
 * {
   box-sizing: border-box;
 }

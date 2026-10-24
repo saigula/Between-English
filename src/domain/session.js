@@ -39,6 +39,17 @@ export function validateState(value, catalog) {
   )
     throw Error("备份格式不正确");
   const ids = catalog.map((c) => c.id);
+  if (value.retired !== undefined) {
+    const r = value.retired;
+    if (
+      !record(r) ||
+      !record(r.sessions) ||
+      !Array.isArray(r.clips) ||
+      !Array.isArray(r.wordContexts) ||
+      !(r.active === null || typeof r.active === "string")
+    )
+      throw Error("归档记录无效");
+  }
   if (value.active !== null && !ids.includes(value.active))
     throw Error("备份中的篇目不可用");
   if (
@@ -250,6 +261,62 @@ export function validateState(value, catalog) {
     seen.add(key);
   }
   return value;
+}
+// 篇目下架后，引用它的记录原样移入 retired，不删除、不改写；
+// 其余记录仍须完整通过校验，否则返回 null，由调用方继续暂停保存。
+export function retireMissing(value, catalog) {
+  if (
+    !record(value) ||
+    value.version !== 2 ||
+    !record(value.sessions) ||
+    !Array.isArray(value.clips) ||
+    (value.wordContexts !== undefined && !Array.isArray(value.wordContexts))
+  )
+    return null;
+  const listed = new Set(catalog.map((c) => c.id));
+  const gone = (entry) => record(entry) && !listed.has(entry.chapter);
+  const prior = value.retired ?? {
+    sessions: {},
+    clips: [],
+    wordContexts: [],
+    active: null,
+  };
+  if (!record(prior) || !record(prior.sessions)) return null;
+  const moved = Object.keys(value.sessions).filter((id) => !listed.has(id));
+  const active =
+    value.active !== null && !listed.has(value.active) ? value.active : null;
+  const clips = value.clips.filter(gone);
+  const contexts = (value.wordContexts || []).filter(gone);
+  if (
+    (!moved.length && !clips.length && !contexts.length && active === null) ||
+    moved.some((id) => id in prior.sessions)
+  )
+    return null;
+  const next = {
+    ...value,
+    active: active === null ? value.active : null,
+    sessions: Object.fromEntries(
+      Object.entries(value.sessions).filter(([id]) => listed.has(id)),
+    ),
+    clips: value.clips.filter((c) => !gone(c)),
+    ...(value.wordContexts && {
+      wordContexts: value.wordContexts.filter((e) => !gone(e)),
+    }),
+    retired: {
+      sessions: {
+        ...prior.sessions,
+        ...Object.fromEntries(moved.map((id) => [id, value.sessions[id]])),
+      },
+      clips: [...(prior.clips || []), ...clips],
+      wordContexts: [...(prior.wordContexts || []), ...contexts],
+      active: active ?? prior.active ?? null,
+    },
+  };
+  try {
+    return validateState(next, catalog);
+  } catch {
+    return null;
+  }
 }
 export function migrateV1(raw, catalog) {
   const old = JSON.parse(raw);

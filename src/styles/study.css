@@ -211,7 +211,6 @@ body[data-playing="true"] .transport-disc {
 .room-transport .player-dock {
   position: static;
   width: auto;
-  backdrop-filter: none;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 6px;
@@ -225,21 +224,17 @@ body[data-playing="true"] .transport-disc {
   justify-content: center;
 }
 .room-transport .dock-return,
-.room-transport .dock-close {
+.room-transport .dock-close,
+.room-transport .dock-collapse,
+.room-transport .dock-token,
+.room-transport #track-number,
+.room-transport #track-title {
   display: none;
 }
 .room-transport .dock-side {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: 6px;
-}
-.room-transport .volume input {
-  width: 80px;
-}
-.room-transport #track-number,
-.room-transport #track-title {
-  display: none;
+  gap: 4px;
 }
 .room-transport #playback-range {
   margin: 0;
@@ -252,24 +247,20 @@ body[data-playing="true"] .transport-disc {
   gap: 10px;
 }
 .room-transport .play-button {
-  width: 64px;
-  height: 64px;
-  min-width: 0;
-  border-radius: 50%;
-  font: 800 14px var(--display);
+  width: 60px;
+  height: 60px;
   box-shadow: 0 12px 24px -12px var(--ink);
 }
 .room-transport .timeline > div {
   font-size: 11px;
 }
-.room-transport .player-tools {
-  justify-self: center;
-}
-.room-transport .player-options {
+.room-transport .pop-panel {
   left: 50%;
   right: auto;
-  bottom: 44px;
   translate: -50% 0;
+}
+.room-transport .pop-panel::after {
+  right: calc(50% - 5px);
 }
 .room-transport .range-controls {
   justify-content: center;
@@ -1014,7 +1005,7 @@ body[data-playing="true"] .listen-wave i {
 .focus-mode .room-rail nav {
   display: none;
 }
-/* ---------- Mini player elsewhere: a small capsule, never a full-width bar ---------- */
+/* ---------- Player parts shared by the rail and the floating bars ---------- */
 .dock-title {
   grid-column: 1 / -1;
   display: flex;
@@ -1046,19 +1037,31 @@ body[data-playing="true"] .listen-wave i {
   align-items: center;
   gap: 4px;
 }
-.transport .text-button {
-  min-width: 36px;
-  padding: 6px;
-  font-size: var(--text-meta);
-}
 .play-button {
-  min-width: 52px;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  min-height: 0;
+  padding: 0;
   border: 0;
-  border-radius: 999px;
+  border-radius: 50%;
   background: var(--ink);
   color: var(--bg);
-  font-size: var(--text-control);
-  font-weight: 700;
+}
+.play-button svg {
+  width: 22px;
+  height: 22px;
+}
+.i-play {
+  fill: currentColor;
+}
+.i-pause,
+.play-button[data-state="playing"] .i-play {
+  display: none;
+}
+.play-button[data-state="playing"] .i-pause {
+  display: inline;
 }
 .timeline {
   min-width: 0;
@@ -1074,43 +1077,6 @@ body[data-playing="true"] .listen-wave i {
   justify-content: space-between;
   font-size: var(--text-meta);
   color: var(--muted);
-}
-.player-tools {
-  position: relative;
-  align-self: center;
-}
-.player-tools > summary {
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  font-size: var(--text-control);
-}
-.player-options {
-  position: absolute;
-  right: 0;
-  bottom: 48px;
-  z-index: 18;
-  min-width: 220px;
-  max-width: calc(100vw - 32px);
-  padding: 16px;
-  background: var(--sheet);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
-}
-.player-options button {
-  display: block;
-}
-.speed {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: var(--text-control);
-}
-.speed select {
-  font-size: var(--text-control);
-  background: var(--sheet);
-  color: var(--ink);
 }
 .range-controls {
   grid-column: 1 / -1;
@@ -1209,26 +1175,26 @@ body[data-playing="true"] .listen-wave i {
     flex: 1;
     grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
-    gap: 2px 8px;
+    gap: 2px 6px;
   }
   .room-transport .dock-title {
     display: none;
   }
-  .room-transport .dock-mute,
-  .room-transport .volume {
-    display: none;
-  }
   .room-transport .transport {
-    gap: 2px;
+    gap: 0;
   }
   .room-transport .play-button {
-    width: 44px;
-    height: 44px;
-    font-size: 12px;
+    width: 42px;
+    height: 42px;
   }
-  .room-transport .transport .text-button {
-    min-width: 30px;
-    padding: 4px;
+  .room-transport .dock-skip {
+    width: 30px;
+  }
+  .room-transport .dock-side {
+    gap: 0;
+  }
+  .room-transport .dock-side .dock-icon {
+    width: 30px;
   }
   .room-transport .timeline input {
     min-height: 22px;
@@ -1236,15 +1202,15 @@ body[data-playing="true"] .listen-wave i {
   .room-transport .timeline > div {
     font-size: 10px;
   }
-  .room-transport .player-tools summary {
-    font-size: var(--text-meta);
-  }
-  .room-transport .player-options {
+  .room-transport .pop-panel {
     left: auto;
-    right: 0;
+    right: -4px;
     translate: none;
     bottom: auto;
-    top: 44px;
+    top: 42px;
+  }
+  .room-transport .pop-panel::after {
+    display: none;
   }
   .room-page {
     flex: 1;

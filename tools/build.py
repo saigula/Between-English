@@ -166,6 +166,16 @@ def content():
      assert 0<=p['start']<p['end']<=c['duration'] and p['start']>=end, f'Invalid paragraph timing: {c["id"]}'
      end=p['end']
    end=0
+   # Optional sentence clocks (from narration subtitles) must stay inside their paragraph's range.
+   for s in ts.get('sentences',[]):
+    p=s.get('paragraph')
+    assert isinstance(p,int) and 0<=p<len(c['paragraphs']) and isinstance(s.get('text'),str) and s['text'] and s['text'] in c['paragraphs'][p], f'Unbound sentence timing: {c["id"]}'
+    assert all(isinstance(s[k],(int,float)) and math.isfinite(s[k]) for k in ('start','end')), 'Non-numeric sentence timing'
+    assert 0<=s['start']<s['end']<=c['duration'] and s['start']>=end, f'Invalid sentence timing: {c["id"]}'
+    span=ts['paragraphs'][p]
+    assert span and span['start']<=s['start'] and s['end']<=span['end'], f'Sentence outside paragraph: {c["id"]}'
+    end=s['end']
+   end=0
    for g,p in zip(entry['groups'],ts['groups']):
     assert p is not None and (p['from'],p['to'])==(g['from'],g['to']), 'Missing or stale section boundaries'
     assert all(isinstance(p[k],(int,float)) and math.isfinite(p[k]) for k in ('start','end')), 'Non-numeric section timing'
@@ -201,7 +211,7 @@ def content():
  for c in catalog:
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
   metadata['paragraphCount']=len(c['paragraphs'])
-  if c['id']=='alice-1':metadata['preview']=c['paragraphs'][0]
+  if c is catalog[0]:metadata['preview']=c['paragraphs'][0]
   manifest['catalog'].append(metadata)
   learning={**editorial[c['id']], 'groups':[
    {**g,'start':t['start'],'end':t['end'],'review':review}

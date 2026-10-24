@@ -80,8 +80,12 @@
     color 300ms ease;
 }
 .trail-card b {
+  font: italic 800 13px/1 var(--serif);
+  color: var(--tone, var(--zhusha));
+}
+.trail-card small {
   writing-mode: vertical-rl;
-  font: 800 15px/1 var(--display);
+  font: 700 13px/1 var(--display);
   letter-spacing: 3px;
 }
 .trail-card span {
@@ -98,9 +102,12 @@
 }
 .trail-card[aria-current="page"] {
   padding-top: 34px;
-  background: var(--zhusha);
-  border-color: var(--zhusha);
-  color: var(--xiangya);
+  background: var(--tone, var(--zhusha));
+  border-color: var(--tone, var(--zhusha));
+  color: var(--tone-ink, var(--xiangya));
+}
+.trail-card[aria-current="page"] b {
+  color: inherit;
 }
 .catalog-body {
   display: grid;
@@ -505,6 +512,12 @@
   .trail-card:hover,
   .trail-card[aria-current="page"] {
     padding-top: 14px;
+  }
+  .trail-card small {
+    writing-mode: horizontal-tb;
+    font-size: 12px;
+    letter-spacing: 0;
+    white-space: nowrap;
   }
   .trail-card b {
     writing-mode: horizontal-tb;

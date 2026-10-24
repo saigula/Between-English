@@ -3,6 +3,12 @@ export function activeParagraph(chapter, position) {
     (p) => p && position >= p.start && position < p.end,
   );
 }
+// 逐句时钟来自配音字幕；没有逐句时钟的篇目返回 -1，由段落定位代替。
+export function activeSentence(chapter, position) {
+  return (chapter.timing?.sentences || []).findIndex(
+    (s) => position >= s.start && position < s.end,
+  );
+}
 export function activeGroup(chapter, position) {
   return (chapter.learning?.groups || []).findIndex(
     (g) => g.start !== null && position >= g.start && position < g.end,

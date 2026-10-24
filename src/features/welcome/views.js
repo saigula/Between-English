@@ -9,7 +9,7 @@ const brush = (text, start = 0) =>
     .join("");
 
 export function welcome({ catalog, state }) {
-  const first = catalog.find((c) => c.id === "alice-1");
+  const first = catalog.find((c) => c.preview) || catalog[0];
   const picks = EDITOR_RECOMMENDATIONS.slice(0, 3)
     .map(({ chapter, reason }) => ({
       c: catalog.find((c) => c.id === chapter),
@@ -51,7 +51,7 @@ export function welcome({ catalog, state }) {
  <p class="couplet couplet-left" aria-hidden="true">${brush("半江半月客舟听", 10)}</p>
 </section>
 <section class="home-picks" aria-labelledby="picks-title">
- <div class="picks-intro"><span class="eyebrow">THREE TO BEGIN · 案头三卷</span><h2 id="picks-title">不知从何听起，<br><em>先取这三卷。</em></h2><p>每一卷都是完整的英语原声。指一下，抽屉便拉开。</p>${mascotCarrying(picks.map(({ c }) => `<i data-tone="${tone(c)}"></i>`).join(""), 'style="--m:84px"')}</div>
+ <div class="picks-intro"><span class="eyebrow">THREE TO BEGIN · 案头三卷</span><h2 id="picks-title">不知从何听起，<br><em>先取这三卷。</em></h2><p>每一卷都是完整的英语朗读。指一下，抽屉便拉开。</p>${mascotCarrying(picks.map(({ c }) => `<i data-tone="${tone(c)}"></i>`).join(""), 'style="--m:84px"')}</div>
  <ol class="drawers">${picks
    .map(
      ({ c, reason }, i) =>

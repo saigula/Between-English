@@ -8,7 +8,7 @@ import {
   wave,
 } from "../../shared/ui.js";
 import { mascot } from "../../shared/mascot.js";
-import { COMMUTE_PICKS } from "../../domain/commute.js";
+import { FERRY_PAGE, ferryPage } from "../../domain/commute.js";
 import { hasListenedFully } from "../../domain/session.js";
 
 const rideState = (c, state) => {
@@ -18,27 +18,51 @@ const rideState = (c, state) => {
   return [`已听到 ${time(s.position)}`, "ride"];
 };
 
-export function commuteHub({ catalog, state }) {
-  const picks = COMMUTE_PICKS.map((id) =>
-    catalog.find((c) => c.id === id),
-  ).filter(Boolean);
-  const line = [...catalog].sort((a, b) => a.duration - b.duration);
+// 签文：摇出的一篇只是一张船票，不记录、不推荐。
+export function lotSlip(c, board, total = 0) {
+  if (!c)
+    return `<span class="slip-head">签文 · 未摇</span><p class="slip-blank">筒中 ${total} 支竹签，分属九个渡口。摇一支，今夜就听它。</p>`;
+  return `<span class="slip-head">第 ${pad(c.number)} 签 · ${esc(board.label)} ${esc(board.title)}</span><strong class="slip-title">${esc(c.titleZh)}</strong><em class="slip-en" lang="en">${esc(c.title)}</em><span class="slip-time">全程 ${time(c.duration)}</span><a class="button commute-cta" href="#/commute/${c.id}" data-lot-chapter="${c.id}">登舟 <span aria-hidden="true">↗</span></a><span class="slip-seal" aria-hidden="true">渡</span>`;
+}
+
+// 乌篷小船：船头一盏灯，听过的点亮，未听的熄着。
+const BOAT = `<svg class="boat-art" viewBox="0 0 120 54" aria-hidden="true"><path class="b-canopy" d="M38 30q0-20 24-20t24 20z"/><path class="b-rib" d="M42 22h40M39 27h46"/><path class="b-hull" d="M10 28h100l-12 16q-38 10-76 0z"/><path class="b-pole" d="M104 28 116 4"/><circle class="b-lamp" cx="24" cy="24" r="4"/></svg>`;
+
+// 一个渡口：每页 FERRY_PAGE 条船，板块里有几十上百篇也只按页停靠。
+export function ferryPanel({ catalog, collections, state, board, page = 0 }) {
+  const b = collections.find((x) => x.id === board) || collections[0];
+  const list = catalog.filter((c) => c.collection === b.id);
+  const view = ferryPage(list, page);
+  const turn = (to, label, on) =>
+    action(
+      "ferry-page",
+      label,
+      `data-page="${to}" data-board="${b.id}" ${on ? "" : "disabled"}`,
+      "ferry-turn",
+    );
+  return `<header class="pier"><b>${esc(b.label)}</b><strong>${esc(b.title)}</strong><small>${list.length} 舟</small></header>${
+    view.items.length
+      ? `<ol class="fleet" start="${view.page * FERRY_PAGE + 1}">${view.items
+          .map((c, i) => {
+            const [label, kind] = rideState(c, state);
+            return `<li style="--i:${i}"><a class="ferry-boat" href="#/commute/${c.id}" data-ride="${kind}"><span class="boat-name"><strong>${esc(c.titleZh)}</strong><em lang="en">${esc(c.title)}</em></span>${BOAT}<span class="boat-time">${pad(c.number)} · ${time(c.duration)} · <span class="ferry-state">${label}</span></span></a></li>`;
+          })
+          .join("")}</ol>`
+      : '<p class="ferry-empty">此渡暂无船只，新稿编好后会停靠在这里。</p>'
+  }${view.pages > 1 ? `<nav class="ferry-pages" aria-label="${esc(b.title)}翻页">${turn(view.page - 1, "←", view.page > 0)}<span>${view.page + 1} / ${view.pages}</span>${turn(view.page + 1, "→", view.page < view.pages - 1)}</nav>` : ""}`;
+}
+
+export function commuteHub({ catalog, collections, state, board, pages = {} }) {
   const last = state.active && catalog.find((c) => c.id === state.active);
+  const current =
+    (collections.some((b) => b.id === board) && board) ||
+    last?.collection ||
+    collections[0].id;
   return `<div class="commute-hub">
 <header class="commute-mast"><div class="mast-copy"><span class="eyebrow">REALM 贰 · VOYAGE</span><h1 tabindex="-1">行舟</h1><p class="mast-line">半江明月，一舟清音。</p><p>一段完整的原声，像听一首歌那样，把它听熟。</p><a class="realm-hop" href="#/library" data-realm-enter="study"><span>靠岸了？</span>回到书斋 <span aria-hidden="true">→</span></a></div><div class="night-river" aria-hidden="true"><span class="moon"></span><span class="river"></span><span class="skiff">${mascot("listen", 'style="--m:58px"')}</span></div></header>
 ${last ? `<section class="commute-resume"><div><span class="eyebrow">上一程 · 接着听</span><h2>${esc(last.titleZh)}</h2><p>已听到 ${time(state.sessions[last.id]?.position || 0)} / ${time(last.duration)}</p></div>${routeLink(`commute/${last.id}`, "续航 ↗", "button commute-cta")}</section>` : ""}
-<section class="lanterns" aria-labelledby="lanterns-title"><div class="section-head"><span class="eyebrow">TONIGHT · 今夜三盏灯</span><h2 id="lanterns-title">先点亮最短的三盏。</h2><span class="carousel-hint">开发阶段使用现有完整章节</span></div><ol class="lantern-row">${picks
-    .map(
-      (c, i) =>
-        `<li style="--i:${i}"><a class="lantern" data-tone="${tone(c)}" href="#/commute/${c.id}"><span class="lantern-body"><span class="lantern-title">${esc(c.titleZh)}</span><span class="lantern-en" lang="en">${esc(c.title)}</span></span><span class="lantern-tag">${time(c.duration)} · 登舟</span></a></li>`,
-    )
-    .join("")}</ol></section>
-<section class="river-map" aria-labelledby="map-title"><div class="section-head"><span class="eyebrow">THE RIVER · 江上行舟图</span><h2 id="map-title">每一篇，都是一处渡口。</h2><span class="carousel-hint">按全程时长，自短而长 · 可左右拖动</span></div><div class="scroll-roll" tabindex="0" aria-label="渡口列表，可左右滚动"><div class="ferry-strip" style="--n:${line.length}"><span class="map-boat" aria-hidden="true"></span><ol class="ferries">${line
-    .map((c, row) => {
-      const [label, kind] = rideState(c, state);
-      return `<li style="--i:${row}"><a href="#/commute/${c.id}" data-tone="${tone(c)}" data-ride="${kind}"><span class="ferry-time">${time(c.duration)}</span><strong>${esc(c.titleZh)}</strong><em lang="en">${esc(c.title)}</em><span class="ferry-state">${label}</span></a></li>`;
-    })
-    .join("")}</ol></div></div></section>
+<section class="lot" aria-labelledby="lot-title"><div class="section-head"><span class="eyebrow">DRAW A LOT · 竹签问渡</span><h2 id="lot-title">今夜去哪一渡？摇一支签。</h2><span class="carousel-hint">随手抽一篇，不记录、不评判</span></div><div class="lot-stage"><button type="button" class="lot-tube" data-action="draw-lot" aria-controls="lot-slip"><span class="lot-sticks" aria-hidden="true">${collections.map((b, i) => `<i data-board="${b.id}" style="--i:${i}"></i>`).join("")}</span><span class="lot-cup" aria-hidden="true"><b>问渡</b></span><span class="lot-cta">摇签筒</span></button><div class="lot-slip" id="lot-slip" aria-live="polite">${lotSlip(null, null, catalog.length)}</div></div></section>
+<section class="ferry-board" aria-labelledby="map-title"><div class="section-head"><span class="eyebrow">NINE FERRIES · 江上九渡</span><h2 id="map-title">一江九渡，一篇一舟。</h2><span class="carousel-hint">共 ${catalog.length} 篇 · 沿江左右划动 · 点船登舟</span></div><div class="ferry-tabs" role="group" aria-label="跳到渡口">${collections.map((b) => `<button type="button" data-action="ferry-board" data-board="${b.id}" aria-pressed="${b.id === current}" aria-controls="ferry-${b.id}"><b>${esc(b.label)}</b>${esc(b.title)}</button>`).join("")}</div><div class="ferry-river" tabindex="0" aria-label="九个渡口，可左右滚动"><ol class="landings"><li class="drift" aria-hidden="true">${BOAT}</li>${collections.map((b) => `<li class="landing" id="ferry-${b.id}" data-board="${b.id}">${ferryPanel({ catalog, collections, state, board: b.id, page: pages[b.id] || 0 })}</li>`).join("")}</ol></div></section>
 </div>`;
 }
 

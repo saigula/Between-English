@@ -117,6 +117,22 @@ export async function loadChapter(id) {
       end = p.end;
     }
     end = 0;
+    if (data.timing.sentences !== undefined) {
+      if (!Array.isArray(data.timing.sentences))
+        throw Error("篇目逐句时间轴无效。");
+      for (const s of data.timing.sentences) {
+        if (
+          !range(s, chapter.duration) ||
+          s.start < end ||
+          !Number.isInteger(s.paragraph) ||
+          !filled(s.text) ||
+          !data.paragraphs[s.paragraph]?.includes(s.text)
+        )
+          throw Error("篇目逐句时间轴无效。");
+        end = s.end;
+      }
+    }
+    end = 0;
     for (const g of data.learning.groups) {
       if (
         !record(g) ||

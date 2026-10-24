@@ -201,7 +201,7 @@ def resource_check(browser, base, width, dpr):
                 'landingResponseBodyBytes': total, 'landingBudgetBytes': budget,
                 'landingResponseBytesWithHeaders': sum(item['responseBodySize'] + item['responseHeadersSize'] for item in landing),
                 'textVisibleMs': text_ms}
-    route(page, 'room/alice-1')
+    route(page, 'room/c04-19')
     page.wait_for_function('Number(document.querySelector("#seek").max) > 1')
     page.locator('#play').click()
     page.wait_for_function('Number(document.querySelector("#seek").value) > .3')
@@ -227,9 +227,9 @@ def resource_check(browser, base, width, dpr):
 def layout_check(browser, base):
     for width, height in [(320, 568), (390, 844), (667, 375)]:
         context, page, errors = context_page(browser, base, {'width': width, 'height': height}, reduced_motion='reduce')
-        for path in ['', 'library', 'catalog', 'story/alice-1', 'notebook',
+        for path in ['', 'library', 'catalog', 'story/c04-19', 'notebook',
                      'notebook?view=words', 'notebook?view=notes', 'notebook?view=attempts', 'about',
-                     'commute', 'commute/wilde-3', 'colors']:
+                     'commute', 'commute/c05-18', 'colors']:
             if path: route(page, path)
             no_overflow(page, f'{width}x{height}/{path or "welcome"}')
             contrast(page, f'{width}x{height}/{path or "welcome"}')
@@ -244,7 +244,7 @@ def layout_check(browser, base):
                   const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight;
                 }).length''')
                 assert visible >= 2, visible
-        route(page, 'room/alice-1')
+        route(page, 'room/c04-19')
         for stage in range(4):
             select_stage(page, stage)
             no_overflow(page, f'{width}x{height}/stage-{stage}')
@@ -259,7 +259,7 @@ def layout_check(browser, base):
         no_overflow(page, f'{width}/editing-contracted-viewport')
         page.set_viewport_size({'width': width, 'height': height})
         page.reload()
-        wait_route(page, 'room/alice-1')
+        wait_route(page, 'room/c04-19')
         assert page.locator('#note').input_value() == 'Input remains usable after viewport contraction'
         page.locator('.room-tools > summary').click()
         page.screenshot(path=str(R / f'qa/screenshots/review-room-{width}.png'), animations='disabled')
@@ -267,7 +267,7 @@ def layout_check(browser, base):
         context.close()
     context, page, errors = context_page(browser, base, {'width': 1280, 'height': 900}, reduced_motion='reduce')
     page.evaluate('document.documentElement.style.zoom = "2"')
-    for path in ['', 'library', 'catalog', 'room/alice-1']:
+    for path in ['', 'library', 'catalog', 'room/c04-19']:
         if path: route(page, path)
         no_overflow(page, f'200%-CSS-zoom/{path or "welcome"}')
     select_stage(page, 1)
@@ -290,7 +290,7 @@ def select_stage(page, number, full=True):
 
 def interaction_check(browser, base):
     context, page, errors = context_page(browser, base, {'width': 390, 'height': 844}, reduced_motion='reduce')
-    route(page, 'room/alice-1')
+    route(page, 'room/c04-19')
     start_ready_audio(page)
     select_stage(page, 1)
     assert page.locator('.paragraph .word-token[tabindex="0"]').count() == 0
@@ -309,7 +309,7 @@ def interaction_check(browser, base):
     page.keyboard.press('Escape')
     assert page.locator('#word-mode').get_attribute('aria-pressed') == 'false'
     select_stage(page, 2)
-    timed = [(index, timing) for index, timing in enumerate(TIMINGS['alice-1']['paragraphs']) if timing]
+    timed = [(index, timing) for index, timing in enumerate(TIMINGS['c04-19']['paragraphs']) if timing]
     target_index, target = timed[min(10, len(timed)-2)]
     next_index, following = next((index, timing) for index, timing in timed if index > target_index)
     seek(page, target['start'] + .5)
@@ -342,7 +342,7 @@ def interaction_check(browser, base):
     assert page.locator('#play').get_attribute('aria-label') == '暂停'
     page.locator('#full-playback').click()
     assert '整篇' in page.locator('#playback-range').inner_text()
-    route(page, 'room/alice-2')
+    route(page, 'room/c05-18')
     assert '整篇' in page.locator('#playback-range').inner_text()
     REPORT['interaction'].update({'reducedMotionJourney': True, 'wordModeSingleTabStop': True,
       'wordModeTabReachesPrimaryProgression': True,
@@ -355,12 +355,12 @@ def interaction_check(browser, base):
 
 def context_and_review_check(browser, base):
     context, page, errors = context_page(browser, base, {'width': 390, 'height': 844}, reduced_motion='reduce')
-    route(page, 'room/alice-1')
+    route(page, 'room/c04-19')
     start_ready_audio(page)
     select_stage(page, 1)
     page.locator('#word-mode').click()
-    for key in ['bank', 'having', 'watch', 'tired']:
-        annotation = next(item for item in EDITORIAL['alice-1']['contexts'] if item['word'] == key)
+    for key in ['sets', 'unusual', 'angle', 'sliding']:
+        annotation = next(item for item in EDITORIAL['c04-19']['contexts'] if item['word'] == key)
         token = page.locator(f'.paragraph[data-paragraph="{annotation["paragraph"]}"] .word-token[data-word="{key}"]').first
         token.click()
         assert annotation['meaning'] in page.locator('.context-meaning').inner_text()
@@ -378,14 +378,14 @@ def context_and_review_check(browser, base):
     page.locator('#word-mode').click()
     page.screenshot(path=str(R / 'qa/screenshots/review-context-reading-mobile.png'), animations='disabled')
     page.locator('#word-mode').click()
-    page.locator('.paragraph[data-paragraph="0"] .word-token[data-word="bank"]').click()
+    page.locator('.paragraph[data-paragraph="0"] .word-token[data-word="angle"]').click()
     reading_position = page.locator('#room-content').evaluate('el => el.scrollTop')
     current_hash = page.evaluate('location.hash')
     page.evaluate('history.back()')
     page.wait_for_function('!document.querySelector("#word-dialog").open')
     assert page.evaluate('location.hash') == current_hash
     assert page.locator('#room-content').evaluate('el => el.scrollTop') == reading_position
-    book = page.locator('.paragraph[data-paragraph="0"] .word-token[data-word="book"]').first
+    book = page.locator('.paragraph[data-paragraph="0"] .word-token[data-word="sun"]').first
     before = len(state(page)['wordContexts'])
     book.click()
     assert page.locator('#word-content [data-action="toggle-word"]').is_disabled()
@@ -395,11 +395,11 @@ def context_and_review_check(browser, base):
     page.locator('#word-content [data-action="toggle-word"]').click()
     page.keyboard.press('Escape')
     page.wait_for_function('!document.querySelector("#word-dialog").open')
-    book_record = next(item for item in state(page)['wordContexts'] if item['word'] == 'book')
-    assert book_record['senseId'] == 'dictionary:0' and book_record['meaning'] == DICTIONARY['book']['senses'][0]
+    book_record = next(item for item in state(page)['wordContexts'] if item['word'] == 'sun')
+    assert book_record['senseId'] == 'dictionary:0' and book_record['meaning'] == DICTIONARY['sun']['senses'][0]
     no_overflow(page, '390/personal-dictionary-choice')
     contrast(page, '390/personal-dictionary-choice')
-    rights = page.locator('.paragraph[data-paragraph="8"] .word-token[data-word="right"]')
+    rights = page.locator('.paragraph[data-paragraph="3"] .word-token[data-word="light"]')
     assert rights.count() == 2
     for index, sense in [(0, 2), (1, 1)]:
         rights.nth(index).click()
@@ -410,27 +410,27 @@ def context_and_review_check(browser, base):
         page.keyboard.press('Escape')
         page.wait_for_function('!document.querySelector("#word-dialog").open')
         assert rights.nth(index).locator('rt').inner_text() == '已选义'
-        assert rights.nth(index).locator('rt').get_attribute('title') == DICTIONARY['right']['senses'][sense]
-    right_records = [item for item in state(page)['wordContexts'] if item['word'] == 'right']
+        assert rights.nth(index).locator('rt').get_attribute('title') == DICTIONARY['light']['senses'][sense]
+    right_records = [item for item in state(page)['wordContexts'] if item['word'] == 'light']
     assert len(right_records) == 2
-    assert {item['offset'] for item in right_records} == {53, 282}
+    assert {item['offset'] for item in right_records} == {199, 270}
     assert len({item['sourceQuote'] for item in right_records}) == 2
     rights.first.click()
     page.locator('#word-content [data-action="toggle-word"]').click()
     page.keyboard.press('Escape')
     page.wait_for_function('!document.querySelector("#word-dialog").open')
     assert rights.first.locator('rt').count() == 0
-    assert rights.nth(1).locator('rt').get_attribute('title') == DICTIONARY['right']['senses'][1]
-    assert len([item for item in state(page)['wordContexts'] if item['word'] == 'right']) == 1
+    assert rights.nth(1).locator('rt').get_attribute('title') == DICTIONARY['light']['senses'][1]
+    assert len([item for item in state(page)['wordContexts'] if item['word'] == 'light']) == 1
     no_overflow(page, '390/same-word-independent-uses')
     select_stage(page, 3)
     first = 'An isolated historic first attempt, seeded as a legacy fixture.'
     # The former text-entry UI was removed by the current user request. Keep
     # legacy preservation coverage using explicitly isolated native storage.
     legacy = state(page)
-    legacy['sessions']['alice-1']['drafts']['0'] = {'first': first, 'current': first}
+    legacy['sessions']['c04-19']['drafts']['0'] = {'first': first, 'current': first}
     page.evaluate('(value) => localStorage.setItem("between_listening_v2", JSON.stringify(value))', legacy)
-    page.reload(); wait_route(page, 'room/alice-1')
+    page.reload(); wait_route(page, 'room/c04-19')
     route(page, 'library')
     assert page.locator('.review-prompts').is_visible()
     page.locator('.review-prompts [data-action="toggle-review-prompts"]').click()
@@ -442,30 +442,30 @@ def context_and_review_check(browser, base):
     page.locator('[data-action="toggle-review-prompts"]').click()
     route(page, 'library')
     page.locator('.review-prompts [data-action="review-passage"]').first.click()
-    wait_route(page, 'room/alice-1')
+    wait_route(page, 'room/c04-19')
     assert page.locator('#memorization-original').is_hidden()
     page.locator('[data-action="reveal"]').click()
     assert page.locator('#memorization-original').is_visible()
-    assert state(page)['sessions']['alice-1']['drafts']['0']['first'] == first
+    assert state(page)['sessions']['c04-19']['drafts']['0']['first'] == first
     route(page, 'notebook?view=words')
     no_overflow(page, '390/contextual-word-records')
     contrast(page, '390/contextual-word-records')
-    record = page.locator('.word-record').filter(has=page.get_by_role('heading', name='bank', exact=True))
+    record = page.locator('.word-record').filter(has=page.get_by_role('heading', name='angle', exact=True))
     record.locator('.record-actions a').click()
-    wait_route(page, 'room/alice-1')
+    wait_route(page, 'room/c04-19')
     assert page.locator('.paragraph[data-paragraph="0"]').is_visible()
     assert page.locator('[data-stage="1"]').get_attribute('aria-current') == 'step'
-    route(page, 'room/alice-2')
+    route(page, 'room/c05-18')
     route(page, 'notebook?view=words')
-    record = page.locator('.word-record').filter(has=page.get_by_role('heading', name='bank', exact=True))
+    record = page.locator('.word-record').filter(has=page.get_by_role('heading', name='angle', exact=True))
     record.locator('[data-action="review-range"]').click()
-    page.wait_for_function('document.querySelector("#track-title").getAttribute("href") === "#/room/alice-1" && document.querySelector("#play").getAttribute("aria-label") === "暂停"')
-    page.wait_for_function('start => Number(document.querySelector("#seek").value) > start + .3', arg=TIMINGS['alice-1']['paragraphs'][0]['start'])
+    page.wait_for_function('document.querySelector("#track-title").getAttribute("href") === "#/room/c04-19" && document.querySelector("#play").getAttribute("aria-label") === "暂停"')
+    page.wait_for_function('start => Number(document.querySelector("#seek").value) > start + .3', arg=TIMINGS['c04-19']['paragraphs'][0]['start'])
     assert '选段' in page.locator('#playback-range').inner_text()
     assert page.locator('main').get_attribute('data-route') == 'notebook'
-    assert state(page)['sessions']['alice-1']['drafts']['0']['first'] == first
+    assert state(page)['sessions']['c04-19']['drafts']['0']['first'] == first
     page.locator('#play').click()
-    REPORT['interaction'].update({'firstChapterContextMeaningsAndSavedQuotes': ['bank', 'having', 'watch', 'tired of'],
+    REPORT['interaction'].update({'firstChapterContextMeaningsAndSavedQuotes': ['sets', 'unusual', 'angle', 'sliding'],
       'inlineEditorialMeaningsRemainReadable': True, 'historyBackClosesWordPanelWithoutMovingText': True,
       'unselectedDictionaryWordCannotBeCollected': True, 'explicitDictionarySensePersists': True,
       'sameParagraphWordUsesSaveAndRemoveIndependently': True,

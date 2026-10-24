@@ -445,73 +445,76 @@
   margin: 0;
   font: 800 20px var(--display);
 }
-/* 博古架: an asymmetric curio cabinet; books stand upright in each niche. */
-.bogu {
+/* 书橱: one dark wooden case, nine niches of uneven width; spines stand on each plank. */
+.shelves .section-head p {
+  grid-column: 1 / -1;
+  max-width: 46em;
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+.bookcase {
   display: grid;
-  grid-template-columns: 1.35fr 1fr 1fr;
-  grid-template-areas:
-    "a a b"
-    "c d d";
-  gap: 10px;
-  padding: 10px;
-  border-radius: 6px;
-  background: linear-gradient(
-    color-mix(in srgb, var(--zhe) 85%, var(--qihei)),
-    color-mix(in srgb, var(--zhe) 70%, var(--qihei))
-  );
-  box-shadow: 0 30px 60px -40px rgb(0 0 0 / 0.6);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 12px;
+  padding: 26px 14px 14px;
+  border-radius: 6px 6px 3px 3px;
+  background:
+    linear-gradient(var(--qihei) 0 10px, transparent 10px),
+    linear-gradient(
+      90deg,
+      rgb(0 0 0 / 0.18),
+      transparent 3% 97%,
+      rgb(0 0 0 / 0.18)
+    ),
+    color-mix(in srgb, var(--zhe) 72%, var(--qihei));
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--zhe) 40%, var(--qihei)),
+    0 40px 60px -40px rgb(0 0 0 / 0.7);
 }
 .shelf {
-  position: relative;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 14px;
-  min-height: 210px;
-  padding: 16px 18px 0;
-  border-radius: 3px;
+  grid-column: span 4;
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px 12px 0;
+  border-radius: 2px;
+  scroll-margin-top: calc(var(--header-h) + 24px);
   background:
-    linear-gradient(
-      transparent calc(100% - 10px),
-      color-mix(in srgb, var(--zhe) 50%, var(--qihei)) calc(100% - 10px)
-    ),
-    color-mix(in srgb, var(--xiangse) 14%, var(--xiangya));
-  box-shadow: inset 0 10px 18px -10px rgb(0 0 0 / 0.35);
+    linear-gradient(transparent calc(100% - 12px), var(--qihei) 0),
+    radial-gradient(120% 90% at 50% 0, transparent 60%, rgb(0 0 0 / 0.12)),
+    color-mix(in srgb, var(--xiangse) 16%, var(--xiangya));
+  box-shadow: inset 0 14px 20px -12px rgb(0 0 0 / 0.45);
   color: var(--qihei);
 }
-.shelf:nth-child(1) {
-  grid-area: a;
+.shelf:is(:nth-child(1), :nth-child(5), :nth-child(9)) {
+  grid-column: span 5;
 }
-.shelf:nth-child(2) {
-  grid-area: b;
+.shelf:is(:nth-child(2), :nth-child(6), :nth-child(7)) {
+  grid-column: span 3;
 }
-.shelf:nth-child(3) {
-  grid-area: c;
-}
-.shelf:nth-child(4) {
-  grid-area: d;
+.shelf-no {
+  font: italic 800 13px var(--serif);
+  color: var(--tone);
 }
 .shelf-label {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  padding-bottom: 18px;
+  padding-bottom: 20px;
 }
 .shelf-label h3 {
   margin: 0;
   writing-mode: vertical-rl;
-  font: 900 22px/1 var(--display);
-  letter-spacing: 6px;
+  font: 900 18px/1 var(--display);
+  letter-spacing: 4px;
   color: var(--tone);
-}
-.shelf-label p {
-  display: none;
 }
 .shelf-all {
   margin-top: auto;
   writing-mode: vertical-rl;
   padding: 8px 4px;
-  border-radius: 4px;
+  border-radius: 3px;
   background: var(--tone);
   color: var(--tone-ink);
   font-size: 12px;
@@ -520,57 +523,79 @@
   text-decoration: none;
 }
 .shelf-cards {
+  flex: 1;
   display: flex;
   align-items: flex-end;
-  gap: 8px;
-  padding-bottom: 10px;
+  gap: 3px;
+  min-width: 0;
+  min-height: 240px;
+  padding: 0 4px 12px;
+  overflow-x: auto;
+  scrollbar-width: thin;
 }
 .shelf-card {
   position: relative;
+  overflow: hidden;
+  flex: none;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  width: 56px;
-  height: calc(160px + var(--i) * 12px);
-  padding: 12px 0 10px;
-  border-radius: 3px 3px 0 0;
+  gap: 8px;
+  width: var(--w);
+  height: var(--h);
+  padding: 14px 0 10px;
+  border-radius: 2px 2px 0 0;
   background:
     linear-gradient(
-      transparent 14%,
-      rgb(255 255 255 / 0.12) 14% 16%,
-      transparent 16% 84%,
-      rgb(255 255 255 / 0.12) 84% 86%,
-      transparent 86%
+      transparent 7px,
+      rgb(255 255 255 / 0.22) 7px 9px,
+      transparent 9px calc(100% - 9px),
+      rgb(255 255 255 / 0.22) 0 calc(100% - 7px),
+      transparent 0
     ),
-    var(--tone);
-  color: var(--tone-ink);
+    linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.12),
+      transparent 30% 70%,
+      rgb(0 0 0 / 0.28)
+    ),
+    var(--c);
+  color: #fff;
   text-decoration: none;
-  overflow: hidden;
-  box-shadow: inset -5px 0 8px -4px rgb(0 0 0 / 0.35);
+  transform-origin: 100% 100%;
   transition: transform 450ms var(--ease-out);
 }
-.shelf-card:nth-child(2) {
-  background-color: color-mix(in srgb, var(--tone) 75%, var(--qihei));
+.shelf-card[style*="--lean"] {
+  margin-left: 10px;
+  rotate: var(--lean);
 }
 .shelf-card:hover,
 .shelf-card:focus-visible {
-  transform: translateY(-14px) rotate(-2deg);
+  transform: translateY(-14px);
 }
 .book-title {
-  max-height: 120px;
+  max-height: calc(var(--h) - 62px);
+  padding: 8px 3px;
   overflow: hidden;
+  writing-mode: vertical-rl;
   white-space: nowrap;
   text-overflow: ellipsis;
-  writing-mode: vertical-rl;
-  font: 800 14px/1 var(--display);
-  letter-spacing: 2px;
+  background: var(--xiangya);
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.2);
+  color: var(--qihei);
+  font: 800 12px/1 var(--display);
+  letter-spacing: 1px;
 }
 .book-meta {
   writing-mode: vertical-rl;
   font-size: 10px;
-  letter-spacing: 1px;
   opacity: 0.9;
+}
+.shelf-orn {
+  flex: none;
+  width: 70px;
+  height: 103px;
+  margin: 0 4px 0 auto;
 }
 /* Ink drops left where you press. */
 .study-hub .button,
@@ -595,32 +620,6 @@
     opacity: 0;
   }
 }
-.hub-all {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 32px 36px;
-  border-radius: 4px;
-  background: var(--ink);
-  color: var(--bg);
-}
-.hub-all h2 {
-  margin: 8px 0;
-  font: 900 clamp(24px, 2.6vw, 34px) / 1.25 var(--display);
-}
-.hub-all p {
-  margin: 0;
-  color: color-mix(in srgb, var(--bg) 75%, var(--ink));
-}
-.hub-all .eyebrow {
-  color: inherit;
-}
-.hub-all .button {
-  flex: none;
-  color: var(--bg);
-  border-color: color-mix(in srgb, var(--bg) 50%, transparent);
-}
 @media (max-width: 900px) {
   .hub-mast {
     grid-template-columns: 1fr;
@@ -640,12 +639,11 @@
   .fan-rib[aria-current="true"] {
     height: 214px;
   }
-  .bogu {
+  .bookcase {
     grid-template-columns: 1fr;
-    grid-template-areas: "a" "b" "c" "d";
   }
-  .shelf {
-    min-height: 0;
+  .bookcase .shelf {
+    grid-column: auto;
   }
   .discovery-resume {
     flex-direction: column;
@@ -654,10 +652,6 @@
   }
   .discovery-resume .momo-anchor {
     position: static;
-  }
-  .hub-all {
-    flex-direction: column;
-    align-items: start;
   }
 }
 @media (max-width: 580px) {
@@ -693,54 +687,6 @@
   }
 }
 
-/* Each niche holds one antique beside its books. */
-.shelf-cards::after {
-  content: "";
-  margin-left: auto;
-  align-self: flex-end;
-  width: 64px;
-  height: 92px;
-  background: var(--orn);
-  opacity: 0.92;
-}
-.shelf:nth-child(1) .shelf-cards::after {
-  --orn:
-    radial-gradient(
-      ellipse 50% 42% at 50% 64%,
-      var(--dianlan) 98%,
-      transparent
-    ),
-    linear-gradient(var(--dianlan), var(--dianlan)) 50% 0 / 18px 40% no-repeat;
-}
-.shelf:nth-child(2) .shelf-cards::after {
-  width: 76px;
-  height: 34px;
-  --orn:
-    linear-gradient(var(--qihei), var(--qihei)) 50% 100% / 100% 70% no-repeat,
-    radial-gradient(ellipse at 50% 70%, #2c3044 60%, transparent 62%) 50% 0 /
-      80% 100% no-repeat;
-  border-radius: 10px 10px 4px 4px;
-}
-.shelf:nth-child(3) .shelf-cards::after {
-  width: 26px;
-  height: 120px;
-  border-radius: 13px;
-  --orn: linear-gradient(
-    90deg,
-    var(--zhe) 0 6px,
-    var(--xiangya) 6px calc(100% - 6px),
-    var(--zhe) calc(100% - 6px)
-  );
-}
-.shelf:nth-child(4) .shelf-cards::after {
-  width: 54px;
-  height: 54px;
-  border-radius: 6px;
-  rotate: -8deg;
-  --orn: var(--zhusha);
-  box-shadow: inset 0 0 0 4px
-    color-mix(in srgb, var(--xiangya) 40%, transparent);
-}
 .fan-rib:not([aria-current="true"]) .rib-title {
   visibility: hidden;
 }

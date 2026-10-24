@@ -1,3 +1,5 @@
+import { TOPICS } from "../domain/library.js";
+
 export function parseRoute(hash, catalog) {
   const [path, query = ""] = hash.replace(/^#\/?/, "").split("?");
   const [name = "library", id] = path.split("/");
@@ -5,7 +7,7 @@ export function parseRoute(hash, catalog) {
   if (["catalog", "library"].includes(name))
     return {
       name,
-      topic: ["fantasy", "fable", "love"].includes(params.get("topic"))
+      topic: Object.hasOwn(TOPICS, params.get("topic") || "")
         ? params.get("topic")
         : "all",
       difficulty: ["lighter", "layered", "challenging"].includes(
@@ -16,7 +18,7 @@ export function parseRoute(hash, catalog) {
       sort: ["shortest", "longest"].includes(params.get("sort"))
         ? params.get("sort")
         : "default",
-      collection: ["alice", "wilde"].includes(params.get("collection"))
+      collection: catalog.some((c) => c.collection === params.get("collection"))
         ? params.get("collection")
         : "all",
       length: ["short", "medium", "long"].includes(params.get("length"))

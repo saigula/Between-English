@@ -171,7 +171,7 @@ def check_metadata(page):
         assert prominent['size'] > styles['size'] and prominent['weight'] >= 600
         assert float(styles['width'].removesuffix('px')) > 0 and styles['style'] != 'none'
         borders[chapter['difficulty']] = styles
-    assert len(borders) == 3 and len({s['color'] for s in borders.values()}) == 3, borders
+    assert len(borders) >= 2 and len({s['color'] for s in borders.values()}) == len(borders), borders
     REPORT['difficultyComputedBorders'] = borders
 
 
@@ -180,9 +180,9 @@ def matching(filters):
     for c in CHAPTERS:
         if any(filters.get(k, 'all') not in ('all', c[k]) for k in ('topic', 'collection', 'difficulty')): continue
         length = filters.get('length', 'all')
-        if length == 'short' and c['duration'] > 900: continue
-        if length == 'medium' and not 900 < c['duration'] <= 1200: continue
-        if length == 'long' and c['duration'] <= 1200: continue
+        if length == 'short' and c['duration'] > 300: continue
+        if length == 'medium' and not 300 < c['duration'] <= 450: continue
+        if length == 'long' and c['duration'] <= 450: continue
         result.append(c['id'])
     return result
 
@@ -192,12 +192,12 @@ def check_categories(page):
       href:e.querySelector("[data-shelf-all]").getAttribute("href"),
       count:Number(e.querySelector("[data-category-count]").textContent),
       picks:[...e.querySelectorAll(".shelf-card")].map(a => a.getAttribute("href").split("/").pop())}))''')
-    assert len(shelves) == 4
+    assert [x['id'] for x in shelves] == [f'c0{i}' for i in range(1, 10)]
     for shelf in shelves:
         filters = {k: v[0] for k, v in parse_qs(shelf['href'].partition('?')[2]).items()}
         expected = matching(filters)
         assert len(expected) == shelf['count'] and expected
-        assert len(shelf['picks']) == 3 and set(shelf['picks']) <= set(expected), shelf
+        assert sorted(shelf['picks']) == sorted(expected), shelf
         page.locator(f'[data-shelf="{shelf["id"]}"] [data-shelf-all]').click()
         wait_route(page, 'catalog')
         actual = page.locator('.chapter-card').evaluate_all('els => els.map(e => e.getAttribute("href").split("/").pop())')
@@ -207,7 +207,7 @@ def check_categories(page):
         route(page, 'library'); no_progress(page)
     route(page, 'catalog')
     categories = page.locator('.trail-card[data-category]').evaluate_all('els => els.map(e => ({id:e.dataset.category, href:e.getAttribute("href"), count:Number(e.querySelector("[data-category-count]").textContent)}))')
-    assert len(categories) == 9
+    assert [x['id'] for x in categories] == ['all'] + [f'c0{i}' for i in range(1, 10)]
     for category in categories:
         filters = {k: v[0] for k, v in parse_qs(category['href'].partition('?')[2]).items()}
         expected = matching(filters)
@@ -218,6 +218,20 @@ def check_categories(page):
         assert sorted(actual) == sorted(expected), category
         REPORT['categories'].append({**category, 'actualChapters': actual})
         no_overflow(page, 'category/' + category['id'])
+    # 行舟: every board is a landing on the river whose fleet holds exactly that board's audio.
+    route(page, 'commute')
+    tabs = page.locator('[data-action="ferry-board"]').evaluate_all('els => els.map(e => e.dataset.board)')
+    assert tabs == [f'c0{i}' for i in range(1, 10)]
+    for board in tabs:
+        page.locator(f'[data-action="ferry-board"][data-board="{board}"]').click()
+        assert page.locator(f'[data-action="ferry-board"][data-board="{board}"]').get_attribute('aria-pressed') == 'true'
+        actual = page.locator(f'#ferry-{board} .fleet a').evaluate_all('els => els.map(e => e.getAttribute("href").split("/").pop())')
+        assert sorted(actual) == sorted(matching({'collection': board})), board
+        no_overflow(page, 'ferry/' + board)
+    page.locator('[data-action="draw-lot"]').click()
+    drawn = page.locator('#lot-slip').get_attribute('data-drawn')
+    assert drawn in {c['id'] for c in CHAPTERS}
+    assert page.locator('#lot-slip a').get_attribute('href') == f'#/commute/{drawn}'
     route(page, 'library'); no_progress(page)
 
 
@@ -246,7 +260,7 @@ def check_cleanup(page):
 
 def check_playback(browser, base):
     context, page, errors, requests = open_page(browser, base, {'width': 1440, 'height': 1000})
-    route(page, 'room/alice-1')
+    route(page, 'room/c01-23')
     page.wait_for_function('Number(document.querySelector("#seek").max) > 1')
     assert page.evaluate('window.__qaAudioPlays') == 0
     page.locator('#play').click()
@@ -262,7 +276,7 @@ def check_playback(browser, base):
       source:__qaAudios[0].currentSrc, paused:__qaAudios[0].paused,
       chapters:Object.keys(JSON.parse(localStorage.between_listening_v2).sessions)})''')
     assert media['instances'] == 1 and media['plays'] == 1 and not media['paused']
-    assert media['source'].endswith('/' + CHAPTERS[0]['audio']) and media['chapters'] == ['alice-1']
+    assert media['source'].endswith('/' + CHAPTERS[0]['audio']) and media['chapters'] == ['c01-23']
     page.locator('#play').click()
     REPORT['nativePlaybackAcrossRoutes'] = media
     finish(context, errors)
@@ -298,7 +312,7 @@ try:
         finish(context, errors)
         context, page, errors, requests = open_page(browser, base, {'width': 390, 'height': 844}, reduced=False)
         first = page.evaluate('window.__qaFirstRecommendation')
-        assert first and first['opacity'] == 1 and first['text'] == CHAPTERS[0]['titleZh'], first
+        assert first and first['opacity'] == 1 and first['text'] == BY_ID['c02-19']['titleZh'], first
         REPORT['ordinaryMotionFirstText'] = first
         page.screenshot(path=str(R / 'qa/screenshots/library-discovery-motion.png'), full_page=True)
         no_progress(page); finish(context, errors)
@@ -306,7 +320,7 @@ try:
         browser.close()
     REPORT['status'] = 'passed'
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    print('PASS: five real recommendations, four shelves of three picks, nine category filters, responsive controls, cleanup and local audio continuity.')
+    print('PASS: five real recommendations, nine board shelves, ten board chips, nine ferry boards and a lot draw, responsive controls, cleanup and local audio continuity.')
 except Exception as error:
     REPORT.update(status='failed', error=f'{type(error).__name__}: {error}')
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')

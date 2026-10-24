@@ -17,10 +17,10 @@ export function filterChapters(
       (difficulty === "all" || c.difficulty === difficulty) &&
       (length === "all" ||
         (length === "short"
-          ? c.duration <= 900
+          ? c.duration <= SHORT_SECONDS
           : length === "medium"
-            ? c.duration > 900 && c.duration <= 1200
-            : c.duration > 1200)) &&
+            ? c.duration > SHORT_SECONDS && c.duration <= LONG_SECONDS
+            : c.duration > LONG_SECONDS)) &&
       (!query ||
         `${c.title} ${c.titleZh} ${c.book?.author || ""} ${c.book?.title || ""}`
           .toLocaleLowerCase()
@@ -56,10 +56,21 @@ export function reviewPassages(catalog, state, limit = 3) {
     .slice(0, limit);
 }
 
+// 时长分档按实际音频秒数：短篇约 2–5 分钟，长篇约 6–9 分钟。
+export const SHORT_SECONDS = 300;
+export const LONG_SECONDS = 450;
+export const LENGTHS = {
+  short: "5 分钟内",
+  medium: "5–7.5 分钟",
+  long: "7.5 分钟以上",
+};
+
+// 体裁取自各篇制作说明的虚构状态，不代表难度或学习效果。
 export const TOPICS = {
-  fantasy: "奇幻冒险",
-  fable: "寓言 · 人性",
-  love: "诗意 · 爱情",
+  true: "真人真事",
+  fiction: "原创故事",
+  explainer: "知识解释",
+  myth: "神话重述",
 };
 // 编辑标签描述素材的阅读负担，不代表学习者的能力等级。
 export const DIFFICULTIES = {
@@ -70,92 +81,36 @@ export const DIFFICULTIES = {
 
 export const EDITOR_RECOMMENDATIONS = [
   {
-    chapter: "alice-1",
+    chapter: "c02-19",
     reason:
-      "从追逐白兔到掉进地洞，场景逐步展开；开篇就能进入故事，长句与古典表达可配合原文细读。",
+      "一张全家福里多出一只手套。线索在揭底前都已交代，适合先整篇听，再回头找线索。",
   },
   {
-    chapter: "wilde-3",
+    chapter: "c09-01",
     reason:
-      "花园从寒冬走向春天，情节线索直接；约十分钟的独立故事，仍保留文学用词与象征。",
+      "《山海经》寥寥几笔的精卫，加上后人的三种读法；篇幅短，句子清楚，适合背诵。",
   },
   {
-    chapter: "wilde-2",
+    chapter: "c04-19",
     reason:
-      "玫瑰串起学生的愿望与夜莺的歌声，诗意描写通向结尾的反转，适合分段体会意象。",
+      "太阳落下了，夜晚却没有来。用一个场景讲清日落与暮光的区别，地点和数字都具体。",
   },
   {
-    chapter: "wilde-1",
+    chapter: "c01-23",
     reason:
-      "雕像与燕子把城市里不同人物的处境连在一起；拟人化、比喻与长句适合逐段读听。",
+      "从一句古方到一百九十次失败后的发现；较长的真实故事，适合按部分慢慢听。",
   },
   {
-    chapter: "alice-7",
+    chapter: "c07-24",
     reason:
-      "茶会里的谜语、时间双关与荒诞对话层层交错，可以细读人物怎样接话、转题与误解。",
+      "导航为什么让你右转进小街？把日常经验拆成网络、成本与估算，结构清楚。",
   },
 ];
 
-export const DISCOVERY_CATEGORIES = [
-  { id: "fantasy", label: TOPICS.fantasy, filters: { topic: "fantasy" } },
-  { id: "fable", label: TOPICS.fable, filters: { topic: "fable" } },
-  { id: "love", label: TOPICS.love, filters: { topic: "love" } },
-  { id: "short", label: "15 分钟以内", filters: { length: "short" } },
-  { id: "standalone", label: "独立故事", filters: { collection: "wilde" } },
-  { id: "sequence", label: "连续章节", filters: { collection: "alice" } },
-  {
-    id: "lighter",
-    label: DIFFICULTIES.lighter,
-    filters: { difficulty: "lighter" },
-  },
-  {
-    id: "layered",
-    label: DIFFICULTIES.layered,
-    filters: { difficulty: "layered" },
-  },
-  {
-    id: "challenging",
-    label: DIFFICULTIES.challenging,
-    filters: { difficulty: "challenging" },
-  },
-];
-
-// 书斋分类书架：每类由编辑挑选三篇代表作，"全部"链接复用目录筛选。
-export const SHELVES = [
-  {
-    id: "short",
-    label: "十五分钟以内",
-    en: "SHORT LISTENS",
-    note: "一杯茶的时间，听完一个完整章节。",
-    colour: "zhuqing",
-    filters: { length: "short" },
-    picks: ["alice-11", "alice-2", "alice-8"],
-  },
-  {
-    id: "wonderland",
-    label: "奇幻冒险",
-    en: "INTO WONDERLAND",
-    note: "爱丽丝十二章连续故事，一章一章往下听。",
-    colour: "dianlan",
-    filters: { topic: "fantasy" },
-    picks: ["alice-1", "alice-7", "alice-9"],
-  },
-  {
-    id: "fables",
-    label: "寓言与人性",
-    en: "WILDE’S FABLES",
-    note: "王尔德的独立短篇：温柔、自私、牺牲与爱。",
-    colour: "yanzhi",
-    filters: { collection: "wilde" },
-    picks: ["wilde-1", "wilde-2", "wilde-3"],
-  },
-  {
-    id: "long",
-    label: "二十分钟以上",
-    en: "LONG LISTENS",
-    note: "情节更长、人物更多，留给整段的安静时间。",
-    colour: "zhe",
-    filters: { length: "long" },
-    picks: ["wilde-4", "alice-10", "wilde-5"],
-  },
-];
+// 九大板块：音频与内容只按 C01–C09 归类；时长与难度只在万卷里作筛选条件。
+export function boards(catalog, collections) {
+  return collections.map((board) => ({
+    ...board,
+    chapters: catalog.filter((c) => c.collection === board.id),
+  }));
+}

@@ -35,7 +35,7 @@ export const modal = (id, title, content) =>
   `<dialog id="${id}" aria-labelledby="${id}-title"><h2 id="${id}-title">${esc(title)}</h2>${content}</dialog>`;
 // 每部作品对应一组传统色；只用于呈现，不表达难度或进度。
 export const tone = (chapter) =>
-  chapter?.collection === "alice" ? "dianlan" : "yanzhi";
+  chapter?.book?.tone === "dianlan" ? "dianlan" : "yanzhi";
 export const seal = (text = "句<br>间", extra = "") =>
   `<span class="seal" aria-hidden="true" ${extra}>${text}</span>`;
 export const wave = (count = 32, seed = 1) =>

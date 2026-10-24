@@ -9,6 +9,12 @@ EDITORIAL=json.loads((R/'data/learning-editorial.json').read_text())
 TIMINGS=json.loads((R/'data/timings.json').read_text())
 DICTIONARY=json.loads((R/'data/dictionary.json').read_text())
 MEANINGS={c['id']:json.loads((R/f"data/meanings/{c['id']}.json").read_text())['paragraphs'] for c in CHAPTERS}
+# Fixture chapter: its editor passage is paragraph 0, which also holds the collected word.
+MAIN='c04-19';OTHER='c05-18';WORD='sun';LONG_WORD='sets'
+MAIN_CHAPTER=next(c for c in CHAPTERS if c['id']==MAIN)
+MARK_PARAGRAPH=next(i for i,t in enumerate(TIMINGS[MAIN]['paragraphs']) if t and t['start']<=80<t['end'])
+SHORTEST=min(CHAPTERS,key=lambda c:c['duration'])['id']
+assert WORD in MAIN_CHAPTER['paragraphs'][0].split() and any(p['paragraph']==0 for p in EDITORIAL[MAIN]['passages'])
 with sync_playwright() as p:
  candidates=[os.environ.get('BETWEEN_BROWSER'),shutil.which('chromium'),'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
  exe=next((x for x in candidates if x and Path(x).exists()),None)
@@ -41,12 +47,12 @@ with sync_playwright() as p:
   start=float(control.get_attribute('data-start'));end=float(control.get_attribute('data-end'))
   assert end>start
   control.click()
-  page.wait_for_function("document.querySelector('#play').textContent==='暂停'")
+  page.wait_for_function("document.querySelector('#play').getAttribute('aria-label')==='暂停'")
   page.wait_for_function('(start)=>Number(document.querySelector("#seek").value)>start+0.3',arg=start)
   page.locator('#play').click()
   assert start<float(page.locator('#seek').input_value())<=end+0.3
  def assert_gloss(selector, expected=True):
-  tokens=[token for token in page.locator(selector+' .word-token[data-word="book"]').all() if token.is_visible()]
+  tokens=[token for token in page.locator(selector+' .word-token[data-word="sun"]').all() if token.is_visible()]
   assert tokens,selector
   glosses=[token.locator('rt').inner_text() for token in tokens if token.locator('rt').count()]
   if expected:
@@ -84,7 +90,7 @@ with sync_playwright() as p:
  assert page.locator('[data-carousel-slide][data-active="true"]').count()==1
  assert page.locator('.chapter-card').count()==0
  assert page.locator('#library-filter').count()==0
- assert page.locator('[data-carousel-slide][data-active="true"] .primary').get_attribute('href')=='#/room/alice-1'
+ assert page.locator('[data-carousel-slide][data-active="true"] .primary').get_attribute('href')=='#/room/c02-19'
  page.locator('.skip-link').focus();page.keyboard.press('Enter');assert 'main' not in page.url.split('#')[-1]
  page.screenshot(path=str(R/'qa/screenshots/library-desktop.png'),full_page=True)
  page.screenshot(path=str(R/'qa/screenshots/library-hero.png'))
@@ -92,19 +98,22 @@ with sync_playwright() as p:
  assert page.locator('[data-catalog-view="list"] .chapter-row').count()==len(CHAPTERS)
  assert not page.locator('.catalog-advanced').evaluate('e=>e.open')
  page.locator('.catalog-advanced summary').click()
- page.locator('#topic-filter').select_option('love');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==1
+ page.locator('#topic-filter').select_option('true');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==1
  assert page.locator('#library-filter').bounding_box()['y']>=-2
  page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==0
- route('catalog?difficulty=lighter');assert page.locator('.chapter-card').count()==1
- route('catalog?sort=shortest');assert page.locator('.chapter-card').first.get_attribute('href')=='#/story/wilde-3'
+ route('catalog?difficulty=lighter');assert page.locator('.chapter-card').count()==sum(c['difficulty']=='lighter' for c in CHAPTERS)
+ route('catalog?sort=shortest');assert page.locator('.chapter-card').first.get_attribute('href')==f'#/story/{SHORTEST}'
  page.get_by_role('link',name='封面',exact=True).click()
  page.wait_for_selector('[data-catalog-view="covers"]')
  assert page.locator('.chapter-cover').count()==len(CHAPTERS)
- assert page.locator('.chapter-card').first.get_attribute('href')=='#/story/wilde-3'
+ assert page.locator('.chapter-card').first.get_attribute('href')==f'#/story/{SHORTEST}'
  route('catalog');assert page.locator('.chapter-card').count()==len(CHAPTERS)
- page.locator('#collection-filter').select_option('wilde');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==5
- page.locator('#length-filter').select_option('short');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==2
- page.locator('#library-search').fill('巨人');page.locator('#library-filter button').click();page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==1
+ page.locator('#length-filter').select_option('short');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==sum(c['duration']<=300 for c in CHAPTERS)
+ page.locator('.trail-card[data-category="c02"]').click();page.wait_for_function("document.querySelector('[data-category=\"c02\"]').getAttribute('aria-current')==='page'")
+ assert 'length=short' in page.evaluate('location.hash') and page.locator('.chapter-card').count()==1
+ page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==0
+ page.locator('#difficulty-filter').select_option('all');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==1
+ page.locator('#library-search').fill('手套');page.locator('#library-filter button').click();page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==1
  page.locator('#library-search').fill('not-a-real-story');page.locator('#library-filter button').click();page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==0
  route('catalog?started=yes');assert page.locator('.chapter-card').count()==0
  route('catalog');page.screenshot(path=str(R/'qa/screenshots/catalog-desktop.png'),full_page=True)
@@ -114,7 +123,7 @@ with sync_playwright() as p:
   if n==1:page.screenshot(path=str(R/'qa/screenshots/story-desktop.png'),full_page=True)
   page.locator('.story-copy .primary').click();page.wait_for_selector('.room-layout')
   page.wait_for_function("Number(document.querySelector('#seek').max)>1")
-  page.locator('#play').click();page.wait_for_function("document.querySelector('#play').textContent==='暂停'")
+  page.locator('#play').click();page.wait_for_function("document.querySelector('#play').getAttribute('aria-label')==='暂停'")
   page.wait_for_function("Number(document.querySelector('#seek').value)>0.3")
   page.locator('#play').click()
   assert page.locator('.story-summary').inner_text()==EDITORIAL[c['id']]['summary']
@@ -139,7 +148,7 @@ with sync_playwright() as p:
   previous_gist=page.locator('#companion-gist').inner_text()
   page.locator('#play').click()
   page.wait_for_function('(gist)=>document.querySelector("#companion-gist").textContent===gist',arg=next_group['gist'])
-  assert float(page.locator('#seek').input_value())>=next_group['start']
+  assert float(page.locator('#seek').input_value())>=next_group['start'],(page.locator('#seek').input_value(),next_group)
   assert previous_gist!=next_group['gist']
   page.locator('#play').click();companion_switches+=1
   stage(1)
@@ -172,15 +181,18 @@ with sync_playwright() as p:
    sample_range(page.locator('.recall-tools [data-action="play-range"]'))
    recommended_played+=1
   page.locator('[data-action="next"]').click();assert page.locator('button[data-stage="0"]').get_attribute('aria-current')=='step'
- route('room/alice-1')
+ route('room/c04-19')
  seek(80)
  page.locator('[data-action="forward"]').click();page.wait_for_function("Number(document.querySelector('#seek').value)>89")
  page.locator('[data-action="back"]').click()
- route('room/alice-2');page.wait_for_timeout(300);route('room/alice-1');page.wait_for_function("Number(document.querySelector('#seek').value)>79")
+ route('room/c05-18');page.wait_for_timeout(300);route('room/c04-19');page.wait_for_function("Number(document.querySelector('#seek').value)>79")
  page.locator('.player-tools summary').click()
- page.locator('#speed').select_option('1.25')
+ assert page.locator('[data-action="speed"]').evaluate_all('els=>els.map(e=>e.dataset.rate)')==['0.7','0.8','0.9','1','1.1','1.2','1.3']
+ page.locator('[data-action="speed"][data-rate="1.2"]').click();page.wait_for_function("document.querySelector('[data-rate=\"1.2\"]').getAttribute('aria-pressed')==='true'")
+ assert page.locator('#speed-now').inner_text()=='1.2×'
+ page.locator('.player-tools summary').click()
  page.locator('#loop').click();assert page.locator('#loop').get_attribute('aria-pressed')=='true'
- page.locator('.player-tools summary').click()
+ assert page.locator('#loop-tip').inner_text()=='循环开启' and page.locator('#loop-tip').is_visible()
  assert page.locator('[data-action="reveal"]').count()==0
  page.locator('#companion').check();assert page.locator('#companion-panel').is_visible()
  page.locator('#mark-current').click();assert page.locator('#mark-current').get_attribute('aria-pressed')=='true'
@@ -193,28 +205,28 @@ with sync_playwright() as p:
  assert page.locator('.marks-list .mark-row').count()==1
  page.screenshot(path=str(R/'qa/screenshots/companion-desktop.png'),full_page=True)
 
- stage(1);full_text();assert page.locator('.full-transcript .paragraph').count()==30
- page.locator('#note').evaluate("el => el.closest('details').open = true");page.locator('#note').fill('A book, a personal note <script>never executed</script>')
+ stage(1);full_text();assert page.locator('.full-transcript .paragraph').count()==len(MAIN_CHAPTER['paragraphs'])
+ page.locator('#note').evaluate("el => el.closest('details').open = true");page.locator('#note').fill('A sun, a personal note <script>never executed</script>')
  page.locator('.full-transcript [data-action="collect"]').first.click()
  assert page.locator('.marks-list .mark-row').count()==1
  page.locator('[data-action="select-mark"]').first.click()
- page.wait_for_selector('.selected-mark .paragraph[data-paragraph="2"]')
+ page.wait_for_selector(f'.selected-mark .paragraph[data-paragraph="{MARK_PARAGRAPH}"]')
  assert page.locator('.selected-mark .paragraph-meaning[data-meaning-status="provided"]').count()==1
- page.wait_for_function("document.querySelector('#play').textContent==='暂停'")
+ page.wait_for_function("document.querySelector('#play').getAttribute('aria-label')==='暂停'")
  page.locator('#play').click()
- word=page.locator('.full-transcript .word-token[data-word="book"]').first
- word_mode();word.click();word_dialog('book')
+ word=page.locator('.full-transcript .word-token[data-word="sun"]').first
+ word_mode();word.click();word_dialog('sun')
  page.locator('#word-sense').select_option('0');page.locator('[data-action="toggle-word"]').click()
- word_dialog('book')
+ word_dialog('sun')
  page.screenshot(path=str(R/'qa/screenshots/word-dialog.png'))
  page.get_by_role('button',name='关闭释义').click()
  assert_gloss('.full-transcript')
- assert page.locator('.word-token[data-word="book"] rt').first.evaluate('e=>getComputedStyle(e.parentElement).rubyPosition')=='under'
- timed=TIMINGS['alice-1']['paragraphs']
+ assert page.locator('.word-token[data-word="sun"] rt').first.evaluate('e=>getComputedStyle(e.parentElement).rubyPosition')=='under'
+ timed=TIMINGS['c04-19']['paragraphs']
  shortest=min(((i,t) for i,t in enumerate(timed) if t),key=lambda x:x[1]['end']-x[1]['start'])
  page.locator(f'.full-transcript .paragraph[data-paragraph="{shortest[0]}"] [data-action="play-range"]').click()
- page.wait_for_function("document.querySelector('#play').textContent==='暂停'")
- page.wait_for_function("document.querySelector('#play').textContent==='播放'",timeout=15000)
+ page.wait_for_function("document.querySelector('#play').getAttribute('aria-label')==='暂停'")
+ page.wait_for_function("document.querySelector('#play').getAttribute('aria-label')==='播放'",timeout=15000)
  assert abs(float(page.locator('#seek').input_value())-shortest[1]['end'])<.3
 
  stage(2);assert page.locator('.transcript').is_visible()
@@ -231,7 +243,7 @@ with sync_playwright() as p:
  page.reload();page.wait_for_selector('#mark-current');assert page.locator('.marks-list .mark-row').count()==0
  # Explicit historical fixture in this isolated native-storage context; these are not new UI actions.
  history=page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}'))")
- history['sessions']['alice-1']['drafts']['0']={'first':'A book, my first attempt','current':'A book, my second attempt'}
+ history['sessions']['c04-19']['drafts']['0']={'first':'A sun, my first attempt','current':'A sun, my second attempt'}
  page.evaluate('({key,state})=>localStorage.setItem(key,JSON.stringify(state))',{'key':KEY,'state':history})
  page.reload();page.wait_for_selector('#mark-current')
  stage(3);page.locator('[data-action="choose-passage"][data-paragraph="0"]').click()
@@ -239,16 +251,16 @@ with sync_playwright() as p:
  assert not page.locator('#memorization-original').is_visible()
  page.locator('[data-action="reveal"]').click();assert_gloss('.memorization-original blockquote')
  state=page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}'))")
- assert state['sessions']['alice-1']['drafts']['0']['first']=='A book, my first attempt'
- assert any(e['type']=='mark-add' and e['stage']==0 for e in state['sessions']['alice-1']['events'])
- assert any(e['type']=='mark-remove' and e['stage']==2 for e in state['sessions']['alice-1']['events'])
+ assert state['sessions']['c04-19']['drafts']['0']['first']=='A sun, my first attempt'
+ assert any(e['type']=='mark-add' and e['stage']==0 for e in state['sessions']['c04-19']['events'])
+ assert any(e['type']=='mark-remove' and e['stage']==2 for e in state['sessions']['c04-19']['events'])
  page.reload();page.wait_for_selector('.recall-content')
  state=page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}'))")
- assert state['sessions']['alice-1']['drafts']['0']==history['sessions']['alice-1']['drafts']['0']
- assert 'personal note' in state['sessions']['alice-1']['note']
- assert any(x['word']=='book' and x['paragraph']==0 for x in page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).wordContexts"))
+ assert state['sessions']['c04-19']['drafts']['0']==history['sessions']['c04-19']['drafts']['0']
+ assert 'personal note' in state['sessions']['c04-19']['note']
+ assert any(x['word']=='sun' and x['paragraph']==0 for x in page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).wordContexts"))
  page.locator('.recall-content .first-attempt summary').click()
- assert 'A book, my first attempt' in page.locator('.recall-content .first-attempt').inner_text()
+ assert 'A sun, my first attempt' in page.locator('.recall-content .first-attempt').inner_text()
  assert page.locator('.recall-content .first-attempt .word-token, .recall-content .first-attempt rt').count()==0
  page.locator('[data-action="focus"]').click();assert not page.locator('.site-header').is_visible()
  page.locator('[data-action="focus"]').click()
@@ -263,9 +275,16 @@ with sync_playwright() as p:
  grip=page.locator('#player #elapsed').bounding_box();before=dock.bounding_box()
  page.mouse.move(grip['x']+4,grip['y']+4);page.mouse.down();page.mouse.move(200,220,steps=6);page.mouse.up()
  assert abs(dock.bounding_box()['x']-(200-(grip['x']+4-before['x'])))<3,(dock.bounding_box(),grip,before)
+ assert not page.locator('#volume').is_visible()
+ page.locator('#volume-toggle').click();assert page.locator('#volume').is_visible()
  page.locator('#volume').evaluate('e=>{e.value="0.4";e.dispatchEvent(new Event("input",{bubbles:true}))}');assert page.locator('#volume').input_value()=='0.4'
  page.locator('#mute').click();assert page.locator('#mute').get_attribute('aria-pressed')=='true'
  page.locator('#mute').click();assert page.locator('#mute').get_attribute('aria-pressed')=='false'
+ page.locator('main h1').click();assert not page.locator('#volume').is_visible()
+ # Collapsing turns the study bar into a rolled memorial; one click unrolls it again.
+ page.locator('#dock-collapse').click();assert page.locator('#dock-token .token-scroll').is_visible() and not page.locator('#seek').is_visible()
+ assert dock.bounding_box()['width']<160
+ page.locator('#dock-token').click();assert page.locator('#seek').is_visible() and not page.locator('#dock-token').is_visible()
  route('commute');assert dock.is_visible() and page.locator('#play').get_attribute('aria-label')=='暂停'
  assert dock.get_attribute('data-origin')=='study' and page.locator('#player-return').get_attribute('href').startswith('#/room/')
  route('notebook');assert dock.is_visible()
@@ -289,7 +308,7 @@ with sync_playwright() as p:
  def invalid_backup(field,value,message):
   candidate=json.loads(json.dumps(backup))
   if field=='words':candidate[field]=value
-  else:candidate['sessions']['alice-1'][field]=value
+  else:candidate['sessions']['c04-19'][field]=value
   invalid.append((candidate,message))
  invalid.append(({'version':0},'备份格式不正确'))
  invalid_backup('companion','yes','听读选项无效')
@@ -298,7 +317,7 @@ with sync_playwright() as p:
  invalid_backup('marks',[{'start':80,'end':80,'paragraph':2}],'标记时间无效')
  invalid_backup('marks',[{'start':79,'end':81,'paragraph':len(CHAPTERS[0]['paragraphs'])}],'标记时间无效')
  invalid_backup('marks',[{'start':79,'end':81,'paragraph':2}]*2,'标记时间无效')
- invalid_backup('words',['book','book'],'生词记录无效')
+ invalid_backup('words',['sun','sun'],'生词记录无效')
  invalid_backup('words',['<script>'],'生词记录无效')
  for candidate,message in invalid:
   page.locator('#toast').evaluate('e=>e.hidden=true')
@@ -320,11 +339,11 @@ with sync_playwright() as p:
  restored=page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}'))")
  assert restored['words']==backup['words']
  assert restored['wordContexts']==backup['wordContexts']
- assert restored['sessions']['alice-1']['companion']==backup['sessions']['alice-1']['companion']
- assert restored['sessions']['alice-1']['marks']==backup['sessions']['alice-1']['marks']
- assert restored['sessions']['alice-1']['drafts']==backup['sessions']['alice-1']['drafts']
+ assert restored['sessions']['c04-19']['companion']==backup['sessions']['c04-19']['companion']
+ assert restored['sessions']['c04-19']['marks']==backup['sessions']['c04-19']['marks']
+ assert restored['sessions']['c04-19']['drafts']==backup['sessions']['c04-19']['drafts']
  page.locator('#toast').wait_for(state='hidden')
- route('room/alice-1');stage(1)
+ route('room/c04-19');stage(1)
  assert page.locator('[data-action="next"]').bounding_box()['y']+page.locator('[data-action="next"]').bounding_box()['height'] < page.locator('#player').bounding_box()['y']
  page.screenshot(path=str(R/'qa/screenshots/room-desktop.png'),full_page=True)
  route('notebook');page.screenshot(path=str(R/'qa/screenshots/notebook-desktop.png'),full_page=True)
@@ -332,10 +351,10 @@ with sync_playwright() as p:
  # Real narrow layouts, each practice stage and dictionaries, with keyboard controls.
  for width in [320,390,768]:
   page.set_viewport_size({'width':width,'height':844})
-  for path in ['', 'ui', 'library','catalog','story/wilde-2','room/alice-1','notebook','notebook?view=attempts','about']:
+  for path in ['', 'ui', 'library','catalog','story/c05-18','room/c04-19','notebook','notebook?view=attempts','about']:
    route(path);assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,path)
    if width==390:page.screenshot(path=str(R/f'qa/screenshots/{path.split("/")[0].replace('?view=','-')}-mobile.png'),full_page=True)
-  route('room/alice-1')
+  route('room/c04-19')
   for n in range(4):
    stage(n)
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,'stage',n)
@@ -349,21 +368,21 @@ with sync_playwright() as p:
     if n==1:full_text()
     if n==3:page.locator('[data-action="reveal"]').click()
     assert_gloss('.room-content')
-    token=page.locator('.room-content .word-token[data-word="book"]').first
-    word_mode();token.focus();page.keyboard.press('Enter');word_dialog('book')
+    token=page.locator('.room-content .word-token[data-word="sun"]').first
+    word_mode();token.focus();page.keyboard.press('Enter');word_dialog('sun')
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,'word-dialog',n)
     assert page.locator('#word-dialog').evaluate('(e)=>e.getBoundingClientRect().right<=innerWidth && e.getBoundingClientRect().left>=0')
     page.keyboard.press('Escape')
-    page.wait_for_function('document.activeElement.dataset.word==="book"')
+    page.wait_for_function('document.activeElement.dataset.word==="sun"')
    if width==390:page.screenshot(path=str(R/f'qa/screenshots/room-stage-{n}-mobile.png'),full_page=True)
   stage(1)
   full_text()
-  word_mode();page.locator('.word-token[data-word="round"]').first.click();word_dialog('round')
+  word_mode();page.locator(f'.word-token[data-word="{LONG_WORD}"]').first.click();word_dialog(LONG_WORD)
   assert page.locator('#word-dialog').evaluate('e=>e.scrollWidth<=e.clientWidth'),(width,'long dictionary entry')
   page.keyboard.press('Escape')
   page.locator('.room-tools').evaluate('e=>e.open=true')
   page.locator('[data-action="vocabulary"]').click()
-  assert page.locator('#vocabulary-content [data-word="book"]').is_visible()
+  assert page.locator('#vocabulary-content [data-word="sun"]').is_visible()
   assert page.locator('#vocabulary-dialog').evaluate('e=>e.scrollWidth<=e.clientWidth'),(width,'vocabulary')
   page.keyboard.press('Escape')
  route('ui');page.locator('[data-action="open-ui-dialog"]').click()
@@ -374,11 +393,11 @@ with sync_playwright() as p:
  assert page.locator('[data-carousel-slide="0"] .pick-seal').evaluate("e=>getComputedStyle(e).animationName")=='none'
  page.emulate_media(reduced_motion='reduce')
  # Removing a saved word removes every inline gloss, including retained prose.
- route('room/alice-1');stage(1)
+ route('room/c04-19');stage(1)
  full_text()
  page.locator('.room-tools').evaluate('e=>e.open=true')
  page.locator('[data-action="vocabulary"]').focus();page.keyboard.press('Enter')
- page.locator('#vocabulary-content [data-word="book"]').focus();page.keyboard.press('Enter')
+ page.locator('#vocabulary-content [data-word="sun"]').focus();page.keyboard.press('Enter')
  page.locator('[data-action="toggle-word"]').click()
  assert page.locator('[data-action="toggle-word"]').inner_text()=='收录生词'
  page.keyboard.press('Escape')
@@ -386,10 +405,10 @@ with sync_playwright() as p:
  page.wait_for_function('document.activeElement.closest("#vocabulary-dialog")!==null && document.activeElement.textContent==="关闭生词本"')
  page.keyboard.press('Escape')
  page.wait_for_function('document.activeElement.dataset.action==="vocabulary"')
- for path,selector in [('room/alice-1','.room-content'),('room/alice-1?passage=0','.room-content'),('notebook','.clipping'),('notebook?view=attempts','.attempt-list'),('notebook?view=notes','.saved-notes')]:
+ for path,selector in [('room/c04-19','.room-content'),('room/c04-19?passage=0','.room-content'),('notebook','.clipping'),('notebook?view=attempts','.attempt-list'),('notebook?view=notes','.saved-notes')]:
   route(path)
-  assert page.locator(selector+' .word-token[data-word="book"]').count()>0,path
-  assert page.locator(selector+' .word-token[data-word="book"] rt').count()==0,path
+  assert page.locator(selector+' .word-token[data-word="sun"]').count()>0,path
+  assert page.locator(selector+' .word-token[data-word="sun"] rt').count()==0,path
  page.reload();page.wait_for_selector('main h1')
  assert page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).words")==[]
  assert page.evaluate(f"JSON.parse(localStorage.getItem('{KEY}')).wordContexts")==[]
@@ -398,7 +417,8 @@ with sync_playwright() as p:
  migration=browser.new_context();m= migration.new_page()
  old=json.dumps({'version':1,'stage':2,'position':52,'note':'old note'})
  m.add_init_script(f"localStorage.setItem('between_listening_v1',{json.dumps(old)});localStorage.setItem('between_multipath_v03','legacy');")
- m.goto(url+'#/room/alice-1');m.wait_for_selector('.room-layout')
+ # Version 1 had one record; migration assigns it to the first catalog entry.
+ m.goto(url+f"#/room/{CHAPTERS[0]['id']}");m.wait_for_selector('.room-layout')
  assert m.locator('button[data-stage="2"]').get_attribute('aria-current')=='step'
  m.locator('button[data-stage="1"]').click()
  if m.locator('#confirm-read').is_visible():m.locator('[data-action="confirm-read"]').click()
@@ -414,9 +434,9 @@ with sync_playwright() as p:
  assert m.locator('#storage-warning').is_visible()
  assert not errors,errors
  assert not network,network
- assert meaning_paragraphs==1195
- assert companion_ranges==93
- assert synced_paragraphs==1114
+ assert meaning_paragraphs==sum(len(c['paragraphs']) for c in CHAPTERS)
+ assert companion_ranges==sum(len(EDITORIAL[c['id']]['groups']) for c in CHAPTERS)
+ assert synced_paragraphs==sum(t is not None for c in CHAPTERS for t in TIMINGS[c['id']]['paragraphs'])
  (R/'qa/reports/browser-report.json').write_text(json.dumps({'nativeFile':True,'chaptersPlayed':len(CHAPTERS),'stagePaths':len(CHAPTERS)*4,'routes':9,'landingCreatesNoSession':True,'scrollJourney':True,'reducedMotion':True,'componentDialog':True,'catalogFilters':True,'notebookViews':3,'viewports':[320,390,768,1440],'practiceStagesAtEachViewport':4,'keyboardStageAndDialogFocus':True,'nativeStorage':True,'historicalFirstAttemptFixturePreserved':True,'summariesWithin100Chars':len(CHAPTERS),'companionCaptionsWithin30Chars':companion_ranges,'companionRangesChecked':companion_ranges,'actualCompanionTransitions':companion_switches,'marksSharedAndRestored':True,'contextGlossSurfaces':['full-transcript','repeat','memorization','clips','originalInAttempts'],'personalTextHasNoInferredGloss':True,'vocabularyRemovalPropagates':True,'fullDictionarySenses':True,'recommendedPassagesPlayed':recommended_played,'rangeAutoStop':True,'completeSourceMeaningPairsChecked':meaning_paragraphs,'syncedParagraphs':synced_paragraphs,'invalidImportsRejected':len(invalid),'importCancelButtonsAndEscape':True,'importsValidatedAndConfirmed':True,'legacyMigration':True,'runtimeNetworkRequests':network,'errors':errors,'realDeviceApproved':False,'humanListeningApproved':False},indent=2)+'\n')
  browser.close()
 print(f'PASS: {len(CHAPTERS)} local audio files, {len(CHAPTERS)*4} stage paths, {companion_ranges} companion ranges, {recommended_played} memorization audio samples, {meaning_paragraphs} full meanings, {synced_paragraphs} synchronized paragraphs, historical fixtures, vocabulary, protected imports, offline and responsive checks.')

@@ -1,3 +1,5 @@
+// 速度只给七档，围绕原速上下各三档。
+export const SPEEDS = [0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3];
 export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   const audio = new Audio();
   audio.preload = "metadata";
@@ -297,7 +299,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       return { volume: audio.volume, muted: audio.muted };
     },
     rate(value) {
-      if ([0.75, 1, 1.25, 1.5].includes(value)) {
+      if (SPEEDS.includes(value)) {
         sampleListening();
         audio.playbackRate = value;
         if (listenSample) listenSample.rate = value;

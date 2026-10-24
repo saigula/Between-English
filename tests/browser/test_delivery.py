@@ -49,13 +49,13 @@ def session(**values):
 
 
 def history():
-    return {'version': 2, 'active': 'alice-1', 'words': ['book'],
+    return {'version': 2, 'active': 'c04-19', 'words': ['sun'],
             'sessions': {
-                'alice-1': session(note='A book, kept in a personal note.'),
-                'alice-2': session(stage=3, drafts={
-                    '0': {'first': 'A book, my first saved attempt.',
-                          'current': 'A book, my revised saved attempt.'}})},
-            'clips': [{'chapter': 'wilde-1', 'paragraph': 0}]}
+                'c04-19': session(note='A sun, kept in a personal note.'),
+                'c05-18': session(stage=3, drafts={
+                    '0': {'first': 'A sun, my first saved attempt.',
+                          'current': 'A sun, my revised saved attempt.'}})},
+            'clips': [{'chapter': 'c09-01', 'paragraph': 0}]}
 
 
 def saved(page):
@@ -146,24 +146,24 @@ def check_initial_and_player(browser, base):
     assert page.locator('[data-library-carousel]').count() == 1
     assert page.locator('[data-carousel-slide]').count() == 5
     assert page.locator('.chapter-card, #library-filter').count() == 0
-    route(page, 'story/alice-1', 'story/alice-1')
+    route(page, 'story/c04-19', 'story/c04-19')
     assert content_requests(requests) == [], content_requests(requests)
     assert saved(page) is None
-    route(page, 'room/alice-1', 'room/alice-1')
+    route(page, 'room/c04-19', 'room/c04-19')
     assert page.locator('#note').count() == 0
     assert page.locator('button[data-stage="0"]').get_attribute('aria-current') == 'step'
     page.wait_for_function('Number(document.querySelector("#seek").max)>1')
-    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['alice-1'], DICTIONARY])
+    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c04-19'], DICTIONARY])
     page.locator('#play').click()
     page.wait_for_function('Number(document.querySelector("#seek").value)>0.3')
     before = float(page.locator('#seek').input_value())
     route(page, 'library', 'library')
     page.wait_for_function('(before)=>Number(document.querySelector("#seek").value)>before+.3', arg=before)
     assert page.locator('#play').get_attribute('aria-label') == '暂停'
-    route(page, 'room/alice-1', 'room/alice-1')
+    route(page, 'room/c04-19', 'room/c04-19')
     assert page.locator('#play').get_attribute('aria-label') == '暂停'
     page.locator('#play').click()
-    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['alice-1'], DICTIONARY])
+    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c04-19'], DICTIONARY])
     for path in requests:
         assert not path.endswith('.json'), path  # Manifest is compiled; no file:// fetch fallback.
     scripts = page.locator('script[src]').evaluate_all('(els)=>els.map(e=>e.getAttribute("src"))')
@@ -171,7 +171,7 @@ def check_initial_and_player(browser, base):
     assert any(re.search(r'app[.-][a-f0-9]{8,}\.js$', value) for value in scripts), scripts
     assert len(styles) == 1 and re.search(r'app[.-][a-f0-9]{8,}\.css$', styles[0]), styles
     cache_headers = {}
-    for asset in [scripts[0], styles[0], MANIFEST['chapters']['alice-1']['path'], MANIFEST['dictionary']['path']]:
+    for asset in [scripts[0], styles[0], MANIFEST['chapters']['c04-19']['path'], MANIFEST['dictionary']['path']]:
         response = page.request.get(urljoin(base, asset))
         assert response.status == 200 and response.headers.get('last-modified'), asset
         cached = page.request.get(urljoin(base, asset), headers={'If-Modified-Since': response.headers['last-modified']})
@@ -191,23 +191,23 @@ def check_delayed_navigation(browser, base):
     context, page, requests, errors = open_page(browser, base + '#/library')
     wait_route(page, 'library')
     pending = []
-    pattern = '**' + CHAPTER_PATHS['alice-1']
+    pattern = '**' + CHAPTER_PATHS['c04-19']
     page.route(pattern, lambda intercepted: pending.append(intercepted))
-    route(page, 'room/alice-1')
+    route(page, 'room/c04-19')
     page.wait_for_selector('main[aria-busy="true"]')
     page.wait_for_function('document.querySelector("main").getAttribute("aria-busy")==="true"')
     assert pending
     assert saved(page) is None
-    route(page, 'room/alice-2', 'room/alice-2')
+    route(page, 'room/c05-18', 'room/c05-18')
     current = state(page)
-    assert current['active'] == 'alice-2' and set(current['sessions']) == {'alice-2'}
+    assert current['active'] == 'c05-18' and set(current['sessions']) == {'c05-18'}
     pending.pop().fulfill(status=200, content_type='text/javascript',
-                         body=(DIST / MANIFEST['chapters']['alice-1']['path']).read_bytes())
+                         body=(DIST / MANIFEST['chapters']['c04-19']['path']).read_bytes())
     page.wait_for_timeout(250)
-    wait_route(page, 'room/alice-2')
+    wait_route(page, 'room/c05-18')
     current = state(page)
-    assert current['active'] == 'alice-2' and set(current['sessions']) == {'alice-2'}
-    assert page.locator('#track-title').get_attribute('href') == '#/room/alice-2'
+    assert current['active'] == 'c05-18' and set(current['sessions']) == {'c05-18'}
+    assert page.locator('#track-title').get_attribute('href') == '#/room/c05-18'
     report['http']['staleChapterCannotCommitRouteOrSession'] = True
     finish(context, errors)
 
@@ -233,23 +233,23 @@ def check_resource_failure(browser, base, kind, resource):
     wait_route(page, 'library')
     assert content_requests(requests) == [], content_requests(requests)
     started = time.monotonic()
-    route(page, 'room/alice-3')
+    route(page, 'room/c08-18')
     page.wait_for_selector('[data-action="retry-route"]')
     elapsed = time.monotonic() - started
     assert page.locator('main').get_attribute('aria-busy') != 'true'
     assert saved(page) == original, kind
-    assert 'alice-3' not in state(page)['sessions']
-    assert state(page)['active'] == 'alice-1'
+    assert 'c08-18' not in state(page)['sessions']
+    assert state(page)['active'] == 'c04-19'
     if kind == 'timeout':
         assert pending and 19 <= elapsed < 30, elapsed
         pending.pop().abort()
     page.unroute(pattern)
     page.locator('[data-action="retry-route"]').click()
-    wait_route(page, 'room/alice-3')
-    assert state(page)['active'] == 'alice-3'
-    assert state(page)['sessions']['alice-1'] == history()['sessions']['alice-1']
+    wait_route(page, 'room/c08-18')
+    assert state(page)['active'] == 'c08-18'
+    assert state(page)['sessions']['c04-19'] == history()['sessions']['c04-19']
     assert state(page)['clips'] == history()['clips']
-    assert state(page)['sessions']['alice-2']['drafts'] == history()['sessions']['alice-2']['drafts']
+    assert state(page)['sessions']['c05-18']['drafts'] == history()['sessions']['c05-18']['drafts']
     failure = {'kind': kind, 'path': resource}
     if kind == 'timeout': failure['elapsedSeconds'] = round(elapsed, 2)
     report['http'].setdefault('recoverableResourceFailures', []).append(failure)
@@ -261,14 +261,14 @@ def check_import_without_transcripts(browser, base):
     wait_route(page, 'about')
     assert content_requests(requests) == []
     valid = history()
-    count = len(BY_ID['alice-1']['paragraphs'])
-    valid['sessions']['alice-1']['passage'] = count - 1
-    valid['sessions']['alice-1']['marks'] = [{'start': 0, 'end': 1, 'paragraph': count - 1}]
-    valid['sessions']['alice-1']['drafts'][str(count - 1)] = {'first': 'Saved', 'current': 'Saved'}
-    valid['clips'] = [{'chapter': 'alice-1', 'paragraph': count - 1}]
+    count = len(BY_ID['c04-19']['paragraphs'])
+    valid['sessions']['c04-19']['passage'] = count - 1
+    valid['sessions']['c04-19']['marks'] = [{'start': 0, 'end': 1, 'paragraph': count - 1}]
+    valid['sessions']['c04-19']['drafts'][str(count - 1)] = {'first': 'Saved', 'current': 'Saved'}
+    valid['clips'] = [{'chapter': 'c04-19', 'paragraph': count - 1}]
     for boundary in ['passage', 'mark', 'draft', 'clip']:
         candidate = json.loads(json.dumps(valid))
-        saved_session = candidate['sessions']['alice-1']
+        saved_session = candidate['sessions']['c04-19']
         if boundary == 'passage': saved_session['passage'] = count
         elif boundary == 'mark': saved_session['marks'][0]['paragraph'] = count
         elif boundary == 'draft': saved_session['drafts'][str(count)] = saved_session['drafts'].pop(str(count - 1))
@@ -292,13 +292,13 @@ def check_import_without_transcripts(browser, base):
 def check_word_context_import(browser, base):
     original = json.dumps(history(), ensure_ascii=False)
     candidate = history()
-    candidate['wordContexts'] = [{'chapter': 'alice-1', 'paragraph': 0,
-        'word': 'bank', 'sourceQuote': 'on the bank',
-        'sourceSentence': BY_ID['alice-1']['paragraphs'][0],
+    candidate['wordContexts'] = [{'chapter': 'c04-19', 'paragraph': 0,
+        'word': 'angle', 'sourceQuote': 'at a low angle',
+        'sourceSentence': BY_ID['c04-19']['paragraphs'][0],
         'meaning': None, 'partOfSpeech': None, 'senseId': None, 'addedAt': 1}]
     invalid = json.loads(json.dumps(candidate))
-    invalid['wordContexts'][0].update(sourceQuote='bank of the moon',
-                                    sourceSentence='Alice sat at the bank of the moon.')
+    invalid['wordContexts'][0].update(sourceQuote='angle of the moon',
+                                    sourceSentence='She sat at the angle of the moon.')
     context, page, requests, errors = open_page(browser, base + '#/about', original)
     wait_route(page, 'about')
     assert content_requests(requests) == [] and saved(page) == original
@@ -306,7 +306,7 @@ def check_word_context_import(browser, base):
         'mimeType': 'application/json', 'buffer': json.dumps(invalid).encode()})
     page.wait_for_selector('#toast:not([hidden])')
     assert '语境生词记录无效' in page.locator('#toast').inner_text()
-    assert content_requests(requests) == [CHAPTER_PATHS['alice-1']]
+    assert content_requests(requests) == [CHAPTER_PATHS['c04-19']]
     assert not page.locator('#confirm-import').is_visible() and saved(page) == original
     page.locator('#import-file').set_input_files({'name': 'valid-context.json',
         'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
@@ -320,14 +320,14 @@ def check_word_context_import(browser, base):
                                                intentional=True)
     wait_route(page, 'about')
     assert content_requests(requests) == []
-    pattern = '**' + CHAPTER_PATHS['alice-1']
+    pattern = '**' + CHAPTER_PATHS['c04-19']
     page.route(pattern, lambda intercepted: intercepted.fulfill(status=404, body='missing'))
     page.locator('#import-file').set_input_files({'name': 'unavailable-context.json',
         'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
     page.wait_for_selector('#toast:not([hidden])')
     assert '内容文件无法读取' in page.locator('#toast').inner_text()
     assert not page.locator('#confirm-import').is_visible() and saved(page) == original
-    assert content_requests(requests) == [CHAPTER_PATHS['alice-1']]
+    assert content_requests(requests) == [CHAPTER_PATHS['c04-19']]
     page.unroute(pattern)
     page.locator('#import-file').set_input_files({'name': 'recovered-context.json',
         'mimeType': 'application/json', 'buffer': json.dumps(candidate).encode()})
@@ -337,8 +337,8 @@ def check_word_context_import(browser, base):
     page.wait_for_function('(key)=>JSON.parse(localStorage.getItem(key)).wordContexts?.length===1', arg=KEY)
     wait_route(page, 'about')
     assert state(page) == candidate
-    assert state(page)['sessions']['alice-2']['drafts']['0']['first'] == history()['sessions']['alice-2']['drafts']['0']['first']
-    assert content_requests(requests) == [CHAPTER_PATHS['alice-1'], CHAPTER_PATHS['alice-1']]
+    assert state(page)['sessions']['c05-18']['drafts']['0']['first'] == history()['sessions']['c05-18']['drafts']['0']['first']
+    assert content_requests(requests) == [CHAPTER_PATHS['c04-19'], CHAPTER_PATHS['c04-19']]
     report['http']['wordContextImport'] = {
         'loadsReferencedSourceBeforeConfirmation': True, 'inventedSourceRejectedWithoutWrite': True,
         'explicitConfirmationAndCancelProtection': True, 'missingSourceRejectedWithoutWrite': True,
@@ -354,21 +354,21 @@ def check_history_views(browser, base):
     assert content_requests(requests) == [] and saved(page) == original
     route(page, 'notebook?view=notes', 'notebook')
     assert 'personal note' in page.locator('.saved-notes').inner_text()
-    assert page.locator('.saved-notes [data-word="book"] rt').count() == 0
+    assert page.locator('.saved-notes [data-word="sun"] rt').count() == 0
     assert content_requests(requests) == [DICTIONARY]
     route(page, 'notebook?view=attempts', 'notebook')
     assert 'first saved attempt' in page.locator('.attempt-list').inner_text()
     page.locator('.attempt-card details').evaluate('(el)=>el.open=true')
-    assert original_text(page.locator('.attempt-card details p')) == BY_ID['alice-2']['paragraphs'][0]
-    assert content_requests(requests) == [DICTIONARY, CHAPTER_PATHS['alice-2']]
+    assert original_text(page.locator('.attempt-card details p')) == BY_ID['c05-18']['paragraphs'][0]
+    assert content_requests(requests) == [DICTIONARY, CHAPTER_PATHS['c05-18']]
     route(page, 'notebook?view=clips', 'notebook')
-    assert original_text(page.locator('.clipping blockquote')) == BY_ID['wilde-1']['paragraphs'][0]
-    assert content_requests(requests) == [DICTIONARY, CHAPTER_PATHS['alice-2'], CHAPTER_PATHS['wilde-1']]
+    assert original_text(page.locator('.clipping blockquote')) == BY_ID['c09-01']['paragraphs'][0]
+    assert content_requests(requests) == [DICTIONARY, CHAPTER_PATHS['c05-18'], CHAPTER_PATHS['c09-01']]
     assert saved(page) == original
     with page.expect_download() as pending:
         page.locator('[data-action="export-notes"]').click()
     text = Path(pending.value.path()).read_text()
-    assert 'personal note' in text and BY_ID['wilde-1']['paragraphs'][0] in text
+    assert 'personal note' in text and BY_ID['c09-01']['paragraphs'][0] in text
     report['http']['historyRestoredWithCatalogOnly'] = True
     report['http']['notebookOnlyLoadsReferencedTranscripts'] = content_requests(requests)
     finish(context, errors)
@@ -380,27 +380,27 @@ def check_export_snapshot_during_restore(browser, base):
     wait_route(page, 'notebook')
     assert content_requests(requests) == [DICTIONARY]
     pending = []
-    page.route('**' + CHAPTER_PATHS['wilde-1'], lambda intercepted: pending.append(intercepted))
-    with page.expect_request('**' + CHAPTER_PATHS['wilde-1']):
+    page.route('**' + CHAPTER_PATHS['c09-01'], lambda intercepted: pending.append(intercepted))
+    with page.expect_request('**' + CHAPTER_PATHS['c09-01']):
         page.locator('[data-action="export-notes"]').click()
     assert pending
     route(page, 'about', 'about')
     replacement = {'version': 2, 'active': None, 'sessions': {}, 'words': [],
-                   'clips': [{'chapter': 'alice-3', 'paragraph': 0}]}
+                   'clips': [{'chapter': 'c08-18', 'paragraph': 0}]}
     page.locator('#import-file').set_input_files({'name': 'replacement.json', 'mimeType': 'application/json',
                                                  'buffer': json.dumps(replacement).encode()})
     page.wait_for_selector('#confirm-import[open]')
     page.locator('[data-action="confirm-import"]').click()
-    page.wait_for_function('(key)=>JSON.parse(localStorage.getItem(key)).clips[0].chapter==="alice-3"', arg=KEY)
+    page.wait_for_function('(key)=>JSON.parse(localStorage.getItem(key)).clips[0].chapter==="c08-18"', arg=KEY)
     wait_route(page, 'about')
     assert state(page) == replacement
-    assert CHAPTER_PATHS['alice-3'] not in content_requests(requests)
+    assert CHAPTER_PATHS['c08-18'] not in content_requests(requests)
     with page.expect_download() as downloaded:
         pending.pop().fulfill(status=200, content_type='text/javascript',
-                             body=(DIST / MANIFEST['chapters']['wilde-1']['path']).read_bytes())
+                             body=(DIST / MANIFEST['chapters']['c09-01']['path']).read_bytes())
     exported = Path(downloaded.value.path()).read_text()
-    assert 'personal note' in exported and BY_ID['wilde-1']['paragraphs'][0] in exported
-    assert BY_ID['alice-3']['paragraphs'][0] not in exported
+    assert 'personal note' in exported and BY_ID['c09-01']['paragraphs'][0] in exported
+    assert BY_ID['c08-18']['paragraphs'][0] not in exported
     assert state(page) == replacement
     report['http']['exportKeepsSnapshotDuringImportRestore'] = True
     finish(context, errors)
@@ -416,8 +416,8 @@ def check_moved_file(browser):
         page.wait_for_selector('.landing-hero')
         assert saved(page) is None and content_requests(requests) == []
         assert page.locator('.seal-scene .seal').is_visible()
-        route(page, 'room/alice-1', 'room/alice-1')
-        assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['alice-1'], DICTIONARY])
+        route(page, 'room/c04-19', 'room/c04-19')
+        assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c04-19'], DICTIONARY])
         page.locator('#play').click()
         page.wait_for_function('Number(document.querySelector("#seek").value)>.3')
         page.locator('#play').click()
@@ -426,14 +426,14 @@ def check_moved_file(browser):
         page.locator('.room-tools > summary').click()
         page.locator('#note').fill('Moved offline record')
         page.locator('.full-transcript > summary').click()
-        assert page.locator('.paragraph').count() == len(BY_ID['alice-1']['paragraphs'])
+        assert page.locator('.paragraph').count() == len(BY_ID['c04-19']['paragraphs'])
         page.locator('#word-mode').click()
-        page.locator('.word-token[data-word="book"]').first.click()
-        assert page.locator('#word-title').inner_text() == 'book'
+        page.locator('.word-token[data-word="sun"]').first.click()
+        assert page.locator('#word-title').inner_text() == 'sun'
         page.keyboard.press('Escape')
         page.wait_for_function('!history.state?.betweenWord')
         page.reload()
-        wait_route(page, 'room/alice-1')
+        wait_route(page, 'room/c04-19')
         assert page.locator('#note').input_value() == 'Moved offline record'
         assert not [url for url in urls if url.startswith(('http:', 'https:'))]
         # Every file request is resolved against the copied artifact, never the source checkout.
@@ -460,9 +460,9 @@ try:
         check_initial_and_player(browser, base)
         check_delayed_navigation(browser, base)
         for kind in ['404', 'no-registration', 'connection-aborted']:
-            for resource in [CHAPTER_PATHS['alice-3'], DICTIONARY]:
+            for resource in [CHAPTER_PATHS['c08-18'], DICTIONARY]:
                 check_resource_failure(browser, base, kind, resource)
-        check_resource_failure(browser, base, 'timeout', CHAPTER_PATHS['alice-3'])
+        check_resource_failure(browser, base, 'timeout', CHAPTER_PATHS['c08-18'])
         check_import_without_transcripts(browser, base)
         check_word_context_import(browser, base)
         check_history_views(browser, base)

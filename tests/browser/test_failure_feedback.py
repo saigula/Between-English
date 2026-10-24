@@ -32,8 +32,8 @@ def stage(page, number):
 def legacy_fixture():
     # Historic text attempts are injected only into isolated native storage.
     # The current recording UI does not create or revise these text records.
-    return {'version': 2, 'active': 'alice-1', 'words': [], 'clips': [],
-            'sessions': {'alice-1': {
+    return {'version': 2, 'active': 'c01-23', 'words': [], 'clips': [],
+            'sessions': {'c01-23': {
                 'position': 0, 'stage': 0, 'note': 'The original isolated record.',
                 'passage': 0, 'events': [], 'marks': [], 'companion': False,
                 'showTranscript': True, 'drafts': {'0': {
@@ -54,15 +54,15 @@ with sync_playwright() as p:
         page.on('pageerror', lambda error: errors.append(str(error)))
         fixture = legacy_fixture()
         page.add_init_script(f'localStorage.setItem({json.dumps(KEY)}, {json.dumps(json.dumps(fixture))});')
-        page.goto(URL + '#/room/alice-1')
+        page.goto(URL + '#/room/c01-23')
         page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
         assert page.locator('#note').count() == 0
         stage(page, 1)
         page.wait_for_selector('#note', state='attached')
         page.locator('.room-tools > summary').click()
-        assert page.locator('#note').input_value() == fixture['sessions']['alice-1']['note']
+        assert page.locator('#note').input_value() == fixture['sessions']['c01-23']['note']
         expected = stored(page)
-        assert json.loads(expected)['sessions']['alice-1']['drafts'] == fixture['sessions']['alice-1']['drafts']
+        assert json.loads(expected)['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
 
         if fault == 'quota':
             # Fault only the native write boundary for this app's key. Reads,
@@ -86,7 +86,7 @@ with sync_playwright() as p:
             peer.wait_for_selector('.editor-pick')
             expected = peer.evaluate('''key => {
               const value = JSON.parse(localStorage.getItem(key));
-              value.sessions['alice-1'].note = 'Saved by the other isolated page.';
+              value.sessions['c01-23'].note = 'Saved by the other isolated page.';
               const raw = JSON.stringify(value);
               localStorage.setItem(key, raw);
               return raw;
@@ -117,9 +117,9 @@ with sync_playwright() as p:
             target = Path(directory) / 'backup.json'
             event.value.save_as(target)
             rescued = json.loads(target.read_text())
-        assert rescued['sessions']['alice-1']['note'] == unsaved_note
-        assert rescued['sessions']['alice-1']['drafts'] == fixture['sessions']['alice-1']['drafts']
-        assert rescued['clips'] == [{'chapter': 'alice-1', 'paragraph': 0}]
+        assert rescued['sessions']['c01-23']['note'] == unsaved_note
+        assert rescued['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
+        assert rescued['clips'] == [{'chapter': 'c01-23', 'paragraph': 0}]
         assert stored(page) == expected
         assert not errors, (fault, errors)
         context.close()
@@ -128,7 +128,7 @@ with sync_playwright() as p:
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
-    page.goto(URL + '#/room/alice-1')
+    page.goto(URL + '#/room/c01-23')
     page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
     stage(page, 1)
     page.wait_for_selector('#note', state='attached')
@@ -136,9 +136,9 @@ with sync_playwright() as p:
     page.locator('#note').fill('The original isolated record.')
     first = json.loads(stored(page))
     second = json.loads(stored(page))
-    first['sessions']['alice-1']['note'] = 'Slow file A must never replace the latest choice.'
-    second['sessions']['alice-1']['note'] = 'Latest file B was confirmed.'
-    second['clips'] = [{'chapter': 'alice-1', 'paragraph': 1}]
+    first['sessions']['c01-23']['note'] = 'Slow file A must never replace the latest choice.'
+    second['sessions']['c01-23']['note'] = 'Latest file B was confirmed.'
+    second['clips'] = [{'chapter': 'c01-23', 'paragraph': 1}]
     route(page, 'about')
     # Read the actual File data; delay only the result of the named first file.
     page.evaluate('''() => {
@@ -165,7 +165,7 @@ with sync_playwright() as p:
     page.locator('[data-action="confirm-import"]').click()
     page.wait_for_function('''key => {
       const state = JSON.parse(localStorage.getItem(key));
-      return state.sessions['alice-1'].note === 'Latest file B was confirmed.' &&
+      return state.sessions['c01-23'].note === 'Latest file B was confirmed.' &&
         !document.querySelector('#confirm-import').open;
     }''', arg=KEY)
     expected = stored(page)

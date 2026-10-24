@@ -10,6 +10,7 @@ import {
   toggleClip,
   sessionFor,
   paragraphCount,
+  retireMissing,
 } from "../../src/domain/session.js";
 import {
   toggleMark,
@@ -21,9 +22,23 @@ import {
   toggleWordContext,
   sourceQuoteFor,
 } from "../../src/domain/learning.js";
-import { createStorage, KEY } from "../../src/infrastructure/storage.js";
+import {
+  createStorage,
+  KEY,
+  ARCHIVE_KEY,
+} from "../../src/infrastructure/storage.js";
 import { parseRoute } from "../../src/app/router.js";
-const catalog = JSON.parse(readFileSync("data/chapters.json")).map((c) => ({
+// Archived LibriVox chapters stay as realistic record fixtures; the live catalog follows them.
+const archive = JSON.parse(readFileSync("data/archive/librivox-2026-10.json"));
+const fixtureChapters = () => [
+  ...structuredClone(archive.chapters),
+  ...JSON.parse(readFileSync("data/chapters.json")),
+];
+const fixtureEditorial = () => ({
+  ...archive.editorial,
+  ...JSON.parse(readFileSync("data/learning-editorial.json")),
+});
+const catalog = fixtureChapters().map((c) => ({
   ...c,
   duration: 1100,
 }));
@@ -209,21 +224,21 @@ test("catalog filters keep real duration boundaries and resume actual sessions o
       collection: "alice",
       title: "Rabbit",
       titleZh: "兔子",
-      duration: 900,
+      duration: 300,
     },
     {
       id: "b",
       collection: "wilde",
       title: "Giant",
       titleZh: "巨人",
-      duration: 1200,
+      duration: 450,
     },
     {
       id: "c",
       collection: "wilde",
       title: "Prince",
       titleZh: "王子",
-      duration: 1201,
+      duration: 451,
     },
   ];
   assert.deepEqual(
@@ -266,8 +281,8 @@ test("catalog filters keep real duration boundaries and resume actual sessions o
 test("editorial discovery filters combine without mutating the catalog", async () => {
   const { filterChapters } = await import("../../src/domain/library.js");
   const data = [
-    { id: "a", duration: 901, topic: "fantasy", difficulty: "challenging" },
-    { id: "b", duration: 600, topic: "fable", difficulty: "lighter" },
+    { id: "a", duration: 301, topic: "fantasy", difficulty: "challenging" },
+    { id: "b", duration: 200, topic: "fable", difficulty: "lighter" },
   ];
   assert.deepEqual(
     filterChapters(data, { sort: "shortest" }).map((c) => c.id),
@@ -419,12 +434,12 @@ test("every chapter retains new records, first recall and actual help events acr
 });
 
 test("context vocabulary preserves source and selected senses without changing legacy words", () => {
-  const chapters = JSON.parse(readFileSync("data/chapters.json"));
-  const editorial = JSON.parse(readFileSync("data/learning-editorial.json"));
+  const chapters = fixtureChapters();
+  const editorial = fixtureEditorial();
   const state = emptyState();
   state.words.push("bank");
   state.reviewPrompts = false;
-  for (const c of chapters) {
+  for (const c of chapters.filter((c) => editorial[c.id].contexts.length)) {
     const annotation = editorial[c.id].contexts[0];
     const entry = {
       chapter: c.id,
@@ -508,7 +523,7 @@ test("same word in different contexts never inherits another occurrence's meanin
 });
 
 test("real repeated words retain independent occurrence positions and immutable first recall", () => {
-  const chapters = JSON.parse(readFileSync("data/chapters.json"));
+  const chapters = fixtureChapters();
   const chapter = chapters[0];
   const paragraph = chapter.paragraphs[8];
   const offsets = [...paragraph.matchAll(/\bright\b/g)].map((m) => m.index);
@@ -646,7 +661,10 @@ test("every chapter has source-bound teaching tasks and explicit audio review st
       }
     }
   }
-  const alice = { ...chapters[0], learning: editorial["alice-1"] };
+  const alice = {
+    ...archive.chapters[0],
+    learning: archive.editorial["alice-1"],
+  };
   assert.match(contextFor(alice, 0, "bank").meaning, /河岸/);
   assert.match(contextFor(alice, 0, "having").partOfSpeech, /动词/);
   assert.match(contextFor(alice, 2, "watch").partOfSpeech, /名词/);
@@ -655,4 +673,52 @@ test("every chapter has source-bound teaching tasks and explicit audio review st
   assert.equal(contextFor(alice, 0, "having").inlineMeaning, "没事可做");
   assert.equal(contextFor(alice, 2, "watch").inlineMeaning, "手表");
   assert.equal(contextFor(alice, 0, "tired").inlineMeaning, "厌烦");
+});
+
+test("records of withdrawn chapters move to an archive without losing a byte", () => {
+  const live = catalog.filter((c) => !/^(alice|wilde)-/.test(c.id));
+  const old = emptyState();
+  old.active = "alice-1";
+  old.sessions["alice-1"] = { ...emptySession(), note: "旁注", position: 42 };
+  old.sessions[live[0].id] = { ...emptySession(), position: 7 };
+  old.clips.push({ chapter: "alice-1", paragraph: 0 });
+  old.clips.push({ chapter: live[0].id, paragraph: 0 });
+  old.words = ["rabbit"];
+  validateState(old, catalog);
+  assert.throws(() => validateState(old, live));
+  const raw = JSON.stringify(old);
+  const disk = memory({ [KEY]: raw });
+  const repo = createStorage(live, disk);
+  assert.equal(repo.blocked, false);
+  assert.match(repo.notice, /归档/);
+  assert.equal(repo.raw, raw);
+  assert.equal(repo.state.active, null);
+  assert.deepEqual(Object.keys(repo.state.sessions), [live[0].id]);
+  assert.deepEqual(
+    repo.state.retired.sessions["alice-1"],
+    old.sessions["alice-1"],
+  );
+  assert.deepEqual(repo.state.retired.clips, [old.clips[0]]);
+  assert.equal(repo.state.retired.active, "alice-1");
+  assert.deepEqual(repo.state.words, ["rabbit"]);
+  assert.equal(disk.getItem(KEY), raw, "nothing is written before a save");
+  assert(repo.save(repo.state));
+  assert.equal(disk.getItem(ARCHIVE_KEY), raw);
+  assert.deepEqual(createStorage(live, disk).state, repo.state);
+  // A second save never rewrites the pre-archive copy.
+  disk.setItem(ARCHIVE_KEY, "kept");
+  const again = createStorage(live, disk);
+  assert(again.save(again.state));
+  assert.equal(disk.getItem(ARCHIVE_KEY), "kept");
+  // Damage outside withdrawn chapters still blocks saving.
+  const broken = structuredClone(old);
+  broken.sessions[live[0].id].stage = 9;
+  const blocked = createStorage(
+    live,
+    memory({ [KEY]: JSON.stringify(broken) }),
+  );
+  assert.equal(blocked.blocked, true);
+  assert.equal(retireMissing(broken, live), null);
+  assert.equal(retireMissing(emptyState(), live), null);
+  assert.throws(() => validateState({ ...emptyState(), retired: [] }, live));
 });

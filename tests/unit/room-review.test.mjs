@@ -55,8 +55,14 @@ test("every chapter renders four focused stages with a memorization output and a
 });
 
 test("ordinary prose has no token tab stops and contextual glosses never use global short", () => {
-  const c = chapters[0];
-  c.learning = lessons[c.id];
+  // The archived Alice chapter keeps the editor-written context annotations used as a fixture.
+  const archive = JSON.parse(
+    readFileSync(
+      new URL("../../data/archive/librivox-2026-10.json", import.meta.url),
+    ),
+  );
+  const c = archive.chapters[0];
+  c.learning = archive.editorial[c.id];
   const text = c.paragraphs[0];
   const html = english(text, ["bank"], { bank: { short: "银行" } }, (w) => w, {
     chapter: c.id,

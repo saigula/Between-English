@@ -27,12 +27,18 @@ import {
   saveAttempt,
   toggleClip,
   validateState,
+  retireMissing,
   mergeListeningRange,
   hasListenedFully,
 } from "../domain/session.js";
 import { welcome } from "../features/welcome/views.js";
-import { commuteHub, commutePlayer } from "../features/commute/views.js";
-import { activeParagraph } from "../domain/learning.js";
+import {
+  commuteHub,
+  commutePlayer,
+  ferryPanel,
+  lotSlip,
+} from "../features/commute/views.js";
+import { activeParagraph, activeSentence } from "../domain/learning.js";
 import { setPref } from "../domain/session.js";
 import { mountMascots } from "./mascot.js";
 import { library, story, browse } from "../features/library/views.js";
@@ -78,7 +84,13 @@ export async function bootstrap() {
     commuteText = false,
     playOrigin = null,
     dockClosed = false,
-    dockPos = null;
+    dockCollapsed = false,
+    dockPos = null,
+    tokenPos = null,
+    ferryBoard = null,
+    ferryPages = {},
+    lastLot = null,
+    tipTimer;
   document.querySelector("#app").innerHTML = shell();
   const $ = (id) => document.getElementById(id);
   function notify(message) {
@@ -87,10 +99,17 @@ export async function bootstrap() {
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => ($("toast").hidden = true), 3500);
   }
+  // 归档提示留到第一次切换页面；暂停保存的警告则一直显示。
+  let notice = storage.notice;
+  function showStorage() {
+    $("storage-warning").hidden = !storage.blocked && !notice;
+    $("storage-warning").textContent = storage.blocked
+      ? storage.message
+      : notice;
+  }
   function save() {
     const saved = storage.save(state);
-    $("storage-warning").hidden = !storage.blocked;
-    $("storage-warning").textContent = storage.message;
+    showStorage();
     return saved;
   }
   const recorder = createRecorder(catalog, (recording, tick) => {
@@ -125,14 +144,21 @@ export async function bootstrap() {
       $("player-return").textContent =
         playOrigin === "commute" ? "回到船上 ↗" : "回到书斋 ↗";
       $("track-number").textContent = pad(status.chapter.number);
-      $("play").textContent = status.paused ? "播放" : "暂停";
+      $("play").dataset.state = status.paused ? "paused" : "playing";
       $("play").setAttribute("aria-label", status.paused ? "播放" : "暂停");
       $("seek").max = status.duration;
       $("seek").value = status.position;
       $("elapsed").textContent = time(status.position);
       $("duration").textContent = time(status.duration);
-      $("speed").value = status.rate;
-      $("loop").textContent = status.loop ? "整篇循环" : "循环关闭";
+      $("speed-now").textContent = `${status.rate.toFixed(1)}×`;
+      $("player")
+        .querySelectorAll("[data-rate]")
+        .forEach((b) =>
+          b.setAttribute(
+            "aria-pressed",
+            String(+b.dataset.rate === status.rate),
+          ),
+        );
       $("loop").setAttribute("aria-pressed", String(status.loop));
       $("playback-range").textContent = status.range
         ? `选段 ${time(status.range.start)}—${time(status.range.end)} · ${time(status.range.end - status.range.start)}`
@@ -187,13 +213,20 @@ export async function bootstrap() {
       toggle.setAttribute("aria-label", status.paused ? "播放" : "暂停");
       toggle.dataset.state = status.paused ? "paused" : "playing";
     }
-    const p = activeParagraph(chapter, status.position);
+    const sentence =
+      chapter.timing?.sentences?.[activeSentence(chapter, status.position)];
+    const p = sentence
+      ? sentence.paragraph
+      : activeParagraph(chapter, status.position);
+    const line = sentence ? sentence.text : chapter.paragraphs?.[p];
     const text = $("cp-line");
-    if (text && text.dataset.paragraph !== String(p)) {
+    const key = sentence ? `${p}:${sentence.start}` : String(p);
+    if (text && text.dataset.line !== key) {
+      text.dataset.line = key;
       text.dataset.paragraph = String(p);
       text.innerHTML =
-        p >= 0
-          ? englishFor(chapter.paragraphs[p], chapter, p)
+        p >= 0 && line
+          ? englishFor(line, chapter, p)
           : "<span>开场或停顿，原文稍后出现。</span>";
     }
     const s = sessionFor(state, chapter.id);
@@ -261,8 +294,89 @@ export async function bootstrap() {
     const quiet = state.muted || state.volume === 0;
     $("mute").setAttribute("aria-pressed", String(quiet));
     $("mute").setAttribute("aria-label", quiet ? "取消静音" : "静音");
-    $("mute").textContent = quiet ? "静音" : "音量";
+    $("mute").textContent = quiet ? "取消静音" : "静音";
+    $("player").dataset.quiet = String(quiet);
     $("volume").value = String(state.muted ? 0 : state.volume);
+  }
+  // 收起：书斋卷成奏折，行舟化作系在岸边的小船；点一下再展开。
+  function collapseDock(on) {
+    dockCollapsed = on;
+    $("loop-tip").hidden = true;
+    $("player").classList.toggle("is-collapsed", on);
+    $("player")
+      .querySelectorAll("details[open]")
+      .forEach((d) => (d.open = false));
+    placeDock();
+    (on ? $("dock-token") : $("dock-collapse")).focus({ preventScroll: true });
+  }
+  // 播放器浮在页面上，页脚末行只为真正挡住它的部分让位：
+  // 播放器靠在一侧且旁边还放得下一行字，就把字挪到旁边；否则才垫出播放器本身的高度。
+  function fitFooter() {
+    const dock = $("player");
+    const fine = document.querySelector(".footer-fine");
+    const body = document.body.style;
+    for (const name of ["--fine-l", "--fine-r", "--dock-pad"])
+      body.removeProperty(name);
+    if (dock.hidden || dock.parentElement !== $("app") || !fine) return;
+    const d = dock.getBoundingClientRect();
+    const f = fine.getBoundingClientRect();
+    if (
+      d.bottom < innerHeight - 18 - f.height ||
+      d.right < f.left ||
+      d.left > f.right
+    )
+      return;
+    if (d.left - f.left >= 220)
+      body.setProperty("--fine-r", `${Math.ceil(f.right - d.left + 12)}px`);
+    else if (f.right - d.right >= 220)
+      body.setProperty("--fine-l", `${Math.ceil(d.right - f.left + 12)}px`);
+    else
+      body.setProperty("--dock-pad", `${Math.ceil(innerHeight - d.top + 8)}px`);
+  }
+  new ResizeObserver(fitFooter).observe($("player"));
+  // 音量与播放工具一次只开一个；点到别处就合上。
+  $("player").addEventListener(
+    "toggle",
+    (e) => {
+      if (e.target.open)
+        $("player")
+          .querySelectorAll("details[open]")
+          .forEach((d) => d !== e.target && (d.open = false));
+    },
+    true,
+  );
+  function showTip(text, event, anchor) {
+    const box = anchor.getBoundingClientRect();
+    const tip = $("loop-tip");
+    tip.textContent = text;
+    tip.style.left = `${Math.round(event.clientX || box.left + box.width / 2)}px`;
+    tip.style.top = `${Math.round(event.clientY || box.top)}px`;
+    tip.hidden = false;
+    tip.classList.remove("is-shown");
+    void tip.offsetWidth;
+    tip.classList.add("is-shown");
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(() => (tip.hidden = true), 1400);
+  }
+  // 渡口签牌：亮起所选渡口，并把江面划到那里。
+  function showFerry(board, scroll) {
+    ferryBoard = board;
+    $("main")
+      .querySelectorAll("[data-action='ferry-board']")
+      .forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.dataset.board === board));
+        if (b.dataset.board === board)
+          b.parentElement.scrollLeft = b.offsetLeft - 16;
+      });
+    const landing = $(`ferry-${board}`);
+    if (!landing || !scroll) return;
+    const river = landing.closest(".ferry-river");
+    river.scrollTo({
+      left: landing.offsetLeft - 12,
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
+    });
   }
   function closeDock() {
     dockClosed = true;
@@ -270,31 +384,37 @@ export async function bootstrap() {
     document.body.classList.remove("has-player");
   }
   // 浮动播放器可以按住把手拖到任何位置；只在听读室之外生效。
+  // 展开的播放条与收起的小像各记各的位置，切换时互不挪动。
   function placeDock() {
     const dock = $("player");
-    if (!dockPos || dock.parentElement !== $("app")) {
+    const pos = dockCollapsed ? tokenPos : dockPos;
+    fitFooter();
+    if (!pos || dock.parentElement !== $("app")) {
       dock.style.removeProperty("left");
       dock.style.removeProperty("top");
       dock.classList.remove("is-moved");
       return;
     }
     const box = dock.getBoundingClientRect();
-    const x = Math.max(8, Math.min(innerWidth - box.width - 8, dockPos.x));
-    const y = Math.max(8, Math.min(innerHeight - box.height - 8, dockPos.y));
+    const x = Math.max(8, Math.min(innerWidth - box.width - 8, pos.x));
+    const y = Math.max(8, Math.min(innerHeight - box.height - 8, pos.y));
     const style = getComputedStyle(dock);
     dock.style.left = `${x - parseFloat(style.marginLeft || 0)}px`;
     dock.style.top = `${y - parseFloat(style.marginTop || 0)}px`;
     dock.classList.add("is-moved");
+    fitFooter();
   }
   // 按住播放器任意空白处都能拖动；按钮、进度条、音量与链接照常使用。
+  // 收起后的小像本身就是把手：移动超过 4 像素算拖动，否则松手即展开。
   $("player").addEventListener("pointerdown", (e) => {
     const dock = $("player");
     if (
       dock.parentElement !== $("app") ||
       e.button !== 0 ||
-      e.target.closest(
+      (e.target.closest(
         "button, a, input, select, summary, label, .player-options",
-      )
+      ) &&
+        !e.target.closest(".dock-token"))
     )
       return;
     const box = dock.getBoundingClientRect();
@@ -309,10 +429,17 @@ export async function bootstrap() {
         dock.classList.add("is-dragging");
       }
       ev.preventDefault();
-      dockPos = { x: ev.clientX - dx, y: ev.clientY - dy };
+      const at = { x: ev.clientX - dx, y: ev.clientY - dy };
+      if (dockCollapsed) tokenPos = at;
+      else dockPos = at;
       placeDock();
     };
     const end = () => {
+      // 拖动后紧跟的那次 click 不算展开。
+      if (dragging) {
+        addEventListener("click", swallow, true);
+        setTimeout(() => removeEventListener("click", swallow, true));
+      }
       dock.classList.remove("is-dragging");
       removeEventListener("pointermove", move);
       removeEventListener("pointerup", end);
@@ -322,6 +449,10 @@ export async function bootstrap() {
     addEventListener("pointerup", end);
     addEventListener("pointercancel", end);
   });
+  const swallow = (e) => {
+    e.stopPropagation();
+    e.preventDefault();
+  };
   addEventListener("resize", () => placeDock());
   function parkPlayer() {
     if ($("player").parentElement !== $("app"))
@@ -349,7 +480,7 @@ export async function bootstrap() {
               session: sessionFor(state, chapter.id),
               showText: commuteText,
             })
-          : commuteHub(context),
+          : commuteHub({ ...context, board: ferryBoard, pages: ferryPages }),
       library,
       catalog: browse,
       story,
@@ -375,6 +506,8 @@ export async function bootstrap() {
       }) ||
       `<section class="not-found"><h1 tabindex="-1">这条小路暂时走不通。</h1><p>篇目可能已调整，回书斋重新选一段。</p>${routeLink("library", "返回书斋", "button primary")}</section>`;
     seatPlayer();
+    const ferry = $("main").querySelector(".ferry-tabs [aria-pressed='true']");
+    if (ferry) showFerry(ferry.dataset.board, true);
     $("main").dataset.route = route.id
       ? `${route.name}/${route.id}`
       : route.name;
@@ -1122,7 +1255,47 @@ export async function bootstrap() {
     },
     back: () => player.jump(-10),
     forward: () => player.jump(10),
-    loop: () => player.loop(),
+    loop: (b, event) => {
+      player.loop();
+      showTip(
+        b.getAttribute("aria-pressed") === "true" ? "循环开启" : "循环关闭",
+        event,
+        b,
+      );
+    },
+    speed: (b) => player.rate(Number(b.dataset.rate)),
+    "collapse-player": () => collapseDock(true),
+    "expand-player": () => collapseDock(false),
+    "draw-lot": (b) => {
+      const pool = catalog.filter((c) => c.id !== lastLot);
+      const c = pool[Math.floor(Math.random() * pool.length)] || catalog[0];
+      lastLot = c.id;
+      b.classList.remove("is-shaking");
+      void b.offsetWidth;
+      b.classList.add("is-shaking");
+      b.querySelectorAll("[data-board]").forEach((i) =>
+        i.toggleAttribute("data-drawn", i.dataset.board === c.collection),
+      );
+      $("lot-slip").dataset.drawn = c.id;
+      $("lot-slip").innerHTML = lotSlip(
+        c,
+        collections.find((x) => x.id === c.collection),
+      );
+    },
+    "ferry-board": (b) => showFerry(b.dataset.board, true),
+    "ferry-page": (b) => {
+      const board = b.dataset.board;
+      ferryPages[board] = Number(b.dataset.page);
+      $(`ferry-${board}`).innerHTML = ferryPanel({
+        catalog,
+        collections,
+        state,
+        board,
+        page: ferryPages[board],
+      });
+      showFerry(board, true);
+      $(`ferry-${board}`).querySelector("a")?.focus({ preventScroll: true });
+    },
     export: () => {
       player.flush();
       download("between-backup.json", JSON.stringify(state, null, 2));
@@ -1312,8 +1485,12 @@ export async function bootstrap() {
       $("main").querySelector("h1")?.focus();
       return;
     }
+    if (!event.target.closest(".player-pop"))
+      $("player")
+        .querySelectorAll("details[open]")
+        .forEach((d) => (d.open = false));
     const b = event.target.closest("[data-action]");
-    if (b) handlers[b.dataset.action]?.(b);
+    if (b) handlers[b.dataset.action]?.(b, event);
   });
   document.addEventListener("input", (event) => {
     const el = event.target;
@@ -1387,7 +1564,6 @@ export async function bootstrap() {
       $("word-content").querySelector('[data-action="toggle-word"]').disabled =
         !event.target.value && !savedContext();
     }
-    if (event.target.id === "speed") player.rate(Number(event.target.value));
     if (event.target.id === "passage") {
       sessionFor(state, chapter.id).passage = Number(event.target.value);
       revealed = false;
@@ -1510,7 +1686,14 @@ export async function bootstrap() {
     $("confirm-import").close();
     try {
       if (file.size > 5_000_000) throw Error("备份超过 5 MB，未导入");
-      const parsed = validateState(JSON.parse(await file.text()), catalog);
+      const data = JSON.parse(await file.text());
+      let parsed;
+      try {
+        parsed = validateState(data, catalog);
+      } catch (error) {
+        parsed = retireMissing(data, catalog);
+        if (!parsed) throw error;
+      }
       if (request !== importRequest) return;
       await Promise.all(
         [
@@ -1566,8 +1749,8 @@ export async function bootstrap() {
       recorder.stop();
     }
   });
-  $("storage-warning").hidden = !storage.blocked;
-  $("storage-warning").textContent = storage.message;
+  showStorage();
+  addEventListener("hashchange", () => (notice = ""), { once: true });
   applyTheme();
   mountMascots();
   applyMascot();
