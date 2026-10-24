@@ -1,6 +1,6 @@
 """Import the nine 2026-10-19 manuscripts with their bundled Edge TTS narration.
 
-Development-only. Reads each manuscript folder (en-narration.txt, 中英對照.md, 制作說明.md),
+Development-only. Reads each manuscript folder (en-narration.txt, 中英对照.md, 制作说明.md),
 the generated MP3 and its edge-tts sentence SRT, and pipeline/new-nine-editorial.json.
 English text is used exactly as written; timings come from the SRT cues, never estimated.
 The previous LibriVox entries are moved, unchanged, into data/archive/ so no text is lost.
@@ -10,7 +10,7 @@ import hashlib, json, re, subprocess, sys
 from align_content import review_records, REVIEW_VERSION
 
 R = Path(__file__).resolve().parents[1]
-DRAFTS = R / 'assets/八大分類內容創作規範/新稿八篇'
+DRAFTS = R / 'assets/八大分类内容创作规范/新稿八篇'
 AUDIO = 'assets/audio/listening'
 ARCHIVE = R / 'data/archive/librivox-2026-10.json'
 VOICE = 'en-GB-SoniaNeural'
@@ -18,17 +18,17 @@ RATE = '-5%'
 TOOL = 'edge-tts 7.3.1'
 
 CATEGORIES = {
-    'C01': ('人物與真實故事', 'Real People & True Stories', '事實可核查的真實人物或真實事件', 'dianlan', 'true'),
-    'C02': ('創意故事', 'Creative Stories', '精心創作的虛構情節、幽默、懸疑與反轉', 'dianlan', 'fiction'),
-    'C03': ('知識科普', 'Knowledge & Explainers', '解釋清楚一個可驗證的知識問題', 'yanzhi', 'explainer'),
-    'C04': ('地理與旅行', 'Geography & Travel', '真實世界的地點、地貌、文化和旅行經驗', 'yanzhi', 'explainer'),
-    'C05': ('心理與成長', 'Mind & Personal Growth', '理解心理機制，訓練可行的習慣', 'yanzhi', 'explainer'),
-    'C06': ('大自然', 'Nature & Living World', '認識自然生命、環境與生態過程', 'yanzhi', 'explainer'),
-    'C07': ('科技與未來', 'Technology & the Future', '理解真實技術及其發展、挑戰和未來可能', 'yanzhi', 'explainer'),
-    'C08': ('藝術與創意', 'Arts & Creativity', '認識創造方法、美學思路和設計實踐', 'yanzhi', 'explainer'),
-    'C09': ('神話、寓言與經典', 'Myths, Fables & Classics', '有明確出處、流傳已久的故事的重述與解讀', 'dianlan', 'myth'),
+    'C01': ('人物与真实故事', 'Real People & True Stories', '事实可核查的真实人物或真实事件', 'dianlan', 'true'),
+    'C02': ('创意故事', 'Creative Stories', '精心创作的虚构情节、幽默、悬疑与反转', 'dianlan', 'fiction'),
+    'C03': ('知识科普', 'Knowledge & Explainers', '解释清楚一个可验证的知识问题', 'yanzhi', 'explainer'),
+    'C04': ('地理与旅行', 'Geography & Travel', '真实世界的地点、地貌、文化和旅行经验', 'yanzhi', 'explainer'),
+    'C05': ('心理与成长', 'Mind & Personal Growth', '理解心理机制，训练可行的习惯', 'yanzhi', 'explainer'),
+    'C06': ('大自然', 'Nature & Living World', '认识自然生命、环境与生态过程', 'yanzhi', 'explainer'),
+    'C07': ('科技与未来', 'Technology & the Future', '理解真实技术及其发展、挑战和未来可能', 'yanzhi', 'explainer'),
+    'C08': ('艺术与创意', 'Arts & Creativity', '认识创造方法、美学思路和设计实践', 'yanzhi', 'explainer'),
+    'C09': ('神话、寓言与经典', 'Myths, Fables & Classics', '有明确出处、流传已久的故事的重述与解读', 'dianlan', 'myth'),
 }
-# Editorial target 4/5 from each 制作說明 (not CEFR) mapped onto the app's three reading-load labels.
+# Editorial target 4/5 from each 制作说明 (not CEFR) mapped onto the app's three reading-load labels.
 DIFFICULTY = {'4': 'lighter', '5': 'layered'}
 
 
@@ -44,7 +44,7 @@ def field(card, name):
 
 def manuscript(folder):
     title, *paragraphs = blocks((folder / 'en-narration.txt').read_text())
-    bilingual = (folder / '中英對照.md').read_text()
+    bilingual = (folder / '中英对照.md').read_text()
     pairs = re.split(r'\n\*\*(\d+)\.\*\*\s*', bilingual)
     english, chinese = [], []
     for i in range(1, len(pairs), 2):
@@ -52,15 +52,15 @@ def manuscript(folder):
         en, zh = blocks(pairs[i + 1])
         english.append(en)
         chinese.append(zh)
-    assert english == paragraphs, f'{folder.name}: 中英對照 English differs from en-narration.txt'
+    assert english == paragraphs, f'{folder.name}: 中英对照 English differs from en-narration.txt'
     heading = bilingual.splitlines()[0].removeprefix('# ')
     title_zh, title_en = heading.split('｜')
     assert title_en == title, 'Title mismatch'
-    card = (folder / '制作說明.md').read_text()
+    card = (folder / '制作说明.md').read_text()
     return {'title': title, 'titleZh': title_zh, 'paragraphs': paragraphs, 'meanings': chinese,
-            'hook': field(card, '獨特鉤子'), 'retell': field(card, '聽完能複述的一句話'),
-            'level': re.search(r'難度 (\d)', field(card, '篇幅 / 難度')).group(1),
-            'length': field(card, '篇幅 / 難度').split(' ')[0], 'status': field(card, '虛構狀態')}
+            'hook': field(card, '独特钩子'), 'retell': field(card, '听完能复述的一句话'),
+            'level': re.search(r'难度 (\d)', field(card, '篇幅 / 难度')).group(1),
+            'length': field(card, '篇幅 / 难度').split(' ')[0], 'status': field(card, '虚构状态')}
 
 
 def cues(path):
@@ -127,8 +127,8 @@ def main():
         assert not ARCHIVE.exists(), 'Archive already exists; refusing to overwrite'
         ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
         ARCHIVE.write_text(json.dumps({
-            'note': '2026-10-23 從應用目錄移出的 LibriVox 篇目。英文正文、編輯注釋、時間軸與來源記錄原樣保留；'
-                    '對應錄音已按用戶要求從應用中移除。逐段中文釋義仍在 data/meanings/<id>.json。',
+            'note': '2026-10-23 从应用目录移出的 LibriVox 篇目。英文正文、编辑注释、时间轴与来源记录原样保留；'
+                    '对应录音已按用户要求从应用中移除。逐段中文释义仍在 data/meanings/<id>.json。',
             'collections': [b for b in collections if b['id'] in ('alice', 'wilde')],
             'chapters': legacy,
             'editorial': {k: v for k, v in editorial.items() if k in ids},
@@ -165,15 +165,15 @@ def main():
         sections = [{'from': g['from'], 'to': g['to'], 'start': paragraphs[g['from']]['start'],
                      'end': paragraphs[g['to'] - 1]['end']} for g in groups]
         if not any(b['id'] == cid[:3] for b in collections):
-            collections.append({'id': cid[:3], 'title': name, 'titleEn': name_en, 'author': '句間原創',
+            collections.append({'id': cid[:3], 'title': name, 'titleEn': name_en, 'author': '句间原创',
                                 'label': code, 'description': scope, 'tone': colour,
                                 'edition': code[1:], 'textSource': f'project:{folder.relative_to(R)}',
                                 'audioSource': f'project:{AUDIO}'})
         entry = {'id': cid, 'number': number, 'title': draft['title'], 'titleZh': draft['titleZh'],
                  'description': draft['hook'], 'paragraphs': draft['paragraphs'], 'collection': cid[:3],
-                 'duration': length, 'audio': audio, 'reader': f'AI 合成語音 · Microsoft {VOICE}',
+                 'duration': length, 'audio': audio, 'reader': f'AI 合成语音 · Microsoft {VOICE}',
                  'tone': colour, 'topic': topic, 'difficulty': DIFFICULTY[draft['level']],
-                 'difficultyNote': f'編輯目標難度 {draft["level"]}（非 CEFR）· {draft["length"]} · {draft["status"]}'}
+                 'difficultyNote': f'编辑目标难度 {draft["level"]}（非 CEFR）· {draft["length"]} · {draft["status"]}'}
         chapters = [c for c in chapters if c['id'] != cid] + [entry]
         passage = {'id': f'{cid}-p{notes["passage"]["paragraph"] + 1}', **notes['passage']}
         editorial[cid] = {'summary': draft['retell'], 'groups': groups, 'sourceVersion': REVIEW_VERSION,
@@ -186,7 +186,7 @@ def main():
                         'paragraphReviews': review_records(paragraphs), 'groupReviews': review_records(sections)}
         (R / 'data/meanings' / f'{cid}.json').write_text(json.dumps(
             {'chapter': cid, 'kind': 'project-paragraph-meaning', 'textSha256': text_hash,
-             'source': str((folder / '中英對照.md').relative_to(R)), 'paragraphs': draft['meanings']},
+             'source': str((folder / '中英对照.md').relative_to(R)), 'paragraphs': draft['meanings']},
             ensure_ascii=False, indent=2) + '\n')
         sources['recordings'] = [s for s in sources['recordings'] if s['id'] != cid] + [{
             'id': cid, 'path': audio, 'source': f'project:{(folder / "en-narration.txt").relative_to(R)}',

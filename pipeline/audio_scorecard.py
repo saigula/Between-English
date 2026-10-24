@@ -137,11 +137,11 @@ def articulation_wpm(chapter_id, chapters, timings):
 
 
 def to_markdown(rows, title):
-    cols = [("file", "文件"), ("duration_s", "時長(s)"), ("sample_rate", "採樣率"),
-            ("channels", "聲道"), ("integrated_lufs", "響度LUFS"), ("lra_lu", "LRA"),
+    cols = [("file", "文件"), ("duration_s", "时长(s)"), ("sample_rate", "采样率"),
+            ("channels", "声道"), ("integrated_lufs", "响度LUFS"), ("lra_lu", "LRA"),
             ("true_peak_dbfs", "真峰值dBFS"), ("noise_floor_db", "底噪dB"),
-            ("snr_est_db", "信噪估計dB"), ("pauses_ge_2s", "≥2s停頓"),
-            ("clipped_fraction", "削波比例"), ("wpm", "語速wpm"), ("grade", "評級")]
+            ("snr_est_db", "信噪估计dB"), ("pauses_ge_2s", "≥2s停顿"),
+            ("clipped_fraction", "削波比例"), ("wpm", "语速wpm"), ("grade", "评级")]
     cols = [c for c in cols if any(c[0] in r for r in rows)]
     lines = [f"# {title}", "",
              "| " + " | ".join(c[1] for c in cols) + " |",

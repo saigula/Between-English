@@ -1,36 +1,36 @@
 {
   "c01-23": {
-    "summary": "青蒿素不是古方直接給出的答案，而是一個可檢驗的細節加上大量試驗與團隊工作的結果。",
+    "summary": "青蒿素不是古方直接给出的答案，而是一个可检验的细节加上大量试验与团队工作的结果。",
     "groups": [
       {
         "from": 0,
         "to": 3,
-        "gist": "一句古方，和接下任務的屠呦呦"
+        "gist": "一句古方，和接下任务的屠呦呦"
       },
       {
         "from": 3,
         "to": 8,
-        "gist": "瘧疾、523項目與一次次失敗"
+        "gist": "疟疾、523项目与一次次失败"
       },
       {
         "from": 8,
         "to": 11,
-        "gist": "重讀「不加熱」，改用低溫乙醚"
+        "gist": "重读「不加热」，改用低温乙醚"
       },
       {
         "from": 11,
         "to": 14,
-        "gist": "線索不是答案：191號樣品與試藥"
+        "gist": "线索不是答案：191号样品与试药"
       },
       {
         "from": 14,
         "to": 17,
-        "gist": "眾人之功、功勞討論與諾貝爾獎"
+        "gist": "众人之功、功劳讨论与诺贝尔奖"
       },
       {
         "from": 17,
         "to": 20,
-        "gist": "今天的抗藥性：線索是研究的開始"
+        "gist": "今天的抗药性：线索是研究的开始"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -40,20 +40,20 @@
       {
         "id": "c01-23-p8",
         "paragraph": 7,
-        "title": "結果總不穩定",
-        "objective": "用短句說清「一次有效、再試變弱」為什麼還不算藥。",
-        "rationale": "本段用一連串短句推進：發現、希望、重複、落空，最後落到一個判斷，適合整段背誦。",
+        "title": "结果总不稳定",
+        "objective": "用短句说清「一次有效、再试变弱」为什么还不算药。",
+        "rationale": "本段用一连串短句推进：发现、希望、重复、落空，最后落到一个判断，适合整段背诵。",
         "structure": "At first, it looked promising. → But when the team repeated the experiment, ... → A plant that works once and fails the next time is not yet a medicine.",
-        "listening": "聽 But 之後語氣的轉折，以及 not yet a medicine / only a question 兩處收束的重音。",
+        "listening": "听 But 之后语气的转折，以及 not yet a medicine / only a question 两处收束的重音。",
         "phrases": [
           {
             "quote": "The results would not stay still",
-            "meaning": "結果總不穩定"
+            "meaning": "结果总不稳定"
           }
         ],
         "question": {
-          "prompt": "為什麼說青蒿此時「還不是藥」？",
-          "answer": "第一次試驗有效，重複時效果卻弱得多，結果不穩定，所以只是一個問題。",
+          "prompt": "为什么说青蒿此时「还不是药」？",
+          "answer": "第一次试验有效，重复时效果却弱得多，结果不稳定，所以只是一个问题。",
           "evidence": [
             "the effect was much weaker",
             "is not yet a medicine"
@@ -61,40 +61,40 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用短句推進一個研究轉折的方式。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用短句推进一个研究转折的方式。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c02-19": {
-    "summary": "爸爸用自己的手套標記畫面邊緣，好讓自拍時跑到正確位置。",
+    "summary": "爸爸用自己的手套标记画面边缘，好让自拍时跑到正确位置。",
     "groups": [
       {
         "from": 0,
         "to": 2,
-        "gist": "冰箱上的全家福，先埋下線索"
+        "gist": "冰箱上的全家福，先埋下线索"
       },
       {
         "from": 2,
         "to": 9,
-        "gist": "多出來的手套與胡亂推測"
+        "gist": "多出来的手套与胡乱推测"
       },
       {
         "from": 9,
         "to": 16,
-        "gist": "「問你爸」：電話裡揭開謎底"
+        "gist": "「问你爸」：电话里揭开谜底"
       },
       {
         "from": 16,
         "to": 19,
-        "gist": "十秒自拍：用手套標出位置"
+        "gist": "十秒自拍：用手套标出位置"
       },
       {
         "from": 19,
         "to": 23,
-        "gist": "圍巾往事與延續下來的家規"
+        "gist": "围巾往事与延续下来的家规"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -105,68 +105,68 @@
         "id": "c02-19-p19",
         "paragraph": 18,
         "title": "回看照片",
-        "objective": "用一組否定句和一個長句，重新描述同一張照片。",
-        "rationale": "本段把前文的線索（邊緣站位、喘氣、手插口袋）重新解釋一遍，是故事意義翻轉的地方。",
+        "objective": "用一组否定句和一个长句，重新描述同一张照片。",
+        "rationale": "本段把前文的线索（边缘站位、喘气、手插口袋）重新解释一遍，是故事意义翻转的地方。",
         "structure": "Dad was not blurred. He was not cut in half. → He was standing exactly where he had meant to stand, ..., right next to the thing he had left there to find his way back.",
-        "listening": "聽兩個短否定句的停頓，再聽長句裡逗號分出的四個畫面。",
+        "listening": "听两个短否定句的停顿，再听长句里逗号分出的四个画面。",
         "phrases": [
           {
             "quote": "out of breath",
-            "meaning": "氣喘吁吁"
+            "meaning": "气喘吁吁"
           },
           {
             "quote": "find his way back",
-            "meaning": "找回原處"
+            "meaning": "找回原处"
           }
         ],
         "question": {
-          "prompt": "那隻手套在照片裡起了什麼作用？",
-          "answer": "它是爸爸事先放下的位置標記，讓他跑回來時正好停在畫面裡。",
+          "prompt": "那只手套在照片里起了什么作用？",
+          "answer": "它是爸爸事先放下的位置标记，让他跑回来时正好停在画面里。",
           "evidence": [
             "right next to the thing he had left there to find his way back"
           ]
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用否定句排除、再用長句描述的寫法。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用否定句排除、再用长句描述的写法。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c03-23": {
-    "summary": "聲音以壓力波傳播，經鼓膜、聽小骨、耳蝸毛細胞變成電信號，再由大腦憑經驗理解；自己聽自己多了一條骨傳導路線。",
+    "summary": "声音以压力波传播，经鼓膜、听小骨、耳蜗毛细胞变成电信号，再由大脑凭经验理解；自己听自己多了一条骨传导路线。",
     "groups": [
       {
         "from": 0,
         "to": 2,
-        "gist": "錄音裡的自己為什麼陌生"
+        "gist": "录音里的自己为什么陌生"
       },
       {
         "from": 2,
         "to": 7,
-        "gist": "氣息、聲帶振動與口腔塑形"
+        "gist": "气息、声带振动与口腔塑形"
       },
       {
         "from": 7,
         "to": 11,
-        "gist": "傳出去的是壓力波"
+        "gist": "传出去的是压力波"
       },
       {
         "from": 11,
         "to": 17,
-        "gist": "外耳中耳放大，耳蝸分頻"
+        "gist": "外耳中耳放大，耳蜗分频"
       },
       {
         "from": 17,
         "to": 20,
-        "gist": "大腦憑經驗補全，與學語言"
+        "gist": "大脑凭经验补全，与学语言"
       },
       {
         "from": 20,
         "to": 25,
-        "gist": "回到開頭：骨傳導與收束"
+        "gist": "回到开头：骨传导与收束"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -176,55 +176,55 @@
       {
         "id": "c03-23-p9",
         "paragraph": 8,
-        "title": "傳出去的不是空氣",
-        "objective": "用 not ... but ... 和一個比喻解釋聲波怎樣傳播。",
-        "rationale": "本段先糾正直覺，再用球場人浪作比喻，是全文最核心的概念。",
+        "title": "传出去的不是空气",
+        "objective": "用 not ... but ... 和一个比喻解释声波怎样传播。",
+        "rationale": "本段先纠正直觉，再用球场人浪作比喻，是全文最核心的概念。",
         "structure": "What travels is not the air itself, but a pattern of pressure. → ... the way a wave passes around a stadium full of people, while every person stays in their own seat.",
-        "listening": "聽 not ... but ... 的對比重音，以及 squeezing and spreading 的節奏。",
+        "listening": "听 not ... but ... 的对比重音，以及 squeezing and spreading 的节奏。",
         "phrases": [
           {
             "quote": "a pattern of pressure",
-            "meaning": "壓力模式"
+            "meaning": "压力模式"
           }
         ],
         "question": {
-          "prompt": "說話時，從嘴裡飛到對方耳邊的是什麼？",
-          "answer": "不是空氣本身，而是一種壓力模式，一波擠壓與舒張在空氣中傳過去。",
+          "prompt": "说话时，从嘴里飞到对方耳边的是什么？",
+          "answer": "不是空气本身，而是一种压力模式，一波挤压与舒张在空气中传过去。",
           "evidence": [
             "What travels is not the air itself, but a pattern of pressure."
           ]
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用對比句加比喻解釋一個概念。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用对比句加比喻解释一个概念。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c04-19": {
-    "summary": "日落不等於天黑；雷克雅未克緯度高、六月北半球傾向太陽，太陽只淺淺沉到地平線下，整夜停留在最亮的暮光階段。",
+    "summary": "日落不等于天黑；雷克雅未克纬度高、六月北半球倾向太阳，太阳只浅浅沉到地平线下，整夜停留在最亮的暮光阶段。",
     "groups": [
       {
         "from": 0,
         "to": 3,
-        "gist": "午夜日落：落了，卻沒黑"
+        "gist": "午夜日落：落了，却没黑"
       },
       {
         "from": 3,
         "to": 6,
-        "gist": "日落與暮光，赤道與高緯度"
+        "gist": "日落与暮光，赤道与高纬度"
       },
       {
         "from": 6,
         "to": 9,
-        "gist": "緯度加地軸傾斜，與午夜太陽"
+        "gist": "纬度加地轴倾斜，与午夜太阳"
       },
       {
         "from": 9,
         "to": 12,
-        "gist": "十二月的反面，與旅人的感受"
+        "gist": "十二月的反面，与旅人的感受"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -235,10 +235,10 @@
         "id": "c04-19-p1",
         "paragraph": 0,
         "title": "午夜的日落",
-        "objective": "用 rather than 描述太陽「斜著滑落」的畫面。",
-        "rationale": "開篇段落畫面清楚、句子不長，最後一句製造懸念，適合背誦。",
+        "objective": "用 rather than 描述太阳「斜著滑落」的画面。",
+        "rationale": "开篇段落画面清楚、句子不长，最后一句制造悬念，适合背诵。",
         "structure": "The sun goes down slowly, at a low angle, sliding along the edge of the sky rather than dropping out of it. → And then the night you were waiting for does not arrive.",
-        "listening": "聽 sliding along / dropping out of 的對比，以及最後一句 does not arrive 的落點。",
+        "listening": "听 sliding along / dropping out of 的对比，以及最后一句 does not arrive 的落点。",
         "phrases": [
           {
             "quote": "at a low angle",
@@ -246,12 +246,12 @@
           },
           {
             "quote": "the edge of the sky",
-            "meaning": "天邊"
+            "meaning": "天边"
           }
         ],
         "question": {
-          "prompt": "在雷克雅未克看六月日落，有什麼不尋常？",
-          "answer": "太陽在午夜前後以很低的角度沿天邊慢慢滑下，等著的夜晚卻沒有來。",
+          "prompt": "在雷克雅未克看六月日落，有什么不寻常？",
+          "answer": "太阳在午夜前后以很低的角度沿天边慢慢滑下，等著的夜晚却没有来。",
           "evidence": [
             "at around midnight",
             "the night you were waiting for does not arrive"
@@ -259,8 +259,8 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用分詞短語描寫動態畫面。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用分词短语描写动态画面。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
@@ -270,8 +270,8 @@
         "paragraph": 0,
         "word": "sets",
         "quote": "the sun sets in late June",
-        "partOfSpeech": "動詞",
-        "meaning": "（太陽）落下；sets 此處指日落。",
+        "partOfSpeech": "动词",
+        "meaning": "（太阳）落下；sets 此处指日落。",
         "inlineMeaning": "落下"
       },
       {
@@ -279,16 +279,16 @@
         "paragraph": 0,
         "word": "unusual",
         "quote": "notice something unusual",
-        "partOfSpeech": "形容詞",
-        "meaning": "不尋常的事；unusual 指和平常不一樣。",
-        "inlineMeaning": "不尋常"
+        "partOfSpeech": "形容词",
+        "meaning": "不寻常的事；unusual 指和平常不一样。",
+        "inlineMeaning": "不寻常"
       },
       {
         "id": "c04-19-p0-angle-2",
         "paragraph": 0,
         "word": "angle",
         "quote": "at a low angle",
-        "partOfSpeech": "名詞",
+        "partOfSpeech": "名词",
         "meaning": "以很低的角度；angle 是角度。",
         "inlineMeaning": "角度"
       },
@@ -297,29 +297,29 @@
         "paragraph": 0,
         "word": "sliding",
         "quote": "sliding along the edge of the sky",
-        "partOfSpeech": "動詞",
-        "meaning": "沿著天邊滑行；slide 指平穩地滑動。",
+        "partOfSpeech": "动词",
+        "meaning": "沿著天边滑行；slide 指平稳地滑动。",
         "inlineMeaning": "滑行"
       }
     ]
   },
   "c05-18": {
-    "summary": "認得一個詞（再認）和不看提示說得出它（回想）是兩回事；把複習方向反過來，先蓋住再想。",
+    "summary": "认得一个词（再认）和不看提示说得出它（回想）是两回事；把复习方向反过来，先盖住再想。",
     "groups": [
       {
         "from": 0,
         "to": 3,
-        "gist": "認得的詞，到櫃檯前卻說不出"
+        "gist": "认得的词，到柜台前却说不出"
       },
       {
         "from": 3,
         "to": 6,
-        "gist": "再認與回想，以及一項實驗"
+        "gist": "再认与回想，以及一项实验"
       },
       {
         "from": 6,
         "to": 10,
-        "gist": "先蓋住再想：把空白當信息"
+        "gist": "先盖住再想：把空白当信息"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -329,20 +329,20 @@
       {
         "id": "c05-18-p8",
         "paragraph": 7,
-        "title": "先蓋住，再想",
-        "objective": "用一串祈使句說明一個可以照做的複習方法。",
-        "rationale": "本段是全文的具體做法，句子短、步驟清楚，背下來就能直接用。",
+        "title": "先盖住，再想",
+        "objective": "用一串祈使句说明一个可以照做的复习方法。",
+        "rationale": "本段是全文的具体做法，句子短、步骤清楚，背下来就能直接用。",
         "structure": "cover it. Look at the meaning ... and ask, \"What would I say here?\" Wait a few seconds. Let it be a little hard.",
-        "listening": "聽每個祈使句開頭的動詞，以及 If the word comes / If it does not 的對照。",
+        "listening": "听每个祈使句开头的动词，以及 If the word comes / If it does not 的对照。",
         "phrases": [
           {
             "quote": "Let it be a little hard",
-            "meaning": "讓它有點難"
+            "meaning": "让它有点难"
           }
         ],
         "question": {
-          "prompt": "想不起來的那一刻為什麼不算白費？",
-          "answer": "因為你剛好知道了缺口在哪裡，接下來看到的答案往往更清楚。",
+          "prompt": "想不起来的那一刻为什么不算白费？",
+          "answer": "因为你刚好知道了缺口在哪里，接下来看到的答案往往更清楚。",
           "evidence": [
             "That moment of not finding it is not wasted.",
             "You have just learned exactly where the gap is"
@@ -350,50 +350,50 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用祈使句給出步驟的說法。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用祈使句给出步骤的说法。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c06-24": {
-    "summary": "蠵龜幼龜靠光、浪和地磁場離開沙灘進入大西洋環流，多年後許多會回到出生地附近築巢；人造光會讓它們迷路。",
+    "summary": "蠵龟幼龟靠光、浪和地磁场离开沙滩进入大西洋环流，多年后许多会回到出生地附近筑巢；人造光会让它们迷路。",
     "groups": [
       {
         "from": 0,
         "to": 5,
-        "gist": "雌龜夜裡上岸，築巢產卵"
+        "gist": "雌龟夜里上岸，筑巢产卵"
       },
       {
         "from": 5,
         "to": 7,
-        "gist": "沙溫決定性別"
+        "gist": "沙温决定性别"
       },
       {
         "from": 7,
         "to": 10,
-        "gist": "破殼、集體上升與夜間湧出"
+        "gist": "破壳、集体上升与夜间涌出"
       },
       {
         "from": 10,
         "to": 13,
-        "gist": "朝最亮的地平線爬，人造光的麻煩"
+        "gist": "朝最亮的地平线爬，人造光的麻烦"
       },
       {
         "from": 13,
         "to": 18,
-        "gist": "狂游、迎浪與地磁地圖"
+        "gist": "狂游、迎浪与地磁地图"
       },
       {
         "from": 18,
         "to": 21,
-        "gist": "返鄉築巢、存活率與保護現狀"
+        "gist": "返乡筑巢、存活率与保护现状"
       },
       {
         "from": 21,
         "to": 23,
-        "gist": "足跡停在大海開始的地方"
+        "gist": "足迹停在大海开始的地方"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -403,20 +403,20 @@
       {
         "id": "c06-24-p10",
         "paragraph": 9,
-        "title": "從沙裡湧出",
-        "objective": "用時間順序描述幼龜在夜裡一起湧出沙面。",
-        "rationale": "本段短小，有因果（熱沙讓它們變慢）和一個清楚的畫面，適合背誦。",
+        "title": "从沙里涌出",
+        "objective": "用时间顺序描述幼龟在夜里一起涌出沙面。",
+        "rationale": "本段短小，有因果（热沙让它们变慢）和一个清楚的画面，适合背诵。",
         "structure": "Hot sand during the day seems to slow them down; when the sand cools, ..., they become active again. → Then, within a few minutes, dozens of hatchlings may burst out of the sand together.",
-        "listening": "聽分號前後的對照，以及 burst out of 的連讀。",
+        "listening": "听分号前后的对照，以及 burst out of 的连读。",
         "phrases": [
           {
             "quote": "burst out of",
-            "meaning": "從……湧出"
+            "meaning": "从……涌出"
           }
         ],
         "question": {
-          "prompt": "幼龜通常什麼時候湧出沙面？為什麼？",
-          "answer": "通常在夜裡；白天沙很熱會讓它們變慢，沙涼下來後它們才活躍起來。",
+          "prompt": "幼龟通常什么时候涌出沙面？为什么？",
+          "answer": "通常在夜里；白天沙很热会让它们变慢，沙凉下来后它们才活跃起来。",
           "evidence": [
             "Hot sand during the day seems to slow them down",
             "usually at night"
@@ -424,45 +424,45 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用分號連接對照情況的寫法。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用分号连接对照情况的写法。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c07-24": {
-    "summary": "導航是在一個道路網絡上最小化「成本」（多半是預計時間），而時間是靠歷史、實時與預測估出來的；奇怪路線可能是看見了你看不見的、幾乎打平、數據錯誤，或它的「最好」不是你的「最好」。",
+    "summary": "导航是在一个道路网络上最小化「成本」（多半是预计时间），而时间是靠历史、实时与预测估出来的；奇怪路线可能是看见了你看不见的、几乎打平、数据错误，或它的「最好」不是你的「最好」。",
     "groups": [
       {
         "from": 0,
         "to": 2,
-        "gist": "奇怪的右轉：是誰錯了"
+        "gist": "奇怪的右转：是谁错了"
       },
       {
         "from": 2,
         "to": 7,
-        "gist": "地圖是網絡，最好就是成本最小"
+        "gist": "地图是网络，最好就是成本最小"
       },
       {
         "from": 7,
         "to": 10,
-        "gist": "難在數字：估算和預測通行時間"
+        "gist": "难在数字：估算和预测通行时间"
       },
       {
         "from": 10,
         "to": 15,
-        "gist": "四類奇怪的路線"
+        "gist": "四类奇怪的路线"
       },
       {
         "from": 15,
         "to": 17,
-        "gist": "很多人聽同一建議時的群體效應"
+        "gist": "很多人听同一建议时的群体效应"
       },
       {
         "from": 17,
         "to": 20,
-        "gist": "怎樣和導航一起做決定"
+        "gist": "怎样和导航一起做决定"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -472,24 +472,24 @@
       {
         "id": "c07-24-p13",
         "paragraph": 12,
-        "title": "幾乎打平",
-        "objective": "用對比句說明「對司機很戲劇、對系統像擲硬幣」。",
-        "rationale": "本段用具體數字和兩個視角的對照解釋一個抽象概念，結尾句式工整。",
+        "title": "几乎打平",
+        "objective": "用对比句说明「对司机很戏剧、对系统像掷硬币」。",
+        "rationale": "本段用具体数字和两个视角的对照解释一个抽象概念，结尾句式工整。",
         "structure": "The app has to pick one, and a small change in the data ... can tip it from one to the other. → To the driver, it feels like a dramatic decision. To the system, it was close to a coin toss.",
-        "listening": "聽 twenty-three minutes against twenty-four 的數字，以及結尾兩句 To the ... 的平行節奏。",
+        "listening": "听 twenty-three minutes against twenty-four 的数字，以及结尾两句 To the ... 的平行节奏。",
         "phrases": [
           {
             "quote": "tip it from one to the other",
-            "meaning": "讓天平倒向另一邊"
+            "meaning": "让天平倒向另一边"
           },
           {
             "quote": "a coin toss",
-            "meaning": "擲硬幣"
+            "meaning": "掷硬币"
           }
         ],
         "question": {
-          "prompt": "「幾乎打平」時，新路線真的好很多嗎？",
-          "answer": "不是，它只贏了一分鐘或更少，而且這個計算本身就不確定。",
+          "prompt": "「几乎打平」时，新路线真的好很多吗？",
+          "answer": "不是，它只赢了一分钟或更少，而且这个计算本身就不确定。",
           "evidence": [
             "The new route is not much better.",
             "It has simply won by a minute or less"
@@ -497,35 +497,35 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用平行句對照兩個視角。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用平行句对照两个视角。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c08-18": {
-    "summary": "裁切讓重點更清楚，但每次都丟掉上下文；藝術上是取捨，紀實照片則關乎真實。",
+    "summary": "裁切让重点更清楚，但每次都丢掉上下文；艺术上是取舍，纪实照片则关乎真实。",
     "groups": [
       {
         "from": 0,
         "to": 2,
-        "gist": "一張什麼都有的集市照片"
+        "gist": "一张什么都有的集市照片"
       },
       {
         "from": 2,
         "to": 6,
-        "gist": "裁切的定義與三次裁切"
+        "gist": "裁切的定义与三次裁切"
       },
       {
         "from": 6,
         "to": 8,
-        "gist": "取捨分量，也丟掉上下文"
+        "gist": "取舍分量，也丢掉上下文"
       },
       {
         "from": 8,
         "to": 10,
-        "gist": "紀實照片的真實與畫框之外"
+        "gist": "纪实照片的真实与画框之外"
       }
     ],
     "sourceVersion": "review-2026-10-03-v1",
@@ -535,55 +535,55 @@
       {
         "id": "c08-18-p8",
         "paragraph": 7,
-        "title": "被丟掉的上下文",
-        "objective": "說清裁切讓畫面更乾淨，也讓它對現場不那麼忠實。",
-        "rationale": "本段先列出被裁掉的東西，再用 cleaner, but also smaller 收束，表達取捨。",
+        "title": "被丢掉的上下文",
+        "objective": "说清裁切让画面更干净，也让它对现场不那么忠实。",
+        "rationale": "本段先列出被裁掉的东西，再用 cleaner, but also smaller 收束，表达取舍。",
         "structure": "But every crop also throws something away, ... → The red stool, the man with the newspaper, the bus: they were telling us ... → Without them, the moment becomes cleaner, but also smaller, ...",
-        "listening": "聽冒號前三個名詞的列舉，以及 cleaner, but also smaller 的轉折。",
+        "listening": "听冒号前三个名词的列举，以及 cleaner, but also smaller 的转折。",
         "phrases": [
           {
             "quote": "less faithful to",
-            "meaning": "對……不那麼忠實"
+            "meaning": "对……不那么忠实"
           }
         ],
         "question": {
-          "prompt": "被裁掉的凳子、看報的人和公車原本告訴了我們什麼？",
-          "answer": "它們告訴我們身在哪裡、是一天中的什麼時候，以及街上有多擁擠。",
+          "prompt": "被裁掉的凳子、看报的人和公车原本告诉了我们什么？",
+          "answer": "它们告诉我们身在哪里、是一天中的什么时候，以及街上有多拥挤。",
           "evidence": [
             "they were telling us where we were, what time of day it was, and how crowded the street felt"
           ]
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住先列舉、再轉折的說明方式。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住先列举、再转折的说明方式。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
     "contexts": []
   },
   "c09-01": {
-    "summary": "精衛填海出自《山海經》，原文只寫了她做什麼，不寫結果與感受，所以後人讀出了意志、傻氣和悲傷三種意思。",
+    "summary": "精卫填海出自《山海经》，原文只写了她做什么，不写结果与感受，所以后人读出了意志、傻气和悲伤三种意思。",
     "groups": [
       {
         "from": 0,
         "to": 2,
-        "gist": "《山海經》裡寥寥幾筆的鳥"
+        "gist": "《山海经》里寥寥几笔的鸟"
       },
       {
         "from": 2,
         "to": 5,
-        "gist": "炎帝的女兒溺於東海"
+        "gist": "炎帝的女儿溺于东海"
       },
       {
         "from": 5,
         "to": 8,
-        "gist": "銜枝填海：說不通的計劃與留白"
+        "gist": "衔枝填海：说不通的计划与留白"
       },
       {
         "from": 8,
         "to": 11,
-        "gist": "陶淵明、成語與第三種讀法"
+        "gist": "陶渊明、成语与第三种读法"
       },
       {
         "from": 11,
@@ -598,24 +598,24 @@
       {
         "id": "c09-01-p10",
         "paragraph": 9,
-        "title": "成語的兩層意思",
-        "objective": "用 It can be ... It can also be ... 說明一個成語的雙重意味。",
-        "rationale": "本段短，把故事和今天的用法連起來，結尾一問一答清楚。",
+        "title": "成语的两层意思",
+        "objective": "用 It can be ... It can also be ... 说明一个成语的双重意味。",
+        "rationale": "本段短，把故事和今天的用法连起来，结尾一问一答清楚。",
         "structure": "People still use it to describe someone who keeps going against enormous odds, ... → It can be praise. It can also be a gentle warning. → The phrase can carry both.",
-        "listening": "聽引號裡的 Jingwei fills the sea，以及 admirable / wasting her life 的對比。",
+        "listening": "听引号里的 Jingwei fills the sea，以及 admirable / wasting her life 的对比。",
         "phrases": [
           {
             "quote": "a set phrase",
-            "meaning": "成語、固定說法"
+            "meaning": "成语、固定说法"
           },
           {
             "quote": "against enormous odds",
-            "meaning": "面對巨大困難"
+            "meaning": "面对巨大困难"
           }
         ],
         "question": {
-          "prompt": "今天人們用「精衛填海」來形容什麼樣的人？",
-          "answer": "面對巨大困難仍堅持下去的人；它可以是稱讚，也可以是溫和的提醒。",
+          "prompt": "今天人们用「精卫填海」来形容什么样的人？",
+          "answer": "面对巨大困难仍坚持下去的人；它可以是称赞，也可以是温和的提醒。",
           "evidence": [
             "someone who keeps going against enormous odds",
             "It can be praise. It can also be a gentle warning."
@@ -623,8 +623,8 @@
         },
         "output": {
           "kind": "memorize",
-          "purpose": "記住用 It can be ... It can also be ... 表達兩面。",
-          "prompt": "先跟讀，再合上原文背出這一段。"
+          "purpose": "记住用 It can be ... It can also be ... 表达两面。",
+          "prompt": "先跟读，再合上原文背出这一段。"
         }
       }
     ],
