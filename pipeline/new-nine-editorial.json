@@ -48,17 +48,17 @@
       {"paragraph": 0, "word": "sets", "quote": "the sun sets in late June", "partOfSpeech": "动词", "meaning": "（太阳）落下；sets 此处指日落。", "inlineMeaning": "落下"},
       {"paragraph": 0, "word": "unusual", "quote": "notice something unusual", "partOfSpeech": "形容词", "meaning": "不寻常的事；unusual 指和平常不一样。", "inlineMeaning": "不寻常"},
       {"paragraph": 0, "word": "angle", "quote": "at a low angle", "partOfSpeech": "名词", "meaning": "以很低的角度；angle 是角度。", "inlineMeaning": "角度"},
-      {"paragraph": 0, "word": "sliding", "quote": "sliding along the edge of the sky", "partOfSpeech": "动词", "meaning": "沿著天边滑行；slide 指平稳地滑动。", "inlineMeaning": "滑行"}
+      {"paragraph": 0, "word": "sliding", "quote": "sliding along the edge of the sky", "partOfSpeech": "动词", "meaning": "沿着天边滑行；slide 指平稳地滑动。", "inlineMeaning": "滑行"}
     ],
     "passage": {
       "paragraph": 0,
       "title": "午夜的日落",
-      "objective": "用 rather than 描述太阳「斜著滑落」的画面。",
+      "objective": "用 rather than 描述太阳「斜着滑落」的画面。",
       "rationale": "开篇段落画面清楚、句子不长，最后一句制造悬念，适合背诵。",
       "structure": "The sun goes down slowly, at a low angle, sliding along the edge of the sky rather than dropping out of it. → And then the night you were waiting for does not arrive.",
       "listening": "听 sliding along / dropping out of 的对比，以及最后一句 does not arrive 的落点。",
       "phrases": [{"quote": "at a low angle", "meaning": "以很低的角度"}, {"quote": "the edge of the sky", "meaning": "天边"}],
-      "question": {"prompt": "在雷克雅未克看六月日落，有什么不寻常？", "answer": "太阳在午夜前后以很低的角度沿天边慢慢滑下，等著的夜晚却没有来。", "evidence": ["at around midnight", "the night you were waiting for does not arrive"]},
+      "question": {"prompt": "在雷克雅未克看六月日落，有什么不寻常？", "answer": "太阳在午夜前后以很低的角度沿天边慢慢滑下，等着的夜晚却没有来。", "evidence": ["at around midnight", "the night you were waiting for does not arrive"]},
       "output": {"kind": "memorize", "purpose": "记住用分词短语描写动态画面。", "prompt": "先跟读，再合上原文背出这一段。"}
     }
   },
