@@ -28,20 +28,11 @@ import {
   ARCHIVE_KEY,
 } from "../../src/infrastructure/storage.js";
 import { parseRoute } from "../../src/app/router.js";
-// Archived LibriVox chapters stay as realistic record fixtures; the live catalog follows them.
-const archive = JSON.parse(readFileSync("data/archive/librivox-2026-10.json"));
-const fixtureChapters = () => [
-  ...structuredClone(archive.chapters),
-  ...JSON.parse(readFileSync("data/chapters.json")),
-];
-const fixtureEditorial = () => ({
-  ...archive.editorial,
-  ...JSON.parse(readFileSync("data/learning-editorial.json")),
-});
-const catalog = fixtureChapters().map((c) => ({
-  ...c,
-  duration: 1100,
-}));
+const readChapters = () => JSON.parse(readFileSync("data/chapters.json"));
+const readEditorial = () =>
+  JSON.parse(readFileSync("data/learning-editorial.json"));
+const catalog = readChapters().map((c) => ({ ...c, duration: 1100 }));
+const [firstId, secondId] = catalog.map((c) => c.id);
 const memory = (initial = {}) => {
   const map = new Map(Object.entries(initial));
   return {
@@ -51,7 +42,7 @@ const memory = (initial = {}) => {
 };
 test("state validation, bounds and independent empty instances", () => {
   const s = emptyState();
-  s.sessions["alice-1"] = emptySession();
+  s.sessions[firstId] = emptySession();
   assert.equal(validateState(s, catalog), s);
   assert.deepEqual(emptyState().sessions, {});
   for (const invalid of [
@@ -59,12 +50,12 @@ test("state validation, bounds and independent empty instances", () => {
     [],
     {},
     { ...s, active: "missing" },
-    { ...s, clips: [{ chapter: "alice-1", paragraph: -1 }] },
+    { ...s, clips: [{ chapter: firstId, paragraph: -1 }] },
     { ...s, clips: [null] },
-    { ...s, sessions: { "alice-1": { ...emptySession(), stage: 4 } } },
+    { ...s, sessions: { firstId: { ...emptySession(), stage: 4 } } },
     {
       ...s,
-      sessions: { "alice-1": { ...emptySession(), position: Infinity } },
+      sessions: { firstId: { ...emptySession(), position: Infinity } },
     },
   ])
     assert.throws(() => validateState(invalid, catalog));
@@ -108,10 +99,10 @@ test("migration preserves V1 note and position without touching old key", () => 
   });
   const storage = memory({ between_listening_v1: old });
   const repo = createStorage(catalog, storage);
-  assert.equal(repo.state.sessions["alice-1"].note, "original");
+  assert.equal(repo.state.sessions[firstId].note, "original");
   repo.save(repo.state);
   assert.equal(storage.getItem("between_listening_v1"), old);
-  assert.equal(migrateV1(old, catalog).sessions["alice-1"].position, 42);
+  assert.equal(migrateV1(old, catalog).sessions[firstId].position, 42);
   assert.throws(() => migrateV1('{"version":1}', catalog));
 });
 test("malformed, unavailable and conflicting storage never overwritten", () => {
@@ -129,10 +120,10 @@ test("malformed, unavailable and conflicting storage never overwritten", () => {
   const shared = memory();
   const a = createStorage(catalog, shared),
     b = createStorage(catalog, shared);
-  a.state.active = "alice-1";
+  a.state.active = firstId;
   assert(a.save(a.state));
   assert.equal(b.save(emptyState()), false);
-  assert.equal(JSON.parse(shared.getItem(KEY)).active, "alice-1");
+  assert.equal(JSON.parse(shared.getItem(KEY)).active, firstId);
   const quota = memory();
   quota.setItem = () => {
     throw Error("Quota");
@@ -155,9 +146,9 @@ test("first attempt is immutable and clips toggle without duplicates", () => {
     [1, 2],
   );
   const state = emptyState();
-  toggleClip(state, "alice-1", 0);
+  toggleClip(state, firstId, 0);
   assert.equal(state.clips.length, 1);
-  toggleClip(state, "alice-1", 0);
+  toggleClip(state, firstId, 0);
   assert.equal(state.clips.length, 0);
 });
 test("restore validates before write; route handles malformed IDs and deep links", () => {
@@ -167,8 +158,11 @@ test("restore validates before write; route handles malformed IDs and deep links
   assert.equal(disk.getItem(KEY), null);
   repo.replace(emptyState());
   assert.equal(repo.blocked, false);
-  assert.equal(parseRoute("#/room/alice-2?passage=3", catalog).passage, 3);
-  assert.equal(parseRoute("#/room/alice-2?passage=-1", catalog).passage, null);
+  assert.equal(parseRoute(`#/room/${secondId}?passage=3`, catalog).passage, 3);
+  assert.equal(
+    parseRoute(`#/room/${secondId}?passage=-1`, catalog).passage,
+    null,
+  );
   assert.equal(parseRoute("#/room/nope", catalog).name, "missing");
   assert.equal(parseRoute("", catalog).name, "welcome");
 });
@@ -177,7 +171,7 @@ test("restore preserves concurrent records and unavailable storage", () => {
   const disk = memory();
   const repo = createStorage(catalog, disk);
   const another = emptyState();
-  another.active = "alice-2";
+  another.active = secondId;
   const newer = JSON.stringify(another);
   disk.setItem(KEY, newer);
   assert.throws(() => repo.replace(emptyState()), /另一页面/);
@@ -310,12 +304,12 @@ test("editorial discovery filters combine without mutating the catalog", async (
 test("extended records preserve legacy v2 and reject malformed marks and words", () => {
   const state = emptyState();
   delete state.words;
-  state.sessions["alice-1"] = emptySession();
-  delete state.sessions["alice-1"].marks;
-  delete state.sessions["alice-1"].companion;
-  delete state.sessions["alice-1"].showTranscript;
+  state.sessions[firstId] = emptySession();
+  delete state.sessions[firstId].marks;
+  delete state.sessions[firstId].companion;
+  delete state.sessions[firstId].showTranscript;
   assert.doesNotThrow(() => validateState(state, catalog));
-  const s = sessionFor(state, "alice-1");
+  const s = sessionFor(state, firstId);
   assert.equal(s.companion, false);
   assert.equal(s.showTranscript, true);
   const c = { ...catalog[0], timing: { paragraphs: [{ start: 10, end: 20 }] } };
@@ -339,7 +333,7 @@ test("extended records preserve legacy v2 and reject malformed marks and words",
   ])
     assert.throws(() =>
       validateState(
-        { ...state, sessions: { "alice-1": { ...s, marks } } },
+        { ...state, sessions: { firstId: { ...s, marks } } },
         catalog,
       ),
     );
@@ -348,7 +342,7 @@ test("extended records preserve legacy v2 and reject malformed marks and words",
   for (const field of ["companion", "showTranscript"])
     assert.throws(() =>
       validateState(
-        { ...state, sessions: { "alice-1": { ...s, [field]: "true" } } },
+        { ...state, sessions: { firstId: { ...s, [field]: "true" } } },
         catalog,
       ),
     );
@@ -357,7 +351,7 @@ test("extended records preserve legacy v2 and reject malformed marks and words",
       {
         ...state,
         sessions: {
-          "alice-1": {
+          firstId: {
             ...s,
             drafts: { "00": { first: "first", current: "current" } },
           },
@@ -429,13 +423,13 @@ test("every chapter retains new records, first recall and actual help events acr
   assert.deepEqual(loaded.state, state);
   for (const c of chapters)
     assert.equal(loaded.state.sessions[c.id].drafts[0].first, "first");
-  assert.equal(wordKey("Alice’s", { alice: {} }), "alice");
+  assert.equal(wordKey("Nina’s", { nina: {} }), "nina");
   assert.equal(wordKey("Rabbit", { rabbit: {} }), "rabbit");
 });
 
 test("context vocabulary preserves source and selected senses without changing legacy words", () => {
-  const chapters = fixtureChapters();
-  const editorial = fixtureEditorial();
+  const chapters = readChapters();
+  const editorial = readEditorial();
   const state = emptyState();
   state.words.push("bank");
   state.reviewPrompts = false;
@@ -510,7 +504,7 @@ test("same word in different contexts never inherits another occurrence's meanin
   assert.equal(contextFor(chapter, 0, "watch", 0), null);
   const state = emptyState();
   const first = {
-    chapter: "alice-1",
+    chapter: firstId,
     paragraph: 0,
     word: "bank",
     sourceQuote: "from the bank",
@@ -523,26 +517,26 @@ test("same word in different contexts never inherits another occurrence's meanin
 });
 
 test("real repeated words retain independent occurrence positions and immutable first recall", () => {
-  const chapters = fixtureChapters();
-  const chapter = chapters[0];
-  const paragraph = chapter.paragraphs[8];
-  const offsets = [...paragraph.matchAll(/\bright\b/g)].map((m) => m.index);
+  const chapters = readChapters();
+  const chapter = chapters.find((c) => c.id === "c04-19");
+  const paragraph = chapter.paragraphs[3];
+  const offsets = [...paragraph.matchAll(/\blight\b/g)].map((m) => m.index);
   assert.equal(offsets.length, 2);
   const records = offsets.map((offset, i) => ({
     chapter: chapter.id,
-    paragraph: 8,
-    word: "right",
+    paragraph: 3,
+    word: "light",
     offset,
     sourceQuote: sourceQuoteFor(paragraph, offset),
     sourceSentence: paragraph,
-    meaning: i === 0 ? "径直" : "正确的",
-    partOfSpeech: i === 0 ? "副词" : "形容词",
+    meaning: i === 0 ? "光" : "柔光",
+    partOfSpeech: "名词",
     senseId: null,
     addedAt: 1,
   }));
   for (const entry of records) {
     assert(paragraph.includes(entry.sourceQuote));
-    assert(entry.sourceQuote.includes("right"));
+    assert(entry.sourceQuote.includes("light"));
   }
   assert.notEqual(records[0].sourceQuote, records[1].sourceQuote);
   assert.notEqual(
@@ -551,8 +545,8 @@ test("real repeated words retain independent occurrence positions and immutable 
   );
   const state = emptyState();
   const s = sessionFor(state, chapter.id);
-  s.passage = 8;
-  s.drafts[8] = { first: null, current: "My first recall" };
+  s.passage = 3;
+  s.drafts[3] = { first: null, current: "My first recall" };
   saveAttempt(s, 1);
   for (const entry of records) toggleWordContext(state, entry);
   const disk = memory();
@@ -560,7 +554,7 @@ test("real repeated words retain independent occurrence positions and immutable 
   const restored = createStorage(chapters, disk).state;
   assert.deepEqual(restored.wordContexts, records);
   assert.equal(
-    restored.sessions[chapter.id].drafts[8].first,
+    restored.sessions[chapter.id].drafts[3].first,
     "My first recall",
   );
   const metadata = chapters.map(({ paragraphs, ...c }) => ({
@@ -590,28 +584,30 @@ test("real repeated words retain independent occurrence positions and immutable 
   try {
     Intl.Segmenter = undefined;
     const fallback = sourceQuoteFor(paragraph, offsets[1]);
-    assert(paragraph.includes(fallback) && fallback.includes("right"));
+    assert(paragraph.includes(fallback) && fallback.includes("light"));
   } finally {
     Intl.Segmenter = segmenter;
   }
   assert.equal(sourceQuoteFor(paragraph, -1), "");
-  const archaic = chapters.find((c) => c.id === "alice-9").paragraphs[8];
+  const contracted = "’Tis getting late.";
+  const spoken = { id: "contraction-fixture", paragraphs: [contracted] };
   assert.doesNotThrow(() =>
     validateState(
       {
-        ...state,
+        ...emptyState(),
         wordContexts: [
           {
             ...records[0],
-            chapter: "alice-9",
+            chapter: spoken.id,
+            paragraph: 0,
             word: "tis",
-            offset: archaic.indexOf("Tis"),
-            sourceQuote: archaic,
-            sourceSentence: archaic,
+            offset: contracted.indexOf("Tis"),
+            sourceQuote: contracted,
+            sourceSentence: contracted,
           },
         ],
       },
-      chapters,
+      [spoken],
     ),
   );
 });
@@ -661,30 +657,32 @@ test("every chapter has source-bound teaching tasks and explicit audio review st
       }
     }
   }
-  const alice = {
-    ...archive.chapters[0],
-    learning: archive.editorial["alice-1"],
-  };
-  assert.match(contextFor(alice, 0, "bank").meaning, /河岸/);
-  assert.match(contextFor(alice, 0, "having").partOfSpeech, /动词/);
-  assert.match(contextFor(alice, 2, "watch").partOfSpeech, /名词/);
-  assert.match(contextFor(alice, 0, "tired").meaning, /厌烦/);
-  assert.equal(contextFor(alice, 0, "bank").inlineMeaning, "河岸");
-  assert.equal(contextFor(alice, 0, "having").inlineMeaning, "没事可做");
-  assert.equal(contextFor(alice, 2, "watch").inlineMeaning, "手表");
-  assert.equal(contextFor(alice, 0, "tired").inlineMeaning, "厌烦");
+  const chapter = chapters.find((c) => c.id === "c04-19");
+  const annotated = { ...chapter, learning: editorial[chapter.id] };
+  const sets = contextFor(annotated, 0, "sets");
+  assert.match(sets.meaning, /太阳/);
+  assert.equal(sets.partOfSpeech, "动词");
+  assert.equal(sets.inlineMeaning, "落下");
+  assert.equal(contextFor(annotated, 0, "unusual").inlineMeaning, "不寻常");
+  assert.equal(contextFor(annotated, 0, "angle").inlineMeaning, "角度");
+  assert.equal(contextFor(annotated, 0, "sliding").inlineMeaning, "滑行");
 });
 
 test("records of withdrawn chapters move to an archive without losing a byte", () => {
-  const live = catalog.filter((c) => !/^(alice|wilde)-/.test(c.id));
+  const live = catalog;
+  const retiredId = "withdrawn-fixture";
+  const priorCatalog = [
+    ...live,
+    { id: retiredId, duration: 120, paragraphCount: 1 },
+  ];
   const old = emptyState();
-  old.active = "alice-1";
-  old.sessions["alice-1"] = { ...emptySession(), note: "旁注", position: 42 };
+  old.active = retiredId;
+  old.sessions[retiredId] = { ...emptySession(), note: "旁注", position: 42 };
   old.sessions[live[0].id] = { ...emptySession(), position: 7 };
-  old.clips.push({ chapter: "alice-1", paragraph: 0 });
+  old.clips.push({ chapter: retiredId, paragraph: 0 });
   old.clips.push({ chapter: live[0].id, paragraph: 0 });
   old.words = ["rabbit"];
-  validateState(old, catalog);
+  validateState(old, priorCatalog);
   assert.throws(() => validateState(old, live));
   const raw = JSON.stringify(old);
   const disk = memory({ [KEY]: raw });
@@ -695,11 +693,11 @@ test("records of withdrawn chapters move to an archive without losing a byte", (
   assert.equal(repo.state.active, null);
   assert.deepEqual(Object.keys(repo.state.sessions), [live[0].id]);
   assert.deepEqual(
-    repo.state.retired.sessions["alice-1"],
-    old.sessions["alice-1"],
+    repo.state.retired.sessions[retiredId],
+    old.sessions[retiredId],
   );
   assert.deepEqual(repo.state.retired.clips, [old.clips[0]]);
-  assert.equal(repo.state.retired.active, "alice-1");
+  assert.equal(repo.state.retired.active, retiredId);
   assert.deepEqual(repo.state.words, ["rabbit"]);
   assert.equal(disk.getItem(KEY), raw, "nothing is written before a save");
   assert(repo.save(repo.state));

@@ -55,24 +55,18 @@ test("every chapter renders four focused stages with a memorization output and a
 });
 
 test("ordinary prose has no token tab stops and contextual glosses never use global short", () => {
-  // The archived Alice chapter keeps the editor-written context annotations used as a fixture.
-  const archive = JSON.parse(
-    readFileSync(
-      new URL("../../data/archive/librivox-2026-10.json", import.meta.url),
-    ),
-  );
-  const c = archive.chapters[0];
-  c.learning = archive.editorial[c.id];
+  const chapter = chapters.find((entry) => entry.id === "c04-19");
+  const c = { ...chapter, learning: lessons[chapter.id] };
   const text = c.paragraphs[0];
-  const html = english(text, ["bank"], { bank: { short: "银行" } }, (w) => w, {
+  const html = english(text, ["sets"], { sets: { short: "套装" } }, (w) => w, {
     chapter: c.id,
     paragraph: 0,
     at: (w, offset) => contextFor(c, 0, w, offset),
   });
-  assert.doesNotMatch(html, /银行|<button|tabindex|role="button"/);
-  assert.match(html, /河岸/);
-  const other = english("She works in a bank.", ["bank"], {
-    bank: { short: "银行" },
+  assert.doesNotMatch(html, /套装|<button|tabindex|role="button"/);
+  assert.match(html, /落下/);
+  const other = english("The shop sells three sets.", ["sets"], {
+    sets: { short: "套装" },
   });
   assert.doesNotMatch(other, /<rt>/);
   const repeated = english("A book. A book.", [], {}, (w) => w, {

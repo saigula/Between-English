@@ -3,16 +3,14 @@
 Development-only. Reads each manuscript folder (en-narration.txt, 中英对照.md, 制作说明.md),
 the generated MP3 and its edge-tts sentence SRT, and pipeline/new-nine-editorial.json.
 English text is used exactly as written; timings come from the SRT cues, never estimated.
-The previous LibriVox entries are moved, unchanged, into data/archive/ so no text is lost.
 """
 from pathlib import Path
 import hashlib, json, re, subprocess, sys
 from align_content import review_records, REVIEW_VERSION
 
 R = Path(__file__).resolve().parents[1]
-DRAFTS = R / 'assets/八大分类内容创作规范/新稿八篇'
+DRAFTS = R / 'assets/九大分类内容创作规范/新稿九篇'
 AUDIO = 'assets/audio/listening'
-ARCHIVE = R / 'data/archive/librivox-2026-10.json'
 VOICE = 'en-GB-SoniaNeural'
 RATE = '-5%'
 TOOL = 'edge-tts 7.3.1'
@@ -121,26 +119,6 @@ def main():
     load = lambda name: json.loads((R / 'data' / name).read_text())
     chapters, collections = load('chapters.json'), load('collections.json')
     editorial, timings, sources = load('learning-editorial.json'), load('timings.json'), load('sources.json')
-    legacy = [c for c in chapters if c['collection'] in ('alice', 'wilde')]
-    if legacy:
-        ids = {c['id'] for c in legacy}
-        assert not ARCHIVE.exists(), 'Archive already exists; refusing to overwrite'
-        ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
-        ARCHIVE.write_text(json.dumps({
-            'note': '2026-10-23 从应用目录移出的 LibriVox 篇目。英文正文、编辑注释、时间轴与来源记录原样保留；'
-                    '对应录音已按用户要求从应用中移除。逐段中文释义仍在 data/meanings/<id>.json。',
-            'collections': [b for b in collections if b['id'] in ('alice', 'wilde')],
-            'chapters': legacy,
-            'editorial': {k: v for k, v in editorial.items() if k in ids},
-            'timings': {k: v for k, v in timings.items() if k in ids},
-            'recordings': [s for s in sources['recordings'] if s['id'] in ids],
-        }, ensure_ascii=False, indent=2) + '\n')
-        chapters = [c for c in chapters if c['id'] not in ids]
-        collections = [b for b in collections if b['id'] not in ('alice', 'wilde')]
-        editorial = {k: v for k, v in editorial.items() if k not in ids}
-        timings = {k: v for k, v in timings.items() if k not in ids}
-        sources['recordings'] = [s for s in sources['recordings'] if s['id'] not in ids]
-
     seed = json.loads((R / 'pipeline/new-nine-editorial.json').read_text())
     for folder in sorted(DRAFTS.glob('C0[1-9]-*')):
         if not folder.is_dir():
