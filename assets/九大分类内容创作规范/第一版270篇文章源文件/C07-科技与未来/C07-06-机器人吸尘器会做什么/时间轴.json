@@ -1,0 +1,402 @@
+{
+  "id": "c07-06",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-06-机器人吸尘器会做什么/en-narration.txt",
+  "audio": "assets/audio/listening/c07-06.mp3",
+  "subtitles": "assets/audio/listening/c07-06.srt",
+  "duration": 176.352,
+  "humanReviewed": false,
+  "audioSha256": "f4153c6fca208d3462100f3bc2aa6cdc31af49b6f0c80771aac9590695c32978",
+  "srtSha256": "c17a2c828082a4959508c2031747fc0d006829d7bfddf154d3ac74f37aa69254",
+  "textSha256": "4bddb056ce66b8712cb1c316bf4a1dcf53e72717d4e453c612988791536c9cee",
+  "title": {
+    "start": 0.1,
+    "end": 2.457,
+    "text": "What Can a Robot Vacuum Do?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.407,
+      "end": 20.934
+    },
+    {
+      "start": 20.934,
+      "end": 40.973
+    },
+    {
+      "start": 40.973,
+      "end": 60.473
+    },
+    {
+      "start": 60.473,
+      "end": 83.947
+    },
+    {
+      "start": 83.947,
+      "end": 101.526
+    },
+    {
+      "start": 101.526,
+      "end": 121.564
+    },
+    {
+      "start": 121.564,
+      "end": 139.592
+    },
+    {
+      "start": 139.592,
+      "end": 158.144
+    },
+    {
+      "start": 158.144,
+      "end": 176.223
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.407,
+      "end": 5.644,
+      "text": "Imagine a small room just after breakfast."
+    },
+    {
+      "paragraph": 0,
+      "start": 5.644,
+      "end": 8.921,
+      "text": "There are crumbs on the floor and a chair in its way."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.921,
+      "end": 13.078,
+      "text": "A robot vacuum leaves its charging dock and crosses the room."
+    },
+    {
+      "paragraph": 0,
+      "start": 13.078,
+      "end": 16.657,
+      "text": "Some of the crumbs end up in a little bin inside it."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.657,
+      "end": 20.934,
+      "text": "As the machine moves towards the chair, something else has to happen."
+    },
+    {
+      "paragraph": 1,
+      "start": 20.934,
+      "end": 24.236,
+      "text": "Look at the bottom of a typical robot vacuum."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.236,
+      "end": 27.078,
+      "text": "It has wheels to drive it across the floor."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.078,
+      "end": 33.631,
+      "text": "A brush near the edge can move dirt towards the middle, where a bigger brush or a set of rollers helps lift it."
+    },
+    {
+      "paragraph": 1,
+      "start": 33.631,
+      "end": 37.434,
+      "text": "Air drawn into the machine carries loose dirt into the bin."
+    },
+    {
+      "paragraph": 1,
+      "start": 37.434,
+      "end": 40.973,
+      "text": "The dirt has somewhere to go while the wheels keep turning."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.973,
+      "end": 43.723,
+      "text": "Now follow the machine towards the chair."
+    },
+    {
+      "paragraph": 2,
+      "start": 43.723,
+      "end": 50.421,
+      "text": "On a model with a bumper along the front, that bumper moves a little when it comes into contact with a chair leg."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.421,
+      "end": 52.881,
+      "text": "A sensor picks up the movement."
+    },
+    {
+      "paragraph": 2,
+      "start": 52.881,
+      "end": 56.986,
+      "text": "The machine can back away or turn and try another direction."
+    },
+    {
+      "paragraph": 2,
+      "start": 56.986,
+      "end": 60.473,
+      "text": "A chair leg only takes up a small part of the floor."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.473,
+      "end": 63.71,
+      "text": "There is a drop in the floor at the head of the stairs."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.71,
+      "end": 66.868,
+      "text": "The machine needs a different kind of signal here."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.868,
+      "end": 70.828,
+      "text": "On many machines, sensors face down towards the floor."
+    },
+    {
+      "paragraph": 3,
+      "start": 70.828,
+      "end": 76.802,
+      "text": "When the floor drops away, these sensors can help the machine detect the change and turn back."
+    },
+    {
+      "paragraph": 3,
+      "start": 76.802,
+      "end": 80.605,
+      "text": "A typical robot vacuum can work over a flat floor."
+    },
+    {
+      "paragraph": 3,
+      "start": 80.605,
+      "end": 83.947,
+      "text": "A flight of stairs is a different space to clean."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.947,
+      "end": 88.21,
+      "text": "Near the chair, suppose there is a cable with one end on the floor."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.21,
+      "end": 91.197,
+      "text": "It may be too low to make the bumper move."
+    },
+    {
+      "paragraph": 4,
+      "start": 91.197,
+      "end": 95.71,
+      "text": "The brush can catch it, and the cable can end up wound round a roller."
+    },
+    {
+      "paragraph": 4,
+      "start": 95.71,
+      "end": 101.526,
+      "text": "A machine that leaves a chair leg alone may still need help when a thin cable lies in its path."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.526,
+      "end": 107.157,
+      "text": "Some models use cameras or other sensors to pick out objects before making contact."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.157,
+      "end": 112.407,
+      "text": "Some can build a map to help them cover a room or find a particular part of it again."
+    },
+    {
+      "paragraph": 5,
+      "start": 112.407,
+      "end": 116.171,
+      "text": "The details depend on the model and the space around it."
+    },
+    {
+      "paragraph": 5,
+      "start": 116.171,
+      "end": 121.564,
+      "text": "Two round machines that look very similar may take different paths around the same chair."
+    },
+    {
+      "paragraph": 6,
+      "start": 121.564,
+      "end": 127.144,
+      "text": "When the job is over, a model with automatic docking can go back to its dock and charge."
+    },
+    {
+      "paragraph": 6,
+      "start": 127.144,
+      "end": 131.223,
+      "text": "On a simple one, someone still opens the bin to empty it."
+    },
+    {
+      "paragraph": 6,
+      "start": 131.223,
+      "end": 135.355,
+      "text": "You can look inside and see the dust and pieces it collected."
+    },
+    {
+      "paragraph": 6,
+      "start": 135.355,
+      "end": 139.592,
+      "text": "The dock gives the machine a place to begin and end the next run."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.592,
+      "end": 142.103,
+      "text": "Go back to the crumbs by the chair."
+    },
+    {
+      "paragraph": 7,
+      "start": 142.103,
+      "end": 144.578,
+      "text": "The open floor may be clean now."
+    },
+    {
+      "paragraph": 7,
+      "start": 144.578,
+      "end": 149.539,
+      "text": "Against one chair leg, a crumb might sit where the brush couldn't quite reach it."
+    },
+    {
+      "paragraph": 7,
+      "start": 149.539,
+      "end": 154.776,
+      "text": "If you move the chair, an area of floor opens up that was partly covered before."
+    },
+    {
+      "paragraph": 7,
+      "start": 154.776,
+      "end": 158.144,
+      "text": "The shape of the room has changed for the next run."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.144,
+      "end": 161.21,
+      "text": "The vacuum has done something quite ordinary."
+    },
+    {
+      "paragraph": 8,
+      "start": 161.21,
+      "end": 165.434,
+      "text": "It has moved dust and crumbs from parts of the floor into a bin."
+    },
+    {
+      "paragraph": 8,
+      "start": 165.434,
+      "end": 170.789,
+      "text": "Along the way it has used a few kinds of signals to decide where its wheels can go."
+    },
+    {
+      "paragraph": 8,
+      "start": 170.789,
+      "end": 176.223,
+      "text": "You can see the result by looking at the clear patch of floor and at the bit still under the leg."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "88dd0b2a23dda2596b93c4e88fc6218c78197fdd7d2161c3e88dfeb2c241c781",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1029cd8c883fc7507d1aa2fb0dd33751142cf71d350f0c3ec923a48df132111b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "655264df823bb8a1881dd85bebed9aa117e4e0b1103a081b08aae267c8658a1b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bf293921639a710dc627c1f7f342892cd82e75ab4cb8d838d0931310de277dc5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c763dc112f7817aabc83265d8841a71bc6bedd028c2badeb81ad0c4cc30849ad",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "41fe67e1cc1a90c088af1a1d30f523abde1e8a874276a65954c75ec6bcefdf93",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3d9a36dee1962ff4d469f7859ed33d4d129469f43638d0a3dfe4a4f50bab5a70",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2f246a3121c59fc95c20766bb055c48308eca94e99443e8ac8608d2ada660625",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9797821feb898c713d38cff48355e4391f976f78f6d502662d4d4d2fe0afdfe0",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": "c07-16",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-16-为什么手机需要更新/en-narration.txt",
+  "audio": "assets/audio/listening/c07-16.mp3",
+  "subtitles": "assets/audio/listening/c07-16.srt",
+  "duration": 174.624,
+  "humanReviewed": false,
+  "audioSha256": "20510b1d814a0612be8bbb5cbd76ad9815ca6add3282cbfc381c9e8465705a68",
+  "srtSha256": "95bccd5cdd8f1587d3326695372d70373f97ec732028ca038b8ba6ba633019fb",
+  "textSha256": "da77b3287a8baf773165b3763366dcbbf0b14439459d7f3e9bc6fbce9c1d5f42",
+  "title": {
+    "start": 0.1,
+    "end": 2.392,
+    "text": "Why Does a Phone Need Updates?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.342,
+      "end": 22.631
+    },
+    {
+      "start": 22.631,
+      "end": 41.986
+    },
+    {
+      "start": 41.986,
+      "end": 62.605
+    },
+    {
+      "start": 62.605,
+      "end": 82.263
+    },
+    {
+      "start": 82.263,
+      "end": 101.144
+    },
+    {
+      "start": 101.144,
+      "end": 121.131
+    },
+    {
+      "start": 121.131,
+      "end": 138.684
+    },
+    {
+      "start": 138.684,
+      "end": 157.592
+    },
+    {
+      "start": 157.592,
+      "end": 174.539
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.342,
+      "end": 4.934,
+      "text": "A phone has been working for months."
+    },
+    {
+      "paragraph": 0,
+      "start": 4.934,
+      "end": 9.776,
+      "text": "One morning its owner opens the camera and gets sent back to the home screen."
+    },
+    {
+      "paragraph": 0,
+      "start": 9.776,
+      "end": 14.486,
+      "text": "Later, the phone shows that a new version of its software is available."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.486,
+      "end": 17.407,
+      "text": "The notes say it includes a camera fix."
+    },
+    {
+      "paragraph": 0,
+      "start": 17.407,
+      "end": 22.631,
+      "text": "An update can change what happens the next time the owner opens that same screen."
+    },
+    {
+      "paragraph": 1,
+      "start": 22.631,
+      "end": 25.368,
+      "text": "Software is made of instructions."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.368,
+      "end": 31.184,
+      "text": "Those instructions tell the phone how to act when someone opens the camera or presses a button."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.184,
+      "end": 36.802,
+      "text": "If part of the software sends it to the wrong place, a new version can replace that part."
+    },
+    {
+      "paragraph": 1,
+      "start": 36.802,
+      "end": 41.986,
+      "text": "The camera outside the phone can stay the same, and what the phone does can change."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.986,
+      "end": 46.5,
+      "text": "Some fixes deal with problems that the owner may never have noticed."
+    },
+    {
+      "paragraph": 2,
+      "start": 46.5,
+      "end": 53.263,
+      "text": "Security fixes can change how software keeps information separate or how it handles something it receives."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.263,
+      "end": 57.118,
+      "text": "The phone might look and feel the same after a change like that."
+    },
+    {
+      "paragraph": 2,
+      "start": 57.118,
+      "end": 62.605,
+      "text": "What matters there is how it handles a situation that its makers have worked to correct."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.605,
+      "end": 65.657,
+      "text": "Other updates bring something new into view."
+    },
+    {
+      "paragraph": 3,
+      "start": 65.657,
+      "end": 68.907,
+      "text": "A camera might gain another way to take a picture."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.907,
+      "end": 71.802,
+      "text": "A setting may be put in a different place."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.802,
+      "end": 78.394,
+      "text": "Someone can open the camera the same way every day and have to look around a little the first time after an update."
+    },
+    {
+      "paragraph": 3,
+      "start": 78.394,
+      "end": 82.263,
+      "text": "This is a different kind of change from sorting out a problem."
+    },
+    {
+      "paragraph": 4,
+      "start": 82.263,
+      "end": 86.684,
+      "text": "A phone can also use other apps and connect to different devices."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.684,
+      "end": 90.631,
+      "text": "Some of those rely on parts of the phone's older software."
+    },
+    {
+      "paragraph": 4,
+      "start": 90.631,
+      "end": 95.565,
+      "text": "If those parts change, an app or a device may have to be updated too."
+    },
+    {
+      "paragraph": 4,
+      "start": 95.565,
+      "end": 101.144,
+      "text": "That is why an update can make one thing easier to use and leave another thing needing work."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.144,
+      "end": 105.842,
+      "text": "There is a difference between getting the files and putting the change in place."
+    },
+    {
+      "paragraph": 5,
+      "start": 105.842,
+      "end": 109.197,
+      "text": "First the phone can download the files it needs."
+    },
+    {
+      "paragraph": 5,
+      "start": 109.197,
+      "end": 111.223,
+      "text": "Then it has to install them."
+    },
+    {
+      "paragraph": 5,
+      "start": 111.223,
+      "end": 115.302,
+      "text": "Some changes need to restart the phone as part of this work."
+    },
+    {
+      "paragraph": 5,
+      "start": 115.302,
+      "end": 121.131,
+      "text": "While the phone is doing that, its screen may not show the same things as when it is ready to use."
+    },
+    {
+      "paragraph": 6,
+      "start": 121.131,
+      "end": 126.302,
+      "text": "The update may also need room on the phone to put the files somewhere while it works."
+    },
+    {
+      "paragraph": 6,
+      "start": 126.302,
+      "end": 130.013,
+      "text": "Having a phone that can use a version is one question."
+    },
+    {
+      "paragraph": 6,
+      "start": 130.013,
+      "end": 133.078,
+      "text": "Having enough space to install it is another."
+    },
+    {
+      "paragraph": 6,
+      "start": 133.078,
+      "end": 138.684,
+      "text": "Instructions for a particular phone can tell you what it needs before the screen goes dark."
+    },
+    {
+      "paragraph": 7,
+      "start": 138.684,
+      "end": 143.171,
+      "text": "When a version comes out, not every phone will get it on the same day."
+    },
+    {
+      "paragraph": 7,
+      "start": 143.171,
+      "end": 147.063,
+      "text": "Two phones of different ages can run different versions."
+    },
+    {
+      "paragraph": 7,
+      "start": 147.063,
+      "end": 151.842,
+      "text": "Depending on the manufacturer and model, some get new features for longer."
+    },
+    {
+      "paragraph": 7,
+      "start": 151.842,
+      "end": 157.592,
+      "text": "One person can see a camera fix in the notes while another has no such update for their phone."
+    },
+    {
+      "paragraph": 8,
+      "start": 157.592,
+      "end": 162.263,
+      "text": "Back at the camera, the owner can check the notes and try to open it again."
+    },
+    {
+      "paragraph": 8,
+      "start": 162.263,
+      "end": 164.486,
+      "text": "It might stay open this time."
+    },
+    {
+      "paragraph": 8,
+      "start": 164.486,
+      "end": 168.815,
+      "text": "An update can contain changes that have little to do with the camera."
+    },
+    {
+      "paragraph": 8,
+      "start": 168.815,
+      "end": 174.539,
+      "text": "Looking at what was changed helps make sense of what happens when you first use the phone again."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1d79b3929416eefba1da123da8a78049783971fff1a80501097843bbe3e525fc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3bf26e6dbe24cbbd65071cbd59ac89c054b80a6ee59251e053c29684e644eca6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3e5f4d22322527c0b509775ed4ef9a73ad299010f4ae16c4ea62ad41dd5b857c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "ca6d8d3fff2cb011c3efd81ed14291c37ffcbf6d27f2ba4a7014157c6daa31a7",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "37828d16bc28cc1cf2d93b9cd9660c902f54275ef375281e4bab5294947ed0d4",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7184dd0a7e243046eef86942a93bcc31cd0c6f57365cfb164f559cfa064e9d74",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c6218b73894775a3040ff345d620c31d00c9d065c2b56e615d6fe36187a82d90",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b004601627ceb723d2a0447bea98d841e4b9c44c9942831d92e73f66a1e49341",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bce7cd0ae4064b5b4268c6aab186d12fb4721fe0248526de6d552e35b13c4074",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

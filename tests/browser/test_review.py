@@ -140,7 +140,18 @@ def contrast(page, label):
         while (node) { chain.unshift(getComputedStyle(node)); node = node.parentElement; }
         let background = [255,255,255];
         for (const style of chain) { background = over(rgb(style.backgroundColor),background); opacity *= +style.opacity; }
-        const style = getComputedStyle(el), foreground = over(rgb(style.color),background);
+        let style = getComputedStyle(el);
+        // Mobile icon controls replace their label with a visible pseudo-element.
+        // Measure that rendered glyph; missing or unreadable replacements still fail.
+        if (parseFloat(style.fontSize) === 0 && el.textContent.trim()) {
+          const glyph = getComputedStyle(el, '::before');
+          if (glyph.content && !['none', 'normal', '""'].includes(glyph.content)) {
+            style = glyph;
+            background = over(rgb(glyph.backgroundColor), background);
+            opacity *= +glyph.opacity;
+          }
+        }
+        const foreground = over(rgb(style.color),background);
         const a = lum(foreground), b = lum(background), size = parseFloat(style.fontSize);
         return {text: el.textContent.trim().slice(0,60), size, opacity,
           color: style.color, background, ratio: (Math.max(a,b)+.05)/(Math.min(a,b)+.05),

@@ -1,0 +1,434 @@
+{
+  "id": "c01-09",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C01-人物与真实故事/C01-09-爱迪生与会保存声音的机器/en-narration.txt",
+  "audio": "assets/audio/listening/c01-09.mp3",
+  "subtitles": "assets/audio/listening/c01-09.srt",
+  "duration": 207.816,
+  "humanReviewed": false,
+  "audioSha256": "a966d1e39fe2c7c4e1fb3e73321098b4b8cbf085bd58802f3165448c3b175282",
+  "srtSha256": "1f02cb4646731adbfdb09266c560a742fb9d57e650cda7f0048196380a3daadb",
+  "textSha256": "1f172531489ac9f3dbd7665cee57fc448c5a842bb57901d62b427d2b294455ae",
+  "title": {
+    "start": 0.1,
+    "end": 2.55,
+    "text": "Edison and Recorded Sound"
+  },
+  "paragraphs": [
+    {
+      "start": 2.5,
+      "end": 24.407
+    },
+    {
+      "start": 24.407,
+      "end": 46.998
+    },
+    {
+      "start": 46.998,
+      "end": 66.236
+    },
+    {
+      "start": 66.236,
+      "end": 84.447
+    },
+    {
+      "start": 84.447,
+      "end": 103.697
+    },
+    {
+      "start": 103.697,
+      "end": 123.381
+    },
+    {
+      "start": 123.381,
+      "end": 142.315
+    },
+    {
+      "start": 142.315,
+      "end": 161.947
+    },
+    {
+      "start": 161.947,
+      "end": 184.513
+    },
+    {
+      "start": 184.513,
+      "end": 207.761
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.5,
+      "end": 10.434,
+      "text": "In eighteen seventy-seven, a small machine at Thomas Edison's workshop in Menlo Park played back words that had just been spoken."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.434,
+      "end": 14.776,
+      "text": "Edison had said part of the nursery rhyme Mary Had a Little Lamb."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.776,
+      "end": 19.144,
+      "text": "He finished speaking, but the machine could still give the words back."
+    },
+    {
+      "paragraph": 0,
+      "start": 19.144,
+      "end": 24.407,
+      "text": "Something had changed on a piece of metal between one turn of the handle and the next."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.407,
+      "end": 26.96,
+      "text": "The machine was called a phonograph."
+    },
+    {
+      "paragraph": 1,
+      "start": 26.96,
+      "end": 30.815,
+      "text": "Edison had been working with telegraphs and telephones."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.815,
+      "end": 35.46,
+      "text": "One device could press marks into paper as it moved past a point."
+    },
+    {
+      "paragraph": 1,
+      "start": 35.46,
+      "end": 38.723,
+      "text": "The telephone offered another piece of the idea."
+    },
+    {
+      "paragraph": 1,
+      "start": 38.723,
+      "end": 43.552,
+      "text": "When someone spoke, the sound could shake a thin sheet inside the device."
+    },
+    {
+      "paragraph": 1,
+      "start": 43.552,
+      "end": 46.998,
+      "text": "Could those small movements be left as marks too?"
+    },
+    {
+      "paragraph": 2,
+      "start": 46.998,
+      "end": 52.407,
+      "text": "John Kruesi, a machinist who worked with Edison, built the device from a sketch."
+    },
+    {
+      "paragraph": 2,
+      "start": 52.407,
+      "end": 57.46,
+      "text": "On the machine lay a metal cylinder, shaped something like a short rolling pin."
+    },
+    {
+      "paragraph": 2,
+      "start": 57.46,
+      "end": 60.815,
+      "text": "A thin layer of tin foil was wrapped around it."
+    },
+    {
+      "paragraph": 2,
+      "start": 60.815,
+      "end": 66.236,
+      "text": "A crank turned the cylinder, bringing a fresh part of the foil under a recording point."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.236,
+      "end": 71.46,
+      "text": "When a person spoke into the mouthpiece, the sound made the thin sheet vibrate."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.46,
+      "end": 74.46,
+      "text": "A point attached to the sheet moved with it."
+    },
+    {
+      "paragraph": 3,
+      "start": 74.46,
+      "end": 78.473,
+      "text": "The metal foil was soft enough for that point to press into."
+    },
+    {
+      "paragraph": 3,
+      "start": 78.473,
+      "end": 84.447,
+      "text": "As the cylinder turned, the up and down movement left a pattern of tiny marks along the foil."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.447,
+      "end": 88.289,
+      "text": "Imagine making a line with a pencil on a piece of paper."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.289,
+      "end": 94.907,
+      "text": "If the paper slides past your hand, even small movements of the pencil can leave changes along the line."
+    },
+    {
+      "paragraph": 4,
+      "start": 94.907,
+      "end": 99.921,
+      "text": "On Edison's machine, the changes went into the surface as little dents."
+    },
+    {
+      "paragraph": 4,
+      "start": 99.921,
+      "end": 103.697,
+      "text": "You would have needed very good eyes to see much of the pattern."
+    },
+    {
+      "paragraph": 5,
+      "start": 103.697,
+      "end": 109.484,
+      "text": "To hear what had been saved, the operator placed a different point at the beginning of that line."
+    },
+    {
+      "paragraph": 5,
+      "start": 109.484,
+      "end": 111.447,
+      "text": "The cylinder turned again."
+    },
+    {
+      "paragraph": 5,
+      "start": 111.447,
+      "end": 116.381,
+      "text": "This time, the point followed the same path that the recording point had made."
+    },
+    {
+      "paragraph": 5,
+      "start": 116.381,
+      "end": 119.25,
+      "text": "The little dents made it move up and down."
+    },
+    {
+      "paragraph": 5,
+      "start": 119.25,
+      "end": 123.381,
+      "text": "The point shook another thin sheet, and that sheet made a sound."
+    },
+    {
+      "paragraph": 6,
+      "start": 123.381,
+      "end": 126.092,
+      "text": "It was part of the journey in reverse."
+    },
+    {
+      "paragraph": 6,
+      "start": 126.092,
+      "end": 131.302,
+      "text": "At first, a voice had made a sheet move, and a moving sheet had made marks."
+    },
+    {
+      "paragraph": 6,
+      "start": 131.302,
+      "end": 133.736,
+      "text": "Now the marks made a sheet move."
+    },
+    {
+      "paragraph": 6,
+      "start": 133.736,
+      "end": 137.065,
+      "text": "The person who had made the sound could step away."
+    },
+    {
+      "paragraph": 6,
+      "start": 137.065,
+      "end": 142.315,
+      "text": "The machine still had the part it needed in order to give back something recognisable."
+    },
+    {
+      "paragraph": 7,
+      "start": 142.315,
+      "end": 144.328,
+      "text": "The surface had limits."
+    },
+    {
+      "paragraph": 7,
+      "start": 144.328,
+      "end": 151.618,
+      "text": "The foil was easy to damage, and what came back from it had little of the clarity people expect from a recording today."
+    },
+    {
+      "paragraph": 7,
+      "start": 151.618,
+      "end": 155.855,
+      "text": "A rough, small voice could still make the demonstration work."
+    },
+    {
+      "paragraph": 7,
+      "start": 155.855,
+      "end": 161.947,
+      "text": "Anyone who recognised the phrase had a way to tell that the dents had kept more than a simple beat."
+    },
+    {
+      "paragraph": 8,
+      "start": 161.947,
+      "end": 165.485,
+      "text": "People had made visible records of sound before."
+    },
+    {
+      "paragraph": 8,
+      "start": 165.485,
+      "end": 172.592,
+      "text": "The French inventor Édouard-Léon Scott de Martinville had used a moving point to trace sound on a dark surface."
+    },
+    {
+      "paragraph": 8,
+      "start": 172.592,
+      "end": 178.353,
+      "text": "People could see the lines, but his device had no way to reproduce the sound at the time."
+    },
+    {
+      "paragraph": 8,
+      "start": 178.353,
+      "end": 184.513,
+      "text": "The foil machine took the idea of a visible trace a step further by following its own marks again."
+    },
+    {
+      "paragraph": 9,
+      "start": 184.513,
+      "end": 190.75,
+      "text": "Later, Chichester Bell and Charles Sumner Tainter worked on more durable wax-based cylinders."
+    },
+    {
+      "paragraph": 9,
+      "start": 190.75,
+      "end": 194.144,
+      "text": "Edison too went on to make improved machines."
+    },
+    {
+      "paragraph": 9,
+      "start": 194.144,
+      "end": 200.25,
+      "text": "The materials and the way they were marked changed as people found more uses for a recorded voice."
+    },
+    {
+      "paragraph": 9,
+      "start": 200.25,
+      "end": 204.184,
+      "text": "That first thin piece of foil already held a whole phrase."
+    },
+    {
+      "paragraph": 9,
+      "start": 204.184,
+      "end": 207.761,
+      "text": "Turn the handle again, and the phrase could come back."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "19af0845e74d4308d0a30ebf405f79003f391f3cb38510d7616e1f55aa41eb78",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "65dbcf561c997a6ee24d8f316021d80a64953e76c0eae3e7c3034dd5bf60e7a7",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "12d8a5f3d301209340a872e1b7b008747f10d24259cf2c33807c662d51601c98",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4e6d30d9ca9671443e2d172bd9c32756e1da33e83c6340ff211dfbb04386f1fa",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f1d4943ed052a945620870c9b4c67c98e50b10d8d78a6168c9b5056d697eb718",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fff2910f92e5319ea178aec14b7e02f423701ed25908c7042116c52583962e70",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c7abdde0e55213071a5e7cf2c2a2194fd33df0a4063803fd439086ff82e818a6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7c8607f8e1cb8c346ee1333c812da16627b59480432d6ad0f3e4cbc564a64919",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "ab842ef8b3064a9e470aa4565a53b15ec315ff91482c7f4bdb1f511d5d8de664",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1932501abd6c4d490eddfad2c5bdfc36fd345f9e4f32bb0f8824688d47d015f3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

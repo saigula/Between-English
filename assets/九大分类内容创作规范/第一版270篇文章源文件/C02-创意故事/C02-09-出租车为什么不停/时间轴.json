@@ -1,0 +1,444 @@
+{
+  "id": "c02-09",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C02-创意故事/C02-09-出租车为什么不停/en-narration.txt",
+  "audio": "assets/audio/listening/c02-09.mp3",
+  "subtitles": "assets/audio/listening/c02-09.srt",
+  "duration": 166.704,
+  "humanReviewed": false,
+  "audioSha256": "9dbaf64f795c0706bcb1ddd06df49e04fb7747684d6b764d3f4cddfff25497a2",
+  "srtSha256": "3170b5a48c2c7696758f8aeae4a95545b43a541640e59bd5e0225b1aba59a943",
+  "textSha256": "6cb8f176d83579f1b5f98478c885fc005f057c93ae94f8feabe693ba7aa839a7",
+  "title": {
+    "start": 0.1,
+    "end": 2.3,
+    "text": "Why Doesn't the Taxi Stop?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.25,
+      "end": 19.802
+    },
+    {
+      "start": 19.802,
+      "end": 38.289
+    },
+    {
+      "start": 38.289,
+      "end": 56.368
+    },
+    {
+      "start": 56.368,
+      "end": 74.315
+    },
+    {
+      "start": 74.315,
+      "end": 94.184
+    },
+    {
+      "start": 94.184,
+      "end": 112.197
+    },
+    {
+      "start": 112.197,
+      "end": 129.421
+    },
+    {
+      "start": 129.421,
+      "end": 147.157
+    },
+    {
+      "start": 147.157,
+      "end": 166.605
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.25,
+      "end": 6.513,
+      "text": "Leah put her bag in the back of a taxi and sat down beside it."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.513,
+      "end": 9.394,
+      "text": "She said, “The station, please.”"
+    },
+    {
+      "paragraph": 0,
+      "start": 9.394,
+      "end": 12.776,
+      "text": "The driver said they would get there in plenty of time."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.776,
+      "end": 15.973,
+      "text": "Leah had a ticket for the coach to see her aunt."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.973,
+      "end": 19.802,
+      "text": "She folded it so she could read the time when she needed it."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.802,
+      "end": 23.223,
+      "text": "They came to a bus stop with a roof and a blue sign."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.223,
+      "end": 25.921,
+      "text": "Leah moved her hand towards the door."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.921,
+      "end": 27.684,
+      "text": "The taxi went on."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.684,
+      "end": 29.802,
+      "text": "She took her hand away again."
+    },
+    {
+      "paragraph": 1,
+      "start": 29.802,
+      "end": 31.934,
+      "text": "It was only a street stop."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.934,
+      "end": 38.289,
+      "text": "The bus she was taking had a place to put bags underneath, and there would probably be more room for it to pull in."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.289,
+      "end": 42.052,
+      "text": "A little later there was a coach on the other side of the road."
+    },
+    {
+      "paragraph": 2,
+      "start": 42.052,
+      "end": 45.881,
+      "text": "It was the same colour as the one in the picture on her ticket."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.881,
+      "end": 49.434,
+      "text": "Leah thought it might be coming from the place they were going."
+    },
+    {
+      "paragraph": 2,
+      "start": 49.434,
+      "end": 51.578,
+      "text": "She unfolded her ticket."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.578,
+      "end": 56.368,
+      "text": "Below the time it said Bay Three, but she could see no bays from the window."
+    },
+    {
+      "paragraph": 3,
+      "start": 56.368,
+      "end": 58.776,
+      "text": "The road divided near a bridge."
+    },
+    {
+      "paragraph": 3,
+      "start": 58.776,
+      "end": 62.394,
+      "text": "A sign had the word Station and a picture of a train."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.394,
+      "end": 65.631,
+      "text": "The driver was already in the lane for the bridge."
+    },
+    {
+      "paragraph": 3,
+      "start": 65.631,
+      "end": 68.421,
+      "text": "Leah tried looking for a second sign."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.421,
+      "end": 74.315,
+      "text": "At a red light, she read the first one again and realised the train was the only vehicle on it."
+    },
+    {
+      "paragraph": 4,
+      "start": 74.315,
+      "end": 77.131,
+      "text": "“Is this for the coaches?” she asked."
+    },
+    {
+      "paragraph": 4,
+      "start": 77.131,
+      "end": 80.921,
+      "text": "The driver glanced from the train sign to Leah's ticket."
+    },
+    {
+      "paragraph": 4,
+      "start": 80.921,
+      "end": 83.96,
+      "text": "She put a finger under the words Bay Three."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.96,
+      "end": 86.815,
+      "text": "He said, “Ah, the coach station."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.815,
+      "end": 89.184,
+      "text": "I was taking you to the trains.”"
+    },
+    {
+      "paragraph": 4,
+      "start": 89.184,
+      "end": 91.381,
+      "text": "Leah looked down at her bag."
+    },
+    {
+      "paragraph": 4,
+      "start": 91.381,
+      "end": 94.184,
+      "text": "It had given him very little to go on."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.184,
+      "end": 97.276,
+      "text": "The light changed and they went across the bridge."
+    },
+    {
+      "paragraph": 5,
+      "start": 97.276,
+      "end": 100.907,
+      "text": "The driver said there was a road back along the other side."
+    },
+    {
+      "paragraph": 5,
+      "start": 100.907,
+      "end": 106.473,
+      "text": "Either station was quite near on foot from there, but the coach station had its own entrance."
+    },
+    {
+      "paragraph": 5,
+      "start": 106.473,
+      "end": 111.052,
+      "text": "He asked Leah if Bay Three was for the coach out towards the villages."
+    },
+    {
+      "paragraph": 5,
+      "start": 111.052,
+      "end": 112.197,
+      "text": "It was."
+    },
+    {
+      "paragraph": 6,
+      "start": 112.197,
+      "end": 114.026,
+      "text": "They took the next turn."
+    },
+    {
+      "paragraph": 6,
+      "start": 114.026,
+      "end": 118.381,
+      "text": "There were more coaches now, some moving and some standing in a row."
+    },
+    {
+      "paragraph": 6,
+      "start": 118.381,
+      "end": 121.921,
+      "text": "Leah caught sight of the back of one that was still waiting."
+    },
+    {
+      "paragraph": 6,
+      "start": 121.921,
+      "end": 124.763,
+      "text": "It had the name of her aunt's village on it."
+    },
+    {
+      "paragraph": 6,
+      "start": 124.763,
+      "end": 129.421,
+      "text": "This time the driver slowed down and pulled in where she could take her bag out."
+    },
+    {
+      "paragraph": 7,
+      "start": 129.421,
+      "end": 133.407,
+      "text": "At the entrance, a board directed passengers to the bays."
+    },
+    {
+      "paragraph": 7,
+      "start": 133.407,
+      "end": 138.21,
+      "text": "The first bus didn't say which way it was going, but above it hung a number."
+    },
+    {
+      "paragraph": 7,
+      "start": 138.21,
+      "end": 141.592,
+      "text": "Leah could see Bay One and Bay Two from the door."
+    },
+    {
+      "paragraph": 7,
+      "start": 141.592,
+      "end": 147.157,
+      "text": "She walked on until she found Bay Three, in words just like the ones on the ticket."
+    },
+    {
+      "paragraph": 8,
+      "start": 147.157,
+      "end": 150.302,
+      "text": "There was time to sit down before the coach left."
+    },
+    {
+      "paragraph": 8,
+      "start": 150.302,
+      "end": 153.447,
+      "text": "Her aunt sent a message asking where she was."
+    },
+    {
+      "paragraph": 8,
+      "start": 153.447,
+      "end": 156.789,
+      "text": "Leah started to write that she was at the station."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.789,
+      "end": 159.71,
+      "text": "Then she looked up at the sign above her head."
+    },
+    {
+      "paragraph": 8,
+      "start": 159.71,
+      "end": 163.868,
+      "text": "She could tell her aunt which station and where she was waiting in it."
+    },
+    {
+      "paragraph": 8,
+      "start": 163.868,
+      "end": 165.392,
+      "text": "Coach station."
+    },
+    {
+      "paragraph": 8,
+      "start": 165.392,
+      "end": 166.605,
+      "text": "Bay Three."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "659604c12e14b212ab32d20399c80a6f4708446917b7178c0253c1f61413848c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "260e31936330de960b1bc38f03fc4248cee9b2a1a62fe87a426d1349524ddd64",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "cba823330edcdf25c3a31633712a56c2a1ebbe9f71b800c2214b4f8604ffb814",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "24e4e781d02bf0f84e09e2af27679a1728fdfbdf432411146665079936e5d88d",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "61d1476e609abccbcf79e28533f0efe48bbc3354661378eb8d9f7d4cceca2882",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "84ea20160ad07c9cf0035f7c7f3b97039065b121305554810b6f7f74f28a7319",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7b798bc340df020838da796ec884adc0dc7159d7415dc67f10b0af0ae227e41f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "242bc70846e114f8e86fed784870afbbcd39eb293f46d18f3b1c0fb75734fa71",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "913459dd7a6d1047aa0207bca3b457f24870c392bc09a40356d7a57b18a09e0b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

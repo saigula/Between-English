@@ -1,0 +1,420 @@
+{
+  "id": "c01-03",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C01-人物与真实故事/C01-03-卓别林不用说话也能讲故事/en-narration.txt",
+  "audio": "assets/audio/listening/c01-03.mp3",
+  "subtitles": "assets/audio/listening/c01-03.srt",
+  "duration": 169.584,
+  "humanReviewed": false,
+  "audioSha256": "b810d8b250c0ad4d8b1223454ec2d4caa8679862e164828b0afe4f1e20d506dc",
+  "srtSha256": "1f0d037ea5cf0138a96ffe2f5170d84e413162a5ffcf9c14c31a804b7f4e087c",
+  "textSha256": "9ecf88449aaec390702f04fce6fa466565e9ad83a2a502ce170a015e5aff162e",
+  "title": {
+    "start": 0.1,
+    "end": 3.089,
+    "text": "Chaplin: Stories Without Words"
+  },
+  "paragraphs": [
+    {
+      "start": 3.039,
+      "end": 20.842
+    },
+    {
+      "start": 20.842,
+      "end": 42.776
+    },
+    {
+      "start": 42.776,
+      "end": 60.171
+    },
+    {
+      "start": 60.171,
+      "end": 79.342
+    },
+    {
+      "start": 79.342,
+      "end": 97.513
+    },
+    {
+      "start": 97.513,
+      "end": 113.921
+    },
+    {
+      "start": 113.921,
+      "end": 135.684
+    },
+    {
+      "start": 135.684,
+      "end": 153.526
+    },
+    {
+      "start": 153.526,
+      "end": 169.46
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 3.039,
+      "end": 8.407,
+      "text": "In a short film from nineteen fourteen, a camera crew is trying to film a race."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.407,
+      "end": 10.868,
+      "text": "Small cars come along a road."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.868,
+      "end": 12.945,
+      "text": "People have come to watch."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.945,
+      "end": 17.486,
+      "text": "A man in a little round hat walks into the place in front of the camera."
+    },
+    {
+      "paragraph": 0,
+      "start": 17.486,
+      "end": 20.842,
+      "text": "He stays there long enough for everybody to see him."
+    },
+    {
+      "paragraph": 1,
+      "start": 20.842,
+      "end": 23.618,
+      "text": "The man is played by Charlie Chaplin."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.618,
+      "end": 27.118,
+      "text": "The film is called Kid Auto Races at Venice."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.118,
+      "end": 30.921,
+      "text": "This is Venice in California, where the film was made."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.921,
+      "end": 36.394,
+      "text": "It was one of his first films in the clothes that made his comic character easy to spot."
+    },
+    {
+      "paragraph": 1,
+      "start": 36.394,
+      "end": 42.776,
+      "text": "You could pick him out from a group at the side of the road by looking at his hat, his coat, and his feet."
+    },
+    {
+      "paragraph": 2,
+      "start": 42.776,
+      "end": 45.0,
+      "text": "His hat is small and neat."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.0,
+      "end": 47.486,
+      "text": "His coat sits close to his body."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.486,
+      "end": 51.447,
+      "text": "His trousers are wide, and his shoes look too big for him."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.447,
+      "end": 53.973,
+      "text": "There is a walking stick in his hand."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.973,
+      "end": 56.144,
+      "text": "He looks dressed for a visit."
+    },
+    {
+      "paragraph": 2,
+      "start": 56.144,
+      "end": 60.171,
+      "text": "Then he makes his visit to the middle of somebody else's picture."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.171,
+      "end": 64.236,
+      "text": "The people making the film want a clear view of the little cars."
+    },
+    {
+      "paragraph": 3,
+      "start": 64.236,
+      "end": 66.605,
+      "text": "They try to get him to move away."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.605,
+      "end": 67.815,
+      "text": "He moves."
+    },
+    {
+      "paragraph": 3,
+      "start": 67.815,
+      "end": 70.578,
+      "text": "A moment later you see him come back."
+    },
+    {
+      "paragraph": 3,
+      "start": 70.578,
+      "end": 75.302,
+      "text": "The first time, someone might think he has walked into the picture by chance."
+    },
+    {
+      "paragraph": 3,
+      "start": 75.302,
+      "end": 79.342,
+      "text": "Once he comes back, the audience has something to wait for."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.342,
+      "end": 81.671,
+      "text": "Look on the ground for a moment."
+    },
+    {
+      "paragraph": 4,
+      "start": 81.671,
+      "end": 84.855,
+      "text": "The large shoes make each step easy to follow."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.855,
+      "end": 86.618,
+      "text": "Now look higher up."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.618,
+      "end": 90.315,
+      "text": "The hat makes a clear shape against the people behind him."
+    },
+    {
+      "paragraph": 4,
+      "start": 90.315,
+      "end": 95.026,
+      "text": "You can keep track of where he is even when other people move at the same time."
+    },
+    {
+      "paragraph": 4,
+      "start": 95.026,
+      "end": 97.513,
+      "text": "He has a face you can find again."
+    },
+    {
+      "paragraph": 5,
+      "start": 97.513,
+      "end": 101.578,
+      "text": "Sometimes he seems to be taking his visit very seriously."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.578,
+      "end": 104.776,
+      "text": "At another moment he will look straight at the camera."
+    },
+    {
+      "paragraph": 5,
+      "start": 104.776,
+      "end": 107.855,
+      "text": "It is easy to see whose attention he wants."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.855,
+      "end": 113.921,
+      "text": "A small change in where his eyes are pointing can tell you as much about the joke as several words would."
+    },
+    {
+      "paragraph": 6,
+      "start": 113.921,
+      "end": 120.025,
+      "text": "Chaplin later described choosing clothes that would look different from one part of the body to another."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.025,
+      "end": 124.447,
+      "text": "The wide trousers and close coat had been put together on purpose."
+    },
+    {
+      "paragraph": 6,
+      "start": 124.447,
+      "end": 128.618,
+      "text": "In a crowd, they helped give the audience one person to follow."
+    },
+    {
+      "paragraph": 6,
+      "start": 128.618,
+      "end": 135.684,
+      "text": "During the race, you can see how much that choice leaves the actor free to do with a turn of his head or a few steps."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.684,
+      "end": 139.024,
+      "text": "By now you know the two things the camera might show."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.024,
+      "end": 141.171,
+      "text": "A car may come down the road."
+    },
+    {
+      "paragraph": 7,
+      "start": 141.171,
+      "end": 144.276,
+      "text": "The man may come back and stand in the way again."
+    },
+    {
+      "paragraph": 7,
+      "start": 144.276,
+      "end": 147.96,
+      "text": "Both events have been going on in the same little space."
+    },
+    {
+      "paragraph": 7,
+      "start": 147.96,
+      "end": 153.526,
+      "text": "Once you see the hat leave one edge of the picture, you have a reason to watch the other edge."
+    },
+    {
+      "paragraph": 8,
+      "start": 153.526,
+      "end": 155.276,
+      "text": "The race is still there."
+    },
+    {
+      "paragraph": 8,
+      "start": 155.276,
+      "end": 158.25,
+      "text": "You can tell that from the people watching it."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.25,
+      "end": 165.223,
+      "text": "But for a little while, the only thing you need to see is the man with the walking stick finding his way back into the picture."
+    },
+    {
+      "paragraph": 8,
+      "start": 165.223,
+      "end": 169.46,
+      "text": "As soon as he is in the right place, the joke has arrived with him."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fa709f814c083a981e19e354cfe15ad05255cb50954123560ad99e893304b23d",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "20835a5349b16f6e6bcb763d31731f586796f373e3c1a44fde724c81a1141928",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f0c42af77acbcb50b40e5c0400ec09c332c51f5fcce5a533dbb770fedb8c038b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "cb0c6e5634edb49681d0aac71f88b3eaf0f322b7ce43fd679bf01ed34b6d31ba",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d33450062279df9dc0dceb8c31b6fad7147cc9b597711ef597a281814614ed04",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f36e63fc77121fd9d2f188b7d9c1f1b70e7eb6b8f83dc776872234f4cc4cdc80",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e9b87983eee50fe5a9f43ac071a82e4cdbe157907424c50d9662ed3be3a9aedf",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9fd6e8df451c62abb6de2300fecaea8d2084fd489c953124bf5292b5f09b9be1",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b94b44ccfdb42e7bd658843b56b68bbb43f0dae8b4abc764ee2a49ed05abfa8b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

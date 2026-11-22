@@ -247,6 +247,9 @@ main {
   letter-spacing: 2px;
   line-height: 1.6;
 }
+.seek-marks {
+  display: none;
+}
 .is-landing .site-header {
   grid-template-columns: auto 1fr auto;
 }

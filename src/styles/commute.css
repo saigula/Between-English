@@ -883,7 +883,8 @@ body.is-ride {
 /* 歌词式原文、细进度条与循环键只在手机竖屏出现（见 mobile.css）。 */
 .cp-lyrics,
 .cp-progress,
-.cp-loop {
+.cp-loop,
+.cp-view {
   display: none;
 }
 .cp-mark {

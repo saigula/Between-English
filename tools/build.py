@@ -206,6 +206,11 @@ def content():
  for source in sources:
   assert next(c['audio'] for c in catalog if c['id']==source['id'])==source['path'], 'Catalog/source mismatch'
   assert hashlib.sha256((R/source['path']).read_bytes()).hexdigest()==source['sha256'], 'Audio source hash changed'
+  subtitle=Path(source['path']).with_suffix('.srt')
+  assert source['subtitles']==subtitle.as_posix() and (R/subtitle).is_file(), 'Missing source subtitles'
+  subtitle_hash=timings[source['id']].get('srtSha256')
+  if subtitle_hash:
+   assert hashlib.sha256((R/subtitle).read_bytes()).hexdigest()==subtitle_hash, 'Subtitle source hash changed'
 
  manifest={'version':1,'catalog':[],'collections':books,'art':optimize_art(),'chapters':{}}
  for c in catalog:
@@ -253,6 +258,7 @@ def build():
  artwork=json.loads((R/'build/art-manifest.json').read_text())
  files += [artwork['publishedPath']] + [variant['path'] for variant in artwork['variants']]
  files += [c['audio'] for c in manifest['catalog']]
+ files += [Path(c['audio']).with_suffix('.srt').as_posix() for c in manifest['catalog']]
  files += [str(p.relative_to(R)) for p in (R/'docs/licenses').rglob('*') if p.is_file() and p.name!='.DS_Store']
  files=sorted(set(files))
  write_changed(R/'build/release-files.json',(json.dumps(files,indent=2)+'\n').encode())

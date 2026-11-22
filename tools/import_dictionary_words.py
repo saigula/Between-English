@@ -1,17 +1,28 @@
 """Add ECDICT entries for words in the bundled catalogue that the offline dictionary lacks.
 
 Development-only: python3 tools/import_dictionary_words.py path/to/ecdict.csv
-The CSV must match the upstream SHA-256 recorded in data/sources.json. Existing entries are
-never changed. Words ECDICT does not contain (names, places, spoken sounds) use the project
-glosses below and are marked as project editorial glosses, as earlier imports did.
+The CSV must match the upstream SHA-256 recorded in data/sources.json. Words that are
+absent from ECDICT can have a project gloss anchored to the bundled source text.
 """
 from pathlib import Path
-import csv, hashlib, json, re, sys
+import csv
+import hashlib
+import json
+import re
+import sys
 
 R = Path(__file__).resolve().parents[1]
 PROJECT = 'Project editorial gloss from bundled source text'
-# Only for words absent from ECDICT; each gloss is written from the sentence it appears in.
-GLOSSES = json.loads((R / 'pipeline/new-nine-glosses.json').read_text()) if (R / 'pipeline/new-nine-glosses.json').exists() else {}
+WORD = re.compile(r"[A-Za-z]+(?:[’'][A-Za-z]+)?")
+
+
+def glosses():
+    result = {}
+    for filename in ('new-nine-glosses.json', 'listening-glosses.json'):
+        path = R / 'pipeline' / filename
+        if path.is_file():
+            result.update(json.loads(path.read_text()))
+    return result
 
 
 def entry_from(row, word=None):
@@ -28,51 +39,74 @@ def entry_from(row, word=None):
     return entry
 
 
-def main(path):
-    sources = json.loads((R / 'data/sources.json').read_text())
+def missing_words(chapters, dictionary):
+    words = {word.lower().replace('’', "'") for chapter in chapters
+             for paragraph in chapter['paragraphs'] for word in WORD.findall(paragraph)}
+    return {word for word in words if word not in dictionary
+            and not (word.endswith("'s") and word[:-2] in dictionary)}
+
+
+def add_missing_words(chapters, dictionary, path, source):
+    needed = missing_words(chapters, dictionary)
+    if not needed:
+        return dictionary
+    if path is None:
+        raise SystemExit(f'{len(needed)} words need entries. Supply the recorded ECDICT CSV with --dictionary.')
     digest = hashlib.sha256(Path(path).read_bytes()).hexdigest()
-    assert digest == sources['dictionary']['upstreamSha256'], 'ECDICT snapshot differs from the recorded upstream hash'
-    dictionary = json.loads((R / 'data/dictionary.json').read_text())
-    needed = set()
-    for chapter in json.loads((R / 'data/chapters.json').read_text()):
-        for paragraph in chapter['paragraphs']:
-            for word in re.findall(r"[A-Za-z]+(?:[’'][A-Za-z]+)?", paragraph):
-                key = word.lower().replace('’', "'")
-                if key not in dictionary and not (key.endswith("'s") and key[:-2] in dictionary):
-                    needed.add(key)
-    rows, bases = {}, {}
+    if digest != source['upstreamSha256']:
+        raise SystemExit('ECDICT snapshot differs from the recorded upstream hash')
+
+    candidates = needed | {word[:-2] for word in needed if word.endswith("'s")}
+    rows, inflections = {}, {}
     with open(path, newline='', encoding='utf-8') as handle:
         for row in csv.DictReader(handle):
             key = row['word'].lower()
-            if key not in rows or row['word'] == key:
+            if not row['translation'].strip():
+                continue
+            if key in candidates and (key not in rows or row['word'] == key):
                 rows[key] = row
             for part in row['exchange'].split('/'):
-                if ':' in part and part[0] != '0' and part[0] != '1':
-                    bases.setdefault(part.split(':', 1)[1].lower(), key)
-    added, missing = {}, []
-    # Possessives resolve to their base word in the build, so add the base first.
-    for key in sorted(needed, key=lambda k: k.endswith("'s")):
+                tag, _, inflected = part.partition(':')
+                if tag not in ('0', '1') and inflected.lower() in candidates:
+                    inflections.setdefault(inflected.lower(), row)
+    project = glosses()
+
+    def lookup(key):
+        if key in rows:
+            return entry_from(rows[key])
+        if key in inflections:
+            return entry_from(inflections[key], key)
+        if key in project:
+            short, sense = project[key]
+            return {'short': short, 'senses': [sense], 'definition': '', 'phonetic': '', 'source': PROJECT}
+        return None
+
+    added = {}
+    unresolved = []
+    for key in sorted(needed, key=lambda k: (k.endswith("'s"), k)):
         if key.endswith("'s"):
             base = key[:-2]
-            if base not in added and base in rows:
-                added[base] = entry_from(rows[base])
-            if base in added:
+            if base not in dictionary and base not in added and (entry := lookup(base)) is not None:
+                added[base] = entry
+            if base in dictionary or base in added:
                 continue
-        entry = entry_from(rows[key]) if key in rows else None
-        if entry is None and key in bases and bases[key] in rows:
-            entry = entry_from(rows[bases[key]], key)
-        if entry is None and key in GLOSSES:
-            short, sense = GLOSSES[key]
-            entry = {'short': short, 'senses': [sense], 'definition': '', 'phonetic': '', 'source': PROJECT}
+        entry = lookup(key)
         if entry is None:
-            missing.append(key)
+            unresolved.append(key)
         else:
             added[key] = entry
-    if missing:
-        print('No ECDICT entry or project gloss:', ' '.join(missing))
-        sys.exit(1)
-    dictionary.update(added)
-    # Names and spoken sounds whose ECDICT entry means something unrelated get a leading project gloss.
+    if unresolved:
+        raise SystemExit('No ECDICT entry or project gloss: ' + ' '.join(unresolved))
+    print('Added', len(added), 'entries;', sum('source' in e for e in added.values()), 'project glosses')
+    return {**dictionary, **added}
+
+
+def main(path):
+    sources = json.loads((R / 'data/sources.json').read_text())['dictionary']
+    dictionary = json.loads((R / 'data/dictionary.json').read_text())
+    chapters = json.loads((R / 'data/chapters.json').read_text())
+    dictionary = add_missing_words(chapters, dictionary, Path(path), sources)
+    # Names and spoken sounds whose ECDICT entry means something unrelated keep the original glosses.
     names = json.loads((R / 'pipeline/new-nine-name-glosses.json').read_text())
     for key, (short, sense) in ((k, v) for k, v in names.items() if not k.startswith('_')):
         entry = dictionary[key]
@@ -80,7 +114,6 @@ def main(path):
             entry.update(short=short, senses=[sense] + entry['senses'],
                          editorialNote='Project gloss supplies the meaning used in the bundled text before the complete imported entry.')
     (R / 'data/dictionary.json').write_text(json.dumps(dict(sorted(dictionary.items())), ensure_ascii=False, indent=2) + '\n')
-    print('Added', len(added), 'entries;', sum('source' in e for e in added.values()), 'project glosses')
 
 
 if __name__ == '__main__':

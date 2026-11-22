@@ -1,0 +1,370 @@
+{
+  "id": "c01-08",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C01-人物与真实故事/C01-08-梵高画过的向日葵/en-narration.txt",
+  "audio": "assets/audio/listening/c01-08.mp3",
+  "subtitles": "assets/audio/listening/c01-08.srt",
+  "duration": 169.992,
+  "humanReviewed": false,
+  "audioSha256": "e9eb777ad5c5b651d13a33ae8e3a7f9891accae43a1edcaf91cc6015238273f2",
+  "srtSha256": "a91ad9b32f86175732e9a3161c0abec7cbf0b9a4a8bec49ed5cf5ce7d48f2346",
+  "textSha256": "94cbf40c8da2a953a33dbbb7dc587b56a408e9fd4acb4a7527bf846d7283474b",
+  "title": {
+    "start": 0.1,
+    "end": 2.55,
+    "text": "Van Gogh and His Sunflowers"
+  },
+  "paragraphs": [
+    {
+      "start": 2.5,
+      "end": 20.105
+    },
+    {
+      "start": 20.105,
+      "end": 40.986
+    },
+    {
+      "start": 40.986,
+      "end": 62.671
+    },
+    {
+      "start": 62.671,
+      "end": 83.552
+    },
+    {
+      "start": 83.552,
+      "end": 107.407
+    },
+    {
+      "start": 107.407,
+      "end": 127.302
+    },
+    {
+      "start": 127.302,
+      "end": 149.144
+    },
+    {
+      "start": 149.144,
+      "end": 169.932
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.5,
+      "end": 7.328,
+      "text": "There is very little blue in the Sunflowers at the National Gallery in London."
+    },
+    {
+      "paragraph": 0,
+      "start": 7.328,
+      "end": 12.092,
+      "text": "You can find it in a line at the back of the table and in a name on the vase."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.092,
+      "end": 14.5,
+      "text": "Look a little closer at the name."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.5,
+      "end": 16.157,
+      "text": "It says Vincent."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.157,
+      "end": 20.105,
+      "text": "The flowers above it look as if they were cut on different days."
+    },
+    {
+      "paragraph": 1,
+      "start": 20.105,
+      "end": 23.013,
+      "text": "Vincent van Gogh was a Dutch painter."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.013,
+      "end": 27.473,
+      "text": "In eighteen eighty-eight he went to live in Arles, in the south of France."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.473,
+      "end": 31.381,
+      "text": "He rented rooms in a building known as the Yellow House."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.381,
+      "end": 36.723,
+      "text": "One room was for a guest, the painter Paul Gauguin, who came to stay that autumn."
+    },
+    {
+      "paragraph": 1,
+      "start": 36.723,
+      "end": 40.986,
+      "text": "The house gave the two painters a place to work under the same roof."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.986,
+      "end": 47.0,
+      "text": "While he was preparing the house, Van Gogh painted several pictures of sunflowers in vases."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.0,
+      "end": 51.394,
+      "text": "He wrote to his brother Theo about using them to decorate the rooms."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.394,
+      "end": 56.34,
+      "text": "Two of the pictures hung in the guest's room, including the one now in London."
+    },
+    {
+      "paragraph": 2,
+      "start": 56.34,
+      "end": 62.671,
+      "text": "For the person staying there, a vase of flowers would still be on the wall long after the real flowers were gone."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.671,
+      "end": 66.447,
+      "text": "In the London picture, the back wall is a pale yellow."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.447,
+      "end": 71.447,
+      "text": "The table is darker, and the round vase has two different yellows of its own."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.447,
+      "end": 74.776,
+      "text": "On the table, the line of blue is quite thin."
+    },
+    {
+      "paragraph": 3,
+      "start": 74.776,
+      "end": 79.184,
+      "text": "It is enough to show where the flat surface ends and the wall begins."
+    },
+    {
+      "paragraph": 3,
+      "start": 79.184,
+      "end": 83.552,
+      "text": "You can follow it as far as the vase and find the blue of his name there."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.552,
+      "end": 85.644,
+      "text": "Now follow the stems up."
+    },
+    {
+      "paragraph": 4,
+      "start": 85.644,
+      "end": 88.671,
+      "text": "One small flower is only just opening."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.671,
+      "end": 93.289,
+      "text": "Several flowers have long yellow petals that point away from the centre."
+    },
+    {
+      "paragraph": 4,
+      "start": 93.289,
+      "end": 95.289,
+      "text": "Others are going to seed."
+    },
+    {
+      "paragraph": 4,
+      "start": 95.289,
+      "end": 99.289,
+      "text": "The dark, rough heads carry a different weight in the picture."
+    },
+    {
+      "paragraph": 4,
+      "start": 99.289,
+      "end": 103.921,
+      "text": "On the flower heads, small touches of paint sit up from the surface."
+    },
+    {
+      "paragraph": 4,
+      "start": 103.921,
+      "end": 107.407,
+      "text": "A longer stroke takes you along one of the petals."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.407,
+      "end": 111.131,
+      "text": "London has one of the pictures from eighteen eighty-eight."
+    },
+    {
+      "paragraph": 5,
+      "start": 111.131,
+      "end": 115.881,
+      "text": "The Van Gogh Museum in Amsterdam has a version from the following January."
+    },
+    {
+      "paragraph": 5,
+      "start": 115.881,
+      "end": 121.473,
+      "text": "Look at their dates and you can see how Van Gogh came back to the same group of flowers in paint."
+    },
+    {
+      "paragraph": 5,
+      "start": 121.473,
+      "end": 127.302,
+      "text": "Later he even planned a way for sunflower pictures to hang together with a portrait between them."
+    },
+    {
+      "paragraph": 6,
+      "start": 127.302,
+      "end": 131.421,
+      "text": "A vase is a small thing to put in the middle of a large picture."
+    },
+    {
+      "paragraph": 6,
+      "start": 131.421,
+      "end": 134.078,
+      "text": "It gives the flowers somewhere to gather."
+    },
+    {
+      "paragraph": 6,
+      "start": 134.078,
+      "end": 140.144,
+      "text": "The stems meet at its narrow top, then take their different ways towards the edge of the canvas."
+    },
+    {
+      "paragraph": 6,
+      "start": 140.144,
+      "end": 145.052,
+      "text": "Some bend down so far that their flower heads almost reach the vase again."
+    },
+    {
+      "paragraph": 6,
+      "start": 145.052,
+      "end": 149.144,
+      "text": "It takes a moment to pick out which stem goes with which flower."
+    },
+    {
+      "paragraph": 7,
+      "start": 149.144,
+      "end": 153.631,
+      "text": "Imagine walking into that guest room and seeing the painting from the door."
+    },
+    {
+      "paragraph": 7,
+      "start": 153.631,
+      "end": 157.763,
+      "text": "Across the room you might first see one large area of yellow."
+    },
+    {
+      "paragraph": 7,
+      "start": 157.763,
+      "end": 164.789,
+      "text": "You could come closer and find buds just opening, a head with a petal still attached and the heavy sets of seeds."
+    },
+    {
+      "paragraph": 7,
+      "start": 164.789,
+      "end": 169.932,
+      "text": "Close enough to read the name, you would see that blue again, a letter at a time."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "ac5eb23ee871687f7384dcb6f2d5898ab22c7e8b5aab22524a3e844bbb5b57f7",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "815343c0a29fa1448726a692011861b7b7c1c369a24fdc41c8be6cb5bcb158a3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9213f304093a828713792aca748200a5fd4591f5272b5c1ee1d52b1bd2ef36c0",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "686975f9da2ccf5765b1763aa199afdb38a0bac40f72a8d827cc858e9612194f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "27f066b71a4ba734f3f45918eabdf83cb8b263687701c748198e4051b190298e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "ece8df43d079f1b3568431270c31597a1df7db8dd95ca53078d3526bfef4ab9b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "833bff6f1b6ce77d96403b22917cc8ab8082dd188730907f7748ad42b1366199",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "470a53d64b28e93d42372de8b157a0e1462be08c823097211560907b7e07b03e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

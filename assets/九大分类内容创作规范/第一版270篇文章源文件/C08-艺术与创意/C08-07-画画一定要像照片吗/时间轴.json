@@ -1,0 +1,426 @@
+{
+  "id": "c08-07",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C08-艺术与创意/C08-07-画画一定要像照片吗/en-narration.txt",
+  "audio": "assets/audio/listening/c08-07.mp3",
+  "subtitles": "assets/audio/listening/c08-07.srt",
+  "duration": 166.68,
+  "humanReviewed": false,
+  "audioSha256": "688fed3d22956647cf8c5bd903cc1e83467dfcce7706e88fcc17fe766317df4f",
+  "srtSha256": "c0c3efe46591181fb8c580c7a963f0069be0662e84d7e3afed5102ae76c05a69",
+  "textSha256": "56ad0d6ea657de22a95efaa7def7ae6d066553253e514b5d7033fe015d915f78",
+  "title": {
+    "start": 0.1,
+    "end": 2.576,
+    "text": "Must a Drawing Look Like a Photo?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.526,
+      "end": 20.881
+    },
+    {
+      "start": 20.881,
+      "end": 38.802
+    },
+    {
+      "start": 38.802,
+      "end": 57.223
+    },
+    {
+      "start": 57.223,
+      "end": 74.184
+    },
+    {
+      "start": 74.184,
+      "end": 91.092
+    },
+    {
+      "start": 91.092,
+      "end": 107.447
+    },
+    {
+      "start": 107.447,
+      "end": 124.0
+    },
+    {
+      "start": 124.0,
+      "end": 143.644
+    },
+    {
+      "start": 143.644,
+      "end": 166.552
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.526,
+      "end": 8.131,
+      "text": "My brother is in the middle of the photograph, looking down at the front wheel of a bicycle."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.131,
+      "end": 10.434,
+      "text": "My sister walks behind him."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.434,
+      "end": 14.078,
+      "text": "The bicycle is as straight as any bicycle can be."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.078,
+      "end": 20.881,
+      "text": "If you look at the picture for long enough, you can see the wall, the wheel, and every button on my brother's coat."
+    },
+    {
+      "paragraph": 1,
+      "start": 20.881,
+      "end": 23.907,
+      "text": "It was the day he learned to ride on his own."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.907,
+      "end": 27.723,
+      "text": "At first my sister had to hold on to the back of the seat."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.723,
+      "end": 32.644,
+      "text": "She walked beside him, then behind him as the wheel began to turn faster."
+    },
+    {
+      "paragraph": 1,
+      "start": 32.644,
+      "end": 36.092,
+      "text": "I took the picture just after her hand came away."
+    },
+    {
+      "paragraph": 1,
+      "start": 36.092,
+      "end": 38.802,
+      "text": "You can see some fingers near the seat."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.802,
+      "end": 41.25,
+      "text": "Later he asked me to draw it."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.25,
+      "end": 44.236,
+      "text": "I started on the back of an old envelope."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.236,
+      "end": 50.013,
+      "text": "I put the wheel in first, then copied the line of the wall and drew three buttons on the coat."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.013,
+      "end": 54.092,
+      "text": "By the time I reached the hand, I had almost run out of room."
+    },
+    {
+      "paragraph": 2,
+      "start": 54.092,
+      "end": 57.223,
+      "text": "The fingers stood right on the edge of the paper."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.223,
+      "end": 60.25,
+      "text": "I put the envelope down beside the picture."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.25,
+      "end": 64.421,
+      "text": "The drawing looked like a small, rather untidy copy of it."
+    },
+    {
+      "paragraph": 3,
+      "start": 64.421,
+      "end": 66.947,
+      "text": "I could tell who was on the bicycle."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.947,
+      "end": 69.789,
+      "text": "I could even see which coat he was wearing."
+    },
+    {
+      "paragraph": 3,
+      "start": 69.789,
+      "end": 74.184,
+      "text": "The small movement I had watched from the path was still easy to miss."
+    },
+    {
+      "paragraph": 4,
+      "start": 74.184,
+      "end": 78.355,
+      "text": "On another piece of paper, I started with my sister's hand."
+    },
+    {
+      "paragraph": 4,
+      "start": 78.355,
+      "end": 82.197,
+      "text": "I drew the seat near it and left a space between the two."
+    },
+    {
+      "paragraph": 4,
+      "start": 82.197,
+      "end": 85.868,
+      "text": "Then I added the part of the wheel that fitted on the page."
+    },
+    {
+      "paragraph": 4,
+      "start": 85.868,
+      "end": 88.184,
+      "text": "I left the wall out this time."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.184,
+      "end": 91.092,
+      "text": "That gave the hand enough room to be seen."
+    },
+    {
+      "paragraph": 5,
+      "start": 91.092,
+      "end": 95.407,
+      "text": "The gap in the drawing was a little wider than it had been for real."
+    },
+    {
+      "paragraph": 5,
+      "start": 95.407,
+      "end": 97.552,
+      "text": "I tried making it smaller."
+    },
+    {
+      "paragraph": 5,
+      "start": 97.552,
+      "end": 101.828,
+      "text": "Then I tried taking out the edge of the coat that came closest to it."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.828,
+      "end": 107.447,
+      "text": "When I put the pencil down, I could see a hand and a seat and some white paper between them."
+    },
+    {
+      "paragraph": 6,
+      "start": 107.447,
+      "end": 110.25,
+      "text": "My sister came by while I was drawing."
+    },
+    {
+      "paragraph": 6,
+      "start": 110.25,
+      "end": 115.039,
+      "text": "She put her hand over the back of a chair to show me how her fingers had opened."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.039,
+      "end": 117.631,
+      "text": "I changed one line by her thumb."
+    },
+    {
+      "paragraph": 6,
+      "start": 117.631,
+      "end": 119.907,
+      "text": "I could see the hand lift now."
+    },
+    {
+      "paragraph": 6,
+      "start": 119.907,
+      "end": 124.0,
+      "text": "It looked as if she had just been holding something and had let it go."
+    },
+    {
+      "paragraph": 7,
+      "start": 124.0,
+      "end": 127.078,
+      "text": "My brother looked at that version after supper."
+    },
+    {
+      "paragraph": 7,
+      "start": 127.078,
+      "end": 131.157,
+      "text": "He put his own hand, flat, on the table next to it."
+    },
+    {
+      "paragraph": 7,
+      "start": 131.157,
+      "end": 134.118,
+      "text": "“Was this when she let go?” he asked."
+    },
+    {
+      "paragraph": 7,
+      "start": 134.118,
+      "end": 135.552,
+      "text": "I said yes."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.552,
+      "end": 137.513,
+      "text": "“That's funny,” he said."
+    },
+    {
+      "paragraph": 7,
+      "start": 137.513,
+      "end": 139.5,
+      "text": "“I thought she was still there.”"
+    },
+    {
+      "paragraph": 7,
+      "start": 139.5,
+      "end": 143.644,
+      "text": "Then he pulled the paper a little closer and looked at the gap again."
+    },
+    {
+      "paragraph": 8,
+      "start": 143.644,
+      "end": 147.934,
+      "text": "He kept the drawing on the table and asked to see the photograph again."
+    },
+    {
+      "paragraph": 8,
+      "start": 147.934,
+      "end": 151.25,
+      "text": "There, all the buttons were still in their places."
+    },
+    {
+      "paragraph": 8,
+      "start": 151.25,
+      "end": 155.118,
+      "text": "He pointed to one part of the picture so I could see it too."
+    },
+    {
+      "paragraph": 8,
+      "start": 155.118,
+      "end": 158.407,
+      "text": "He wanted to check where his sister had been standing."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.407,
+      "end": 163.197,
+      "text": "Her shadow fell across the back wheel, and there was one of her shoes by the wall."
+    },
+    {
+      "paragraph": 8,
+      "start": 163.197,
+      "end": 166.552,
+      "text": "It was from the second just before he looked back."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "52199f85fedb2798894308766193f674431eadcbf227a4cbd22c4b1d55e6cd0e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "de022b4a48fceb493b2e2dfa0c365db36613e585d06d39bae2341ca0e44b108e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bc305a771262d95ea2652eb425cd7801abc74bab5d43eb21f81c90e42b4f1552",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "47629925654da078a9522c69250304326bd85c41e975057e6e3333a48b45018c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "637b297847fe029943c59cdee701699b5d4675c90b087076b7e5cc61501826e5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7334755bb32d06be18e03b58ec2d4ef924edcf43b6727a15e7ea76e5cf96cc73",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "202ea07d1d281f5c09ed7204170d13eeb5a363621c9a8b2de26baa007bac036b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "96f1e99e2049644a286f5520a09669881c7a15505468f66fe7ed38b3c037a385",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1e2131e0385153784be77608d8fd5dbd9da62ec9773ae24cb0bd6297ebea069a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

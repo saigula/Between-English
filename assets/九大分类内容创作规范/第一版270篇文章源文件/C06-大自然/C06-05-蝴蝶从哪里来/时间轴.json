@@ -1,0 +1,414 @@
+{
+  "id": "c06-05",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C06-大自然/C06-05-蝴蝶从哪里来/en-narration.txt",
+  "audio": "assets/audio/listening/c06-05.mp3",
+  "subtitles": "assets/audio/listening/c06-05.srt",
+  "duration": 171.576,
+  "humanReviewed": false,
+  "audioSha256": "82c48454c7cfb03dc21020d4c3bed8ea359895cf2a864a5d3da6bfd3bd59849e",
+  "srtSha256": "549f8889732f301fd1026d557266ae4e5556acccc5f512e6536cce3d58816ea2",
+  "textSha256": "c0f5e03ca03435a0d734fb9779acd0d19263399b225dee1674320eccca4473b0",
+  "title": {
+    "start": 0.1,
+    "end": 2.444,
+    "text": "Where Do Butterflies Come From?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.394,
+      "end": 19.881
+    },
+    {
+      "start": 19.881,
+      "end": 35.763
+    },
+    {
+      "start": 35.763,
+      "end": 62.75
+    },
+    {
+      "start": 62.75,
+      "end": 81.315
+    },
+    {
+      "start": 81.315,
+      "end": 98.947
+    },
+    {
+      "start": 98.947,
+      "end": 115.157
+    },
+    {
+      "start": 115.157,
+      "end": 133.302
+    },
+    {
+      "start": 133.302,
+      "end": 152.934
+    },
+    {
+      "start": 152.934,
+      "end": 171.46
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.394,
+      "end": 5.697,
+      "text": "There is a group of yellow dots on a cabbage leaf."
+    },
+    {
+      "paragraph": 0,
+      "start": 5.697,
+      "end": 8.855,
+      "text": "From the garden path they are too small to see."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.855,
+      "end": 12.421,
+      "text": "When you bend down, they stand out against the green."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.421,
+      "end": 16.618,
+      "text": "Imagine coming back to the same part of the garden a little later."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.618,
+      "end": 19.881,
+      "text": "This time you notice the holes in the leaf first."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.881,
+      "end": 24.25,
+      "text": "The yellow dots can be the eggs of a butterfly called a Large White."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.25,
+      "end": 28.46,
+      "text": "It is one of the white butterflies you can see in gardens in Britain."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.46,
+      "end": 31.631,
+      "text": "It can lay a group of eggs on a cabbage plant."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.631,
+      "end": 35.763,
+      "text": "The young will have food almost as soon as they come out of the eggs."
+    },
+    {
+      "paragraph": 2,
+      "start": 35.763,
+      "end": 38.156,
+      "text": "What comes out is a caterpillar."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.156,
+      "end": 40.447,
+      "text": "At first it is very small."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.447,
+      "end": 45.026,
+      "text": "It goes on eating and growing until you can see spots along its body."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.026,
+      "end": 48.447,
+      "text": "It can stop at the edge of a leaf and eat farther in."
+    },
+    {
+      "paragraph": 2,
+      "start": 48.447,
+      "end": 53.842,
+      "text": "From a little way off, you might see the missing part of the leaf before you see the animal."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.842,
+      "end": 57.315,
+      "text": "Several can be feeding on the same leaf at once."
+    },
+    {
+      "paragraph": 2,
+      "start": 57.315,
+      "end": 62.75,
+      "text": "Look along the other half of the leaf and you may see that its edge has moved almost to the middle."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.75,
+      "end": 66.078,
+      "text": "A grown caterpillar can move away from the plant."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.078,
+      "end": 69.302,
+      "text": "It finds a place where it can hold on to something."
+    },
+    {
+      "paragraph": 3,
+      "start": 69.302,
+      "end": 72.039,
+      "text": "The next stage is called a chrysalis."
+    },
+    {
+      "paragraph": 3,
+      "start": 72.039,
+      "end": 76.71,
+      "text": "Sometimes you can find one on a wall or another firm surface nearby."
+    },
+    {
+      "paragraph": 3,
+      "start": 76.71,
+      "end": 81.315,
+      "text": "The pointed shape is easy to pass by when your eyes are still on the leaves."
+    },
+    {
+      "paragraph": 4,
+      "start": 81.315,
+      "end": 85.157,
+      "text": "There is very little to see from day to day on the outside."
+    },
+    {
+      "paragraph": 4,
+      "start": 85.157,
+      "end": 87.552,
+      "text": "The body inside is changing."
+    },
+    {
+      "paragraph": 4,
+      "start": 87.552,
+      "end": 93.355,
+      "text": "A caterpillar had needed a mouth for eating leaves and legs for holding on and moving along them."
+    },
+    {
+      "paragraph": 4,
+      "start": 93.355,
+      "end": 98.947,
+      "text": "When this stage is over, the butterfly will climb out and need room to open its wings."
+    },
+    {
+      "paragraph": 5,
+      "start": 98.947,
+      "end": 103.828,
+      "text": "When a butterfly first comes out, its wings can look small and folded."
+    },
+    {
+      "paragraph": 5,
+      "start": 103.828,
+      "end": 106.565,
+      "text": "It stays in place while they open out."
+    },
+    {
+      "paragraph": 5,
+      "start": 106.565,
+      "end": 110.526,
+      "text": "Then there is enough surface to carry the animal when it flies."
+    },
+    {
+      "paragraph": 5,
+      "start": 110.526,
+      "end": 115.157,
+      "text": "On a Large White you can see dark colour at the tips of the pale wings."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.157,
+      "end": 121.998,
+      "text": "Imagine seeing that open pair of wings in the same place where a few days ago you could see only a narrow shape."
+    },
+    {
+      "paragraph": 6,
+      "start": 121.998,
+      "end": 124.458,
+      "text": "Take a step back along the path."
+    },
+    {
+      "paragraph": 6,
+      "start": 124.458,
+      "end": 128.723,
+      "text": "At this distance, the folds and spots are hard to make out."
+    },
+    {
+      "paragraph": 6,
+      "start": 128.723,
+      "end": 133.302,
+      "text": "The wings move, and the small white shape has already changed places."
+    },
+    {
+      "paragraph": 7,
+      "start": 133.302,
+      "end": 137.552,
+      "text": "From the path, each stage gives you a different thing to look for."
+    },
+    {
+      "paragraph": 7,
+      "start": 137.552,
+      "end": 139.973,
+      "text": "The eggs are crowded on a leaf."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.973,
+      "end": 142.907,
+      "text": "The caterpillar can leave a line of bites."
+    },
+    {
+      "paragraph": 7,
+      "start": 142.907,
+      "end": 145.223,
+      "text": "The chrysalis stays in place."
+    },
+    {
+      "paragraph": 7,
+      "start": 145.223,
+      "end": 150.157,
+      "text": "The butterfly may go over the garden wall before you have time to turn your head."
+    },
+    {
+      "paragraph": 7,
+      "start": 150.157,
+      "end": 152.934,
+      "text": "Only one part of its life has wings."
+    },
+    {
+      "paragraph": 8,
+      "start": 152.934,
+      "end": 156.078,
+      "text": "A white butterfly comes past the cabbages."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.078,
+      "end": 159.342,
+      "text": "You have no way to tell which leaf it started on."
+    },
+    {
+      "paragraph": 8,
+      "start": 159.342,
+      "end": 162.763,
+      "text": "Down below, every hole in the leaf is still there."
+    },
+    {
+      "paragraph": 8,
+      "start": 162.763,
+      "end": 168.144,
+      "text": "Right beside one, another group of yellow dots is just visible if you bend down."
+    },
+    {
+      "paragraph": 8,
+      "start": 168.144,
+      "end": 171.46,
+      "text": "Another set of wings could be at the very beginning."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5a279a858cd6004a8423ec72614cde153aa981ea0d75ff30cf5f694dba7ba597",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "01f9e16bfca689dc3aad9a802a98346728e99641e07488d1b7eda7b5fde29a2a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "37dd8e61211302a243fdfc7eabbbc6a7f408ed73675990939a50639be7649e04",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7bb21cf5585fd490f602ea60857a563ef26b3d385af05ca10c432c792e65302a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "943325f1546dd0ae7adb4aece30b439a56ecbf1298c3a53cb4168c09df3e3a26",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "99c46b715788438661a2c314026825348ceb23b1d236d4a5c360613306fec22f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bf4c8ee158a98ba791c53a70083066605679e1b72461d8b2987a0d125c4636a6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d7f7aa34874ece4c4e0ca06b837e0414da99b85dc71e40e60ac4b9f476ed73f4",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a4cfccc45332af40ad25d4ea48f5e0f6bbdcaa9c33b7ee1cf14185c8a0fe9696",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

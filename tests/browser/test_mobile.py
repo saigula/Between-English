@@ -90,7 +90,19 @@ def check_room(page, viewport):
         assert geometry['top'] >= geometry['pageBottom'] - 1, (n, geometry)
         assert geometry['bottom'] >= geometry['viewport'] - 2, (n, geometry)
         if n == 0:
-            assert geometry['scale'] == 'none', 'the duplicate progress bar is hidden on phones'
+            assert not page.locator('.listen-map').is_visible(), 'the waveform is removed on phones'
+            assert page.locator('.listen-slot').is_visible(), 'a clean slot is kept for future content'
+            header = page.evaluate('''() => ['.room-return > a', '.room-return > [data-action="focus"]', '.room-heading h1', '.room-progression > button']
+              .map(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.left, r.right, r.top, r.height]; })''')
+            back, focus, title, nxt = header
+            assert back[3] >= 44 and focus[3] >= 44, header
+            assert back[1] <= title[0] and title[1] <= focus[0] and focus[1] <= nxt[0], header
+            assert title[3] < 32, 'the title keeps a single line'
+            page.locator('#mark-current').click()
+            page.wait_for_function('document.querySelectorAll("#seek-marks b").length === 1')
+            assert page.locator('#seek-marks b').is_visible(), 'marks are drawn on the progress bar'
+            page.locator('[data-action="remove-mark"]').first.click()
+            page.wait_for_function('document.querySelectorAll("#seek-marks b").length === 0')
         no_overflow(page, f'room-{n}')
         page.screenshot(path=str(R / f'qa/screenshots/mobile-room-stage-{n}.png'))
     before = len(state(page).get('wordContexts', []))
@@ -113,6 +125,16 @@ def check_shelves(page):
         'els => els.map(e => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.top)]; })')
     assert len(shelves) == len(COLLECTIONS)
     assert len({x for x, _ in shelves}) == 3 and len({y for _, y in shelves}) == 3, shelves
+    assert page.locator('.bookcase .shelf-cards').evaluate_all('''shelves => shelves.every(shelf => {
+      const books = shelf.querySelectorAll('.shelf-card');
+      const bounds = shelf.getBoundingClientRect();
+      shelf.scrollLeft = 0;
+      const firstReachable = books[0].getBoundingClientRect().left >= bounds.left - 1;
+      shelf.scrollLeft = shelf.scrollWidth;
+      const lastReachable = books[books.length - 1].getBoundingClientRect().right <= bounds.right + 1;
+      shelf.scrollLeft = 0;
+      return firstReachable && lastReachable;
+    })''')
     height = page.locator('.bookcase').evaluate('e => e.getBoundingClientRect().height')
     assert height < 900, height
     REPORT['bookcaseHeight390'] = height
@@ -133,6 +155,18 @@ def check_ferries(page):
 
 def check_lyrics(page):
     route(page, f'commute/{MAIN}')
+    # Disc (cover) view first; the 原文 key and the disc both switch to the lyric view.
+    assert page.locator('#cp-disc').is_visible() and not page.locator('#cp-lyrics').is_visible()
+    page.locator('#cp-disc').click()
+    assert page.locator('#cp-lyrics').is_visible() and not page.locator('#cp-disc').is_visible()
+    assert page.locator('#cp-view').get_attribute('aria-pressed') == 'true'
+    page.locator('#cp-view').click()
+    assert page.locator('#cp-disc').is_visible() and not page.locator('#cp-lyrics').is_visible()
+    page.screenshot(path=str(R / 'qa/screenshots/mobile-commute-disc.png'))
+    page.locator('#cp-view').click()
+    route(page, 'commute')
+    route(page, f'commute/{MAIN}')
+    assert page.locator('#cp-lyrics').is_visible(), 'the chosen view is remembered while the app stays open'
     sentences = TIMINGS[MAIN]['sentences']
     lines = page.locator('#cp-lyrics li')
     assert lines.count() == len(sentences)
@@ -177,6 +211,11 @@ def check_desktop(page):
     assert page.locator('.landing').evaluate_all('els => els.filter(e => e.getClientRects().length).length') == len(COLLECTIONS)
     route(page, f'commute/{MAIN}')
     assert not page.locator('#cp-lyrics').is_visible() and page.locator('#cp-disc').is_visible()
+    assert not page.locator('#cp-view').is_visible()
+    route(page, f'room/{MAIN}')
+    stage(page, 0)
+    assert page.locator('.listen-map').is_visible() and not page.locator('.listen-slot').is_visible()
+    assert not page.locator('#seek-marks').is_visible()
 
 
 REPORT_PATH = R / 'qa/reports/mobile-report.json'
@@ -208,7 +247,7 @@ try:
         browser.close()
     REPORT['status'] = 'passed'
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    print('PASS: phone room with bottom player and default loop, words from listen-again and recall, 3×3 bookcase, one ferry at a time, lyric player, collapsed-player footer, desktop arrangement kept.')
+    print('PASS: phone room with icon header, no waveform, marks on the progress bar, bottom player and default loop, disc/lyric switch, words from listen-again and recall, 3×3 bookcase, one ferry at a time, lyric player, collapsed-player footer, desktop arrangement kept.')
 except Exception as error:
     REPORT.update(status='failed', error=f'{type(error).__name__}: {error}')
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')

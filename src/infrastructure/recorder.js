@@ -1,3 +1,5 @@
+import { downloadFile } from "./files.js";
+
 // Personal recitations stay on this device; each save adds an immutable take.
 export function createRecorder(catalog, onChange) {
   const state = {
@@ -329,17 +331,15 @@ export function createRecorder(catalog, onChange) {
     download(id) {
       const take = state.records.find((r) => r.id === id);
       if (!take) return;
-      const url = URL.createObjectURL(take.blob),
-        link = document.createElement("a");
       const extension = take.mimeType.includes("mp4")
         ? "m4a"
         : take.mimeType.includes("ogg")
           ? "ogg"
           : "webm";
-      link.href = url;
-      link.download = `between-${take.chapter}-${take.paragraph + 1}-${take.id}.${extension}`;
-      link.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      return downloadFile(
+        `between-${take.chapter}-${take.paragraph + 1}-${take.id}.${extension}`,
+        take.blob,
+      );
     },
     leave() {
       stop();

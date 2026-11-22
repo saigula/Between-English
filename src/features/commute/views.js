@@ -89,7 +89,7 @@ export function commutePlayer({ chapter: c, showText, english }) {
  <button id="cp-disc" class="cp-disc" data-action="commute-text" aria-expanded="${!!showText}" aria-controls="cp-text" aria-label="显示或收起当前原文"><span class="disc-face"><span class="disc-label"><b>${pad(c.number)}</b><small>${esc(c.book.author)}</small></span></span>${mascot("lie", 'style="--m:76px"')}</button>
  <div class="cp-text" id="cp-text" data-action="commute-text"><span class="eyebrow">此刻的原文</span><p id="cp-line" lang="en"><span>开始播放后，这里会跟着声音出现原文。</span></p><span class="cp-hint">点光盘收起</span></div>
 </div>
-<div class="cp-lyrics" id="cp-lyrics" tabindex="0" aria-label="原文，随声音滚动；点一行跳到那里">
+<div class="cp-lyrics" id="cp-lyrics" data-action="commute-text" tabindex="0" aria-label="原文，随声音滚动；点一行跳到那里，点空白处回到唱片">
  <ol>${lyricLines(c)
    .map(
      (line, i) =>
@@ -100,7 +100,7 @@ export function commutePlayer({ chapter: c, showText, english }) {
 <div class="cp-progress"><label class="sr-only" for="cp-seek">播放进度</label><input id="cp-seek" type="range" min="0" max="${c.duration}" step="0.1" value="0"></div>
 <div class="cp-times"><span id="cp-elapsed">0:00</span><span class="cp-tap">点光盘看原文</span><span id="cp-remaining">-${time(c.duration)}</span></div>
 <div class="cp-controls">${action("back", '<span aria-hidden="true">↺</span><small>10</small>', 'aria-label="后退十秒"', "cp-skip")}${action("play", '<span class="cp-icon" aria-hidden="true"></span>', 'id="cp-toggle" data-state="paused" aria-label="播放"', "cp-play")}${action("forward", '<span aria-hidden="true">↻</span><small>10</small>', 'aria-label="前进十秒"', "cp-skip")}</div>
-<div class="cp-foot">${action("loop", '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/></svg>', 'aria-pressed="true" aria-label="整篇循环"', "cp-loop")}${action("commute-mark", "<span>没听懂</span>", 'id="commute-mark" aria-pressed="false"', "cp-mark")}</div>
+<div class="cp-foot">${action("commute-text", "原文", `id="cp-view" aria-pressed="${!!showText}" aria-controls="cp-lyrics"`, "cp-view")}${action("loop", '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/></svg>', 'aria-pressed="true" aria-label="整篇循环"', "cp-loop")}${action("commute-mark", "<span>没听懂</span>", 'id="commute-mark" aria-pressed="false"', "cp-mark")}</div>
 </div>`;
 }
 

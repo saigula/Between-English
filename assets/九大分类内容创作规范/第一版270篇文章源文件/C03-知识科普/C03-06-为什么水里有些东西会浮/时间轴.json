@@ -1,0 +1,420 @@
+{
+  "id": "c03-06",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C03-知识科普/C03-06-为什么水里有些东西会浮/en-narration.txt",
+  "audio": "assets/audio/listening/c03-06.mp3",
+  "subtitles": "assets/audio/listening/c03-06.srt",
+  "duration": 167.904,
+  "humanReviewed": false,
+  "audioSha256": "347bbfa730086f291687b77efa59f3de2e613d8d93c6e178d0f6e993dd277d01",
+  "srtSha256": "b969c7975ab0d5020c19aee73459ba5f425622cf7de1eede46eee4984b95570c",
+  "textSha256": "ca0d3e0e840d646b9008f53590ee2e2682545720662ab698d61c352bf20e5750",
+  "title": {
+    "start": 0.1,
+    "end": 2.155,
+    "text": "Why Do Some Things Float?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.105,
+      "end": 19.21
+    },
+    {
+      "start": 19.21,
+      "end": 37.302
+    },
+    {
+      "start": 37.302,
+      "end": 57.84
+    },
+    {
+      "start": 57.84,
+      "end": 75.684
+    },
+    {
+      "start": 75.684,
+      "end": 94.921
+    },
+    {
+      "start": 94.921,
+      "end": 112.618
+    },
+    {
+      "start": 112.618,
+      "end": 131.486
+    },
+    {
+      "start": 131.486,
+      "end": 148.96
+    },
+    {
+      "start": 148.96,
+      "end": 167.802
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.105,
+      "end": 5.447,
+      "text": "Put a dry block of light wood in a bowl of water."
+    },
+    {
+      "paragraph": 0,
+      "start": 5.447,
+      "end": 8.578,
+      "text": "It floats with some of the wood above the water."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.578,
+      "end": 11.761,
+      "text": "Put a steel spoon next to it and let it go."
+    },
+    {
+      "paragraph": 0,
+      "start": 11.761,
+      "end": 14.315,
+      "text": "You can hear the spoon touch the bottom."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.315,
+      "end": 16.71,
+      "text": "The wood may weigh more than the spoon."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.71,
+      "end": 19.21,
+      "text": "Why does the heavier thing stay up?"
+    },
+    {
+      "paragraph": 1,
+      "start": 19.21,
+      "end": 23.131,
+      "text": "Hold one finger on the top of the wood and push down slowly."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.131,
+      "end": 25.815,
+      "text": "The wood pushes back against your finger."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.815,
+      "end": 29.355,
+      "text": "You can make the block go under if you press hard enough."
+    },
+    {
+      "paragraph": 1,
+      "start": 29.355,
+      "end": 32.419,
+      "text": "Take your finger away and it comes up again."
+    },
+    {
+      "paragraph": 1,
+      "start": 32.419,
+      "end": 37.302,
+      "text": "The water is pushing up on the wood, even when you hold it below the surface."
+    },
+    {
+      "paragraph": 2,
+      "start": 37.302,
+      "end": 40.197,
+      "text": "The spoon gets a push from the water too."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.197,
+      "end": 46.263,
+      "text": "It is made of steel, and a piece of steel is heavier than water that takes up the same amount of room."
+    },
+    {
+      "paragraph": 2,
+      "start": 46.263,
+      "end": 50.026,
+      "text": "We can say that steel has a higher density than water."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.026,
+      "end": 52.552,
+      "text": "The light wood has a lower density."
+    },
+    {
+      "paragraph": 2,
+      "start": 52.552,
+      "end": 57.84,
+      "text": "To see how the space matters, try two shapes made from the same amount of clay."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.84,
+      "end": 61.513,
+      "text": "First roll a lump of clay into a ball and drop it in."
+    },
+    {
+      "paragraph": 3,
+      "start": 61.513,
+      "end": 63.96,
+      "text": "Use clay that goes to the bottom."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.96,
+      "end": 69.55,
+      "text": "Take it out and press it into a little bowl with sides that curve up like the sides of a boat."
+    },
+    {
+      "paragraph": 3,
+      "start": 69.55,
+      "end": 72.197,
+      "text": "The clay has exactly the same weight."
+    },
+    {
+      "paragraph": 3,
+      "start": 72.197,
+      "end": 75.684,
+      "text": "Set it on the water so the inside stays dry."
+    },
+    {
+      "paragraph": 4,
+      "start": 75.684,
+      "end": 79.052,
+      "text": "See how wide the boat is where it meets the water."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.052,
+      "end": 84.631,
+      "text": "That wide shape makes room for more water to be pushed aside than the small ball could move."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.631,
+      "end": 89.407,
+      "text": "The hollow part helps the boat take up space while adding very little weight."
+    },
+    {
+      "paragraph": 4,
+      "start": 89.407,
+      "end": 92.223,
+      "text": "Some water rises along the sides."
+    },
+    {
+      "paragraph": 4,
+      "start": 92.223,
+      "end": 94.921,
+      "text": "The top edge is still above the water."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.921,
+      "end": 98.881,
+      "text": "The part below the surface is taking the place of some water."
+    },
+    {
+      "paragraph": 5,
+      "start": 98.881,
+      "end": 101.34,
+      "text": "Think of that water in a cup."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.34,
+      "end": 104.96,
+      "text": "Its weight tells you how much upward push the boat gets."
+    },
+    {
+      "paragraph": 5,
+      "start": 104.96,
+      "end": 107.684,
+      "text": "That upward push is called buoyancy."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.684,
+      "end": 112.618,
+      "text": "Once the push balances the weight of the clay, the boat can stay at that level."
+    },
+    {
+      "paragraph": 6,
+      "start": 112.618,
+      "end": 115.776,
+      "text": "Now put a small coin in the middle of the boat."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.776,
+      "end": 118.513,
+      "text": "A little less of the side sticks out."
+    },
+    {
+      "paragraph": 6,
+      "start": 118.513,
+      "end": 122.552,
+      "text": "The boat has gone down just enough to move more water aside."
+    },
+    {
+      "paragraph": 6,
+      "start": 122.552,
+      "end": 126.655,
+      "text": "The extra push from the water now helps carry the coin too."
+    },
+    {
+      "paragraph": 6,
+      "start": 126.655,
+      "end": 131.486,
+      "text": "Try to picture where the water would reach if you added more coins one at a time."
+    },
+    {
+      "paragraph": 7,
+      "start": 131.486,
+      "end": 136.013,
+      "text": "If the edge dips below the surface, water can go into the boat."
+    },
+    {
+      "paragraph": 7,
+      "start": 136.013,
+      "end": 139.894,
+      "text": "You may see the clay and the coins come to rest on the bottom."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.894,
+      "end": 145.263,
+      "text": "A ship out at sea is much bigger, but you can see the same change as it is loaded."
+    },
+    {
+      "paragraph": 7,
+      "start": 145.263,
+      "end": 148.96,
+      "text": "The more it carries, the lower it can sit in the water."
+    },
+    {
+      "paragraph": 8,
+      "start": 148.96,
+      "end": 152.592,
+      "text": "There is a simple way to see the water do its work again."
+    },
+    {
+      "paragraph": 8,
+      "start": 152.592,
+      "end": 156.684,
+      "text": "Lift the coin out while the little boat is still dry inside."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.684,
+      "end": 159.381,
+      "text": "Watch the side rise out of the bowl."
+    },
+    {
+      "paragraph": 8,
+      "start": 159.381,
+      "end": 163.0,
+      "text": "The clay kept its shape from one moment to the next."
+    },
+    {
+      "paragraph": 8,
+      "start": 163.0,
+      "end": 167.802,
+      "text": "The thin wet line on the side shows how much lower it had to go with the coin."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f1a294fc83ad0c06d98d658b805a5455fe47d97077d6ddab49731c17f7fdee9a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "19279c34ab17c7293b4b4992984cc15f6b0929b26aff58f0cf9900ccad358dfb",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4775b65b748ac74ab77337f3ed6df8e4972de8da84d78559b0f7ba9c482a8f3b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2330a786860f9249a312e8b8e800059e808215ba70ea6c1a3c67cd34b944f3d9",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d367c2465c8323241110d406f162a94b588cbf93f46064faafd93d75d6116d50",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "cc11001951d8166c3730d033bec8a0cbc104848a42a5397c9f711719ba1906eb",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "19c04134e49f624d62e18c22abed5a3c915f8037b7038c120ad8c5a8850975f3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "dd04f3c76b5652f9ed0f0362a13bdaf726153b0810cc5fcf1420bd492c033683",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a1fdf6dfb07939c44dbea529a6491dbd4bcdf967a0b30c20b49eb8b6bed21c5e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

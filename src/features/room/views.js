@@ -135,7 +135,7 @@ export function room({
   };
   let content = "";
   if (s.stage === 0)
-    content = `<div class="listen-overview"><div class="listen-story"><h2>先听，抓住整篇大意。</h2><p class="story-summary">${esc(c.learning.summary)}</p><div class="listen-actions"><label class="study-switch"><input id="companion" type="checkbox" ${s.companion ? "checked" : ""}>伴听模式</label>${mark()}</div><div id="companion-panel" class="companion-panel" ${s.companion ? "" : "hidden"}><span class="eyebrow">当前片段大意</span><p id="companion-gist">${esc(c.learning.groups.find((g) => g.start !== null && s.position >= g.start && s.position < g.end)?.gist || "开始播放后显示当前片段大意。")}</p></div></div>${markList()}${listenMap()}</div>`;
+    content = `<div class="listen-overview"><div class="listen-story"><h2>先听，抓住整篇大意。</h2><p class="story-summary">${esc(c.learning.summary)}</p><div class="listen-actions"><label class="study-switch"><input id="companion" type="checkbox" ${s.companion ? "checked" : ""}>伴听模式</label>${mark()}</div><div id="companion-panel" class="companion-panel" ${s.companion ? "" : "hidden"}><span class="eyebrow">当前片段大意</span><p id="companion-gist">${esc(c.learning.groups.find((g) => g.start !== null && s.position >= g.start && s.position < g.end)?.gist || "开始播放后显示当前片段大意。")}</p></div></div>${markList()}${listenMap()}<div class="listen-slot" aria-hidden="true"></div></div>`;
   if (s.stage === 1) {
     const selected = Number.isInteger(selectedMark)
       ? marks[selectedMark]

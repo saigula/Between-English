@@ -1,0 +1,446 @@
+{
+  "id": "c07-19",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-19-为什么降噪耳机不能消除所有声音/en-narration.txt",
+  "audio": "assets/audio/listening/c07-19.mp3",
+  "subtitles": "assets/audio/listening/c07-19.srt",
+  "duration": 190.68,
+  "humanReviewed": false,
+  "audioSha256": "daf745e76e10418cdaa2cfb871e51e37ba99155b12ab6fdd359d2ecb26fee431",
+  "srtSha256": "38c8360fe7ef4d3a35a0fa6ececdceff23f4c4f85422d3d5dfb92dce2d5b0307",
+  "textSha256": "56e19935cd97b31a8140682e52f0c2d5cc1df5805ae38b8f4f25db9eae8e611d",
+  "title": {
+    "start": 0.1,
+    "end": 3.707,
+    "text": "Why Can't Noise Cancellation Remove Every Sound?"
+  },
+  "paragraphs": [
+    {
+      "start": 3.657,
+      "end": 23.842
+    },
+    {
+      "start": 23.842,
+      "end": 41.671
+    },
+    {
+      "start": 41.671,
+      "end": 62.092
+    },
+    {
+      "start": 62.092,
+      "end": 80.802
+    },
+    {
+      "start": 80.802,
+      "end": 98.46
+    },
+    {
+      "start": 98.46,
+      "end": 115.511
+    },
+    {
+      "start": 115.511,
+      "end": 133.947
+    },
+    {
+      "start": 133.947,
+      "end": 153.486
+    },
+    {
+      "start": 153.486,
+      "end": 171.763
+    },
+    {
+      "start": 171.763,
+      "end": 190.578
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 3.657,
+      "end": 7.631,
+      "text": "You are sitting at a table with an air conditioner above the door."
+    },
+    {
+      "paragraph": 0,
+      "start": 7.631,
+      "end": 10.789,
+      "text": "Its low hum has been there for several minutes."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.789,
+      "end": 13.105,
+      "text": "Someone puts a cup on a plate."
+    },
+    {
+      "paragraph": 0,
+      "start": 13.105,
+      "end": 15.657,
+      "text": "That little clink reaches you too."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.657,
+      "end": 19.513,
+      "text": "You put the headphones on and turn on noise cancellation."
+    },
+    {
+      "paragraph": 0,
+      "start": 19.513,
+      "end": 21.578,
+      "text": "The hum gets much softer."
+    },
+    {
+      "paragraph": 0,
+      "start": 21.578,
+      "end": 23.842,
+      "text": "The plate still makes a sound."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.842,
+      "end": 27.71,
+      "text": "The headphones start doing some work as soon as you put them on."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.71,
+      "end": 31.419,
+      "text": "Cushions fit around your ears and make a physical cover."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.419,
+      "end": 35.787,
+      "text": "Part of the sound from the room has a harder time getting to your ears."
+    },
+    {
+      "paragraph": 1,
+      "start": 35.787,
+      "end": 38.471,
+      "text": "This is called passive isolation."
+    },
+    {
+      "paragraph": 1,
+      "start": 38.471,
+      "end": 41.671,
+      "text": "A tight fit can help even with the power off."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.671,
+      "end": 45.669,
+      "text": "Turn the power on and the headphones may do something extra."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.669,
+      "end": 51.868,
+      "text": "Small microphones pick up sounds from around you or inside the cups, depending on the design."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.868,
+      "end": 57.34,
+      "text": "The electronics use those signals to work out what to play through the headphone speakers."
+    },
+    {
+      "paragraph": 2,
+      "start": 57.34,
+      "end": 62.092,
+      "text": "The extra sound is meant to reduce part of the noise you would otherwise hear."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.092,
+      "end": 65.526,
+      "text": "A sound wave is a change in the pressure of the air."
+    },
+    {
+      "paragraph": 3,
+      "start": 65.526,
+      "end": 71.09,
+      "text": "Picture the steady hum making the pressure rise and fall at your ear, over and over."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.09,
+      "end": 73.432,
+      "text": "Now picture a second wave."
+    },
+    {
+      "paragraph": 3,
+      "start": 73.432,
+      "end": 80.802,
+      "text": "If it makes the pressure fall at the moment the first wave makes it rise by the same amount, the two changes can cancel there."
+    },
+    {
+      "paragraph": 4,
+      "start": 80.802,
+      "end": 84.46,
+      "text": "The new sound comes from a speaker close to your ear."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.46,
+      "end": 90.223,
+      "text": "Someone across the table is farther from that speaker and hears the room from a different position."
+    },
+    {
+      "paragraph": 4,
+      "start": 90.223,
+      "end": 93.065,
+      "text": "The two waves meet in a different way there."
+    },
+    {
+      "paragraph": 4,
+      "start": 93.065,
+      "end": 98.46,
+      "text": "The little area inside the cup is the place the system has been designed to work on."
+    },
+    {
+      "paragraph": 5,
+      "start": 98.46,
+      "end": 100.21,
+      "text": "The timing matters."
+    },
+    {
+      "paragraph": 5,
+      "start": 100.21,
+      "end": 108.552,
+      "text": "It is easier to line up the second wave with the repeated pattern of a steady low sound than to keep it matched with everything in a sharp clink."
+    },
+    {
+      "paragraph": 5,
+      "start": 108.552,
+      "end": 111.405,
+      "text": "A cup hitting a plate is over quickly."
+    },
+    {
+      "paragraph": 5,
+      "start": 111.405,
+      "end": 115.511,
+      "text": "Part of what you hear can change from one moment to the next."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.511,
+      "end": 119.09,
+      "text": "A sharp sound can also contain higher pitches."
+    },
+    {
+      "paragraph": 6,
+      "start": 119.09,
+      "end": 121.776,
+      "text": "Their pressure changes happen faster."
+    },
+    {
+      "paragraph": 6,
+      "start": 121.776,
+      "end": 127.21,
+      "text": "A small shift in timing can have a large effect on how well two fast waves match."
+    },
+    {
+      "paragraph": 6,
+      "start": 127.21,
+      "end": 133.947,
+      "text": "The cushion, which has been there from the start, can still help keep some of that short sound from getting to your ear."
+    },
+    {
+      "paragraph": 7,
+      "start": 133.947,
+      "end": 138.274,
+      "text": "The headphones are also sitting in a particular way on your head."
+    },
+    {
+      "paragraph": 7,
+      "start": 138.274,
+      "end": 142.513,
+      "text": "The arm of a pair of glasses can leave a little gap under a cushion."
+    },
+    {
+      "paragraph": 7,
+      "start": 142.513,
+      "end": 146.026,
+      "text": "That changes how sound from the room can get through."
+    },
+    {
+      "paragraph": 7,
+      "start": 146.026,
+      "end": 149.932,
+      "text": "Push the cushion back into place and what you hear may shift."
+    },
+    {
+      "paragraph": 7,
+      "start": 149.932,
+      "end": 153.486,
+      "text": "Where the waves meet can change when the headphones move."
+    },
+    {
+      "paragraph": 8,
+      "start": 153.486,
+      "end": 156.116,
+      "text": "Think of another sound at the table."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.116,
+      "end": 158.973,
+      "text": "The person with the cup says a few words."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.973,
+      "end": 162.75,
+      "text": "Their voice moves between vowels and quick consonants."
+    },
+    {
+      "paragraph": 8,
+      "start": 162.75,
+      "end": 168.223,
+      "text": "You may hear less of it with the headphones on, and still be able to tell someone has spoken."
+    },
+    {
+      "paragraph": 8,
+      "start": 168.223,
+      "end": 171.763,
+      "text": "The fit and the kind of sound both make a difference."
+    },
+    {
+      "paragraph": 9,
+      "start": 171.763,
+      "end": 175.459,
+      "text": "Take the headphones off and the low hum is still in the room."
+    },
+    {
+      "paragraph": 9,
+      "start": 175.459,
+      "end": 178.578,
+      "text": "The air conditioner has been running the whole time."
+    },
+    {
+      "paragraph": 9,
+      "start": 178.578,
+      "end": 183.5,
+      "text": "The next cup goes down on a cloth and sounds softer to anyone at the table."
+    },
+    {
+      "paragraph": 9,
+      "start": 183.5,
+      "end": 186.565,
+      "text": "The cloth has changed the sound at its source."
+    },
+    {
+      "paragraph": 9,
+      "start": 186.565,
+      "end": 190.578,
+      "text": "The headphones had been working on what got as far as your ears."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fcbba667d31c447238f22cffd424c19bfd7430e72e1fd0877c01b5c670e53ac6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5ec8fc9941b88fff1e66991e5b478dd4390f5bda6c95246eec1a5de09c72ebb9",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b742eecacea1354cbba99dea46b2d87e092527ca930417c78a7d83afe8861ea2",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c3c9a21d92651e8609a75fa9eb7e36da177ad257393663e52e988708ae63ed9b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4f07386192ab2ce1d7800a89e499c1c649c0010edff9aa3ebc3a9922bc066a19",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2dbc74e1838b069fd1a0dd52a35433ec64158fa4c617b844a7adcf4752d16b63",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "be163b10422a8d05399ead15446df6d6bff84861d038121331c86fc96fc67819",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2922cd09c7a87d5b9409c064ad41b688d3c1bd85f2114b867c2fc99b024c3ee3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "ccb77eaac57c1841f1d04d77a0b7243665d8f69fa77800d2ba9e3611ace188eb",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5adb498d2497b14b0da35ef89904421a51b66b7c737ca3b443483b12703b0d64",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

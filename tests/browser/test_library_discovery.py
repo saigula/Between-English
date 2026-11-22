@@ -225,8 +225,16 @@ def check_categories(page):
     for board in tabs:
         page.locator(f'[data-action="ferry-board"][data-board="{board}"]').click()
         assert page.locator(f'[data-action="ferry-board"][data-board="{board}"]').get_attribute('aria-pressed') == 'true'
-        actual = page.locator(f'#ferry-{board} .fleet a').evaluate_all('els => els.map(e => e.getAttribute("href").split("/").pop())')
-        assert sorted(actual) == sorted(matching({'collection': board})), board
+        expected = matching({'collection': board})
+        panel = page.locator(f'#ferry-{board}')
+        boats = panel.locator('.fleet a')
+        read_ids = 'els => els.map(e => e.getAttribute("href").split("/").pop())'
+        actual = boats.evaluate_all(read_ids)
+        assert actual, board
+        for _ in range(1, math.ceil(len(expected) / len(actual))):
+            panel.locator('.ferry-pages button').last.click()
+            actual.extend(boats.evaluate_all(read_ids))
+        assert sorted(actual) == sorted(expected), board
         no_overflow(page, 'ferry/' + board)
     page.locator('[data-action="draw-lot"]').click()
     drawn = page.locator('#lot-slip').get_attribute('data-drawn')

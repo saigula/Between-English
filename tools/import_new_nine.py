@@ -9,11 +9,16 @@ import hashlib, json, re, subprocess, sys
 from align_content import review_records, REVIEW_VERSION
 
 R = Path(__file__).resolve().parents[1]
-DRAFTS = R / 'assets/九大分类内容创作规范/新稿九篇'
+DRAFTS = R / 'assets/九大分类内容创作规范/第一版270篇文章源文件'
 AUDIO = 'assets/audio/listening'
 VOICE = 'en-GB-SoniaNeural'
 RATE = '-5%'
 TOOL = 'edge-tts 7.3.1'
+# These first nine recordings keep their original timing in data/timings.json.
+PUBLISHED_DRAFT_IDS = (
+    'C01-23', 'C02-19', 'C03-23', 'C04-19', 'C05-18',
+    'C06-24', 'C07-24', 'C08-18', 'C09-01',
+)
 
 CATEGORIES = {
     'C01': ('人物与真实故事', 'Real People & True Stories', '事实可核查的真实人物或真实事件', 'dianlan', 'true'),
@@ -34,10 +39,12 @@ def blocks(text):
     return [b.strip() for b in re.split(r'\n\s*\n', text.strip()) if b.strip()]
 
 
-def field(card, name):
-    match = re.search(r'^\| ' + re.escape(name) + r' \| (.+?) \|$', card, re.M)
-    assert match, f'Missing {name}'
-    return match.group(1).strip()
+def field(card, *names):
+    for name in names:
+        match = re.search(r'^\| ' + re.escape(name) + r' \| (.+?) \|$', card, re.M)
+        if match:
+            return match.group(1).strip()
+    raise ValueError(f'Missing {" / ".join(names)}')
 
 
 def manuscript(folder):
@@ -57,8 +64,8 @@ def manuscript(folder):
     card = (folder / '制作说明.md').read_text()
     return {'title': title, 'titleZh': title_zh, 'paragraphs': paragraphs, 'meanings': chinese,
             'hook': field(card, '独特钩子'), 'retell': field(card, '听完能复述的一句话'),
-            'level': re.search(r'难度 (\d)', field(card, '篇幅 / 难度')).group(1),
-            'length': field(card, '篇幅 / 难度').split(' ')[0], 'status': field(card, '虚构状态')}
+            'level': re.search(r'难度 (\d+)', field(card, '篇幅 / 难度')).group(1),
+            'length': field(card, '篇幅 / 难度').split(' ')[0], 'status': field(card, '虚构状态', '内容性质')}
 
 
 def cues(path):
@@ -120,12 +127,14 @@ def main():
     chapters, collections = load('chapters.json'), load('collections.json')
     editorial, timings, sources = load('learning-editorial.json'), load('timings.json'), load('sources.json')
     seed = json.loads((R / 'pipeline/new-nine-editorial.json').read_text())
-    for folder in sorted(DRAFTS.glob('C0[1-9]-*')):
-        if not folder.is_dir():
-            continue
-        code, number = folder.name[:3], int(folder.name[4:6])
-        cid = folder.name[:6].lower()
+    for draft_id in PUBLISHED_DRAFT_IDS:
+        code, number = draft_id[:3], int(draft_id[4:])
+        cid = draft_id.lower()
         name, name_en, scope, colour, topic = CATEGORIES[code]
+        category = DRAFTS / f'{code}-{name}'
+        folders = [path for path in category.glob(f'{draft_id}-*') if path.is_dir()]
+        assert len(folders) == 1, f'Expected one manuscript folder for {draft_id}'
+        folder = folders[0]
         draft, notes = manuscript(folder), seed[code]
         audio = f'{AUDIO}/{cid}.mp3'
         mp3, srt = R / audio, R / f'{AUDIO}/{cid}.srt'

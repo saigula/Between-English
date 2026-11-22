@@ -1,0 +1,904 @@
+{
+  "id": "c01-13",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C01-人物与真实故事/C01-13-海伦·凯勒怎样学习交流/en-narration.txt",
+  "audio": "assets/audio/listening/c01-13.mp3",
+  "subtitles": "assets/audio/listening/c01-13.srt",
+  "duration": 438.504,
+  "humanReviewed": false,
+  "audioSha256": "706ceaa88da2aacb203317127701b2b9253fbde606ce912c1eb680d0ff131a82",
+  "srtSha256": "b98c57394f614e84be5468317caeb10cc8e67dfe02d95cc2b20c636b87ba8541",
+  "textSha256": "1513651b72668d5d52acc2393463d9cfb46e1467707e0ba8061e658876602ff8",
+  "title": {
+    "start": 0.1,
+    "end": 3.221,
+    "text": "How Did Helen Keller Learn to Communicate?"
+  },
+  "paragraphs": [
+    {
+      "start": 3.171,
+      "end": 23.342
+    },
+    {
+      "start": 23.342,
+      "end": 46.815
+    },
+    {
+      "start": 46.815,
+      "end": 68.078
+    },
+    {
+      "start": 68.078,
+      "end": 88.513
+    },
+    {
+      "start": 88.513,
+      "end": 110.25
+    },
+    {
+      "start": 110.25,
+      "end": 131.802
+    },
+    {
+      "start": 131.802,
+      "end": 158.986
+    },
+    {
+      "start": 158.986,
+      "end": 180.723
+    },
+    {
+      "start": 180.723,
+      "end": 201.934
+    },
+    {
+      "start": 201.934,
+      "end": 222.236
+    },
+    {
+      "start": 222.236,
+      "end": 241.868
+    },
+    {
+      "start": 242.092,
+      "end": 263.334
+    },
+    {
+      "start": 263.334,
+      "end": 283.056
+    },
+    {
+      "start": 283.056,
+      "end": 307.728
+    },
+    {
+      "start": 307.728,
+      "end": 329.189
+    },
+    {
+      "start": 329.189,
+      "end": 349.623
+    },
+    {
+      "start": 349.623,
+      "end": 371.623
+    },
+    {
+      "start": 371.623,
+      "end": 395.873
+    },
+    {
+      "start": 395.873,
+      "end": 419.597
+    },
+    {
+      "start": 419.597,
+      "end": 438.413
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 3.171,
+      "end": 10.144,
+      "text": "There is a piece of paper in the archives of the Perkins School for the Blind with a date in June, eighteen eighty-seven."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.144,
+      "end": 13.894,
+      "text": "It is a letter written by Helen Keller when she was six."
+    },
+    {
+      "paragraph": 0,
+      "start": 13.894,
+      "end": 15.921,
+      "text": "She had a teacher by then."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.921,
+      "end": 23.342,
+      "text": "Only a few months before, the same girl had been learning how a set of movements in one hand could stand for a thing in the other."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.342,
+      "end": 27.775,
+      "text": "Keller grew up in Tuscumbia, in the American state of Alabama."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.775,
+      "end": 32.263,
+      "text": "A serious illness in early childhood took away her sight and hearing."
+    },
+    {
+      "paragraph": 1,
+      "start": 32.263,
+      "end": 38.525,
+      "text": "By the time a teacher came to the house, she was already making herself understood in ways of her own."
+    },
+    {
+      "paragraph": 1,
+      "start": 38.525,
+      "end": 41.605,
+      "text": "She used gestures with the people around her."
+    },
+    {
+      "paragraph": 1,
+      "start": 41.605,
+      "end": 46.815,
+      "text": "Someone who knew her could learn what she meant by some of the things she did with her hands."
+    },
+    {
+      "paragraph": 2,
+      "start": 46.815,
+      "end": 50.842,
+      "text": "The teacher was Anne Sullivan, who had studied at Perkins."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.842,
+      "end": 52.736,
+      "text": "She arrived in March."
+    },
+    {
+      "paragraph": 2,
+      "start": 52.736,
+      "end": 57.25,
+      "text": "She could show Keller a set of hand shapes for the letters of the alphabet."
+    },
+    {
+      "paragraph": 2,
+      "start": 57.25,
+      "end": 61.078,
+      "text": "A person who could see them could read the shapes with their eyes."
+    },
+    {
+      "paragraph": 2,
+      "start": 61.078,
+      "end": 63.919,
+      "text": "Keller could feel the shape with her fingers."
+    },
+    {
+      "paragraph": 2,
+      "start": 63.919,
+      "end": 68.078,
+      "text": "At first she could copy movements before she knew what they were for."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.078,
+      "end": 71.828,
+      "text": "In her account of those weeks, Keller remembers a doll."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.828,
+      "end": 76.065,
+      "text": "Sullivan let her hold it and spelled into her hand the word for it."
+    },
+    {
+      "paragraph": 3,
+      "start": 76.065,
+      "end": 79.234,
+      "text": "Keller tried to make the same letters herself."
+    },
+    {
+      "paragraph": 3,
+      "start": 79.234,
+      "end": 82.46,
+      "text": "When she got them right, she went to show her mother."
+    },
+    {
+      "paragraph": 3,
+      "start": 82.46,
+      "end": 88.513,
+      "text": "Here was a movement she had learned well enough to repeat in another room, in front of a different person."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.513,
+      "end": 91.8,
+      "text": "Keller found out later where the doll had come from."
+    },
+    {
+      "paragraph": 4,
+      "start": 91.8,
+      "end": 97.131,
+      "text": "Children at Perkins had sent it, and a woman named Laura Bridgman had dressed it."
+    },
+    {
+      "paragraph": 4,
+      "start": 97.131,
+      "end": 102.815,
+      "text": "Bridgman, who was also deafblind, had learned to read and write at the school years before."
+    },
+    {
+      "paragraph": 4,
+      "start": 102.815,
+      "end": 110.25,
+      "text": "That first gift had already made a connection with Perkins, even before Keller could learn the names of the people who sent it."
+    },
+    {
+      "paragraph": 5,
+      "start": 110.25,
+      "end": 113.868,
+      "text": "One doll could be held while a person spelled a word."
+    },
+    {
+      "paragraph": 5,
+      "start": 113.868,
+      "end": 116.842,
+      "text": "A second doll raised a different question."
+    },
+    {
+      "paragraph": 5,
+      "start": 116.842,
+      "end": 119.381,
+      "text": "Both could be called by the same name."
+    },
+    {
+      "paragraph": 5,
+      "start": 119.381,
+      "end": 123.565,
+      "text": "There was also a problem with a mug and the water that went into it."
+    },
+    {
+      "paragraph": 5,
+      "start": 123.565,
+      "end": 126.656,
+      "text": "Keller tells us that she mixed up the words."
+    },
+    {
+      "paragraph": 5,
+      "start": 126.656,
+      "end": 131.802,
+      "text": "Her teacher could repeat the spelling, yet the two things were still hard to separate."
+    },
+    {
+      "paragraph": 6,
+      "start": 131.802,
+      "end": 134.328,
+      "text": "In April they went out to the pump."
+    },
+    {
+      "paragraph": 6,
+      "start": 134.328,
+      "end": 138.011,
+      "text": "Keller remembers the path and the well house in her book."
+    },
+    {
+      "paragraph": 6,
+      "start": 138.011,
+      "end": 140.671,
+      "text": "There was water running from the spout."
+    },
+    {
+      "paragraph": 6,
+      "start": 140.671,
+      "end": 146.052,
+      "text": "Sullivan put one of the girl's hands under the spout and spelled into Keller's other hand."
+    },
+    {
+      "paragraph": 6,
+      "start": 146.052,
+      "end": 150.842,
+      "text": "The word was water, W, A, T, E, R."
+    },
+    {
+      "paragraph": 6,
+      "start": 150.842,
+      "end": 154.684,
+      "text": "The letters were the same ones Keller had been trying to learn."
+    },
+    {
+      "paragraph": 6,
+      "start": 154.684,
+      "end": 158.986,
+      "text": "This time she could feel what the word meant while it was being spelled."
+    },
+    {
+      "paragraph": 7,
+      "start": 158.986,
+      "end": 163.065,
+      "text": "You can follow the lesson without imagining a picture of the pump."
+    },
+    {
+      "paragraph": 7,
+      "start": 163.065,
+      "end": 167.921,
+      "text": "In one hand, there is a change from dry skin to the feel of running water."
+    },
+    {
+      "paragraph": 7,
+      "start": 167.921,
+      "end": 171.894,
+      "text": "In the other, there is a change from one letter to the next."
+    },
+    {
+      "paragraph": 7,
+      "start": 171.894,
+      "end": 175.671,
+      "text": "The word is made slowly enough for the letters to be felt."
+    },
+    {
+      "paragraph": 7,
+      "start": 175.671,
+      "end": 180.723,
+      "text": "The two events are happening together, with one child paying attention to both."
+    },
+    {
+      "paragraph": 8,
+      "start": 180.723,
+      "end": 184.907,
+      "text": "The useful part came with them as they went back towards the house."
+    },
+    {
+      "paragraph": 8,
+      "start": 184.907,
+      "end": 188.513,
+      "text": "The word could be used for water in a mug another time."
+    },
+    {
+      "paragraph": 8,
+      "start": 188.513,
+      "end": 191.368,
+      "text": "A word could belong to more than one doll."
+    },
+    {
+      "paragraph": 8,
+      "start": 191.368,
+      "end": 198.473,
+      "text": "When Keller remembers that day, she remembers learning names for people as well, including her mother and her teacher."
+    },
+    {
+      "paragraph": 8,
+      "start": 198.473,
+      "end": 201.934,
+      "text": "She could reach for more than the things she held herself."
+    },
+    {
+      "paragraph": 9,
+      "start": 201.934,
+      "end": 206.947,
+      "text": "A name on somebody's hand does not take up any room when the hands move apart."
+    },
+    {
+      "paragraph": 9,
+      "start": 206.947,
+      "end": 211.526,
+      "text": "The next thing Sullivan gave Keller was something she could keep in front of her."
+    },
+    {
+      "paragraph": 9,
+      "start": 211.526,
+      "end": 214.921,
+      "text": "There were strips of stiff paper with raised letters."
+    },
+    {
+      "paragraph": 9,
+      "start": 214.921,
+      "end": 218.394,
+      "text": "She could feel the letters where they stood on the surface."
+    },
+    {
+      "paragraph": 9,
+      "start": 218.394,
+      "end": 222.236,
+      "text": "A strip that named a doll could go down beside a real doll."
+    },
+    {
+      "paragraph": 10,
+      "start": 222.236,
+      "end": 226.038,
+      "text": "Keller describes a game in which she put a doll on a bed."
+    },
+    {
+      "paragraph": 10,
+      "start": 226.038,
+      "end": 231.421,
+      "text": "She set the printed words beside the toy, making a sentence about where it was."
+    },
+    {
+      "paragraph": 10,
+      "start": 231.421,
+      "end": 235.723,
+      "text": "The same hand that could find the doll could go back and feel the words."
+    },
+    {
+      "paragraph": 10,
+      "start": 235.723,
+      "end": 238.407,
+      "text": "The words were put together in a line."
+    },
+    {
+      "paragraph": 10,
+      "start": 238.407,
+      "end": 241.868,
+      "text": "The things they stood for had been put together in the room."
+    },
+    {
+      "paragraph": 11,
+      "start": 242.092,
+      "end": 245.476,
+      "text": "The room could change while the letters stayed the same."
+    },
+    {
+      "paragraph": 11,
+      "start": 245.476,
+      "end": 251.293,
+      "text": "Keller later wrote about putting a card for the word girl on her dress and then standing in a wardrobe."
+    },
+    {
+      "paragraph": 11,
+      "start": 251.293,
+      "end": 254.136,
+      "text": "She put the rest of the words on a shelf."
+    },
+    {
+      "paragraph": 11,
+      "start": 254.136,
+      "end": 259.978,
+      "text": "Her teacher needed only to read the cards and look at the room to see the sentence Keller had made."
+    },
+    {
+      "paragraph": 11,
+      "start": 259.978,
+      "end": 263.334,
+      "text": "This time the girl had placed herself inside it."
+    },
+    {
+      "paragraph": 12,
+      "start": 263.334,
+      "end": 266.557,
+      "text": "It made a difference that the cards could be moved."
+    },
+    {
+      "paragraph": 12,
+      "start": 266.557,
+      "end": 270.992,
+      "text": "A person could put a different word on the shelf and mean a different thing."
+    },
+    {
+      "paragraph": 12,
+      "start": 270.992,
+      "end": 275.452,
+      "text": "She could read what was within reach and then change it with the same hand."
+    },
+    {
+      "paragraph": 12,
+      "start": 275.452,
+      "end": 280.057,
+      "text": "In a beginner's book, Keller began to look for words that she already knew."
+    },
+    {
+      "paragraph": 12,
+      "start": 280.057,
+      "end": 283.056,
+      "text": "Pages gave her another place to meet them."
+    },
+    {
+      "paragraph": 13,
+      "start": 283.056,
+      "end": 286.097,
+      "text": "Reading by touch could take several forms."
+    },
+    {
+      "paragraph": 13,
+      "start": 286.097,
+      "end": 289.584,
+      "text": "The letters that stuck up from a card were one form."
+    },
+    {
+      "paragraph": 13,
+      "start": 289.584,
+      "end": 295.215,
+      "text": "Braille, in which groups of raised dots stand for letters and other signs, was another."
+    },
+    {
+      "paragraph": 13,
+      "start": 295.215,
+      "end": 299.676,
+      "text": "At Perkins, readers used different systems in different books."
+    },
+    {
+      "paragraph": 13,
+      "start": 299.676,
+      "end": 302.07,
+      "text": "Keller learned more than one of them."
+    },
+    {
+      "paragraph": 13,
+      "start": 302.07,
+      "end": 307.728,
+      "text": "The choice of what she could read also depended on the pages someone had made available to her."
+    },
+    {
+      "paragraph": 14,
+      "start": 307.728,
+      "end": 312.424,
+      "text": "To write a letter, Keller could use large, square letters on paper."
+    },
+    {
+      "paragraph": 14,
+      "start": 312.424,
+      "end": 317.215,
+      "text": "The person who received it needed neither the doll nor the cards on the shelf."
+    },
+    {
+      "paragraph": 14,
+      "start": 317.215,
+      "end": 321.531,
+      "text": "They could make sense of a line written in a room they had never visited."
+    },
+    {
+      "paragraph": 14,
+      "start": 321.531,
+      "end": 324.465,
+      "text": "That June letter is an early example."
+    },
+    {
+      "paragraph": 14,
+      "start": 324.465,
+      "end": 329.189,
+      "text": "It preserves the work of a hand and a message that could be read somewhere else."
+    },
+    {
+      "paragraph": 15,
+      "start": 329.189,
+      "end": 336.057,
+      "text": "In another early letter Keller wrote to her mother about flowers she had received and a hat someone meant to buy for her."
+    },
+    {
+      "paragraph": 15,
+      "start": 336.057,
+      "end": 339.268,
+      "text": "The things in the letter belong to a child's day."
+    },
+    {
+      "paragraph": 15,
+      "start": 339.268,
+      "end": 344.149,
+      "text": "Her mother could find out about the flowers without being present when they were given."
+    },
+    {
+      "paragraph": 15,
+      "start": 344.149,
+      "end": 349.623,
+      "text": "Reading those few lines gives us something more direct than a list of what Keller had learned."
+    },
+    {
+      "paragraph": 16,
+      "start": 349.623,
+      "end": 352.53,
+      "text": "Keller later wanted to use speech too."
+    },
+    {
+      "paragraph": 16,
+      "start": 352.53,
+      "end": 356.044,
+      "text": "She went to learn with Sarah Fuller in eighteen ninety."
+    },
+    {
+      "paragraph": 16,
+      "start": 356.044,
+      "end": 361.531,
+      "text": "During a lesson, Keller felt how Fuller's lips and tongue were placed when she made a sound."
+    },
+    {
+      "paragraph": 16,
+      "start": 361.531,
+      "end": 364.676,
+      "text": "That gave her something she could try to repeat."
+    },
+    {
+      "paragraph": 16,
+      "start": 364.676,
+      "end": 371.623,
+      "text": "The small movements mattered, just as the small movements of the fingers had mattered when she first learned the alphabet."
+    },
+    {
+      "paragraph": 17,
+      "start": 371.623,
+      "end": 375.569,
+      "text": "Keller could practice a sound and then try it inside a word."
+    },
+    {
+      "paragraph": 17,
+      "start": 375.569,
+      "end": 379.781,
+      "text": "She still needed Sullivan's help to work on many of those sounds."
+    },
+    {
+      "paragraph": 17,
+      "start": 379.781,
+      "end": 386.413,
+      "text": "Her own account makes clear how much practice it took before even people close to her could follow her speech."
+    },
+    {
+      "paragraph": 17,
+      "start": 386.413,
+      "end": 392.189,
+      "text": "At the same time, Sullivan and a few friends could speak to her by spelling with their hands."
+    },
+    {
+      "paragraph": 17,
+      "start": 392.189,
+      "end": 395.873,
+      "text": "That earlier way of receiving words remained useful."
+    },
+    {
+      "paragraph": 18,
+      "start": 395.873,
+      "end": 400.992,
+      "text": "In the book she explains how she could follow the hand of somebody who spelled quickly."
+    },
+    {
+      "paragraph": 18,
+      "start": 400.992,
+      "end": 405.084,
+      "text": "She rested her own hand very lightly on the moving hand."
+    },
+    {
+      "paragraph": 18,
+      "start": 405.084,
+      "end": 408.32,
+      "text": "The letters could then run together into words."
+    },
+    {
+      "paragraph": 18,
+      "start": 408.32,
+      "end": 414.781,
+      "text": "She compares it with ordinary reading, when you can follow a familiar word without stopping at every letter."
+    },
+    {
+      "paragraph": 18,
+      "start": 414.781,
+      "end": 419.597,
+      "text": "There were two hands close together and enough room for one of them to move freely."
+    },
+    {
+      "paragraph": 19,
+      "start": 419.597,
+      "end": 425.478,
+      "text": "When you go back to the paper in the archive, the letter need not remind you of only one afternoon."
+    },
+    {
+      "paragraph": 19,
+      "start": 425.478,
+      "end": 433.781,
+      "text": "There was a doll she could move, a raised word she could feel again, a page she could search, and a person elsewhere she could tell about her day."
+    },
+    {
+      "paragraph": 19,
+      "start": 433.781,
+      "end": 438.413,
+      "text": "A small sheet of paper gives the person at the other end a turn to read."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3aebe83a4ac0fe508cbf56b554136294ae4277d5cae9a9c8a4aa9d03eaedda49",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3ccd28477ec3d8b65b60e1b6c6485ac84150d28ec9db3304f959286a84292412",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "6f773013dd43c881a9220116e200f927c51a5f173e58c5f9a85f499e4d100185",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f3b8820d7948dcc919cb25e8b1537d8f465f5727b94856b88ef3780d39d36b47",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b2163beb5bfe9a2cd3a8668426f2045f10edbb1c4f0ddd2921f33270c4cc1573",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "27ad5541235c6859ebd40ea93851f14255de569d8007cf228443ab48b6f4018e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "6ec867e6afb1cd84adc31b134dbd440d743f3ab9bae30e3f8d68e12ef0c0185e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f43fd34078ae3edfe69fc122d18de7dc4dca430335a1c0af0293cfa2af249843",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "be7688a6906e1cb071807f545ea263d757c7e09010a65fad933a8605912948a3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "511a72f5f73ac507ced91ee39e6514c424f0aef6b850da4da59b7826dd282b2a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "576bb87e131dd36536d67ca5cd5b926d16fa246e5c2f2d553f1ffdf58fa6a260",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "996413b6702cfd2ef3b561ac27f524ed793da317ed3d1114623c7474ecb46587",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "694349b450f0db2e187e43ace20adef9c74cd5c1ec3584ec1922abcec9e04f4a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8c6833e6d332ecf173ff084d5c77b5081610291af8019bf877e91fc718c76f37",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1a7a58da23c380d4a76cb3bee901ea203d7a935d2f9b64ff5447a2e480f602b1",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "86b3a3e3b62d580ea59f0dfbc32828442f3262857a28ecb7c09a9ed5e1d57822",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d00f2a1f2fdc69ea063fa65f438074e9f2074c92274f76eed6a542c7e52448d2",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1c52e54a6001a00cd874f48e537d0d4798d3f4b210277132ee811a9cd62be445",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5022ac0da847fd29bc1e68365d746f79e243954b680be13ffee3a6cc7b8fc3f8",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2fa5de7436a03aabcf8b2da5f36f35748f2a75cc62136b11a20c818cd35892b6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

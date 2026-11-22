@@ -123,11 +123,14 @@ test("commute routes validate chapters and views never create progress", () => {
   assert(!hub.includes("TONIGHT"));
   assert.equal((hub.match(/data-action="ferry-board"/g) || []).length, 9);
   assert(hub.includes('data-action="draw-lot"'));
-  // Every board is a landing on one river: each chapter is one boat.
-  assert.equal((hub.match(/href="#\/commute\//g) || []).length, catalog.length);
+  const firstPageCount = boards(catalog, collections).reduce(
+    (total, board) => total + Math.min(board.chapters.length, FERRY_PAGE),
+    0,
+  );
+  assert.equal((hub.match(/href="#\/commute\//g) || []).length, firstPageCount);
   assert.equal((hub.match(/class="landing"/g) || []).length, 9);
   assert(!hub.includes("上一程"));
-  assert.equal((hub.match(/>候渡</g) || []).length, catalog.length);
+  assert.equal((hub.match(/>候渡</g) || []).length, firstPageCount);
   const c05 = catalog.find((x) => x.id === "c05-18");
   const slip = lotSlip(
     c05,

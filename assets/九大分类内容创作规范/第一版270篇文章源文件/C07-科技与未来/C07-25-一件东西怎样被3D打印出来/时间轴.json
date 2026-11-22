@@ -1,0 +1,996 @@
+{
+  "id": "c07-25",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-25-一件东西怎样被3D打印出来/en-narration.txt",
+  "audio": "assets/audio/listening/c07-25.mp3",
+  "subtitles": "assets/audio/listening/c07-25.srt",
+  "duration": 437.952,
+  "humanReviewed": false,
+  "audioSha256": "1a95dfb4caf8c3900410b92431363328c7eadfa4985964688aaf9858ad8aa4c8",
+  "srtSha256": "8e18bfdf592334d2fe0fc2662e43e2a0c90f8f1514f1e863c2d85f28fa968b78",
+  "textSha256": "49a5623482a3445557bdf8464ef83beb2e3ea3ad24933e8f4ba214eb4f65d26c",
+  "title": {
+    "start": 0.1,
+    "end": 2.918,
+    "text": "How Is an Object 3D Printed?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.868,
+      "end": 21.46
+    },
+    {
+      "start": 21.46,
+      "end": 37.657
+    },
+    {
+      "start": 37.657,
+      "end": 55.75
+    },
+    {
+      "start": 55.75,
+      "end": 72.276
+    },
+    {
+      "start": 72.276,
+      "end": 90.184
+    },
+    {
+      "start": 90.184,
+      "end": 108.25
+    },
+    {
+      "start": 108.25,
+      "end": 126.065
+    },
+    {
+      "start": 126.065,
+      "end": 143.96
+    },
+    {
+      "start": 143.96,
+      "end": 163.986
+    },
+    {
+      "start": 163.986,
+      "end": 181.644
+    },
+    {
+      "start": 181.644,
+      "end": 199.894
+    },
+    {
+      "start": 199.894,
+      "end": 217.723
+    },
+    {
+      "start": 217.723,
+      "end": 236.302
+    },
+    {
+      "start": 236.302,
+      "end": 255.973
+    },
+    {
+      "start": 256.204,
+      "end": 273.575
+    },
+    {
+      "start": 273.575,
+      "end": 292.827
+    },
+    {
+      "start": 292.827,
+      "end": 311.946
+    },
+    {
+      "start": 311.946,
+      "end": 328.59
+    },
+    {
+      "start": 328.59,
+      "end": 346.143
+    },
+    {
+      "start": 346.143,
+      "end": 362.88
+    },
+    {
+      "start": 362.88,
+      "end": 381.117
+    },
+    {
+      "start": 381.117,
+      "end": 399.906
+    },
+    {
+      "start": 399.906,
+      "end": 417.406
+    },
+    {
+      "start": 417.406,
+      "end": 437.84
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.868,
+      "end": 5.379,
+      "text": "There is a paper card on a desk."
+    },
+    {
+      "paragraph": 0,
+      "start": 5.379,
+      "end": 10.592,
+      "text": "Someone has written today's date on it so it can sit beside a tray of ink drawings."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.592,
+      "end": 13.315,
+      "text": "The writer wants to stand the card up."
+    },
+    {
+      "paragraph": 0,
+      "start": 13.315,
+      "end": 17.513,
+      "text": "It keeps falling flat when she tries to rest it against the tray."
+    },
+    {
+      "paragraph": 0,
+      "start": 17.513,
+      "end": 21.46,
+      "text": "A small holder with a groove in the top might give it a place."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.46,
+      "end": 25.71,
+      "text": "Imagine making that holder with a printer in a small workshop."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.71,
+      "end": 30.657,
+      "text": "The printer uses a strand of plastic and adds a little material at a time."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.657,
+      "end": 37.657,
+      "text": "Before anything moves on the machine, there has to be a picture that tells it more than what the holder looks like from the front."
+    },
+    {
+      "paragraph": 2,
+      "start": 37.657,
+      "end": 41.407,
+      "text": "On a screen, the holder can begin as a plain block."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.407,
+      "end": 44.763,
+      "text": "The block has a bottom, sides and a top."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.763,
+      "end": 48.618,
+      "text": "The designer gives it a shallow slot where the card will go."
+    },
+    {
+      "paragraph": 2,
+      "start": 48.618,
+      "end": 51.828,
+      "text": "She can turn the model and see into the opening."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.828,
+      "end": 55.75,
+      "text": "From the side, the slot leans a little towards the back."
+    },
+    {
+      "paragraph": 3,
+      "start": 55.75,
+      "end": 60.065,
+      "text": "She can say how wide the holder should be and how high it should stand."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.065,
+      "end": 63.605,
+      "text": "The opening is small, so its size matters too."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.605,
+      "end": 68.789,
+      "text": "If it were only as wide as a thin sheet of paper, a thicker card might have no room."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.789,
+      "end": 72.276,
+      "text": "The paper that will go in it is already on the desk."
+    },
+    {
+      "paragraph": 4,
+      "start": 72.276,
+      "end": 77.855,
+      "text": "On the screen she can make the model look as large as the whole table by looking at it closely."
+    },
+    {
+      "paragraph": 4,
+      "start": 77.855,
+      "end": 81.0,
+      "text": "The size she has written down stays the same."
+    },
+    {
+      "paragraph": 4,
+      "start": 81.0,
+      "end": 86.473,
+      "text": "She puts the actual card down beside a ruler and checks how thick it is across the fold."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.473,
+      "end": 90.184,
+      "text": "She has something she can compare with the space in the model."
+    },
+    {
+      "paragraph": 5,
+      "start": 90.184,
+      "end": 93.289,
+      "text": "The printer needs another kind of information."
+    },
+    {
+      "paragraph": 5,
+      "start": 93.289,
+      "end": 97.473,
+      "text": "It needs to know where to move in order to make one part of the model."
+    },
+    {
+      "paragraph": 5,
+      "start": 97.473,
+      "end": 102.473,
+      "text": "A program called a slicer takes the model and divides it into thin layers."
+    },
+    {
+      "paragraph": 5,
+      "start": 102.473,
+      "end": 108.25,
+      "text": "You can imagine the layers sitting one on top of another, from the flat bottom to the top edge."
+    },
+    {
+      "paragraph": 6,
+      "start": 108.25,
+      "end": 111.156,
+      "text": "Look at an early layer under the slot."
+    },
+    {
+      "paragraph": 6,
+      "start": 111.156,
+      "end": 115.71,
+      "text": "At that height, the outer shape of the holder is almost one block."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.71,
+      "end": 120.131,
+      "text": "Higher up, the plan includes a strip where there will be no plastic."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.131,
+      "end": 126.065,
+      "text": "Layer by layer, leaving that strip open produces a space that runs down into the holder."
+    },
+    {
+      "paragraph": 7,
+      "start": 126.065,
+      "end": 129.432,
+      "text": "For each layer the program works out a path."
+    },
+    {
+      "paragraph": 7,
+      "start": 129.432,
+      "end": 134.855,
+      "text": "It can give the machine a route round the edge before sending it across part of the inside."
+    },
+    {
+      "paragraph": 7,
+      "start": 134.855,
+      "end": 141.092,
+      "text": "Some parts of a printed object can have spaces inside them, even when the outside looks solid."
+    },
+    {
+      "paragraph": 7,
+      "start": 141.092,
+      "end": 143.96,
+      "text": "The plan tells the machine where to leave them."
+    },
+    {
+      "paragraph": 8,
+      "start": 143.96,
+      "end": 147.368,
+      "text": "The direction in which the model stands matters."
+    },
+    {
+      "paragraph": 8,
+      "start": 147.368,
+      "end": 150.605,
+      "text": "Here, the bottom of the holder sits flat."
+    },
+    {
+      "paragraph": 8,
+      "start": 150.605,
+      "end": 154.526,
+      "text": "Other shapes have a piece that sticks out above open space."
+    },
+    {
+      "paragraph": 8,
+      "start": 154.526,
+      "end": 158.394,
+      "text": "It may need extra material under it during the print."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.394,
+      "end": 160.471,
+      "text": "That is called a support."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.471,
+      "end": 163.986,
+      "text": "A support can be removed after the piece is made."
+    },
+    {
+      "paragraph": 9,
+      "start": 163.986,
+      "end": 168.513,
+      "text": "She can see what the software would do if she turned the holder on its side."
+    },
+    {
+      "paragraph": 9,
+      "start": 168.513,
+      "end": 171.631,
+      "text": "The outer shape would still be the one she drew."
+    },
+    {
+      "paragraph": 9,
+      "start": 171.631,
+      "end": 175.934,
+      "text": "The part printed first and the direction of the layers would change."
+    },
+    {
+      "paragraph": 9,
+      "start": 175.934,
+      "end": 181.644,
+      "text": "For this model there is already a broad base that can sit flat, and she keeps that side down."
+    },
+    {
+      "paragraph": 10,
+      "start": 181.644,
+      "end": 184.155,
+      "text": "Beside the printer is a spool."
+    },
+    {
+      "paragraph": 10,
+      "start": 184.155,
+      "end": 187.131,
+      "text": "The strand wound on it is called filament."
+    },
+    {
+      "paragraph": 10,
+      "start": 187.131,
+      "end": 191.671,
+      "text": "A set of moving parts feeds it towards a small opening called a nozzle."
+    },
+    {
+      "paragraph": 10,
+      "start": 191.671,
+      "end": 195.539,
+      "text": "The plastic is heated so it can be pushed through that opening."
+    },
+    {
+      "paragraph": 10,
+      "start": 195.539,
+      "end": 199.894,
+      "text": "It comes out softer, in a narrow line the machine can lay down."
+    },
+    {
+      "paragraph": 11,
+      "start": 199.894,
+      "end": 203.947,
+      "text": "On this kind of printer there is a flat surface under the nozzle."
+    },
+    {
+      "paragraph": 11,
+      "start": 203.947,
+      "end": 206.537,
+      "text": "That is where the first layer goes."
+    },
+    {
+      "paragraph": 11,
+      "start": 206.537,
+      "end": 210.223,
+      "text": "It needs to stay in place while the later ones are added."
+    },
+    {
+      "paragraph": 11,
+      "start": 210.223,
+      "end": 217.723,
+      "text": "If that bottom layer moves, the following lines may reach the wrong places, even if the model on the screen looks all right."
+    },
+    {
+      "paragraph": 12,
+      "start": 217.723,
+      "end": 224.855,
+      "text": "As the nozzle and the flat surface move relative to each other, lines of material go down beside earlier lines."
+    },
+    {
+      "paragraph": 12,
+      "start": 224.855,
+      "end": 226.868,
+      "text": "Where they are placed matters."
+    },
+    {
+      "paragraph": 12,
+      "start": 226.868,
+      "end": 231.776,
+      "text": "When the time comes for a new layer, the machine makes a small change in height."
+    },
+    {
+      "paragraph": 12,
+      "start": 231.776,
+      "end": 236.302,
+      "text": "The next pass lays down material above what was there a moment earlier."
+    },
+    {
+      "paragraph": 13,
+      "start": 236.302,
+      "end": 241.473,
+      "text": "You can look at the preview layer by layer and then watch a similar sequence on the machine."
+    },
+    {
+      "paragraph": 13,
+      "start": 241.473,
+      "end": 247.039,
+      "text": "The preview shows lines of plastic around the base, with the first small gaps above it."
+    },
+    {
+      "paragraph": 13,
+      "start": 247.039,
+      "end": 252.96,
+      "text": "On the machine, the head moves along those paths while the piece underneath gradually grows taller."
+    },
+    {
+      "paragraph": 13,
+      "start": 252.96,
+      "end": 255.973,
+      "text": "This takes time even for a small part."
+    },
+    {
+      "paragraph": 14,
+      "start": 256.204,
+      "end": 260.851,
+      "text": "If you stop to watch, the holder is unrecognisable at first."
+    },
+    {
+      "paragraph": 14,
+      "start": 260.851,
+      "end": 264.367,
+      "text": "There is only an outline and a few lines inside it."
+    },
+    {
+      "paragraph": 14,
+      "start": 264.367,
+      "end": 269.354,
+      "text": "As more layers go down, you can begin to see where the sides are going to end."
+    },
+    {
+      "paragraph": 14,
+      "start": 269.354,
+      "end": 273.575,
+      "text": "The upper part of the slot is the last space to show at the top."
+    },
+    {
+      "paragraph": 15,
+      "start": 273.575,
+      "end": 276.511,
+      "text": "The hot material cools and hardens."
+    },
+    {
+      "paragraph": 15,
+      "start": 276.511,
+      "end": 280.775,
+      "text": "A new layer has to join the layer below it well enough to stay there."
+    },
+    {
+      "paragraph": 15,
+      "start": 280.775,
+      "end": 285.801,
+      "text": "Material, temperature and the way the lines are laid all affect that join."
+    },
+    {
+      "paragraph": 15,
+      "start": 285.801,
+      "end": 288.156,
+      "text": "The model showed one object."
+    },
+    {
+      "paragraph": 15,
+      "start": 288.156,
+      "end": 292.827,
+      "text": "In the finished part there may still be small lines you can feel at the edges."
+    },
+    {
+      "paragraph": 16,
+      "start": 292.827,
+      "end": 297.604,
+      "text": "Those lines can show where part of the shape gets a little narrower with height."
+    },
+    {
+      "paragraph": 16,
+      "start": 297.604,
+      "end": 300.314,
+      "text": "The change is made in small steps."
+    },
+    {
+      "paragraph": 16,
+      "start": 300.314,
+      "end": 303.88,
+      "text": "Thinner layers can make some steps less easy to see."
+    },
+    {
+      "paragraph": 16,
+      "start": 303.88,
+      "end": 306.628,
+      "text": "They may also take longer to print."
+    },
+    {
+      "paragraph": 16,
+      "start": 306.628,
+      "end": 311.946,
+      "text": "The workshop can choose how much detail is worth waiting for in a holder this size."
+    },
+    {
+      "paragraph": 17,
+      "start": 311.946,
+      "end": 316.314,
+      "text": "When the machine stops, the holder is still on the flat surface."
+    },
+    {
+      "paragraph": 17,
+      "start": 316.314,
+      "end": 321.261,
+      "text": "Once it is ready to come off, the designer can pick it up and turn it round."
+    },
+    {
+      "paragraph": 17,
+      "start": 321.261,
+      "end": 324.761,
+      "text": "First she wants to see if it will sit without rocking."
+    },
+    {
+      "paragraph": 17,
+      "start": 324.761,
+      "end": 328.59,
+      "text": "Then she tries to put the real card in the opening she drew."
+    },
+    {
+      "paragraph": 18,
+      "start": 328.59,
+      "end": 330.419,
+      "text": "One corner goes in."
+    },
+    {
+      "paragraph": 18,
+      "start": 330.419,
+      "end": 332.077,
+      "text": "The other catches."
+    },
+    {
+      "paragraph": 18,
+      "start": 332.077,
+      "end": 334.932,
+      "text": "The slot in the model seemed to have room."
+    },
+    {
+      "paragraph": 18,
+      "start": 334.932,
+      "end": 339.617,
+      "text": "The slot on the desk has a rough little edge and a card with a fold in it."
+    },
+    {
+      "paragraph": 18,
+      "start": 339.617,
+      "end": 343.09,
+      "text": "A drawing of the shape helped the machine make a holder."
+    },
+    {
+      "paragraph": 18,
+      "start": 343.09,
+      "end": 346.143,
+      "text": "Now the paper shows her what needs a change."
+    },
+    {
+      "paragraph": 19,
+      "start": 346.143,
+      "end": 349.577,
+      "text": "For the next version she gives the slot more space."
+    },
+    {
+      "paragraph": 19,
+      "start": 349.577,
+      "end": 352.669,
+      "text": "She also looks at how far the card leans."
+    },
+    {
+      "paragraph": 19,
+      "start": 352.669,
+      "end": 358.196,
+      "text": "The first model held it at an angle that would put its weight a little past the end of the base."
+    },
+    {
+      "paragraph": 19,
+      "start": 358.196,
+      "end": 362.88,
+      "text": "A test with the card on the desk helps her see how much support it needs."
+    },
+    {
+      "paragraph": 20,
+      "start": 362.88,
+      "end": 367.564,
+      "text": "Every change to the model brings a change to the routes the machine will follow."
+    },
+    {
+      "paragraph": 20,
+      "start": 367.564,
+      "end": 372.314,
+      "text": "The wider slot removes some of the lines that were planned for the first holder."
+    },
+    {
+      "paragraph": 20,
+      "start": 372.314,
+      "end": 376.064,
+      "text": "A slightly longer base adds material somewhere else."
+    },
+    {
+      "paragraph": 20,
+      "start": 376.064,
+      "end": 381.117,
+      "text": "The program makes a new set of layers, and the machine can work through them again."
+    },
+    {
+      "paragraph": 21,
+      "start": 381.117,
+      "end": 384.761,
+      "text": "She tries the second holder with the card on the desk."
+    },
+    {
+      "paragraph": 21,
+      "start": 384.761,
+      "end": 387.654,
+      "text": "The folded corner goes into the slot."
+    },
+    {
+      "paragraph": 21,
+      "start": 387.654,
+      "end": 393.314,
+      "text": "When she lets go, the top of the card leans a little and the bottom of the holder stays flat."
+    },
+    {
+      "paragraph": 21,
+      "start": 393.314,
+      "end": 399.906,
+      "text": "A taller card might still make the holder tip, so she puts this one back beside the drawings it was made for."
+    },
+    {
+      "paragraph": 22,
+      "start": 399.906,
+      "end": 406.248,
+      "text": "A card on a table and a part that must hold a heavy load would ask different things of a printed object."
+    },
+    {
+      "paragraph": 22,
+      "start": 406.248,
+      "end": 409.63,
+      "text": "A small stand can be tried with a single card."
+    },
+    {
+      "paragraph": 22,
+      "start": 409.63,
+      "end": 413.314,
+      "text": "A part made to take a stronger force needs more checks."
+    },
+    {
+      "paragraph": 22,
+      "start": 413.314,
+      "end": 417.406,
+      "text": "The way the layers join matters as well as the outside shape."
+    },
+    {
+      "paragraph": 23,
+      "start": 417.406,
+      "end": 419.998,
+      "text": "Now there are two holders on the desk."
+    },
+    {
+      "paragraph": 23,
+      "start": 419.998,
+      "end": 423.419,
+      "text": "They have the same colour and almost the same outline."
+    },
+    {
+      "paragraph": 23,
+      "start": 423.419,
+      "end": 427.169,
+      "text": "One sits beside the tray and holds the date upright."
+    },
+    {
+      "paragraph": 23,
+      "start": 427.169,
+      "end": 430.089,
+      "text": "The other lies beside it on its side."
+    },
+    {
+      "paragraph": 23,
+      "start": 430.089,
+      "end": 432.248,
+      "text": "Look into the two openings."
+    },
+    {
+      "paragraph": 23,
+      "start": 432.248,
+      "end": 437.84,
+      "text": "The differences that mattered were small enough to hide while both pictures were still on the screen."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "08b2359e9ca6d83c14f099aafbc6f04f4f65ab15b236bc27c8efc00a888d4434",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "55747cd63becd3594e012001850ecbe0ce9b4e56f79a3f81c028228c9d95992f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9f95f033ab4c77f25087bdab55b1459266bcefdaa9304a4205b68c8bb0bbf87a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d52d1ca9443a2ef0142ab51f06c3fa54d47131b4b778ab0f1375df38bc0e1963",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1acce63939ef6d14c8b59af5d924ad79d2a311dd1c94289d7239fab05dac4cd3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bd57601879b6ed8ca033447e964dd83b6549e6df68234d9f54db675283a65629",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "51ef09bdfa9c39bf69f2d8f729f55f6b94946aadb7cda811fd942fa77facf34c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4e539ce7ff76ae4291d455758fae35c556a491008966b38ac7a2c7d7685f863f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e20f6955f706d5dd5dc6ac839ed1c5d51a7be897232e49cfe4960126605d2bc0",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1a915ea8315ebdcbe9bd97be317c4653671d514e07ce769b25bc8732341dc1bc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c74ba640c473a3c688f5679397f1fb3b0e347160c234cb1fd8a6cf8db48cb931",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "315db23d4a3167899cde6e3705c537014f83e5dfdd5f77f8037ed19a5a1022fd",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "0b63f34c1c2178eb3be1ee82e13a85df9000b94656c4bb3ed99c36df4d7aa4a6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "975f41243ad67a8850839ac243b60f8def17e3d5e548cf5ee44274202d59c773",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c0b0ace8e50b0fa0ca22e273bacf9550719cb7f3745dc6e6fbbdc79481ae1965",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "79efe3707d652a95c10906a61a66eea29721a2bc635fc6f9617c62cf3a398c86",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9b3d5dc5fa18e0a9dae3d0bf73c0be472ac95e8a7be5105bd746f418d256b786",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "44a6c5efba6982f8e0625cdc08c8f2ff72adcbe8f5fad825e52f7620a4a9f5c5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4b5c2bc4cd3af0c2e3877e7a94c8898e82a3c60373ed8ab84f1c9f17bfb67636",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b06b51b5b26d7263a88187609c7ec354ba9e11bb9bef5a31ebd486a2a94e24a9",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "95b5c5dcd777e5c3c1e31aa952c64cc6c72fbfa7d7c85ee5d6044298e3a72fbc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7094c231ecb1594251debcfdde058e49bc80ad88fcbfcd9cc916127500cd3ab8",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "acf7999ec0aaa0f4456a2d1f61aa920a090242eae46f5612e3fc8f1f3164ed92",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e2640573d661b6423393c6d176b3d118659e47f53701dc61adb282cce90c0d1a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

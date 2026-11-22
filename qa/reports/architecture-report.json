@@ -1,5 +1,5 @@
 {
-  "modules": 27,
+  "modules": 28,
   "cycles": 0,
   "checks": [
     "imports resolve",
@@ -92,10 +92,14 @@
       "src/domain/library.js"
     ],
     "src/infrastructure/catalog.js": [],
+    "src/infrastructure/files.js": [],
     "src/infrastructure/player.js": [],
-    "src/infrastructure/recorder.js": [],
+    "src/infrastructure/recorder.js": [
+      "src/infrastructure/files.js"
+    ],
     "src/infrastructure/storage.js": [
-      "src/domain/session.js"
+      "src/domain/session.js",
+      "src/infrastructure/files.js"
     ],
     "src/main.js": [
       "src/shared/theme.js",

@@ -1,0 +1,438 @@
+{
+  "id": "c02-05",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C02-创意故事/C02-05-只卖左脚袜子的店/en-narration.txt",
+  "audio": "assets/audio/listening/c02-05.mp3",
+  "subtitles": "assets/audio/listening/c02-05.srt",
+  "duration": 157.848,
+  "humanReviewed": false,
+  "audioSha256": "c6f14bf8fac9093041c384c6ac30ba62eb48a792ac24bef4ef0c553678223c83",
+  "srtSha256": "1a8fb7f0393f11b93fa97d116275be1004289db39793984c6cf1d5968830787a",
+  "textSha256": "c0ec2b3bae82c9b91a1d9c19d302f3ec7ce8f6c895c3741e16e2613665342e7a",
+  "title": {
+    "start": 0.1,
+    "end": 1.8,
+    "text": "The Left-Sock Shop"
+  },
+  "paragraphs": [
+    {
+      "start": 1.75,
+      "end": 18.25
+    },
+    {
+      "start": 18.25,
+      "end": 33.592
+    },
+    {
+      "start": 33.592,
+      "end": 49.986
+    },
+    {
+      "start": 49.986,
+      "end": 68.013
+    },
+    {
+      "start": 68.013,
+      "end": 87.197
+    },
+    {
+      "start": 87.197,
+      "end": 105.513
+    },
+    {
+      "start": 105.513,
+      "end": 120.868
+    },
+    {
+      "start": 120.868,
+      "end": 139.473
+    },
+    {
+      "start": 139.473,
+      "end": 157.75
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 1.75,
+      "end": 4.46,
+      "text": "There was a blue sock in my coat pocket."
+    },
+    {
+      "paragraph": 0,
+      "start": 4.46,
+      "end": 9.486,
+      "text": "I had lost the other one several days earlier and had no great hope of finding it."
+    },
+    {
+      "paragraph": 0,
+      "start": 9.486,
+      "end": 14.328,
+      "text": "In a little shop near the station, there was a box of blue socks in the window."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.328,
+      "end": 18.25,
+      "text": "On a piece of card in front of it were the words Left Socks."
+    },
+    {
+      "paragraph": 1,
+      "start": 18.25,
+      "end": 21.539,
+      "text": "I went in and took my sock out of my pocket."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.539,
+      "end": 24.197,
+      "text": "A woman came from the back of the shop."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.197,
+      "end": 26.671,
+      "text": "I asked if I could buy the right one."
+    },
+    {
+      "paragraph": 1,
+      "start": 26.671,
+      "end": 30.039,
+      "text": "She held my sock up next to the ones in the box."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.039,
+      "end": 33.592,
+      "text": "Then she picked out a blue sock and put it in front of me."
+    },
+    {
+      "paragraph": 2,
+      "start": 33.592,
+      "end": 35.25,
+      "text": "It was a good match."
+    },
+    {
+      "paragraph": 2,
+      "start": 35.25,
+      "end": 38.5,
+      "text": "From the toe to the top, it was the same blue."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.5,
+      "end": 41.34,
+      "text": "But there was the card in front of the box."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.34,
+      "end": 43.96,
+      "text": "I said I was looking for the other foot."
+    },
+    {
+      "paragraph": 2,
+      "start": 43.96,
+      "end": 47.618,
+      "text": "The woman heard me out and put a second blue sock down."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.618,
+      "end": 49.986,
+      "text": "“Here is another one,” she said."
+    },
+    {
+      "paragraph": 3,
+      "start": 49.986,
+      "end": 52.684,
+      "text": "I put the two socks next to each other."
+    },
+    {
+      "paragraph": 3,
+      "start": 52.684,
+      "end": 55.96,
+      "text": "There was no mark on either one for the left foot."
+    },
+    {
+      "paragraph": 3,
+      "start": 55.96,
+      "end": 58.736,
+      "text": "I moved the heels until they were level."
+    },
+    {
+      "paragraph": 3,
+      "start": 58.736,
+      "end": 60.921,
+      "text": "The toes were the same shape."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.921,
+      "end": 62.618,
+      "text": "“Which one is which?”"
+    },
+    {
+      "paragraph": 3,
+      "start": 62.618,
+      "end": 63.855,
+      "text": "I asked."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.855,
+      "end": 68.013,
+      "text": "The woman looked from one sock to the other as carefully as I had."
+    },
+    {
+      "paragraph": 4,
+      "start": 68.013,
+      "end": 73.118,
+      "text": "She picked up the first one and turned it over as if there might be something on the back."
+    },
+    {
+      "paragraph": 4,
+      "start": 73.118,
+      "end": 74.96,
+      "text": "There was only more blue."
+    },
+    {
+      "paragraph": 4,
+      "start": 74.96,
+      "end": 80.157,
+      "text": "On the shelf behind her, I could see a box of green socks and a few black ones."
+    },
+    {
+      "paragraph": 4,
+      "start": 80.157,
+      "end": 82.644,
+      "text": "They all had the same sort of card."
+    },
+    {
+      "paragraph": 4,
+      "start": 82.644,
+      "end": 87.197,
+      "text": "I began to wonder how much room she needed for the other half of the shop."
+    },
+    {
+      "paragraph": 5,
+      "start": 87.197,
+      "end": 89.407,
+      "text": "She put her hand on the card."
+    },
+    {
+      "paragraph": 5,
+      "start": 89.407,
+      "end": 91.842,
+      "text": "“These were left over,” she said."
+    },
+    {
+      "paragraph": 5,
+      "start": 91.842,
+      "end": 94.605,
+      "text": "A clothes shop up the road had closed."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.605,
+      "end": 99.763,
+      "text": "There had been boxes with pairs of socks in them and a smaller box of single socks."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.763,
+      "end": 102.078,
+      "text": "She had taken the small box."
+    },
+    {
+      "paragraph": 5,
+      "start": 102.078,
+      "end": 105.513,
+      "text": "She had been selling them one at a time ever since."
+    },
+    {
+      "paragraph": 6,
+      "start": 105.513,
+      "end": 109.328,
+      "text": "When I looked at the card again, I saw the line at the bottom."
+    },
+    {
+      "paragraph": 6,
+      "start": 109.328,
+      "end": 111.302,
+      "text": "It gave the price for one."
+    },
+    {
+      "paragraph": 6,
+      "start": 111.302,
+      "end": 113.447,
+      "text": "There was no price for a pair."
+    },
+    {
+      "paragraph": 6,
+      "start": 113.447,
+      "end": 120.868,
+      "text": "The information I needed had been right there, but I had been using the space in my head to work out where she kept the right socks."
+    },
+    {
+      "paragraph": 7,
+      "start": 120.868,
+      "end": 123.447,
+      "text": "The woman looked at my old sock again."
+    },
+    {
+      "paragraph": 7,
+      "start": 123.447,
+      "end": 128.076,
+      "text": "“Do you want two new ones, or just the one you came for?” she asked."
+    },
+    {
+      "paragraph": 7,
+      "start": 128.076,
+      "end": 131.315,
+      "text": "I put the old sock between the two on the counter."
+    },
+    {
+      "paragraph": 7,
+      "start": 131.315,
+      "end": 133.723,
+      "text": "It was much thinner than either of them."
+    },
+    {
+      "paragraph": 7,
+      "start": 133.723,
+      "end": 135.894,
+      "text": "I bought both new socks."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.894,
+      "end": 139.473,
+      "text": "She wrapped them in paper, with one on top of the other."
+    },
+    {
+      "paragraph": 8,
+      "start": 139.473,
+      "end": 144.894,
+      "text": "Before I left, she took the card out of the window and made it say Left Over Socks."
+    },
+    {
+      "paragraph": 8,
+      "start": 144.894,
+      "end": 148.986,
+      "text": "A boy on the other side of the glass put his face close to it."
+    },
+    {
+      "paragraph": 8,
+      "start": 148.986,
+      "end": 151.697,
+      "text": "He read the new sign out to his dad."
+    },
+    {
+      "paragraph": 8,
+      "start": 151.697,
+      "end": 153.881,
+      "text": "He asked who had left them there."
+    },
+    {
+      "paragraph": 8,
+      "start": 153.881,
+      "end": 157.75,
+      "text": "The woman looked at me and went back for a bigger piece of card."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4f83d89655fedae05fb4ff82bf245e64033e332da387d911ff08245506d8ce47",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8b421dc132f123a2f9316676de20fbf7ffb8dd42e2fa3dd42c986656a12f8b57",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d390d5f313de6084d08e27ee0712436981eee53c65b1b557db953395f6a5ce85",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a4e050f925d5e4bdada9697cb6278f26ab2b9d07813128fa2a55fb16da7b318e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8c6f7acbd3003246c890e2e3b34e84146928df87b313c3ddfb9954a0e86c6278",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "201adf3d3bb8e76711e9f187feb48a983f34ad183ac718454978585ede16e1cb",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b7dc699c47ec67b3c70f5bbe5f0ca3d90147fdae9c2d6007fcfcab2c4675eb94",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "6f3a797b20506d16ee6cf07564920cd4bd52ce78c508db06a8e4748830708330",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bb08ecd50e9afe93b7f1f23c267f842b9d231426aa13f2e644fc6a7d50c9359d",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": "c09-20",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C09-神话、寓言与经典/C09-20-滥竽充数/en-narration.txt",
+  "audio": "assets/audio/listening/c09-20.mp3",
+  "subtitles": "assets/audio/listening/c09-20.srt",
+  "duration": 178.248,
+  "humanReviewed": false,
+  "audioSha256": "7848f7f071606144e0b0bb101830477e67c33ce05ad46f719c4845708746d1a3",
+  "srtSha256": "08db3a0e362cdb4f417a0a1b0561ce1ca4fdc4a56d87dcae0e3aba05849d2dde",
+  "textSha256": "ab5a3faa0ee8a717e842a6c840ae5b68a4e4ffa468da69259f026b8a598041f6",
+  "title": {
+    "start": 0.1,
+    "end": 2.26,
+    "text": "The Player in the Big Band"
+  },
+  "paragraphs": [
+    {
+      "start": 2.21,
+      "end": 19.381
+    },
+    {
+      "start": 19.381,
+      "end": 35.473
+    },
+    {
+      "start": 35.473,
+      "end": 51.894
+    },
+    {
+      "start": 51.894,
+      "end": 68.921
+    },
+    {
+      "start": 68.921,
+      "end": 87.947
+    },
+    {
+      "start": 87.947,
+      "end": 105.907
+    },
+    {
+      "start": 105.907,
+      "end": 124.276
+    },
+    {
+      "start": 124.276,
+      "end": 141.815
+    },
+    {
+      "start": 141.815,
+      "end": 159.828
+    },
+    {
+      "start": 159.828,
+      "end": 178.131
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.21,
+      "end": 6.434,
+      "text": "This story comes from the Han Feizi, an old Chinese book."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.434,
+      "end": 12.105,
+      "text": "It takes place in the state of Qi, where the king liked the sound of an instrument called the yu."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.105,
+      "end": 15.118,
+      "text": "A player breathed into it to make music."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.118,
+      "end": 19.381,
+      "text": "The story is about who could be heard when many people played it."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.381,
+      "end": 22.394,
+      "text": "The first king in the story is King Xuan."
+    },
+    {
+      "paragraph": 1,
+      "start": 22.394,
+      "end": 27.934,
+      "text": "When he called for music on the yu, he wanted three hundred people to play at the same time."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.934,
+      "end": 30.131,
+      "text": "Think of the number of players."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.131,
+      "end": 35.473,
+      "text": "A person listening would have a great deal of sound coming from the group, all at once."
+    },
+    {
+      "paragraph": 2,
+      "start": 35.473,
+      "end": 41.223,
+      "text": "There is a difference between listening to the music of a group and hearing how one person plays."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.223,
+      "end": 46.13,
+      "text": "People in the crowd that makes the sound do not have to begin or end alone."
+    },
+    {
+      "paragraph": 2,
+      "start": 46.13,
+      "end": 51.894,
+      "text": "In the story the king has asked for the experience of hearing everyone start and play together."
+    },
+    {
+      "paragraph": 3,
+      "start": 51.894,
+      "end": 55.46,
+      "text": "A man called Nanguo asked if he could play for the king."
+    },
+    {
+      "paragraph": 3,
+      "start": 55.46,
+      "end": 57.355,
+      "text": "He was allowed to join."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.355,
+      "end": 61.355,
+      "text": "He was paid as part of the group, just like the other players."
+    },
+    {
+      "paragraph": 3,
+      "start": 61.355,
+      "end": 65.947,
+      "text": "As far as the king was concerned, there was music when he asked for it."
+    },
+    {
+      "paragraph": 3,
+      "start": 65.947,
+      "end": 68.921,
+      "text": "It came from the company of players together."
+    },
+    {
+      "paragraph": 4,
+      "start": 68.921,
+      "end": 72.289,
+      "text": "Here is what a listener can hear in a large group."
+    },
+    {
+      "paragraph": 4,
+      "start": 72.289,
+      "end": 74.947,
+      "text": "One player starts with many others."
+    },
+    {
+      "paragraph": 4,
+      "start": 74.947,
+      "end": 79.092,
+      "text": "Each breath becomes part of a sound that reaches you all together."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.092,
+      "end": 84.96,
+      "text": "If you want to know what one person can play, you have to be able to pick out that person's sound."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.96,
+      "end": 87.947,
+      "text": "The old king had asked to hear the whole group."
+    },
+    {
+      "paragraph": 5,
+      "start": 87.947,
+      "end": 89.934,
+      "text": "Then King Xuan died."
+    },
+    {
+      "paragraph": 5,
+      "start": 89.934,
+      "end": 92.076,
+      "text": "King Min took his place."
+    },
+    {
+      "paragraph": 5,
+      "start": 92.076,
+      "end": 95.421,
+      "text": "The new king liked to hear the players one at a time."
+    },
+    {
+      "paragraph": 5,
+      "start": 95.421,
+      "end": 99.236,
+      "text": "A person could begin with the rest of the group still quiet."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.236,
+      "end": 102.592,
+      "text": "At the end of that turn, the next one could play."
+    },
+    {
+      "paragraph": 5,
+      "start": 102.592,
+      "end": 105.907,
+      "text": "The same instrument would now be heard on its own."
+    },
+    {
+      "paragraph": 6,
+      "start": 105.907,
+      "end": 111.986,
+      "text": "When a player goes alone, the listener can hear the starts and stops of that one person's music."
+    },
+    {
+      "paragraph": 6,
+      "start": 111.986,
+      "end": 115.274,
+      "text": "A quiet moment belongs to that player too."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.274,
+      "end": 120.973,
+      "text": "The new rule did not require a different piece of music, as far as the story tells us."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.973,
+      "end": 124.276,
+      "text": "It changed which sounds could be heard separately."
+    },
+    {
+      "paragraph": 7,
+      "start": 124.276,
+      "end": 127.131,
+      "text": "The story says Nanguo left the group."
+    },
+    {
+      "paragraph": 7,
+      "start": 127.131,
+      "end": 130.907,
+      "text": "It takes him out before it was his turn to play on his own."
+    },
+    {
+      "paragraph": 7,
+      "start": 130.907,
+      "end": 135.407,
+      "text": "The book gives the change in the way the king listens, then the departure."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.407,
+      "end": 138.223,
+      "text": "We have heard of him as part of a crowd."
+    },
+    {
+      "paragraph": 7,
+      "start": 138.223,
+      "end": 141.815,
+      "text": "There is no spell of music from him alone in the story."
+    },
+    {
+      "paragraph": 8,
+      "start": 141.815,
+      "end": 145.868,
+      "text": "The same old chapter puts a short exchange after this story."
+    },
+    {
+      "paragraph": 8,
+      "start": 145.868,
+      "end": 150.355,
+      "text": "Another ruler asks how he can find out who plays well in a crowd."
+    },
+    {
+      "paragraph": 8,
+      "start": 150.355,
+      "end": 152.657,
+      "text": "He receives a simple answer."
+    },
+    {
+      "paragraph": 8,
+      "start": 152.657,
+      "end": 154.355,
+      "text": "Hear them separately."
+    },
+    {
+      "paragraph": 8,
+      "start": 154.355,
+      "end": 159.828,
+      "text": "That account starts with a question that the first king in Nanguo's story had not asked."
+    },
+    {
+      "paragraph": 9,
+      "start": 159.828,
+      "end": 167.353,
+      "text": "Today the Chinese expression drawn from the tale can refer to filling a place in a group without having the skill needed for it."
+    },
+    {
+      "paragraph": 9,
+      "start": 167.353,
+      "end": 171.879,
+      "text": "Picture the row of players the moment one person sits down to begin."
+    },
+    {
+      "paragraph": 9,
+      "start": 171.879,
+      "end": 173.947,
+      "text": "There are people all around."
+    },
+    {
+      "paragraph": 9,
+      "start": 173.947,
+      "end": 178.131,
+      "text": "The thing that has changed is how many of them are being heard at once."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7e8df5ff783c6198963271f0df0ed60ac2cdd081be34e380129a3fda8ae5593f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1b398b58314a5721cc5e30578698da10e004d866a109b07dd83efd815b38483a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "925d870ab03af7809f37cab142a4e929714ac059b07ad6318b8293fdf83cd213",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "59187dfd6106e47835a65d5f0354e0c361247d992abda9d0292d0992dd83b436",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5b87776067367ac2362cbba7cccd908ecc464be419cfcd47c51f2cae080300be",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "be83dd29913916b2f846a84874078d26f5098a1848763d36e8c98fcb0abbdd64",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c3d6ffeee04a618d792f8f8bc2d4e518fca51c8f20a096a05f924eb6f0be88c5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "613100000a4d42bdcbc48f5b4551fcad0a12a0fdb99bf4e9b34a85ef84c121d3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e1bfa44c226a247a846fc20684ae22e73d1dc957866ffda510aa18b2054ee09b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "560eb000481bf0821502d4a3ae6e8b429fd2ff3d86db714ea0a4d34dd99492ad",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

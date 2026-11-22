@@ -1,0 +1,428 @@
+{
+  "id": "c06-07",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C06-大自然/C06-07-蜜蜂为什么去花上/en-narration.txt",
+  "audio": "assets/audio/listening/c06-07.mp3",
+  "subtitles": "assets/audio/listening/c06-07.srt",
+  "duration": 177.792,
+  "humanReviewed": false,
+  "audioSha256": "bef9405c3dfd2da5ff7c8f209a97805c32bdc476159e19b6381af2846178fec3",
+  "srtSha256": "e152ed17cf344c0ee10c96a55abbcc03bc49756b08eb7bcfa02ca773e9a01fc4",
+  "textSha256": "d5863e67127fdb020e083d0e0cb6a5372d86fcf1001c65f8f283ebd0d0e5ac5d",
+  "title": {
+    "start": 0.1,
+    "end": 2.431,
+    "text": "Why Do Bees Visit Flowers?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.381,
+      "end": 19.96
+    },
+    {
+      "start": 19.96,
+      "end": 37.039
+    },
+    {
+      "start": 37.039,
+      "end": 52.5
+    },
+    {
+      "start": 52.5,
+      "end": 72.392
+    },
+    {
+      "start": 72.392,
+      "end": 91.776
+    },
+    {
+      "start": 91.776,
+      "end": 107.026
+    },
+    {
+      "start": 107.026,
+      "end": 125.197
+    },
+    {
+      "start": 125.197,
+      "end": 142.46
+    },
+    {
+      "start": 142.46,
+      "end": 160.026
+    },
+    {
+      "start": 160.026,
+      "end": 177.697
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.381,
+      "end": 6.184,
+      "text": "A honey bee lands on a flower and moves towards the middle."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.184,
+      "end": 8.736,
+      "text": "Its head goes between the petals."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.736,
+      "end": 11.921,
+      "text": "In another moment it will be up in the air again."
+    },
+    {
+      "paragraph": 0,
+      "start": 11.921,
+      "end": 16.789,
+      "text": "If you could see it very close, you might notice a little dust on its body."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.789,
+      "end": 19.96,
+      "text": "The bee can take that dust with it when it leaves."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.96,
+      "end": 22.407,
+      "text": "Start with what the bee came for."
+    },
+    {
+      "paragraph": 1,
+      "start": 22.407,
+      "end": 25.815,
+      "text": "Some flowers make a sweet liquid called nectar."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.815,
+      "end": 28.263,
+      "text": "It can be deep inside the flower."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.263,
+      "end": 31.144,
+      "text": "A honey bee draws it up with a long tongue."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.144,
+      "end": 37.039,
+      "text": "The nectar can give the bee energy, and a worker can take some back to the other bees in the hive."
+    },
+    {
+      "paragraph": 2,
+      "start": 37.039,
+      "end": 41.5,
+      "text": "A worker can carry nectar inside its body while it keeps flying."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.5,
+      "end": 45.868,
+      "text": "Some of the energy from what the bees collect will be used in the hive."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.868,
+      "end": 52.5,
+      "text": "If a bee leaves a flower with nectar, you may see its legs rise away without any sign of what it has taken."
+    },
+    {
+      "paragraph": 3,
+      "start": 52.5,
+      "end": 55.552,
+      "text": "The flower has another thing bees can use."
+    },
+    {
+      "paragraph": 3,
+      "start": 55.552,
+      "end": 58.157,
+      "text": "Pollen is made in tiny grains."
+    },
+    {
+      "paragraph": 3,
+      "start": 58.157,
+      "end": 60.276,
+      "text": "It often looks like dust."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.276,
+      "end": 66.381,
+      "text": "As a bee moves around looking for nectar, it brushes against parts of the flower that hold pollen."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.381,
+      "end": 69.144,
+      "text": "Some of it sticks to the hairs on the bee."
+    },
+    {
+      "paragraph": 3,
+      "start": 69.144,
+      "end": 72.392,
+      "text": "Bees also collect pollen itself as food."
+    },
+    {
+      "paragraph": 4,
+      "start": 72.392,
+      "end": 75.855,
+      "text": "Watch a worker honey bee after a number of visits."
+    },
+    {
+      "paragraph": 4,
+      "start": 75.855,
+      "end": 79.052,
+      "text": "It may carry little lumps on its back legs."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.052,
+      "end": 84.46,
+      "text": "It has brushed up some of the loose grains and packed them together in places on those legs."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.46,
+      "end": 87.592,
+      "text": "These places are called pollen baskets."
+    },
+    {
+      "paragraph": 4,
+      "start": 87.592,
+      "end": 91.776,
+      "text": "The loads can get bigger as it goes from one flower to another."
+    },
+    {
+      "paragraph": 5,
+      "start": 91.776,
+      "end": 96.184,
+      "text": "Even with the lumps there, other grains can still be on the bee's body."
+    },
+    {
+      "paragraph": 5,
+      "start": 96.184,
+      "end": 99.644,
+      "text": "A little pollen might be stuck just behind its head."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.644,
+      "end": 102.381,
+      "text": "Follow that grain as the bee leaves."
+    },
+    {
+      "paragraph": 5,
+      "start": 102.381,
+      "end": 107.026,
+      "text": "It stays where it is while the bee crosses the space between two plants."
+    },
+    {
+      "paragraph": 6,
+      "start": 107.026,
+      "end": 111.815,
+      "text": "At another flower of the same kind, the bee bends down for more nectar."
+    },
+    {
+      "paragraph": 6,
+      "start": 111.815,
+      "end": 114.381,
+      "text": "Its head passes close to the middle."
+    },
+    {
+      "paragraph": 6,
+      "start": 114.381,
+      "end": 119.157,
+      "text": "The grain can rub off onto a part of the second flower that receives pollen."
+    },
+    {
+      "paragraph": 6,
+      "start": 119.157,
+      "end": 125.197,
+      "text": "The bee can leave with more food, and the grain can stay behind in a place where the plant can use it."
+    },
+    {
+      "paragraph": 7,
+      "start": 125.197,
+      "end": 129.065,
+      "text": "The movement of pollen to that place is called pollination."
+    },
+    {
+      "paragraph": 7,
+      "start": 129.065,
+      "end": 133.236,
+      "text": "With the right pollen, it is one step towards making seeds."
+    },
+    {
+      "paragraph": 7,
+      "start": 133.236,
+      "end": 137.236,
+      "text": "The bee can visit one plant after another in search of food."
+    },
+    {
+      "paragraph": 7,
+      "start": 137.236,
+      "end": 142.46,
+      "text": "All it has to do to move that particular grain is to brush the right part of a flower."
+    },
+    {
+      "paragraph": 8,
+      "start": 142.46,
+      "end": 145.826,
+      "text": "Look again at the two places the pollen went."
+    },
+    {
+      "paragraph": 8,
+      "start": 145.826,
+      "end": 149.157,
+      "text": "A lump carried back to the hive can feed bees there."
+    },
+    {
+      "paragraph": 8,
+      "start": 149.157,
+      "end": 154.157,
+      "text": "A loose grain that reaches another flower can take part in a different process."
+    },
+    {
+      "paragraph": 8,
+      "start": 154.157,
+      "end": 160.026,
+      "text": "The grains began in the same place, as very small parts of the flower the bee had just left."
+    },
+    {
+      "paragraph": 9,
+      "start": 160.026,
+      "end": 163.5,
+      "text": "Flowers differ in where they hold nectar and pollen."
+    },
+    {
+      "paragraph": 9,
+      "start": 163.5,
+      "end": 167.131,
+      "text": "Other bees and insects can visit them in other ways."
+    },
+    {
+      "paragraph": 9,
+      "start": 167.131,
+      "end": 172.184,
+      "text": "The next time a honey bee rises from a flower, look for the load on its legs."
+    },
+    {
+      "paragraph": 9,
+      "start": 172.184,
+      "end": 177.697,
+      "text": "Some of what it carries away may be in a much smaller place where your eyes can't follow it."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "0a4adcb24e3e036833c9af798207e9f925e045b86f41e1631dbe0b0991540089",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a02378a9e6449c18254a12a5f230970a23feae03ce7beeaefd34428a24551b84",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "11f1c1b3c9b52f7edbb2a8d23f6b3859c1cef28a8e113531cff1d373149dd4bc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2ce6b682f721a70acad456ea98b593ac9126dbdf875b39f08c6cd66e5c07766a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2e291d82bd1adcc09f35bc21d2165f13528b52d9efab1000b1896bc6c79b1e8b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "37400bcd8a1ae42924217d0c322da044481af85fe0b5357a5663b1a4ff802758",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5242ee5fd16e093efa8f5e65898fbcfb54802ba41c1f82310a5954536b9de891",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "854532415f6fbd8648a43b22c98ceb0e87fe5b21c405ce8bc910b9b9380ed6ce",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "84e7b76b2b3c098f0dfdbfdc68d9bb8d64a69c5eb045d2cfb12bfb2c367e6e70",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "913025a57f0ea54cba7e72c976e29461f61c6f9e9c110e16421530ffefafb59a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

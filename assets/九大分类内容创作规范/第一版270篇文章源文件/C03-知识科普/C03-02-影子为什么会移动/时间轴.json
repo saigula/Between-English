@@ -1,0 +1,420 @@
+{
+  "id": "c03-02",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C03-知识科普/C03-02-影子为什么会移动/en-narration.txt",
+  "audio": "assets/audio/listening/c03-02.mp3",
+  "subtitles": "assets/audio/listening/c03-02.srt",
+  "duration": 169.968,
+  "humanReviewed": false,
+  "audioSha256": "3e056b350b746bcdd9dbe5ad773d445754aeb1eaddb3c9dbce3e8871a0ba4276",
+  "srtSha256": "6fc382dead44d089bb901eed89b7a0de4d0f9661fbe57d8d86fa20b6ecf54337",
+  "textSha256": "ed2daa0ba40c4fada5c1ffe22a2d0c0162e6a6875b5f8a9105da80c5acf15f09",
+  "title": {
+    "start": 0.1,
+    "end": 2.023,
+    "text": "Why Do Shadows Move?"
+  },
+  "paragraphs": [
+    {
+      "start": 1.973,
+      "end": 21.655
+    },
+    {
+      "start": 21.655,
+      "end": 40.934
+    },
+    {
+      "start": 40.934,
+      "end": 57.868
+    },
+    {
+      "start": 57.868,
+      "end": 76.236
+    },
+    {
+      "start": 76.236,
+      "end": 94.131
+    },
+    {
+      "start": 94.131,
+      "end": 110.236
+    },
+    {
+      "start": 110.236,
+      "end": 128.789
+    },
+    {
+      "start": 128.789,
+      "end": 146.21
+    },
+    {
+      "start": 146.21,
+      "end": 169.868
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 1.973,
+      "end": 6.644,
+      "text": "At breakfast, the shadow of a flower pot reaches a crack in the yard."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.644,
+      "end": 9.618,
+      "text": "I put a little chalk mark where it touches."
+    },
+    {
+      "paragraph": 0,
+      "start": 9.618,
+      "end": 12.302,
+      "text": "At lunch, I go back outside."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.302,
+      "end": 16.947,
+      "text": "The pot is in the same place, with a dry leaf still lying beside it."
+    },
+    {
+      "paragraph": 0,
+      "start": 16.947,
+      "end": 19.155,
+      "text": "The shadow is much shorter."
+    },
+    {
+      "paragraph": 0,
+      "start": 19.155,
+      "end": 21.655,
+      "text": "It stops well before the crack."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.655,
+      "end": 24.144,
+      "text": "The pot blocks some of the sunlight."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.144,
+      "end": 28.813,
+      "text": "Just behind the pot, there is a patch on the ground that gets less light."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.813,
+      "end": 30.945,
+      "text": "That patch is the shadow."
+    },
+    {
+      "paragraph": 1,
+      "start": 30.945,
+      "end": 35.328,
+      "text": "Its shape comes from the pot and also from the direction of the light."
+    },
+    {
+      "paragraph": 1,
+      "start": 35.328,
+      "end": 38.434,
+      "text": "The flower pot has kept its shape all morning."
+    },
+    {
+      "paragraph": 1,
+      "start": 38.434,
+      "end": 40.934,
+      "text": "The light has changed direction."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.934,
+      "end": 43.355,
+      "text": "A lamp makes it easier to see."
+    },
+    {
+      "paragraph": 2,
+      "start": 43.355,
+      "end": 47.998,
+      "text": "Put a cup on a table and hold a light close to the table at one end."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.998,
+      "end": 50.618,
+      "text": "The cup blocks the light from the side."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.618,
+      "end": 53.618,
+      "text": "A long shadow reaches away from the lamp."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.618,
+      "end": 57.868,
+      "text": "You can see exactly where the edge of the shadow falls on the table."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.868,
+      "end": 60.657,
+      "text": "Raise the light without touching the cup."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.657,
+      "end": 64.129,
+      "text": "The shadow draws closer to the bottom of the cup."
+    },
+    {
+      "paragraph": 3,
+      "start": 64.129,
+      "end": 66.447,
+      "text": "Move the light to the other side."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.447,
+      "end": 71.921,
+      "text": "The patch of darkness moves away from the light again, this time in the other direction."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.921,
+      "end": 76.236,
+      "text": "You have made two changes to the shadow while the cup has stayed put."
+    },
+    {
+      "paragraph": 4,
+      "start": 76.236,
+      "end": 79.092,
+      "text": "Out in the yard, the lamp is the Sun."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.092,
+      "end": 84.552,
+      "text": "The Earth turns, so from where we stand, the Sun appears to move across the sky."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.552,
+      "end": 90.052,
+      "text": "When the light comes from low down, a pot can cast a long shadow close to the ground."
+    },
+    {
+      "paragraph": 4,
+      "start": 90.052,
+      "end": 94.131,
+      "text": "When the Sun is higher, the shadow pulls in towards the pot."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.131,
+      "end": 98.788,
+      "text": "By the time the afternoon is nearly over, the shadow may be long again."
+    },
+    {
+      "paragraph": 5,
+      "start": 98.788,
+      "end": 101.5,
+      "text": "It reaches a different bit of the yard."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.5,
+      "end": 105.328,
+      "text": "A beam of light is coming from the other part of the sky now."
+    },
+    {
+      "paragraph": 5,
+      "start": 105.328,
+      "end": 110.236,
+      "text": "The chalk from breakfast is still there, but the new shadow has its own place."
+    },
+    {
+      "paragraph": 6,
+      "start": 110.236,
+      "end": 113.526,
+      "text": "Sometimes a cloud passes while you are watching."
+    },
+    {
+      "paragraph": 6,
+      "start": 113.526,
+      "end": 116.434,
+      "text": "The line of the shadow grows hard to see."
+    },
+    {
+      "paragraph": 6,
+      "start": 116.434,
+      "end": 122.921,
+      "text": "The light now reaches the yard from more of the sky, and the bright ground and the shadow begin to look alike."
+    },
+    {
+      "paragraph": 6,
+      "start": 122.921,
+      "end": 126.276,
+      "text": "When the cloud moves on, the line comes back."
+    },
+    {
+      "paragraph": 6,
+      "start": 126.276,
+      "end": 128.789,
+      "text": "It may already have moved a little."
+    },
+    {
+      "paragraph": 7,
+      "start": 128.789,
+      "end": 131.813,
+      "text": "People have used this change to tell time."
+    },
+    {
+      "paragraph": 7,
+      "start": 131.813,
+      "end": 136.697,
+      "text": "A sundial has something that makes a shadow and marks where the shadow can fall."
+    },
+    {
+      "paragraph": 7,
+      "start": 136.697,
+      "end": 140.236,
+      "text": "The marks let you read a position as a time of day."
+    },
+    {
+      "paragraph": 7,
+      "start": 140.236,
+      "end": 146.21,
+      "text": "With the flower pot, a piece of chalk and one sunny day, you can see the beginning of the idea."
+    },
+    {
+      "paragraph": 8,
+      "start": 146.21,
+      "end": 149.486,
+      "text": "I walk into the yard again just before supper."
+    },
+    {
+      "paragraph": 8,
+      "start": 149.486,
+      "end": 152.776,
+      "text": "The chalk line is the smallest thing on the ground."
+    },
+    {
+      "paragraph": 8,
+      "start": 152.776,
+      "end": 156.447,
+      "text": "A dark shape from the fence takes up half the yard now."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.447,
+      "end": 160.447,
+      "text": "Only one thin edge of the pot's shadow is still easy to see."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.447,
+      "end": 166.381,
+      "text": "I follow it with my eyes until it meets a line between two stones, and put a new mark there."
+    },
+    {
+      "paragraph": 8,
+      "start": 166.381,
+      "end": 169.868,
+      "text": "Between the two chalk lines there is room for a day."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3319816688861defb0cff8c0bb404941562b28d7b5319c370b53c05507119c41",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8aaa3fe3efaea5095b76f0ae326816e80b521512213f40e0e1c64b32c0808971",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3284e6b501caa5681669fb60c1c772c1136ac2c060c9d31e14115e6741ac0f58",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "756db2490061a684bd661c64a7db4992697d1b28558949ef33e2f584cfb2565b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4eb1f216c49bcd01d025beb67cf4c3828196a9f9b873a3b52e8becc05a2e1ea0",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "abaf0c15b3b6c7449c7c5a51fc4f3046c2d5323b3c6accf80abe3f239d952a04",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "74d177b0b8ceb43574230705f5b713802627e06f4ac7853460b648c2b8949c93",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3c3177102ba2df5661080baefd0363bdf56ee484fa4d77eb887cb0d47137c000",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fae0c64b214d04d936e57fa925ec44306625c521aef430d43da98b79970c43ed",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

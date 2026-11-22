@@ -1,0 +1,414 @@
+{
+  "id": "c03-07",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C03-知识科普/C03-07-为什么会有回声/en-narration.txt",
+  "audio": "assets/audio/listening/c03-07.mp3",
+  "subtitles": "assets/audio/listening/c03-07.srt",
+  "duration": 169.632,
+  "humanReviewed": false,
+  "audioSha256": "f7ed66e7c41446a88ce968bc4bab4f5bf439583cc08cdce89e51989f8fe57096",
+  "srtSha256": "5a33adc95d208f83f45ace317015e1dc613aa9b7b40abce86e27997fcc484efc",
+  "textSha256": "5bc1bba1cf8fe3e85d5f0979528e37baa7bf6f66f713736639aaf0a6c6ab7065",
+  "title": {
+    "start": 0.1,
+    "end": 2.115,
+    "text": "Why Do We Hear Echoes?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.065,
+      "end": 19.289
+    },
+    {
+      "start": 19.289,
+      "end": 37.368
+    },
+    {
+      "start": 37.368,
+      "end": 56.0
+    },
+    {
+      "start": 56.0,
+      "end": 74.223
+    },
+    {
+      "start": 74.223,
+      "end": 94.986
+    },
+    {
+      "start": 94.986,
+      "end": 116.052
+    },
+    {
+      "start": 116.052,
+      "end": 134.46
+    },
+    {
+      "start": 134.46,
+      "end": 154.513
+    },
+    {
+      "start": 154.513,
+      "end": 169.526
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.065,
+      "end": 4.526,
+      "text": "You clap once in an empty room."
+    },
+    {
+      "paragraph": 0,
+      "start": 4.526,
+      "end": 6.526,
+      "text": "There is one clear sound."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.526,
+      "end": 10.881,
+      "text": "It may seem to stay in the room for a little longer than you expected."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.881,
+      "end": 15.934,
+      "text": "Now imagine making the same clap across an open space from a high stone wall."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.934,
+      "end": 19.289,
+      "text": "You may hear the first sound and then a second one."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.289,
+      "end": 21.763,
+      "text": "Your hands have only met once."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.763,
+      "end": 25.013,
+      "text": "Some of the sound comes to your ears directly."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.013,
+      "end": 28.802,
+      "text": "Some travels away through the air and reaches a surface."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.802,
+      "end": 31.828,
+      "text": "Part of it can turn back when it meets the wall."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.828,
+      "end": 34.5,
+      "text": "We say the wall reflects the sound."
+    },
+    {
+      "paragraph": 1,
+      "start": 34.5,
+      "end": 37.368,
+      "text": "What comes back has been on a longer trip."
+    },
+    {
+      "paragraph": 2,
+      "start": 37.368,
+      "end": 40.039,
+      "text": "The extra part of the trip matters."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.039,
+      "end": 44.131,
+      "text": "The sound has to go all the way to the wall and then come back to you."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.131,
+      "end": 48.302,
+      "text": "With a very near wall, both sounds can arrive close together."
+    },
+    {
+      "paragraph": 2,
+      "start": 48.302,
+      "end": 53.605,
+      "text": "If the wall is much farther away, the reflected sound can arrive a little later."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.605,
+      "end": 56.0,
+      "text": "You have time to notice a gap."
+    },
+    {
+      "paragraph": 3,
+      "start": 56.0,
+      "end": 61.223,
+      "text": "When the second sound is clear and late enough to hear on its own, it is an echo."
+    },
+    {
+      "paragraph": 3,
+      "start": 61.223,
+      "end": 63.828,
+      "text": "It may be quieter than the first one."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.828,
+      "end": 68.5,
+      "text": "Some of the sound goes in other directions, and only part returns."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.5,
+      "end": 74.223,
+      "text": "A wall across a valley can give a strong return if it is large and faces a useful way."
+    },
+    {
+      "paragraph": 4,
+      "start": 74.223,
+      "end": 77.131,
+      "text": "Imagine saying hello, then waiting."
+    },
+    {
+      "paragraph": 4,
+      "start": 77.131,
+      "end": 80.276,
+      "text": "You hear the end of the word near your own mouth."
+    },
+    {
+      "paragraph": 4,
+      "start": 80.276,
+      "end": 85.052,
+      "text": "The part of the sound going towards the far wall still has a long way to go."
+    },
+    {
+      "paragraph": 4,
+      "start": 85.052,
+      "end": 89.802,
+      "text": "When something like hello comes back, there has been a space between the two."
+    },
+    {
+      "paragraph": 4,
+      "start": 89.802,
+      "end": 94.986,
+      "text": "There is no need for another person to be standing where the second voice seems to begin."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.986,
+      "end": 99.263,
+      "text": "Inside the room, sound can come back from more than one place."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.263,
+      "end": 103.96,
+      "text": "A hard floor, a wall and a ceiling offer paths of different lengths."
+    },
+    {
+      "paragraph": 5,
+      "start": 103.96,
+      "end": 107.592,
+      "text": "The early returns can overlap the original clap."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.592,
+      "end": 112.513,
+      "text": "Many small arrivals close together can make one sound seem to stretch out."
+    },
+    {
+      "paragraph": 5,
+      "start": 112.513,
+      "end": 116.052,
+      "text": "You might hear a tail rather than a clear second clap."
+    },
+    {
+      "paragraph": 6,
+      "start": 116.052,
+      "end": 119.513,
+      "text": "That is one reason a short sound is useful here."
+    },
+    {
+      "paragraph": 6,
+      "start": 119.513,
+      "end": 123.013,
+      "text": "A single clap has a clear start and a short end."
+    },
+    {
+      "paragraph": 6,
+      "start": 123.013,
+      "end": 129.289,
+      "text": "If you read a long sentence, the return from its first few words may arrive while you are still speaking."
+    },
+    {
+      "paragraph": 6,
+      "start": 129.289,
+      "end": 134.46,
+      "text": "The difference can be hard to catch until you make a sound and let the space go quiet."
+    },
+    {
+      "paragraph": 7,
+      "start": 134.46,
+      "end": 137.776,
+      "text": "Now put a rug and some chairs in the empty room."
+    },
+    {
+      "paragraph": 7,
+      "start": 137.776,
+      "end": 140.71,
+      "text": "Imagine the places where sound can go."
+    },
+    {
+      "paragraph": 7,
+      "start": 140.71,
+      "end": 145.894,
+      "text": "Some of it reaches the soft material and less is returned along certain paths."
+    },
+    {
+      "paragraph": 7,
+      "start": 145.894,
+      "end": 148.484,
+      "text": "The next clap can sound shorter."
+    },
+    {
+      "paragraph": 7,
+      "start": 148.484,
+      "end": 152.236,
+      "text": "The distance from your hands to the wall has stayed the same."
+    },
+    {
+      "paragraph": 7,
+      "start": 152.236,
+      "end": 154.513,
+      "text": "What is in the way has changed."
+    },
+    {
+      "paragraph": 8,
+      "start": 154.513,
+      "end": 156.919,
+      "text": "Think of the two spaces again."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.919,
+      "end": 160.302,
+      "text": "In the room you heard a sound that stayed for a while."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.302,
+      "end": 163.473,
+      "text": "Across the valley you had time to wait for it."
+    },
+    {
+      "paragraph": 8,
+      "start": 163.473,
+      "end": 169.526,
+      "text": "A little piece of what your hands had made was still on its way back after the first thing you heard was over."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9e2b64eb0445b7de9d226ac38b086b3a05935ae4e4bd2d1c1e67b1b2160348cf",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b7f9e9b7b443fac2110618e22d3d6011343a980d63bb0350d936454512ab84b5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4a0285278cae014241ffabc6986436045d832ec8c53b53032e800d74785930eb",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "0f5012ebe3dbb89394c91741dd81ba3585c79577109b83b41791a5f171877066",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "03c91d3e2fa1929c73f6002be5241b1dbf03f42385580a9f9a7b6afe1903c9e8",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "949115a6a70bf02d47cc91aedc3515c4cb444fa8fa053f2aeb01b7538f079747",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "922c55a9e4b283b861faabbab929564238032b876d114f1e65cba5b4923ffdd1",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b156bc53e5c96daa49c8803217e5ffe3c9b507a16bf061039b0451e933667e68",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "5b89a65ee1b57e38b17f3707494fde30a5bff9e3eee1ff539d79055d94a8f72b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

@@ -1,0 +1,964 @@
+{
+  "id": "c07-26",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-26-网站怎样让更多人用得上/en-narration.txt",
+  "audio": "assets/audio/listening/c07-26.mp3",
+  "subtitles": "assets/audio/listening/c07-26.srt",
+  "duration": 423.6,
+  "humanReviewed": false,
+  "audioSha256": "ad80b2d939cb8bdad1f39d494bfc25cd69b11297fb71382bd9a8a1a615a9275d",
+  "srtSha256": "042e94ec3dda7016f88d3c9e3ecf9f791ed1680501eb297eb27419a7b06f54ba",
+  "textSha256": "646807d75126804a5f070d8f833b3fb0ba50bb9ac34cea6d1d8c0b5af09cef45",
+  "title": {
+    "start": 0.1,
+    "end": 2.668,
+    "text": "How Can More People Use a Website?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.618,
+      "end": 19.986
+    },
+    {
+      "start": 19.986,
+      "end": 39.842
+    },
+    {
+      "start": 39.842,
+      "end": 57.631
+    },
+    {
+      "start": 57.631,
+      "end": 73.855
+    },
+    {
+      "start": 73.855,
+      "end": 92.394
+    },
+    {
+      "start": 92.394,
+      "end": 111.302
+    },
+    {
+      "start": 111.302,
+      "end": 128.736
+    },
+    {
+      "start": 128.736,
+      "end": 144.789
+    },
+    {
+      "start": 144.789,
+      "end": 163.866
+    },
+    {
+      "start": 163.866,
+      "end": 180.263
+    },
+    {
+      "start": 180.263,
+      "end": 197.761
+    },
+    {
+      "start": 197.761,
+      "end": 215.776
+    },
+    {
+      "start": 215.776,
+      "end": 235.644
+    },
+    {
+      "start": 235.644,
+      "end": 256.051
+    },
+    {
+      "start": 256.252,
+      "end": 280.02
+    },
+    {
+      "start": 280.02,
+      "end": 299.665
+    },
+    {
+      "start": 299.665,
+      "end": 316.73
+    },
+    {
+      "start": 316.73,
+      "end": 335.586
+    },
+    {
+      "start": 335.586,
+      "end": 352.691
+    },
+    {
+      "start": 352.691,
+      "end": 370.796
+    },
+    {
+      "start": 370.796,
+      "end": 388.652
+    },
+    {
+      "start": 388.652,
+      "end": 407.112
+    },
+    {
+      "start": 407.112,
+      "end": 423.507
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.618,
+      "end": 5.46,
+      "text": "Imagine a website for a repair morning."
+    },
+    {
+      "paragraph": 0,
+      "start": 5.46,
+      "end": 10.458,
+      "text": "People can bring a lamp or a toy and sit with someone who knows how to fix things."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.458,
+      "end": 13.526,
+      "text": "There are only a few places at each table."
+    },
+    {
+      "paragraph": 0,
+      "start": 13.526,
+      "end": 15.973,
+      "text": "The job on the website is simple."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.973,
+      "end": 19.986,
+      "text": "Find a time, book a place and learn which door to use."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.986,
+      "end": 24.065,
+      "text": "The person who made the first page knew exactly where to start."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.065,
+      "end": 27.223,
+      "text": "There was a little picture of a chair near the top."
+    },
+    {
+      "paragraph": 1,
+      "start": 27.223,
+      "end": 29.842,
+      "text": "Clicking it opened a list of times."
+    },
+    {
+      "paragraph": 1,
+      "start": 29.842,
+      "end": 34.789,
+      "text": "Under it was a short video, in which someone pointed out the door from the street."
+    },
+    {
+      "paragraph": 1,
+      "start": 34.789,
+      "end": 39.842,
+      "text": "With the sound on and a mouse in hand, the maker could get through the whole page."
+    },
+    {
+      "paragraph": 2,
+      "start": 39.842,
+      "end": 43.118,
+      "text": "A new visitor has to make sense of what is there."
+    },
+    {
+      "paragraph": 2,
+      "start": 43.118,
+      "end": 45.973,
+      "text": "A chair could mean somewhere to book a place."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.973,
+      "end": 49.131,
+      "text": "It could also be a picture of what is in the room."
+    },
+    {
+      "paragraph": 2,
+      "start": 49.131,
+      "end": 53.381,
+      "text": "That person may spend a little time deciding if it does anything."
+    },
+    {
+      "paragraph": 2,
+      "start": 53.381,
+      "end": 57.631,
+      "text": "Imagine they need to use something that reads the controls out loud."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.631,
+      "end": 60.223,
+      "text": "That tool is called a screen reader."
+    },
+    {
+      "paragraph": 3,
+      "start": 60.223,
+      "end": 64.618,
+      "text": "It can read words and say what kind of control a person has reached."
+    },
+    {
+      "paragraph": 3,
+      "start": 64.618,
+      "end": 69.657,
+      "text": "For a button, the name needs to be available in a form the software can read."
+    },
+    {
+      "paragraph": 3,
+      "start": 69.657,
+      "end": 73.855,
+      "text": "A picture on a button may need text to say what the button does."
+    },
+    {
+      "paragraph": 4,
+      "start": 73.855,
+      "end": 76.842,
+      "text": "The chair has somewhere to go on the new page."
+    },
+    {
+      "paragraph": 4,
+      "start": 76.842,
+      "end": 80.986,
+      "text": "The maker can put the words Book a place beside it in the button."
+    },
+    {
+      "paragraph": 4,
+      "start": 80.986,
+      "end": 84.671,
+      "text": "Now a person looking at the page can read those words."
+    },
+    {
+      "paragraph": 4,
+      "start": 84.671,
+      "end": 89.552,
+      "text": "Somebody listening can also hear Book a place when the button's name is read."
+    },
+    {
+      "paragraph": 4,
+      "start": 89.552,
+      "end": 92.394,
+      "text": "The two can talk about the same control."
+    },
+    {
+      "paragraph": 5,
+      "start": 92.394,
+      "end": 94.921,
+      "text": "Start with another small field."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.921,
+      "end": 99.71,
+      "text": "The first page could give someone an empty box with the word Name inside it."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.71,
+      "end": 103.315,
+      "text": "Once they begin typing, that word may disappear."
+    },
+    {
+      "paragraph": 5,
+      "start": 103.315,
+      "end": 107.026,
+      "text": "The maker can put a label above the box and leave it there."
+    },
+    {
+      "paragraph": 5,
+      "start": 107.026,
+      "end": 111.302,
+      "text": "Someone looking back at the form can still tell what that line is for."
+    },
+    {
+      "paragraph": 6,
+      "start": 111.302,
+      "end": 114.697,
+      "text": "Next there are two ways the page could ask for a time."
+    },
+    {
+      "paragraph": 6,
+      "start": 114.697,
+      "end": 118.828,
+      "text": "It could show three little circles with times printed nearby."
+    },
+    {
+      "paragraph": 6,
+      "start": 118.828,
+      "end": 122.75,
+      "text": "Or each choice could have its time set up as its own label."
+    },
+    {
+      "paragraph": 6,
+      "start": 122.75,
+      "end": 128.736,
+      "text": "Using the labels properly helps someone tell what each choice means while moving from one to another."
+    },
+    {
+      "paragraph": 7,
+      "start": 128.736,
+      "end": 132.472,
+      "text": "Put the mouse down and try the new page with a keyboard."
+    },
+    {
+      "paragraph": 7,
+      "start": 132.472,
+      "end": 136.75,
+      "text": "The Tab key can move through the page from one control to the next."
+    },
+    {
+      "paragraph": 7,
+      "start": 136.75,
+      "end": 139.934,
+      "text": "A person should be able to reach Book a place."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.934,
+      "end": 144.789,
+      "text": "There should be a way to select it, and then a way to use the list that opens."
+    },
+    {
+      "paragraph": 8,
+      "start": 144.789,
+      "end": 149.157,
+      "text": "A standard button can be used from the keyboard once it has focus."
+    },
+    {
+      "paragraph": 8,
+      "start": 149.157,
+      "end": 152.353,
+      "text": "Enter or the space bar can activate it."
+    },
+    {
+      "paragraph": 8,
+      "start": 152.353,
+      "end": 160.208,
+      "text": "If the page then gives a group of choices where only one can be selected, the arrow keys can move between the choices in the group."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.208,
+      "end": 163.866,
+      "text": "Each part should behave in a way a visitor can follow."
+    },
+    {
+      "paragraph": 9,
+      "start": 163.866,
+      "end": 168.552,
+      "text": "As you move, look for which button is receiving the next key you press."
+    },
+    {
+      "paragraph": 9,
+      "start": 168.552,
+      "end": 171.473,
+      "text": "That place is called the keyboard focus."
+    },
+    {
+      "paragraph": 9,
+      "start": 171.473,
+      "end": 175.842,
+      "text": "On the screen it can be marked with a visible line around the button."
+    },
+    {
+      "paragraph": 9,
+      "start": 175.842,
+      "end": 180.263,
+      "text": "If you see the line move, you can tell where your next press will go."
+    },
+    {
+      "paragraph": 10,
+      "start": 180.263,
+      "end": 183.013,
+      "text": "The order matters as well as the line."
+    },
+    {
+      "paragraph": 10,
+      "start": 183.013,
+      "end": 187.855,
+      "text": "A person can arrive at the time choices before being asked to send the form."
+    },
+    {
+      "paragraph": 10,
+      "start": 187.855,
+      "end": 192.868,
+      "text": "There should be a way to get back to an earlier control if they want to change an answer."
+    },
+    {
+      "paragraph": 10,
+      "start": 192.868,
+      "end": 197.761,
+      "text": "Try setting a time, then going back to change it without touching the mouse."
+    },
+    {
+      "paragraph": 11,
+      "start": 197.761,
+      "end": 200.657,
+      "text": "Suppose the first time is already full."
+    },
+    {
+      "paragraph": 11,
+      "start": 200.657,
+      "end": 206.434,
+      "text": "If the list uses only a pale circle to communicate that, somebody may miss the change."
+    },
+    {
+      "paragraph": 11,
+      "start": 206.434,
+      "end": 212.592,
+      "text": "It can say that next to the time and make the information readable in the same way as the time itself."
+    },
+    {
+      "paragraph": 11,
+      "start": 212.592,
+      "end": 215.776,
+      "text": "Then the next choice is easier to understand."
+    },
+    {
+      "paragraph": 12,
+      "start": 215.776,
+      "end": 217.776,
+      "text": "Now leave a field empty."
+    },
+    {
+      "paragraph": 12,
+      "start": 217.776,
+      "end": 222.471,
+      "text": "Perhaps the booking needs a name so that someone can find the place on the day."
+    },
+    {
+      "paragraph": 12,
+      "start": 222.471,
+      "end": 227.197,
+      "text": "The page can show a short message saying which information it still needs."
+    },
+    {
+      "paragraph": 12,
+      "start": 227.197,
+      "end": 230.828,
+      "text": "Putting a red line round a box may help some people."
+    },
+    {
+      "paragraph": 12,
+      "start": 230.828,
+      "end": 235.644,
+      "text": "A clear sentence gives a reason for the line and tells them where to go next."
+    },
+    {
+      "paragraph": 13,
+      "start": 235.644,
+      "end": 239.605,
+      "text": "After filling in the field, the person sends the form again."
+    },
+    {
+      "paragraph": 13,
+      "start": 239.605,
+      "end": 241.776,
+      "text": "They need to know how that went."
+    },
+    {
+      "paragraph": 13,
+      "start": 241.776,
+      "end": 246.434,
+      "text": "The page can show the chosen time and say that the place has been saved."
+    },
+    {
+      "paragraph": 13,
+      "start": 246.434,
+      "end": 250.552,
+      "text": "It can also make that update available to assistive software."
+    },
+    {
+      "paragraph": 13,
+      "start": 250.552,
+      "end": 256.051,
+      "text": "Just moving a small picture on the page would leave the result hard for some people to find."
+    },
+    {
+      "paragraph": 14,
+      "start": 256.252,
+      "end": 259.32,
+      "text": "Now turn to the video under the booking form."
+    },
+    {
+      "paragraph": 14,
+      "start": 259.32,
+      "end": 264.823,
+      "text": "A person in the video walks up from the street and says that the main door faces the garden."
+    },
+    {
+      "paragraph": 14,
+      "start": 264.823,
+      "end": 267.599,
+      "text": "The camera then moves to a smaller door."
+    },
+    {
+      "paragraph": 14,
+      "start": 267.599,
+      "end": 273.138,
+      "text": "The person says a visitor can ring the bell at this smaller door when the main door is shut."
+    },
+    {
+      "paragraph": 14,
+      "start": 273.138,
+      "end": 275.625,
+      "text": "Then the bell makes a short sound."
+    },
+    {
+      "paragraph": 14,
+      "start": 275.625,
+      "end": 280.02,
+      "text": "There is information in what you can hear as well as what you can see."
+    },
+    {
+      "paragraph": 15,
+      "start": 280.02,
+      "end": 283.48,
+      "text": "Some visitors open the page with the sound off."
+    },
+    {
+      "paragraph": 15,
+      "start": 283.48,
+      "end": 287.952,
+      "text": "Captions can show the words a person says at the time they are said."
+    },
+    {
+      "paragraph": 15,
+      "start": 287.952,
+      "end": 291.888,
+      "text": "They can also mention a sound that matters for understanding."
+    },
+    {
+      "paragraph": 15,
+      "start": 291.888,
+      "end": 294.441,
+      "text": "Here they could say that a bell rings."
+    },
+    {
+      "paragraph": 15,
+      "start": 294.441,
+      "end": 299.665,
+      "text": "Reading the words in time with the video gives another way to follow the explanation."
+    },
+    {
+      "paragraph": 16,
+      "start": 299.665,
+      "end": 303.638,
+      "text": "The speaker in the video points while saying where the bell is."
+    },
+    {
+      "paragraph": 16,
+      "start": 303.638,
+      "end": 308.52,
+      "text": "Someone who can hear the voice but cannot see the hand may need the place named."
+    },
+    {
+      "paragraph": 16,
+      "start": 308.52,
+      "end": 313.191,
+      "text": "The maker can say it is beside the smaller door that faces the street."
+    },
+    {
+      "paragraph": 16,
+      "start": 313.191,
+      "end": 316.73,
+      "text": "Then the same words can go into the captions as well."
+    },
+    {
+      "paragraph": 17,
+      "start": 316.73,
+      "end": 321.612,
+      "text": "A person looking only at the text may need the direction in another place."
+    },
+    {
+      "paragraph": 17,
+      "start": 321.612,
+      "end": 325.494,
+      "text": "Put the address and the words about the door right on the page."
+    },
+    {
+      "paragraph": 17,
+      "start": 325.494,
+      "end": 330.309,
+      "text": "Someone can read or listen to that information without opening the video."
+    },
+    {
+      "paragraph": 17,
+      "start": 330.309,
+      "end": 335.586,
+      "text": "A person who only wants to check directions on the way there has a short way to find them."
+    },
+    {
+      "paragraph": 18,
+      "start": 335.586,
+      "end": 340.586,
+      "text": "The address may be the only thing a visitor is trying to read on a small screen."
+    },
+    {
+      "paragraph": 18,
+      "start": 340.586,
+      "end": 344.388,
+      "text": "Let it move onto another line as the words get larger."
+    },
+    {
+      "paragraph": 18,
+      "start": 344.388,
+      "end": 349.165,
+      "text": "A line with the name of a street at the end can stay within the width of the page."
+    },
+    {
+      "paragraph": 18,
+      "start": 349.165,
+      "end": 352.691,
+      "text": "The visitor will still have the whole place written down."
+    },
+    {
+      "paragraph": 19,
+      "start": 352.691,
+      "end": 355.836,
+      "text": "A page can be used in more ways than these."
+    },
+    {
+      "paragraph": 19,
+      "start": 355.836,
+      "end": 362.98,
+      "text": "An individual might need larger words, a different input device, or a different way of reading the same instructions."
+    },
+    {
+      "paragraph": 19,
+      "start": 362.98,
+      "end": 367.257,
+      "text": "The choices here can make the particular booking easier to get through."
+    },
+    {
+      "paragraph": 19,
+      "start": 367.257,
+      "end": 370.796,
+      "text": "They also give the person making it something to try."
+    },
+    {
+      "paragraph": 20,
+      "start": 370.796,
+      "end": 374.636,
+      "text": "Go back to the beginning and use the keyboard to make a booking."
+    },
+    {
+      "paragraph": 20,
+      "start": 374.636,
+      "end": 377.994,
+      "text": "At each point, check that you can tell where you are."
+    },
+    {
+      "paragraph": 20,
+      "start": 377.994,
+      "end": 382.136,
+      "text": "Go through a wrong answer and look for what the page says about it."
+    },
+    {
+      "paragraph": 20,
+      "start": 382.136,
+      "end": 388.652,
+      "text": "If someone else tries the page in a different way, watch which step they can do and which step gives them trouble."
+    },
+    {
+      "paragraph": 21,
+      "start": 388.652,
+      "end": 395.033,
+      "text": "The person who first made the page can try reading all the information about the door with the video closed."
+    },
+    {
+      "paragraph": 21,
+      "start": 395.033,
+      "end": 399.099,
+      "text": "Then they can open it and compare what appears when the bell rings."
+    },
+    {
+      "paragraph": 21,
+      "start": 399.099,
+      "end": 403.849,
+      "text": "In writing, it should still be clear where to find the bell and when to ring it."
+    },
+    {
+      "paragraph": 21,
+      "start": 403.849,
+      "end": 407.112,
+      "text": "A visitor may need the same words on the street."
+    },
+    {
+      "paragraph": 22,
+      "start": 407.112,
+      "end": 411.441,
+      "text": "By Saturday, a person can arrive with a lamp wrapped in a bag."
+    },
+    {
+      "paragraph": 22,
+      "start": 411.441,
+      "end": 415.257,
+      "text": "The name they put in the form can be on a short list at the door."
+    },
+    {
+      "paragraph": 22,
+      "start": 415.257,
+      "end": 418.283,
+      "text": "They have a time and they know where to ring the bell."
+    },
+    {
+      "paragraph": 22,
+      "start": 418.283,
+      "end": 420.849,
+      "text": "The website had several ways in."
+    },
+    {
+      "paragraph": 22,
+      "start": 420.849,
+      "end": 423.507,
+      "text": "Those ways have led to the same room."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d8b72e93b951e323c38dbef985989b95a6f4d2a51ec3ff5f342a6276adf3b3dc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "872eacd359639207b4e7eb8ec01a71da35ed9f24f0bc489431773bcdb7b36c3f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b627e57784623f6f313328b0e102f9fcc8738eac593141e018136f97297dbdc3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "37e6f02c4440ce0713c2abf13c81887f76592d114f6d3e7ef2a514ce09341401",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8c2664e1a6c6304c0177c9020c20fd1b3abd1a2fdac493502dc93f5c01bd57cf",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e4b53bb94d276a90569f4137c79b6d5b225c89584be3184e41b2dd8d43570762",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "e4797cca6df7489c8228c4fd9ef4c408e1c84064074baa54ec1b1a519c133458",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1fb2fd9c1d6362b4d44b9f36f8e6b74474e73862192f97fd9e6ff62e8c34298b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2c2ceff04b1c644d15678adf1382ce8881e6728ed737ec32246a60587a892773",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f49c2b46b99bc4c52292b93b10b6836e783e5a54becabc594015ec16b4df406a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a5442889375761d5db501c91cfc1e850e5dec56bf95adbd728defe134d032b74",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "a3f741d219324215f48401f71f38e795d9ad64e2111a23211bb37ad1844e0a1a",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "66ead27da05c60fd4523a488198cb46fca50835d396d3989ea6bd86470d48fee",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fe7825c8195663e00f023af49695124e6656025cdb3fed8f7b4a376e690d44dc",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c29d9f92108d3c62de71aa0ddf614965a9709e7aafae5cc46471627081be247b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "852a9d4430eecea4dcee021128a3e1d826a483d7733543f761e5e53372a7a7fa",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2044ac59a7566552142cfbab8c97d2868b6fcbe6dcd631d0c86b30d6d3996f6e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2eef6737bc6d113f499080a973833e109cb9b8b6c44a87a419c0367a09ba19c3",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9c9ca240c1933851e8eb40d5676836379736d5481ea3c321fef1245f577b6013",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b0ee43514c933ff1c7042f0f2c5b8fc3cd9be4f79231bba842240a94f2a327e1",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "01e37c983bc0a9735aee4268088308bb54934d727ba9841b32ec02dd387769c8",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c43db50e7100978f1ce45e13a0a542e19c787826daee6096294f740ac940b437",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f9c5a06e2dfbe079631ccd9b2e11c48323ae8ba8d6ba29816211cb4a01994b15",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

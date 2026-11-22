@@ -1,0 +1,13 @@
+www/
+artifacts/
+.gradle/
+.tools/
+android/local.properties
+android/.gradle/
+android/**/build/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/Pods/
+ios/DerivedData/
+*.keystore
+*.jks

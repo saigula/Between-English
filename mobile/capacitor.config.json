@@ -1,0 +1,19 @@
+{
+  "appId": "com.between.listening.dev",
+  "appName": "句间",
+  "webDir": "www",
+  "backgroundColor": "#fffbf0",
+  "zoomEnabled": true,
+  "loggingBehavior": "debug",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  }
+}

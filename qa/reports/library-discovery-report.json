@@ -161,188 +161,656 @@
     {
       "id": "c01",
       "href": "#/catalog?collection=c01",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c01-23"
+        "c01-23",
+        "c01-01",
+        "c01-02",
+        "c01-03",
+        "c01-05",
+        "c01-06",
+        "c01-08",
+        "c01-09",
+        "c01-10",
+        "c01-12",
+        "c01-13",
+        "c01-16",
+        "c01-24",
+        "c01-25"
       ],
       "actualChapters": [
-        "c01-23"
+        "c01-23",
+        "c01-01",
+        "c01-02",
+        "c01-03",
+        "c01-05",
+        "c01-06",
+        "c01-08",
+        "c01-09",
+        "c01-10",
+        "c01-12",
+        "c01-13",
+        "c01-16",
+        "c01-24",
+        "c01-25"
       ]
     },
     {
       "id": "c02",
       "href": "#/catalog?collection=c02",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c02-19"
+        "c02-19",
+        "c02-01",
+        "c02-02",
+        "c02-03",
+        "c02-05",
+        "c02-06",
+        "c02-09",
+        "c02-10",
+        "c02-11",
+        "c02-15",
+        "c02-21",
+        "c02-22",
+        "c02-23",
+        "c02-24"
       ],
       "actualChapters": [
-        "c02-19"
+        "c02-19",
+        "c02-01",
+        "c02-02",
+        "c02-03",
+        "c02-05",
+        "c02-06",
+        "c02-09",
+        "c02-10",
+        "c02-11",
+        "c02-15",
+        "c02-21",
+        "c02-22",
+        "c02-23",
+        "c02-24"
       ]
     },
     {
       "id": "c03",
       "href": "#/catalog?collection=c03",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c03-23"
+        "c03-23",
+        "c03-01",
+        "c03-02",
+        "c03-04",
+        "c03-05",
+        "c03-06",
+        "c03-07",
+        "c03-08",
+        "c03-10",
+        "c03-13",
+        "c03-14",
+        "c03-15",
+        "c03-18",
+        "c03-19"
       ],
       "actualChapters": [
-        "c03-23"
+        "c03-23",
+        "c03-01",
+        "c03-02",
+        "c03-04",
+        "c03-05",
+        "c03-06",
+        "c03-07",
+        "c03-08",
+        "c03-10",
+        "c03-13",
+        "c03-14",
+        "c03-15",
+        "c03-18",
+        "c03-19"
       ]
     },
     {
       "id": "c04",
       "href": "#/catalog?collection=c04",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c04-19"
+        "c04-19",
+        "c04-01",
+        "c04-02",
+        "c04-03",
+        "c04-04",
+        "c04-05",
+        "c04-08",
+        "c04-09",
+        "c04-11",
+        "c04-12",
+        "c04-13",
+        "c04-16",
+        "c04-18",
+        "c04-20"
       ],
       "actualChapters": [
-        "c04-19"
+        "c04-19",
+        "c04-01",
+        "c04-02",
+        "c04-03",
+        "c04-04",
+        "c04-05",
+        "c04-08",
+        "c04-09",
+        "c04-11",
+        "c04-12",
+        "c04-13",
+        "c04-16",
+        "c04-18",
+        "c04-20"
       ]
     },
     {
       "id": "c05",
       "href": "#/catalog?collection=c05",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c05-18"
+        "c05-18",
+        "c05-02",
+        "c05-03",
+        "c05-04",
+        "c05-05",
+        "c05-06",
+        "c05-08",
+        "c05-09",
+        "c05-10",
+        "c05-12",
+        "c05-14",
+        "c05-17",
+        "c05-21",
+        "c05-22"
       ],
       "actualChapters": [
-        "c05-18"
+        "c05-18",
+        "c05-02",
+        "c05-03",
+        "c05-04",
+        "c05-05",
+        "c05-06",
+        "c05-08",
+        "c05-09",
+        "c05-10",
+        "c05-12",
+        "c05-14",
+        "c05-17",
+        "c05-21",
+        "c05-22"
       ]
     },
     {
       "id": "c06",
       "href": "#/catalog?collection=c06",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c06-24"
+        "c06-24",
+        "c06-02",
+        "c06-03",
+        "c06-04",
+        "c06-05",
+        "c06-06",
+        "c06-07",
+        "c06-08",
+        "c06-10",
+        "c06-14",
+        "c06-15",
+        "c06-16",
+        "c06-17",
+        "c06-18"
       ],
       "actualChapters": [
-        "c06-24"
+        "c06-24",
+        "c06-02",
+        "c06-03",
+        "c06-04",
+        "c06-05",
+        "c06-06",
+        "c06-07",
+        "c06-08",
+        "c06-10",
+        "c06-14",
+        "c06-15",
+        "c06-16",
+        "c06-17",
+        "c06-18"
       ]
     },
     {
       "id": "c07",
       "href": "#/catalog?collection=c07",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c07-24"
+        "c07-24",
+        "c07-01",
+        "c07-04",
+        "c07-05",
+        "c07-06",
+        "c07-08",
+        "c07-10",
+        "c07-15",
+        "c07-16",
+        "c07-17",
+        "c07-18",
+        "c07-19",
+        "c07-25",
+        "c07-26"
       ],
       "actualChapters": [
-        "c07-24"
+        "c07-24",
+        "c07-01",
+        "c07-04",
+        "c07-05",
+        "c07-06",
+        "c07-08",
+        "c07-10",
+        "c07-15",
+        "c07-16",
+        "c07-17",
+        "c07-18",
+        "c07-19",
+        "c07-25",
+        "c07-26"
       ]
     },
     {
       "id": "c08",
       "href": "#/catalog?collection=c08",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c08-18"
+        "c08-18",
+        "c08-01",
+        "c08-02",
+        "c08-03",
+        "c08-05",
+        "c08-06",
+        "c08-07",
+        "c08-09",
+        "c08-10",
+        "c08-13",
+        "c08-21",
+        "c08-22",
+        "c08-24",
+        "c08-25"
       ],
       "actualChapters": [
-        "c08-18"
+        "c08-18",
+        "c08-01",
+        "c08-02",
+        "c08-03",
+        "c08-05",
+        "c08-06",
+        "c08-07",
+        "c08-09",
+        "c08-10",
+        "c08-13",
+        "c08-21",
+        "c08-22",
+        "c08-24",
+        "c08-25"
       ]
     },
     {
       "id": "c09",
       "href": "#/catalog?collection=c09",
-      "count": 1,
+      "count": 14,
       "picks": [
-        "c09-01"
+        "c09-01",
+        "c09-02",
+        "c09-03",
+        "c09-04",
+        "c09-06",
+        "c09-07",
+        "c09-09",
+        "c09-10",
+        "c09-12",
+        "c09-15",
+        "c09-16",
+        "c09-17",
+        "c09-20",
+        "c09-25"
       ],
       "actualChapters": [
-        "c09-01"
+        "c09-01",
+        "c09-02",
+        "c09-03",
+        "c09-04",
+        "c09-06",
+        "c09-07",
+        "c09-09",
+        "c09-10",
+        "c09-12",
+        "c09-15",
+        "c09-16",
+        "c09-17",
+        "c09-20",
+        "c09-25"
       ]
     },
     {
       "id": "all",
       "href": "#/catalog",
-      "count": 9,
+      "count": 126,
       "actualChapters": [
         "c01-23",
+        "c01-01",
+        "c01-02",
+        "c01-03",
+        "c01-05",
+        "c01-06",
+        "c01-08",
+        "c01-09",
+        "c01-10",
+        "c01-12",
+        "c01-13",
+        "c01-16",
+        "c01-24",
+        "c01-25",
         "c02-19",
+        "c02-01",
+        "c02-02",
+        "c02-03",
+        "c02-05",
+        "c02-06",
+        "c02-09",
+        "c02-10",
+        "c02-11",
+        "c02-15",
+        "c02-21",
+        "c02-22",
+        "c02-23",
+        "c02-24",
         "c03-23",
+        "c03-01",
+        "c03-02",
+        "c03-04",
+        "c03-05",
+        "c03-06",
+        "c03-07",
+        "c03-08",
+        "c03-10",
+        "c03-13",
+        "c03-14",
+        "c03-15",
+        "c03-18",
+        "c03-19",
         "c04-19",
+        "c04-01",
+        "c04-02",
+        "c04-03",
+        "c04-04",
+        "c04-05",
+        "c04-08",
+        "c04-09",
+        "c04-11",
+        "c04-12",
+        "c04-13",
+        "c04-16",
+        "c04-18",
+        "c04-20",
         "c05-18",
+        "c05-02",
+        "c05-03",
+        "c05-04",
+        "c05-05",
+        "c05-06",
+        "c05-08",
+        "c05-09",
+        "c05-10",
+        "c05-12",
+        "c05-14",
+        "c05-17",
+        "c05-21",
+        "c05-22",
         "c06-24",
+        "c06-02",
+        "c06-03",
+        "c06-04",
+        "c06-05",
+        "c06-06",
+        "c06-07",
+        "c06-08",
+        "c06-10",
+        "c06-14",
+        "c06-15",
+        "c06-16",
+        "c06-17",
+        "c06-18",
         "c07-24",
+        "c07-01",
+        "c07-04",
+        "c07-05",
+        "c07-06",
+        "c07-08",
+        "c07-10",
+        "c07-15",
+        "c07-16",
+        "c07-17",
+        "c07-18",
+        "c07-19",
+        "c07-25",
+        "c07-26",
         "c08-18",
-        "c09-01"
+        "c08-01",
+        "c08-02",
+        "c08-03",
+        "c08-05",
+        "c08-06",
+        "c08-07",
+        "c08-09",
+        "c08-10",
+        "c08-13",
+        "c08-21",
+        "c08-22",
+        "c08-24",
+        "c08-25",
+        "c09-01",
+        "c09-02",
+        "c09-03",
+        "c09-04",
+        "c09-06",
+        "c09-07",
+        "c09-09",
+        "c09-10",
+        "c09-12",
+        "c09-15",
+        "c09-16",
+        "c09-17",
+        "c09-20",
+        "c09-25"
       ]
     },
     {
       "id": "c01",
       "href": "#/catalog?collection=c01",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c01-23"
+        "c01-23",
+        "c01-01",
+        "c01-02",
+        "c01-03",
+        "c01-05",
+        "c01-06",
+        "c01-08",
+        "c01-09",
+        "c01-10",
+        "c01-12",
+        "c01-13",
+        "c01-16",
+        "c01-24",
+        "c01-25"
       ]
     },
     {
       "id": "c02",
       "href": "#/catalog?collection=c02",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c02-19"
+        "c02-19",
+        "c02-01",
+        "c02-02",
+        "c02-03",
+        "c02-05",
+        "c02-06",
+        "c02-09",
+        "c02-10",
+        "c02-11",
+        "c02-15",
+        "c02-21",
+        "c02-22",
+        "c02-23",
+        "c02-24"
       ]
     },
     {
       "id": "c03",
       "href": "#/catalog?collection=c03",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c03-23"
+        "c03-23",
+        "c03-01",
+        "c03-02",
+        "c03-04",
+        "c03-05",
+        "c03-06",
+        "c03-07",
+        "c03-08",
+        "c03-10",
+        "c03-13",
+        "c03-14",
+        "c03-15",
+        "c03-18",
+        "c03-19"
       ]
     },
     {
       "id": "c04",
       "href": "#/catalog?collection=c04",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c04-19"
+        "c04-19",
+        "c04-01",
+        "c04-02",
+        "c04-03",
+        "c04-04",
+        "c04-05",
+        "c04-08",
+        "c04-09",
+        "c04-11",
+        "c04-12",
+        "c04-13",
+        "c04-16",
+        "c04-18",
+        "c04-20"
       ]
     },
     {
       "id": "c05",
       "href": "#/catalog?collection=c05",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c05-18"
+        "c05-18",
+        "c05-02",
+        "c05-03",
+        "c05-04",
+        "c05-05",
+        "c05-06",
+        "c05-08",
+        "c05-09",
+        "c05-10",
+        "c05-12",
+        "c05-14",
+        "c05-17",
+        "c05-21",
+        "c05-22"
       ]
     },
     {
       "id": "c06",
       "href": "#/catalog?collection=c06",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c06-24"
+        "c06-24",
+        "c06-02",
+        "c06-03",
+        "c06-04",
+        "c06-05",
+        "c06-06",
+        "c06-07",
+        "c06-08",
+        "c06-10",
+        "c06-14",
+        "c06-15",
+        "c06-16",
+        "c06-17",
+        "c06-18"
       ]
     },
     {
       "id": "c07",
       "href": "#/catalog?collection=c07",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c07-24"
+        "c07-24",
+        "c07-01",
+        "c07-04",
+        "c07-05",
+        "c07-06",
+        "c07-08",
+        "c07-10",
+        "c07-15",
+        "c07-16",
+        "c07-17",
+        "c07-18",
+        "c07-19",
+        "c07-25",
+        "c07-26"
       ]
     },
     {
       "id": "c08",
       "href": "#/catalog?collection=c08",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c08-18"
+        "c08-18",
+        "c08-01",
+        "c08-02",
+        "c08-03",
+        "c08-05",
+        "c08-06",
+        "c08-07",
+        "c08-09",
+        "c08-10",
+        "c08-13",
+        "c08-21",
+        "c08-22",
+        "c08-24",
+        "c08-25"
       ]
     },
     {
       "id": "c09",
       "href": "#/catalog?collection=c09",
-      "count": 1,
+      "count": 14,
       "actualChapters": [
-        "c09-01"
+        "c09-01",
+        "c09-02",
+        "c09-03",
+        "c09-04",
+        "c09-06",
+        "c09-07",
+        "c09-09",
+        "c09-10",
+        "c09-12",
+        "c09-15",
+        "c09-16",
+        "c09-17",
+        "c09-20",
+        "c09-25"
       ]
     }
   ],
@@ -353,9 +821,9 @@
     "MP3 prefix decoding and native playback do not prove full-content alignment or learning gains."
   ],
   "audioFiles": {
-    "count": 9,
-    "totalBytes": 19811808,
-    "mediaDurationSeconds": 3301.9700000000003,
+    "count": 126,
+    "totalBytes": 196930368,
+    "mediaDurationSeconds": 32821.68,
     "recordings": [
       {
         "chapter": "c01-23",
@@ -368,6 +836,136 @@
         "catalogDurationSeconds": 517.36
       },
       {
+        "chapter": "c01-01",
+        "path": "assets/audio/listening/c01-01.mp3",
+        "bytes": 1027872,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.31,
+        "catalogDurationSeconds": 171.312
+      },
+      {
+        "chapter": "c01-02",
+        "path": "assets/audio/listening/c01-02.mp3",
+        "bytes": 1083744,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 180.62,
+        "catalogDurationSeconds": 180.624
+      },
+      {
+        "chapter": "c01-03",
+        "path": "assets/audio/listening/c01-03.mp3",
+        "bytes": 1017504,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.57999999999998,
+        "catalogDurationSeconds": 169.584
+      },
+      {
+        "chapter": "c01-05",
+        "path": "assets/audio/listening/c01-05.mp3",
+        "bytes": 1078272,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 179.71,
+        "catalogDurationSeconds": 179.712
+      },
+      {
+        "chapter": "c01-06",
+        "path": "assets/audio/listening/c01-06.mp3",
+        "bytes": 1008720,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 168.12,
+        "catalogDurationSeconds": 168.12
+      },
+      {
+        "chapter": "c01-08",
+        "path": "assets/audio/listening/c01-08.mp3",
+        "bytes": 1019952,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.99,
+        "catalogDurationSeconds": 169.992
+      },
+      {
+        "chapter": "c01-09",
+        "path": "assets/audio/listening/c01-09.mp3",
+        "bytes": 1246896,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 207.82,
+        "catalogDurationSeconds": 207.816
+      },
+      {
+        "chapter": "c01-10",
+        "path": "assets/audio/listening/c01-10.mp3",
+        "bytes": 1105056,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 184.18,
+        "catalogDurationSeconds": 184.176
+      },
+      {
+        "chapter": "c01-12",
+        "path": "assets/audio/listening/c01-12.mp3",
+        "bytes": 2702304,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 450.38,
+        "catalogDurationSeconds": 450.384
+      },
+      {
+        "chapter": "c01-13",
+        "path": "assets/audio/listening/c01-13.mp3",
+        "bytes": 2631024,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 438.5,
+        "catalogDurationSeconds": 438.504
+      },
+      {
+        "chapter": "c01-16",
+        "path": "assets/audio/listening/c01-16.mp3",
+        "bytes": 1306368,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 217.73,
+        "catalogDurationSeconds": 217.728
+      },
+      {
+        "chapter": "c01-24",
+        "path": "assets/audio/listening/c01-24.mp3",
+        "bytes": 2646432,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 441.07,
+        "catalogDurationSeconds": 441.072
+      },
+      {
+        "chapter": "c01-25",
+        "path": "assets/audio/listening/c01-25.mp3",
+        "bytes": 2764512,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 460.75,
+        "catalogDurationSeconds": 460.752
+      },
+      {
         "chapter": "c02-19",
         "path": "assets/audio/listening/c02-19.mp3",
         "bytes": 1692432,
@@ -376,6 +974,136 @@
         "decodedPrefixSeconds": 0.1,
         "mediaDurationSeconds": 282.07,
         "catalogDurationSeconds": 282.07
+      },
+      {
+        "chapter": "c02-01",
+        "path": "assets/audio/listening/c02-01.mp3",
+        "bytes": 1081296,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 180.22,
+        "catalogDurationSeconds": 180.216
+      },
+      {
+        "chapter": "c02-02",
+        "path": "assets/audio/listening/c02-02.mp3",
+        "bytes": 1012320,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 168.72,
+        "catalogDurationSeconds": 168.72
+      },
+      {
+        "chapter": "c02-03",
+        "path": "assets/audio/listening/c02-03.mp3",
+        "bytes": 991152,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 165.19,
+        "catalogDurationSeconds": 165.192
+      },
+      {
+        "chapter": "c02-05",
+        "path": "assets/audio/listening/c02-05.mp3",
+        "bytes": 947088,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 157.85,
+        "catalogDurationSeconds": 157.848
+      },
+      {
+        "chapter": "c02-06",
+        "path": "assets/audio/listening/c02-06.mp3",
+        "bytes": 999792,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 166.63,
+        "catalogDurationSeconds": 166.632
+      },
+      {
+        "chapter": "c02-09",
+        "path": "assets/audio/listening/c02-09.mp3",
+        "bytes": 1000224,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 166.7,
+        "catalogDurationSeconds": 166.704
+      },
+      {
+        "chapter": "c02-10",
+        "path": "assets/audio/listening/c02-10.mp3",
+        "bytes": 1074096,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 179.02,
+        "catalogDurationSeconds": 179.016
+      },
+      {
+        "chapter": "c02-11",
+        "path": "assets/audio/listening/c02-11.mp3",
+        "bytes": 2553984,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 425.66,
+        "catalogDurationSeconds": 425.664
+      },
+      {
+        "chapter": "c02-15",
+        "path": "assets/audio/listening/c02-15.mp3",
+        "bytes": 2575728,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 429.29,
+        "catalogDurationSeconds": 429.288
+      },
+      {
+        "chapter": "c02-21",
+        "path": "assets/audio/listening/c02-21.mp3",
+        "bytes": 2602800,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 433.8,
+        "catalogDurationSeconds": 433.8
+      },
+      {
+        "chapter": "c02-22",
+        "path": "assets/audio/listening/c02-22.mp3",
+        "bytes": 2585232,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 430.87,
+        "catalogDurationSeconds": 430.872
+      },
+      {
+        "chapter": "c02-23",
+        "path": "assets/audio/listening/c02-23.mp3",
+        "bytes": 2620656,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 436.78,
+        "catalogDurationSeconds": 436.776
+      },
+      {
+        "chapter": "c02-24",
+        "path": "assets/audio/listening/c02-24.mp3",
+        "bytes": 2575152,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 429.19,
+        "catalogDurationSeconds": 429.192
       },
       {
         "chapter": "c03-23",
@@ -388,6 +1116,136 @@
         "catalogDurationSeconds": 555.24
       },
       {
+        "chapter": "c03-01",
+        "path": "assets/audio/listening/c03-01.mp3",
+        "bytes": 1033344,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 172.22,
+        "catalogDurationSeconds": 172.224
+      },
+      {
+        "chapter": "c03-02",
+        "path": "assets/audio/listening/c03-02.mp3",
+        "bytes": 1019808,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.97,
+        "catalogDurationSeconds": 169.968
+      },
+      {
+        "chapter": "c03-04",
+        "path": "assets/audio/listening/c03-04.mp3",
+        "bytes": 1076256,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 179.38,
+        "catalogDurationSeconds": 179.376
+      },
+      {
+        "chapter": "c03-05",
+        "path": "assets/audio/listening/c03-05.mp3",
+        "bytes": 1037376,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 172.9,
+        "catalogDurationSeconds": 172.896
+      },
+      {
+        "chapter": "c03-06",
+        "path": "assets/audio/listening/c03-06.mp3",
+        "bytes": 1007424,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 167.9,
+        "catalogDurationSeconds": 167.904
+      },
+      {
+        "chapter": "c03-07",
+        "path": "assets/audio/listening/c03-07.mp3",
+        "bytes": 1017792,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.63,
+        "catalogDurationSeconds": 169.632
+      },
+      {
+        "chapter": "c03-08",
+        "path": "assets/audio/listening/c03-08.mp3",
+        "bytes": 1049904,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 174.98,
+        "catalogDurationSeconds": 174.984
+      },
+      {
+        "chapter": "c03-10",
+        "path": "assets/audio/listening/c03-10.mp3",
+        "bytes": 1057968,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 176.32999999999998,
+        "catalogDurationSeconds": 176.328
+      },
+      {
+        "chapter": "c03-13",
+        "path": "assets/audio/listening/c03-13.mp3",
+        "bytes": 2647584,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 441.26,
+        "catalogDurationSeconds": 441.264
+      },
+      {
+        "chapter": "c03-14",
+        "path": "assets/audio/listening/c03-14.mp3",
+        "bytes": 2602080,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 433.68,
+        "catalogDurationSeconds": 433.68
+      },
+      {
+        "chapter": "c03-15",
+        "path": "assets/audio/listening/c03-15.mp3",
+        "bytes": 2659248,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 443.21,
+        "catalogDurationSeconds": 443.208
+      },
+      {
+        "chapter": "c03-18",
+        "path": "assets/audio/listening/c03-18.mp3",
+        "bytes": 1089504,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 181.58,
+        "catalogDurationSeconds": 181.584
+      },
+      {
+        "chapter": "c03-19",
+        "path": "assets/audio/listening/c03-19.mp3",
+        "bytes": 1146672,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 191.11,
+        "catalogDurationSeconds": 191.112
+      },
+      {
         "chapter": "c04-19",
         "path": "assets/audio/listening/c04-19.mp3",
         "bytes": 1494144,
@@ -396,6 +1254,136 @@
         "decodedPrefixSeconds": 0.1,
         "mediaDurationSeconds": 249.02,
         "catalogDurationSeconds": 249.02
+      },
+      {
+        "chapter": "c04-01",
+        "path": "assets/audio/listening/c04-01.mp3",
+        "bytes": 1049760,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 174.96,
+        "catalogDurationSeconds": 174.96
+      },
+      {
+        "chapter": "c04-02",
+        "path": "assets/audio/listening/c04-02.mp3",
+        "bytes": 996336,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 166.06,
+        "catalogDurationSeconds": 166.056
+      },
+      {
+        "chapter": "c04-03",
+        "path": "assets/audio/listening/c04-03.mp3",
+        "bytes": 1054800,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 175.8,
+        "catalogDurationSeconds": 175.8
+      },
+      {
+        "chapter": "c04-04",
+        "path": "assets/audio/listening/c04-04.mp3",
+        "bytes": 1044288,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 174.05,
+        "catalogDurationSeconds": 174.048
+      },
+      {
+        "chapter": "c04-05",
+        "path": "assets/audio/listening/c04-05.mp3",
+        "bytes": 1083024,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 180.5,
+        "catalogDurationSeconds": 180.504
+      },
+      {
+        "chapter": "c04-08",
+        "path": "assets/audio/listening/c04-08.mp3",
+        "bytes": 1028160,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.36,
+        "catalogDurationSeconds": 171.36
+      },
+      {
+        "chapter": "c04-09",
+        "path": "assets/audio/listening/c04-09.mp3",
+        "bytes": 1023984,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 170.66,
+        "catalogDurationSeconds": 170.664
+      },
+      {
+        "chapter": "c04-11",
+        "path": "assets/audio/listening/c04-11.mp3",
+        "bytes": 2600640,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 433.44,
+        "catalogDurationSeconds": 433.44
+      },
+      {
+        "chapter": "c04-12",
+        "path": "assets/audio/listening/c04-12.mp3",
+        "bytes": 2628432,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 438.07,
+        "catalogDurationSeconds": 438.072
+      },
+      {
+        "chapter": "c04-13",
+        "path": "assets/audio/listening/c04-13.mp3",
+        "bytes": 2595744,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 432.62,
+        "catalogDurationSeconds": 432.624
+      },
+      {
+        "chapter": "c04-16",
+        "path": "assets/audio/listening/c04-16.mp3",
+        "bytes": 1079136,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 179.86,
+        "catalogDurationSeconds": 179.856
+      },
+      {
+        "chapter": "c04-18",
+        "path": "assets/audio/listening/c04-18.mp3",
+        "bytes": 1129392,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 188.23,
+        "catalogDurationSeconds": 188.232
+      },
+      {
+        "chapter": "c04-20",
+        "path": "assets/audio/listening/c04-20.mp3",
+        "bytes": 1115856,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 185.98,
+        "catalogDurationSeconds": 185.976
       },
       {
         "chapter": "c05-18",
@@ -408,6 +1396,136 @@
         "catalogDurationSeconds": 227.61
       },
       {
+        "chapter": "c05-02",
+        "path": "assets/audio/listening/c05-02.mp3",
+        "bytes": 1058976,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 176.5,
+        "catalogDurationSeconds": 176.496
+      },
+      {
+        "chapter": "c05-03",
+        "path": "assets/audio/listening/c05-03.mp3",
+        "bytes": 965520,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 160.92000000000002,
+        "catalogDurationSeconds": 160.92
+      },
+      {
+        "chapter": "c05-04",
+        "path": "assets/audio/listening/c05-04.mp3",
+        "bytes": 986832,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 164.47,
+        "catalogDurationSeconds": 164.472
+      },
+      {
+        "chapter": "c05-05",
+        "path": "assets/audio/listening/c05-05.mp3",
+        "bytes": 1028160,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.36,
+        "catalogDurationSeconds": 171.36
+      },
+      {
+        "chapter": "c05-06",
+        "path": "assets/audio/listening/c05-06.mp3",
+        "bytes": 1025424,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 170.9,
+        "catalogDurationSeconds": 170.904
+      },
+      {
+        "chapter": "c05-08",
+        "path": "assets/audio/listening/c05-08.mp3",
+        "bytes": 1005120,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 167.52,
+        "catalogDurationSeconds": 167.52
+      },
+      {
+        "chapter": "c05-09",
+        "path": "assets/audio/listening/c05-09.mp3",
+        "bytes": 973584,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 162.26,
+        "catalogDurationSeconds": 162.264
+      },
+      {
+        "chapter": "c05-10",
+        "path": "assets/audio/listening/c05-10.mp3",
+        "bytes": 1038384,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 173.06,
+        "catalogDurationSeconds": 173.064
+      },
+      {
+        "chapter": "c05-12",
+        "path": "assets/audio/listening/c05-12.mp3",
+        "bytes": 2515680,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 419.28,
+        "catalogDurationSeconds": 419.28
+      },
+      {
+        "chapter": "c05-14",
+        "path": "assets/audio/listening/c05-14.mp3",
+        "bytes": 2539584,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 423.26,
+        "catalogDurationSeconds": 423.264
+      },
+      {
+        "chapter": "c05-17",
+        "path": "assets/audio/listening/c05-17.mp3",
+        "bytes": 1006416,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 167.74,
+        "catalogDurationSeconds": 167.736
+      },
+      {
+        "chapter": "c05-21",
+        "path": "assets/audio/listening/c05-21.mp3",
+        "bytes": 2621232,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 436.87,
+        "catalogDurationSeconds": 436.872
+      },
+      {
+        "chapter": "c05-22",
+        "path": "assets/audio/listening/c05-22.mp3",
+        "bytes": 2616480,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 436.08,
+        "catalogDurationSeconds": 436.08
+      },
+      {
         "chapter": "c06-24",
         "path": "assets/audio/listening/c06-24.mp3",
         "bytes": 3215232,
@@ -416,6 +1534,136 @@
         "decodedPrefixSeconds": 0.1,
         "mediaDurationSeconds": 535.87,
         "catalogDurationSeconds": 535.87
+      },
+      {
+        "chapter": "c06-02",
+        "path": "assets/audio/listening/c06-02.mp3",
+        "bytes": 1082160,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 180.36,
+        "catalogDurationSeconds": 180.36
+      },
+      {
+        "chapter": "c06-03",
+        "path": "assets/audio/listening/c06-03.mp3",
+        "bytes": 1073664,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 178.94,
+        "catalogDurationSeconds": 178.944
+      },
+      {
+        "chapter": "c06-04",
+        "path": "assets/audio/listening/c06-04.mp3",
+        "bytes": 1011888,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 168.65,
+        "catalogDurationSeconds": 168.648
+      },
+      {
+        "chapter": "c06-05",
+        "path": "assets/audio/listening/c06-05.mp3",
+        "bytes": 1029456,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.57999999999998,
+        "catalogDurationSeconds": 171.576
+      },
+      {
+        "chapter": "c06-06",
+        "path": "assets/audio/listening/c06-06.mp3",
+        "bytes": 990288,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 165.05,
+        "catalogDurationSeconds": 165.048
+      },
+      {
+        "chapter": "c06-07",
+        "path": "assets/audio/listening/c06-07.mp3",
+        "bytes": 1066752,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 177.79,
+        "catalogDurationSeconds": 177.792
+      },
+      {
+        "chapter": "c06-08",
+        "path": "assets/audio/listening/c06-08.mp3",
+        "bytes": 1002384,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 167.06,
+        "catalogDurationSeconds": 167.064
+      },
+      {
+        "chapter": "c06-10",
+        "path": "assets/audio/listening/c06-10.mp3",
+        "bytes": 1086336,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 181.06,
+        "catalogDurationSeconds": 181.056
+      },
+      {
+        "chapter": "c06-14",
+        "path": "assets/audio/listening/c06-14.mp3",
+        "bytes": 2676672,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 446.11,
+        "catalogDurationSeconds": 446.112
+      },
+      {
+        "chapter": "c06-15",
+        "path": "assets/audio/listening/c06-15.mp3",
+        "bytes": 2641968,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 440.33,
+        "catalogDurationSeconds": 440.328
+      },
+      {
+        "chapter": "c06-16",
+        "path": "assets/audio/listening/c06-16.mp3",
+        "bytes": 1043136,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 173.86,
+        "catalogDurationSeconds": 173.856
+      },
+      {
+        "chapter": "c06-17",
+        "path": "assets/audio/listening/c06-17.mp3",
+        "bytes": 1140336,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 190.06,
+        "catalogDurationSeconds": 190.056
+      },
+      {
+        "chapter": "c06-18",
+        "path": "assets/audio/listening/c06-18.mp3",
+        "bytes": 1082304,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 180.38,
+        "catalogDurationSeconds": 180.384
       },
       {
         "chapter": "c07-24",
@@ -428,6 +1676,136 @@
         "catalogDurationSeconds": 471.0
       },
       {
+        "chapter": "c07-01",
+        "path": "assets/audio/listening/c07-01.mp3",
+        "bytes": 1029888,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.65,
+        "catalogDurationSeconds": 171.648
+      },
+      {
+        "chapter": "c07-04",
+        "path": "assets/audio/listening/c07-04.mp3",
+        "bytes": 1086624,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 181.1,
+        "catalogDurationSeconds": 181.104
+      },
+      {
+        "chapter": "c07-05",
+        "path": "assets/audio/listening/c07-05.mp3",
+        "bytes": 1071072,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 178.51,
+        "catalogDurationSeconds": 178.512
+      },
+      {
+        "chapter": "c07-06",
+        "path": "assets/audio/listening/c07-06.mp3",
+        "bytes": 1058112,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 176.35,
+        "catalogDurationSeconds": 176.352
+      },
+      {
+        "chapter": "c07-08",
+        "path": "assets/audio/listening/c07-08.mp3",
+        "bytes": 1029312,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 171.55,
+        "catalogDurationSeconds": 171.552
+      },
+      {
+        "chapter": "c07-10",
+        "path": "assets/audio/listening/c07-10.mp3",
+        "bytes": 1059984,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 176.66,
+        "catalogDurationSeconds": 176.664
+      },
+      {
+        "chapter": "c07-15",
+        "path": "assets/audio/listening/c07-15.mp3",
+        "bytes": 2547504,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 424.58,
+        "catalogDurationSeconds": 424.584
+      },
+      {
+        "chapter": "c07-16",
+        "path": "assets/audio/listening/c07-16.mp3",
+        "bytes": 1047744,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 174.62,
+        "catalogDurationSeconds": 174.624
+      },
+      {
+        "chapter": "c07-17",
+        "path": "assets/audio/listening/c07-17.mp3",
+        "bytes": 1032048,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 172.01,
+        "catalogDurationSeconds": 172.008
+      },
+      {
+        "chapter": "c07-18",
+        "path": "assets/audio/listening/c07-18.mp3",
+        "bytes": 1169280,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 194.88,
+        "catalogDurationSeconds": 194.88
+      },
+      {
+        "chapter": "c07-19",
+        "path": "assets/audio/listening/c07-19.mp3",
+        "bytes": 1144080,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 190.68,
+        "catalogDurationSeconds": 190.68
+      },
+      {
+        "chapter": "c07-25",
+        "path": "assets/audio/listening/c07-25.mp3",
+        "bytes": 2627712,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 437.95,
+        "catalogDurationSeconds": 437.952
+      },
+      {
+        "chapter": "c07-26",
+        "path": "assets/audio/listening/c07-26.mp3",
+        "bytes": 2541600,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 423.6,
+        "catalogDurationSeconds": 423.6
+      },
+      {
         "chapter": "c08-18",
         "path": "assets/audio/listening/c08-18.mp3",
         "bytes": 1340928,
@@ -438,6 +1816,136 @@
         "catalogDurationSeconds": 223.48
       },
       {
+        "chapter": "c08-01",
+        "path": "assets/audio/listening/c08-01.mp3",
+        "bytes": 980928,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 163.49,
+        "catalogDurationSeconds": 163.488
+      },
+      {
+        "chapter": "c08-02",
+        "path": "assets/audio/listening/c08-02.mp3",
+        "bytes": 1039824,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 173.3,
+        "catalogDurationSeconds": 173.304
+      },
+      {
+        "chapter": "c08-03",
+        "path": "assets/audio/listening/c08-03.mp3",
+        "bytes": 991584,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 165.26,
+        "catalogDurationSeconds": 165.264
+      },
+      {
+        "chapter": "c08-05",
+        "path": "assets/audio/listening/c08-05.mp3",
+        "bytes": 1073664,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 178.94,
+        "catalogDurationSeconds": 178.944
+      },
+      {
+        "chapter": "c08-06",
+        "path": "assets/audio/listening/c08-06.mp3",
+        "bytes": 1016496,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.42000000000002,
+        "catalogDurationSeconds": 169.416
+      },
+      {
+        "chapter": "c08-07",
+        "path": "assets/audio/listening/c08-07.mp3",
+        "bytes": 1000080,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 166.68,
+        "catalogDurationSeconds": 166.68
+      },
+      {
+        "chapter": "c08-09",
+        "path": "assets/audio/listening/c08-09.mp3",
+        "bytes": 1054080,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 175.68,
+        "catalogDurationSeconds": 175.68
+      },
+      {
+        "chapter": "c08-10",
+        "path": "assets/audio/listening/c08-10.mp3",
+        "bytes": 1017792,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.63,
+        "catalogDurationSeconds": 169.632
+      },
+      {
+        "chapter": "c08-13",
+        "path": "assets/audio/listening/c08-13.mp3",
+        "bytes": 2467728,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 411.29,
+        "catalogDurationSeconds": 411.288
+      },
+      {
+        "chapter": "c08-21",
+        "path": "assets/audio/listening/c08-21.mp3",
+        "bytes": 2656368,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 442.73,
+        "catalogDurationSeconds": 442.728
+      },
+      {
+        "chapter": "c08-22",
+        "path": "assets/audio/listening/c08-22.mp3",
+        "bytes": 2484000,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 414.0,
+        "catalogDurationSeconds": 414.0
+      },
+      {
+        "chapter": "c08-24",
+        "path": "assets/audio/listening/c08-24.mp3",
+        "bytes": 2649456,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 441.58,
+        "catalogDurationSeconds": 441.576
+      },
+      {
+        "chapter": "c08-25",
+        "path": "assets/audio/listening/c08-25.mp3",
+        "bytes": 2514672,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 419.11,
+        "catalogDurationSeconds": 419.112
+      },
+      {
         "chapter": "c09-01",
         "path": "assets/audio/listening/c09-01.mp3",
         "bytes": 1441728,
@@ -446,6 +1954,136 @@
         "decodedPrefixSeconds": 0.1,
         "mediaDurationSeconds": 240.29,
         "catalogDurationSeconds": 240.28
+      },
+      {
+        "chapter": "c09-02",
+        "path": "assets/audio/listening/c09-02.mp3",
+        "bytes": 952704,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 158.78,
+        "catalogDurationSeconds": 158.784
+      },
+      {
+        "chapter": "c09-03",
+        "path": "assets/audio/listening/c09-03.mp3",
+        "bytes": 981648,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 163.61,
+        "catalogDurationSeconds": 163.608
+      },
+      {
+        "chapter": "c09-04",
+        "path": "assets/audio/listening/c09-04.mp3",
+        "bytes": 1019520,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 169.92000000000002,
+        "catalogDurationSeconds": 169.92
+      },
+      {
+        "chapter": "c09-06",
+        "path": "assets/audio/listening/c09-06.mp3",
+        "bytes": 1040112,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 173.35,
+        "catalogDurationSeconds": 173.352
+      },
+      {
+        "chapter": "c09-07",
+        "path": "assets/audio/listening/c09-07.mp3",
+        "bytes": 1071360,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 178.56,
+        "catalogDurationSeconds": 178.56
+      },
+      {
+        "chapter": "c09-09",
+        "path": "assets/audio/listening/c09-09.mp3",
+        "bytes": 1055376,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 175.9,
+        "catalogDurationSeconds": 175.896
+      },
+      {
+        "chapter": "c09-10",
+        "path": "assets/audio/listening/c09-10.mp3",
+        "bytes": 982080,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 163.68,
+        "catalogDurationSeconds": 163.68
+      },
+      {
+        "chapter": "c09-12",
+        "path": "assets/audio/listening/c09-12.mp3",
+        "bytes": 2616480,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 436.08,
+        "catalogDurationSeconds": 436.08
+      },
+      {
+        "chapter": "c09-15",
+        "path": "assets/audio/listening/c09-15.mp3",
+        "bytes": 2582496,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 430.42,
+        "catalogDurationSeconds": 430.416
+      },
+      {
+        "chapter": "c09-16",
+        "path": "assets/audio/listening/c09-16.mp3",
+        "bytes": 2722608,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 453.77,
+        "catalogDurationSeconds": 453.768
+      },
+      {
+        "chapter": "c09-17",
+        "path": "assets/audio/listening/c09-17.mp3",
+        "bytes": 2582784,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 430.46,
+        "catalogDurationSeconds": 430.464
+      },
+      {
+        "chapter": "c09-20",
+        "path": "assets/audio/listening/c09-20.mp3",
+        "bytes": 1069488,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 178.25,
+        "catalogDurationSeconds": 178.248
+      },
+      {
+        "chapter": "c09-25",
+        "path": "assets/audio/listening/c09-25.mp3",
+        "bytes": 2608848,
+        "sha256Verified": true,
+        "codec": "mp3",
+        "decodedPrefixSeconds": 0.1,
+        "mediaDurationSeconds": 434.81,
+        "catalogDurationSeconds": 434.808
       }
     ]
   },
@@ -475,7 +2113,7 @@
   "nativePlaybackAcrossRoutes": {
     "instances": 1,
     "plays": 1,
-    "source": "http://127.0.0.1:52460/assets/audio/listening/c01-23.mp3",
+    "source": "http://127.0.0.1:57005/assets/audio/listening/c01-23.mp3",
     "paused": false,
     "chapters": [
       "c01-23"

@@ -30,4 +30,4 @@
 `qa/reports/build-report.json` 记录资源体积、图像像素一致性、内容等值与预算；`architecture-report.json` 记录依赖图；`browser-report.json`、`delivery-report.json`、`failure-feedback-report.json`、`review-report.json`、`review-integrity-report.json` 和 `library-discovery-report.json` 记录各自的运行范围；`release-manifest.json` 在全部验证通过后记录源文件与发布文件哈希。详细测试边界见 `TESTING.md`。自动化工程验证不替代真人完整听审、屏幕阅读器或真实设备验收。
 
 
-2026-10-04：个人背诵录音使用浏览器麦克风/MediaRecorder和独立本机存储。正式网站使用HTTPS，并核验麦克风权限与录音格式；本地听读保持离线兼容，录音支持以实际浏览器能力为准。迁移/清理浏览器前，JSON听读备份与各条录音分别下载；JSON不会携带音频Blob。三端获取策略见 [AUDIO-DELIVERY.md](AUDIO-DELIVERY.md)，这份网页发布包不替代App或小程序接入与审核。
+2026-10-04：个人背诵录音使用浏览器麦克风/MediaRecorder和独立本机存储。正式网站使用HTTPS，并核验麦克风权限与录音格式；本地听读保持离线兼容，录音支持以实际浏览器能力为准。迁移/清理浏览器前，JSON听读备份与各条录音分别下载；JSON不会携带音频Blob。网站与 App 的音频获取见 [AUDIO-DELIVERY.md](AUDIO-DELIVERY.md)，App 构建与安装见 [手机测试工程](../mobile/README.md)。

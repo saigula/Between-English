@@ -1,0 +1,390 @@
+{
+  "id": "c06-16",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C06-大自然/C06-16-蝙蝠怎样在夜里找路/en-narration.txt",
+  "audio": "assets/audio/listening/c06-16.mp3",
+  "subtitles": "assets/audio/listening/c06-16.srt",
+  "duration": 173.856,
+  "humanReviewed": false,
+  "audioSha256": "4c42434a02b36eb6e9e662f0e6f5f901c346094721bee2ab0abc40f10c7336cd",
+  "srtSha256": "596db1c339c7a244f20296fce83bf696d060ec1829452bb751b8e26c755b9eea",
+  "textSha256": "cc3942d895272c068d822a3a74a9144a6aab4b4dbe2c4aa84c6ce32a127e67ca",
+  "title": {
+    "start": 0.1,
+    "end": 2.773,
+    "text": "How Do Bats Find Their Way at Night?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.723,
+      "end": 21.236
+    },
+    {
+      "start": 21.236,
+      "end": 40.71
+    },
+    {
+      "start": 40.71,
+      "end": 59.157
+    },
+    {
+      "start": 59.157,
+      "end": 77.368
+    },
+    {
+      "start": 77.368,
+      "end": 96.789
+    },
+    {
+      "start": 96.789,
+      "end": 115.539
+    },
+    {
+      "start": 115.539,
+      "end": 135.776
+    },
+    {
+      "start": 135.776,
+      "end": 156.026
+    },
+    {
+      "start": 156.026,
+      "end": 173.75
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.723,
+      "end": 8.328,
+      "text": "At the end of a day, a little brown bat can leave its resting place to look for insects."
+    },
+    {
+      "paragraph": 0,
+      "start": 8.328,
+      "end": 12.368,
+      "text": "Imagine one flying near the edge of a lake in North America."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.368,
+      "end": 14.907,
+      "text": "There are dark trees along the water."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.907,
+      "end": 21.236,
+      "text": "Even when there is very little light, the bat can find a way past a branch that lies across its path."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.236,
+      "end": 25.171,
+      "text": "You might know the sound of a clap in a large, empty room."
+    },
+    {
+      "paragraph": 1,
+      "start": 25.171,
+      "end": 28.986,
+      "text": "After your hands meet, part of the sound comes back."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.986,
+      "end": 34.184,
+      "text": "It has travelled away from you, hit a wall or another hard surface and returned."
+    },
+    {
+      "paragraph": 1,
+      "start": 34.184,
+      "end": 37.013,
+      "text": "That second bit of sound is an echo."
+    },
+    {
+      "paragraph": 1,
+      "start": 37.013,
+      "end": 40.71,
+      "text": "A bat can use the sound that comes back off a surface."
+    },
+    {
+      "paragraph": 2,
+      "start": 40.71,
+      "end": 44.5,
+      "text": "A little brown bat sends out short calls as it flies."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.5,
+      "end": 47.486,
+      "text": "Much of the sound is higher than we can hear."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.486,
+      "end": 52.394,
+      "text": "A call can reach leaves, tree trunks or the body of a flying insect."
+    },
+    {
+      "paragraph": 2,
+      "start": 52.394,
+      "end": 55.131,
+      "text": "A little of the sound bounces back."
+    },
+    {
+      "paragraph": 2,
+      "start": 55.131,
+      "end": 59.157,
+      "text": "The bat can pick up those echoes even while moving through the air."
+    },
+    {
+      "paragraph": 3,
+      "start": 59.157,
+      "end": 63.026,
+      "text": "The time between a call and its echo tells the bat something."
+    },
+    {
+      "paragraph": 3,
+      "start": 63.026,
+      "end": 66.629,
+      "text": "Sound that hits a close branch can return quickly."
+    },
+    {
+      "paragraph": 3,
+      "start": 66.629,
+      "end": 71.342,
+      "text": "Sound from a tree farther away has more distance to travel out and back."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.342,
+      "end": 77.368,
+      "text": "The intervals are very short, far shorter than the pause you hear after clapping in a large building."
+    },
+    {
+      "paragraph": 4,
+      "start": 77.368,
+      "end": 81.71,
+      "text": "An echo from one side can be stronger at one ear than the other."
+    },
+    {
+      "paragraph": 4,
+      "start": 81.71,
+      "end": 86.184,
+      "text": "Differences like that can help a bat tell which direction it came from."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.184,
+      "end": 92.618,
+      "text": "An echo from a tree to one side and an echo from an insect in front can carry different information."
+    },
+    {
+      "paragraph": 4,
+      "start": 92.618,
+      "end": 96.789,
+      "text": "Finding a way with returning sound is called echolocation."
+    },
+    {
+      "paragraph": 5,
+      "start": 96.789,
+      "end": 100.526,
+      "text": "A bat sends more than one call on the way past a tree."
+    },
+    {
+      "paragraph": 5,
+      "start": 100.526,
+      "end": 106.171,
+      "text": "Even while the tree stays where it is, the bat's distance from it changes as it flies."
+    },
+    {
+      "paragraph": 5,
+      "start": 106.171,
+      "end": 110.379,
+      "text": "Each call gives the bat a new chance to pick up what is nearby."
+    },
+    {
+      "paragraph": 5,
+      "start": 110.379,
+      "end": 115.539,
+      "text": "A flying insect can also change direction between one call and the next."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.539,
+      "end": 120.236,
+      "text": "As a bat closes in on an insect, the calls may come closer together."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.236,
+      "end": 125.973,
+      "text": "Instead of one call followed by a long gap, there can be a rapid burst close to the catch."
+    },
+    {
+      "paragraph": 6,
+      "start": 125.973,
+      "end": 130.013,
+      "text": "Researchers can record the calls using special equipment."
+    },
+    {
+      "paragraph": 6,
+      "start": 130.013,
+      "end": 135.776,
+      "text": "When they slow the recording down, part of that pattern can become easier for people to hear."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.776,
+      "end": 138.144,
+      "text": "Bats have eyes and can use them."
+    },
+    {
+      "paragraph": 7,
+      "start": 138.144,
+      "end": 142.96,
+      "text": "The available light and the kind of bat can affect what sight contributes."
+    },
+    {
+      "paragraph": 7,
+      "start": 142.96,
+      "end": 147.171,
+      "text": "In our example there is still a pale strip of sky above the lake."
+    },
+    {
+      "paragraph": 7,
+      "start": 147.171,
+      "end": 150.868,
+      "text": "Small objects near the dark water are harder to see."
+    },
+    {
+      "paragraph": 7,
+      "start": 150.868,
+      "end": 156.026,
+      "text": "For the bat's close flight, the returning calls can keep giving fresh information."
+    },
+    {
+      "paragraph": 8,
+      "start": 156.026,
+      "end": 157.921,
+      "text": "Picture the branch again."
+    },
+    {
+      "paragraph": 8,
+      "start": 157.921,
+      "end": 160.355,
+      "text": "First a little sound went out."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.355,
+      "end": 164.75,
+      "text": "Some of it came back from the wood, and some passed it and went farther."
+    },
+    {
+      "paragraph": 8,
+      "start": 164.75,
+      "end": 168.907,
+      "text": "Before the bat reached the branch, there was time for another call."
+    },
+    {
+      "paragraph": 8,
+      "start": 168.907,
+      "end": 173.75,
+      "text": "What looked like one quick turn from the shore took several short trips for sound."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3d76d45bae985ecdfddb63fdc57972bc9a7637ac7018450b29d9582ebd4d5bef",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "28f739152ca2540376e88c650f72a68cdf46f0734514994e917b673c4b22bb11",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b26362a24be14c2575d6b0b4b4d8bcd93e72a1b1470e306a92d84bfdff3f7d0d",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "69fd37e4958124a2ca7c3b99943f6223b3e43142f99a70a0b437489c4857f48c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "24275a89a61d571f24e2a03547a13df86c596d522a189013451a7a4b2576b17b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8f623b3dfe4c31588774afe51de7e76cc16668daae472d708db244ec5f071421",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d58a8197626faac65f6a59e10001e2620c71c75da97131ce0bdeaa07c490a5c9",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1ad356a1533d506f86bb778f3a50db4b48f4f441712d25ee7e00e97d0c224c4e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "285b80f43903201d9839659630d2c47445dc861e3dbf95dedcea5b34e3b0ad0b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

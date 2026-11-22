@@ -1,0 +1,434 @@
+{
+  "id": "c07-10",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C07-科技与未来/C07-10-语音输入会听错吗/en-narration.txt",
+  "audio": "assets/audio/listening/c07-10.mp3",
+  "subtitles": "assets/audio/listening/c07-10.srt",
+  "duration": 176.664,
+  "humanReviewed": false,
+  "audioSha256": "6d56bed2ee4fe4d14577a17e47b77a43c0b49e19a871fd531eaf6c8bb85e7863",
+  "srtSha256": "b1f0361043589aa022ee793234bfa256c752a08efaf1c6e4d64f0e00b75b7553",
+  "textSha256": "3f78f66771037ae3104bc3007f0d6c8028f17ca80586f694bf5c2d7bf66293e1",
+  "title": {
+    "start": 0.1,
+    "end": 2.694,
+    "text": "Can Voice Typing Get Words Wrong?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.644,
+      "end": 19.723
+    },
+    {
+      "start": 19.723,
+      "end": 38.657
+    },
+    {
+      "start": 38.657,
+      "end": 56.96
+    },
+    {
+      "start": 56.96,
+      "end": 75.407
+    },
+    {
+      "start": 75.407,
+      "end": 95.157
+    },
+    {
+      "start": 95.157,
+      "end": 112.947
+    },
+    {
+      "start": 112.947,
+      "end": 128.644
+    },
+    {
+      "start": 128.644,
+      "end": 145.592
+    },
+    {
+      "start": 145.592,
+      "end": 164.315
+    },
+    {
+      "start": 164.315,
+      "end": 176.539
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.644,
+      "end": 6.394,
+      "text": "You are making bread and your friend is on the way to the shop."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.394,
+      "end": 9.368,
+      "text": "You pick up the phone and use voice typing."
+    },
+    {
+      "paragraph": 0,
+      "start": 9.368,
+      "end": 12.355,
+      "text": "“Can you bring a bag of flour?” you say."
+    },
+    {
+      "paragraph": 0,
+      "start": 12.355,
+      "end": 15.328,
+      "text": "The sentence appears almost at once."
+    },
+    {
+      "paragraph": 0,
+      "start": 15.328,
+      "end": 19.723,
+      "text": "The last word is there, but it is the word for a flower in a garden."
+    },
+    {
+      "paragraph": 1,
+      "start": 19.723,
+      "end": 24.447,
+      "text": "In many kinds of spoken English, flour and flower sound the same."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.447,
+      "end": 29.552,
+      "text": "Even a person listening carefully might need another word to tell which one you meant."
+    },
+    {
+      "paragraph": 1,
+      "start": 29.552,
+      "end": 32.552,
+      "text": "In this sentence, a bag is one clue."
+    },
+    {
+      "paragraph": 1,
+      "start": 32.552,
+      "end": 38.657,
+      "text": "If you were talking about a red flower in a pot, the words around it would point in a different direction."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.657,
+      "end": 42.881,
+      "text": "Voice typing turns an audio signal into written words."
+    },
+    {
+      "paragraph": 2,
+      "start": 42.881,
+      "end": 45.855,
+      "text": "The microphone picks up changing sounds."
+    },
+    {
+      "paragraph": 2,
+      "start": 45.855,
+      "end": 50.302,
+      "text": "The software works out which words are likely to go with those sounds."
+    },
+    {
+      "paragraph": 2,
+      "start": 50.302,
+      "end": 56.96,
+      "text": "It can also use context, the other words and parts of the sentence around the one it is trying to choose."
+    },
+    {
+      "paragraph": 3,
+      "start": 56.96,
+      "end": 62.671,
+      "text": "The words on a screen can look finished even when the software has had to make a difficult choice."
+    },
+    {
+      "paragraph": 3,
+      "start": 62.671,
+      "end": 67.907,
+      "text": "It may show you one spelling without showing the other possibilities it could have chosen."
+    },
+    {
+      "paragraph": 3,
+      "start": 67.907,
+      "end": 71.855,
+      "text": "Both spellings in our example are ordinary English words."
+    },
+    {
+      "paragraph": 3,
+      "start": 71.855,
+      "end": 75.407,
+      "text": "Nothing in the shape of the sentence has to look broken."
+    },
+    {
+      "paragraph": 4,
+      "start": 75.407,
+      "end": 78.157,
+      "text": "Try changing the start of the request."
+    },
+    {
+      "paragraph": 4,
+      "start": 78.157,
+      "end": 79.723,
+      "text": "“I'm making bread."
+    },
+    {
+      "paragraph": 4,
+      "start": 79.723,
+      "end": 81.842,
+      "text": "Can you bring a bag of flour?”"
+    },
+    {
+      "paragraph": 4,
+      "start": 81.842,
+      "end": 83.71,
+      "text": "Now there is another clue."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.71,
+      "end": 88.052,
+      "text": "If the software can use that part too, the choice may be easier."
+    },
+    {
+      "paragraph": 4,
+      "start": 88.052,
+      "end": 91.868,
+      "text": "Some programmes may already get the short request right."
+    },
+    {
+      "paragraph": 4,
+      "start": 91.868,
+      "end": 95.157,
+      "text": "Our mix-up is one way the words can go wrong."
+    },
+    {
+      "paragraph": 5,
+      "start": 95.157,
+      "end": 99.052,
+      "text": "Sometimes the trouble is with what reaches the microphone."
+    },
+    {
+      "paragraph": 5,
+      "start": 99.052,
+      "end": 102.592,
+      "text": "Imagine that the kettle clicks off as you say “at four”."
+    },
+    {
+      "paragraph": 5,
+      "start": 102.592,
+      "end": 108.171,
+      "text": "If very little of the word four comes through, the software may leave part of the message out."
+    },
+    {
+      "paragraph": 5,
+      "start": 108.171,
+      "end": 112.947,
+      "text": "Another person speaking nearby could add a voice at the same time as yours."
+    },
+    {
+      "paragraph": 6,
+      "start": 112.947,
+      "end": 116.355,
+      "text": "A missing time does not always look like a mistake."
+    },
+    {
+      "paragraph": 6,
+      "start": 116.355,
+      "end": 120.802,
+      "text": "Imagine the line left on the screen only says to meet at the library."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.802,
+      "end": 123.618,
+      "text": "It is still a sentence that makes sense."
+    },
+    {
+      "paragraph": 6,
+      "start": 123.618,
+      "end": 128.644,
+      "text": "Your friend could get to the right building and still have no idea when to expect you."
+    },
+    {
+      "paragraph": 7,
+      "start": 128.644,
+      "end": 132.026,
+      "text": "Names can cause a different kind of uncertainty."
+    },
+    {
+      "paragraph": 7,
+      "start": 132.026,
+      "end": 136.342,
+      "text": "Your friend Lou and a person called Lew might say their names alike."
+    },
+    {
+      "paragraph": 7,
+      "start": 136.342,
+      "end": 139.131,
+      "text": "The text has to pick a set of letters."
+    },
+    {
+      "paragraph": 7,
+      "start": 139.131,
+      "end": 145.592,
+      "text": "If you send the note to someone who knows both of them, a misspelling could make them look for the wrong name in a list."
+    },
+    {
+      "paragraph": 8,
+      "start": 145.592,
+      "end": 150.932,
+      "text": "Before the message goes out, look at the part that would matter to the person reading it."
+    },
+    {
+      "paragraph": 8,
+      "start": 150.932,
+      "end": 153.763,
+      "text": "Is the word for baking in the right place?"
+    },
+    {
+      "paragraph": 8,
+      "start": 153.763,
+      "end": 156.616,
+      "text": "Did the time make it into the sentence?"
+    },
+    {
+      "paragraph": 8,
+      "start": 156.616,
+      "end": 160.592,
+      "text": "You can type one correction without speaking the whole thing again."
+    },
+    {
+      "paragraph": 8,
+      "start": 160.592,
+      "end": 164.315,
+      "text": "For the wrong name, you can replace it letter by letter."
+    },
+    {
+      "paragraph": 9,
+      "start": 164.315,
+      "end": 167.0,
+      "text": "Your friend comes in with a paper bag."
+    },
+    {
+      "paragraph": 9,
+      "start": 167.0,
+      "end": 170.75,
+      "text": "This time the word on the bag matches the one on the screen."
+    },
+    {
+      "paragraph": 9,
+      "start": 170.75,
+      "end": 173.513,
+      "text": "The speaking took only a few seconds."
+    },
+    {
+      "paragraph": 9,
+      "start": 173.513,
+      "end": 176.539,
+      "text": "So did reading the line before you sent it."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c43da0db62adc202c921fa64305fff0e76bc02a677b1368735a641b11ad69487",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9a7282e0306375e9f0030706777b98beb47d821f0c4a6cc2040fcb5b77ff5554",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2f44a84a1b72fd1112b4cfd7103b109d42ff8debbe0efff198481618b862907c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "edded2ba6bfc2b6e1772d2b1d9a27518b1b77a6ac38ed0d124a9caae98f542e5",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "345bb5c7cf320d26dcb7d3a139c5c656bace2113d96b8b1b628c5c676d5b7287",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "d16ff1cc1cb98eb4c91ae36748921355cf3aa56ec4e2a567680065929c0276d6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "8ff18c82f3c1569913de7f448f40d66496c488c426b477b0e96461e5e6b583c0",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "c1cec1125bd586cb10bf9e593c26513d2a0da9f25876a6f2ed2410d44837bff7",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "74fe29dc9159643eba6b7a717f071cd019a104a482cfb5fbff3394eec724f034",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "46ea2ffb4289f070ec5f5737b1e37089b383a9ef0c05fbd76cc60bde9922d56c",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

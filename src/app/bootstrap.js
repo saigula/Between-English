@@ -169,6 +169,7 @@ export async function bootstrap() {
         ? "停止重复这段"
         : "重复这段";
       $("audio-status").textContent = status.message;
+      showSeekMarks();
       if (route?.name === "room" && chapter?.id === status.chapter.id)
         updateRoomPlayback(
           $("main"),
@@ -276,6 +277,24 @@ export async function bootstrap() {
         : "smooth",
     });
   }
+  // 手机上先听页不再画声纹，未听懂标记改画在播放条的进度条上（桌面隐藏）。
+  function showSeekMarks() {
+    const box = $("seek-marks");
+    const c = playback?.chapter;
+    const s = c && route?.name === "room" && state.sessions[c.id];
+    const total = c?.duration || 1;
+    const key = s ? `${c.id}:${JSON.stringify(s.marks || [])}` : "";
+    if (box.dataset.key === key) return;
+    box.dataset.key = key;
+    box.innerHTML = s
+      ? (s.marks || [])
+          .map(
+            (m) =>
+              `<b style="--a:${Math.max(0, Math.min(1, m.start / total)).toFixed(4)};--b:${Math.max(0, Math.min(1, m.end / total)).toFixed(4)}"></b>`,
+          )
+          .join("")
+      : "";
+  }
   let unmountPage = () => {};
   function render() {
     unmountPage();
@@ -375,6 +394,7 @@ export async function bootstrap() {
       );
     if (route.name === "commute" && playback?.chapter?.id === chapter?.id)
       updateCommute(playback);
+    showSeekMarks();
     // 换页后页脚高度与类名都变了，按新页面重新让位给浮动播放器。
     dock.fitFooter();
     document.title = `${chapter?.titleZh || { welcome: "听一个故事", colors: "色谱", commute: "行舟", library: "书斋", catalog: "万卷", notebook: "札记", about: "关于句间" }[route.name] || "页面未找到"} · 句间 Between`;
@@ -468,7 +488,7 @@ export async function bootstrap() {
     if (route.name === "commute" && chapter) {
       const s = sessionFor(state, chapter.id);
       state.active = chapter.id;
-      commuteText = false;
+      // 唱片与原文视图在本次打开期间记住上次的选择。
       player.load(chapter, s.position);
       save();
     }
@@ -987,6 +1007,13 @@ export async function bootstrap() {
       const root = $("main").querySelector(".commute-player");
       root?.classList.toggle("show-text", commuteText);
       $("cp-disc")?.setAttribute("aria-expanded", String(commuteText));
+      $("cp-view")?.setAttribute("aria-pressed", String(commuteText));
+      // 手机上原文视图刚显示出来，立刻把当前句放到中间。
+      const lyrics = $("cp-lyrics");
+      const line = lyrics?.querySelector("li.is-current");
+      if (commuteText && line)
+        lyrics.scrollTop =
+          line.offsetTop - lyrics.clientHeight / 2 + line.offsetHeight / 2;
     },
     "commute-mark": () => {
       if (route.name !== "commute" || !chapter) return;
@@ -1125,10 +1152,13 @@ export async function bootstrap() {
       showFerry(board, true);
       $(`ferry-${board}`).querySelector("a")?.focus({ preventScroll: true });
     },
-    export: () => {
+    export: async () => {
       player.flush();
-      download("between-backup.json", JSON.stringify(state, null, 2));
-      if (recorder.state.records.length)
+      const exported = await download(
+        "between-backup.json",
+        JSON.stringify(state, null, 2),
+      );
+      if (exported && recorder.state.records.length)
         notify("听读记录已导出；背诵录音请在背诵页分别下载。 ");
     },
     "export-notes": async () => {

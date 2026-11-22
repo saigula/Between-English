@@ -30,7 +30,7 @@
 
 ## 吉祥物「墨墨」
 
-一滴会听的墨，朱砂色脸颊。`src/shared/mascot.js` 提供六种姿势：point（手指对准按钮，按钮被悬停时按下去）、wave、carry（双手托着物件，`mascotCarrying`）、lie（躺在旋转的光盘上随之转动）、peek（扒着边缘探头）、listen（戴耳机摇摆）。全部为装饰（`aria-hidden`），眼睛跟随鼠标或最后一次触碰的位置，点一下会转圈（`src/app/mascot.js`）。页脚可以「让墨墨休息」，选择保存在记录的 `prefs.mascot`。正式小程序／App 建议把同一套向量姿势导出为 Lottie。
+一滴会听的墨，朱砂色脸颊。`src/shared/mascot.js` 提供六种姿势：point（手指对准按钮，按钮被悬停时按下去）、wave、carry（双手托着物件，`mascotCarrying`）、lie（躺在旋转的光盘上随之转动）、peek（扒着边缘探头）、listen（戴耳机摇摆）。全部为装饰（`aria-hidden`），眼睛跟随鼠标或最后一次触碰的位置，点一下会转圈（`src/app/mascot.js`）。页脚可以「让墨墨休息」，选择保存在记录的 `prefs.mascot`。
 
 ## 记录
 

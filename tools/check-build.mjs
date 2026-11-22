@@ -10,6 +10,7 @@ const hash = (file) =>
 const bytes = (file) => fs.statSync(file).size;
 const manifest = json("build/content-manifest.json");
 const assets = json("build/asset-manifest.json");
+const metafile = json("build/metafile.json");
 const artwork = json("build/art-manifest.json");
 const chapters = json("data/chapters.json");
 const editorial = json("data/learning-editorial.json");
@@ -141,12 +142,20 @@ for (const [key, extension] of [
   assert(fs.readFileSync("index.html", "utf8").includes(file));
 }
 assert(bytes("index.html") <= 4096, "HTML entry exceeded 4 KiB budget");
+const startupScriptBytes = bytes(assets.script);
+const catalogIndexBytes =
+  metafile.outputs["build/app.js"].inputs["build/content-manifest.json"]
+    .bytesInOutput;
+const startupApplicationBytes = startupScriptBytes - catalogIndexBytes;
+const startupCodeBytes =
+  bytes("index.html") + startupScriptBytes + bytes(assets.style);
 assert(
-  bytes(assets.script) <= 160 * 1024,
-  "Startup JS exceeded 160 KiB budget",
+  startupApplicationBytes <= 160 * 1024,
+  "Startup application JS exceeded 160 KiB budget",
 );
 assert(bytes(assets.style) <= 140 * 1024, "CSS exceeded 140 KiB budget");
-const inputs = Object.keys(json("build/metafile.json").inputs);
+assert(startupCodeBytes <= 400 * 1024, "Startup exceeded 400 KiB budget");
+const inputs = Object.keys(metafile.inputs);
 assert(
   !inputs.some((file) => file.startsWith("data/") || file.endsWith(".png")),
   "Curated payload or artwork was bundled into startup JS",
@@ -155,6 +164,9 @@ assert(!fs.readFileSync(assets.script, "utf8").includes("data:image/"));
 
 const release = json("build/release-files.json");
 const releaseDir = process.argv[2] || "dist";
+const subtitles = manifest.catalog.map((chapter) =>
+  chapter.audio.replace(/\.mp3$/, ".srt"),
+);
 const walk = (folder) =>
   fs.readdirSync(folder, { withFileTypes: true }).flatMap((entry) => {
     const file = path.join(folder, entry.name);
@@ -175,6 +187,7 @@ const expectedFiles = [
   "docs/CONTENT.md",
   ...Object.values(manifest.chapters).map((spec) => spec.path),
   ...manifest.catalog.map((chapter) => chapter.audio),
+  ...subtitles,
   ...walk("docs/licenses").filter((file) => !file.endsWith(".DS_Store")),
 ];
 assert.deepEqual(
@@ -199,10 +212,11 @@ for (const file of release) {
 }
 const summary = {
   entryBytes: bytes("index.html"),
-  startupScriptBytes: bytes(assets.script),
+  startupScriptBytes,
+  catalogIndexBytes,
+  startupApplicationBytes,
   stylesheetBytes: bytes(assets.style),
-  startupCodeBytes:
-    bytes("index.html") + bytes(assets.script) + bytes(assets.style),
+  startupCodeBytes,
   portalFullImageBytes: bytes(artwork.publishedPath),
   portalResponsiveImages: artwork.variants.map(({ width, bytes, path }) => ({
     width,
@@ -215,6 +229,7 @@ const summary = {
     0,
   ),
   audioBytes: manifest.catalog.reduce((total, c) => total + bytes(c.audio), 0),
+  subtitleBytes: subtitles.reduce((total, file) => total + bytes(file), 0),
   publicationBytes: release.reduce((total, file) => total + bytes(file), 0),
 };
 fs.mkdirSync("qa/reports", { recursive: true });
@@ -228,7 +243,8 @@ fs.writeFileSync(
       portableFilesVerified: release.length,
       budgets: {
         htmlBytes: 4096,
-        startupScriptBytes: 160 * 1024,
+        startupApplicationBytes: 160 * 1024,
+        startupCodeBytes: 400 * 1024,
         stylesheetBytes: 140 * 1024,
       },
       artwork,

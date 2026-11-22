@@ -467,6 +467,10 @@ body[data-playing="true"] .transport-disc {
   cursor: default;
 }
 /* Chapter map: real marks and the playhead; shrinks, then hides, so the page never scrolls. */
+/* 手机先听页预留的空位（声纹在手机上移除）；桌面不显示。 */
+.listen-slot {
+  display: none;
+}
 .listen-map {
   grid-column: 1 / -1;
   min-height: 0;

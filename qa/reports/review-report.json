@@ -8,30 +8,30 @@
         {
           "path": "/index.html",
           "requestBodySize": 0,
-          "requestHeadersSize": 749,
+          "requestHeadersSize": 759,
           "responseBodySize": 1048,
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.3673df79ef5c9f9c.css",
+          "path": "/build/app.ccb4096b83d9e912.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 128344,
+          "responseBodySize": 130988,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.f96235f5fa78af14.js",
+          "path": "/build/app.93bd7e2bd8181bf7.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 147194,
+          "responseBodySize": 221167,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 276586,
+      "landingResponseBodyBytes": 353203,
       "landingBudgetBytes": 409600,
-      "landingResponseBytesWithHeaders": 277222,
-      "textVisibleMs": 93,
+      "landingResponseBytesWithHeaders": 353839,
+      "textVisibleMs": 82,
       "roomRequests": [
         {
           "path": "/build/content/c04-19.49077aeaffad65f7.js",
@@ -54,31 +54,31 @@
           "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.143d1d94241ac8af.js",
+          "path": "/build/content/dictionary.ff6f08b1e6518b75.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1541943,
+              "responseBodySize": 2165953,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1541943,
-              "encodedBodyBytes": 1541943,
+              "decodedBodyBytes": 2165953,
+              "encodedBodyBytes": 2165953,
               "complete": true,
-              "encodedResponseBytes": 1542161
+              "encodedResponseBytes": 2166171
             }
           ],
-          "assetBytes": 1541943
+          "assetBytes": 2165953
         },
         {
           "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 589824,
+              "decodedBodyBytes": 131072,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -94,32 +94,32 @@
       "deviceScaleFactor": 1,
       "landingRequests": [
         {
+          "path": "/build/app.ccb4096b83d9e912.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 130988,
+          "responseHeadersSize": 210
+        },
+        {
           "path": "/index.html",
           "requestBodySize": 0,
-          "requestHeadersSize": 749,
+          "requestHeadersSize": 759,
           "responseBodySize": 1048,
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.3673df79ef5c9f9c.css",
-          "requestBodySize": 0,
-          "requestHeadersSize": 649,
-          "responseBodySize": 128344,
-          "responseHeadersSize": 210
-        },
-        {
-          "path": "/build/app.f96235f5fa78af14.js",
+          "path": "/build/app.93bd7e2bd8181bf7.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 147194,
+          "responseBodySize": 221167,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 276586,
+      "landingResponseBodyBytes": 353203,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 277222,
-      "textVisibleMs": 86,
+      "landingResponseBytesWithHeaders": 353839,
+      "textVisibleMs": 81,
       "roomRequests": [
         {
           "path": "/build/content/c04-19.49077aeaffad65f7.js",
@@ -142,31 +142,31 @@
           "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.143d1d94241ac8af.js",
+          "path": "/build/content/dictionary.ff6f08b1e6518b75.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1541943,
+              "responseBodySize": 2165953,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1541943,
-              "encodedBodyBytes": 1541943,
+              "decodedBodyBytes": 2165953,
+              "encodedBodyBytes": 2165953,
               "complete": true,
-              "encodedResponseBytes": 1542161
+              "encodedResponseBytes": 2166171
             }
           ],
-          "assetBytes": 1541943
+          "assetBytes": 2165953
         },
         {
           "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1048576,
+              "decodedBodyBytes": 65536,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -184,30 +184,30 @@
         {
           "path": "/index.html",
           "requestBodySize": 0,
-          "requestHeadersSize": 749,
+          "requestHeadersSize": 759,
           "responseBodySize": 1048,
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.3673df79ef5c9f9c.css",
+          "path": "/build/app.ccb4096b83d9e912.css",
           "requestBodySize": 0,
           "requestHeadersSize": 649,
-          "responseBodySize": 128344,
+          "responseBodySize": 130988,
           "responseHeadersSize": 210
         },
         {
-          "path": "/build/app.f96235f5fa78af14.js",
+          "path": "/build/app.93bd7e2bd8181bf7.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 147194,
+          "responseBodySize": 221167,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 276586,
+      "landingResponseBodyBytes": 353203,
       "landingBudgetBytes": 819200,
-      "landingResponseBytesWithHeaders": 277222,
-      "textVisibleMs": 89,
+      "landingResponseBytesWithHeaders": 353839,
+      "textVisibleMs": 78,
       "roomRequests": [
         {
           "path": "/build/content/c04-19.49077aeaffad65f7.js",
@@ -230,31 +230,31 @@
           "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.143d1d94241ac8af.js",
+          "path": "/build/content/dictionary.ff6f08b1e6518b75.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1541943,
+              "responseBodySize": 2165953,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1541943,
-              "encodedBodyBytes": 1541943,
+              "decodedBodyBytes": 2165953,
+              "encodedBodyBytes": 2165953,
               "complete": true,
-              "encodedResponseBytes": 1542161
+              "encodedResponseBytes": 2166171
             }
           ],
-          "assetBytes": 1541943
+          "assetBytes": 2165953
         },
         {
           "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 393216,
+              "decodedBodyBytes": 262144,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -270,32 +270,32 @@
       "deviceScaleFactor": 3,
       "landingRequests": [
         {
+          "path": "/build/app.ccb4096b83d9e912.css",
+          "requestBodySize": 0,
+          "requestHeadersSize": 649,
+          "responseBodySize": 130988,
+          "responseHeadersSize": 210
+        },
+        {
           "path": "/index.html",
           "requestBodySize": 0,
-          "requestHeadersSize": 749,
+          "requestHeadersSize": 759,
           "responseBodySize": 1048,
           "responseHeadersSize": 209
         },
         {
-          "path": "/build/app.3673df79ef5c9f9c.css",
-          "requestBodySize": 0,
-          "requestHeadersSize": 649,
-          "responseBodySize": 128344,
-          "responseHeadersSize": 210
-        },
-        {
-          "path": "/build/app.f96235f5fa78af14.js",
+          "path": "/build/app.93bd7e2bd8181bf7.js",
           "requestBodySize": 0,
           "requestHeadersSize": 634,
-          "responseBodySize": 147194,
+          "responseBodySize": 221167,
           "responseHeadersSize": 217
         }
       ],
       "serverSupportsByteRanges": true,
-      "landingResponseBodyBytes": 276586,
+      "landingResponseBodyBytes": 353203,
       "landingBudgetBytes": 1536000,
-      "landingResponseBytesWithHeaders": 277222,
-      "textVisibleMs": 80,
+      "landingResponseBytesWithHeaders": 353839,
+      "textVisibleMs": 75,
       "roomRequests": [
         {
           "path": "/build/content/c04-19.49077aeaffad65f7.js",
@@ -318,31 +318,31 @@
           "assetBytes": 23250
         },
         {
-          "path": "/build/content/dictionary.143d1d94241ac8af.js",
+          "path": "/build/content/dictionary.ff6f08b1e6518b75.js",
           "completedResponseSizes": [
             {
               "requestBodySize": 0,
               "requestHeadersSize": 649,
-              "responseBodySize": 1541943,
+              "responseBodySize": 2165953,
               "responseHeadersSize": 218
             }
           ],
           "observedTransfers": [
             {
-              "decodedBodyBytes": 1541943,
-              "encodedBodyBytes": 1541943,
+              "decodedBodyBytes": 2165953,
+              "encodedBodyBytes": 2165953,
               "complete": true,
-              "encodedResponseBytes": 1542161
+              "encodedResponseBytes": 2166171
             }
           ],
-          "assetBytes": 1541943
+          "assetBytes": 2165953
         },
         {
           "path": "/assets/audio/listening/c04-19.mp3",
           "completedResponseSizes": null,
           "observedTransfers": [
             {
-              "decodedBodyBytes": 589824,
+              "decodedBodyBytes": 131072,
               "encodedBodyBytes": 0,
               "complete": false
             }
@@ -789,7 +789,7 @@
     },
     {
       "case": "320x568/catalog",
-      "textPairs": 19,
+      "textPairs": 136,
       "minimumRatio": 5.6
     },
     {
@@ -869,7 +869,7 @@
     },
     {
       "case": "390x844/catalog",
-      "textPairs": 19,
+      "textPairs": 136,
       "minimumRatio": 5.6
     },
     {
@@ -949,7 +949,7 @@
     },
     {
       "case": "667x375/catalog",
-      "textPairs": 22,
+      "textPairs": 139,
       "minimumRatio": 5.6
     },
     {

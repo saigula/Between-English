@@ -1,0 +1,414 @@
+{
+  "id": "c08-10",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C08-艺术与创意/C08-10-为什么漫画要分格/en-narration.txt",
+  "audio": "assets/audio/listening/c08-10.mp3",
+  "subtitles": "assets/audio/listening/c08-10.srt",
+  "duration": 169.632,
+  "humanReviewed": false,
+  "audioSha256": "82126cebf0222edcf33a09eb5056453cc80160b953891acbc86b92a7454237bf",
+  "srtSha256": "7586824fd0e86b33534988127bc910655ff4fa94a26e727a1c5d87bb450ed4ff",
+  "textSha256": "03a56e4f03e67e76ec11c40412f728d6019695938f105c8284045a4ca87c01da",
+  "title": {
+    "start": 0.1,
+    "end": 2.457,
+    "text": "Why Do Comics Use Panels?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.407,
+      "end": 21.144
+    },
+    {
+      "start": 21.144,
+      "end": 38.776
+    },
+    {
+      "start": 38.776,
+      "end": 57.789
+    },
+    {
+      "start": 57.789,
+      "end": 78.368
+    },
+    {
+      "start": 78.368,
+      "end": 96.631
+    },
+    {
+      "start": 96.631,
+      "end": 115.131
+    },
+    {
+      "start": 115.131,
+      "end": 132.631
+    },
+    {
+      "start": 132.631,
+      "end": 151.671
+    },
+    {
+      "start": 151.671,
+      "end": 169.552
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.407,
+      "end": 6.907,
+      "text": "In the first picture, Mara is putting out fruit on a market stall."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.907,
+      "end": 11.789,
+      "text": "She sets an orange on a bare part of the table while she opens a paper bag."
+    },
+    {
+      "paragraph": 0,
+      "start": 11.789,
+      "end": 14.315,
+      "text": "There are other oranges in a box."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.315,
+      "end": 17.842,
+      "text": "This one is on its own, quite close to the edge."
+    },
+    {
+      "paragraph": 0,
+      "start": 17.842,
+      "end": 21.144,
+      "text": "A small box of lines frames the whole moment."
+    },
+    {
+      "paragraph": 1,
+      "start": 21.144,
+      "end": 24.09,
+      "text": "The next picture shows less of the stall."
+    },
+    {
+      "paragraph": 1,
+      "start": 24.09,
+      "end": 28.434,
+      "text": "You see the pale edge of the table and the orange rolling towards it."
+    },
+    {
+      "paragraph": 1,
+      "start": 28.434,
+      "end": 31.513,
+      "text": "There is a little space left before the drop."
+    },
+    {
+      "paragraph": 1,
+      "start": 31.513,
+      "end": 34.052,
+      "text": "The open bag is gone from view."
+    },
+    {
+      "paragraph": 1,
+      "start": 34.052,
+      "end": 38.776,
+      "text": "You can almost feel how long you would have to put out a hand if you were standing there."
+    },
+    {
+      "paragraph": 2,
+      "start": 38.776,
+      "end": 44.078,
+      "text": "In the last picture, the person from the next stall is bending down by the table."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.078,
+      "end": 47.46,
+      "text": "His hand holds the orange at the level of his knee."
+    },
+    {
+      "paragraph": 2,
+      "start": 47.46,
+      "end": 51.723,
+      "text": "Mara is looking over with the bag still open in both hands."
+    },
+    {
+      "paragraph": 2,
+      "start": 51.723,
+      "end": 54.921,
+      "text": "There is an empty bit of ground beside his shoe."
+    },
+    {
+      "paragraph": 2,
+      "start": 54.921,
+      "end": 57.789,
+      "text": "The orange has come to rest in his hand."
+    },
+    {
+      "paragraph": 3,
+      "start": 57.789,
+      "end": 61.828,
+      "text": "Those three pictures could sit next to one another on a page."
+    },
+    {
+      "paragraph": 3,
+      "start": 61.828,
+      "end": 65.234,
+      "text": "Each picture inside a frame is called a panel."
+    },
+    {
+      "paragraph": 3,
+      "start": 65.234,
+      "end": 68.934,
+      "text": "In this strip, you start on the left and read across."
+    },
+    {
+      "paragraph": 3,
+      "start": 68.934,
+      "end": 73.842,
+      "text": "By the time you reach the last panel, you understand what happened to the orange."
+    },
+    {
+      "paragraph": 3,
+      "start": 73.842,
+      "end": 78.368,
+      "text": "You could describe its fall even though the picture of it in the air is missing."
+    },
+    {
+      "paragraph": 4,
+      "start": 78.368,
+      "end": 83.723,
+      "text": "The small white space between two panels is a place where you can pick up the next part."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.723,
+      "end": 86.5,
+      "text": "You saw the orange just about to fall."
+    },
+    {
+      "paragraph": 4,
+      "start": 86.5,
+      "end": 89.434,
+      "text": "Then you saw somebody holding it low down."
+    },
+    {
+      "paragraph": 4,
+      "start": 89.434,
+      "end": 91.96,
+      "text": "Your mind can join those points."
+    },
+    {
+      "paragraph": 4,
+      "start": 91.96,
+      "end": 96.631,
+      "text": "The artist can leave out the short journey between the table and that hand."
+    },
+    {
+      "paragraph": 5,
+      "start": 96.631,
+      "end": 98.96,
+      "text": "What if you drew one more picture?"
+    },
+    {
+      "paragraph": 5,
+      "start": 98.96,
+      "end": 104.302,
+      "text": "The orange could hang in midair with the table above it and the man's hand coming in below."
+    },
+    {
+      "paragraph": 5,
+      "start": 104.302,
+      "end": 108.092,
+      "text": "That would let the reader see how close he came to catching it."
+    },
+    {
+      "paragraph": 5,
+      "start": 108.092,
+      "end": 112.223,
+      "text": "It could also make the strip feel as if that fall lasts longer."
+    },
+    {
+      "paragraph": 5,
+      "start": 112.223,
+      "end": 115.131,
+      "text": "The reader would have one more place to stop."
+    },
+    {
+      "paragraph": 6,
+      "start": 115.131,
+      "end": 118.973,
+      "text": "You could also keep three panels and change the second one."
+    },
+    {
+      "paragraph": 6,
+      "start": 118.973,
+      "end": 122.631,
+      "text": "Make it wide and show more of the path along the table."
+    },
+    {
+      "paragraph": 6,
+      "start": 122.631,
+      "end": 127.276,
+      "text": "Let the orange sit at the far end of the frame with a bit of air ahead of it."
+    },
+    {
+      "paragraph": 6,
+      "start": 127.276,
+      "end": 132.631,
+      "text": "The width gives you a way to hold the moment before the reader can see what happens next."
+    },
+    {
+      "paragraph": 7,
+      "start": 132.631,
+      "end": 135.302,
+      "text": "The face can wait for the final panel."
+    },
+    {
+      "paragraph": 7,
+      "start": 135.302,
+      "end": 140.945,
+      "text": "In that picture, Mara can open her mouth as if she has only now noticed what went on."
+    },
+    {
+      "paragraph": 7,
+      "start": 140.945,
+      "end": 145.421,
+      "text": "Her hands are still holding the bag exactly where they were at the start."
+    },
+    {
+      "paragraph": 7,
+      "start": 145.421,
+      "end": 148.644,
+      "text": "A little movement has taken place on the table."
+    },
+    {
+      "paragraph": 7,
+      "start": 148.644,
+      "end": 151.671,
+      "text": "It happened while she was holding a bag open."
+    },
+    {
+      "paragraph": 8,
+      "start": 151.671,
+      "end": 154.315,
+      "text": "Look once more at the last picture."
+    },
+    {
+      "paragraph": 8,
+      "start": 154.315,
+      "end": 158.473,
+      "text": "You can see that the orange is there because someone put his hand out."
+    },
+    {
+      "paragraph": 8,
+      "start": 158.473,
+      "end": 161.934,
+      "text": "The little patch of empty ground under it matters now."
+    },
+    {
+      "paragraph": 8,
+      "start": 161.934,
+      "end": 165.118,
+      "text": "You were waiting for the orange to hit that spot."
+    },
+    {
+      "paragraph": 8,
+      "start": 165.118,
+      "end": 169.552,
+      "text": "The reader gets to see the hand and the spot in the same quiet frame."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "6d599a8583e0cc77be9111cc217c2716c5121e454571259d04756864d434d97b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b56c817e2cca99c1a1a7d082f94900d435717f3707479d4b144a8e1e7605608e",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "da7d606c9f86222d3423dc3fee39dc7cf70fc2d5c79b5d646fd34b599c8989ae",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "bb496540f7125e19e5f1c4fa6757c4942824263787e96d24751c394041db471f",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "1769fe110cdeb96a4ec4c47a54444aa6bbb65588f78f58c6f78da0a012033414",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "472a43b29664566524c009e4e7fbee95a2dcb5de01beb38fa275a0c4981d2a2d",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "fe0de3813dc77d37694aa11e64eb8896e05a1c2def5aa4ef82a2e4581d3fa2b9",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "b79bdbd830048f952089695819921c8b4153d460a5e179ad319b1063d81f9834",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "90ccdf609d12cbc0516233a060e440f4a8bd8595c1db069417aafe2609d60894",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

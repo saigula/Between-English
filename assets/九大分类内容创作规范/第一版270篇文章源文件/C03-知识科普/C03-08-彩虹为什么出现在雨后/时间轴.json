@@ -1,0 +1,410 @@
+{
+  "id": "c03-08",
+  "method": "edge-tts sentence subtitles (SRT) matched to source words",
+  "model": "edge-tts 7.3.1 en-GB-SoniaNeural -5%",
+  "source": "assets/九大分类内容创作规范/第一版270篇文章源文件/C03-知识科普/C03-08-彩虹为什么出现在雨后/en-narration.txt",
+  "audio": "assets/audio/listening/c03-08.mp3",
+  "subtitles": "assets/audio/listening/c03-08.srt",
+  "duration": 174.984,
+  "humanReviewed": false,
+  "audioSha256": "9e89dc2f42b92c5353d678113711e87081058fbe3e7b9d80f4a897e661f4c4a0",
+  "srtSha256": "f52b9a975244be004842381092d284f9b130fc0a79aee4d86955b2095b19bb6f",
+  "textSha256": "92505251223678a3d6deff083e690b642661aa72416715925a8346bddcfcae38",
+  "title": {
+    "start": 0.1,
+    "end": 2.839,
+    "text": "Why Do Rainbows Appear After Rain?"
+  },
+  "paragraphs": [
+    {
+      "start": 2.789,
+      "end": 17.71
+    },
+    {
+      "start": 17.71,
+      "end": 34.5
+    },
+    {
+      "start": 34.5,
+      "end": 52.353
+    },
+    {
+      "start": 52.353,
+      "end": 70.46
+    },
+    {
+      "start": 70.46,
+      "end": 87.592
+    },
+    {
+      "start": 87.592,
+      "end": 106.96
+    },
+    {
+      "start": 106.96,
+      "end": 124.921
+    },
+    {
+      "start": 124.921,
+      "end": 141.736
+    },
+    {
+      "start": 141.736,
+      "end": 159.789
+    },
+    {
+      "start": 159.789,
+      "end": 174.881
+    }
+  ],
+  "sentences": [
+    {
+      "paragraph": 0,
+      "start": 2.789,
+      "end": 6.25,
+      "text": "Rain is still falling on the far side of the park."
+    },
+    {
+      "paragraph": 0,
+      "start": 6.25,
+      "end": 10.973,
+      "text": "On the path where you are standing, a patch of sunlight has reached the grass."
+    },
+    {
+      "paragraph": 0,
+      "start": 10.973,
+      "end": 14.592,
+      "text": "You turn and see a stripe of colour above the trees."
+    },
+    {
+      "paragraph": 0,
+      "start": 14.592,
+      "end": 17.71,
+      "text": "The air in front of you is still full of rain."
+    },
+    {
+      "paragraph": 1,
+      "start": 17.71,
+      "end": 23.118,
+      "text": "A rainbow often appears when rain is moving away and sunlight reaches the drops."
+    },
+    {
+      "paragraph": 1,
+      "start": 23.118,
+      "end": 26.065,
+      "text": "It can appear while the rain is still falling."
+    },
+    {
+      "paragraph": 1,
+      "start": 26.065,
+      "end": 29.197,
+      "text": "You need the light and the drops at the same time."
+    },
+    {
+      "paragraph": 1,
+      "start": 29.197,
+      "end": 34.5,
+      "text": "You also need to be in a place where some of the light can come from the drops to your eyes."
+    },
+    {
+      "paragraph": 2,
+      "start": 34.5,
+      "end": 36.921,
+      "text": "Look down at the path for a clue."
+    },
+    {
+      "paragraph": 2,
+      "start": 36.921,
+      "end": 41.328,
+      "text": "If your shadow lies in front of you, the sun is behind your back."
+    },
+    {
+      "paragraph": 2,
+      "start": 41.328,
+      "end": 44.789,
+      "text": "Now look up past the shadow, towards the rain."
+    },
+    {
+      "paragraph": 2,
+      "start": 44.789,
+      "end": 48.276,
+      "text": "That is the side of the sky where a rainbow can appear."
+    },
+    {
+      "paragraph": 2,
+      "start": 48.276,
+      "end": 52.353,
+      "text": "Turn around, and you are facing a different part of the sky."
+    },
+    {
+      "paragraph": 3,
+      "start": 52.353,
+      "end": 55.868,
+      "text": "Imagine a little of the sunlight entering one drop."
+    },
+    {
+      "paragraph": 3,
+      "start": 55.868,
+      "end": 59.723,
+      "text": "The light bends as it passes from the air into the water."
+    },
+    {
+      "paragraph": 3,
+      "start": 59.723,
+      "end": 64.592,
+      "text": "Some of it turns back after reaching the inside of the far side of the drop."
+    },
+    {
+      "paragraph": 3,
+      "start": 64.592,
+      "end": 70.46,
+      "text": "It bends again on its way out, then travels back towards the side where the sunlight came from."
+    },
+    {
+      "paragraph": 4,
+      "start": 70.46,
+      "end": 73.157,
+      "text": "Sunlight contains many colours."
+    },
+    {
+      "paragraph": 4,
+      "start": 73.157,
+      "end": 78.513,
+      "text": "In the drop, the light of one colour bends a little differently from the light of another."
+    },
+    {
+      "paragraph": 4,
+      "start": 78.513,
+      "end": 83.21,
+      "text": "Some red light may come back towards you from a drop high above the trees."
+    },
+    {
+      "paragraph": 4,
+      "start": 83.21,
+      "end": 87.592,
+      "text": "You can see other colours from drops in slightly different places."
+    },
+    {
+      "paragraph": 5,
+      "start": 87.592,
+      "end": 90.96,
+      "text": "There are many drops in the right places at once."
+    },
+    {
+      "paragraph": 5,
+      "start": 90.96,
+      "end": 94.394,
+      "text": "Seen together, their light makes a curved band."
+    },
+    {
+      "paragraph": 5,
+      "start": 94.394,
+      "end": 97.736,
+      "text": "In the main rainbow, red is on the outer edge."
+    },
+    {
+      "paragraph": 5,
+      "start": 97.736,
+      "end": 101.248,
+      "text": "Towards the inner edge are colours nearer violet."
+    },
+    {
+      "paragraph": 5,
+      "start": 101.248,
+      "end": 106.96,
+      "text": "As the rain moves, new drops can send light back from almost the same part of the sky."
+    },
+    {
+      "paragraph": 6,
+      "start": 106.96,
+      "end": 113.328,
+      "text": "If the shadow of a cloud reaches the far side of the park, the far side of the park can still be wet."
+    },
+    {
+      "paragraph": 6,
+      "start": 113.328,
+      "end": 116.46,
+      "text": "There may be as many drops as a moment ago."
+    },
+    {
+      "paragraph": 6,
+      "start": 116.46,
+      "end": 120.092,
+      "text": "The direct light that made them bright has been cut off."
+    },
+    {
+      "paragraph": 6,
+      "start": 120.092,
+      "end": 124.921,
+      "text": "The rainbow can disappear even as you keep looking at the same group of trees."
+    },
+    {
+      "paragraph": 7,
+      "start": 124.921,
+      "end": 127.973,
+      "text": "The place you stand is part of what you see."
+    },
+    {
+      "paragraph": 7,
+      "start": 127.973,
+      "end": 132.565,
+      "text": "If you take a few steps, different drops can send you the right light."
+    },
+    {
+      "paragraph": 7,
+      "start": 132.565,
+      "end": 136.605,
+      "text": "Another person may see almost the same arc from beside you."
+    },
+    {
+      "paragraph": 7,
+      "start": 136.605,
+      "end": 141.736,
+      "text": "The two of you can be receiving light from different drops in the same patch of rain."
+    },
+    {
+      "paragraph": 8,
+      "start": 141.736,
+      "end": 146.368,
+      "text": "You can sometimes see a little band of colour in a fine spray in a garden."
+    },
+    {
+      "paragraph": 8,
+      "start": 146.368,
+      "end": 150.144,
+      "text": "Stand with the sun behind you and look towards the spray."
+    },
+    {
+      "paragraph": 8,
+      "start": 150.144,
+      "end": 155.526,
+      "text": "A small part of the colour may be close to the ground, with grass on the other side of it."
+    },
+    {
+      "paragraph": 8,
+      "start": 155.526,
+      "end": 159.789,
+      "text": "A set of drops in bright light is enough to give you a place to look."
+    },
+    {
+      "paragraph": 9,
+      "start": 159.789,
+      "end": 165.894,
+      "text": "The next time rain leaves one end of the park brighter than the other, try to find your shadow first."
+    },
+    {
+      "paragraph": 9,
+      "start": 165.894,
+      "end": 169.5,
+      "text": "It points into the part of the sky where you need drops."
+    },
+    {
+      "paragraph": 9,
+      "start": 169.5,
+      "end": 174.881,
+      "text": "If there is an arc above the trees, the light has come back from there to where you are standing."
+    }
+  ],
+  "paragraphReviews": [
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "4108b7670fa820b216cf99dd9347f0c4fa6aed4bdcc92edf04787572f6b0e321",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "f430c9139a6ed0f10070935626de789b8a9a2a58d6e27c526f421355ef8ba664",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "2c43f63f05bb015b28f4fbf9365fadf32e967f53395bedc8f32f91a9e7c60602",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "3abe1e66effae453b74ff3e11d9ec0d7f114860de65917666fd764e6997d6b37",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "09b463c470a8f10c9f990ea8add84912a5e078bdf20187be0112cbe39473b845",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "7f99228c9adcf5ef66e9241fe12aeba15c3918b215c33c674be1089d4543a54b",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "48031768350a95faf35deeadaad0b511de9a187bcb1e0eb767f48b17cf54b269",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "0f728b0174a34efe4c8c5e6e2eeccd4bce6b50f3e025424d744235a18860c244",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "20b3120b0c4439c07ddb5bc244ce581d593ce5ac233756abd15b145888a806e6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    },
+    {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "version": "review-2026-10-03-v1",
+      "boundaryToleranceSeconds": 0.25,
+      "rangeSha256": "9cb24ca7ef291f3d268c4fbac8c0aa6adfd41afc257d7e031ac187227ea80aa6",
+      "firstWordComplete": null,
+      "lastWordComplete": null
+    }
+  ]
+}

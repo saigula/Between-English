@@ -66,7 +66,7 @@ with sync_playwright() as p:
   assert page.locator('#word-content .word-definition').inner_text()==DICTIONARY[key]['definition']
  def word_mode():
   if page.locator('#word-mode').get_attribute('aria-pressed')=='false':page.locator('#word-mode').click()
- companion_ranges=0;recommended_played=0;companion_switches=0;synced_paragraphs=0;meaning_paragraphs=0
+ companion_ranges=0;recommended_played=0;companion_switches=0;synced_paragraphs=0;meaning_paragraphs=0;synced_commute_chapters=0
  page.goto(url);page.wait_for_selector('.landing-hero')
  assert page.locator('main .primary').count()==1
  assert page.evaluate(f"localStorage.getItem('{KEY}')") is None
@@ -98,9 +98,10 @@ with sync_playwright() as p:
  assert page.locator('[data-catalog-view="list"] .chapter-row').count()==len(CHAPTERS)
  assert not page.locator('.catalog-advanced').evaluate('e=>e.open')
  page.locator('.catalog-advanced summary').click()
- page.locator('#topic-filter').select_option('true');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==1
+ true_stories=[c for c in CHAPTERS if c['topic']=='true']
+ page.locator('#topic-filter').select_option('true');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==len(true_stories)
  assert page.locator('#library-filter').bounding_box()['y']>=-2
- page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==0
+ page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(150);assert page.locator('.chapter-card').count()==sum(c['difficulty']=='lighter' for c in true_stories)
  route('catalog?difficulty=lighter');assert page.locator('.chapter-card').count()==sum(c['difficulty']=='lighter' for c in CHAPTERS)
  route('catalog?sort=shortest');assert page.locator('.chapter-card').first.get_attribute('href')==f'#/story/{SHORTEST}'
  page.get_by_role('link',name='封面',exact=True).click()
@@ -110,9 +111,10 @@ with sync_playwright() as p:
  route('catalog');assert page.locator('.chapter-card').count()==len(CHAPTERS)
  page.locator('#length-filter').select_option('short');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==sum(c['duration']<=300 for c in CHAPTERS)
  page.locator('.trail-card[data-category="c02"]').click();page.wait_for_function("document.querySelector('[data-category=\"c02\"]').getAttribute('aria-current')==='page'")
- assert 'length=short' in page.evaluate('location.hash') and page.locator('.chapter-card').count()==1
- page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==0
- page.locator('#difficulty-filter').select_option('all');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==1
+ short_fiction=[c for c in CHAPTERS if c['collection']=='c02' and c['duration']<=300]
+ assert 'length=short' in page.evaluate('location.hash') and page.locator('.chapter-card').count()==len(short_fiction)
+ page.locator('#difficulty-filter').select_option('lighter');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==sum(c['difficulty']=='lighter' for c in short_fiction)
+ page.locator('#difficulty-filter').select_option('all');page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==len(short_fiction)
  page.locator('#library-search').fill('手套');page.locator('#library-filter button').click();page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==1
  page.locator('#library-search').fill('not-a-real-story');page.locator('#library-filter button').click();page.wait_for_timeout(100);assert page.locator('.chapter-card').count()==0
  route('catalog?started=yes');assert page.locator('.chapter-card').count()==0
@@ -148,7 +150,9 @@ with sync_playwright() as p:
   previous_gist=page.locator('#companion-gist').inner_text()
   page.locator('#play').click()
   page.wait_for_function('(gist)=>document.querySelector("#companion-gist").textContent===gist',arg=next_group['gist'])
-  assert float(page.locator('#seek').input_value())>=next_group['start'],(page.locator('#seek').input_value(),next_group)
+  slider=page.locator('#seek')
+  displayed=float(slider.input_value())
+  assert displayed>=next_group['start']-float(slider.get_attribute('step'))/2,(displayed,next_group)
   assert previous_gist!=next_group['gist']
   page.locator('#play').click();companion_switches+=1
   stage(1)
@@ -181,6 +185,15 @@ with sync_playwright() as p:
    sample_range(page.locator('.recall-tools [data-action="play-range"]'))
    recommended_played+=1
   page.locator('[data-action="next"]').click();assert page.locator('button[data-stage="0"]').get_attribute('aria-current')=='step'
+  route(f"commute/{c['id']}")
+  sentences=TIMINGS[c['id']]['sentences']
+  assert page.locator('#cp-lyrics li').count()==len(sentences)
+  middle=len(sentences)//2
+  sentence=sentences[middle]
+  page.locator('#cp-seek').evaluate('(e,t)=>{e.value=t;e.dispatchEvent(new Event("input",{bubbles:true}));}',(sentence['start']+sentence['end'])/2)
+  page.wait_for_function('i=>document.querySelector("#cp-lyrics li.is-current")?.dataset.line===String(i)',arg=middle)
+  assert page.locator('#cp-line').text_content()==sentence['text'],c['id']
+  synced_commute_chapters+=1
  route('room/c04-19')
  seek(80)
  page.locator('[data-action="forward"]').click();page.wait_for_function("Number(document.querySelector('#seek').value)>89")
@@ -304,6 +317,7 @@ with sync_playwright() as p:
  page.locator('.attempt-card details summary').click();assert_gloss('.attempt-card details')
  page.screenshot(path=str(R/'qa/screenshots/attempts-desktop.png'),full_page=True)
  route('about')
+ assert page.get_by_text(f'当前收录 {len(CHAPTERS)} 篇项目编写的稿件',exact=False).is_visible()
  with page.expect_download() as downloaded:page.locator('[data-action="export"]').click()
  backup=json.loads(Path(downloaded.value.path()).read_text())
  original=page.evaluate(f"localStorage.getItem('{KEY}')")
@@ -318,7 +332,7 @@ with sync_playwright() as p:
  invalid_backup('showTranscript',1,'听读选项无效')
  invalid_backup('marks',[{'start':-1,'end':80,'paragraph':2}],'标记时间无效')
  invalid_backup('marks',[{'start':80,'end':80,'paragraph':2}],'标记时间无效')
- invalid_backup('marks',[{'start':79,'end':81,'paragraph':len(CHAPTERS[0]['paragraphs'])}],'标记时间无效')
+ invalid_backup('marks',[{'start':79,'end':81,'paragraph':len(MAIN_CHAPTER['paragraphs'])}],'标记时间无效')
  invalid_backup('marks',[{'start':79,'end':81,'paragraph':2}]*2,'标记时间无效')
  invalid_backup('words',['sun','sun'],'生词记录无效')
  invalid_backup('words',['<script>'],'生词记录无效')
@@ -440,6 +454,6 @@ with sync_playwright() as p:
  assert meaning_paragraphs==sum(len(c['paragraphs']) for c in CHAPTERS)
  assert companion_ranges==sum(len(EDITORIAL[c['id']]['groups']) for c in CHAPTERS)
  assert synced_paragraphs==sum(t is not None for c in CHAPTERS for t in TIMINGS[c['id']]['paragraphs'])
- (R/'qa/reports/browser-report.json').write_text(json.dumps({'nativeFile':True,'chaptersPlayed':len(CHAPTERS),'stagePaths':len(CHAPTERS)*4,'routes':9,'landingCreatesNoSession':True,'scrollJourney':True,'reducedMotion':True,'componentDialog':True,'catalogFilters':True,'notebookViews':3,'viewports':[320,390,768,1440],'practiceStagesAtEachViewport':4,'keyboardStageAndDialogFocus':True,'nativeStorage':True,'historicalFirstAttemptFixturePreserved':True,'summariesWithin100Chars':len(CHAPTERS),'companionCaptionsWithin30Chars':companion_ranges,'companionRangesChecked':companion_ranges,'actualCompanionTransitions':companion_switches,'marksSharedAndRestored':True,'contextGlossSurfaces':['full-transcript','repeat','memorization','clips','originalInAttempts'],'personalTextHasNoInferredGloss':True,'vocabularyRemovalPropagates':True,'fullDictionarySenses':True,'recommendedPassagesPlayed':recommended_played,'rangeAutoStop':True,'completeSourceMeaningPairsChecked':meaning_paragraphs,'syncedParagraphs':synced_paragraphs,'invalidImportsRejected':len(invalid),'importCancelButtonsAndEscape':True,'importsValidatedAndConfirmed':True,'legacyMigration':True,'runtimeNetworkRequests':network,'errors':errors,'realDeviceApproved':False,'humanListeningApproved':False},indent=2)+'\n')
+ (R/'qa/reports/browser-report.json').write_text(json.dumps({'nativeFile':True,'chaptersPlayed':len(CHAPTERS),'stagePaths':len(CHAPTERS)*4,'routes':9,'landingCreatesNoSession':True,'scrollJourney':True,'reducedMotion':True,'componentDialog':True,'catalogFilters':True,'notebookViews':3,'viewports':[320,390,768,1440],'practiceStagesAtEachViewport':4,'keyboardStageAndDialogFocus':True,'nativeStorage':True,'historicalFirstAttemptFixturePreserved':True,'summariesWithin100Chars':len(CHAPTERS),'companionCaptionsWithin30Chars':companion_ranges,'companionRangesChecked':companion_ranges,'actualCompanionTransitions':companion_switches,'marksSharedAndRestored':True,'contextGlossSurfaces':['full-transcript','repeat','memorization','clips','originalInAttempts'],'personalTextHasNoInferredGloss':True,'vocabularyRemovalPropagates':True,'fullDictionarySenses':True,'recommendedPassagesPlayed':recommended_played,'rangeAutoStop':True,'completeSourceMeaningPairsChecked':meaning_paragraphs,'syncedParagraphs':synced_paragraphs,'commuteSentenceChaptersChecked':synced_commute_chapters,'invalidImportsRejected':len(invalid),'importCancelButtonsAndEscape':True,'importsValidatedAndConfirmed':True,'legacyMigration':True,'runtimeNetworkRequests':network,'errors':errors,'realDeviceApproved':False,'humanListeningApproved':False},indent=2)+'\n')
  browser.close()
 print(f'PASS: {len(CHAPTERS)} local audio files, {len(CHAPTERS)*4} stage paths, {companion_ranges} companion ranges, {recommended_played} memorization audio samples, {meaning_paragraphs} full meanings, {synced_paragraphs} synchronized paragraphs, historical fixtures, vocabulary, protected imports, offline and responsive checks.')

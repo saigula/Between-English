@@ -4,6 +4,7 @@ import {
   retireMissing,
   validateState,
 } from "../domain/session.js";
+import { downloadFile } from "./files.js";
 export const KEY = "between_listening_v2";
 // 归档迁移前的原始记录只写入一次，之后从不改写。
 export const ARCHIVE_KEY = "between_listening_v2_before_archive";
@@ -109,10 +110,5 @@ function safeParse(text) {
   }
 }
 export function download(name, content, type = "application/json") {
-  const url = URL.createObjectURL(new Blob([content], { type }));
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = name;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  return downloadFile(name, new Blob([content], { type }));
 }
