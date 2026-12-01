@@ -214,6 +214,7 @@ const expectedFiles = [
   ...Object.values(manifest.dictionaryShards).map((spec) => spec.path),
   "data/sources.json",
   "docs/CONTENT.md",
+  "LICENSE",
   ...Object.values(manifest.chapters).map((spec) => spec.path),
   ...manifest.catalog.map((chapter) => chapter.audio),
   ...subtitles,

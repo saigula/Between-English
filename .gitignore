@@ -4,6 +4,7 @@ vendor/
 
 # Python environments and caches
 .venv/
+.venv-tts/
 venv/
 env/
 __pycache__/
@@ -67,6 +68,9 @@ qa/tmp/upgrade-export.json
 
 # Ephemeral QA exports and local development logs
 qa/tmp/
+/qa/screenshots/
+/qa/reports/*
+!/qa/reports/cleanup.json
 
 # Personal-use audio candidates (never committed or shipped)
 content-private/
@@ -79,7 +83,10 @@ assets/老友记/
 # WebP exports of the mascot art pack (tools/mascot_assets.py); the shipped mascot is inline SVG
 assets/art/mascot/
 
-# Original 192k master audio archive and compression A/B test samples (keep local only)
+# Original master audio and generated audition outputs
 assets/audio/listening-master-192k/
 assets/audio/compression_ab_test/
+assets/audio/tts_ab_test/samples/
+assets/audio/tts_ab_test/data.js
+assets/audio/tts_ab_test/manifest.json
 

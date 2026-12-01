@@ -8,7 +8,8 @@ Between English v2 文本盲审自动化质检脚本
 """
 import os, sys, json, re
 
-BASE = "/Users/codex/codex/between/assets/九大分类内容创作规范"
+from pathlib import Path
+BASE = str(Path(__file__).resolve().parent)
 SRC_DIR = os.path.join(BASE, "第一版270篇文章源文件")
 CAT_JSON = os.path.join(BASE, "选题目录270篇/全部270篇目录.json")
 

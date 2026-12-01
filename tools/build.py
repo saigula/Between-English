@@ -276,7 +276,7 @@ def build():
  write_changed(R/'index.dev.html',entry('build/app.js','build/app.css').encode())
  files=['index.html',assets['script'],assets['style'],'build/content-manifest.json',
         'build/asset-manifest.json','build/art-manifest.json','build/release-files.json',
-        'data/sources.json','docs/CONTENT.md']
+        'data/sources.json','docs/CONTENT.md','LICENSE']
  files += [item['path'] for item in manifest['dictionaryShards'].values()]
  files += [item['path'] for item in manifest['chapters'].values()]
  artwork=json.loads((R/'build/art-manifest.json').read_text())

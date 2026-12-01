@@ -48,7 +48,7 @@ npm run build && npm test
 
 ## 三、可直接发给 Antigravity 的分批 Prompt 模板
 
-> 你正在协助完善 `/Users/codex/codex/between` 项目的英语听读编辑数据。请先阅读 `docs/CONTENT-ENRICHMENT-GUIDE.md` 和 `tools/merge_editorial_enrichment.py`。
+> 你正在协助完善本项目（Between English）的英语听读编辑数据。请先阅读 `docs/CONTENT-ENRICHMENT-GUIDE.md` 和 `tools/merge_editorial_enrichment.py`。
 >
 > 本次任务：为 **C01 分类（`c01-01` 至 `c01-30`，跳过已有 `contexts` 或旗舰对话的篇目）** 生成高质量的句内语境词义（每篇 4–5 条高价值多义词/地道搭配核心词）与 4 轮日常口语情景对话（融入本篇核心表达），输出到 `qa/tmp/enrich-c01.json`。
 >

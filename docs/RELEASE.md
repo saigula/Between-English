@@ -4,7 +4,7 @@
 
 安装 README 指定的 Node、Python 和锁定依赖，然后执行 `npm run verify`。成功后交付整个 `dist/`；CI 的 `between-static-release` artifact 使用同一目录。验证未通过的构建不视为发布。
 
-`dist` 包含 `index.html`、`build` 下当前版本的资源及清单、`assets/audio/listening` 下的录音、出处和许可证。它不需要源码、开发服务器或用户学习数据。不要只复制入口文件，也不要将工作区 `build/` 全部复制到正式站点，因为工作区会保留旧内容块供已打开的页面和开发缓存使用。
+`dist` 包含 `index.html`、`build` 下当前版本的资源及清单、`assets/audio/listening` 下的录音、内容出处、应用源码的 MIT 许可证和第三方词典许可。它不需要源码、开发服务器或用户学习数据。不要只复制入口文件，也不要将工作区 `build/` 全部复制到正式站点，因为工作区会保留旧内容块供已打开的页面和开发缓存使用。
 
 原门户插画的源 PNG 保持不变；发布包保留同尺寸、RGBA 像素一致的完整无损 WebP，并附 480／800／1200 宽度派生图。首屏通过 srcset／sizes 选择实际资源，派生图与对应 Lanczos 缩放参考比较，不声称与原尺寸像素相同。真实图片、音频与首次访问加载统计见构建及交付报告，不能以 HTML 入口体积代替首屏资源成本。
 
@@ -28,6 +28,8 @@
 ## 证据
 
 `qa/reports/build-report.json` 记录资源体积、图像像素一致性、内容等值与预算；`architecture-report.json` 记录依赖图；`browser-report.json`、`delivery-report.json`、`failure-feedback-report.json`、`review-report.json`、`review-integrity-report.json` 和 `library-discovery-report.json` 记录各自的运行范围；`release-manifest.json` 在全部验证通过后记录源文件与发布文件哈希。详细测试边界见 `TESTING.md`。自动化工程验证不替代真人完整听审、屏幕阅读器或真实设备验收。
+
+当前验证生成的报告和截图保存在本地 `qa/`，GitHub Actions 将它们打包为 `verification-evidence`。README 展示图保存在 `docs/screenshots/`。
 
 
 2026-10-04：个人背诵录音使用浏览器麦克风/MediaRecorder和独立本机存储。正式网站使用HTTPS，并核验麦克风权限与录音格式；本地听读保持离线兼容，录音支持以实际浏览器能力为准。迁移/清理浏览器前，JSON听读备份与各条录音分别下载；JSON不会携带音频Blob。网站与 App 的音频获取见 [AUDIO-DELIVERY.md](AUDIO-DELIVERY.md)，App 构建与安装见 [手机测试工程](../mobile/README.md)。

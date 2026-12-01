@@ -48,15 +48,15 @@
 <table>
   <tr>
     <td align="center" width="38%">
-      <img src="qa/screenshots/library-desktop.png" alt="选篇库桌面端" />
+      <img src="docs/screenshots/library-desktop.png" alt="选篇库桌面端" />
       <br /><sub><b>选篇库（Desktop）</b> · 九大板块与筛选</sub>
     </td>
     <td align="center" width="38%">
-      <img src="qa/screenshots/study-desktop.png" alt="精学页桌面端" />
+      <img src="docs/screenshots/study-desktop.png" alt="精学页桌面端" />
       <br /><sub><b>精学拆解（Desktop）</b> · 五标签页精读</sub>
     </td>
     <td align="center" width="24%">
-      <img src="qa/screenshots/learning-first-listen-390.png" alt="纯听页手机端" />
+      <img src="docs/screenshots/learning-first-listen-390.png" alt="纯听页手机端" />
       <br /><sub><b>纯听沉浸（Mobile）</b> · 竖屏适配</sub>
     </td>
   </tr>
@@ -138,9 +138,9 @@ npx cap open ios
 ## 本地开发与构建
 
 > [!NOTE]
-> 本仓库内置 270 篇 96k 单声道 MP3 音频（约 683 MB），首次克隆体积较大。若仅浏览或二次开发，推荐使用浅克隆：
+> 本仓库内置 270 篇逐篇存放的 96 kbps 单声道 MP3（约 683 MiB）。浅克隆可以节省下载历史版本所需的时间和空间。
 > ```sh
-> git clone --depth 1 <repository-url>
+> git clone --depth 1 https://github.com/saigula/Between-English.git
 > ```
 
 **前置环境**：`Node.js ≥ 22.12` · `Python ≥ 3.10`
