@@ -155,6 +155,34 @@ def check_filters(page):
     no_progress(page)
 
 
+def check_catalog_scroll(page):
+    steps = [
+        ('.board-choice[data-category="c07"]', '#/library?collection=c07'),
+        ('.catalog-pages [aria-label="下一页"]', '#/library?collection=c07&page=2'),
+        ('.catalog-pages [aria-label="上一页"]', '#/library?collection=c07'),
+        ('#library-page', '#/library?collection=c07&page=2'),
+        ('.next-catalog-page', '#/library?collection=c07&page=3'),
+        ('.board-choice[data-category="c01"]', '#/library?collection=c01'),
+    ]
+    for selector, destination in steps:
+        control = page.locator(selector)
+        control.scroll_into_view_if_needed()
+        before = page.evaluate('() => [window.scrollY, document.querySelector("#main").scrollTop]')
+        if selector == '#library-page':
+            control.select_option(destination)
+        else:
+            control.click()
+        page.wait_for_function('hash => document.querySelector("#main").dataset.location === hash', arg=destination)
+        after = page.evaluate('''() => new Promise(resolve => requestAnimationFrame(() => resolve(
+          [document.scrollingElement, document.querySelector('#main')].map(scroller => ({
+            top: scroller.scrollTop, max: scroller.scrollHeight - scroller.clientHeight,
+          }))
+        )))''')
+        for top, scroller in zip(before, after):
+            assert abs(scroller['top'] - min(top, scroller['max'])) <= 2, (selector, before, after)
+    no_progress(page)
+
+
 def check_playback(browser, base):
     context, page, errors, requests = open_page(browser, base, {'width': 1440, 'height': 1000})
     route(page, 'listen/c01-23')
@@ -201,9 +229,12 @@ try:
             context, page, errors, requests = open_page(browser, base, viewport)
             no_progress(page); no_overflow(page, name)
             page.screenshot(path=str(R / f'qa/screenshots/library-discovery-{name}.png'), full_page=True)
+            if name == '390':
+                check_catalog_scroll(page)
             assert not [p for p in requests if p.endswith('.mp3') or '/content/' in p]
             finish(context, errors)
         context, page, errors, requests = open_page(browser, base, {'width': 1440, 'height': 1000})
+        check_catalog_scroll(page)
         check_categories(page); check_filters(page)
         REPORT['browsingCreatesNoProgressOrAudio'] = True
         assert not [p for p in requests if p.endswith('.mp3') or '/content/' in p]
@@ -212,7 +243,7 @@ try:
         browser.close()
     REPORT['status'] = 'passed'
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    print('PASS: nine boards, filters, pagination, responsive library, and local audio continuity.')
+    print('PASS: nine boards, filters, pagination, catalog scroll preservation, responsive library, and local audio continuity.')
 except Exception as error:
     REPORT.update(status='failed', error=f'{type(error).__name__}: {error}')
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')

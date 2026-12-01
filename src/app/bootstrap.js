@@ -364,7 +364,6 @@ export async function bootstrap() {
           );
       nextFocus?.focus({ preventScroll: true });
     } else if (wasLibrary && $("catalog-heading")) {
-      $("catalog-heading").scrollIntoView({ block: "start" });
       $("catalog-heading").focus({ preventScroll: true });
     } else {
       main.scrollTop = 0;
