@@ -10,6 +10,10 @@
 
 双击 `dist/index.html` 可离线运行。静态站点将 `dist` 作为站点目录；既可放在域名根目录，也可放在子目录，资源使用相对地址、路由使用 hash，不需要单页路由重写。服务器须提供 JS、CSS、WebP、MP3 的正确 MIME 类型，并支持音频 Range 请求；浏览器验证使用真实静态 HTTP 服务与搬到含空格路径后的 `file://` 包。
 
+### 更新官方在线预览
+
+官方在线预览 `between.saigula.com` 使用 Cloudflare Workers Static Assets。运行 `npm run verify` 生成已验证的 `dist/`，然后登录项目所属的 Cloudflare 账号并在仓库根目录执行 `npx wrangler deploy`。配置见 `wrangler.jsonc`，音频的字节范围响应由同域 Worker 提供。部署到自己的账号时，请将配置中的 Worker 名称和域名改为你的站点。
+
 ## 更新与缓存
 
 - HTML 使用 `Cache-Control: no-cache`，每次更新重新验证入口。

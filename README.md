@@ -97,7 +97,7 @@ python3 tools/serve.py dist --port 8000
 
 ### 自行部署到静态托管
 
-上传整个 `dist/` 到支持 HTTPS 和 MP3 字节范围请求的静态托管服务。在线预览使用 Vercel，仓库中的 `vercel.json` 配置了构建命令和输出目录。详见[静态发布说明](docs/RELEASE.md)。
+上传整个 `dist/` 到支持 HTTPS 和 MP3 字节范围请求的静态托管服务。官方在线预览使用 Cloudflare Workers Static Assets，部署配置见 `wrangler.jsonc`。详见[静态发布说明](docs/RELEASE.md#更新官方在线预览)。
 
 > [!TIP]
 > **数据备份建议**：网页版进度与笔记存在浏览器本机，清理浏览器缓存会丢失数据。请在「**关于句间**」定期导出 JSON 备份；个人背诵录音不含在 JSON 内，请在「**精学 → 背诵 → 我的录音**」单独下载保存。
@@ -167,7 +167,7 @@ npm run dev
 | :--- | :--- |
 | `npm run build` | 校验正文/时间轴/词典/音频哈希，构建 `dist/` 发布包 |
 | `npm run check` | AST 架构分层检查（无循环依赖、38+ `data-action` 覆盖）与 Prettier 校验 |
-| `npm test` | 运行全部 51 项单元测试 |
+| `npm test` | 运行全部单元测试 |
 | `npm run test:browser` | 运行全部 8 套 Playwright 浏览器回归（HTTP / `file://` / 录音 / 响应式） |
 | `npm run verify` | 完整执行构建、静态检查、单元测试与全部浏览器回归，刷新 `qa/reports/` |
 | `npm run format` | 使用 Prettier 格式化源码、工具与单元测试 |
