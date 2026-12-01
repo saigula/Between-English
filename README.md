@@ -12,7 +12,7 @@
 [![Offline First](https://img.shields.io/badge/Offline-First-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
 [![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-2f3e46?style=flat-square)](mobile/README.md)
 
-[**在线预览**](https://between.saigula.com/) · [核心特性](#核心特性) · [界面预览](#界面预览) · [网页版使用](#网页版下载与使用) · [手机版使用](#手机版下载与使用) · [本地开发](#本地开发与构建) · [协议声明](#开源协议与内容声明)
+[**在线预览**](https://between.saigula.com/) · [核心特性](#核心特性) · [界面预览](#界面预览) · [网页版使用](#网页版下载与使用) · [手机版使用](#手机版下载与使用) · [本地开发](#本地开发与构建) · [MIT 许可证全文](./LICENSE) · [内容授权](#开源协议与内容声明)
 
 </div>
 
