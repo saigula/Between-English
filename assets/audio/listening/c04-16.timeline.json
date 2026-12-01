@@ -1,0 +1,1964 @@
+{
+  "article_id": "C04-16",
+  "voice_name": "Zephyr",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "d93f25afdd93ec94f14bea469806a17e1fd3c609d940ba786cb95b9a5015dab8",
+  "duration_ms": 135430,
+  "input_lufs": -20.97,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Are There So Many Boats in Venice?",
+      "start_ms": 0,
+      "end_ms": 2380,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 0,
+          "end_ms": 200
+        },
+        {
+          "word": "Are",
+          "start_ms": 200,
+          "end_ms": 500
+        },
+        {
+          "word": "There",
+          "start_ms": 500,
+          "end_ms": 640
+        },
+        {
+          "word": "So",
+          "start_ms": 640,
+          "end_ms": 920
+        },
+        {
+          "word": "Many",
+          "start_ms": 920,
+          "end_ms": 1140
+        },
+        {
+          "word": "Boats",
+          "start_ms": 1140,
+          "end_ms": 1560
+        },
+        {
+          "word": "in",
+          "start_ms": 1580,
+          "end_ms": 1680
+        },
+        {
+          "word": "Venice?",
+          "start_ms": 1680,
+          "end_ms": 2380
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Stand on the arched stone steps of Venice's Rialto Bridge and look down.",
+      "start_ms": 3120,
+      "end_ms": 6620,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 3120,
+          "end_ms": 3140
+        },
+        {
+          "word": "on",
+          "start_ms": 3120,
+          "end_ms": 3340
+        },
+        {
+          "word": "the",
+          "start_ms": 3340,
+          "end_ms": 3460
+        },
+        {
+          "word": "arched",
+          "start_ms": 3460,
+          "end_ms": 3860
+        },
+        {
+          "word": "stone",
+          "start_ms": 4060,
+          "end_ms": 4160
+        },
+        {
+          "word": "steps",
+          "start_ms": 4160,
+          "end_ms": 4460
+        },
+        {
+          "word": "of",
+          "start_ms": 4460,
+          "end_ms": 4680
+        },
+        {
+          "word": "Venice's",
+          "start_ms": 4680,
+          "end_ms": 5060
+        },
+        {
+          "word": "Rialto",
+          "start_ms": 5380,
+          "end_ms": 5480
+        },
+        {
+          "word": "Bridge",
+          "start_ms": 5480,
+          "end_ms": 5800
+        },
+        {
+          "word": "and",
+          "start_ms": 5800,
+          "end_ms": 5980
+        },
+        {
+          "word": "look",
+          "start_ms": 5980,
+          "end_ms": 6120
+        },
+        {
+          "word": "down.",
+          "start_ms": 6120,
+          "end_ms": 6620
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Beside your elbow, commuters hurry on foot from one narrow alley to the next.",
+      "start_ms": 7180,
+      "end_ms": 11200,
+      "words": [
+        {
+          "word": "Beside",
+          "start_ms": 7180,
+          "end_ms": 7460
+        },
+        {
+          "word": "your",
+          "start_ms": 7460,
+          "end_ms": 7620
+        },
+        {
+          "word": "elbow,",
+          "start_ms": 7620,
+          "end_ms": 8260
+        },
+        {
+          "word": "commuters",
+          "start_ms": 8260,
+          "end_ms": 8500
+        },
+        {
+          "word": "hurry",
+          "start_ms": 8500,
+          "end_ms": 8760
+        },
+        {
+          "word": "on",
+          "start_ms": 8760,
+          "end_ms": 8980
+        },
+        {
+          "word": "foot",
+          "start_ms": 8980,
+          "end_ms": 9180
+        },
+        {
+          "word": "from",
+          "start_ms": 9180,
+          "end_ms": 9400
+        },
+        {
+          "word": "one",
+          "start_ms": 9400,
+          "end_ms": 9640
+        },
+        {
+          "word": "narrow",
+          "start_ms": 9640,
+          "end_ms": 9900
+        },
+        {
+          "word": "alley",
+          "start_ms": 9900,
+          "end_ms": 10300
+        },
+        {
+          "word": "to",
+          "start_ms": 10300,
+          "end_ms": 10500
+        },
+        {
+          "word": "the",
+          "start_ms": 10500,
+          "end_ms": 10600
+        },
+        {
+          "word": "next.",
+          "start_ms": 10600,
+          "end_ms": 11200
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Directly beneath your shoes, wooden launches, cargo barges, and packed waterbuses glide steadily along the Grand Canal.",
+      "start_ms": 11700,
+      "end_ms": 18460,
+      "words": [
+        {
+          "word": "Directly",
+          "start_ms": 11700,
+          "end_ms": 11900
+        },
+        {
+          "word": "beneath",
+          "start_ms": 11900,
+          "end_ms": 12060
+        },
+        {
+          "word": "your",
+          "start_ms": 12060,
+          "end_ms": 12360
+        },
+        {
+          "word": "shoes,",
+          "start_ms": 12360,
+          "end_ms": 13110
+        },
+        {
+          "word": "wooden",
+          "start_ms": 13460,
+          "end_ms": 13600
+        },
+        {
+          "word": "launches,",
+          "start_ms": 13600,
+          "end_ms": 14460
+        },
+        {
+          "word": "cargo",
+          "start_ms": 14460,
+          "end_ms": 14680
+        },
+        {
+          "word": "barges,",
+          "start_ms": 14680,
+          "end_ms": 15200
+        },
+        {
+          "word": "and",
+          "start_ms": 15200,
+          "end_ms": 15280
+        },
+        {
+          "word": "packed",
+          "start_ms": 15280,
+          "end_ms": 15500
+        },
+        {
+          "word": "waterbuses",
+          "start_ms": 15500,
+          "end_ms": 16260
+        },
+        {
+          "word": "glide",
+          "start_ms": 16260,
+          "end_ms": 16580
+        },
+        {
+          "word": "steadily",
+          "start_ms": 16580,
+          "end_ms": 17300
+        },
+        {
+          "word": "along",
+          "start_ms": 17300,
+          "end_ms": 17740
+        },
+        {
+          "word": "the",
+          "start_ms": 17740,
+          "end_ms": 17900
+        },
+        {
+          "word": "Grand",
+          "start_ms": 17900,
+          "end_ms": 18080
+        },
+        {
+          "word": "Canal.",
+          "start_ms": 18080,
+          "end_ms": 18460
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Two separate worlds of traffic cross paths every second—one carried by stone bridges, the other by water.",
+      "start_ms": 19240,
+      "end_ms": 25780,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 19240,
+          "end_ms": 19300
+        },
+        {
+          "word": "separate",
+          "start_ms": 19300,
+          "end_ms": 19600
+        },
+        {
+          "word": "worlds",
+          "start_ms": 19600,
+          "end_ms": 19840
+        },
+        {
+          "word": "of",
+          "start_ms": 19840,
+          "end_ms": 20000
+        },
+        {
+          "word": "traffic",
+          "start_ms": 20000,
+          "end_ms": 20240
+        },
+        {
+          "word": "cross",
+          "start_ms": 20240,
+          "end_ms": 20660
+        },
+        {
+          "word": "paths",
+          "start_ms": 20660,
+          "end_ms": 20940
+        },
+        {
+          "word": "every",
+          "start_ms": 20940,
+          "end_ms": 21300
+        },
+        {
+          "word": "second—one",
+          "start_ms": 22420,
+          "end_ms": 22520
+        },
+        {
+          "word": "carried",
+          "start_ms": 22520,
+          "end_ms": 22740
+        },
+        {
+          "word": "by",
+          "start_ms": 22740,
+          "end_ms": 23000
+        },
+        {
+          "word": "stone",
+          "start_ms": 23000,
+          "end_ms": 23260
+        },
+        {
+          "word": "bridges,",
+          "start_ms": 23260,
+          "end_ms": 23820
+        },
+        {
+          "word": "the",
+          "start_ms": 24160,
+          "end_ms": 24260
+        },
+        {
+          "word": "other",
+          "start_ms": 24260,
+          "end_ms": 24520
+        },
+        {
+          "word": "by",
+          "start_ms": 24520,
+          "end_ms": 24880
+        },
+        {
+          "word": "water.",
+          "start_ms": 24880,
+          "end_ms": 25780
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Venice has no cars, no buses on wheels, and no city roads in its historic centre for one straightforward geographic reason: it is not built on solid dry land.",
+      "start_ms": 26360,
+      "end_ms": 36240,
+      "words": [
+        {
+          "word": "Venice",
+          "start_ms": 26360,
+          "end_ms": 26380
+        },
+        {
+          "word": "has",
+          "start_ms": 26380,
+          "end_ms": 26560
+        },
+        {
+          "word": "no",
+          "start_ms": 26560,
+          "end_ms": 26780
+        },
+        {
+          "word": "cars,",
+          "start_ms": 26780,
+          "end_ms": 27330
+        },
+        {
+          "word": "no",
+          "start_ms": 27740,
+          "end_ms": 27760
+        },
+        {
+          "word": "buses",
+          "start_ms": 27760,
+          "end_ms": 28000
+        },
+        {
+          "word": "on",
+          "start_ms": 28000,
+          "end_ms": 28240
+        },
+        {
+          "word": "wheels,",
+          "start_ms": 28240,
+          "end_ms": 28480
+        },
+        {
+          "word": "and",
+          "start_ms": 28480,
+          "end_ms": 28780
+        },
+        {
+          "word": "no",
+          "start_ms": 28780,
+          "end_ms": 29040
+        },
+        {
+          "word": "city",
+          "start_ms": 29040,
+          "end_ms": 29300
+        },
+        {
+          "word": "roads",
+          "start_ms": 29300,
+          "end_ms": 29600
+        },
+        {
+          "word": "in",
+          "start_ms": 29600,
+          "end_ms": 29920
+        },
+        {
+          "word": "its",
+          "start_ms": 29920,
+          "end_ms": 30020
+        },
+        {
+          "word": "historic",
+          "start_ms": 30020,
+          "end_ms": 30340
+        },
+        {
+          "word": "centre",
+          "start_ms": 30340,
+          "end_ms": 30740
+        },
+        {
+          "word": "for",
+          "start_ms": 30740,
+          "end_ms": 31140
+        },
+        {
+          "word": "one",
+          "start_ms": 31140,
+          "end_ms": 31380
+        },
+        {
+          "word": "straightforward",
+          "start_ms": 31380,
+          "end_ms": 31920
+        },
+        {
+          "word": "geographic",
+          "start_ms": 32000,
+          "end_ms": 32640
+        },
+        {
+          "word": "reason:",
+          "start_ms": 32640,
+          "end_ms": 33300
+        },
+        {
+          "word": "it",
+          "start_ms": 33960,
+          "end_ms": 34020
+        },
+        {
+          "word": "is",
+          "start_ms": 34020,
+          "end_ms": 34140
+        },
+        {
+          "word": "not",
+          "start_ms": 34140,
+          "end_ms": 34440
+        },
+        {
+          "word": "built",
+          "start_ms": 34440,
+          "end_ms": 34880
+        },
+        {
+          "word": "on",
+          "start_ms": 34880,
+          "end_ms": 35180
+        },
+        {
+          "word": "solid",
+          "start_ms": 35180,
+          "end_ms": 35620
+        },
+        {
+          "word": "dry",
+          "start_ms": 35620,
+          "end_ms": 35860
+        },
+        {
+          "word": "land.",
+          "start_ms": 35860,
+          "end_ms": 36240
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Centuries ago, settlers built the city across more than a hundred low islands scattered inside a shallow, sheltered coastal lagoon off northeastern Italy, driving millions of wooden piles deep into the mud to support stone palaces and churches.",
+      "start_ms": 37200,
+      "end_ms": 50300,
+      "words": [
+        {
+          "word": "Centuries",
+          "start_ms": 37200,
+          "end_ms": 37460
+        },
+        {
+          "word": "ago,",
+          "start_ms": 37460,
+          "end_ms": 38080
+        },
+        {
+          "word": "settlers",
+          "start_ms": 38080,
+          "end_ms": 38320
+        },
+        {
+          "word": "built",
+          "start_ms": 38320,
+          "end_ms": 38500
+        },
+        {
+          "word": "the",
+          "start_ms": 38500,
+          "end_ms": 38620
+        },
+        {
+          "word": "city",
+          "start_ms": 38620,
+          "end_ms": 38840
+        },
+        {
+          "word": "across",
+          "start_ms": 38840,
+          "end_ms": 39120
+        },
+        {
+          "word": "more",
+          "start_ms": 39120,
+          "end_ms": 39460
+        },
+        {
+          "word": "than",
+          "start_ms": 39460,
+          "end_ms": 39640
+        },
+        {
+          "word": "a",
+          "start_ms": 39640,
+          "end_ms": 39760
+        },
+        {
+          "word": "hundred",
+          "start_ms": 39760,
+          "end_ms": 40160
+        },
+        {
+          "word": "low",
+          "start_ms": 40160,
+          "end_ms": 40440
+        },
+        {
+          "word": "islands",
+          "start_ms": 40440,
+          "end_ms": 40840
+        },
+        {
+          "word": "scattered",
+          "start_ms": 40840,
+          "end_ms": 41460
+        },
+        {
+          "word": "inside",
+          "start_ms": 41460,
+          "end_ms": 41900
+        },
+        {
+          "word": "a",
+          "start_ms": 41900,
+          "end_ms": 42000
+        },
+        {
+          "word": "shallow,",
+          "start_ms": 42000,
+          "end_ms": 42280
+        },
+        {
+          "word": "sheltered",
+          "start_ms": 42280,
+          "end_ms": 42880
+        },
+        {
+          "word": "coastal",
+          "start_ms": 42880,
+          "end_ms": 43100
+        },
+        {
+          "word": "lagoon",
+          "start_ms": 43100,
+          "end_ms": 43560
+        },
+        {
+          "word": "off",
+          "start_ms": 43560,
+          "end_ms": 44040
+        },
+        {
+          "word": "northeastern",
+          "start_ms": 44040,
+          "end_ms": 44360
+        },
+        {
+          "word": "Italy,",
+          "start_ms": 44360,
+          "end_ms": 45080
+        },
+        {
+          "word": "driving",
+          "start_ms": 45600,
+          "end_ms": 45800
+        },
+        {
+          "word": "millions",
+          "start_ms": 45800,
+          "end_ms": 46140
+        },
+        {
+          "word": "of",
+          "start_ms": 46140,
+          "end_ms": 46440
+        },
+        {
+          "word": "wooden",
+          "start_ms": 46440,
+          "end_ms": 46620
+        },
+        {
+          "word": "piles",
+          "start_ms": 46620,
+          "end_ms": 46960
+        },
+        {
+          "word": "deep",
+          "start_ms": 46960,
+          "end_ms": 47440
+        },
+        {
+          "word": "into",
+          "start_ms": 47660,
+          "end_ms": 47760
+        },
+        {
+          "word": "the",
+          "start_ms": 47760,
+          "end_ms": 47880
+        },
+        {
+          "word": "mud",
+          "start_ms": 47880,
+          "end_ms": 48080
+        },
+        {
+          "word": "to",
+          "start_ms": 48400,
+          "end_ms": 48500
+        },
+        {
+          "word": "support",
+          "start_ms": 48660,
+          "end_ms": 48760
+        },
+        {
+          "word": "stone",
+          "start_ms": 48760,
+          "end_ms": 49200
+        },
+        {
+          "word": "palaces",
+          "start_ms": 49200,
+          "end_ms": 49720
+        },
+        {
+          "word": "and",
+          "start_ms": 49720,
+          "end_ms": 49980
+        },
+        {
+          "word": "churches.",
+          "start_ms": 49980,
+          "end_ms": 50300
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Over four hundred footbridges link those islands so residents can walk nearly anywhere—provided they do not mind climbing stairs every few minutes.",
+      "start_ms": 51400,
+      "end_ms": 59660,
+      "words": [
+        {
+          "word": "Over",
+          "start_ms": 51400,
+          "end_ms": 51580
+        },
+        {
+          "word": "four",
+          "start_ms": 51580,
+          "end_ms": 51920
+        },
+        {
+          "word": "hundred",
+          "start_ms": 51920,
+          "end_ms": 52440
+        },
+        {
+          "word": "footbridges",
+          "start_ms": 52440,
+          "end_ms": 53160
+        },
+        {
+          "word": "link",
+          "start_ms": 53160,
+          "end_ms": 53360
+        },
+        {
+          "word": "those",
+          "start_ms": 53360,
+          "end_ms": 53620
+        },
+        {
+          "word": "islands",
+          "start_ms": 53620,
+          "end_ms": 53940
+        },
+        {
+          "word": "so",
+          "start_ms": 53940,
+          "end_ms": 54240
+        },
+        {
+          "word": "residents",
+          "start_ms": 54500,
+          "end_ms": 54520
+        },
+        {
+          "word": "can",
+          "start_ms": 54520,
+          "end_ms": 54780
+        },
+        {
+          "word": "walk",
+          "start_ms": 54780,
+          "end_ms": 55040
+        },
+        {
+          "word": "nearly",
+          "start_ms": 55040,
+          "end_ms": 55600
+        },
+        {
+          "word": "anywhere—provided",
+          "start_ms": 55600,
+          "end_ms": 57020
+        },
+        {
+          "word": "they",
+          "start_ms": 57020,
+          "end_ms": 57500
+        },
+        {
+          "word": "do",
+          "start_ms": 57500,
+          "end_ms": 57720
+        },
+        {
+          "word": "not",
+          "start_ms": 57720,
+          "end_ms": 57920
+        },
+        {
+          "word": "mind",
+          "start_ms": 57920,
+          "end_ms": 58120
+        },
+        {
+          "word": "climbing",
+          "start_ms": 58120,
+          "end_ms": 58440
+        },
+        {
+          "word": "stairs",
+          "start_ms": 58440,
+          "end_ms": 58760
+        },
+        {
+          "word": "every",
+          "start_ms": 58760,
+          "end_ms": 59120
+        },
+        {
+          "word": "few",
+          "start_ms": 59120,
+          "end_ms": 59380
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 59380,
+          "end_ms": 59660
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Yet narrow alleys and stepped bridges can never handle heavy deliveries, emergencies, or fast cross-town trips.",
+      "start_ms": 60600,
+      "end_ms": 67220,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 60600,
+          "end_ms": 60640
+        },
+        {
+          "word": "narrow",
+          "start_ms": 60640,
+          "end_ms": 60900
+        },
+        {
+          "word": "alleys",
+          "start_ms": 60900,
+          "end_ms": 61420
+        },
+        {
+          "word": "and",
+          "start_ms": 61420,
+          "end_ms": 61560
+        },
+        {
+          "word": "stepped",
+          "start_ms": 61560,
+          "end_ms": 61780
+        },
+        {
+          "word": "bridges",
+          "start_ms": 61780,
+          "end_ms": 62060
+        },
+        {
+          "word": "can",
+          "start_ms": 62060,
+          "end_ms": 62360
+        },
+        {
+          "word": "never",
+          "start_ms": 62360,
+          "end_ms": 62700
+        },
+        {
+          "word": "handle",
+          "start_ms": 62700,
+          "end_ms": 62980
+        },
+        {
+          "word": "heavy",
+          "start_ms": 62980,
+          "end_ms": 63300
+        },
+        {
+          "word": "deliveries,",
+          "start_ms": 63300,
+          "end_ms": 64100
+        },
+        {
+          "word": "emergencies,",
+          "start_ms": 64600,
+          "end_ms": 65100
+        },
+        {
+          "word": "or",
+          "start_ms": 65340,
+          "end_ms": 65420
+        },
+        {
+          "word": "fast",
+          "start_ms": 65420,
+          "end_ms": 65660
+        },
+        {
+          "word": "cross-town",
+          "start_ms": 65660,
+          "end_ms": 66140
+        },
+        {
+          "word": "trips.",
+          "start_ms": 66140,
+          "end_ms": 67220
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "That is where Venice's canals step in as working streets.",
+      "start_ms": 67220,
+      "end_ms": 70180,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 67220,
+          "end_ms": 67340
+        },
+        {
+          "word": "is",
+          "start_ms": 67340,
+          "end_ms": 67520
+        },
+        {
+          "word": "where",
+          "start_ms": 67520,
+          "end_ms": 67700
+        },
+        {
+          "word": "Venice's",
+          "start_ms": 67700,
+          "end_ms": 68080
+        },
+        {
+          "word": "canals",
+          "start_ms": 68080,
+          "end_ms": 68420
+        },
+        {
+          "word": "step",
+          "start_ms": 68760,
+          "end_ms": 68860
+        },
+        {
+          "word": "in",
+          "start_ms": 68860,
+          "end_ms": 69140
+        },
+        {
+          "word": "as",
+          "start_ms": 69140,
+          "end_ms": 69340
+        },
+        {
+          "word": "working",
+          "start_ms": 69340,
+          "end_ms": 69580
+        },
+        {
+          "word": "streets.",
+          "start_ms": 69580,
+          "end_ms": 70180
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Try hauling a refrigerator or a week's supply of fresh vegetables up six steep stone bridges, and you immediately see why wheels lose to hulls.",
+      "start_ms": 71060,
+      "end_ms": 78640,
+      "words": [
+        {
+          "word": "Try",
+          "start_ms": 71060,
+          "end_ms": 71080
+        },
+        {
+          "word": "hauling",
+          "start_ms": 71080,
+          "end_ms": 71480
+        },
+        {
+          "word": "a",
+          "start_ms": 71480,
+          "end_ms": 71600
+        },
+        {
+          "word": "refrigerator",
+          "start_ms": 71600,
+          "end_ms": 71880
+        },
+        {
+          "word": "or",
+          "start_ms": 71880,
+          "end_ms": 72380
+        },
+        {
+          "word": "a",
+          "start_ms": 72380,
+          "end_ms": 72720
+        },
+        {
+          "word": "week's",
+          "start_ms": 72720,
+          "end_ms": 73060
+        },
+        {
+          "word": "supply",
+          "start_ms": 73060,
+          "end_ms": 73240
+        },
+        {
+          "word": "of",
+          "start_ms": 73240,
+          "end_ms": 73460
+        },
+        {
+          "word": "fresh",
+          "start_ms": 73580,
+          "end_ms": 73680
+        },
+        {
+          "word": "vegetables",
+          "start_ms": 73680,
+          "end_ms": 74120
+        },
+        {
+          "word": "up",
+          "start_ms": 74160,
+          "end_ms": 74300
+        },
+        {
+          "word": "six",
+          "start_ms": 74300,
+          "end_ms": 74580
+        },
+        {
+          "word": "steep",
+          "start_ms": 74580,
+          "end_ms": 75060
+        },
+        {
+          "word": "stone",
+          "start_ms": 75360,
+          "end_ms": 75460
+        },
+        {
+          "word": "bridges,",
+          "start_ms": 75460,
+          "end_ms": 75780
+        },
+        {
+          "word": "and",
+          "start_ms": 75780,
+          "end_ms": 76320
+        },
+        {
+          "word": "you",
+          "start_ms": 76320,
+          "end_ms": 76880
+        },
+        {
+          "word": "immediately",
+          "start_ms": 76880,
+          "end_ms": 76900
+        },
+        {
+          "word": "see",
+          "start_ms": 76880,
+          "end_ms": 77440
+        },
+        {
+          "word": "why",
+          "start_ms": 77440,
+          "end_ms": 77660
+        },
+        {
+          "word": "wheels",
+          "start_ms": 77660,
+          "end_ms": 77860
+        },
+        {
+          "word": "lose",
+          "start_ms": 77860,
+          "end_ms": 78140
+        },
+        {
+          "word": "to",
+          "start_ms": 78140,
+          "end_ms": 78320
+        },
+        {
+          "word": "hulls.",
+          "start_ms": 78320,
+          "end_ms": 78640
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Every job a truck or van does in an ordinary city belongs to a boat in Venice.",
+      "start_ms": 79860,
+      "end_ms": 84080,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 79860,
+          "end_ms": 80080
+        },
+        {
+          "word": "job",
+          "start_ms": 80080,
+          "end_ms": 80380
+        },
+        {
+          "word": "a",
+          "start_ms": 80380,
+          "end_ms": 80560
+        },
+        {
+          "word": "truck",
+          "start_ms": 80560,
+          "end_ms": 80740
+        },
+        {
+          "word": "or",
+          "start_ms": 80740,
+          "end_ms": 80920
+        },
+        {
+          "word": "van",
+          "start_ms": 80920,
+          "end_ms": 81100
+        },
+        {
+          "word": "does",
+          "start_ms": 81100,
+          "end_ms": 81340
+        },
+        {
+          "word": "in",
+          "start_ms": 81340,
+          "end_ms": 81600
+        },
+        {
+          "word": "an",
+          "start_ms": 81600,
+          "end_ms": 81620
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 81620,
+          "end_ms": 81860
+        },
+        {
+          "word": "city",
+          "start_ms": 81860,
+          "end_ms": 82300
+        },
+        {
+          "word": "belongs",
+          "start_ms": 82300,
+          "end_ms": 83020
+        },
+        {
+          "word": "to",
+          "start_ms": 83200,
+          "end_ms": 83300
+        },
+        {
+          "word": "a",
+          "start_ms": 83300,
+          "end_ms": 83380
+        },
+        {
+          "word": "boat",
+          "start_ms": 83380,
+          "end_ms": 83600
+        },
+        {
+          "word": "in",
+          "start_ms": 83600,
+          "end_ms": 83880
+        },
+        {
+          "word": "Venice.",
+          "start_ms": 83880,
+          "end_ms": 84080
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Bright yellow courier boats unload parcels onto stone quays; flatbed barges haul bricks and timber to building sites; sleek ambulance boats flash blue lights as they weave past delivery skiffs; even rubbish collection happens from floating barges every morning.",
+      "start_ms": 84920,
+      "end_ms": 98580,
+      "words": [
+        {
+          "word": "Bright",
+          "start_ms": 84920,
+          "end_ms": 84940
+        },
+        {
+          "word": "yellow",
+          "start_ms": 84940,
+          "end_ms": 85200
+        },
+        {
+          "word": "courier",
+          "start_ms": 85200,
+          "end_ms": 85540
+        },
+        {
+          "word": "boats",
+          "start_ms": 85540,
+          "end_ms": 85840
+        },
+        {
+          "word": "unload",
+          "start_ms": 85840,
+          "end_ms": 86200
+        },
+        {
+          "word": "parcels",
+          "start_ms": 86200,
+          "end_ms": 86600
+        },
+        {
+          "word": "onto",
+          "start_ms": 86600,
+          "end_ms": 86940
+        },
+        {
+          "word": "stone",
+          "start_ms": 86940,
+          "end_ms": 87220
+        },
+        {
+          "word": "quays;",
+          "start_ms": 87220,
+          "end_ms": 88340
+        },
+        {
+          "word": "flatbed",
+          "start_ms": 88340,
+          "end_ms": 88540
+        },
+        {
+          "word": "barges",
+          "start_ms": 88540,
+          "end_ms": 88980
+        },
+        {
+          "word": "haul",
+          "start_ms": 88980,
+          "end_ms": 89140
+        },
+        {
+          "word": "bricks",
+          "start_ms": 89140,
+          "end_ms": 89440
+        },
+        {
+          "word": "and",
+          "start_ms": 89440,
+          "end_ms": 89720
+        },
+        {
+          "word": "timber",
+          "start_ms": 89720,
+          "end_ms": 90000
+        },
+        {
+          "word": "to",
+          "start_ms": 90000,
+          "end_ms": 90220
+        },
+        {
+          "word": "building",
+          "start_ms": 90360,
+          "end_ms": 90460
+        },
+        {
+          "word": "sites;",
+          "start_ms": 90460,
+          "end_ms": 91600
+        },
+        {
+          "word": "sleek",
+          "start_ms": 91600,
+          "end_ms": 91620
+        },
+        {
+          "word": "ambulance",
+          "start_ms": 91600,
+          "end_ms": 91920
+        },
+        {
+          "word": "boats",
+          "start_ms": 91920,
+          "end_ms": 92340
+        },
+        {
+          "word": "flash",
+          "start_ms": 92340,
+          "end_ms": 92620
+        },
+        {
+          "word": "blue",
+          "start_ms": 92800,
+          "end_ms": 92900
+        },
+        {
+          "word": "lights",
+          "start_ms": 92900,
+          "end_ms": 93200
+        },
+        {
+          "word": "as",
+          "start_ms": 93200,
+          "end_ms": 93420
+        },
+        {
+          "word": "they",
+          "start_ms": 93440,
+          "end_ms": 93540
+        },
+        {
+          "word": "weave",
+          "start_ms": 93540,
+          "end_ms": 93760
+        },
+        {
+          "word": "past",
+          "start_ms": 93760,
+          "end_ms": 94060
+        },
+        {
+          "word": "delivery",
+          "start_ms": 94060,
+          "end_ms": 94340
+        },
+        {
+          "word": "skiffs;",
+          "start_ms": 94340,
+          "end_ms": 95040
+        },
+        {
+          "word": "even",
+          "start_ms": 95480,
+          "end_ms": 95640
+        },
+        {
+          "word": "rubbish",
+          "start_ms": 95640,
+          "end_ms": 95940
+        },
+        {
+          "word": "collection",
+          "start_ms": 95940,
+          "end_ms": 96280
+        },
+        {
+          "word": "happens",
+          "start_ms": 96280,
+          "end_ms": 96780
+        },
+        {
+          "word": "from",
+          "start_ms": 96780,
+          "end_ms": 97020
+        },
+        {
+          "word": "floating",
+          "start_ms": 97220,
+          "end_ms": 97320
+        },
+        {
+          "word": "barges",
+          "start_ms": 97320,
+          "end_ms": 97860
+        },
+        {
+          "word": "every",
+          "start_ms": 97860,
+          "end_ms": 98020
+        },
+        {
+          "word": "morning.",
+          "start_ms": 98020,
+          "end_ms": 98580
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "For everyday commuters, the backbone of the city is the vaporetto—Venice's public waterbus—pulling up to floating wooden stops along the Grand Canal just like an underground train.",
+      "start_ms": 99480,
+      "end_ms": 109380,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 99480,
+          "end_ms": 99580
+        },
+        {
+          "word": "everyday",
+          "start_ms": 99580,
+          "end_ms": 99840
+        },
+        {
+          "word": "commuters,",
+          "start_ms": 99840,
+          "end_ms": 100490
+        },
+        {
+          "word": "the",
+          "start_ms": 100700,
+          "end_ms": 100720
+        },
+        {
+          "word": "backbone",
+          "start_ms": 100700,
+          "end_ms": 101020
+        },
+        {
+          "word": "of",
+          "start_ms": 101040,
+          "end_ms": 101260
+        },
+        {
+          "word": "the",
+          "start_ms": 101260,
+          "end_ms": 101340
+        },
+        {
+          "word": "city",
+          "start_ms": 101480,
+          "end_ms": 101580
+        },
+        {
+          "word": "is",
+          "start_ms": 101580,
+          "end_ms": 101820
+        },
+        {
+          "word": "the",
+          "start_ms": 101820,
+          "end_ms": 101940
+        },
+        {
+          "word": "vaporetto—Venice's",
+          "start_ms": 102040,
+          "end_ms": 102590
+        },
+        {
+          "word": "public",
+          "start_ms": 103300,
+          "end_ms": 103540
+        },
+        {
+          "word": "waterbus—pulling",
+          "start_ms": 103540,
+          "end_ms": 105040
+        },
+        {
+          "word": "up",
+          "start_ms": 105040,
+          "end_ms": 105180
+        },
+        {
+          "word": "to",
+          "start_ms": 105180,
+          "end_ms": 105320
+        },
+        {
+          "word": "floating",
+          "start_ms": 105480,
+          "end_ms": 105580
+        },
+        {
+          "word": "wooden",
+          "start_ms": 105580,
+          "end_ms": 105880
+        },
+        {
+          "word": "stops",
+          "start_ms": 105880,
+          "end_ms": 106200
+        },
+        {
+          "word": "along",
+          "start_ms": 106200,
+          "end_ms": 106520
+        },
+        {
+          "word": "the",
+          "start_ms": 106520,
+          "end_ms": 106680
+        },
+        {
+          "word": "Grand",
+          "start_ms": 106680,
+          "end_ms": 106840
+        },
+        {
+          "word": "Canal",
+          "start_ms": 106840,
+          "end_ms": 107040
+        },
+        {
+          "word": "just",
+          "start_ms": 107040,
+          "end_ms": 107620
+        },
+        {
+          "word": "like",
+          "start_ms": 107620,
+          "end_ms": 107940
+        },
+        {
+          "word": "an",
+          "start_ms": 107940,
+          "end_ms": 108080
+        },
+        {
+          "word": "underground",
+          "start_ms": 108080,
+          "end_ms": 108400
+        },
+        {
+          "word": "train.",
+          "start_ms": 108580,
+          "end_ms": 109380
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Famous black gondolas still glide through quieter side canals, mostly carrying sightseers today, though for centuries they were simply the private taxis of the lagoon.",
+      "start_ms": 110040,
+      "end_ms": 118480,
+      "words": [
+        {
+          "word": "Famous",
+          "start_ms": 110040,
+          "end_ms": 110060
+        },
+        {
+          "word": "black",
+          "start_ms": 110040,
+          "end_ms": 110320
+        },
+        {
+          "word": "gondolas",
+          "start_ms": 110320,
+          "end_ms": 110700
+        },
+        {
+          "word": "still",
+          "start_ms": 110700,
+          "end_ms": 111000
+        },
+        {
+          "word": "glide",
+          "start_ms": 111000,
+          "end_ms": 111220
+        },
+        {
+          "word": "through",
+          "start_ms": 111220,
+          "end_ms": 111540
+        },
+        {
+          "word": "quieter",
+          "start_ms": 111540,
+          "end_ms": 111780
+        },
+        {
+          "word": "side",
+          "start_ms": 111780,
+          "end_ms": 112200
+        },
+        {
+          "word": "canals,",
+          "start_ms": 112200,
+          "end_ms": 112600
+        },
+        {
+          "word": "mostly",
+          "start_ms": 112960,
+          "end_ms": 113100
+        },
+        {
+          "word": "carrying",
+          "start_ms": 113100,
+          "end_ms": 113520
+        },
+        {
+          "word": "sightseers",
+          "start_ms": 113520,
+          "end_ms": 114100
+        },
+        {
+          "word": "today,",
+          "start_ms": 114100,
+          "end_ms": 114580
+        },
+        {
+          "word": "though",
+          "start_ms": 115080,
+          "end_ms": 115200
+        },
+        {
+          "word": "for",
+          "start_ms": 115200,
+          "end_ms": 115500
+        },
+        {
+          "word": "centuries",
+          "start_ms": 115500,
+          "end_ms": 115860
+        },
+        {
+          "word": "they",
+          "start_ms": 115860,
+          "end_ms": 116440
+        },
+        {
+          "word": "were",
+          "start_ms": 116440,
+          "end_ms": 116560
+        },
+        {
+          "word": "simply",
+          "start_ms": 116560,
+          "end_ms": 116880
+        },
+        {
+          "word": "the",
+          "start_ms": 116880,
+          "end_ms": 117100
+        },
+        {
+          "word": "private",
+          "start_ms": 117100,
+          "end_ms": 117380
+        },
+        {
+          "word": "taxis",
+          "start_ms": 117380,
+          "end_ms": 117800
+        },
+        {
+          "word": "of",
+          "start_ms": 117840,
+          "end_ms": 118000
+        },
+        {
+          "word": "the",
+          "start_ms": 118000,
+          "end_ms": 118100
+        },
+        {
+          "word": "lagoon.",
+          "start_ms": 118100,
+          "end_ms": 118480
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Watch the Grand Canal at eight in the morning, and Venice stops looking like a fragile postcard.",
+      "start_ms": 119320,
+      "end_ms": 124560,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 119320,
+          "end_ms": 119520
+        },
+        {
+          "word": "the",
+          "start_ms": 119520,
+          "end_ms": 119720
+        },
+        {
+          "word": "Grand",
+          "start_ms": 119720,
+          "end_ms": 119940
+        },
+        {
+          "word": "Canal",
+          "start_ms": 119940,
+          "end_ms": 120180
+        },
+        {
+          "word": "at",
+          "start_ms": 120180,
+          "end_ms": 120540
+        },
+        {
+          "word": "eight",
+          "start_ms": 120540,
+          "end_ms": 120780
+        },
+        {
+          "word": "in",
+          "start_ms": 120780,
+          "end_ms": 120940
+        },
+        {
+          "word": "the",
+          "start_ms": 120940,
+          "end_ms": 121020
+        },
+        {
+          "word": "morning,",
+          "start_ms": 121020,
+          "end_ms": 121570
+        },
+        {
+          "word": "and",
+          "start_ms": 121780,
+          "end_ms": 121920
+        },
+        {
+          "word": "Venice",
+          "start_ms": 121920,
+          "end_ms": 122160
+        },
+        {
+          "word": "stops",
+          "start_ms": 122160,
+          "end_ms": 122600
+        },
+        {
+          "word": "looking",
+          "start_ms": 122600,
+          "end_ms": 122900
+        },
+        {
+          "word": "like",
+          "start_ms": 122900,
+          "end_ms": 123220
+        },
+        {
+          "word": "a",
+          "start_ms": 123220,
+          "end_ms": 123360
+        },
+        {
+          "word": "fragile",
+          "start_ms": 123360,
+          "end_ms": 123760
+        },
+        {
+          "word": "postcard.",
+          "start_ms": 123760,
+          "end_ms": 124560
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "It reveals itself as a living, ingenious port city—one where water was never an obstacle to cross, but the very highway that held everything together.",
+      "start_ms": 125220,
+      "end_ms": 135100,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 125220,
+          "end_ms": 125320
+        },
+        {
+          "word": "reveals",
+          "start_ms": 125320,
+          "end_ms": 125520
+        },
+        {
+          "word": "itself",
+          "start_ms": 125520,
+          "end_ms": 125840
+        },
+        {
+          "word": "as",
+          "start_ms": 125840,
+          "end_ms": 126140
+        },
+        {
+          "word": "a",
+          "start_ms": 126140,
+          "end_ms": 126220
+        },
+        {
+          "word": "living,",
+          "start_ms": 126220,
+          "end_ms": 126970
+        },
+        {
+          "word": "ingenious",
+          "start_ms": 127100,
+          "end_ms": 127800
+        },
+        {
+          "word": "port",
+          "start_ms": 127800,
+          "end_ms": 128240
+        },
+        {
+          "word": "city—one",
+          "start_ms": 128240,
+          "end_ms": 129480
+        },
+        {
+          "word": "where",
+          "start_ms": 129480,
+          "end_ms": 129660
+        },
+        {
+          "word": "water",
+          "start_ms": 129660,
+          "end_ms": 129960
+        },
+        {
+          "word": "was",
+          "start_ms": 129960,
+          "end_ms": 130220
+        },
+        {
+          "word": "never",
+          "start_ms": 130220,
+          "end_ms": 130560
+        },
+        {
+          "word": "an",
+          "start_ms": 130580,
+          "end_ms": 130720
+        },
+        {
+          "word": "obstacle",
+          "start_ms": 130720,
+          "end_ms": 131060
+        },
+        {
+          "word": "to",
+          "start_ms": 131060,
+          "end_ms": 131380
+        },
+        {
+          "word": "cross,",
+          "start_ms": 131380,
+          "end_ms": 131760
+        },
+        {
+          "word": "but",
+          "start_ms": 131980,
+          "end_ms": 132060
+        },
+        {
+          "word": "the",
+          "start_ms": 132100,
+          "end_ms": 132200
+        },
+        {
+          "word": "very",
+          "start_ms": 132200,
+          "end_ms": 132640
+        },
+        {
+          "word": "highway",
+          "start_ms": 132640,
+          "end_ms": 133080
+        },
+        {
+          "word": "that",
+          "start_ms": 133080,
+          "end_ms": 133520
+        },
+        {
+          "word": "held",
+          "start_ms": 133520,
+          "end_ms": 133780
+        },
+        {
+          "word": "everything",
+          "start_ms": 133780,
+          "end_ms": 134400
+        },
+        {
+          "word": "together.",
+          "start_ms": 134400,
+          "end_ms": 135100
+        }
+      ]
+    }
+  ]
+}

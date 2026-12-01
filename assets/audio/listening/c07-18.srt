@@ -1,184 +1,55 @@
 1
-00:00:00,100 --> 00:00:02,234
+00:00:00,120 --> 00:00:01,870
 Where Are Files in the Cloud?
 
 2
-00:00:02,184 --> 00:00:05,118
-Your old phone is switched off on the table.
+00:00:02,840 --> 00:00:07,880
+Your old smartphone sits switched off on the dining table, battery completely flat.
 
 3
-00:00:05,118 --> 00:00:09,236
-On a tablet you open a photo of a green bench in a park.
+00:00:07,880 --> 00:00:17,140
+Yet when you pick up your tablet, open your photo app, and sign into the same account, there glows the exact photo of a green park bench you snapped with that old phone last summer.
 
 4
-00:00:09,236 --> 00:00:14,434
-The photo was taken with the old phone, and the tablet has never been to that park.
+00:00:17,860 --> 00:00:24,940
+The tablet has never been anywhere near that park—so where on Earth was your picture sitting while the old phone was turned off?
 
 5
-00:00:14,434 --> 00:00:18,565
-You signed in to the same photo service on both devices.
+00:00:25,840 --> 00:00:34,140
+We casually say it is 'in the cloud', a soft, poetic phrase that makes our files sound as though they are floating invisibly above the roof like summer mist.
 
 6
-00:00:18,565 --> 00:00:21,355
-Where was the picture while the phone was off?
+00:00:35,000 --> 00:00:39,130
+The physical reality is far more grounded—and far heavier.
 
 7
-00:00:21,355 --> 00:00:25,052
-When you took the photo, the phone first made a file.
+00:00:39,560 --> 00:00:50,900
+The cloud is actually made of giant, windowless buildings called data centres, scattered across the world and packed wall to wall with thousands of humming metal racks full of powerful computers called servers.
 
 8
-00:00:25,052 --> 00:00:29,144
-The file holds the information needed to show the picture again.
+00:00:51,620 --> 00:01:05,600
+Each server holds banks of hard drives or flash-memory chips storing billions of photos, documents, emails, and songs—cooled day and night by massive fans, chilled water pipes, and backup generators so they never blink off during a storm.
 
 9
-00:00:29,144 --> 00:00:34,776
-With the right setting and a connection, the phone can send that information over the internet.
+00:01:06,540 --> 00:01:15,300
+When you snapped that park bench on your old phone, your photo app quietly sent a digital copy over Wi-Fi through cables and routers straight to one of those distant buildings.
 
 10
-00:00:34,776 --> 00:00:38,894
-Sending it from your device to a service is called uploading.
+00:01:16,100 --> 00:01:30,760
+Even smarter, major cloud services rarely keep just one copy; they duplicate your file across multiple drives—and often across a second data centre in another region—so a single broken disk or a local power cut will not wipe out your memories.
 
 11
-00:00:38,894 --> 00:00:44,118
-If the upload finished, the service can keep the photo after the phone goes off.
+00:01:31,620 --> 00:01:39,980
+That brings real convenience—you can drop a phone in a puddle and still keep every family photo intact—yet it also carries real trade-offs.
 
 12
-00:00:44,118 --> 00:00:48,368
-The word cloud is a short way to talk about services like this.
+00:01:40,640 --> 00:01:51,900
+Without an internet connection, files stored solely online stay out of reach; and because your photos live on someone else's machines, strong passwords and careful privacy settings matter more than ever.
 
 13
-00:00:48,368 --> 00:00:52,394
-Somewhere there is real equipment with places to store data.
+00:01:52,660 --> 00:02:05,460
+The next time someone tells you a file is safely 'in the cloud', picture cool concrete corridors, blinking green lights, and miles of underground cable—because the cloud is not up in the sky at all.
 
 14
-00:00:52,394 --> 00:00:56,131
-A building full of that equipment is called a data centre.
-
-15
-00:00:56,131 --> 00:01:00,513
-A company can keep files in more than one place for its customers.
-
-16
-00:01:00,513 --> 00:01:05,394
-Where a particular file is stored depends on how that service is set up.
-
-17
-00:01:05,394 --> 00:01:09,394
-On the tablet you might first see a small version of the picture.
-
-18
-00:01:09,394 --> 00:01:12,631
-It is large enough to tell which photo you want.
-
-19
-00:01:12,631 --> 00:01:19,274
-Tap it to see more detail in the bench and the tablet may get a larger version from the service over the internet.
-
-20
-00:01:19,274 --> 00:01:23,092
-This time the information is moving towards the device.
-
-21
-00:01:23,092 --> 00:01:24,853
-That is downloading.
-
-22
-00:01:24,853 --> 00:01:28,500
-Say the tablet is on a train and the connection drops.
-
-23
-00:01:28,500 --> 00:01:33,644
-You might still see a small image of the bench if that version was kept on the device.
-
-24
-00:01:33,644 --> 00:01:36,655
-The full picture may take longer to open.
-
-25
-00:01:36,655 --> 00:01:41,723
-If the tablet has already saved the full version locally, it can show that one.
-
-26
-00:01:41,723 --> 00:01:47,998
-Two people sitting side by side can have different results when their tablets have saved different things.
-
-27
-00:01:47,998 --> 00:01:50,644
-Now imagine turning on the old phone.
-
-28
-00:01:50,644 --> 00:01:54,302
-You crop the photo so a waste bin at the edge is gone.
-
-29
-00:01:54,302 --> 00:02:00,381
-If the two devices share a library with sync switched on, the change can reach the tablet later.
-
-30
-00:02:00,381 --> 00:02:05,524
-To sync means to keep the library up to date across the places where it is used.
-
-31
-00:02:05,524 --> 00:02:09,381
-A device can go out of sync for a while when it is offline.
-
-32
-00:02:09,381 --> 00:02:12,881
-Suppose you delete the picture from the shared library.
-
-33
-00:02:12,881 --> 00:02:15,960
-The deletion can reach the other device too.
-
-34
-00:02:15,960 --> 00:02:20,353
-Looking at an album on two screens gives you two ways to see it.
-
-35
-00:02:20,353 --> 00:02:23,815
-The library behind the screens may be the same one.
-
-36
-00:02:23,815 --> 00:02:29,276
-Some services leave deleted photos in a recovery area for a limited time.
-
-37
-00:02:29,276 --> 00:02:32,605
-The rules depend on the service and its settings.
-
-38
-00:02:32,605 --> 00:02:34,894
-A backup has a different job.
-
-39
-00:02:34,894 --> 00:02:42,078
-Imagine saving a separate copy of the full photo somewhere that keeps its own files, such as a drive you can unplug.
-
-40
-00:02:42,078 --> 00:02:46,657
-You save it while the photo still shows both the bench and the waste bin.
-
-41
-00:02:46,657 --> 00:02:51,342
-The small edits in the shared library do not reach the file on that drive.
-
-42
-00:02:51,342 --> 00:02:55,473
-It can give you back the picture as it was on the day you made the copy.
-
-43
-00:02:55,473 --> 00:03:00,565
-Before you delete it, the edited picture on the tablet fills the whole screen.
-
-44
-00:03:00,565 --> 00:03:03,565
-The green bench sits close to the right edge.
-
-45
-00:03:03,565 --> 00:03:07,287
-On the saved copy, there is a pale bin beside it.
-
-46
-00:03:07,287 --> 00:03:14,750
-If you are trying to bring back that bit of the photo, the question of where you kept the earlier file suddenly has a very plain answer.
-
+00:02:05,840 --> 00:02:09,000
+It is simply someone else's very well-guarded computer.

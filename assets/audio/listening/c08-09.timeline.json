@@ -1,0 +1,1547 @@
+{
+  "article_id": "C08-09",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "427c07a16aa9c72798d8088c1447eb9a73580bf07a55c148a3ad631faf4bda64",
+  "duration_ms": 126760,
+  "input_lufs": -21.58,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 14,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Same Words in Different Lettering",
+      "start_ms": 80,
+      "end_ms": 2460,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 80,
+          "end_ms": 100
+        },
+        {
+          "word": "Same",
+          "start_ms": 80,
+          "end_ms": 400
+        },
+        {
+          "word": "Words",
+          "start_ms": 400,
+          "end_ms": 860
+        },
+        {
+          "word": "in",
+          "start_ms": 860,
+          "end_ms": 1520
+        },
+        {
+          "word": "Different",
+          "start_ms": 1520,
+          "end_ms": 1820
+        },
+        {
+          "word": "Lettering",
+          "start_ms": 1820,
+          "end_ms": 2460
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Two hand-made signs greet guests arriving at a neighbourhood hall on a rainy evening, and both carry the exact same two words: 'Welcome back.'",
+      "start_ms": 4140,
+      "end_ms": 15000,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 4140,
+          "end_ms": 4260
+        },
+        {
+          "word": "hand-made",
+          "start_ms": 4260,
+          "end_ms": 5300
+        },
+        {
+          "word": "signs",
+          "start_ms": 5300,
+          "end_ms": 5720
+        },
+        {
+          "word": "greet",
+          "start_ms": 5720,
+          "end_ms": 6440
+        },
+        {
+          "word": "guests",
+          "start_ms": 6440,
+          "end_ms": 6940
+        },
+        {
+          "word": "arriving",
+          "start_ms": 6940,
+          "end_ms": 7360
+        },
+        {
+          "word": "at",
+          "start_ms": 7360,
+          "end_ms": 7780
+        },
+        {
+          "word": "a",
+          "start_ms": 7780,
+          "end_ms": 7860
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 7860,
+          "end_ms": 8140
+        },
+        {
+          "word": "hall",
+          "start_ms": 8140,
+          "end_ms": 8660
+        },
+        {
+          "word": "on",
+          "start_ms": 8660,
+          "end_ms": 9020
+        },
+        {
+          "word": "a",
+          "start_ms": 9020,
+          "end_ms": 9120
+        },
+        {
+          "word": "rainy",
+          "start_ms": 9120,
+          "end_ms": 9300
+        },
+        {
+          "word": "evening,",
+          "start_ms": 9300,
+          "end_ms": 9980
+        },
+        {
+          "word": "and",
+          "start_ms": 10760,
+          "end_ms": 10800
+        },
+        {
+          "word": "both",
+          "start_ms": 10800,
+          "end_ms": 11080
+        },
+        {
+          "word": "carry",
+          "start_ms": 11080,
+          "end_ms": 11460
+        },
+        {
+          "word": "the",
+          "start_ms": 11460,
+          "end_ms": 11660
+        },
+        {
+          "word": "exact",
+          "start_ms": 11660,
+          "end_ms": 11900
+        },
+        {
+          "word": "same",
+          "start_ms": 11900,
+          "end_ms": 12660
+        },
+        {
+          "word": "two",
+          "start_ms": 12660,
+          "end_ms": 13100
+        },
+        {
+          "word": "words:",
+          "start_ms": 13100,
+          "end_ms": 14340
+        },
+        {
+          "word": "'Welcome",
+          "start_ms": 14340,
+          "end_ms": 14500
+        },
+        {
+          "word": "back.'",
+          "start_ms": 14500,
+          "end_ms": 15000
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "One is taped to the outer glass door in bold, thick, unadorned block letters; the other rests beside a tray of teacups in flowing, slanted cursive ink.",
+      "start_ms": 16360,
+      "end_ms": 28300,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 16360,
+          "end_ms": 16460
+        },
+        {
+          "word": "is",
+          "start_ms": 16460,
+          "end_ms": 16720
+        },
+        {
+          "word": "taped",
+          "start_ms": 16720,
+          "end_ms": 16940
+        },
+        {
+          "word": "to",
+          "start_ms": 16940,
+          "end_ms": 17160
+        },
+        {
+          "word": "the",
+          "start_ms": 17160,
+          "end_ms": 17280
+        },
+        {
+          "word": "outer",
+          "start_ms": 17280,
+          "end_ms": 17540
+        },
+        {
+          "word": "glass",
+          "start_ms": 17540,
+          "end_ms": 17900
+        },
+        {
+          "word": "door",
+          "start_ms": 17900,
+          "end_ms": 18320
+        },
+        {
+          "word": "in",
+          "start_ms": 18320,
+          "end_ms": 18780
+        },
+        {
+          "word": "bold,",
+          "start_ms": 18780,
+          "end_ms": 19420
+        },
+        {
+          "word": "thick,",
+          "start_ms": 19880,
+          "end_ms": 20040
+        },
+        {
+          "word": "unadorned",
+          "start_ms": 20560,
+          "end_ms": 21000
+        },
+        {
+          "word": "block",
+          "start_ms": 21000,
+          "end_ms": 21400
+        },
+        {
+          "word": "letters;",
+          "start_ms": 21400,
+          "end_ms": 22340
+        },
+        {
+          "word": "the",
+          "start_ms": 22840,
+          "end_ms": 22940
+        },
+        {
+          "word": "other",
+          "start_ms": 22940,
+          "end_ms": 23120
+        },
+        {
+          "word": "rests",
+          "start_ms": 23120,
+          "end_ms": 23840
+        },
+        {
+          "word": "beside",
+          "start_ms": 23840,
+          "end_ms": 24360
+        },
+        {
+          "word": "a",
+          "start_ms": 24360,
+          "end_ms": 24380
+        },
+        {
+          "word": "tray",
+          "start_ms": 24360,
+          "end_ms": 24780
+        },
+        {
+          "word": "of",
+          "start_ms": 24780,
+          "end_ms": 25000
+        },
+        {
+          "word": "teacups",
+          "start_ms": 25000,
+          "end_ms": 25440
+        },
+        {
+          "word": "in",
+          "start_ms": 25900,
+          "end_ms": 26000
+        },
+        {
+          "word": "flowing,",
+          "start_ms": 26000,
+          "end_ms": 26740
+        },
+        {
+          "word": "slanted",
+          "start_ms": 26800,
+          "end_ms": 27300
+        },
+        {
+          "word": "cursive",
+          "start_ms": 27300,
+          "end_ms": 27980
+        },
+        {
+          "word": "ink.",
+          "start_ms": 27980,
+          "end_ms": 28300
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Even before you shake out your umbrella, those two signs speak in completely different voices.",
+      "start_ms": 29560,
+      "end_ms": 35780,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 29560,
+          "end_ms": 29720
+        },
+        {
+          "word": "before",
+          "start_ms": 29720,
+          "end_ms": 29920
+        },
+        {
+          "word": "you",
+          "start_ms": 29980,
+          "end_ms": 30260
+        },
+        {
+          "word": "shake",
+          "start_ms": 30260,
+          "end_ms": 30600
+        },
+        {
+          "word": "out",
+          "start_ms": 30600,
+          "end_ms": 30820
+        },
+        {
+          "word": "your",
+          "start_ms": 30820,
+          "end_ms": 30960
+        },
+        {
+          "word": "umbrella,",
+          "start_ms": 30960,
+          "end_ms": 31510
+        },
+        {
+          "word": "those",
+          "start_ms": 32100,
+          "end_ms": 32160
+        },
+        {
+          "word": "two",
+          "start_ms": 32160,
+          "end_ms": 32380
+        },
+        {
+          "word": "signs",
+          "start_ms": 32380,
+          "end_ms": 32800
+        },
+        {
+          "word": "speak",
+          "start_ms": 32800,
+          "end_ms": 33320
+        },
+        {
+          "word": "in",
+          "start_ms": 33320,
+          "end_ms": 33600
+        },
+        {
+          "word": "completely",
+          "start_ms": 33600,
+          "end_ms": 34100
+        },
+        {
+          "word": "different",
+          "start_ms": 34100,
+          "end_ms": 34580
+        },
+        {
+          "word": "voices.",
+          "start_ms": 34580,
+          "end_ms": 35780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "That is the quiet power of typography—the art of how letters are shaped, spaced, and weighted.",
+      "start_ms": 36800,
+      "end_ms": 44040,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 36800,
+          "end_ms": 36840
+        },
+        {
+          "word": "is",
+          "start_ms": 36840,
+          "end_ms": 37080
+        },
+        {
+          "word": "the",
+          "start_ms": 37080,
+          "end_ms": 37240
+        },
+        {
+          "word": "quiet",
+          "start_ms": 37240,
+          "end_ms": 37600
+        },
+        {
+          "word": "power",
+          "start_ms": 37600,
+          "end_ms": 38300
+        },
+        {
+          "word": "of",
+          "start_ms": 38300,
+          "end_ms": 38720
+        },
+        {
+          "word": "typography—the",
+          "start_ms": 40120,
+          "end_ms": 40220
+        },
+        {
+          "word": "art",
+          "start_ms": 40220,
+          "end_ms": 40540
+        },
+        {
+          "word": "of",
+          "start_ms": 40540,
+          "end_ms": 40940
+        },
+        {
+          "word": "how",
+          "start_ms": 40940,
+          "end_ms": 41060
+        },
+        {
+          "word": "letters",
+          "start_ms": 41060,
+          "end_ms": 41340
+        },
+        {
+          "word": "are",
+          "start_ms": 41340,
+          "end_ms": 41660
+        },
+        {
+          "word": "shaped,",
+          "start_ms": 41660,
+          "end_ms": 42160
+        },
+        {
+          "word": "spaced,",
+          "start_ms": 42740,
+          "end_ms": 43300
+        },
+        {
+          "word": "and",
+          "start_ms": 43520,
+          "end_ms": 43600
+        },
+        {
+          "word": "weighted.",
+          "start_ms": 43600,
+          "end_ms": 44040
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "We like to believe we read pure meaning, yet our eyes pick up tone from letterforms long before our brains finish decoding the words, much as our ears judge a speaker's mood from their voice.",
+      "start_ms": 45180,
+      "end_ms": 57130,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 45180,
+          "end_ms": 45200
+        },
+        {
+          "word": "like",
+          "start_ms": 45180,
+          "end_ms": 45340
+        },
+        {
+          "word": "to",
+          "start_ms": 45340,
+          "end_ms": 45500
+        },
+        {
+          "word": "believe",
+          "start_ms": 45500,
+          "end_ms": 45740
+        },
+        {
+          "word": "we",
+          "start_ms": 45740,
+          "end_ms": 45980
+        },
+        {
+          "word": "read",
+          "start_ms": 45980,
+          "end_ms": 46320
+        },
+        {
+          "word": "pure",
+          "start_ms": 46320,
+          "end_ms": 46720
+        },
+        {
+          "word": "meaning,",
+          "start_ms": 46720,
+          "end_ms": 47320
+        },
+        {
+          "word": "yet",
+          "start_ms": 48080,
+          "end_ms": 48120
+        },
+        {
+          "word": "our",
+          "start_ms": 48120,
+          "end_ms": 48240
+        },
+        {
+          "word": "eyes",
+          "start_ms": 48240,
+          "end_ms": 48680
+        },
+        {
+          "word": "pick",
+          "start_ms": 48680,
+          "end_ms": 48940
+        },
+        {
+          "word": "up",
+          "start_ms": 48940,
+          "end_ms": 49120
+        },
+        {
+          "word": "tone",
+          "start_ms": 49120,
+          "end_ms": 49480
+        },
+        {
+          "word": "from",
+          "start_ms": 49480,
+          "end_ms": 49880
+        },
+        {
+          "word": "letterforms",
+          "start_ms": 49880,
+          "end_ms": 50460
+        },
+        {
+          "word": "long",
+          "start_ms": 50460,
+          "end_ms": 50820
+        },
+        {
+          "word": "before",
+          "start_ms": 51200,
+          "end_ms": 51300
+        },
+        {
+          "word": "our",
+          "start_ms": 51300,
+          "end_ms": 51540
+        },
+        {
+          "word": "brains",
+          "start_ms": 51540,
+          "end_ms": 51800
+        },
+        {
+          "word": "finish",
+          "start_ms": 51800,
+          "end_ms": 52260
+        },
+        {
+          "word": "decoding",
+          "start_ms": 52260,
+          "end_ms": 52500
+        },
+        {
+          "word": "the",
+          "start_ms": 52620,
+          "end_ms": 53000
+        },
+        {
+          "word": "words,",
+          "start_ms": 53000,
+          "end_ms": 53600
+        },
+        {
+          "word": "much",
+          "start_ms": 54120,
+          "end_ms": 54220
+        },
+        {
+          "word": "as",
+          "start_ms": 54220,
+          "end_ms": 54360
+        },
+        {
+          "word": "our",
+          "start_ms": 54360,
+          "end_ms": 54480
+        },
+        {
+          "word": "ears",
+          "start_ms": 54480,
+          "end_ms": 54840
+        },
+        {
+          "word": "judge",
+          "start_ms": 54840,
+          "end_ms": 55300
+        },
+        {
+          "word": "a",
+          "start_ms": 55300,
+          "end_ms": 55460
+        },
+        {
+          "word": "speaker's",
+          "start_ms": 55460,
+          "end_ms": 55960
+        },
+        {
+          "word": "mood",
+          "start_ms": 55960,
+          "end_ms": 56200
+        },
+        {
+          "word": "from",
+          "start_ms": 56400,
+          "end_ms": 56500
+        },
+        {
+          "word": "their",
+          "start_ms": 56500,
+          "end_ms": 56680
+        },
+        {
+          "word": "voice.",
+          "start_ms": 56680,
+          "end_ms": 57130
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "The thick, clean sans-serif letters on the glass door are built for distance and drizzle: wide strokes, generous spacing, zero fuss.",
+      "start_ms": 58540,
+      "end_ms": 69320,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 58540,
+          "end_ms": 58640
+        },
+        {
+          "word": "thick,",
+          "start_ms": 58640,
+          "end_ms": 58960
+        },
+        {
+          "word": "clean",
+          "start_ms": 59580,
+          "end_ms": 59700
+        },
+        {
+          "word": "sans-serif",
+          "start_ms": 59860,
+          "end_ms": 60740
+        },
+        {
+          "word": "letters",
+          "start_ms": 60740,
+          "end_ms": 60980
+        },
+        {
+          "word": "on",
+          "start_ms": 60980,
+          "end_ms": 61320
+        },
+        {
+          "word": "the",
+          "start_ms": 61320,
+          "end_ms": 61420
+        },
+        {
+          "word": "glass",
+          "start_ms": 61420,
+          "end_ms": 61600
+        },
+        {
+          "word": "door",
+          "start_ms": 61600,
+          "end_ms": 62000
+        },
+        {
+          "word": "are",
+          "start_ms": 62000,
+          "end_ms": 62380
+        },
+        {
+          "word": "built",
+          "start_ms": 62380,
+          "end_ms": 62640
+        },
+        {
+          "word": "for",
+          "start_ms": 62640,
+          "end_ms": 62860
+        },
+        {
+          "word": "distance",
+          "start_ms": 62860,
+          "end_ms": 63200
+        },
+        {
+          "word": "and",
+          "start_ms": 63200,
+          "end_ms": 63760
+        },
+        {
+          "word": "drizzle:",
+          "start_ms": 63760,
+          "end_ms": 65080
+        },
+        {
+          "word": "wide",
+          "start_ms": 65080,
+          "end_ms": 65360
+        },
+        {
+          "word": "strokes,",
+          "start_ms": 65360,
+          "end_ms": 66210
+        },
+        {
+          "word": "generous",
+          "start_ms": 66460,
+          "end_ms": 66760
+        },
+        {
+          "word": "spacing,",
+          "start_ms": 66760,
+          "end_ms": 67880
+        },
+        {
+          "word": "zero",
+          "start_ms": 67880,
+          "end_ms": 68160
+        },
+        {
+          "word": "fuss.",
+          "start_ms": 68160,
+          "end_ms": 69320
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "You can read them effortlessly from across the wet car park while juggling an umbrella and a coat.",
+      "start_ms": 69320,
+      "end_ms": 74340,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 69320,
+          "end_ms": 69340
+        },
+        {
+          "word": "can",
+          "start_ms": 69320,
+          "end_ms": 69440
+        },
+        {
+          "word": "read",
+          "start_ms": 69440,
+          "end_ms": 69640
+        },
+        {
+          "word": "them",
+          "start_ms": 69640,
+          "end_ms": 69800
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 69800,
+          "end_ms": 70280
+        },
+        {
+          "word": "from",
+          "start_ms": 70280,
+          "end_ms": 70680
+        },
+        {
+          "word": "across",
+          "start_ms": 70680,
+          "end_ms": 70940
+        },
+        {
+          "word": "the",
+          "start_ms": 70940,
+          "end_ms": 71300
+        },
+        {
+          "word": "wet",
+          "start_ms": 71380,
+          "end_ms": 71480
+        },
+        {
+          "word": "car",
+          "start_ms": 71480,
+          "end_ms": 71740
+        },
+        {
+          "word": "park",
+          "start_ms": 71740,
+          "end_ms": 71960
+        },
+        {
+          "word": "while",
+          "start_ms": 71960,
+          "end_ms": 72600
+        },
+        {
+          "word": "juggling",
+          "start_ms": 72600,
+          "end_ms": 72900
+        },
+        {
+          "word": "an",
+          "start_ms": 72900,
+          "end_ms": 73120
+        },
+        {
+          "word": "umbrella",
+          "start_ms": 73120,
+          "end_ms": 73380
+        },
+        {
+          "word": "and",
+          "start_ms": 73380,
+          "end_ms": 73840
+        },
+        {
+          "word": "a",
+          "start_ms": 73840,
+          "end_ms": 73900
+        },
+        {
+          "word": "coat.",
+          "start_ms": 73900,
+          "end_ms": 74340
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Swap that door sign for delicate looping script, and visitors would have to squint with their noses pressed against the glass.",
+      "start_ms": 75300,
+      "end_ms": 82580,
+      "words": [
+        {
+          "word": "Swap",
+          "start_ms": 75300,
+          "end_ms": 75480
+        },
+        {
+          "word": "that",
+          "start_ms": 75480,
+          "end_ms": 75700
+        },
+        {
+          "word": "door",
+          "start_ms": 75700,
+          "end_ms": 75900
+        },
+        {
+          "word": "sign",
+          "start_ms": 75900,
+          "end_ms": 76260
+        },
+        {
+          "word": "for",
+          "start_ms": 76260,
+          "end_ms": 76560
+        },
+        {
+          "word": "delicate",
+          "start_ms": 76560,
+          "end_ms": 76860
+        },
+        {
+          "word": "looping",
+          "start_ms": 76860,
+          "end_ms": 77720
+        },
+        {
+          "word": "script,",
+          "start_ms": 77720,
+          "end_ms": 78160
+        },
+        {
+          "word": "and",
+          "start_ms": 78680,
+          "end_ms": 78780
+        },
+        {
+          "word": "visitors",
+          "start_ms": 78780,
+          "end_ms": 79040
+        },
+        {
+          "word": "would",
+          "start_ms": 79040,
+          "end_ms": 79400
+        },
+        {
+          "word": "have",
+          "start_ms": 79400,
+          "end_ms": 79500
+        },
+        {
+          "word": "to",
+          "start_ms": 79500,
+          "end_ms": 79640
+        },
+        {
+          "word": "squint",
+          "start_ms": 79640,
+          "end_ms": 80200
+        },
+        {
+          "word": "with",
+          "start_ms": 80200,
+          "end_ms": 80400
+        },
+        {
+          "word": "their",
+          "start_ms": 80400,
+          "end_ms": 80560
+        },
+        {
+          "word": "noses",
+          "start_ms": 80560,
+          "end_ms": 80880
+        },
+        {
+          "word": "pressed",
+          "start_ms": 80880,
+          "end_ms": 81180
+        },
+        {
+          "word": "against",
+          "start_ms": 81180,
+          "end_ms": 81560
+        },
+        {
+          "word": "the",
+          "start_ms": 81560,
+          "end_ms": 81780
+        },
+        {
+          "word": "glass.",
+          "start_ms": 81780,
+          "end_ms": 82580
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Inside beside the warm teapot, though, the job changes completely.",
+      "start_ms": 83620,
+      "end_ms": 88060,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 83620,
+          "end_ms": 83840
+        },
+        {
+          "word": "beside",
+          "start_ms": 83840,
+          "end_ms": 84620
+        },
+        {
+          "word": "the",
+          "start_ms": 84620,
+          "end_ms": 84980
+        },
+        {
+          "word": "warm",
+          "start_ms": 84980,
+          "end_ms": 85200
+        },
+        {
+          "word": "teapot,",
+          "start_ms": 85200,
+          "end_ms": 85920
+        },
+        {
+          "word": "though,",
+          "start_ms": 86000,
+          "end_ms": 86160
+        },
+        {
+          "word": "the",
+          "start_ms": 86620,
+          "end_ms": 86660
+        },
+        {
+          "word": "job",
+          "start_ms": 86660,
+          "end_ms": 86900
+        },
+        {
+          "word": "changes",
+          "start_ms": 86900,
+          "end_ms": 87420
+        },
+        {
+          "word": "completely.",
+          "start_ms": 87420,
+          "end_ms": 88060
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Readers are standing two feet away with time to slow down.",
+      "start_ms": 89180,
+      "end_ms": 92700,
+      "words": [
+        {
+          "word": "Readers",
+          "start_ms": 89180,
+          "end_ms": 89440
+        },
+        {
+          "word": "are",
+          "start_ms": 89440,
+          "end_ms": 89660
+        },
+        {
+          "word": "standing",
+          "start_ms": 89660,
+          "end_ms": 89960
+        },
+        {
+          "word": "two",
+          "start_ms": 89960,
+          "end_ms": 90400
+        },
+        {
+          "word": "feet",
+          "start_ms": 90420,
+          "end_ms": 90700
+        },
+        {
+          "word": "away",
+          "start_ms": 90700,
+          "end_ms": 91020
+        },
+        {
+          "word": "with",
+          "start_ms": 91020,
+          "end_ms": 91400
+        },
+        {
+          "word": "time",
+          "start_ms": 91400,
+          "end_ms": 91820
+        },
+        {
+          "word": "to",
+          "start_ms": 91960,
+          "end_ms": 92060
+        },
+        {
+          "word": "slow",
+          "start_ms": 92060,
+          "end_ms": 92300
+        },
+        {
+          "word": "down.",
+          "start_ms": 92300,
+          "end_ms": 92700
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Here, gentle curves, classic serifs—those tiny decorative feet perched on the ends of strokes—or relaxed handwritten lettering feel personal, unhurried, and hospitable, like a handwritten invitation rather than a street warning.",
+      "start_ms": 93460,
+      "end_ms": 109400,
+      "words": [
+        {
+          "word": "Here,",
+          "start_ms": 93460,
+          "end_ms": 93840
+        },
+        {
+          "word": "gentle",
+          "start_ms": 94280,
+          "end_ms": 94400
+        },
+        {
+          "word": "curves,",
+          "start_ms": 94400,
+          "end_ms": 95280
+        },
+        {
+          "word": "classic",
+          "start_ms": 95420,
+          "end_ms": 95760
+        },
+        {
+          "word": "serifs—those",
+          "start_ms": 95760,
+          "end_ms": 96960
+        },
+        {
+          "word": "tiny",
+          "start_ms": 96960,
+          "end_ms": 97380
+        },
+        {
+          "word": "decorative",
+          "start_ms": 97380,
+          "end_ms": 97820
+        },
+        {
+          "word": "feet",
+          "start_ms": 97820,
+          "end_ms": 98280
+        },
+        {
+          "word": "perched",
+          "start_ms": 98280,
+          "end_ms": 98740
+        },
+        {
+          "word": "on",
+          "start_ms": 98740,
+          "end_ms": 99040
+        },
+        {
+          "word": "the",
+          "start_ms": 99040,
+          "end_ms": 99140
+        },
+        {
+          "word": "ends",
+          "start_ms": 99140,
+          "end_ms": 99320
+        },
+        {
+          "word": "of",
+          "start_ms": 99400,
+          "end_ms": 99500
+        },
+        {
+          "word": "strokes—or",
+          "start_ms": 99500,
+          "end_ms": 100800
+        },
+        {
+          "word": "relaxed",
+          "start_ms": 100800,
+          "end_ms": 101280
+        },
+        {
+          "word": "handwritten",
+          "start_ms": 101280,
+          "end_ms": 101780
+        },
+        {
+          "word": "lettering",
+          "start_ms": 101780,
+          "end_ms": 102500
+        },
+        {
+          "word": "feel",
+          "start_ms": 102500,
+          "end_ms": 102680
+        },
+        {
+          "word": "personal,",
+          "start_ms": 102680,
+          "end_ms": 103520
+        },
+        {
+          "word": "unhurried,",
+          "start_ms": 103880,
+          "end_ms": 104640
+        },
+        {
+          "word": "and",
+          "start_ms": 105000,
+          "end_ms": 105080
+        },
+        {
+          "word": "hospitable,",
+          "start_ms": 105080,
+          "end_ms": 105560
+        },
+        {
+          "word": "like",
+          "start_ms": 106200,
+          "end_ms": 106340
+        },
+        {
+          "word": "a",
+          "start_ms": 106340,
+          "end_ms": 106440
+        },
+        {
+          "word": "handwritten",
+          "start_ms": 106440,
+          "end_ms": 106740
+        },
+        {
+          "word": "invitation",
+          "start_ms": 106740,
+          "end_ms": 107360
+        },
+        {
+          "word": "rather",
+          "start_ms": 107360,
+          "end_ms": 108280
+        },
+        {
+          "word": "than",
+          "start_ms": 108280,
+          "end_ms": 108520
+        },
+        {
+          "word": "a",
+          "start_ms": 108520,
+          "end_ms": 108620
+        },
+        {
+          "word": "street",
+          "start_ms": 108620,
+          "end_ms": 108880
+        },
+        {
+          "word": "warning.",
+          "start_ms": 108880,
+          "end_ms": 109400
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Good lettering is never about picking the fanciest font on your computer.",
+      "start_ms": 110680,
+      "end_ms": 114800,
+      "words": [
+        {
+          "word": "Good",
+          "start_ms": 110680,
+          "end_ms": 110780
+        },
+        {
+          "word": "lettering",
+          "start_ms": 110780,
+          "end_ms": 111260
+        },
+        {
+          "word": "is",
+          "start_ms": 111260,
+          "end_ms": 111600
+        },
+        {
+          "word": "never",
+          "start_ms": 111600,
+          "end_ms": 111940
+        },
+        {
+          "word": "about",
+          "start_ms": 111940,
+          "end_ms": 112360
+        },
+        {
+          "word": "picking",
+          "start_ms": 112360,
+          "end_ms": 112700
+        },
+        {
+          "word": "the",
+          "start_ms": 112700,
+          "end_ms": 112880
+        },
+        {
+          "word": "fanciest",
+          "start_ms": 112880,
+          "end_ms": 113540
+        },
+        {
+          "word": "font",
+          "start_ms": 113540,
+          "end_ms": 113800
+        },
+        {
+          "word": "on",
+          "start_ms": 113800,
+          "end_ms": 114080
+        },
+        {
+          "word": "your",
+          "start_ms": 114080,
+          "end_ms": 114180
+        },
+        {
+          "word": "computer.",
+          "start_ms": 114180,
+          "end_ms": 114800
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "It is about matching the voice of the letters to the distance, the light, and the feeling of the room—proving that how a sentence dresses can matter nearly as much as what it says.",
+      "start_ms": 115480,
+      "end_ms": 126500,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 115480,
+          "end_ms": 115580
+        },
+        {
+          "word": "is",
+          "start_ms": 115580,
+          "end_ms": 115660
+        },
+        {
+          "word": "about",
+          "start_ms": 115660,
+          "end_ms": 115840
+        },
+        {
+          "word": "matching",
+          "start_ms": 115840,
+          "end_ms": 116200
+        },
+        {
+          "word": "the",
+          "start_ms": 116200,
+          "end_ms": 116540
+        },
+        {
+          "word": "voice",
+          "start_ms": 116540,
+          "end_ms": 116860
+        },
+        {
+          "word": "of",
+          "start_ms": 116860,
+          "end_ms": 117120
+        },
+        {
+          "word": "the",
+          "start_ms": 117120,
+          "end_ms": 117240
+        },
+        {
+          "word": "letters",
+          "start_ms": 117240,
+          "end_ms": 117440
+        },
+        {
+          "word": "to",
+          "start_ms": 117760,
+          "end_ms": 117860
+        },
+        {
+          "word": "the",
+          "start_ms": 117860,
+          "end_ms": 117960
+        },
+        {
+          "word": "distance,",
+          "start_ms": 117960,
+          "end_ms": 118460
+        },
+        {
+          "word": "the",
+          "start_ms": 118880,
+          "end_ms": 118980
+        },
+        {
+          "word": "light,",
+          "start_ms": 118980,
+          "end_ms": 119360
+        },
+        {
+          "word": "and",
+          "start_ms": 119820,
+          "end_ms": 119920
+        },
+        {
+          "word": "the",
+          "start_ms": 119920,
+          "end_ms": 120000
+        },
+        {
+          "word": "feeling",
+          "start_ms": 120000,
+          "end_ms": 120400
+        },
+        {
+          "word": "of",
+          "start_ms": 120400,
+          "end_ms": 120620
+        },
+        {
+          "word": "the",
+          "start_ms": 120620,
+          "end_ms": 120740
+        },
+        {
+          "word": "room—proving",
+          "start_ms": 120740,
+          "end_ms": 122000
+        },
+        {
+          "word": "that",
+          "start_ms": 122000,
+          "end_ms": 122180
+        },
+        {
+          "word": "how",
+          "start_ms": 122180,
+          "end_ms": 122440
+        },
+        {
+          "word": "a",
+          "start_ms": 122440,
+          "end_ms": 122660
+        },
+        {
+          "word": "sentence",
+          "start_ms": 122660,
+          "end_ms": 122980
+        },
+        {
+          "word": "dresses",
+          "start_ms": 122980,
+          "end_ms": 123400
+        },
+        {
+          "word": "can",
+          "start_ms": 123400,
+          "end_ms": 124100
+        },
+        {
+          "word": "matter",
+          "start_ms": 124100,
+          "end_ms": 124360
+        },
+        {
+          "word": "nearly",
+          "start_ms": 124360,
+          "end_ms": 124680
+        },
+        {
+          "word": "as",
+          "start_ms": 124680,
+          "end_ms": 125060
+        },
+        {
+          "word": "much",
+          "start_ms": 125060,
+          "end_ms": 125240
+        },
+        {
+          "word": "as",
+          "start_ms": 125240,
+          "end_ms": 125620
+        },
+        {
+          "word": "what",
+          "start_ms": 125620,
+          "end_ms": 125840
+        },
+        {
+          "word": "it",
+          "start_ms": 125840,
+          "end_ms": 125980
+        },
+        {
+          "word": "says.",
+          "start_ms": 125980,
+          "end_ms": 126500
+        }
+      ]
+    }
+  ]
+}

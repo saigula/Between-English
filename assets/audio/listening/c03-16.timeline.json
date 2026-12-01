@@ -1,0 +1,2002 @@
+{
+  "article_id": "C03-16",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "739f8bc147c9f675f615fda0e5acf289f0eb63676947a400b40d51ba9a1be10c",
+  "duration_ms": 132110,
+  "input_lufs": -16.61,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Does a Chance of Rain Mean?",
+      "start_ms": 200,
+      "end_ms": 1930,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 200,
+          "end_ms": 240
+        },
+        {
+          "word": "Does",
+          "start_ms": 240,
+          "end_ms": 420
+        },
+        {
+          "word": "a",
+          "start_ms": 420,
+          "end_ms": 560
+        },
+        {
+          "word": "Chance",
+          "start_ms": 560,
+          "end_ms": 780
+        },
+        {
+          "word": "of",
+          "start_ms": 780,
+          "end_ms": 1140
+        },
+        {
+          "word": "Rain",
+          "start_ms": 1140,
+          "end_ms": 1380
+        },
+        {
+          "word": "Mean?",
+          "start_ms": 1380,
+          "end_ms": 1930
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "You check your phone before leaving home and spot a familiar little cloud icon: '40% chance of rain.'",
+      "start_ms": 2720,
+      "end_ms": 8040,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 2720,
+          "end_ms": 2740
+        },
+        {
+          "word": "check",
+          "start_ms": 2720,
+          "end_ms": 2860
+        },
+        {
+          "word": "your",
+          "start_ms": 2860,
+          "end_ms": 3060
+        },
+        {
+          "word": "phone",
+          "start_ms": 3060,
+          "end_ms": 3280
+        },
+        {
+          "word": "before",
+          "start_ms": 3280,
+          "end_ms": 3420
+        },
+        {
+          "word": "leaving",
+          "start_ms": 3420,
+          "end_ms": 3820
+        },
+        {
+          "word": "home",
+          "start_ms": 3820,
+          "end_ms": 4020
+        },
+        {
+          "word": "and",
+          "start_ms": 4020,
+          "end_ms": 4180
+        },
+        {
+          "word": "spot",
+          "start_ms": 4180,
+          "end_ms": 4440
+        },
+        {
+          "word": "a",
+          "start_ms": 4440,
+          "end_ms": 4700
+        },
+        {
+          "word": "familiar",
+          "start_ms": 4880,
+          "end_ms": 4980
+        },
+        {
+          "word": "little",
+          "start_ms": 4980,
+          "end_ms": 5560
+        },
+        {
+          "word": "cloud",
+          "start_ms": 5560,
+          "end_ms": 5840
+        },
+        {
+          "word": "icon:",
+          "start_ms": 5840,
+          "end_ms": 6260
+        },
+        {
+          "word": "'40%",
+          "start_ms": 6980,
+          "end_ms": 7440
+        },
+        {
+          "word": "chance",
+          "start_ms": 7440,
+          "end_ms": 7600
+        },
+        {
+          "word": "of",
+          "start_ms": 7600,
+          "end_ms": 7840
+        },
+        {
+          "word": "rain.'",
+          "start_ms": 7840,
+          "end_ms": 8040
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Should you pack an umbrella, or gamble on dry shoes?",
+      "start_ms": 8740,
+      "end_ms": 11990,
+      "words": [
+        {
+          "word": "Should",
+          "start_ms": 8740,
+          "end_ms": 8860
+        },
+        {
+          "word": "you",
+          "start_ms": 8860,
+          "end_ms": 8960
+        },
+        {
+          "word": "pack",
+          "start_ms": 8960,
+          "end_ms": 9160
+        },
+        {
+          "word": "an",
+          "start_ms": 9160,
+          "end_ms": 9300
+        },
+        {
+          "word": "umbrella,",
+          "start_ms": 9300,
+          "end_ms": 9650
+        },
+        {
+          "word": "or",
+          "start_ms": 10100,
+          "end_ms": 10120
+        },
+        {
+          "word": "gamble",
+          "start_ms": 10120,
+          "end_ms": 10500
+        },
+        {
+          "word": "on",
+          "start_ms": 10500,
+          "end_ms": 10880
+        },
+        {
+          "word": "dry",
+          "start_ms": 10880,
+          "end_ms": 11040
+        },
+        {
+          "word": "shoes?",
+          "start_ms": 11040,
+          "end_ms": 11990
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Surprisingly, even lifelong weather-watchers argue over what that simple percentage actually promises.",
+      "start_ms": 12400,
+      "end_ms": 17780,
+      "words": [
+        {
+          "word": "Surprisingly,",
+          "start_ms": 12400,
+          "end_ms": 13020
+        },
+        {
+          "word": "even",
+          "start_ms": 13040,
+          "end_ms": 13160
+        },
+        {
+          "word": "lifelong",
+          "start_ms": 13160,
+          "end_ms": 13460
+        },
+        {
+          "word": "weather-watchers",
+          "start_ms": 13460,
+          "end_ms": 14380
+        },
+        {
+          "word": "argue",
+          "start_ms": 14380,
+          "end_ms": 14800
+        },
+        {
+          "word": "over",
+          "start_ms": 14800,
+          "end_ms": 15200
+        },
+        {
+          "word": "what",
+          "start_ms": 15200,
+          "end_ms": 15520
+        },
+        {
+          "word": "that",
+          "start_ms": 15520,
+          "end_ms": 15680
+        },
+        {
+          "word": "simple",
+          "start_ms": 15680,
+          "end_ms": 15960
+        },
+        {
+          "word": "percentage",
+          "start_ms": 15960,
+          "end_ms": 16480
+        },
+        {
+          "word": "actually",
+          "start_ms": 16480,
+          "end_ms": 16880
+        },
+        {
+          "word": "promises.",
+          "start_ms": 16880,
+          "end_ms": 17780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Some people assume 40% means it will rain for forty percent of the afternoon—roughly two or three wet hours.",
+      "start_ms": 18460,
+      "end_ms": 24100,
+      "words": [
+        {
+          "word": "Some",
+          "start_ms": 18460,
+          "end_ms": 18620
+        },
+        {
+          "word": "people",
+          "start_ms": 18620,
+          "end_ms": 18900
+        },
+        {
+          "word": "assume",
+          "start_ms": 18900,
+          "end_ms": 19140
+        },
+        {
+          "word": "40%",
+          "start_ms": 19140,
+          "end_ms": 19780
+        },
+        {
+          "word": "means",
+          "start_ms": 19780,
+          "end_ms": 19980
+        },
+        {
+          "word": "it",
+          "start_ms": 19980,
+          "end_ms": 20120
+        },
+        {
+          "word": "will",
+          "start_ms": 20120,
+          "end_ms": 20220
+        },
+        {
+          "word": "rain",
+          "start_ms": 20220,
+          "end_ms": 20400
+        },
+        {
+          "word": "for",
+          "start_ms": 20400,
+          "end_ms": 20640
+        },
+        {
+          "word": "forty",
+          "start_ms": 20640,
+          "end_ms": 20960
+        },
+        {
+          "word": "percent",
+          "start_ms": 20960,
+          "end_ms": 21380
+        },
+        {
+          "word": "of",
+          "start_ms": 21380,
+          "end_ms": 21540
+        },
+        {
+          "word": "the",
+          "start_ms": 21540,
+          "end_ms": 21620
+        },
+        {
+          "word": "afternoon—roughly",
+          "start_ms": 21620,
+          "end_ms": 22920
+        },
+        {
+          "word": "two",
+          "start_ms": 22920,
+          "end_ms": 23120
+        },
+        {
+          "word": "or",
+          "start_ms": 23120,
+          "end_ms": 23240
+        },
+        {
+          "word": "three",
+          "start_ms": 23240,
+          "end_ms": 23440
+        },
+        {
+          "word": "wet",
+          "start_ms": 23440,
+          "end_ms": 23600
+        },
+        {
+          "word": "hours.",
+          "start_ms": 23600,
+          "end_ms": 24100
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Others believe it means forty percent of the city will definitely get soaked while the remaining sixty percent stays bone-dry.",
+      "start_ms": 24580,
+      "end_ms": 30520,
+      "words": [
+        {
+          "word": "Others",
+          "start_ms": 24580,
+          "end_ms": 24800
+        },
+        {
+          "word": "believe",
+          "start_ms": 24800,
+          "end_ms": 25060
+        },
+        {
+          "word": "it",
+          "start_ms": 25060,
+          "end_ms": 25200
+        },
+        {
+          "word": "means",
+          "start_ms": 25200,
+          "end_ms": 25340
+        },
+        {
+          "word": "forty",
+          "start_ms": 25340,
+          "end_ms": 25640
+        },
+        {
+          "word": "percent",
+          "start_ms": 25640,
+          "end_ms": 26120
+        },
+        {
+          "word": "of",
+          "start_ms": 26120,
+          "end_ms": 26200
+        },
+        {
+          "word": "the",
+          "start_ms": 26200,
+          "end_ms": 26280
+        },
+        {
+          "word": "city",
+          "start_ms": 26280,
+          "end_ms": 26460
+        },
+        {
+          "word": "will",
+          "start_ms": 26460,
+          "end_ms": 26700
+        },
+        {
+          "word": "definitely",
+          "start_ms": 26700,
+          "end_ms": 27180
+        },
+        {
+          "word": "get",
+          "start_ms": 27200,
+          "end_ms": 27500
+        },
+        {
+          "word": "soaked",
+          "start_ms": 27500,
+          "end_ms": 27780
+        },
+        {
+          "word": "while",
+          "start_ms": 27780,
+          "end_ms": 28400
+        },
+        {
+          "word": "the",
+          "start_ms": 28400,
+          "end_ms": 28520
+        },
+        {
+          "word": "remaining",
+          "start_ms": 28520,
+          "end_ms": 28720
+        },
+        {
+          "word": "sixty",
+          "start_ms": 28720,
+          "end_ms": 29120
+        },
+        {
+          "word": "percent",
+          "start_ms": 29120,
+          "end_ms": 29600
+        },
+        {
+          "word": "stays",
+          "start_ms": 29600,
+          "end_ms": 29920
+        },
+        {
+          "word": "bone-dry.",
+          "start_ms": 29920,
+          "end_ms": 30520
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "A third group thinks it tells you how heavy the downpour will be.",
+      "start_ms": 31160,
+      "end_ms": 33980,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 31160,
+          "end_ms": 31180
+        },
+        {
+          "word": "third",
+          "start_ms": 31300,
+          "end_ms": 31400
+        },
+        {
+          "word": "group",
+          "start_ms": 31400,
+          "end_ms": 31760
+        },
+        {
+          "word": "thinks",
+          "start_ms": 31760,
+          "end_ms": 32040
+        },
+        {
+          "word": "it",
+          "start_ms": 32040,
+          "end_ms": 32220
+        },
+        {
+          "word": "tells",
+          "start_ms": 32220,
+          "end_ms": 32400
+        },
+        {
+          "word": "you",
+          "start_ms": 32400,
+          "end_ms": 32560
+        },
+        {
+          "word": "how",
+          "start_ms": 32560,
+          "end_ms": 32760
+        },
+        {
+          "word": "heavy",
+          "start_ms": 32760,
+          "end_ms": 33180
+        },
+        {
+          "word": "the",
+          "start_ms": 33180,
+          "end_ms": 33300
+        },
+        {
+          "word": "downpour",
+          "start_ms": 33300,
+          "end_ms": 33700
+        },
+        {
+          "word": "will",
+          "start_ms": 33700,
+          "end_ms": 33880
+        },
+        {
+          "word": "be.",
+          "start_ms": 33880,
+          "end_ms": 33980
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Every one of those guesses misses the real formula.",
+      "start_ms": 34740,
+      "end_ms": 36730,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 34740,
+          "end_ms": 34840
+        },
+        {
+          "word": "one",
+          "start_ms": 34840,
+          "end_ms": 35020
+        },
+        {
+          "word": "of",
+          "start_ms": 35020,
+          "end_ms": 35080
+        },
+        {
+          "word": "those",
+          "start_ms": 35080,
+          "end_ms": 35180
+        },
+        {
+          "word": "guesses",
+          "start_ms": 35180,
+          "end_ms": 35420
+        },
+        {
+          "word": "misses",
+          "start_ms": 35420,
+          "end_ms": 35880
+        },
+        {
+          "word": "the",
+          "start_ms": 35880,
+          "end_ms": 36160
+        },
+        {
+          "word": "real",
+          "start_ms": 36160,
+          "end_ms": 36280
+        },
+        {
+          "word": "formula.",
+          "start_ms": 36280,
+          "end_ms": 36730
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "In official meteorology, that number is called the Probability of Precipitation—PoP for short—and it describes the odds that at least a tiny, measurable amount of rain will fall at any single specific point in your forecast area during that time window.",
+      "start_ms": 37380,
+      "end_ms": 52380,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 37380,
+          "end_ms": 37420
+        },
+        {
+          "word": "official",
+          "start_ms": 37420,
+          "end_ms": 37680
+        },
+        {
+          "word": "meteorology,",
+          "start_ms": 37680,
+          "end_ms": 38330
+        },
+        {
+          "word": "that",
+          "start_ms": 38780,
+          "end_ms": 38800
+        },
+        {
+          "word": "number",
+          "start_ms": 38780,
+          "end_ms": 39060
+        },
+        {
+          "word": "is",
+          "start_ms": 39060,
+          "end_ms": 39220
+        },
+        {
+          "word": "called",
+          "start_ms": 39220,
+          "end_ms": 39500
+        },
+        {
+          "word": "the",
+          "start_ms": 39500,
+          "end_ms": 39940
+        },
+        {
+          "word": "Probability",
+          "start_ms": 40120,
+          "end_ms": 40560
+        },
+        {
+          "word": "of",
+          "start_ms": 40560,
+          "end_ms": 40800
+        },
+        {
+          "word": "Precipitation—PoP",
+          "start_ms": 40800,
+          "end_ms": 42340
+        },
+        {
+          "word": "for",
+          "start_ms": 42520,
+          "end_ms": 42620
+        },
+        {
+          "word": "short—and",
+          "start_ms": 43500,
+          "end_ms": 43600
+        },
+        {
+          "word": "it",
+          "start_ms": 43600,
+          "end_ms": 43700
+        },
+        {
+          "word": "describes",
+          "start_ms": 43700,
+          "end_ms": 44020
+        },
+        {
+          "word": "the",
+          "start_ms": 44020,
+          "end_ms": 44380
+        },
+        {
+          "word": "odds",
+          "start_ms": 44380,
+          "end_ms": 44660
+        },
+        {
+          "word": "that",
+          "start_ms": 44660,
+          "end_ms": 44860
+        },
+        {
+          "word": "at",
+          "start_ms": 44860,
+          "end_ms": 45000
+        },
+        {
+          "word": "least",
+          "start_ms": 45000,
+          "end_ms": 45180
+        },
+        {
+          "word": "a",
+          "start_ms": 45180,
+          "end_ms": 45480
+        },
+        {
+          "word": "tiny,",
+          "start_ms": 45480,
+          "end_ms": 46180
+        },
+        {
+          "word": "measurable",
+          "start_ms": 46560,
+          "end_ms": 46700
+        },
+        {
+          "word": "amount",
+          "start_ms": 46700,
+          "end_ms": 47080
+        },
+        {
+          "word": "of",
+          "start_ms": 47080,
+          "end_ms": 47280
+        },
+        {
+          "word": "rain",
+          "start_ms": 47280,
+          "end_ms": 47460
+        },
+        {
+          "word": "will",
+          "start_ms": 47460,
+          "end_ms": 47980
+        },
+        {
+          "word": "fall",
+          "start_ms": 48100,
+          "end_ms": 48200
+        },
+        {
+          "word": "at",
+          "start_ms": 48200,
+          "end_ms": 48380
+        },
+        {
+          "word": "any",
+          "start_ms": 48380,
+          "end_ms": 48640
+        },
+        {
+          "word": "single",
+          "start_ms": 48640,
+          "end_ms": 49120
+        },
+        {
+          "word": "specific",
+          "start_ms": 49120,
+          "end_ms": 49500
+        },
+        {
+          "word": "point",
+          "start_ms": 49500,
+          "end_ms": 49940
+        },
+        {
+          "word": "in",
+          "start_ms": 49940,
+          "end_ms": 50220
+        },
+        {
+          "word": "your",
+          "start_ms": 50220,
+          "end_ms": 50320
+        },
+        {
+          "word": "forecast",
+          "start_ms": 50320,
+          "end_ms": 50680
+        },
+        {
+          "word": "area",
+          "start_ms": 50680,
+          "end_ms": 51060
+        },
+        {
+          "word": "during",
+          "start_ms": 51060,
+          "end_ms": 51660
+        },
+        {
+          "word": "that",
+          "start_ms": 51660,
+          "end_ms": 51900
+        },
+        {
+          "word": "time",
+          "start_ms": 51900,
+          "end_ms": 52080
+        },
+        {
+          "word": "window.",
+          "start_ms": 52080,
+          "end_ms": 52380
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Forecasters often calculate it by multiplying two distinct factors together: their confidence that rain will form somewhere in the region, times the fraction of the area likely to get wet.",
+      "start_ms": 53140,
+      "end_ms": 63930,
+      "words": [
+        {
+          "word": "Forecasters",
+          "start_ms": 53140,
+          "end_ms": 53520
+        },
+        {
+          "word": "often",
+          "start_ms": 53560,
+          "end_ms": 53900
+        },
+        {
+          "word": "calculate",
+          "start_ms": 53900,
+          "end_ms": 54460
+        },
+        {
+          "word": "it",
+          "start_ms": 54500,
+          "end_ms": 54800
+        },
+        {
+          "word": "by",
+          "start_ms": 54800,
+          "end_ms": 54980
+        },
+        {
+          "word": "multiplying",
+          "start_ms": 54980,
+          "end_ms": 55520
+        },
+        {
+          "word": "two",
+          "start_ms": 55520,
+          "end_ms": 55920
+        },
+        {
+          "word": "distinct",
+          "start_ms": 55920,
+          "end_ms": 56320
+        },
+        {
+          "word": "factors",
+          "start_ms": 56320,
+          "end_ms": 57060
+        },
+        {
+          "word": "together:",
+          "start_ms": 57630,
+          "end_ms": 58280
+        },
+        {
+          "word": "their",
+          "start_ms": 58280,
+          "end_ms": 58300
+        },
+        {
+          "word": "confidence",
+          "start_ms": 58280,
+          "end_ms": 58700
+        },
+        {
+          "word": "that",
+          "start_ms": 58700,
+          "end_ms": 59040
+        },
+        {
+          "word": "rain",
+          "start_ms": 59040,
+          "end_ms": 59240
+        },
+        {
+          "word": "will",
+          "start_ms": 59240,
+          "end_ms": 59440
+        },
+        {
+          "word": "form",
+          "start_ms": 59440,
+          "end_ms": 59640
+        },
+        {
+          "word": "somewhere",
+          "start_ms": 59640,
+          "end_ms": 59900
+        },
+        {
+          "word": "in",
+          "start_ms": 59900,
+          "end_ms": 60180
+        },
+        {
+          "word": "the",
+          "start_ms": 60180,
+          "end_ms": 60240
+        },
+        {
+          "word": "region,",
+          "start_ms": 60240,
+          "end_ms": 60760
+        },
+        {
+          "word": "times",
+          "start_ms": 61140,
+          "end_ms": 61280
+        },
+        {
+          "word": "the",
+          "start_ms": 61280,
+          "end_ms": 61460
+        },
+        {
+          "word": "fraction",
+          "start_ms": 61460,
+          "end_ms": 61840
+        },
+        {
+          "word": "of",
+          "start_ms": 61840,
+          "end_ms": 62200
+        },
+        {
+          "word": "the",
+          "start_ms": 62200,
+          "end_ms": 62280
+        },
+        {
+          "word": "area",
+          "start_ms": 62280,
+          "end_ms": 62540
+        },
+        {
+          "word": "likely",
+          "start_ms": 62540,
+          "end_ms": 62920
+        },
+        {
+          "word": "to",
+          "start_ms": 62920,
+          "end_ms": 63120
+        },
+        {
+          "word": "get",
+          "start_ms": 63120,
+          "end_ms": 63280
+        },
+        {
+          "word": "wet.",
+          "start_ms": 63280,
+          "end_ms": 63930
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Watch how sneaky that multiplication can be.",
+      "start_ms": 64240,
+      "end_ms": 66740,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 64240,
+          "end_ms": 64300
+        },
+        {
+          "word": "how",
+          "start_ms": 64300,
+          "end_ms": 64520
+        },
+        {
+          "word": "sneaky",
+          "start_ms": 64520,
+          "end_ms": 64860
+        },
+        {
+          "word": "that",
+          "start_ms": 64860,
+          "end_ms": 65120
+        },
+        {
+          "word": "multiplication",
+          "start_ms": 65120,
+          "end_ms": 65440
+        },
+        {
+          "word": "can",
+          "start_ms": 65560,
+          "end_ms": 65940
+        },
+        {
+          "word": "be.",
+          "start_ms": 65940,
+          "end_ms": 66740
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Suppose a meteorologist is 100% certain a narrow storm band will sweep across 40% of the city—then your chance of rain is 40%.",
+      "start_ms": 67060,
+      "end_ms": 75280,
+      "words": [
+        {
+          "word": "Suppose",
+          "start_ms": 67060,
+          "end_ms": 67080
+        },
+        {
+          "word": "a",
+          "start_ms": 67060,
+          "end_ms": 67260
+        },
+        {
+          "word": "meteorologist",
+          "start_ms": 67260,
+          "end_ms": 67840
+        },
+        {
+          "word": "is",
+          "start_ms": 67840,
+          "end_ms": 68200
+        },
+        {
+          "word": "100%",
+          "start_ms": 68200,
+          "end_ms": 68920
+        },
+        {
+          "word": "certain",
+          "start_ms": 68920,
+          "end_ms": 69200
+        },
+        {
+          "word": "a",
+          "start_ms": 69200,
+          "end_ms": 69560
+        },
+        {
+          "word": "narrow",
+          "start_ms": 69560,
+          "end_ms": 69920
+        },
+        {
+          "word": "storm",
+          "start_ms": 69920,
+          "end_ms": 70340
+        },
+        {
+          "word": "band",
+          "start_ms": 70340,
+          "end_ms": 70700
+        },
+        {
+          "word": "will",
+          "start_ms": 70700,
+          "end_ms": 70920
+        },
+        {
+          "word": "sweep",
+          "start_ms": 70920,
+          "end_ms": 71140
+        },
+        {
+          "word": "across",
+          "start_ms": 71140,
+          "end_ms": 71520
+        },
+        {
+          "word": "40%",
+          "start_ms": 71520,
+          "end_ms": 72460
+        },
+        {
+          "word": "of",
+          "start_ms": 72540,
+          "end_ms": 72640
+        },
+        {
+          "word": "the",
+          "start_ms": 72640,
+          "end_ms": 72720
+        },
+        {
+          "word": "city—then",
+          "start_ms": 72720,
+          "end_ms": 73660
+        },
+        {
+          "word": "your",
+          "start_ms": 73660,
+          "end_ms": 73800
+        },
+        {
+          "word": "chance",
+          "start_ms": 73800,
+          "end_ms": 73940
+        },
+        {
+          "word": "of",
+          "start_ms": 73940,
+          "end_ms": 74160
+        },
+        {
+          "word": "rain",
+          "start_ms": 74160,
+          "end_ms": 74340
+        },
+        {
+          "word": "is",
+          "start_ms": 74340,
+          "end_ms": 74560
+        },
+        {
+          "word": "40%.",
+          "start_ms": 74560,
+          "end_ms": 75280
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Now imagine a totally different afternoon: the forecaster is only 50% sure a broad rain system will arrive, yet if it does, it will drench 80% of the region.",
+      "start_ms": 75960,
+      "end_ms": 85050,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 75960,
+          "end_ms": 76060
+        },
+        {
+          "word": "imagine",
+          "start_ms": 76060,
+          "end_ms": 76420
+        },
+        {
+          "word": "a",
+          "start_ms": 76420,
+          "end_ms": 76540
+        },
+        {
+          "word": "totally",
+          "start_ms": 76540,
+          "end_ms": 76780
+        },
+        {
+          "word": "different",
+          "start_ms": 77000,
+          "end_ms": 77100
+        },
+        {
+          "word": "afternoon:",
+          "start_ms": 77100,
+          "end_ms": 77700
+        },
+        {
+          "word": "the",
+          "start_ms": 78120,
+          "end_ms": 78180
+        },
+        {
+          "word": "forecaster",
+          "start_ms": 78260,
+          "end_ms": 78520
+        },
+        {
+          "word": "is",
+          "start_ms": 78520,
+          "end_ms": 78820
+        },
+        {
+          "word": "only",
+          "start_ms": 78820,
+          "end_ms": 79000
+        },
+        {
+          "word": "50%",
+          "start_ms": 79000,
+          "end_ms": 79860
+        },
+        {
+          "word": "sure",
+          "start_ms": 79860,
+          "end_ms": 80180
+        },
+        {
+          "word": "a",
+          "start_ms": 80180,
+          "end_ms": 80420
+        },
+        {
+          "word": "broad",
+          "start_ms": 80420,
+          "end_ms": 80680
+        },
+        {
+          "word": "rain",
+          "start_ms": 80680,
+          "end_ms": 81060
+        },
+        {
+          "word": "system",
+          "start_ms": 81060,
+          "end_ms": 81480
+        },
+        {
+          "word": "will",
+          "start_ms": 81480,
+          "end_ms": 81680
+        },
+        {
+          "word": "arrive,",
+          "start_ms": 81680,
+          "end_ms": 82180
+        },
+        {
+          "word": "yet",
+          "start_ms": 82580,
+          "end_ms": 82680
+        },
+        {
+          "word": "if",
+          "start_ms": 82680,
+          "end_ms": 82780
+        },
+        {
+          "word": "it",
+          "start_ms": 82780,
+          "end_ms": 82840
+        },
+        {
+          "word": "does,",
+          "start_ms": 82840,
+          "end_ms": 83090
+        },
+        {
+          "word": "it",
+          "start_ms": 83560,
+          "end_ms": 83580
+        },
+        {
+          "word": "will",
+          "start_ms": 83560,
+          "end_ms": 83660
+        },
+        {
+          "word": "drench",
+          "start_ms": 83660,
+          "end_ms": 83920
+        },
+        {
+          "word": "80%",
+          "start_ms": 83920,
+          "end_ms": 84620
+        },
+        {
+          "word": "of",
+          "start_ms": 84620,
+          "end_ms": 84720
+        },
+        {
+          "word": "the",
+          "start_ms": 84720,
+          "end_ms": 84800
+        },
+        {
+          "word": "region.",
+          "start_ms": 84800,
+          "end_ms": 85050
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Multiply 50% by 80%, and your phone screen displays the exact same number: 40%.",
+      "start_ms": 85840,
+      "end_ms": 91280,
+      "words": [
+        {
+          "word": "Multiply",
+          "start_ms": 85840,
+          "end_ms": 86160
+        },
+        {
+          "word": "50%",
+          "start_ms": 86160,
+          "end_ms": 86940
+        },
+        {
+          "word": "by",
+          "start_ms": 86940,
+          "end_ms": 87080
+        },
+        {
+          "word": "80%,",
+          "start_ms": 87080,
+          "end_ms": 87980
+        },
+        {
+          "word": "and",
+          "start_ms": 88240,
+          "end_ms": 88340
+        },
+        {
+          "word": "your",
+          "start_ms": 88340,
+          "end_ms": 88440
+        },
+        {
+          "word": "phone",
+          "start_ms": 88440,
+          "end_ms": 88660
+        },
+        {
+          "word": "screen",
+          "start_ms": 88660,
+          "end_ms": 88840
+        },
+        {
+          "word": "displays",
+          "start_ms": 88860,
+          "end_ms": 89120
+        },
+        {
+          "word": "the",
+          "start_ms": 89120,
+          "end_ms": 89520
+        },
+        {
+          "word": "exact",
+          "start_ms": 89520,
+          "end_ms": 89640
+        },
+        {
+          "word": "same",
+          "start_ms": 89640,
+          "end_ms": 90000
+        },
+        {
+          "word": "number:",
+          "start_ms": 90000,
+          "end_ms": 90440
+        },
+        {
+          "word": "40%.",
+          "start_ms": 90700,
+          "end_ms": 91280
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Notice two crucial blind spots in that single figure.",
+      "start_ms": 92080,
+      "end_ms": 94520,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 92080,
+          "end_ms": 92320
+        },
+        {
+          "word": "two",
+          "start_ms": 92320,
+          "end_ms": 92660
+        },
+        {
+          "word": "crucial",
+          "start_ms": 92660,
+          "end_ms": 92940
+        },
+        {
+          "word": "blind",
+          "start_ms": 92940,
+          "end_ms": 93220
+        },
+        {
+          "word": "spots",
+          "start_ms": 93220,
+          "end_ms": 93420
+        },
+        {
+          "word": "in",
+          "start_ms": 93420,
+          "end_ms": 93680
+        },
+        {
+          "word": "that",
+          "start_ms": 93680,
+          "end_ms": 93800
+        },
+        {
+          "word": "single",
+          "start_ms": 93800,
+          "end_ms": 93980
+        },
+        {
+          "word": "figure.",
+          "start_ms": 93980,
+          "end_ms": 94520
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "First, it says nothing about intensity: a gentle three-minute drizzle and a booming summer thunderstorm can both carry a 40% rating.",
+      "start_ms": 95160,
+      "end_ms": 103020,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 95160,
+          "end_ms": 95480
+        },
+        {
+          "word": "it",
+          "start_ms": 95500,
+          "end_ms": 95520
+        },
+        {
+          "word": "says",
+          "start_ms": 95500,
+          "end_ms": 95660
+        },
+        {
+          "word": "nothing",
+          "start_ms": 95660,
+          "end_ms": 95900
+        },
+        {
+          "word": "about",
+          "start_ms": 95900,
+          "end_ms": 96240
+        },
+        {
+          "word": "intensity:",
+          "start_ms": 96240,
+          "end_ms": 96880
+        },
+        {
+          "word": "a",
+          "start_ms": 97420,
+          "end_ms": 97440
+        },
+        {
+          "word": "gentle",
+          "start_ms": 97440,
+          "end_ms": 97640
+        },
+        {
+          "word": "three-minute",
+          "start_ms": 97640,
+          "end_ms": 98300
+        },
+        {
+          "word": "drizzle",
+          "start_ms": 98300,
+          "end_ms": 98720
+        },
+        {
+          "word": "and",
+          "start_ms": 98720,
+          "end_ms": 98940
+        },
+        {
+          "word": "a",
+          "start_ms": 98940,
+          "end_ms": 99060
+        },
+        {
+          "word": "booming",
+          "start_ms": 99060,
+          "end_ms": 99360
+        },
+        {
+          "word": "summer",
+          "start_ms": 99360,
+          "end_ms": 99760
+        },
+        {
+          "word": "thunderstorm",
+          "start_ms": 99760,
+          "end_ms": 100380
+        },
+        {
+          "word": "can",
+          "start_ms": 100380,
+          "end_ms": 100600
+        },
+        {
+          "word": "both",
+          "start_ms": 100600,
+          "end_ms": 100900
+        },
+        {
+          "word": "carry",
+          "start_ms": 100900,
+          "end_ms": 101260
+        },
+        {
+          "word": "a",
+          "start_ms": 101260,
+          "end_ms": 101480
+        },
+        {
+          "word": "40%",
+          "start_ms": 101480,
+          "end_ms": 102020
+        },
+        {
+          "word": "rating.",
+          "start_ms": 102020,
+          "end_ms": 103020
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Second, when the forecast says 30% and it pours on your walk home, the forecaster wasn't necessarily wrong—over ten similar '30% days,' rain is supposed to hit your street roughly three times.",
+      "start_ms": 103260,
+      "end_ms": 114640,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 103260,
+          "end_ms": 103460
+        },
+        {
+          "word": "when",
+          "start_ms": 103760,
+          "end_ms": 103840
+        },
+        {
+          "word": "the",
+          "start_ms": 103840,
+          "end_ms": 103920
+        },
+        {
+          "word": "forecast",
+          "start_ms": 103920,
+          "end_ms": 104160
+        },
+        {
+          "word": "says",
+          "start_ms": 104160,
+          "end_ms": 104500
+        },
+        {
+          "word": "30%",
+          "start_ms": 104500,
+          "end_ms": 105120
+        },
+        {
+          "word": "and",
+          "start_ms": 105120,
+          "end_ms": 105360
+        },
+        {
+          "word": "it",
+          "start_ms": 105360,
+          "end_ms": 105460
+        },
+        {
+          "word": "pours",
+          "start_ms": 105460,
+          "end_ms": 105780
+        },
+        {
+          "word": "on",
+          "start_ms": 105780,
+          "end_ms": 105960
+        },
+        {
+          "word": "your",
+          "start_ms": 105960,
+          "end_ms": 106100
+        },
+        {
+          "word": "walk",
+          "start_ms": 106100,
+          "end_ms": 106280
+        },
+        {
+          "word": "home,",
+          "start_ms": 106400,
+          "end_ms": 106740
+        },
+        {
+          "word": "the",
+          "start_ms": 107120,
+          "end_ms": 107140
+        },
+        {
+          "word": "forecaster",
+          "start_ms": 107220,
+          "end_ms": 107480
+        },
+        {
+          "word": "wasn't",
+          "start_ms": 107480,
+          "end_ms": 107980
+        },
+        {
+          "word": "necessarily",
+          "start_ms": 107980,
+          "end_ms": 108460
+        },
+        {
+          "word": "wrong—over",
+          "start_ms": 108460,
+          "end_ms": 109980
+        },
+        {
+          "word": "ten",
+          "start_ms": 109980,
+          "end_ms": 110360
+        },
+        {
+          "word": "similar",
+          "start_ms": 110360,
+          "end_ms": 110780
+        },
+        {
+          "word": "'30%",
+          "start_ms": 110780,
+          "end_ms": 111400
+        },
+        {
+          "word": "days,'",
+          "start_ms": 111400,
+          "end_ms": 111860
+        },
+        {
+          "word": "rain",
+          "start_ms": 112380,
+          "end_ms": 112480
+        },
+        {
+          "word": "is",
+          "start_ms": 112480,
+          "end_ms": 112800
+        },
+        {
+          "word": "supposed",
+          "start_ms": 112800,
+          "end_ms": 113040
+        },
+        {
+          "word": "to",
+          "start_ms": 113040,
+          "end_ms": 113340
+        },
+        {
+          "word": "hit",
+          "start_ms": 113340,
+          "end_ms": 113440
+        },
+        {
+          "word": "your",
+          "start_ms": 113440,
+          "end_ms": 113580
+        },
+        {
+          "word": "street",
+          "start_ms": 113580,
+          "end_ms": 113820
+        },
+        {
+          "word": "roughly",
+          "start_ms": 113820,
+          "end_ms": 114100
+        },
+        {
+          "word": "three",
+          "start_ms": 114100,
+          "end_ms": 114380
+        },
+        {
+          "word": "times.",
+          "start_ms": 114380,
+          "end_ms": 114640
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "So next time you see '40% chance of rain,' don't stop at the headline number.",
+      "start_ms": 115420,
+      "end_ms": 119490,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 115420,
+          "end_ms": 115540
+        },
+        {
+          "word": "next",
+          "start_ms": 115540,
+          "end_ms": 115840
+        },
+        {
+          "word": "time",
+          "start_ms": 115840,
+          "end_ms": 116140
+        },
+        {
+          "word": "you",
+          "start_ms": 116140,
+          "end_ms": 116260
+        },
+        {
+          "word": "see",
+          "start_ms": 116260,
+          "end_ms": 116420
+        },
+        {
+          "word": "'40%",
+          "start_ms": 116420,
+          "end_ms": 117060
+        },
+        {
+          "word": "chance",
+          "start_ms": 117060,
+          "end_ms": 117220
+        },
+        {
+          "word": "of",
+          "start_ms": 117220,
+          "end_ms": 117460
+        },
+        {
+          "word": "rain,'",
+          "start_ms": 117460,
+          "end_ms": 117840
+        },
+        {
+          "word": "don't",
+          "start_ms": 118240,
+          "end_ms": 118400
+        },
+        {
+          "word": "stop",
+          "start_ms": 118400,
+          "end_ms": 118580
+        },
+        {
+          "word": "at",
+          "start_ms": 118580,
+          "end_ms": 118780
+        },
+        {
+          "word": "the",
+          "start_ms": 118780,
+          "end_ms": 118860
+        },
+        {
+          "word": "headline",
+          "start_ms": 118860,
+          "end_ms": 119040
+        },
+        {
+          "word": "number.",
+          "start_ms": 119040,
+          "end_ms": 119490
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Tap into the hourly radar map to check whether it's scattered pop-up showers or an approaching solid wall of cloud—and if you're wearing suede shoes, maybe tuck that folding umbrella in your bag anyway.",
+      "start_ms": 120420,
+      "end_ms": 131720,
+      "words": [
+        {
+          "word": "Tap",
+          "start_ms": 120420,
+          "end_ms": 120440
+        },
+        {
+          "word": "into",
+          "start_ms": 120440,
+          "end_ms": 120660
+        },
+        {
+          "word": "the",
+          "start_ms": 120660,
+          "end_ms": 120820
+        },
+        {
+          "word": "hourly",
+          "start_ms": 120820,
+          "end_ms": 121080
+        },
+        {
+          "word": "radar",
+          "start_ms": 121080,
+          "end_ms": 121500
+        },
+        {
+          "word": "map",
+          "start_ms": 121500,
+          "end_ms": 121840
+        },
+        {
+          "word": "to",
+          "start_ms": 121940,
+          "end_ms": 122040
+        },
+        {
+          "word": "check",
+          "start_ms": 122040,
+          "end_ms": 122240
+        },
+        {
+          "word": "whether",
+          "start_ms": 122240,
+          "end_ms": 122520
+        },
+        {
+          "word": "it's",
+          "start_ms": 122520,
+          "end_ms": 122760
+        },
+        {
+          "word": "scattered",
+          "start_ms": 122760,
+          "end_ms": 123020
+        },
+        {
+          "word": "pop-up",
+          "start_ms": 123020,
+          "end_ms": 123540
+        },
+        {
+          "word": "showers",
+          "start_ms": 123540,
+          "end_ms": 123740
+        },
+        {
+          "word": "or",
+          "start_ms": 123740,
+          "end_ms": 124420
+        },
+        {
+          "word": "an",
+          "start_ms": 124420,
+          "end_ms": 124640
+        },
+        {
+          "word": "approaching",
+          "start_ms": 124640,
+          "end_ms": 125080
+        },
+        {
+          "word": "solid",
+          "start_ms": 125080,
+          "end_ms": 125740
+        },
+        {
+          "word": "wall",
+          "start_ms": 125740,
+          "end_ms": 126100
+        },
+        {
+          "word": "of",
+          "start_ms": 126100,
+          "end_ms": 126340
+        },
+        {
+          "word": "cloud—and",
+          "start_ms": 126340,
+          "end_ms": 127520
+        },
+        {
+          "word": "if",
+          "start_ms": 127520,
+          "end_ms": 127640
+        },
+        {
+          "word": "you're",
+          "start_ms": 127640,
+          "end_ms": 127740
+        },
+        {
+          "word": "wearing",
+          "start_ms": 127740,
+          "end_ms": 127960
+        },
+        {
+          "word": "suede",
+          "start_ms": 127960,
+          "end_ms": 128400
+        },
+        {
+          "word": "shoes,",
+          "start_ms": 128400,
+          "end_ms": 129240
+        },
+        {
+          "word": "maybe",
+          "start_ms": 129380,
+          "end_ms": 129640
+        },
+        {
+          "word": "tuck",
+          "start_ms": 129640,
+          "end_ms": 129980
+        },
+        {
+          "word": "that",
+          "start_ms": 129980,
+          "end_ms": 130160
+        },
+        {
+          "word": "folding",
+          "start_ms": 130160,
+          "end_ms": 130380
+        },
+        {
+          "word": "umbrella",
+          "start_ms": 130380,
+          "end_ms": 130760
+        },
+        {
+          "word": "in",
+          "start_ms": 130760,
+          "end_ms": 131020
+        },
+        {
+          "word": "your",
+          "start_ms": 131020,
+          "end_ms": 131080
+        },
+        {
+          "word": "bag",
+          "start_ms": 131080,
+          "end_ms": 131280
+        },
+        {
+          "word": "anyway.",
+          "start_ms": 131280,
+          "end_ms": 131720
+        }
+      ]
+    }
+  ]
+}

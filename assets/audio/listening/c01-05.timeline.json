@@ -1,0 +1,1669 @@
+{
+  "article_id": "C01-05",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "40a7affc4d5bb734f1357524302f4c4cc9a242da0ca0f982f17e3d29fd750c9b",
+  "duration_ms": 108290,
+  "input_lufs": -18.7,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Where Did Neil Armstrong Walk?",
+      "start_ms": 40,
+      "end_ms": 1480,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 40,
+          "end_ms": 180
+        },
+        {
+          "word": "Did",
+          "start_ms": 180,
+          "end_ms": 340
+        },
+        {
+          "word": "Neil",
+          "start_ms": 340,
+          "end_ms": 540
+        },
+        {
+          "word": "Armstrong",
+          "start_ms": 540,
+          "end_ms": 980
+        },
+        {
+          "word": "Walk?",
+          "start_ms": 980,
+          "end_ms": 1480
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "At the bottom of a nine-rung ladder, an astronaut paused and looked down past his heavy boots.",
+      "start_ms": 2780,
+      "end_ms": 7880,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 2780,
+          "end_ms": 2800
+        },
+        {
+          "word": "the",
+          "start_ms": 2780,
+          "end_ms": 2860
+        },
+        {
+          "word": "bottom",
+          "start_ms": 2860,
+          "end_ms": 3140
+        },
+        {
+          "word": "of",
+          "start_ms": 3140,
+          "end_ms": 3300
+        },
+        {
+          "word": "a",
+          "start_ms": 3300,
+          "end_ms": 3340
+        },
+        {
+          "word": "nine-rung",
+          "start_ms": 3340,
+          "end_ms": 3860
+        },
+        {
+          "word": "ladder,",
+          "start_ms": 3860,
+          "end_ms": 4260
+        },
+        {
+          "word": "an",
+          "start_ms": 4880,
+          "end_ms": 4900
+        },
+        {
+          "word": "astronaut",
+          "start_ms": 4880,
+          "end_ms": 5180
+        },
+        {
+          "word": "paused",
+          "start_ms": 5220,
+          "end_ms": 5700
+        },
+        {
+          "word": "and",
+          "start_ms": 5700,
+          "end_ms": 6220
+        },
+        {
+          "word": "looked",
+          "start_ms": 6220,
+          "end_ms": 6400
+        },
+        {
+          "word": "down",
+          "start_ms": 6500,
+          "end_ms": 6620
+        },
+        {
+          "word": "past",
+          "start_ms": 6620,
+          "end_ms": 6940
+        },
+        {
+          "word": "his",
+          "start_ms": 6940,
+          "end_ms": 7140
+        },
+        {
+          "word": "heavy",
+          "start_ms": 7200,
+          "end_ms": 7300
+        },
+        {
+          "word": "boots.",
+          "start_ms": 7300,
+          "end_ms": 7880
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Days earlier, he had been standing on Earth.",
+      "start_ms": 8660,
+      "end_ms": 11100,
+      "words": [
+        {
+          "word": "Days",
+          "start_ms": 8660,
+          "end_ms": 8780
+        },
+        {
+          "word": "earlier,",
+          "start_ms": 8780,
+          "end_ms": 9360
+        },
+        {
+          "word": "he",
+          "start_ms": 9860,
+          "end_ms": 9880
+        },
+        {
+          "word": "had",
+          "start_ms": 9860,
+          "end_ms": 9960
+        },
+        {
+          "word": "been",
+          "start_ms": 9960,
+          "end_ms": 10060
+        },
+        {
+          "word": "standing",
+          "start_ms": 10060,
+          "end_ms": 10380
+        },
+        {
+          "word": "on",
+          "start_ms": 10380,
+          "end_ms": 10700
+        },
+        {
+          "word": "Earth.",
+          "start_ms": 10700,
+          "end_ms": 11100
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Now, in July 1969, fine grey dust lay directly beneath him.",
+      "start_ms": 11900,
+      "end_ms": 16600,
+      "words": [
+        {
+          "word": "Now,",
+          "start_ms": 11900,
+          "end_ms": 12340
+        },
+        {
+          "word": "in",
+          "start_ms": 12500,
+          "end_ms": 12520
+        },
+        {
+          "word": "July",
+          "start_ms": 12500,
+          "end_ms": 12660
+        },
+        {
+          "word": "1969,",
+          "start_ms": 12660,
+          "end_ms": 13760
+        },
+        {
+          "word": "fine",
+          "start_ms": 14480,
+          "end_ms": 14740
+        },
+        {
+          "word": "grey",
+          "start_ms": 14740,
+          "end_ms": 14980
+        },
+        {
+          "word": "dust",
+          "start_ms": 14980,
+          "end_ms": 15320
+        },
+        {
+          "word": "lay",
+          "start_ms": 15320,
+          "end_ms": 15680
+        },
+        {
+          "word": "directly",
+          "start_ms": 15680,
+          "end_ms": 15900
+        },
+        {
+          "word": "beneath",
+          "start_ms": 15900,
+          "end_ms": 16500
+        },
+        {
+          "word": "him.",
+          "start_ms": 16500,
+          "end_ms": 16600
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Neil Armstrong was about to take the first human step on the Moon.",
+      "start_ms": 17740,
+      "end_ms": 20780,
+      "words": [
+        {
+          "word": "Neil",
+          "start_ms": 17740,
+          "end_ms": 17840
+        },
+        {
+          "word": "Armstrong",
+          "start_ms": 17840,
+          "end_ms": 18240
+        },
+        {
+          "word": "was",
+          "start_ms": 18240,
+          "end_ms": 18520
+        },
+        {
+          "word": "about",
+          "start_ms": 18520,
+          "end_ms": 18700
+        },
+        {
+          "word": "to",
+          "start_ms": 18700,
+          "end_ms": 18840
+        },
+        {
+          "word": "take",
+          "start_ms": 18880,
+          "end_ms": 18980
+        },
+        {
+          "word": "the",
+          "start_ms": 18980,
+          "end_ms": 19120
+        },
+        {
+          "word": "first",
+          "start_ms": 19120,
+          "end_ms": 19340
+        },
+        {
+          "word": "human",
+          "start_ms": 19340,
+          "end_ms": 19660
+        },
+        {
+          "word": "step",
+          "start_ms": 19660,
+          "end_ms": 20020
+        },
+        {
+          "word": "on",
+          "start_ms": 20020,
+          "end_ms": 20360
+        },
+        {
+          "word": "the",
+          "start_ms": 20360,
+          "end_ms": 20480
+        },
+        {
+          "word": "Moon.",
+          "start_ms": 20480,
+          "end_ms": 20780
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Getting to that ladder had taken three men and two spacecraft.",
+      "start_ms": 21840,
+      "end_ms": 24260,
+      "words": [
+        {
+          "word": "Getting",
+          "start_ms": 21840,
+          "end_ms": 21940
+        },
+        {
+          "word": "to",
+          "start_ms": 21940,
+          "end_ms": 22120
+        },
+        {
+          "word": "that",
+          "start_ms": 22120,
+          "end_ms": 22260
+        },
+        {
+          "word": "ladder",
+          "start_ms": 22260,
+          "end_ms": 22480
+        },
+        {
+          "word": "had",
+          "start_ms": 22480,
+          "end_ms": 22720
+        },
+        {
+          "word": "taken",
+          "start_ms": 22720,
+          "end_ms": 22960
+        },
+        {
+          "word": "three",
+          "start_ms": 22960,
+          "end_ms": 23280
+        },
+        {
+          "word": "men",
+          "start_ms": 23280,
+          "end_ms": 23560
+        },
+        {
+          "word": "and",
+          "start_ms": 23560,
+          "end_ms": 23800
+        },
+        {
+          "word": "two",
+          "start_ms": 23800,
+          "end_ms": 24040
+        },
+        {
+          "word": "spacecraft.",
+          "start_ms": 24040,
+          "end_ms": 24260
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "After flying nearly four days from Earth on Apollo 11, Armstrong and Buzz Aldrin climbed into a spidery lunar lander called Eagle and dropped toward the surface.",
+      "start_ms": 25500,
+      "end_ms": 34350,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 25500,
+          "end_ms": 25700
+        },
+        {
+          "word": "flying",
+          "start_ms": 25720,
+          "end_ms": 25960
+        },
+        {
+          "word": "nearly",
+          "start_ms": 25960,
+          "end_ms": 26200
+        },
+        {
+          "word": "four",
+          "start_ms": 26200,
+          "end_ms": 26560
+        },
+        {
+          "word": "days",
+          "start_ms": 26560,
+          "end_ms": 26820
+        },
+        {
+          "word": "from",
+          "start_ms": 26820,
+          "end_ms": 27060
+        },
+        {
+          "word": "Earth",
+          "start_ms": 27060,
+          "end_ms": 27280
+        },
+        {
+          "word": "on",
+          "start_ms": 27280,
+          "end_ms": 27560
+        },
+        {
+          "word": "Apollo",
+          "start_ms": 27560,
+          "end_ms": 27720
+        },
+        {
+          "word": "11,",
+          "start_ms": 27720,
+          "end_ms": 28320
+        },
+        {
+          "word": "Armstrong",
+          "start_ms": 28900,
+          "end_ms": 28980
+        },
+        {
+          "word": "and",
+          "start_ms": 28980,
+          "end_ms": 29400
+        },
+        {
+          "word": "Buzz",
+          "start_ms": 29400,
+          "end_ms": 29560
+        },
+        {
+          "word": "Aldrin",
+          "start_ms": 29560,
+          "end_ms": 29960
+        },
+        {
+          "word": "climbed",
+          "start_ms": 29960,
+          "end_ms": 30140
+        },
+        {
+          "word": "into",
+          "start_ms": 30140,
+          "end_ms": 30640
+        },
+        {
+          "word": "a",
+          "start_ms": 30640,
+          "end_ms": 30740
+        },
+        {
+          "word": "spidery",
+          "start_ms": 30740,
+          "end_ms": 31280
+        },
+        {
+          "word": "lunar",
+          "start_ms": 31280,
+          "end_ms": 31460
+        },
+        {
+          "word": "lander",
+          "start_ms": 31460,
+          "end_ms": 32000
+        },
+        {
+          "word": "called",
+          "start_ms": 32000,
+          "end_ms": 32240
+        },
+        {
+          "word": "Eagle",
+          "start_ms": 32240,
+          "end_ms": 32520
+        },
+        {
+          "word": "and",
+          "start_ms": 33240,
+          "end_ms": 33340
+        },
+        {
+          "word": "dropped",
+          "start_ms": 33340,
+          "end_ms": 33520
+        },
+        {
+          "word": "toward",
+          "start_ms": 33520,
+          "end_ms": 33760
+        },
+        {
+          "word": "the",
+          "start_ms": 33760,
+          "end_ms": 33900
+        },
+        {
+          "word": "surface.",
+          "start_ms": 33900,
+          "end_ms": 34350
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "High above, Michael Collins stayed aboard the main ship, Columbia, circling the Moon alone until his crewmates could lift off and rejoin him.",
+      "start_ms": 34880,
+      "end_ms": 42720,
+      "words": [
+        {
+          "word": "High",
+          "start_ms": 34880,
+          "end_ms": 34900
+        },
+        {
+          "word": "above,",
+          "start_ms": 34880,
+          "end_ms": 35840
+        },
+        {
+          "word": "Michael",
+          "start_ms": 36000,
+          "end_ms": 36120
+        },
+        {
+          "word": "Collins",
+          "start_ms": 36120,
+          "end_ms": 36460
+        },
+        {
+          "word": "stayed",
+          "start_ms": 36460,
+          "end_ms": 36760
+        },
+        {
+          "word": "aboard",
+          "start_ms": 36760,
+          "end_ms": 37000
+        },
+        {
+          "word": "the",
+          "start_ms": 37000,
+          "end_ms": 37220
+        },
+        {
+          "word": "main",
+          "start_ms": 37220,
+          "end_ms": 37360
+        },
+        {
+          "word": "ship,",
+          "start_ms": 37360,
+          "end_ms": 37760
+        },
+        {
+          "word": "Columbia,",
+          "start_ms": 38220,
+          "end_ms": 38680
+        },
+        {
+          "word": "circling",
+          "start_ms": 39360,
+          "end_ms": 39440
+        },
+        {
+          "word": "the",
+          "start_ms": 39440,
+          "end_ms": 39700
+        },
+        {
+          "word": "Moon",
+          "start_ms": 39700,
+          "end_ms": 39840
+        },
+        {
+          "word": "alone",
+          "start_ms": 39840,
+          "end_ms": 40040
+        },
+        {
+          "word": "until",
+          "start_ms": 40040,
+          "end_ms": 40820
+        },
+        {
+          "word": "his",
+          "start_ms": 40820,
+          "end_ms": 41040
+        },
+        {
+          "word": "crewmates",
+          "start_ms": 41040,
+          "end_ms": 41400
+        },
+        {
+          "word": "could",
+          "start_ms": 41400,
+          "end_ms": 41600
+        },
+        {
+          "word": "lift",
+          "start_ms": 41600,
+          "end_ms": 41780
+        },
+        {
+          "word": "off",
+          "start_ms": 41780,
+          "end_ms": 42060
+        },
+        {
+          "word": "and",
+          "start_ms": 42060,
+          "end_ms": 42300
+        },
+        {
+          "word": "rejoin",
+          "start_ms": 42300,
+          "end_ms": 42620
+        },
+        {
+          "word": "him.",
+          "start_ms": 42620,
+          "end_ms": 42720
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Eagle touched down on a broad, flat dark plain known as the Sea of Tranquility.",
+      "start_ms": 43800,
+      "end_ms": 48040,
+      "words": [
+        {
+          "word": "Eagle",
+          "start_ms": 43800,
+          "end_ms": 44000
+        },
+        {
+          "word": "touched",
+          "start_ms": 44000,
+          "end_ms": 44180
+        },
+        {
+          "word": "down",
+          "start_ms": 44180,
+          "end_ms": 44520
+        },
+        {
+          "word": "on",
+          "start_ms": 44520,
+          "end_ms": 44660
+        },
+        {
+          "word": "a",
+          "start_ms": 44660,
+          "end_ms": 44740
+        },
+        {
+          "word": "broad,",
+          "start_ms": 44740,
+          "end_ms": 45240
+        },
+        {
+          "word": "flat",
+          "start_ms": 45520,
+          "end_ms": 45760
+        },
+        {
+          "word": "dark",
+          "start_ms": 46020,
+          "end_ms": 46120
+        },
+        {
+          "word": "plain",
+          "start_ms": 46120,
+          "end_ms": 46480
+        },
+        {
+          "word": "known",
+          "start_ms": 46480,
+          "end_ms": 46820
+        },
+        {
+          "word": "as",
+          "start_ms": 46820,
+          "end_ms": 47040
+        },
+        {
+          "word": "the",
+          "start_ms": 47040,
+          "end_ms": 47140
+        },
+        {
+          "word": "Sea",
+          "start_ms": 47140,
+          "end_ms": 47360
+        },
+        {
+          "word": "of",
+          "start_ms": 47360,
+          "end_ms": 47500
+        },
+        {
+          "word": "Tranquility.",
+          "start_ms": 47500,
+          "end_ms": 48040
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Despite its watery name, there is not a single drop of liquid there—just ancient hardened lava covered in powdery soil and scattered craters.",
+      "start_ms": 49200,
+      "end_ms": 57040,
+      "words": [
+        {
+          "word": "Despite",
+          "start_ms": 49200,
+          "end_ms": 49340
+        },
+        {
+          "word": "its",
+          "start_ms": 49340,
+          "end_ms": 49560
+        },
+        {
+          "word": "watery",
+          "start_ms": 49560,
+          "end_ms": 49940
+        },
+        {
+          "word": "name,",
+          "start_ms": 49940,
+          "end_ms": 50300
+        },
+        {
+          "word": "there",
+          "start_ms": 50740,
+          "end_ms": 50800
+        },
+        {
+          "word": "is",
+          "start_ms": 50800,
+          "end_ms": 50960
+        },
+        {
+          "word": "not",
+          "start_ms": 50960,
+          "end_ms": 51100
+        },
+        {
+          "word": "a",
+          "start_ms": 51100,
+          "end_ms": 51240
+        },
+        {
+          "word": "single",
+          "start_ms": 51240,
+          "end_ms": 51520
+        },
+        {
+          "word": "drop",
+          "start_ms": 51520,
+          "end_ms": 51880
+        },
+        {
+          "word": "of",
+          "start_ms": 51880,
+          "end_ms": 52020
+        },
+        {
+          "word": "liquid",
+          "start_ms": 52020,
+          "end_ms": 52180
+        },
+        {
+          "word": "there—just",
+          "start_ms": 52260,
+          "end_ms": 53120
+        },
+        {
+          "word": "ancient",
+          "start_ms": 53120,
+          "end_ms": 53440
+        },
+        {
+          "word": "hardened",
+          "start_ms": 53440,
+          "end_ms": 54040
+        },
+        {
+          "word": "lava",
+          "start_ms": 54040,
+          "end_ms": 54360
+        },
+        {
+          "word": "covered",
+          "start_ms": 54360,
+          "end_ms": 55080
+        },
+        {
+          "word": "in",
+          "start_ms": 55080,
+          "end_ms": 55300
+        },
+        {
+          "word": "powdery",
+          "start_ms": 55300,
+          "end_ms": 55760
+        },
+        {
+          "word": "soil",
+          "start_ms": 55760,
+          "end_ms": 55980
+        },
+        {
+          "word": "and",
+          "start_ms": 55980,
+          "end_ms": 56280
+        },
+        {
+          "word": "scattered",
+          "start_ms": 56280,
+          "end_ms": 56500
+        },
+        {
+          "word": "craters.",
+          "start_ms": 56500,
+          "end_ms": 57040
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Once Armstrong stepped off the footpad, he did not waste a second.",
+      "start_ms": 58200,
+      "end_ms": 61200,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 58200,
+          "end_ms": 58280
+        },
+        {
+          "word": "Armstrong",
+          "start_ms": 58280,
+          "end_ms": 58440
+        },
+        {
+          "word": "stepped",
+          "start_ms": 58440,
+          "end_ms": 59000
+        },
+        {
+          "word": "off",
+          "start_ms": 59000,
+          "end_ms": 59220
+        },
+        {
+          "word": "the",
+          "start_ms": 59220,
+          "end_ms": 59360
+        },
+        {
+          "word": "footpad,",
+          "start_ms": 59360,
+          "end_ms": 59880
+        },
+        {
+          "word": "he",
+          "start_ms": 60260,
+          "end_ms": 60300
+        },
+        {
+          "word": "did",
+          "start_ms": 60300,
+          "end_ms": 60400
+        },
+        {
+          "word": "not",
+          "start_ms": 60400,
+          "end_ms": 60560
+        },
+        {
+          "word": "waste",
+          "start_ms": 60560,
+          "end_ms": 60760
+        },
+        {
+          "word": "a",
+          "start_ms": 60760,
+          "end_ms": 60940
+        },
+        {
+          "word": "second.",
+          "start_ms": 60940,
+          "end_ms": 61200
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "His very first job was to scoop up a quick contingency sample—a small bag of lunar dirt tucked into his pocket—just in case an emergency forced them to blast off early.",
+      "start_ms": 62080,
+      "end_ms": 70840,
+      "words": [
+        {
+          "word": "His",
+          "start_ms": 62080,
+          "end_ms": 62160
+        },
+        {
+          "word": "very",
+          "start_ms": 62160,
+          "end_ms": 62380
+        },
+        {
+          "word": "first",
+          "start_ms": 62380,
+          "end_ms": 62660
+        },
+        {
+          "word": "job",
+          "start_ms": 62660,
+          "end_ms": 63000
+        },
+        {
+          "word": "was",
+          "start_ms": 63000,
+          "end_ms": 63220
+        },
+        {
+          "word": "to",
+          "start_ms": 63220,
+          "end_ms": 63340
+        },
+        {
+          "word": "scoop",
+          "start_ms": 63340,
+          "end_ms": 63520
+        },
+        {
+          "word": "up",
+          "start_ms": 63520,
+          "end_ms": 63720
+        },
+        {
+          "word": "a",
+          "start_ms": 63720,
+          "end_ms": 63780
+        },
+        {
+          "word": "quick",
+          "start_ms": 63780,
+          "end_ms": 64020
+        },
+        {
+          "word": "contingency",
+          "start_ms": 64020,
+          "end_ms": 64400
+        },
+        {
+          "word": "sample—a",
+          "start_ms": 65600,
+          "end_ms": 65700
+        },
+        {
+          "word": "small",
+          "start_ms": 65700,
+          "end_ms": 65880
+        },
+        {
+          "word": "bag",
+          "start_ms": 65880,
+          "end_ms": 66100
+        },
+        {
+          "word": "of",
+          "start_ms": 66100,
+          "end_ms": 66260
+        },
+        {
+          "word": "lunar",
+          "start_ms": 66260,
+          "end_ms": 66400
+        },
+        {
+          "word": "dirt",
+          "start_ms": 66400,
+          "end_ms": 66700
+        },
+        {
+          "word": "tucked",
+          "start_ms": 66700,
+          "end_ms": 66980
+        },
+        {
+          "word": "into",
+          "start_ms": 67100,
+          "end_ms": 67260
+        },
+        {
+          "word": "his",
+          "start_ms": 67260,
+          "end_ms": 67400
+        },
+        {
+          "word": "pocket—just",
+          "start_ms": 68340,
+          "end_ms": 68440
+        },
+        {
+          "word": "in",
+          "start_ms": 68440,
+          "end_ms": 68620
+        },
+        {
+          "word": "case",
+          "start_ms": 68620,
+          "end_ms": 68780
+        },
+        {
+          "word": "an",
+          "start_ms": 68780,
+          "end_ms": 68960
+        },
+        {
+          "word": "emergency",
+          "start_ms": 68960,
+          "end_ms": 69300
+        },
+        {
+          "word": "forced",
+          "start_ms": 69300,
+          "end_ms": 69680
+        },
+        {
+          "word": "them",
+          "start_ms": 69680,
+          "end_ms": 69940
+        },
+        {
+          "word": "to",
+          "start_ms": 69940,
+          "end_ms": 70040
+        },
+        {
+          "word": "blast",
+          "start_ms": 70040,
+          "end_ms": 70200
+        },
+        {
+          "word": "off",
+          "start_ms": 70200,
+          "end_ms": 70480
+        },
+        {
+          "word": "early.",
+          "start_ms": 70480,
+          "end_ms": 70840
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Soon Aldrin joined him, and the two astronauts spent just over two hours working outside.",
+      "start_ms": 71720,
+      "end_ms": 76380,
+      "words": [
+        {
+          "word": "Soon",
+          "start_ms": 71720,
+          "end_ms": 72000
+        },
+        {
+          "word": "Aldrin",
+          "start_ms": 72000,
+          "end_ms": 72600
+        },
+        {
+          "word": "joined",
+          "start_ms": 72600,
+          "end_ms": 72780
+        },
+        {
+          "word": "him,",
+          "start_ms": 72780,
+          "end_ms": 73220
+        },
+        {
+          "word": "and",
+          "start_ms": 73500,
+          "end_ms": 73600
+        },
+        {
+          "word": "the",
+          "start_ms": 73600,
+          "end_ms": 73680
+        },
+        {
+          "word": "two",
+          "start_ms": 73680,
+          "end_ms": 73800
+        },
+        {
+          "word": "astronauts",
+          "start_ms": 73800,
+          "end_ms": 74020
+        },
+        {
+          "word": "spent",
+          "start_ms": 74020,
+          "end_ms": 74520
+        },
+        {
+          "word": "just",
+          "start_ms": 74520,
+          "end_ms": 74760
+        },
+        {
+          "word": "over",
+          "start_ms": 74760,
+          "end_ms": 75000
+        },
+        {
+          "word": "two",
+          "start_ms": 75000,
+          "end_ms": 75200
+        },
+        {
+          "word": "hours",
+          "start_ms": 75200,
+          "end_ms": 75520
+        },
+        {
+          "word": "working",
+          "start_ms": 75520,
+          "end_ms": 75840
+        },
+        {
+          "word": "outside.",
+          "start_ms": 75840,
+          "end_ms": 76380
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "In that brief window, they never wandered far from Eagle; Armstrong ventured roughly sixty metres away to peer into a small crater, about the length of half a football pitch.",
+      "start_ms": 77220,
+      "end_ms": 85860,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 77220,
+          "end_ms": 77320
+        },
+        {
+          "word": "that",
+          "start_ms": 77320,
+          "end_ms": 77440
+        },
+        {
+          "word": "brief",
+          "start_ms": 77440,
+          "end_ms": 77620
+        },
+        {
+          "word": "window,",
+          "start_ms": 77620,
+          "end_ms": 78070
+        },
+        {
+          "word": "they",
+          "start_ms": 78440,
+          "end_ms": 78540
+        },
+        {
+          "word": "never",
+          "start_ms": 78540,
+          "end_ms": 78720
+        },
+        {
+          "word": "wandered",
+          "start_ms": 78720,
+          "end_ms": 79000
+        },
+        {
+          "word": "far",
+          "start_ms": 79000,
+          "end_ms": 79280
+        },
+        {
+          "word": "from",
+          "start_ms": 79280,
+          "end_ms": 79600
+        },
+        {
+          "word": "Eagle;",
+          "start_ms": 79600,
+          "end_ms": 80580
+        },
+        {
+          "word": "Armstrong",
+          "start_ms": 80640,
+          "end_ms": 80780
+        },
+        {
+          "word": "ventured",
+          "start_ms": 80780,
+          "end_ms": 81240
+        },
+        {
+          "word": "roughly",
+          "start_ms": 81240,
+          "end_ms": 81600
+        },
+        {
+          "word": "sixty",
+          "start_ms": 81600,
+          "end_ms": 81900
+        },
+        {
+          "word": "metres",
+          "start_ms": 82040,
+          "end_ms": 82200
+        },
+        {
+          "word": "away",
+          "start_ms": 82200,
+          "end_ms": 82540
+        },
+        {
+          "word": "to",
+          "start_ms": 82540,
+          "end_ms": 82800
+        },
+        {
+          "word": "peer",
+          "start_ms": 82800,
+          "end_ms": 82960
+        },
+        {
+          "word": "into",
+          "start_ms": 83020,
+          "end_ms": 83200
+        },
+        {
+          "word": "a",
+          "start_ms": 83200,
+          "end_ms": 83300
+        },
+        {
+          "word": "small",
+          "start_ms": 83300,
+          "end_ms": 83520
+        },
+        {
+          "word": "crater,",
+          "start_ms": 83520,
+          "end_ms": 84170
+        },
+        {
+          "word": "about",
+          "start_ms": 84580,
+          "end_ms": 84660
+        },
+        {
+          "word": "the",
+          "start_ms": 84660,
+          "end_ms": 84780
+        },
+        {
+          "word": "length",
+          "start_ms": 84780,
+          "end_ms": 85020
+        },
+        {
+          "word": "of",
+          "start_ms": 85020,
+          "end_ms": 85120
+        },
+        {
+          "word": "half",
+          "start_ms": 85200,
+          "end_ms": 85300
+        },
+        {
+          "word": "a",
+          "start_ms": 85300,
+          "end_ms": 85480
+        },
+        {
+          "word": "football",
+          "start_ms": 85540,
+          "end_ms": 85640
+        },
+        {
+          "word": "pitch.",
+          "start_ms": 85640,
+          "end_ms": 85860
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "They set up scientific instruments, snapped photographs, and gathered more than twenty kilograms of lunar rock and dust before climbing back inside.",
+      "start_ms": 87060,
+      "end_ms": 94280,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 87060,
+          "end_ms": 87120
+        },
+        {
+          "word": "set",
+          "start_ms": 87120,
+          "end_ms": 87260
+        },
+        {
+          "word": "up",
+          "start_ms": 87260,
+          "end_ms": 87400
+        },
+        {
+          "word": "scientific",
+          "start_ms": 87400,
+          "end_ms": 87620
+        },
+        {
+          "word": "instruments,",
+          "start_ms": 87620,
+          "end_ms": 87970
+        },
+        {
+          "word": "snapped",
+          "start_ms": 88760,
+          "end_ms": 88940
+        },
+        {
+          "word": "photographs,",
+          "start_ms": 88940,
+          "end_ms": 89640
+        },
+        {
+          "word": "and",
+          "start_ms": 90040,
+          "end_ms": 90140
+        },
+        {
+          "word": "gathered",
+          "start_ms": 90140,
+          "end_ms": 90340
+        },
+        {
+          "word": "more",
+          "start_ms": 90340,
+          "end_ms": 90700
+        },
+        {
+          "word": "than",
+          "start_ms": 90700,
+          "end_ms": 90840
+        },
+        {
+          "word": "twenty",
+          "start_ms": 90840,
+          "end_ms": 91140
+        },
+        {
+          "word": "kilograms",
+          "start_ms": 91140,
+          "end_ms": 91500
+        },
+        {
+          "word": "of",
+          "start_ms": 91500,
+          "end_ms": 91900
+        },
+        {
+          "word": "lunar",
+          "start_ms": 91900,
+          "end_ms": 92040
+        },
+        {
+          "word": "rock",
+          "start_ms": 92040,
+          "end_ms": 92360
+        },
+        {
+          "word": "and",
+          "start_ms": 92360,
+          "end_ms": 92640
+        },
+        {
+          "word": "dust",
+          "start_ms": 92640,
+          "end_ms": 92840
+        },
+        {
+          "word": "before",
+          "start_ms": 92840,
+          "end_ms": 93180
+        },
+        {
+          "word": "climbing",
+          "start_ms": 93200,
+          "end_ms": 93520
+        },
+        {
+          "word": "back",
+          "start_ms": 93520,
+          "end_ms": 93780
+        },
+        {
+          "word": "inside.",
+          "start_ms": 93780,
+          "end_ms": 94280
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Days later, all three men splashed down safely in the Pacific Ocean.",
+      "start_ms": 95440,
+      "end_ms": 98660,
+      "words": [
+        {
+          "word": "Days",
+          "start_ms": 95440,
+          "end_ms": 95540
+        },
+        {
+          "word": "later,",
+          "start_ms": 95540,
+          "end_ms": 96020
+        },
+        {
+          "word": "all",
+          "start_ms": 96380,
+          "end_ms": 96520
+        },
+        {
+          "word": "three",
+          "start_ms": 96520,
+          "end_ms": 96740
+        },
+        {
+          "word": "men",
+          "start_ms": 96740,
+          "end_ms": 96960
+        },
+        {
+          "word": "splashed",
+          "start_ms": 96960,
+          "end_ms": 97440
+        },
+        {
+          "word": "down",
+          "start_ms": 97440,
+          "end_ms": 97620
+        },
+        {
+          "word": "safely",
+          "start_ms": 97620,
+          "end_ms": 97900
+        },
+        {
+          "word": "in",
+          "start_ms": 97900,
+          "end_ms": 98160
+        },
+        {
+          "word": "the",
+          "start_ms": 98160,
+          "end_ms": 98240
+        },
+        {
+          "word": "Pacific",
+          "start_ms": 98240,
+          "end_ms": 98500
+        },
+        {
+          "word": "Ocean.",
+          "start_ms": 98500,
+          "end_ms": 98660
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Their actual walk on the Moon had covered barely a city block, yet those dusty footprints redrew the map of where human beings could go.",
+      "start_ms": 99900,
+      "end_ms": 108000,
+      "words": [
+        {
+          "word": "Their",
+          "start_ms": 99900,
+          "end_ms": 100000
+        },
+        {
+          "word": "actual",
+          "start_ms": 100000,
+          "end_ms": 100220
+        },
+        {
+          "word": "walk",
+          "start_ms": 100220,
+          "end_ms": 100620
+        },
+        {
+          "word": "on",
+          "start_ms": 100620,
+          "end_ms": 100780
+        },
+        {
+          "word": "the",
+          "start_ms": 100780,
+          "end_ms": 100880
+        },
+        {
+          "word": "Moon",
+          "start_ms": 100880,
+          "end_ms": 101100
+        },
+        {
+          "word": "had",
+          "start_ms": 101560,
+          "end_ms": 101660
+        },
+        {
+          "word": "covered",
+          "start_ms": 101660,
+          "end_ms": 101920
+        },
+        {
+          "word": "barely",
+          "start_ms": 101920,
+          "end_ms": 102180
+        },
+        {
+          "word": "a",
+          "start_ms": 102180,
+          "end_ms": 102460
+        },
+        {
+          "word": "city",
+          "start_ms": 102460,
+          "end_ms": 102680
+        },
+        {
+          "word": "block,",
+          "start_ms": 102680,
+          "end_ms": 103040
+        },
+        {
+          "word": "yet",
+          "start_ms": 103960,
+          "end_ms": 104060
+        },
+        {
+          "word": "those",
+          "start_ms": 104060,
+          "end_ms": 104240
+        },
+        {
+          "word": "dusty",
+          "start_ms": 104240,
+          "end_ms": 104500
+        },
+        {
+          "word": "footprints",
+          "start_ms": 104500,
+          "end_ms": 105000
+        },
+        {
+          "word": "redrew",
+          "start_ms": 105000,
+          "end_ms": 105860
+        },
+        {
+          "word": "the",
+          "start_ms": 105860,
+          "end_ms": 105980
+        },
+        {
+          "word": "map",
+          "start_ms": 105980,
+          "end_ms": 106140
+        },
+        {
+          "word": "of",
+          "start_ms": 106140,
+          "end_ms": 106560
+        },
+        {
+          "word": "where",
+          "start_ms": 106560,
+          "end_ms": 106680
+        },
+        {
+          "word": "human",
+          "start_ms": 106680,
+          "end_ms": 106920
+        },
+        {
+          "word": "beings",
+          "start_ms": 106920,
+          "end_ms": 107440
+        },
+        {
+          "word": "could",
+          "start_ms": 107440,
+          "end_ms": 107700
+        },
+        {
+          "word": "go.",
+          "start_ms": 107700,
+          "end_ms": 108000
+        }
+      ]
+    }
+  ]
+}

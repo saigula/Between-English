@@ -1,0 +1,1702 @@
+{
+  "article_id": "C02-06",
+  "voice_name": "Leda",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5a311d59cd3f91787f70e9be8cc2c33afadcd9da9c08b9c654abadbd93e16281",
+  "duration_ms": 116800,
+  "input_lufs": -16.0,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Very Serious Shopping List",
+      "start_ms": 40,
+      "end_ms": 1800,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40,
+          "end_ms": 120
+        },
+        {
+          "word": "Very",
+          "start_ms": 120,
+          "end_ms": 480
+        },
+        {
+          "word": "Serious",
+          "start_ms": 480,
+          "end_ms": 980
+        },
+        {
+          "word": "Shopping",
+          "start_ms": 980,
+          "end_ms": 1400
+        },
+        {
+          "word": "List",
+          "start_ms": 1400,
+          "end_ms": 1800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Nick's mum handed him a ten-pound note and a neat shopping list with one item on each line: milk, eggs, and a small loaf of bread.",
+      "start_ms": 2900,
+      "end_ms": 12650,
+      "words": [
+        {
+          "word": "Nick's",
+          "start_ms": 2900,
+          "end_ms": 3220
+        },
+        {
+          "word": "mum",
+          "start_ms": 3220,
+          "end_ms": 3440
+        },
+        {
+          "word": "handed",
+          "start_ms": 3440,
+          "end_ms": 3800
+        },
+        {
+          "word": "him",
+          "start_ms": 3800,
+          "end_ms": 4120
+        },
+        {
+          "word": "a",
+          "start_ms": 4120,
+          "end_ms": 4180
+        },
+        {
+          "word": "ten-pound",
+          "start_ms": 4180,
+          "end_ms": 4800
+        },
+        {
+          "word": "note",
+          "start_ms": 4800,
+          "end_ms": 5060
+        },
+        {
+          "word": "and",
+          "start_ms": 5060,
+          "end_ms": 5500
+        },
+        {
+          "word": "a",
+          "start_ms": 5500,
+          "end_ms": 5620
+        },
+        {
+          "word": "neat",
+          "start_ms": 5620,
+          "end_ms": 5800
+        },
+        {
+          "word": "shopping",
+          "start_ms": 5800,
+          "end_ms": 6160
+        },
+        {
+          "word": "list",
+          "start_ms": 6160,
+          "end_ms": 6660
+        },
+        {
+          "word": "with",
+          "start_ms": 6660,
+          "end_ms": 6980
+        },
+        {
+          "word": "one",
+          "start_ms": 6980,
+          "end_ms": 7240
+        },
+        {
+          "word": "item",
+          "start_ms": 7240,
+          "end_ms": 7680
+        },
+        {
+          "word": "on",
+          "start_ms": 7680,
+          "end_ms": 7960
+        },
+        {
+          "word": "each",
+          "start_ms": 7960,
+          "end_ms": 8200
+        },
+        {
+          "word": "line:",
+          "start_ms": 8200,
+          "end_ms": 8740
+        },
+        {
+          "word": "milk,",
+          "start_ms": 9360,
+          "end_ms": 9540
+        },
+        {
+          "word": "eggs,",
+          "start_ms": 10060,
+          "end_ms": 10560
+        },
+        {
+          "word": "and",
+          "start_ms": 10920,
+          "end_ms": 11020
+        },
+        {
+          "word": "a",
+          "start_ms": 11020,
+          "end_ms": 11120
+        },
+        {
+          "word": "small",
+          "start_ms": 11120,
+          "end_ms": 11420
+        },
+        {
+          "word": "loaf",
+          "start_ms": 11420,
+          "end_ms": 11740
+        },
+        {
+          "word": "of",
+          "start_ms": 11740,
+          "end_ms": 11900
+        },
+        {
+          "word": "bread.",
+          "start_ms": 11900,
+          "end_ms": 12650
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Nick slipped a stubby pencil into his pocket.",
+      "start_ms": 13480,
+      "end_ms": 15780,
+      "words": [
+        {
+          "word": "Nick",
+          "start_ms": 13480,
+          "end_ms": 13540
+        },
+        {
+          "word": "slipped",
+          "start_ms": 13540,
+          "end_ms": 13800
+        },
+        {
+          "word": "a",
+          "start_ms": 13800,
+          "end_ms": 14140
+        },
+        {
+          "word": "stubby",
+          "start_ms": 14140,
+          "end_ms": 14560
+        },
+        {
+          "word": "pencil",
+          "start_ms": 14560,
+          "end_ms": 14760
+        },
+        {
+          "word": "into",
+          "start_ms": 14760,
+          "end_ms": 15140
+        },
+        {
+          "word": "his",
+          "start_ms": 15140,
+          "end_ms": 15320
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 15320,
+          "end_ms": 15780
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "He took errands seriously—nothing went into his basket without earning a tidy tick on the page.",
+      "start_ms": 16420,
+      "end_ms": 22560,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 16420,
+          "end_ms": 16440
+        },
+        {
+          "word": "took",
+          "start_ms": 16440,
+          "end_ms": 16640
+        },
+        {
+          "word": "errands",
+          "start_ms": 16640,
+          "end_ms": 17080
+        },
+        {
+          "word": "seriously—nothing",
+          "start_ms": 17080,
+          "end_ms": 18780
+        },
+        {
+          "word": "went",
+          "start_ms": 18780,
+          "end_ms": 19000
+        },
+        {
+          "word": "into",
+          "start_ms": 19000,
+          "end_ms": 19200
+        },
+        {
+          "word": "his",
+          "start_ms": 19200,
+          "end_ms": 19380
+        },
+        {
+          "word": "basket",
+          "start_ms": 19380,
+          "end_ms": 19740
+        },
+        {
+          "word": "without",
+          "start_ms": 19740,
+          "end_ms": 20000
+        },
+        {
+          "word": "earning",
+          "start_ms": 20000,
+          "end_ms": 20440
+        },
+        {
+          "word": "a",
+          "start_ms": 20440,
+          "end_ms": 20700
+        },
+        {
+          "word": "tidy",
+          "start_ms": 20700,
+          "end_ms": 20980
+        },
+        {
+          "word": "tick",
+          "start_ms": 20980,
+          "end_ms": 21360
+        },
+        {
+          "word": "on",
+          "start_ms": 21360,
+          "end_ms": 21680
+        },
+        {
+          "word": "the",
+          "start_ms": 21680,
+          "end_ms": 21760
+        },
+        {
+          "word": "page.",
+          "start_ms": 21760,
+          "end_ms": 22560
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Inside the corner shop, he worked like a seasoned pro.",
+      "start_ms": 23540,
+      "end_ms": 26390,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 23540,
+          "end_ms": 23560
+        },
+        {
+          "word": "the",
+          "start_ms": 23560,
+          "end_ms": 23840
+        },
+        {
+          "word": "corner",
+          "start_ms": 23840,
+          "end_ms": 24020
+        },
+        {
+          "word": "shop,",
+          "start_ms": 24020,
+          "end_ms": 24480
+        },
+        {
+          "word": "he",
+          "start_ms": 24820,
+          "end_ms": 24840
+        },
+        {
+          "word": "worked",
+          "start_ms": 24840,
+          "end_ms": 25040
+        },
+        {
+          "word": "like",
+          "start_ms": 25040,
+          "end_ms": 25340
+        },
+        {
+          "word": "a",
+          "start_ms": 25340,
+          "end_ms": 25460
+        },
+        {
+          "word": "seasoned",
+          "start_ms": 25480,
+          "end_ms": 25740
+        },
+        {
+          "word": "pro.",
+          "start_ms": 25740,
+          "end_ms": 26390
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Milk from the chilled cabinet at the back—tick.",
+      "start_ms": 27140,
+      "end_ms": 29240,
+      "words": [
+        {
+          "word": "Milk",
+          "start_ms": 27140,
+          "end_ms": 27260
+        },
+        {
+          "word": "from",
+          "start_ms": 27260,
+          "end_ms": 27500
+        },
+        {
+          "word": "the",
+          "start_ms": 27500,
+          "end_ms": 27640
+        },
+        {
+          "word": "chilled",
+          "start_ms": 27640,
+          "end_ms": 27880
+        },
+        {
+          "word": "cabinet",
+          "start_ms": 27880,
+          "end_ms": 28260
+        },
+        {
+          "word": "at",
+          "start_ms": 28260,
+          "end_ms": 28540
+        },
+        {
+          "word": "the",
+          "start_ms": 28540,
+          "end_ms": 28640
+        },
+        {
+          "word": "back—tick.",
+          "start_ms": 28640,
+          "end_ms": 29240
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Half a dozen brown eggs from the lower shelf—tick, carefully tucked upright so nothing would crack.",
+      "start_ms": 30640,
+      "end_ms": 36340,
+      "words": [
+        {
+          "word": "Half",
+          "start_ms": 30640,
+          "end_ms": 30660
+        },
+        {
+          "word": "a",
+          "start_ms": 30640,
+          "end_ms": 30780
+        },
+        {
+          "word": "dozen",
+          "start_ms": 30780,
+          "end_ms": 31000
+        },
+        {
+          "word": "brown",
+          "start_ms": 31000,
+          "end_ms": 31300
+        },
+        {
+          "word": "eggs",
+          "start_ms": 31300,
+          "end_ms": 31620
+        },
+        {
+          "word": "from",
+          "start_ms": 31620,
+          "end_ms": 31920
+        },
+        {
+          "word": "the",
+          "start_ms": 31920,
+          "end_ms": 32060
+        },
+        {
+          "word": "lower",
+          "start_ms": 32060,
+          "end_ms": 32280
+        },
+        {
+          "word": "shelf—tick,",
+          "start_ms": 32280,
+          "end_ms": 32830
+        },
+        {
+          "word": "carefully",
+          "start_ms": 34060,
+          "end_ms": 34320
+        },
+        {
+          "word": "tucked",
+          "start_ms": 34320,
+          "end_ms": 34580
+        },
+        {
+          "word": "upright",
+          "start_ms": 34580,
+          "end_ms": 34960
+        },
+        {
+          "word": "so",
+          "start_ms": 34960,
+          "end_ms": 35480
+        },
+        {
+          "word": "nothing",
+          "start_ms": 35480,
+          "end_ms": 35800
+        },
+        {
+          "word": "would",
+          "start_ms": 35800,
+          "end_ms": 36020
+        },
+        {
+          "word": "crack.",
+          "start_ms": 36020,
+          "end_ms": 36340
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "A still-warm loaf from the bakery rack by the till—tick.",
+      "start_ms": 37280,
+      "end_ms": 40480,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 37280,
+          "end_ms": 37380
+        },
+        {
+          "word": "still-warm",
+          "start_ms": 37380,
+          "end_ms": 38160
+        },
+        {
+          "word": "loaf",
+          "start_ms": 38160,
+          "end_ms": 38360
+        },
+        {
+          "word": "from",
+          "start_ms": 38360,
+          "end_ms": 38700
+        },
+        {
+          "word": "the",
+          "start_ms": 38700,
+          "end_ms": 38840
+        },
+        {
+          "word": "bakery",
+          "start_ms": 38840,
+          "end_ms": 39060
+        },
+        {
+          "word": "rack",
+          "start_ms": 39060,
+          "end_ms": 39480
+        },
+        {
+          "word": "by",
+          "start_ms": 39480,
+          "end_ms": 39720
+        },
+        {
+          "word": "the",
+          "start_ms": 39720,
+          "end_ms": 39880
+        },
+        {
+          "word": "till—tick.",
+          "start_ms": 39880,
+          "end_ms": 40480
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Three lines, three ticks.",
+      "start_ms": 41740,
+      "end_ms": 43160,
+      "words": [
+        {
+          "word": "Three",
+          "start_ms": 41740,
+          "end_ms": 41840
+        },
+        {
+          "word": "lines,",
+          "start_ms": 41840,
+          "end_ms": 42360
+        },
+        {
+          "word": "three",
+          "start_ms": 42740,
+          "end_ms": 42880
+        },
+        {
+          "word": "ticks.",
+          "start_ms": 42880,
+          "end_ms": 43160
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Just as he stepped into the queue to pay, he glanced down to admire his work—and froze.",
+      "start_ms": 44220,
+      "end_ms": 49790,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 44220,
+          "end_ms": 44320
+        },
+        {
+          "word": "as",
+          "start_ms": 44320,
+          "end_ms": 44560
+        },
+        {
+          "word": "he",
+          "start_ms": 44560,
+          "end_ms": 44700
+        },
+        {
+          "word": "stepped",
+          "start_ms": 44700,
+          "end_ms": 44920
+        },
+        {
+          "word": "into",
+          "start_ms": 44920,
+          "end_ms": 45180
+        },
+        {
+          "word": "the",
+          "start_ms": 45180,
+          "end_ms": 45340
+        },
+        {
+          "word": "queue",
+          "start_ms": 45340,
+          "end_ms": 45520
+        },
+        {
+          "word": "to",
+          "start_ms": 45520,
+          "end_ms": 45680
+        },
+        {
+          "word": "pay,",
+          "start_ms": 45680,
+          "end_ms": 46060
+        },
+        {
+          "word": "he",
+          "start_ms": 46480,
+          "end_ms": 46500
+        },
+        {
+          "word": "glanced",
+          "start_ms": 46500,
+          "end_ms": 46660
+        },
+        {
+          "word": "down",
+          "start_ms": 46660,
+          "end_ms": 47140
+        },
+        {
+          "word": "to",
+          "start_ms": 47140,
+          "end_ms": 47380
+        },
+        {
+          "word": "admire",
+          "start_ms": 47380,
+          "end_ms": 47600
+        },
+        {
+          "word": "his",
+          "start_ms": 47600,
+          "end_ms": 47940
+        },
+        {
+          "word": "work—and",
+          "start_ms": 47940,
+          "end_ms": 48940
+        },
+        {
+          "word": "froze.",
+          "start_ms": 48940,
+          "end_ms": 49790
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Below 'bread', in his mum's same looping handwriting, sat a fourth line: 'Come home early.'",
+      "start_ms": 50560,
+      "end_ms": 56700,
+      "words": [
+        {
+          "word": "Below",
+          "start_ms": 50560,
+          "end_ms": 50580
+        },
+        {
+          "word": "'bread',",
+          "start_ms": 50560,
+          "end_ms": 51060
+        },
+        {
+          "word": "in",
+          "start_ms": 51440,
+          "end_ms": 51460
+        },
+        {
+          "word": "his",
+          "start_ms": 51440,
+          "end_ms": 51560
+        },
+        {
+          "word": "mum's",
+          "start_ms": 51560,
+          "end_ms": 51960
+        },
+        {
+          "word": "same",
+          "start_ms": 51960,
+          "end_ms": 52320
+        },
+        {
+          "word": "looping",
+          "start_ms": 52320,
+          "end_ms": 52880
+        },
+        {
+          "word": "handwriting,",
+          "start_ms": 52880,
+          "end_ms": 53620
+        },
+        {
+          "word": "sat",
+          "start_ms": 54060,
+          "end_ms": 54160
+        },
+        {
+          "word": "a",
+          "start_ms": 54160,
+          "end_ms": 54360
+        },
+        {
+          "word": "fourth",
+          "start_ms": 54360,
+          "end_ms": 54600
+        },
+        {
+          "word": "line:",
+          "start_ms": 54600,
+          "end_ms": 55180
+        },
+        {
+          "word": "'Come",
+          "start_ms": 55820,
+          "end_ms": 55900
+        },
+        {
+          "word": "home",
+          "start_ms": 55900,
+          "end_ms": 56140
+        },
+        {
+          "word": "early.'",
+          "start_ms": 56140,
+          "end_ms": 56700
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Nick frowned.",
+      "start_ms": 57780,
+      "end_ms": 58420,
+      "words": [
+        {
+          "word": "Nick",
+          "start_ms": 57780,
+          "end_ms": 57940
+        },
+        {
+          "word": "frowned.",
+          "start_ms": 58000,
+          "end_ms": 58420
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "He had never heard of that brand before.",
+      "start_ms": 59040,
+      "end_ms": 60610,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 59040,
+          "end_ms": 59060
+        },
+        {
+          "word": "had",
+          "start_ms": 59040,
+          "end_ms": 59140
+        },
+        {
+          "word": "never",
+          "start_ms": 59140,
+          "end_ms": 59300
+        },
+        {
+          "word": "heard",
+          "start_ms": 59300,
+          "end_ms": 59600
+        },
+        {
+          "word": "of",
+          "start_ms": 59600,
+          "end_ms": 59720
+        },
+        {
+          "word": "that",
+          "start_ms": 59720,
+          "end_ms": 59900
+        },
+        {
+          "word": "brand",
+          "start_ms": 59900,
+          "end_ms": 60160
+        },
+        {
+          "word": "before.",
+          "start_ms": 60160,
+          "end_ms": 60610
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Leaving his basket beside the counter, he marched back down the cereal aisle, scanning every colourful box.",
+      "start_ms": 61660,
+      "end_ms": 67340,
+      "words": [
+        {
+          "word": "Leaving",
+          "start_ms": 61660,
+          "end_ms": 61700
+        },
+        {
+          "word": "his",
+          "start_ms": 61700,
+          "end_ms": 61960
+        },
+        {
+          "word": "basket",
+          "start_ms": 62220,
+          "end_ms": 62320
+        },
+        {
+          "word": "beside",
+          "start_ms": 62320,
+          "end_ms": 62560
+        },
+        {
+          "word": "the",
+          "start_ms": 62560,
+          "end_ms": 62840
+        },
+        {
+          "word": "counter,",
+          "start_ms": 62840,
+          "end_ms": 63300
+        },
+        {
+          "word": "he",
+          "start_ms": 63620,
+          "end_ms": 63640
+        },
+        {
+          "word": "marched",
+          "start_ms": 63620,
+          "end_ms": 63820
+        },
+        {
+          "word": "back",
+          "start_ms": 63820,
+          "end_ms": 64180
+        },
+        {
+          "word": "down",
+          "start_ms": 64180,
+          "end_ms": 64460
+        },
+        {
+          "word": "the",
+          "start_ms": 64460,
+          "end_ms": 64600
+        },
+        {
+          "word": "cereal",
+          "start_ms": 64600,
+          "end_ms": 64820
+        },
+        {
+          "word": "aisle,",
+          "start_ms": 64820,
+          "end_ms": 65280
+        },
+        {
+          "word": "scanning",
+          "start_ms": 65720,
+          "end_ms": 65840
+        },
+        {
+          "word": "every",
+          "start_ms": 65840,
+          "end_ms": 66320
+        },
+        {
+          "word": "colourful",
+          "start_ms": 66320,
+          "end_ms": 66680
+        },
+        {
+          "word": "box.",
+          "start_ms": 66680,
+          "end_ms": 67340
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "He found 'Early Bird Oats' and 'Home-Style Biscuits', yet nothing called 'Come Home Early'.",
+      "start_ms": 67900,
+      "end_ms": 73580,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 67900,
+          "end_ms": 68000
+        },
+        {
+          "word": "found",
+          "start_ms": 68000,
+          "end_ms": 68260
+        },
+        {
+          "word": "'Early",
+          "start_ms": 68260,
+          "end_ms": 68640
+        },
+        {
+          "word": "Bird",
+          "start_ms": 68640,
+          "end_ms": 68920
+        },
+        {
+          "word": "Oats'",
+          "start_ms": 68920,
+          "end_ms": 69360
+        },
+        {
+          "word": "and",
+          "start_ms": 69940,
+          "end_ms": 69960
+        },
+        {
+          "word": "'Home-Style",
+          "start_ms": 69940,
+          "end_ms": 70440
+        },
+        {
+          "word": "Biscuits',",
+          "start_ms": 70440,
+          "end_ms": 70800
+        },
+        {
+          "word": "yet",
+          "start_ms": 71600,
+          "end_ms": 71700
+        },
+        {
+          "word": "nothing",
+          "start_ms": 71700,
+          "end_ms": 71940
+        },
+        {
+          "word": "called",
+          "start_ms": 71940,
+          "end_ms": 72240
+        },
+        {
+          "word": "'Come",
+          "start_ms": 72240,
+          "end_ms": 72780
+        },
+        {
+          "word": "Home",
+          "start_ms": 72780,
+          "end_ms": 73040
+        },
+        {
+          "word": "Early'.",
+          "start_ms": 73040,
+          "end_ms": 73580
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "Determined not to come back empty-handed, he walked over to the shopkeeper.",
+      "start_ms": 74540,
+      "end_ms": 78140,
+      "words": [
+        {
+          "word": "Determined",
+          "start_ms": 74540,
+          "end_ms": 74820
+        },
+        {
+          "word": "not",
+          "start_ms": 74820,
+          "end_ms": 75280
+        },
+        {
+          "word": "to",
+          "start_ms": 75280,
+          "end_ms": 75420
+        },
+        {
+          "word": "come",
+          "start_ms": 75420,
+          "end_ms": 75600
+        },
+        {
+          "word": "back",
+          "start_ms": 75600,
+          "end_ms": 75780
+        },
+        {
+          "word": "empty-handed,",
+          "start_ms": 75780,
+          "end_ms": 76480
+        },
+        {
+          "word": "he",
+          "start_ms": 76960,
+          "end_ms": 76980
+        },
+        {
+          "word": "walked",
+          "start_ms": 76980,
+          "end_ms": 77140
+        },
+        {
+          "word": "over",
+          "start_ms": 77140,
+          "end_ms": 77420
+        },
+        {
+          "word": "to",
+          "start_ms": 77420,
+          "end_ms": 77600
+        },
+        {
+          "word": "the",
+          "start_ms": 77600,
+          "end_ms": 77700
+        },
+        {
+          "word": "shopkeeper.",
+          "start_ms": 77700,
+          "end_ms": 78140
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "'Excuse me,' Nick said, holding out his list.",
+      "start_ms": 79480,
+      "end_ms": 81880,
+      "words": [
+        {
+          "word": "'Excuse",
+          "start_ms": 79480,
+          "end_ms": 79580
+        },
+        {
+          "word": "me,'",
+          "start_ms": 79580,
+          "end_ms": 79900
+        },
+        {
+          "word": "Nick",
+          "start_ms": 80200,
+          "end_ms": 80260
+        },
+        {
+          "word": "said,",
+          "start_ms": 80260,
+          "end_ms": 80580
+        },
+        {
+          "word": "holding",
+          "start_ms": 81060,
+          "end_ms": 81180
+        },
+        {
+          "word": "out",
+          "start_ms": 81180,
+          "end_ms": 81380
+        },
+        {
+          "word": "his",
+          "start_ms": 81380,
+          "end_ms": 81500
+        },
+        {
+          "word": "list.",
+          "start_ms": 81500,
+          "end_ms": 81880
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "'I've got the first three, but I can't find the last one anywhere.'",
+      "start_ms": 82480,
+      "end_ms": 86040,
+      "words": [
+        {
+          "word": "'I've",
+          "start_ms": 82480,
+          "end_ms": 82620
+        },
+        {
+          "word": "got",
+          "start_ms": 82620,
+          "end_ms": 82760
+        },
+        {
+          "word": "the",
+          "start_ms": 82760,
+          "end_ms": 82960
+        },
+        {
+          "word": "first",
+          "start_ms": 82960,
+          "end_ms": 83200
+        },
+        {
+          "word": "three,",
+          "start_ms": 83200,
+          "end_ms": 83700
+        },
+        {
+          "word": "but",
+          "start_ms": 83920,
+          "end_ms": 83940
+        },
+        {
+          "word": "I",
+          "start_ms": 83920,
+          "end_ms": 84260
+        },
+        {
+          "word": "can't",
+          "start_ms": 84260,
+          "end_ms": 84580
+        },
+        {
+          "word": "find",
+          "start_ms": 84680,
+          "end_ms": 84780
+        },
+        {
+          "word": "the",
+          "start_ms": 84780,
+          "end_ms": 84940
+        },
+        {
+          "word": "last",
+          "start_ms": 84940,
+          "end_ms": 85140
+        },
+        {
+          "word": "one",
+          "start_ms": 85140,
+          "end_ms": 85400
+        },
+        {
+          "word": "anywhere.'",
+          "start_ms": 85400,
+          "end_ms": 86040
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "The shopkeeper peered over his glasses, read the fourth line, and bit back a smile.",
+      "start_ms": 87180,
+      "end_ms": 91720,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 87180,
+          "end_ms": 87200
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 87180,
+          "end_ms": 87680
+        },
+        {
+          "word": "peered",
+          "start_ms": 87680,
+          "end_ms": 88120
+        },
+        {
+          "word": "over",
+          "start_ms": 88120,
+          "end_ms": 88340
+        },
+        {
+          "word": "his",
+          "start_ms": 88340,
+          "end_ms": 88500
+        },
+        {
+          "word": "glasses,",
+          "start_ms": 88500,
+          "end_ms": 89540
+        },
+        {
+          "word": "read",
+          "start_ms": 89540,
+          "end_ms": 89600
+        },
+        {
+          "word": "the",
+          "start_ms": 89600,
+          "end_ms": 89780
+        },
+        {
+          "word": "fourth",
+          "start_ms": 89780,
+          "end_ms": 89960
+        },
+        {
+          "word": "line,",
+          "start_ms": 89960,
+          "end_ms": 90410
+        },
+        {
+          "word": "and",
+          "start_ms": 90720,
+          "end_ms": 90820
+        },
+        {
+          "word": "bit",
+          "start_ms": 90820,
+          "end_ms": 90980
+        },
+        {
+          "word": "back",
+          "start_ms": 90980,
+          "end_ms": 91200
+        },
+        {
+          "word": "a",
+          "start_ms": 91220,
+          "end_ms": 91320
+        },
+        {
+          "word": "smile.",
+          "start_ms": 91320,
+          "end_ms": 91720
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "'Ah,' he said solemnly.",
+      "start_ms": 92520,
+      "end_ms": 93910,
+      "words": [
+        {
+          "word": "'Ah,'",
+          "start_ms": 92520,
+          "end_ms": 92740
+        },
+        {
+          "word": "he",
+          "start_ms": 93160,
+          "end_ms": 93180
+        },
+        {
+          "word": "said",
+          "start_ms": 93160,
+          "end_ms": 93360
+        },
+        {
+          "word": "solemnly.",
+          "start_ms": 93360,
+          "end_ms": 93910
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 6,
+      "text": "'We are completely sold out of that one.",
+      "start_ms": 94460,
+      "end_ms": 96500,
+      "words": [
+        {
+          "word": "'We",
+          "start_ms": 94460,
+          "end_ms": 94560
+        },
+        {
+          "word": "are",
+          "start_ms": 94560,
+          "end_ms": 94720
+        },
+        {
+          "word": "completely",
+          "start_ms": 94720,
+          "end_ms": 95220
+        },
+        {
+          "word": "sold",
+          "start_ms": 95220,
+          "end_ms": 95680
+        },
+        {
+          "word": "out",
+          "start_ms": 95680,
+          "end_ms": 95920
+        },
+        {
+          "word": "of",
+          "start_ms": 95920,
+          "end_ms": 96040
+        },
+        {
+          "word": "that",
+          "start_ms": 96040,
+          "end_ms": 96200
+        },
+        {
+          "word": "one.",
+          "start_ms": 96200,
+          "end_ms": 96500
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "In fact, the only place you can get it is at your own front door—preferably in the next ten minutes.'",
+      "start_ms": 96960,
+      "end_ms": 102420,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 96960,
+          "end_ms": 97060
+        },
+        {
+          "word": "fact,",
+          "start_ms": 97060,
+          "end_ms": 97420
+        },
+        {
+          "word": "the",
+          "start_ms": 97640,
+          "end_ms": 97820
+        },
+        {
+          "word": "only",
+          "start_ms": 97920,
+          "end_ms": 98020
+        },
+        {
+          "word": "place",
+          "start_ms": 98020,
+          "end_ms": 98420
+        },
+        {
+          "word": "you",
+          "start_ms": 98420,
+          "end_ms": 98560
+        },
+        {
+          "word": "can",
+          "start_ms": 98560,
+          "end_ms": 98660
+        },
+        {
+          "word": "get",
+          "start_ms": 98660,
+          "end_ms": 98880
+        },
+        {
+          "word": "it",
+          "start_ms": 98880,
+          "end_ms": 99000
+        },
+        {
+          "word": "is",
+          "start_ms": 99180,
+          "end_ms": 99280
+        },
+        {
+          "word": "at",
+          "start_ms": 99280,
+          "end_ms": 99400
+        },
+        {
+          "word": "your",
+          "start_ms": 99400,
+          "end_ms": 99540
+        },
+        {
+          "word": "own",
+          "start_ms": 99540,
+          "end_ms": 99800
+        },
+        {
+          "word": "front",
+          "start_ms": 99800,
+          "end_ms": 100040
+        },
+        {
+          "word": "door—preferably",
+          "start_ms": 100040,
+          "end_ms": 101360
+        },
+        {
+          "word": "in",
+          "start_ms": 101360,
+          "end_ms": 101620
+        },
+        {
+          "word": "the",
+          "start_ms": 101620,
+          "end_ms": 101680
+        },
+        {
+          "word": "next",
+          "start_ms": 101680,
+          "end_ms": 101860
+        },
+        {
+          "word": "ten",
+          "start_ms": 101860,
+          "end_ms": 102120
+        },
+        {
+          "word": "minutes.'",
+          "start_ms": 102120,
+          "end_ms": 102420
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 7,
+      "text": "Nick blinked, looked down at the paper again, and turned bright red.",
+      "start_ms": 103600,
+      "end_ms": 107420,
+      "words": [
+        {
+          "word": "Nick",
+          "start_ms": 103600,
+          "end_ms": 103760
+        },
+        {
+          "word": "blinked,",
+          "start_ms": 104100,
+          "end_ms": 104200
+        },
+        {
+          "word": "looked",
+          "start_ms": 104740,
+          "end_ms": 104820
+        },
+        {
+          "word": "down",
+          "start_ms": 104820,
+          "end_ms": 105100
+        },
+        {
+          "word": "at",
+          "start_ms": 105100,
+          "end_ms": 105220
+        },
+        {
+          "word": "the",
+          "start_ms": 105220,
+          "end_ms": 105280
+        },
+        {
+          "word": "paper",
+          "start_ms": 105380,
+          "end_ms": 105520
+        },
+        {
+          "word": "again,",
+          "start_ms": 105520,
+          "end_ms": 105870
+        },
+        {
+          "word": "and",
+          "start_ms": 106380,
+          "end_ms": 106400
+        },
+        {
+          "word": "turned",
+          "start_ms": 106400,
+          "end_ms": 106640
+        },
+        {
+          "word": "bright",
+          "start_ms": 106640,
+          "end_ms": 107040
+        },
+        {
+          "word": "red.",
+          "start_ms": 107040,
+          "end_ms": 107420
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 7,
+      "text": "He paid for his groceries, scribbled a fourth tick anyway, and sprinted all the way home—making sure his mum got every single item on her list.",
+      "start_ms": 108200,
+      "end_ms": 116280,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 108200,
+          "end_ms": 108220
+        },
+        {
+          "word": "paid",
+          "start_ms": 108200,
+          "end_ms": 108400
+        },
+        {
+          "word": "for",
+          "start_ms": 108400,
+          "end_ms": 108580
+        },
+        {
+          "word": "his",
+          "start_ms": 108580,
+          "end_ms": 108700
+        },
+        {
+          "word": "groceries,",
+          "start_ms": 108700,
+          "end_ms": 109150
+        },
+        {
+          "word": "scribbled",
+          "start_ms": 109720,
+          "end_ms": 109920
+        },
+        {
+          "word": "a",
+          "start_ms": 109920,
+          "end_ms": 110100
+        },
+        {
+          "word": "fourth",
+          "start_ms": 110100,
+          "end_ms": 110340
+        },
+        {
+          "word": "tick",
+          "start_ms": 110340,
+          "end_ms": 110620
+        },
+        {
+          "word": "anyway,",
+          "start_ms": 110620,
+          "end_ms": 111220
+        },
+        {
+          "word": "and",
+          "start_ms": 111520,
+          "end_ms": 111620
+        },
+        {
+          "word": "sprinted",
+          "start_ms": 111620,
+          "end_ms": 112180
+        },
+        {
+          "word": "all",
+          "start_ms": 112180,
+          "end_ms": 112420
+        },
+        {
+          "word": "the",
+          "start_ms": 112420,
+          "end_ms": 112560
+        },
+        {
+          "word": "way",
+          "start_ms": 112560,
+          "end_ms": 112640
+        },
+        {
+          "word": "home—making",
+          "start_ms": 112640,
+          "end_ms": 113640
+        },
+        {
+          "word": "sure",
+          "start_ms": 113640,
+          "end_ms": 113960
+        },
+        {
+          "word": "his",
+          "start_ms": 113960,
+          "end_ms": 114160
+        },
+        {
+          "word": "mum",
+          "start_ms": 114160,
+          "end_ms": 114360
+        },
+        {
+          "word": "got",
+          "start_ms": 114360,
+          "end_ms": 114600
+        },
+        {
+          "word": "every",
+          "start_ms": 114600,
+          "end_ms": 114900
+        },
+        {
+          "word": "single",
+          "start_ms": 114900,
+          "end_ms": 115300
+        },
+        {
+          "word": "item",
+          "start_ms": 115300,
+          "end_ms": 115620
+        },
+        {
+          "word": "on",
+          "start_ms": 115620,
+          "end_ms": 115940
+        },
+        {
+          "word": "her",
+          "start_ms": 115940,
+          "end_ms": 116080
+        },
+        {
+          "word": "list.",
+          "start_ms": 116080,
+          "end_ms": 116280
+        }
+      ]
+    }
+  ]
+}

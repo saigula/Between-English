@@ -1,428 +1,151 @@
 1
-00:00:00,100 --> 00:00:02,918
+00:00:00,000 --> 00:00:02,270
 How Is an Object 3D Printed?
 
 2
-00:00:02,868 --> 00:00:05,379
-There is a paper card on a desk.
+00:00:02,960 --> 00:00:09,440
+On an illustrator's desk sits a small dated index card that refuses to stand upright beside her tray of ink drawings.
 
 3
-00:00:05,379 --> 00:00:10,592
-Someone has written today's date on it so it can sit beside a tray of ink drawings.
+00:00:10,120 --> 00:00:14,140
+Every time she props it against the wooden rim, it slides flat onto the desk.
 
 4
-00:00:10,592 --> 00:00:13,315
-The writer wants to stand the card up.
+00:00:14,860 --> 00:00:22,460
+What she needs is a tiny slotted plastic stand—nothing fancy, just five centimetres wide with a neat groove across the top.
 
 5
-00:00:13,315 --> 00:00:17,513
-It keeps falling flat when she tries to rest it against the tray.
+00:00:23,360 --> 00:00:29,140
+Twenty years ago, making one custom plastic part meant paying thousands of pounds for a steel factory mould.
 
 6
-00:00:17,513 --> 00:00:21,460
-A small holder with a groove in the top might give it a place.
+00:00:29,880 --> 00:00:32,220
+Today, she can print it right on her desk before lunch.
 
 7
-00:00:21,460 --> 00:00:25,710
-Imagine making that holder with a printer in a small workshop.
+00:00:33,060 --> 00:00:40,180
+That tiny shift—from mass-produced moulds to desktop creation—has quietly rewritten what one person can build at home.
 
 8
-00:00:25,710 --> 00:00:30,657
-The printer uses a strand of plastic and adds a little material at a time.
+00:00:40,800 --> 00:00:44,400
+To grasp how 3D printing works, contrast it with traditional sculpture.
 
 9
-00:00:30,657 --> 00:00:37,657
-Before anything moves on the machine, there has to be a picture that tells it more than what the holder looks like from the front.
+00:00:45,160 --> 00:00:56,740
+When a woodcarver shapes a spoon or a factory mill carves a metal bracket, they start with a solid block and cut away everything they do not want—a subtractive process that leaves piles of shavings on the floor.
 
 10
-00:00:37,657 --> 00:00:41,407
-On a screen, the holder can begin as a plain block.
+00:00:57,420 --> 00:01:08,900
+3D printing—officially called additive manufacturing—flips that logic completely upside down: it starts with nothing at all and builds an object up from the ground, one paper-thin slice at a time.
 
 11
-00:00:41,407 --> 00:00:44,763
-The block has a bottom, sides and a top.
+00:01:09,400 --> 00:01:12,470
+Every printed object begins not with plastic, but with a digital blueprint.
 
 12
-00:00:44,763 --> 00:00:48,618
-The designer gives it a shallow slot where the card will go.
+00:01:13,360 --> 00:01:23,620
+Using computer-aided design software—CAD—the illustrator draws her stand in three dimensions, specifying its exact width, height, and the narrow two-millimetre groove meant to hold the card upright.
 
 13
-00:00:48,618 --> 00:00:51,828
-She can turn the model and see into the opening.
+00:01:24,460 --> 00:01:27,660
+She can also download a ready-made design shared by other makers online.
 
 14
-00:00:51,828 --> 00:00:55,750
-From the side, the slot leans a little towards the back.
+00:01:28,240 --> 00:01:32,780
+Next comes the step that bridges digital geometry and physical motion: slicing.
 
 15
-00:00:55,750 --> 00:01:00,065
-She can say how wide the holder should be and how high it should stand.
+00:01:33,460 --> 00:01:42,220
+A piece of software called a slicer takes her 3D model and cuts it horizontally into hundreds of ultra-thin flat layers—often only a fifth of a millimetre thick.
 
 16
-00:01:00,065 --> 00:01:03,605
-The opening is small, so its size matters too.
+00:01:42,880 --> 00:01:56,220
+For every single layer, the slicer calculates the exact path the printer's nozzle must trace, along with temperature, speed, and an airy honeycomb pattern inside the solid walls so the finished stand stays light yet strong without wasting plastic.
 
 17
-00:01:03,605 --> 00:01:08,789
-If it were only as wide as a thin sheet of paper, a thicker card might have no room.
+00:01:57,020 --> 00:02:00,820
+Choosing the right material also shapes what a printed part can survive.
 
 18
-00:01:08,789 --> 00:01:12,276
-The paper that will go in it is already on the desk.
+00:02:01,680 --> 00:02:16,740
+Standard PLA prints smoothly with almost no odour, making it ideal for desk organisers, board-game pieces, and our illustrator's card stand—yet leave a PLA holder on a hot car dashboard in July and it can soften and warp.
 
 19
-00:01:12,276 --> 00:01:17,855
-On the screen she can make the model look as large as the whole table by looking at it closely.
+00:02:17,360 --> 00:02:27,440
+For outdoor brackets or heat-resistant clips, makers switch to tougher plastics like PETG or nylon, trading slightly trickier printing temperatures for real-world durability.
 
 20
-00:01:17,855 --> 00:01:21,000
-The size she has written down stays the same.
+00:02:28,440 --> 00:02:30,370
+Now the desktop printer wakes up.
 
 21
-00:01:21,000 --> 00:01:26,473
-She puts the actual card down beside a ruler and checks how thick it is across the fold.
+00:02:30,480 --> 00:02:44,440
+The most common home machines use a spool of thin plastic filament—often PLA, a plant-derived bioplastic—fed steadily into a heated metal nozzle hot enough to melt it into a smooth, toothpaste-like ribbon.
 
 22
-00:01:26,473 --> 00:01:30,184
-She has something she can compare with the space in the model.
+00:02:44,440 --> 00:02:53,220
+Moving smoothly along three rails—left-right, front-back, and up-down—the nozzle traces layer number one directly onto a flat heated build plate.
 
 23
-00:01:30,184 --> 00:01:33,289
-The printer needs another kind of information.
+00:02:53,940 --> 00:02:56,660
+Within seconds, that warm plastic cools and hardens.
 
 24
-00:01:33,289 --> 00:01:37,473
-It needs to know where to move in order to make one part of the model.
+00:02:57,260 --> 00:03:03,700
+The nozzle rises by a fraction of a millimetre and draws layer number two cleanly on top of layer one, fusing them together.
 
 25
-00:01:37,473 --> 00:01:42,473
-A program called a slicer takes the model and divides it into thin layers.
+00:03:04,540 --> 00:03:05,760
+Layer twenty.
 
 26
-00:01:42,473 --> 00:01:48,250
-You can imagine the layers sitting one on top of another, from the flat bottom to the top edge.
+00:03:05,760 --> 00:03:06,600
+Layer eighty.
 
 27
-00:01:48,250 --> 00:01:51,156
-Look at an early layer under the slot.
+00:03:06,600 --> 00:03:07,640
+Layer one hundred and fifty.
 
 28
-00:01:51,156 --> 00:01:55,710
-At that height, the outer shape of the holder is almost one block.
+00:03:08,320 --> 00:03:15,740
+Quietly, steadily, the slotted card stand rises out of thin air like a miniature building growing floor by floor.
 
 29
-00:01:55,710 --> 00:02:00,131
-Higher up, the plan includes a strip where there will be no plastic.
+00:03:16,340 --> 00:03:20,240
+Even the orientation of the object on the print bed is a quiet craft decision.
 
 30
-00:02:00,131 --> 00:02:06,065
-Layer by layer, leaving that strip open produces a space that runs down into the holder.
+00:03:20,860 --> 00:03:34,880
+Because printed layers bond slightly more weakly vertically than along a continuous horizontal strand, a clever designer rotates a slim hook flat on its side before slicing—multiplying its snapping strength without adding a single extra gram of plastic.
 
 31
-00:02:06,065 --> 00:02:09,432
-For each layer the program works out a path.
+00:03:35,580 --> 00:03:47,070
+Even clever shapes with overhanging arches or bridges can be printed: the slicer automatically adds fragile scaffolding called support structures underneath hanging parts, which snap off cleanly with pliers once the print cools.
 
 32
-00:02:09,432 --> 00:02:14,855
-It can give the machine a route round the edge before sending it across part of the inside.
+00:03:47,540 --> 00:04:04,830
+Beyond desktop plastic, industrial 3D printers use lasers to fuse fine nylon powder, cure liquid resin with ultraviolet light, or sinter titanium dust into complex aircraft brackets and custom medical implants that no traditional drill could ever carve.
 
 33
-00:02:14,855 --> 00:02:21,092
-Some parts of a printed object can have spaces inside them, even when the outside looks solid.
+00:04:05,240 --> 00:04:07,100
+Of course, 3D printing has real trade-offs.
 
 34
-00:02:21,092 --> 00:02:23,960
-The plan tells the machine where to leave them.
+00:04:07,760 --> 00:04:15,890
+Printing a single bracket takes hours, whereas an injection-moulding factory can stamp out ten thousand identical plastic parts in an afternoon.
 
 35
-00:02:23,960 --> 00:02:27,368
-The direction in which the model stands matters.
+00:04:16,480 --> 00:04:24,480
+Printed objects also show faint horizontal layer lines up close and are rarely as strong along the seam between layers as solid moulded parts.
 
 36
-00:02:27,368 --> 00:02:30,605
-Here, the bottom of the holder sits flat.
+00:04:25,320 --> 00:04:36,660
+Yet for one-of-a-kind prototypes, broken appliance knobs no longer sold in shops, and a five-centimetre card stand tailored to an illustrator's exact desk, additive manufacturing shines.
 
 37
-00:02:30,605 --> 00:02:34,526
-Other shapes have a piece that sticks out above open space.
+00:04:37,020 --> 00:04:45,860
+Forty minutes after hitting 'Print', the illustrator lifts her warm custom holder off the plate, slips her dated card neatly into the groove, and gets straight back to drawing.
 
 38
-00:02:34,526 --> 00:02:38,394
-It may need extra material under it during the print.
-
-39
-00:02:38,394 --> 00:02:40,471
-That is called a support.
-
-40
-00:02:40,471 --> 00:02:43,986
-A support can be removed after the piece is made.
-
-41
-00:02:43,986 --> 00:02:48,513
-She can see what the software would do if she turned the holder on its side.
-
-42
-00:02:48,513 --> 00:02:51,631
-The outer shape would still be the one she drew.
-
-43
-00:02:51,631 --> 00:02:55,934
-The part printed first and the direction of the layers would change.
-
-44
-00:02:55,934 --> 00:03:01,644
-For this model there is already a broad base that can sit flat, and she keeps that side down.
-
-45
-00:03:01,644 --> 00:03:04,155
-Beside the printer is a spool.
-
-46
-00:03:04,155 --> 00:03:07,131
-The strand wound on it is called filament.
-
-47
-00:03:07,131 --> 00:03:11,671
-A set of moving parts feeds it towards a small opening called a nozzle.
-
-48
-00:03:11,671 --> 00:03:15,539
-The plastic is heated so it can be pushed through that opening.
-
-49
-00:03:15,539 --> 00:03:19,894
-It comes out softer, in a narrow line the machine can lay down.
-
-50
-00:03:19,894 --> 00:03:23,947
-On this kind of printer there is a flat surface under the nozzle.
-
-51
-00:03:23,947 --> 00:03:26,537
-That is where the first layer goes.
-
-52
-00:03:26,537 --> 00:03:30,223
-It needs to stay in place while the later ones are added.
-
-53
-00:03:30,223 --> 00:03:37,723
-If that bottom layer moves, the following lines may reach the wrong places, even if the model on the screen looks all right.
-
-54
-00:03:37,723 --> 00:03:44,855
-As the nozzle and the flat surface move relative to each other, lines of material go down beside earlier lines.
-
-55
-00:03:44,855 --> 00:03:46,868
-Where they are placed matters.
-
-56
-00:03:46,868 --> 00:03:51,776
-When the time comes for a new layer, the machine makes a small change in height.
-
-57
-00:03:51,776 --> 00:03:56,302
-The next pass lays down material above what was there a moment earlier.
-
-58
-00:03:56,302 --> 00:04:01,473
-You can look at the preview layer by layer and then watch a similar sequence on the machine.
-
-59
-00:04:01,473 --> 00:04:07,039
-The preview shows lines of plastic around the base, with the first small gaps above it.
-
-60
-00:04:07,039 --> 00:04:12,960
-On the machine, the head moves along those paths while the piece underneath gradually grows taller.
-
-61
-00:04:12,960 --> 00:04:15,973
-This takes time even for a small part.
-
-62
-00:04:16,204 --> 00:04:20,851
-If you stop to watch, the holder is unrecognisable at first.
-
-63
-00:04:20,801 --> 00:04:24,367
-There is only an outline and a few lines inside it.
-
-64
-00:04:24,367 --> 00:04:29,354
-As more layers go down, you can begin to see where the sides are going to end.
-
-65
-00:04:29,354 --> 00:04:33,575
-The upper part of the slot is the last space to show at the top.
-
-66
-00:04:33,575 --> 00:04:36,511
-The hot material cools and hardens.
-
-67
-00:04:36,511 --> 00:04:40,775
-A new layer has to join the layer below it well enough to stay there.
-
-68
-00:04:40,775 --> 00:04:45,801
-Material, temperature and the way the lines are laid all affect that join.
-
-69
-00:04:45,801 --> 00:04:48,156
-The model showed one object.
-
-70
-00:04:48,156 --> 00:04:52,827
-In the finished part there may still be small lines you can feel at the edges.
-
-71
-00:04:52,827 --> 00:04:57,604
-Those lines can show where part of the shape gets a little narrower with height.
-
-72
-00:04:57,604 --> 00:05:00,314
-The change is made in small steps.
-
-73
-00:05:00,314 --> 00:05:03,880
-Thinner layers can make some steps less easy to see.
-
-74
-00:05:03,880 --> 00:05:06,628
-They may also take longer to print.
-
-75
-00:05:06,628 --> 00:05:11,946
-The workshop can choose how much detail is worth waiting for in a holder this size.
-
-76
-00:05:11,946 --> 00:05:16,314
-When the machine stops, the holder is still on the flat surface.
-
-77
-00:05:16,314 --> 00:05:21,261
-Once it is ready to come off, the designer can pick it up and turn it round.
-
-78
-00:05:21,261 --> 00:05:24,761
-First she wants to see if it will sit without rocking.
-
-79
-00:05:24,761 --> 00:05:28,590
-Then she tries to put the real card in the opening she drew.
-
-80
-00:05:28,590 --> 00:05:30,419
-One corner goes in.
-
-81
-00:05:30,419 --> 00:05:32,077
-The other catches.
-
-82
-00:05:32,077 --> 00:05:34,932
-The slot in the model seemed to have room.
-
-83
-00:05:34,932 --> 00:05:39,617
-The slot on the desk has a rough little edge and a card with a fold in it.
-
-84
-00:05:39,617 --> 00:05:43,090
-A drawing of the shape helped the machine make a holder.
-
-85
-00:05:43,090 --> 00:05:46,143
-Now the paper shows her what needs a change.
-
-86
-00:05:46,143 --> 00:05:49,577
-For the next version she gives the slot more space.
-
-87
-00:05:49,577 --> 00:05:52,669
-She also looks at how far the card leans.
-
-88
-00:05:52,669 --> 00:05:58,196
-The first model held it at an angle that would put its weight a little past the end of the base.
-
-89
-00:05:58,196 --> 00:06:02,880
-A test with the card on the desk helps her see how much support it needs.
-
-90
-00:06:02,880 --> 00:06:07,564
-Every change to the model brings a change to the routes the machine will follow.
-
-91
-00:06:07,564 --> 00:06:12,314
-The wider slot removes some of the lines that were planned for the first holder.
-
-92
-00:06:12,314 --> 00:06:16,064
-A slightly longer base adds material somewhere else.
-
-93
-00:06:16,064 --> 00:06:21,117
-The program makes a new set of layers, and the machine can work through them again.
-
-94
-00:06:21,117 --> 00:06:24,761
-She tries the second holder with the card on the desk.
-
-95
-00:06:24,761 --> 00:06:27,654
-The folded corner goes into the slot.
-
-96
-00:06:27,654 --> 00:06:33,314
-When she lets go, the top of the card leans a little and the bottom of the holder stays flat.
-
-97
-00:06:33,314 --> 00:06:39,906
-A taller card might still make the holder tip, so she puts this one back beside the drawings it was made for.
-
-98
-00:06:39,906 --> 00:06:46,248
-A card on a table and a part that must hold a heavy load would ask different things of a printed object.
-
-99
-00:06:46,248 --> 00:06:49,630
-A small stand can be tried with a single card.
-
-100
-00:06:49,630 --> 00:06:53,314
-A part made to take a stronger force needs more checks.
-
-101
-00:06:53,314 --> 00:06:57,406
-The way the layers join matters as well as the outside shape.
-
-102
-00:06:57,406 --> 00:06:59,998
-Now there are two holders on the desk.
-
-103
-00:06:59,998 --> 00:07:03,419
-They have the same colour and almost the same outline.
-
-104
-00:07:03,419 --> 00:07:07,169
-One sits beside the tray and holds the date upright.
-
-105
-00:07:07,169 --> 00:07:10,089
-The other lies beside it on its side.
-
-106
-00:07:10,089 --> 00:07:12,248
-Look into the two openings.
-
-107
-00:07:12,248 --> 00:07:17,840
-The differences that mattered were small enough to hide while both pictures were still on the screen.
-
+00:04:46,780 --> 00:04:55,800
+What once required an entire factory floor now fits neatly beside a coffee mug, turning everyday sketches into useful physical objects before the ink even dries.

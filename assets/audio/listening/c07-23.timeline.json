@@ -1,0 +1,4182 @@
+{
+  "article_id": "C07-23",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "22760ac7e319416ecff4c365d4009103672486dc25fd9e011912dad2aecf1e02",
+  "duration_ms": 306390,
+  "input_lufs": -17.73,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 34,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Can AI Help Write, and Where Can It Go Wrong?",
+      "start_ms": 100,
+      "end_ms": 3010,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 100,
+          "end_ms": 160
+        },
+        {
+          "word": "Can",
+          "start_ms": 160,
+          "end_ms": 340
+        },
+        {
+          "word": "AI",
+          "start_ms": 340,
+          "end_ms": 580
+        },
+        {
+          "word": "Help",
+          "start_ms": 580,
+          "end_ms": 1020
+        },
+        {
+          "word": "Write,",
+          "start_ms": 1020,
+          "end_ms": 1420
+        },
+        {
+          "word": "and",
+          "start_ms": 1900,
+          "end_ms": 1940
+        },
+        {
+          "word": "Where",
+          "start_ms": 1940,
+          "end_ms": 2180
+        },
+        {
+          "word": "Can",
+          "start_ms": 2180,
+          "end_ms": 2360
+        },
+        {
+          "word": "It",
+          "start_ms": 2360,
+          "end_ms": 2440
+        },
+        {
+          "word": "Go",
+          "start_ms": 2440,
+          "end_ms": 2560
+        },
+        {
+          "word": "Wrong?",
+          "start_ms": 2560,
+          "end_ms": 3010
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Open a blank document on Monday morning with an empty cursor blinking coldly back at you, and typing a quick prompt into an AI writing assistant feels almost miraculous.",
+      "start_ms": 4220,
+      "end_ms": 13040,
+      "words": [
+        {
+          "word": "Open",
+          "start_ms": 4220,
+          "end_ms": 4240
+        },
+        {
+          "word": "a",
+          "start_ms": 4240,
+          "end_ms": 4340
+        },
+        {
+          "word": "blank",
+          "start_ms": 4340,
+          "end_ms": 4520
+        },
+        {
+          "word": "document",
+          "start_ms": 4520,
+          "end_ms": 4900
+        },
+        {
+          "word": "on",
+          "start_ms": 4900,
+          "end_ms": 5220
+        },
+        {
+          "word": "Monday",
+          "start_ms": 5220,
+          "end_ms": 5400
+        },
+        {
+          "word": "morning",
+          "start_ms": 5400,
+          "end_ms": 5860
+        },
+        {
+          "word": "with",
+          "start_ms": 5860,
+          "end_ms": 6140
+        },
+        {
+          "word": "an",
+          "start_ms": 6140,
+          "end_ms": 6240
+        },
+        {
+          "word": "empty",
+          "start_ms": 6240,
+          "end_ms": 6480
+        },
+        {
+          "word": "cursor",
+          "start_ms": 6480,
+          "end_ms": 6880
+        },
+        {
+          "word": "blinking",
+          "start_ms": 6880,
+          "end_ms": 7340
+        },
+        {
+          "word": "coldly",
+          "start_ms": 7340,
+          "end_ms": 8120
+        },
+        {
+          "word": "back",
+          "start_ms": 8120,
+          "end_ms": 8280
+        },
+        {
+          "word": "at",
+          "start_ms": 8280,
+          "end_ms": 8500
+        },
+        {
+          "word": "you,",
+          "start_ms": 8500,
+          "end_ms": 8740
+        },
+        {
+          "word": "and",
+          "start_ms": 9120,
+          "end_ms": 9220
+        },
+        {
+          "word": "typing",
+          "start_ms": 9220,
+          "end_ms": 9380
+        },
+        {
+          "word": "a",
+          "start_ms": 9380,
+          "end_ms": 9640
+        },
+        {
+          "word": "quick",
+          "start_ms": 9640,
+          "end_ms": 9820
+        },
+        {
+          "word": "prompt",
+          "start_ms": 9820,
+          "end_ms": 10240
+        },
+        {
+          "word": "into",
+          "start_ms": 10240,
+          "end_ms": 10500
+        },
+        {
+          "word": "an",
+          "start_ms": 10500,
+          "end_ms": 10600
+        },
+        {
+          "word": "AI",
+          "start_ms": 10600,
+          "end_ms": 10880
+        },
+        {
+          "word": "writing",
+          "start_ms": 10880,
+          "end_ms": 11200
+        },
+        {
+          "word": "assistant",
+          "start_ms": 11200,
+          "end_ms": 11620
+        },
+        {
+          "word": "feels",
+          "start_ms": 11820,
+          "end_ms": 11920
+        },
+        {
+          "word": "almost",
+          "start_ms": 11920,
+          "end_ms": 12320
+        },
+        {
+          "word": "miraculous.",
+          "start_ms": 12320,
+          "end_ms": 13040
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Within four seconds, a polite client email, a structured project outline, or a three-paragraph product summary scrolls neatly down the screen—clean grammar, zero typos, calm professional tone.",
+      "start_ms": 13820,
+      "end_ms": 25680,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 13820,
+          "end_ms": 13940
+        },
+        {
+          "word": "four",
+          "start_ms": 13940,
+          "end_ms": 14240
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 14240,
+          "end_ms": 14800
+        },
+        {
+          "word": "a",
+          "start_ms": 15120,
+          "end_ms": 15140
+        },
+        {
+          "word": "polite",
+          "start_ms": 15240,
+          "end_ms": 15340
+        },
+        {
+          "word": "client",
+          "start_ms": 15340,
+          "end_ms": 15680
+        },
+        {
+          "word": "email,",
+          "start_ms": 15680,
+          "end_ms": 16400
+        },
+        {
+          "word": "a",
+          "start_ms": 16540,
+          "end_ms": 16580
+        },
+        {
+          "word": "structured",
+          "start_ms": 16720,
+          "end_ms": 16820
+        },
+        {
+          "word": "project",
+          "start_ms": 16820,
+          "end_ms": 17420
+        },
+        {
+          "word": "outline,",
+          "start_ms": 17420,
+          "end_ms": 18080
+        },
+        {
+          "word": "or",
+          "start_ms": 18340,
+          "end_ms": 18440
+        },
+        {
+          "word": "a",
+          "start_ms": 18440,
+          "end_ms": 18520
+        },
+        {
+          "word": "three-paragraph",
+          "start_ms": 18520,
+          "end_ms": 19180
+        },
+        {
+          "word": "product",
+          "start_ms": 19180,
+          "end_ms": 19640
+        },
+        {
+          "word": "summary",
+          "start_ms": 19640,
+          "end_ms": 20100
+        },
+        {
+          "word": "scrolls",
+          "start_ms": 20100,
+          "end_ms": 20580
+        },
+        {
+          "word": "neatly",
+          "start_ms": 20580,
+          "end_ms": 21000
+        },
+        {
+          "word": "down",
+          "start_ms": 21000,
+          "end_ms": 21360
+        },
+        {
+          "word": "the",
+          "start_ms": 21360,
+          "end_ms": 21480
+        },
+        {
+          "word": "screen—clean",
+          "start_ms": 21480,
+          "end_ms": 22660
+        },
+        {
+          "word": "grammar,",
+          "start_ms": 22660,
+          "end_ms": 23440
+        },
+        {
+          "word": "zero",
+          "start_ms": 23440,
+          "end_ms": 23640
+        },
+        {
+          "word": "typos,",
+          "start_ms": 23640,
+          "end_ms": 24400
+        },
+        {
+          "word": "calm",
+          "start_ms": 24580,
+          "end_ms": 24720
+        },
+        {
+          "word": "professional",
+          "start_ms": 24720,
+          "end_ms": 25180
+        },
+        {
+          "word": "tone.",
+          "start_ms": 25180,
+          "end_ms": 25680
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Yet anyone who has leaned on AI for more than a week soon discovers a strange double life: the exact same tool that saves you forty minutes on Tuesday can quietly embarrass you on Wednesday if you hit 'Send' without reading closely.",
+      "start_ms": 26660,
+      "end_ms": 39040,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 26660,
+          "end_ms": 26720
+        },
+        {
+          "word": "anyone",
+          "start_ms": 26720,
+          "end_ms": 27000
+        },
+        {
+          "word": "who",
+          "start_ms": 27000,
+          "end_ms": 27240
+        },
+        {
+          "word": "has",
+          "start_ms": 27240,
+          "end_ms": 27340
+        },
+        {
+          "word": "leaned",
+          "start_ms": 27340,
+          "end_ms": 27600
+        },
+        {
+          "word": "on",
+          "start_ms": 27600,
+          "end_ms": 27840
+        },
+        {
+          "word": "AI",
+          "start_ms": 27840,
+          "end_ms": 28100
+        },
+        {
+          "word": "for",
+          "start_ms": 28100,
+          "end_ms": 28400
+        },
+        {
+          "word": "more",
+          "start_ms": 28400,
+          "end_ms": 28580
+        },
+        {
+          "word": "than",
+          "start_ms": 28580,
+          "end_ms": 28740
+        },
+        {
+          "word": "a",
+          "start_ms": 28740,
+          "end_ms": 28820
+        },
+        {
+          "word": "week",
+          "start_ms": 28820,
+          "end_ms": 29060
+        },
+        {
+          "word": "soon",
+          "start_ms": 29060,
+          "end_ms": 29620
+        },
+        {
+          "word": "discovers",
+          "start_ms": 29620,
+          "end_ms": 30000
+        },
+        {
+          "word": "a",
+          "start_ms": 30000,
+          "end_ms": 30160
+        },
+        {
+          "word": "strange",
+          "start_ms": 30160,
+          "end_ms": 30500
+        },
+        {
+          "word": "double",
+          "start_ms": 30500,
+          "end_ms": 30940
+        },
+        {
+          "word": "life:",
+          "start_ms": 30940,
+          "end_ms": 31240
+        },
+        {
+          "word": "the",
+          "start_ms": 32020,
+          "end_ms": 32040
+        },
+        {
+          "word": "exact",
+          "start_ms": 32020,
+          "end_ms": 32220
+        },
+        {
+          "word": "same",
+          "start_ms": 32220,
+          "end_ms": 32640
+        },
+        {
+          "word": "tool",
+          "start_ms": 32640,
+          "end_ms": 32900
+        },
+        {
+          "word": "that",
+          "start_ms": 32900,
+          "end_ms": 33080
+        },
+        {
+          "word": "saves",
+          "start_ms": 33080,
+          "end_ms": 33320
+        },
+        {
+          "word": "you",
+          "start_ms": 33320,
+          "end_ms": 33520
+        },
+        {
+          "word": "forty",
+          "start_ms": 33520,
+          "end_ms": 33840
+        },
+        {
+          "word": "minutes",
+          "start_ms": 33840,
+          "end_ms": 34140
+        },
+        {
+          "word": "on",
+          "start_ms": 34140,
+          "end_ms": 34340
+        },
+        {
+          "word": "Tuesday",
+          "start_ms": 34340,
+          "end_ms": 34560
+        },
+        {
+          "word": "can",
+          "start_ms": 35320,
+          "end_ms": 35420
+        },
+        {
+          "word": "quietly",
+          "start_ms": 35420,
+          "end_ms": 35800
+        },
+        {
+          "word": "embarrass",
+          "start_ms": 35800,
+          "end_ms": 36360
+        },
+        {
+          "word": "you",
+          "start_ms": 36360,
+          "end_ms": 36620
+        },
+        {
+          "word": "on",
+          "start_ms": 36620,
+          "end_ms": 36740
+        },
+        {
+          "word": "Wednesday",
+          "start_ms": 36740,
+          "end_ms": 36960
+        },
+        {
+          "word": "if",
+          "start_ms": 36960,
+          "end_ms": 37540
+        },
+        {
+          "word": "you",
+          "start_ms": 37540,
+          "end_ms": 37620
+        },
+        {
+          "word": "hit",
+          "start_ms": 37620,
+          "end_ms": 37700
+        },
+        {
+          "word": "'Send'",
+          "start_ms": 37700,
+          "end_ms": 38140
+        },
+        {
+          "word": "without",
+          "start_ms": 38140,
+          "end_ms": 38200
+        },
+        {
+          "word": "reading",
+          "start_ms": 38200,
+          "end_ms": 38440
+        },
+        {
+          "word": "closely.",
+          "start_ms": 38440,
+          "end_ms": 39040
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Knowing where AI shines—and exactly where it trips—is fast becoming an essential modern writing skill.",
+      "start_ms": 40080,
+      "end_ms": 45140,
+      "words": [
+        {
+          "word": "Knowing",
+          "start_ms": 40080,
+          "end_ms": 40140
+        },
+        {
+          "word": "where",
+          "start_ms": 40140,
+          "end_ms": 40400
+        },
+        {
+          "word": "AI",
+          "start_ms": 40400,
+          "end_ms": 40640
+        },
+        {
+          "word": "shines—and",
+          "start_ms": 40640,
+          "end_ms": 41720
+        },
+        {
+          "word": "exactly",
+          "start_ms": 41720,
+          "end_ms": 41940
+        },
+        {
+          "word": "where",
+          "start_ms": 41940,
+          "end_ms": 42320
+        },
+        {
+          "word": "it",
+          "start_ms": 42320,
+          "end_ms": 42400
+        },
+        {
+          "word": "trips—is",
+          "start_ms": 42400,
+          "end_ms": 43050
+        },
+        {
+          "word": "fast",
+          "start_ms": 43180,
+          "end_ms": 43440
+        },
+        {
+          "word": "becoming",
+          "start_ms": 43440,
+          "end_ms": 43800
+        },
+        {
+          "word": "an",
+          "start_ms": 43800,
+          "end_ms": 44000
+        },
+        {
+          "word": "essential",
+          "start_ms": 44000,
+          "end_ms": 44260
+        },
+        {
+          "word": "modern",
+          "start_ms": 44260,
+          "end_ms": 44620
+        },
+        {
+          "word": "writing",
+          "start_ms": 44620,
+          "end_ms": 44980
+        },
+        {
+          "word": "skill.",
+          "start_ms": 44980,
+          "end_ms": 45140
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "First, where does AI genuinely excel?",
+      "start_ms": 46700,
+      "end_ms": 49080,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 46700,
+          "end_ms": 47180
+        },
+        {
+          "word": "where",
+          "start_ms": 47440,
+          "end_ms": 47480
+        },
+        {
+          "word": "does",
+          "start_ms": 47480,
+          "end_ms": 47580
+        },
+        {
+          "word": "AI",
+          "start_ms": 47580,
+          "end_ms": 47820
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 47820,
+          "end_ms": 48420
+        },
+        {
+          "word": "excel?",
+          "start_ms": 48420,
+          "end_ms": 49080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Think of it as an energetic, tireless junior editor sitting right beside your desk.",
+      "start_ms": 49880,
+      "end_ms": 53580,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 49880,
+          "end_ms": 49940
+        },
+        {
+          "word": "of",
+          "start_ms": 49940,
+          "end_ms": 50060
+        },
+        {
+          "word": "it",
+          "start_ms": 50060,
+          "end_ms": 50140
+        },
+        {
+          "word": "as",
+          "start_ms": 50140,
+          "end_ms": 50260
+        },
+        {
+          "word": "an",
+          "start_ms": 50260,
+          "end_ms": 50360
+        },
+        {
+          "word": "energetic,",
+          "start_ms": 50360,
+          "end_ms": 50660
+        },
+        {
+          "word": "tireless",
+          "start_ms": 51360,
+          "end_ms": 51660
+        },
+        {
+          "word": "junior",
+          "start_ms": 51660,
+          "end_ms": 51940
+        },
+        {
+          "word": "editor",
+          "start_ms": 51940,
+          "end_ms": 52340
+        },
+        {
+          "word": "sitting",
+          "start_ms": 52340,
+          "end_ms": 52640
+        },
+        {
+          "word": "right",
+          "start_ms": 52640,
+          "end_ms": 52880
+        },
+        {
+          "word": "beside",
+          "start_ms": 52880,
+          "end_ms": 53080
+        },
+        {
+          "word": "your",
+          "start_ms": 53080,
+          "end_ms": 53340
+        },
+        {
+          "word": "desk.",
+          "start_ms": 53340,
+          "end_ms": 53580
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "It is brilliant at smashing 'blank-page paralysis'—giving you three rough opening angles in ten seconds so you have wet clay to sculpt instead of staring at white space.",
+      "start_ms": 54320,
+      "end_ms": 63380,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 54320,
+          "end_ms": 54420
+        },
+        {
+          "word": "is",
+          "start_ms": 54420,
+          "end_ms": 54500
+        },
+        {
+          "word": "brilliant",
+          "start_ms": 54500,
+          "end_ms": 54800
+        },
+        {
+          "word": "at",
+          "start_ms": 54800,
+          "end_ms": 55180
+        },
+        {
+          "word": "smashing",
+          "start_ms": 55180,
+          "end_ms": 55460
+        },
+        {
+          "word": "'blank-page",
+          "start_ms": 55460,
+          "end_ms": 56320
+        },
+        {
+          "word": "paralysis'—giving",
+          "start_ms": 56320,
+          "end_ms": 57070
+        },
+        {
+          "word": "you",
+          "start_ms": 57600,
+          "end_ms": 57760
+        },
+        {
+          "word": "three",
+          "start_ms": 57760,
+          "end_ms": 58000
+        },
+        {
+          "word": "rough",
+          "start_ms": 58000,
+          "end_ms": 58440
+        },
+        {
+          "word": "opening",
+          "start_ms": 58440,
+          "end_ms": 58800
+        },
+        {
+          "word": "angles",
+          "start_ms": 58800,
+          "end_ms": 59200
+        },
+        {
+          "word": "in",
+          "start_ms": 59200,
+          "end_ms": 59380
+        },
+        {
+          "word": "ten",
+          "start_ms": 59380,
+          "end_ms": 59600
+        },
+        {
+          "word": "seconds",
+          "start_ms": 59600,
+          "end_ms": 60000
+        },
+        {
+          "word": "so",
+          "start_ms": 60360,
+          "end_ms": 60460
+        },
+        {
+          "word": "you",
+          "start_ms": 60460,
+          "end_ms": 60520
+        },
+        {
+          "word": "have",
+          "start_ms": 60520,
+          "end_ms": 60620
+        },
+        {
+          "word": "wet",
+          "start_ms": 60620,
+          "end_ms": 60800
+        },
+        {
+          "word": "clay",
+          "start_ms": 60800,
+          "end_ms": 61100
+        },
+        {
+          "word": "to",
+          "start_ms": 61100,
+          "end_ms": 61280
+        },
+        {
+          "word": "sculpt",
+          "start_ms": 61280,
+          "end_ms": 61520
+        },
+        {
+          "word": "instead",
+          "start_ms": 61520,
+          "end_ms": 61920
+        },
+        {
+          "word": "of",
+          "start_ms": 61960,
+          "end_ms": 62120
+        },
+        {
+          "word": "staring",
+          "start_ms": 62120,
+          "end_ms": 62400
+        },
+        {
+          "word": "at",
+          "start_ms": 62400,
+          "end_ms": 62680
+        },
+        {
+          "word": "white",
+          "start_ms": 62680,
+          "end_ms": 62840
+        },
+        {
+          "word": "space.",
+          "start_ms": 62840,
+          "end_ms": 63380
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "It is equally strong at mechanical reshaping: turning messy bullet-point meeting notes into clean action lists, compressing a dense ten-page report into five clear takeaways, translating an awkward direct sentence into warmer polite English, or spotting clunky repetition and spelling slips across a finished draft.",
+      "start_ms": 64180,
+      "end_ms": 81860,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 64180,
+          "end_ms": 64280
+        },
+        {
+          "word": "is",
+          "start_ms": 64280,
+          "end_ms": 64360
+        },
+        {
+          "word": "equally",
+          "start_ms": 64360,
+          "end_ms": 64640
+        },
+        {
+          "word": "strong",
+          "start_ms": 64680,
+          "end_ms": 65040
+        },
+        {
+          "word": "at",
+          "start_ms": 65040,
+          "end_ms": 65260
+        },
+        {
+          "word": "mechanical",
+          "start_ms": 65260,
+          "end_ms": 65540
+        },
+        {
+          "word": "reshaping:",
+          "start_ms": 65540,
+          "end_ms": 66240
+        },
+        {
+          "word": "turning",
+          "start_ms": 67040,
+          "end_ms": 67140
+        },
+        {
+          "word": "messy",
+          "start_ms": 67140,
+          "end_ms": 67440
+        },
+        {
+          "word": "bullet-point",
+          "start_ms": 67440,
+          "end_ms": 68080
+        },
+        {
+          "word": "meeting",
+          "start_ms": 68080,
+          "end_ms": 68300
+        },
+        {
+          "word": "notes",
+          "start_ms": 68300,
+          "end_ms": 68640
+        },
+        {
+          "word": "into",
+          "start_ms": 68640,
+          "end_ms": 68860
+        },
+        {
+          "word": "clean",
+          "start_ms": 68860,
+          "end_ms": 69140
+        },
+        {
+          "word": "action",
+          "start_ms": 69140,
+          "end_ms": 69420
+        },
+        {
+          "word": "lists,",
+          "start_ms": 69420,
+          "end_ms": 69860
+        },
+        {
+          "word": "compressing",
+          "start_ms": 70400,
+          "end_ms": 70700
+        },
+        {
+          "word": "a",
+          "start_ms": 70700,
+          "end_ms": 70860
+        },
+        {
+          "word": "dense",
+          "start_ms": 70860,
+          "end_ms": 71080
+        },
+        {
+          "word": "ten-page",
+          "start_ms": 71080,
+          "end_ms": 71740
+        },
+        {
+          "word": "report",
+          "start_ms": 71980,
+          "end_ms": 72080
+        },
+        {
+          "word": "into",
+          "start_ms": 72080,
+          "end_ms": 72380
+        },
+        {
+          "word": "five",
+          "start_ms": 72380,
+          "end_ms": 72760
+        },
+        {
+          "word": "clear",
+          "start_ms": 72760,
+          "end_ms": 73060
+        },
+        {
+          "word": "takeaways,",
+          "start_ms": 73060,
+          "end_ms": 73800
+        },
+        {
+          "word": "translating",
+          "start_ms": 74400,
+          "end_ms": 74720
+        },
+        {
+          "word": "an",
+          "start_ms": 74720,
+          "end_ms": 74940
+        },
+        {
+          "word": "awkward",
+          "start_ms": 74940,
+          "end_ms": 75280
+        },
+        {
+          "word": "direct",
+          "start_ms": 75280,
+          "end_ms": 75580
+        },
+        {
+          "word": "sentence",
+          "start_ms": 75580,
+          "end_ms": 76140
+        },
+        {
+          "word": "into",
+          "start_ms": 76140,
+          "end_ms": 76500
+        },
+        {
+          "word": "warmer",
+          "start_ms": 76500,
+          "end_ms": 76780
+        },
+        {
+          "word": "polite",
+          "start_ms": 76780,
+          "end_ms": 77260
+        },
+        {
+          "word": "English,",
+          "start_ms": 77260,
+          "end_ms": 77900
+        },
+        {
+          "word": "or",
+          "start_ms": 78380,
+          "end_ms": 78480
+        },
+        {
+          "word": "spotting",
+          "start_ms": 78480,
+          "end_ms": 78820
+        },
+        {
+          "word": "clunky",
+          "start_ms": 78820,
+          "end_ms": 79280
+        },
+        {
+          "word": "repetition",
+          "start_ms": 79280,
+          "end_ms": 79520
+        },
+        {
+          "word": "and",
+          "start_ms": 79520,
+          "end_ms": 80080
+        },
+        {
+          "word": "spelling",
+          "start_ms": 80080,
+          "end_ms": 80380
+        },
+        {
+          "word": "slips",
+          "start_ms": 80380,
+          "end_ms": 80780
+        },
+        {
+          "word": "across",
+          "start_ms": 80780,
+          "end_ms": 81080
+        },
+        {
+          "word": "a",
+          "start_ms": 81080,
+          "end_ms": 81300
+        },
+        {
+          "word": "finished",
+          "start_ms": 81380,
+          "end_ms": 81480
+        },
+        {
+          "word": "draft.",
+          "start_ms": 81480,
+          "end_ms": 81860
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Whenever the raw facts and human judgment already come from you, AI accelerates the drafting and polishing loop dramatically.",
+      "start_ms": 82760,
+      "end_ms": 88970,
+      "words": [
+        {
+          "word": "Whenever",
+          "start_ms": 82760,
+          "end_ms": 82880
+        },
+        {
+          "word": "the",
+          "start_ms": 82880,
+          "end_ms": 83080
+        },
+        {
+          "word": "raw",
+          "start_ms": 83080,
+          "end_ms": 83260
+        },
+        {
+          "word": "facts",
+          "start_ms": 83260,
+          "end_ms": 83600
+        },
+        {
+          "word": "and",
+          "start_ms": 83600,
+          "end_ms": 83860
+        },
+        {
+          "word": "human",
+          "start_ms": 83860,
+          "end_ms": 84100
+        },
+        {
+          "word": "judgment",
+          "start_ms": 84100,
+          "end_ms": 84500
+        },
+        {
+          "word": "already",
+          "start_ms": 84500,
+          "end_ms": 84820
+        },
+        {
+          "word": "come",
+          "start_ms": 84820,
+          "end_ms": 85060
+        },
+        {
+          "word": "from",
+          "start_ms": 85060,
+          "end_ms": 85200
+        },
+        {
+          "word": "you,",
+          "start_ms": 85200,
+          "end_ms": 85620
+        },
+        {
+          "word": "AI",
+          "start_ms": 86140,
+          "end_ms": 86200
+        },
+        {
+          "word": "accelerates",
+          "start_ms": 86200,
+          "end_ms": 87040
+        },
+        {
+          "word": "the",
+          "start_ms": 87040,
+          "end_ms": 87120
+        },
+        {
+          "word": "drafting",
+          "start_ms": 87120,
+          "end_ms": 87420
+        },
+        {
+          "word": "and",
+          "start_ms": 87420,
+          "end_ms": 87620
+        },
+        {
+          "word": "polishing",
+          "start_ms": 87620,
+          "end_ms": 88060
+        },
+        {
+          "word": "loop",
+          "start_ms": 88060,
+          "end_ms": 88220
+        },
+        {
+          "word": "dramatically.",
+          "start_ms": 88220,
+          "end_ms": 88970
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Now flip the coin: where does AI reliably go wrong—and why?",
+      "start_ms": 90120,
+      "end_ms": 93960,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 90120,
+          "end_ms": 90140
+        },
+        {
+          "word": "flip",
+          "start_ms": 90140,
+          "end_ms": 90400
+        },
+        {
+          "word": "the",
+          "start_ms": 90400,
+          "end_ms": 90580
+        },
+        {
+          "word": "coin:",
+          "start_ms": 90580,
+          "end_ms": 90860
+        },
+        {
+          "word": "where",
+          "start_ms": 91660,
+          "end_ms": 91700
+        },
+        {
+          "word": "does",
+          "start_ms": 91700,
+          "end_ms": 91820
+        },
+        {
+          "word": "AI",
+          "start_ms": 91820,
+          "end_ms": 92060
+        },
+        {
+          "word": "reliably",
+          "start_ms": 92060,
+          "end_ms": 92440
+        },
+        {
+          "word": "go",
+          "start_ms": 92440,
+          "end_ms": 92860
+        },
+        {
+          "word": "wrong—and",
+          "start_ms": 92860,
+          "end_ms": 93560
+        },
+        {
+          "word": "why?",
+          "start_ms": 93560,
+          "end_ms": 93960
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Every single major failure traces back to one simple fact about how large language models work.",
+      "start_ms": 95080,
+      "end_ms": 100240,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 95080,
+          "end_ms": 95320
+        },
+        {
+          "word": "single",
+          "start_ms": 95320,
+          "end_ms": 95700
+        },
+        {
+          "word": "major",
+          "start_ms": 95700,
+          "end_ms": 95940
+        },
+        {
+          "word": "failure",
+          "start_ms": 95940,
+          "end_ms": 96360
+        },
+        {
+          "word": "traces",
+          "start_ms": 96360,
+          "end_ms": 96680
+        },
+        {
+          "word": "back",
+          "start_ms": 96680,
+          "end_ms": 96980
+        },
+        {
+          "word": "to",
+          "start_ms": 96980,
+          "end_ms": 97140
+        },
+        {
+          "word": "one",
+          "start_ms": 97140,
+          "end_ms": 97360
+        },
+        {
+          "word": "simple",
+          "start_ms": 97360,
+          "end_ms": 97640
+        },
+        {
+          "word": "fact",
+          "start_ms": 97640,
+          "end_ms": 98040
+        },
+        {
+          "word": "about",
+          "start_ms": 98040,
+          "end_ms": 98500
+        },
+        {
+          "word": "how",
+          "start_ms": 98500,
+          "end_ms": 98760
+        },
+        {
+          "word": "large",
+          "start_ms": 98760,
+          "end_ms": 99020
+        },
+        {
+          "word": "language",
+          "start_ms": 99020,
+          "end_ms": 99500
+        },
+        {
+          "word": "models",
+          "start_ms": 99500,
+          "end_ms": 99860
+        },
+        {
+          "word": "work.",
+          "start_ms": 99860,
+          "end_ms": 100240
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "An AI does not 'know' the world the way a journalist, scientist, or friend does; it predicts the most statistically plausible next word based on patterns learned from billions of sentences.",
+      "start_ms": 101000,
+      "end_ms": 111280,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 101000,
+          "end_ms": 101100
+        },
+        {
+          "word": "AI",
+          "start_ms": 101100,
+          "end_ms": 101280
+        },
+        {
+          "word": "does",
+          "start_ms": 101280,
+          "end_ms": 101520
+        },
+        {
+          "word": "not",
+          "start_ms": 101520,
+          "end_ms": 101680
+        },
+        {
+          "word": "'know'",
+          "start_ms": 101680,
+          "end_ms": 102100
+        },
+        {
+          "word": "the",
+          "start_ms": 102400,
+          "end_ms": 102420
+        },
+        {
+          "word": "world",
+          "start_ms": 102400,
+          "end_ms": 102620
+        },
+        {
+          "word": "the",
+          "start_ms": 102620,
+          "end_ms": 102800
+        },
+        {
+          "word": "way",
+          "start_ms": 102800,
+          "end_ms": 102920
+        },
+        {
+          "word": "a",
+          "start_ms": 102920,
+          "end_ms": 103020
+        },
+        {
+          "word": "journalist,",
+          "start_ms": 103020,
+          "end_ms": 103470
+        },
+        {
+          "word": "scientist,",
+          "start_ms": 103860,
+          "end_ms": 104380
+        },
+        {
+          "word": "or",
+          "start_ms": 104380,
+          "end_ms": 104400
+        },
+        {
+          "word": "friend",
+          "start_ms": 104400,
+          "end_ms": 104680
+        },
+        {
+          "word": "does;",
+          "start_ms": 104680,
+          "end_ms": 105380
+        },
+        {
+          "word": "it",
+          "start_ms": 105600,
+          "end_ms": 105700
+        },
+        {
+          "word": "predicts",
+          "start_ms": 105700,
+          "end_ms": 106120
+        },
+        {
+          "word": "the",
+          "start_ms": 106120,
+          "end_ms": 106420
+        },
+        {
+          "word": "most",
+          "start_ms": 106420,
+          "end_ms": 106560
+        },
+        {
+          "word": "statistically",
+          "start_ms": 106560,
+          "end_ms": 106960
+        },
+        {
+          "word": "plausible",
+          "start_ms": 107180,
+          "end_ms": 107600
+        },
+        {
+          "word": "next",
+          "start_ms": 107600,
+          "end_ms": 108020
+        },
+        {
+          "word": "word",
+          "start_ms": 108020,
+          "end_ms": 108360
+        },
+        {
+          "word": "based",
+          "start_ms": 108360,
+          "end_ms": 108880
+        },
+        {
+          "word": "on",
+          "start_ms": 108880,
+          "end_ms": 109080
+        },
+        {
+          "word": "patterns",
+          "start_ms": 109080,
+          "end_ms": 109400
+        },
+        {
+          "word": "learned",
+          "start_ms": 109400,
+          "end_ms": 109720
+        },
+        {
+          "word": "from",
+          "start_ms": 109720,
+          "end_ms": 110000
+        },
+        {
+          "word": "billions",
+          "start_ms": 110000,
+          "end_ms": 110280
+        },
+        {
+          "word": "of",
+          "start_ms": 110280,
+          "end_ms": 110620
+        },
+        {
+          "word": "sentences.",
+          "start_ms": 110620,
+          "end_ms": 111280
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "That leads straight to Danger Number One: confident invention, politely nicknamed 'hallucination.'",
+      "start_ms": 112000,
+      "end_ms": 116730,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 112000,
+          "end_ms": 112100
+        },
+        {
+          "word": "leads",
+          "start_ms": 112100,
+          "end_ms": 112220
+        },
+        {
+          "word": "straight",
+          "start_ms": 112220,
+          "end_ms": 112540
+        },
+        {
+          "word": "to",
+          "start_ms": 112540,
+          "end_ms": 112740
+        },
+        {
+          "word": "Danger",
+          "start_ms": 112740,
+          "end_ms": 112980
+        },
+        {
+          "word": "Number",
+          "start_ms": 112980,
+          "end_ms": 113140
+        },
+        {
+          "word": "One:",
+          "start_ms": 113140,
+          "end_ms": 114480
+        },
+        {
+          "word": "confident",
+          "start_ms": 114480,
+          "end_ms": 114500
+        },
+        {
+          "word": "invention,",
+          "start_ms": 114480,
+          "end_ms": 114980
+        },
+        {
+          "word": "politely",
+          "start_ms": 115740,
+          "end_ms": 115920
+        },
+        {
+          "word": "nicknamed",
+          "start_ms": 116180,
+          "end_ms": 116280
+        },
+        {
+          "word": "'hallucination.'",
+          "start_ms": 116280,
+          "end_ms": 116730
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Ask an AI for exact historical dates, legal case numbers, academic paper citations, or specific company revenue figures without giving it verified source documents, and it can effortlessly fabricate a gleaming, completely realistic-sounding book title, author name, and publication year that never existed on planet Earth—delivering fiction in the exact authoritative tone of an encyclopedia.",
+      "start_ms": 117960,
+      "end_ms": 141550,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 117960,
+          "end_ms": 118180
+        },
+        {
+          "word": "an",
+          "start_ms": 118180,
+          "end_ms": 118300
+        },
+        {
+          "word": "AI",
+          "start_ms": 118300,
+          "end_ms": 118500
+        },
+        {
+          "word": "for",
+          "start_ms": 118500,
+          "end_ms": 118880
+        },
+        {
+          "word": "exact",
+          "start_ms": 118880,
+          "end_ms": 119120
+        },
+        {
+          "word": "historical",
+          "start_ms": 119120,
+          "end_ms": 119720
+        },
+        {
+          "word": "dates,",
+          "start_ms": 119720,
+          "end_ms": 120320
+        },
+        {
+          "word": "legal",
+          "start_ms": 120640,
+          "end_ms": 120880
+        },
+        {
+          "word": "case",
+          "start_ms": 120880,
+          "end_ms": 121140
+        },
+        {
+          "word": "numbers,",
+          "start_ms": 121140,
+          "end_ms": 121520
+        },
+        {
+          "word": "academic",
+          "start_ms": 121520,
+          "end_ms": 122360
+        },
+        {
+          "word": "paper",
+          "start_ms": 122360,
+          "end_ms": 122660
+        },
+        {
+          "word": "citations,",
+          "start_ms": 122660,
+          "end_ms": 123080
+        },
+        {
+          "word": "or",
+          "start_ms": 123120,
+          "end_ms": 123840
+        },
+        {
+          "word": "specific",
+          "start_ms": 123840,
+          "end_ms": 124480
+        },
+        {
+          "word": "company",
+          "start_ms": 124480,
+          "end_ms": 125100
+        },
+        {
+          "word": "revenue",
+          "start_ms": 125100,
+          "end_ms": 125420
+        },
+        {
+          "word": "figures",
+          "start_ms": 125420,
+          "end_ms": 125880
+        },
+        {
+          "word": "without",
+          "start_ms": 125880,
+          "end_ms": 126240
+        },
+        {
+          "word": "giving",
+          "start_ms": 126240,
+          "end_ms": 126520
+        },
+        {
+          "word": "it",
+          "start_ms": 126520,
+          "end_ms": 126660
+        },
+        {
+          "word": "verified",
+          "start_ms": 126660,
+          "end_ms": 126860
+        },
+        {
+          "word": "source",
+          "start_ms": 126860,
+          "end_ms": 127520
+        },
+        {
+          "word": "documents,",
+          "start_ms": 127520,
+          "end_ms": 127880
+        },
+        {
+          "word": "and",
+          "start_ms": 127920,
+          "end_ms": 128740
+        },
+        {
+          "word": "it",
+          "start_ms": 128740,
+          "end_ms": 128800
+        },
+        {
+          "word": "can",
+          "start_ms": 128800,
+          "end_ms": 128920
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 128920,
+          "end_ms": 129380
+        },
+        {
+          "word": "fabricate",
+          "start_ms": 129380,
+          "end_ms": 130240
+        },
+        {
+          "word": "a",
+          "start_ms": 130240,
+          "end_ms": 130360
+        },
+        {
+          "word": "gleaming,",
+          "start_ms": 130360,
+          "end_ms": 130920
+        },
+        {
+          "word": "completely",
+          "start_ms": 130920,
+          "end_ms": 131820
+        },
+        {
+          "word": "realistic-sounding",
+          "start_ms": 131820,
+          "end_ms": 132660
+        },
+        {
+          "word": "book",
+          "start_ms": 132660,
+          "end_ms": 132940
+        },
+        {
+          "word": "title,",
+          "start_ms": 132940,
+          "end_ms": 133520
+        },
+        {
+          "word": "author",
+          "start_ms": 133840,
+          "end_ms": 134020
+        },
+        {
+          "word": "name,",
+          "start_ms": 134020,
+          "end_ms": 134460
+        },
+        {
+          "word": "and",
+          "start_ms": 134500,
+          "end_ms": 135060
+        },
+        {
+          "word": "publication",
+          "start_ms": 135060,
+          "end_ms": 135080
+        },
+        {
+          "word": "year",
+          "start_ms": 135060,
+          "end_ms": 135360
+        },
+        {
+          "word": "that",
+          "start_ms": 135360,
+          "end_ms": 135560
+        },
+        {
+          "word": "never",
+          "start_ms": 135560,
+          "end_ms": 135900
+        },
+        {
+          "word": "existed",
+          "start_ms": 135900,
+          "end_ms": 136340
+        },
+        {
+          "word": "on",
+          "start_ms": 136340,
+          "end_ms": 136640
+        },
+        {
+          "word": "planet",
+          "start_ms": 136640,
+          "end_ms": 136900
+        },
+        {
+          "word": "Earth—delivering",
+          "start_ms": 136900,
+          "end_ms": 137650
+        },
+        {
+          "word": "fiction",
+          "start_ms": 138120,
+          "end_ms": 138420
+        },
+        {
+          "word": "in",
+          "start_ms": 138420,
+          "end_ms": 138800
+        },
+        {
+          "word": "the",
+          "start_ms": 138800,
+          "end_ms": 138940
+        },
+        {
+          "word": "exact",
+          "start_ms": 138940,
+          "end_ms": 139180
+        },
+        {
+          "word": "authoritative",
+          "start_ms": 139180,
+          "end_ms": 139940
+        },
+        {
+          "word": "tone",
+          "start_ms": 139940,
+          "end_ms": 140460
+        },
+        {
+          "word": "of",
+          "start_ms": 140460,
+          "end_ms": 140740
+        },
+        {
+          "word": "an",
+          "start_ms": 140740,
+          "end_ms": 140800
+        },
+        {
+          "word": "encyclopedia.",
+          "start_ms": 140800,
+          "end_ms": 141550
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 7,
+      "text": "Danger Number Two is 'glossy emptiness'—prose that sounds smooth on the first skim yet says almost nothing concrete underneath.",
+      "start_ms": 142820,
+      "end_ms": 149960,
+      "words": [
+        {
+          "word": "Danger",
+          "start_ms": 142820,
+          "end_ms": 142900
+        },
+        {
+          "word": "Number",
+          "start_ms": 142900,
+          "end_ms": 143180
+        },
+        {
+          "word": "Two",
+          "start_ms": 143180,
+          "end_ms": 143460
+        },
+        {
+          "word": "is",
+          "start_ms": 143460,
+          "end_ms": 143640
+        },
+        {
+          "word": "'glossy",
+          "start_ms": 143640,
+          "end_ms": 144200
+        },
+        {
+          "word": "emptiness'—prose",
+          "start_ms": 144200,
+          "end_ms": 145600
+        },
+        {
+          "word": "that",
+          "start_ms": 145600,
+          "end_ms": 145700
+        },
+        {
+          "word": "sounds",
+          "start_ms": 145700,
+          "end_ms": 145960
+        },
+        {
+          "word": "smooth",
+          "start_ms": 145960,
+          "end_ms": 146320
+        },
+        {
+          "word": "on",
+          "start_ms": 146320,
+          "end_ms": 146540
+        },
+        {
+          "word": "the",
+          "start_ms": 146540,
+          "end_ms": 146640
+        },
+        {
+          "word": "first",
+          "start_ms": 146640,
+          "end_ms": 146840
+        },
+        {
+          "word": "skim",
+          "start_ms": 146840,
+          "end_ms": 147200
+        },
+        {
+          "word": "yet",
+          "start_ms": 147200,
+          "end_ms": 147820
+        },
+        {
+          "word": "says",
+          "start_ms": 147820,
+          "end_ms": 148220
+        },
+        {
+          "word": "almost",
+          "start_ms": 148220,
+          "end_ms": 148520
+        },
+        {
+          "word": "nothing",
+          "start_ms": 148520,
+          "end_ms": 148900
+        },
+        {
+          "word": "concrete",
+          "start_ms": 148900,
+          "end_ms": 149320
+        },
+        {
+          "word": "underneath.",
+          "start_ms": 149320,
+          "end_ms": 149960
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Left unguided, AI defaults to safe, average clichés: 'In today's fast-paced digital landscape, it is crucial to leverage innovative synergies.'",
+      "start_ms": 150660,
+      "end_ms": 159100,
+      "words": [
+        {
+          "word": "Left",
+          "start_ms": 150660,
+          "end_ms": 150740
+        },
+        {
+          "word": "unguided,",
+          "start_ms": 150740,
+          "end_ms": 151440
+        },
+        {
+          "word": "AI",
+          "start_ms": 151560,
+          "end_ms": 151660
+        },
+        {
+          "word": "defaults",
+          "start_ms": 151660,
+          "end_ms": 152060
+        },
+        {
+          "word": "to",
+          "start_ms": 152060,
+          "end_ms": 152340
+        },
+        {
+          "word": "safe,",
+          "start_ms": 152340,
+          "end_ms": 153020
+        },
+        {
+          "word": "average",
+          "start_ms": 153020,
+          "end_ms": 153260
+        },
+        {
+          "word": "clichés:",
+          "start_ms": 153260,
+          "end_ms": 154520
+        },
+        {
+          "word": "'In",
+          "start_ms": 154520,
+          "end_ms": 154580
+        },
+        {
+          "word": "today's",
+          "start_ms": 154580,
+          "end_ms": 155000
+        },
+        {
+          "word": "fast-paced",
+          "start_ms": 155000,
+          "end_ms": 155520
+        },
+        {
+          "word": "digital",
+          "start_ms": 155520,
+          "end_ms": 155900
+        },
+        {
+          "word": "landscape,",
+          "start_ms": 155900,
+          "end_ms": 156520
+        },
+        {
+          "word": "it",
+          "start_ms": 156860,
+          "end_ms": 156940
+        },
+        {
+          "word": "is",
+          "start_ms": 156940,
+          "end_ms": 156980
+        },
+        {
+          "word": "crucial",
+          "start_ms": 156980,
+          "end_ms": 157260
+        },
+        {
+          "word": "to",
+          "start_ms": 157260,
+          "end_ms": 157620
+        },
+        {
+          "word": "leverage",
+          "start_ms": 157620,
+          "end_ms": 157900
+        },
+        {
+          "word": "innovative",
+          "start_ms": 157900,
+          "end_ms": 158400
+        },
+        {
+          "word": "synergies.'",
+          "start_ms": 158400,
+          "end_ms": 159100
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Readers spot that hollow, plastic sheen within two sentences—and quietly stop trusting the human whose name sits at the bottom.",
+      "start_ms": 159880,
+      "end_ms": 166320,
+      "words": [
+        {
+          "word": "Readers",
+          "start_ms": 159880,
+          "end_ms": 160060
+        },
+        {
+          "word": "spot",
+          "start_ms": 160060,
+          "end_ms": 160400
+        },
+        {
+          "word": "that",
+          "start_ms": 160400,
+          "end_ms": 160620
+        },
+        {
+          "word": "hollow,",
+          "start_ms": 160620,
+          "end_ms": 161160
+        },
+        {
+          "word": "plastic",
+          "start_ms": 161360,
+          "end_ms": 161540
+        },
+        {
+          "word": "sheen",
+          "start_ms": 161540,
+          "end_ms": 161880
+        },
+        {
+          "word": "within",
+          "start_ms": 161880,
+          "end_ms": 162000
+        },
+        {
+          "word": "two",
+          "start_ms": 162180,
+          "end_ms": 162280
+        },
+        {
+          "word": "sentences—and",
+          "start_ms": 163420,
+          "end_ms": 163520
+        },
+        {
+          "word": "quietly",
+          "start_ms": 163520,
+          "end_ms": 163780
+        },
+        {
+          "word": "stop",
+          "start_ms": 163780,
+          "end_ms": 164160
+        },
+        {
+          "word": "trusting",
+          "start_ms": 164160,
+          "end_ms": 164440
+        },
+        {
+          "word": "the",
+          "start_ms": 164440,
+          "end_ms": 164720
+        },
+        {
+          "word": "human",
+          "start_ms": 164720,
+          "end_ms": 164960
+        },
+        {
+          "word": "whose",
+          "start_ms": 164960,
+          "end_ms": 165180
+        },
+        {
+          "word": "name",
+          "start_ms": 165180,
+          "end_ms": 165400
+        },
+        {
+          "word": "sits",
+          "start_ms": 165400,
+          "end_ms": 165740
+        },
+        {
+          "word": "at",
+          "start_ms": 165740,
+          "end_ms": 165940
+        },
+        {
+          "word": "the",
+          "start_ms": 165940,
+          "end_ms": 165980
+        },
+        {
+          "word": "bottom.",
+          "start_ms": 165980,
+          "end_ms": 166320
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 8,
+      "text": "Danger Number Three is missing social nuance and genuine lived voice.",
+      "start_ms": 167780,
+      "end_ms": 171490,
+      "words": [
+        {
+          "word": "Danger",
+          "start_ms": 167780,
+          "end_ms": 167920
+        },
+        {
+          "word": "Number",
+          "start_ms": 167920,
+          "end_ms": 168140
+        },
+        {
+          "word": "Three",
+          "start_ms": 168140,
+          "end_ms": 168400
+        },
+        {
+          "word": "is",
+          "start_ms": 168400,
+          "end_ms": 168500
+        },
+        {
+          "word": "missing",
+          "start_ms": 168500,
+          "end_ms": 168740
+        },
+        {
+          "word": "social",
+          "start_ms": 168740,
+          "end_ms": 169040
+        },
+        {
+          "word": "nuance",
+          "start_ms": 169040,
+          "end_ms": 169500
+        },
+        {
+          "word": "and",
+          "start_ms": 169500,
+          "end_ms": 170060
+        },
+        {
+          "word": "genuine",
+          "start_ms": 170060,
+          "end_ms": 170400
+        },
+        {
+          "word": "lived",
+          "start_ms": 170400,
+          "end_ms": 170740
+        },
+        {
+          "word": "voice.",
+          "start_ms": 170740,
+          "end_ms": 171490
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "Writing a heartfelt condolence note to a grieving colleague, apologising honestly for a personal mistake, or sharing an unpopular insight with your boss requires real emotional risk and shared history.",
+      "start_ms": 172000,
+      "end_ms": 182890,
+      "words": [
+        {
+          "word": "Writing",
+          "start_ms": 172000,
+          "end_ms": 172060
+        },
+        {
+          "word": "a",
+          "start_ms": 172060,
+          "end_ms": 172260
+        },
+        {
+          "word": "heartfelt",
+          "start_ms": 172260,
+          "end_ms": 172440
+        },
+        {
+          "word": "condolence",
+          "start_ms": 172440,
+          "end_ms": 173240
+        },
+        {
+          "word": "note",
+          "start_ms": 173240,
+          "end_ms": 173360
+        },
+        {
+          "word": "to",
+          "start_ms": 173360,
+          "end_ms": 173540
+        },
+        {
+          "word": "a",
+          "start_ms": 173540,
+          "end_ms": 173640
+        },
+        {
+          "word": "grieving",
+          "start_ms": 173640,
+          "end_ms": 173800
+        },
+        {
+          "word": "colleague,",
+          "start_ms": 173800,
+          "end_ms": 174250
+        },
+        {
+          "word": "apologising",
+          "start_ms": 175100,
+          "end_ms": 175420
+        },
+        {
+          "word": "honestly",
+          "start_ms": 175420,
+          "end_ms": 175660
+        },
+        {
+          "word": "for",
+          "start_ms": 175660,
+          "end_ms": 176080
+        },
+        {
+          "word": "a",
+          "start_ms": 176080,
+          "end_ms": 176140
+        },
+        {
+          "word": "personal",
+          "start_ms": 176140,
+          "end_ms": 176380
+        },
+        {
+          "word": "mistake,",
+          "start_ms": 176380,
+          "end_ms": 176980
+        },
+        {
+          "word": "or",
+          "start_ms": 177480,
+          "end_ms": 177560
+        },
+        {
+          "word": "sharing",
+          "start_ms": 177560,
+          "end_ms": 177840
+        },
+        {
+          "word": "an",
+          "start_ms": 177840,
+          "end_ms": 178040
+        },
+        {
+          "word": "unpopular",
+          "start_ms": 178040,
+          "end_ms": 178420
+        },
+        {
+          "word": "insight",
+          "start_ms": 178420,
+          "end_ms": 178960
+        },
+        {
+          "word": "with",
+          "start_ms": 178960,
+          "end_ms": 179180
+        },
+        {
+          "word": "your",
+          "start_ms": 179180,
+          "end_ms": 179300
+        },
+        {
+          "word": "boss",
+          "start_ms": 179300,
+          "end_ms": 179540
+        },
+        {
+          "word": "requires",
+          "start_ms": 179540,
+          "end_ms": 179920
+        },
+        {
+          "word": "real",
+          "start_ms": 179940,
+          "end_ms": 180520
+        },
+        {
+          "word": "emotional",
+          "start_ms": 180520,
+          "end_ms": 180880
+        },
+        {
+          "word": "risk",
+          "start_ms": 180880,
+          "end_ms": 181540
+        },
+        {
+          "word": "and",
+          "start_ms": 181540,
+          "end_ms": 181720
+        },
+        {
+          "word": "shared",
+          "start_ms": 181720,
+          "end_ms": 181940
+        },
+        {
+          "word": "history.",
+          "start_ms": 181940,
+          "end_ms": 182890
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Handing those deeply human moments to an algorithm leaves the page sounding oddly stiff, overly polite, or subtly tone-deaf.",
+      "start_ms": 183240,
+      "end_ms": 190510,
+      "words": [
+        {
+          "word": "Handing",
+          "start_ms": 183240,
+          "end_ms": 183440
+        },
+        {
+          "word": "those",
+          "start_ms": 183440,
+          "end_ms": 183540
+        },
+        {
+          "word": "deeply",
+          "start_ms": 183540,
+          "end_ms": 183860
+        },
+        {
+          "word": "human",
+          "start_ms": 183860,
+          "end_ms": 184300
+        },
+        {
+          "word": "moments",
+          "start_ms": 184300,
+          "end_ms": 184680
+        },
+        {
+          "word": "to",
+          "start_ms": 184780,
+          "end_ms": 184880
+        },
+        {
+          "word": "an",
+          "start_ms": 184880,
+          "end_ms": 184980
+        },
+        {
+          "word": "algorithm",
+          "start_ms": 184980,
+          "end_ms": 185320
+        },
+        {
+          "word": "leaves",
+          "start_ms": 185320,
+          "end_ms": 185780
+        },
+        {
+          "word": "the",
+          "start_ms": 185780,
+          "end_ms": 185980
+        },
+        {
+          "word": "page",
+          "start_ms": 186020,
+          "end_ms": 186160
+        },
+        {
+          "word": "sounding",
+          "start_ms": 186160,
+          "end_ms": 186480
+        },
+        {
+          "word": "oddly",
+          "start_ms": 186480,
+          "end_ms": 186820
+        },
+        {
+          "word": "stiff,",
+          "start_ms": 186820,
+          "end_ms": 187400
+        },
+        {
+          "word": "overly",
+          "start_ms": 187860,
+          "end_ms": 188040
+        },
+        {
+          "word": "polite,",
+          "start_ms": 188040,
+          "end_ms": 188840
+        },
+        {
+          "word": "or",
+          "start_ms": 188840,
+          "end_ms": 188900
+        },
+        {
+          "word": "subtly",
+          "start_ms": 188900,
+          "end_ms": 189360
+        },
+        {
+          "word": "tone-deaf.",
+          "start_ms": 189360,
+          "end_ms": 190510
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Add Danger Number Four: privacy.",
+      "start_ms": 191260,
+      "end_ms": 192800,
+      "words": [
+        {
+          "word": "Add",
+          "start_ms": 191260,
+          "end_ms": 191320
+        },
+        {
+          "word": "Danger",
+          "start_ms": 191320,
+          "end_ms": 191560
+        },
+        {
+          "word": "Number",
+          "start_ms": 191560,
+          "end_ms": 191860
+        },
+        {
+          "word": "Four:",
+          "start_ms": 191860,
+          "end_ms": 192500
+        },
+        {
+          "word": "privacy.",
+          "start_ms": 192500,
+          "end_ms": 192800
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Pasting confidential client contracts, medical notes, or private personal diaries into an unverified public chat window can leak sensitive information you never meant to share.",
+      "start_ms": 193500,
+      "end_ms": 202500,
+      "words": [
+        {
+          "word": "Pasting",
+          "start_ms": 193500,
+          "end_ms": 193640
+        },
+        {
+          "word": "confidential",
+          "start_ms": 193640,
+          "end_ms": 194000
+        },
+        {
+          "word": "client",
+          "start_ms": 194000,
+          "end_ms": 194520
+        },
+        {
+          "word": "contracts,",
+          "start_ms": 194520,
+          "end_ms": 195460
+        },
+        {
+          "word": "medical",
+          "start_ms": 195520,
+          "end_ms": 195700
+        },
+        {
+          "word": "notes,",
+          "start_ms": 195700,
+          "end_ms": 196280
+        },
+        {
+          "word": "or",
+          "start_ms": 196300,
+          "end_ms": 196400
+        },
+        {
+          "word": "private",
+          "start_ms": 196400,
+          "end_ms": 196720
+        },
+        {
+          "word": "personal",
+          "start_ms": 196720,
+          "end_ms": 197140
+        },
+        {
+          "word": "diaries",
+          "start_ms": 197140,
+          "end_ms": 197680
+        },
+        {
+          "word": "into",
+          "start_ms": 197680,
+          "end_ms": 198160
+        },
+        {
+          "word": "an",
+          "start_ms": 198160,
+          "end_ms": 198300
+        },
+        {
+          "word": "unverified",
+          "start_ms": 198300,
+          "end_ms": 198740
+        },
+        {
+          "word": "public",
+          "start_ms": 198740,
+          "end_ms": 199140
+        },
+        {
+          "word": "chat",
+          "start_ms": 199140,
+          "end_ms": 199380
+        },
+        {
+          "word": "window",
+          "start_ms": 199380,
+          "end_ms": 199740
+        },
+        {
+          "word": "can",
+          "start_ms": 199740,
+          "end_ms": 199960
+        },
+        {
+          "word": "leak",
+          "start_ms": 199960,
+          "end_ms": 200220
+        },
+        {
+          "word": "sensitive",
+          "start_ms": 200220,
+          "end_ms": 200680
+        },
+        {
+          "word": "information",
+          "start_ms": 200680,
+          "end_ms": 201120
+        },
+        {
+          "word": "you",
+          "start_ms": 201120,
+          "end_ms": 201460
+        },
+        {
+          "word": "never",
+          "start_ms": 201460,
+          "end_ms": 201680
+        },
+        {
+          "word": "meant",
+          "start_ms": 201680,
+          "end_ms": 201980
+        },
+        {
+          "word": "to",
+          "start_ms": 201980,
+          "end_ms": 202140
+        },
+        {
+          "word": "share.",
+          "start_ms": 202140,
+          "end_ms": 202500
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "How can you spot AI's subtle mistakes before they slip past you?",
+      "start_ms": 204060,
+      "end_ms": 206940,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 204060,
+          "end_ms": 204080
+        },
+        {
+          "word": "can",
+          "start_ms": 204060,
+          "end_ms": 204160
+        },
+        {
+          "word": "you",
+          "start_ms": 204160,
+          "end_ms": 204260
+        },
+        {
+          "word": "spot",
+          "start_ms": 204260,
+          "end_ms": 204460
+        },
+        {
+          "word": "AI's",
+          "start_ms": 204460,
+          "end_ms": 204980
+        },
+        {
+          "word": "subtle",
+          "start_ms": 204980,
+          "end_ms": 205160
+        },
+        {
+          "word": "mistakes",
+          "start_ms": 205160,
+          "end_ms": 205540
+        },
+        {
+          "word": "before",
+          "start_ms": 205540,
+          "end_ms": 205920
+        },
+        {
+          "word": "they",
+          "start_ms": 205920,
+          "end_ms": 206240
+        },
+        {
+          "word": "slip",
+          "start_ms": 206240,
+          "end_ms": 206400
+        },
+        {
+          "word": "past",
+          "start_ms": 206400,
+          "end_ms": 206700
+        },
+        {
+          "word": "you?",
+          "start_ms": 206700,
+          "end_ms": 206940
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 10,
+      "text": "Build a crisp three-step verification habit.",
+      "start_ms": 208340,
+      "end_ms": 210500,
+      "words": [
+        {
+          "word": "Build",
+          "start_ms": 208340,
+          "end_ms": 208440
+        },
+        {
+          "word": "a",
+          "start_ms": 208440,
+          "end_ms": 208560
+        },
+        {
+          "word": "crisp",
+          "start_ms": 208560,
+          "end_ms": 208820
+        },
+        {
+          "word": "three-step",
+          "start_ms": 208820,
+          "end_ms": 209600
+        },
+        {
+          "word": "verification",
+          "start_ms": 209600,
+          "end_ms": 209920
+        },
+        {
+          "word": "habit.",
+          "start_ms": 209920,
+          "end_ms": 210500
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "First, treat every statistic, quote, date, legal rule, or book title generated by AI as an unverified claim until you check it directly against a primary source.",
+      "start_ms": 211360,
+      "end_ms": 221330,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 211360,
+          "end_ms": 211620
+        },
+        {
+          "word": "treat",
+          "start_ms": 211840,
+          "end_ms": 211860
+        },
+        {
+          "word": "every",
+          "start_ms": 211860,
+          "end_ms": 212080
+        },
+        {
+          "word": "statistic,",
+          "start_ms": 212080,
+          "end_ms": 212630
+        },
+        {
+          "word": "quote,",
+          "start_ms": 213160,
+          "end_ms": 213400
+        },
+        {
+          "word": "date,",
+          "start_ms": 213840,
+          "end_ms": 214100
+        },
+        {
+          "word": "legal",
+          "start_ms": 214340,
+          "end_ms": 214600
+        },
+        {
+          "word": "rule,",
+          "start_ms": 214600,
+          "end_ms": 214860
+        },
+        {
+          "word": "or",
+          "start_ms": 214860,
+          "end_ms": 215180
+        },
+        {
+          "word": "book",
+          "start_ms": 215180,
+          "end_ms": 215400
+        },
+        {
+          "word": "title",
+          "start_ms": 215400,
+          "end_ms": 215640
+        },
+        {
+          "word": "generated",
+          "start_ms": 215640,
+          "end_ms": 216040
+        },
+        {
+          "word": "by",
+          "start_ms": 216040,
+          "end_ms": 216420
+        },
+        {
+          "word": "AI",
+          "start_ms": 216420,
+          "end_ms": 216700
+        },
+        {
+          "word": "as",
+          "start_ms": 216700,
+          "end_ms": 217120
+        },
+        {
+          "word": "an",
+          "start_ms": 217120,
+          "end_ms": 217200
+        },
+        {
+          "word": "unverified",
+          "start_ms": 217200,
+          "end_ms": 217780
+        },
+        {
+          "word": "claim",
+          "start_ms": 217780,
+          "end_ms": 218280
+        },
+        {
+          "word": "until",
+          "start_ms": 218280,
+          "end_ms": 218640
+        },
+        {
+          "word": "you",
+          "start_ms": 218640,
+          "end_ms": 219020
+        },
+        {
+          "word": "check",
+          "start_ms": 219020,
+          "end_ms": 219200
+        },
+        {
+          "word": "it",
+          "start_ms": 219200,
+          "end_ms": 219300
+        },
+        {
+          "word": "directly",
+          "start_ms": 219300,
+          "end_ms": 219640
+        },
+        {
+          "word": "against",
+          "start_ms": 219640,
+          "end_ms": 220120
+        },
+        {
+          "word": "a",
+          "start_ms": 220120,
+          "end_ms": 220300
+        },
+        {
+          "word": "primary",
+          "start_ms": 220380,
+          "end_ms": 220480
+        },
+        {
+          "word": "source.",
+          "start_ms": 220480,
+          "end_ms": 221330
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Second, strip out puffed-up corporate padding and replace abstract phrases with one real example from your own desk or neighbourhood.",
+      "start_ms": 222120,
+      "end_ms": 228220,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 222120,
+          "end_ms": 222520
+        },
+        {
+          "word": "strip",
+          "start_ms": 222580,
+          "end_ms": 222620
+        },
+        {
+          "word": "out",
+          "start_ms": 222620,
+          "end_ms": 222840
+        },
+        {
+          "word": "puffed-up",
+          "start_ms": 222840,
+          "end_ms": 223260
+        },
+        {
+          "word": "corporate",
+          "start_ms": 223260,
+          "end_ms": 223480
+        },
+        {
+          "word": "padding",
+          "start_ms": 223480,
+          "end_ms": 223880
+        },
+        {
+          "word": "and",
+          "start_ms": 224320,
+          "end_ms": 224420
+        },
+        {
+          "word": "replace",
+          "start_ms": 224420,
+          "end_ms": 224620
+        },
+        {
+          "word": "abstract",
+          "start_ms": 224620,
+          "end_ms": 225020
+        },
+        {
+          "word": "phrases",
+          "start_ms": 225020,
+          "end_ms": 225480
+        },
+        {
+          "word": "with",
+          "start_ms": 225480,
+          "end_ms": 225880
+        },
+        {
+          "word": "one",
+          "start_ms": 225880,
+          "end_ms": 226080
+        },
+        {
+          "word": "real",
+          "start_ms": 226080,
+          "end_ms": 226300
+        },
+        {
+          "word": "example",
+          "start_ms": 226300,
+          "end_ms": 226740
+        },
+        {
+          "word": "from",
+          "start_ms": 226740,
+          "end_ms": 227020
+        },
+        {
+          "word": "your",
+          "start_ms": 227040,
+          "end_ms": 227160
+        },
+        {
+          "word": "own",
+          "start_ms": 227160,
+          "end_ms": 227360
+        },
+        {
+          "word": "desk",
+          "start_ms": 227360,
+          "end_ms": 227600
+        },
+        {
+          "word": "or",
+          "start_ms": 227600,
+          "end_ms": 227900
+        },
+        {
+          "word": "neighbourhood.",
+          "start_ms": 227900,
+          "end_ms": 228220
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Third, watch for subtle logical drift—where paragraph four smoothly contradicts paragraph one simply because the model lost track of your core argument.",
+      "start_ms": 229340,
+      "end_ms": 237460,
+      "words": [
+        {
+          "word": "Third,",
+          "start_ms": 229340,
+          "end_ms": 229640
+        },
+        {
+          "word": "watch",
+          "start_ms": 229800,
+          "end_ms": 229820
+        },
+        {
+          "word": "for",
+          "start_ms": 229800,
+          "end_ms": 230000
+        },
+        {
+          "word": "subtle",
+          "start_ms": 230000,
+          "end_ms": 230300
+        },
+        {
+          "word": "logical",
+          "start_ms": 230300,
+          "end_ms": 230760
+        },
+        {
+          "word": "drift—where",
+          "start_ms": 230760,
+          "end_ms": 231840
+        },
+        {
+          "word": "paragraph",
+          "start_ms": 231840,
+          "end_ms": 232120
+        },
+        {
+          "word": "four",
+          "start_ms": 232120,
+          "end_ms": 232580
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 232580,
+          "end_ms": 233020
+        },
+        {
+          "word": "contradicts",
+          "start_ms": 233020,
+          "end_ms": 233480
+        },
+        {
+          "word": "paragraph",
+          "start_ms": 233480,
+          "end_ms": 233860
+        },
+        {
+          "word": "one",
+          "start_ms": 233860,
+          "end_ms": 234480
+        },
+        {
+          "word": "simply",
+          "start_ms": 234480,
+          "end_ms": 235060
+        },
+        {
+          "word": "because",
+          "start_ms": 235060,
+          "end_ms": 235400
+        },
+        {
+          "word": "the",
+          "start_ms": 235400,
+          "end_ms": 235520
+        },
+        {
+          "word": "model",
+          "start_ms": 235520,
+          "end_ms": 235660
+        },
+        {
+          "word": "lost",
+          "start_ms": 235660,
+          "end_ms": 236020
+        },
+        {
+          "word": "track",
+          "start_ms": 236020,
+          "end_ms": 236300
+        },
+        {
+          "word": "of",
+          "start_ms": 236300,
+          "end_ms": 236540
+        },
+        {
+          "word": "your",
+          "start_ms": 236540,
+          "end_ms": 236660
+        },
+        {
+          "word": "core",
+          "start_ms": 236660,
+          "end_ms": 236860
+        },
+        {
+          "word": "argument.",
+          "start_ms": 236860,
+          "end_ms": 237460
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "Notice how different your drafts become when you treat AI as a sparring partner rather than a ghostwriter: asking it 'Where is my argument weakest?' or 'Which sentence sounds stiff when read aloud?' sharpens your own thinking instead of outsourcing it.",
+      "start_ms": 238000,
+      "end_ms": 251700,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 238000,
+          "end_ms": 238020
+        },
+        {
+          "word": "how",
+          "start_ms": 238000,
+          "end_ms": 238320
+        },
+        {
+          "word": "different",
+          "start_ms": 238320,
+          "end_ms": 238740
+        },
+        {
+          "word": "your",
+          "start_ms": 238740,
+          "end_ms": 239020
+        },
+        {
+          "word": "drafts",
+          "start_ms": 239020,
+          "end_ms": 239360
+        },
+        {
+          "word": "become",
+          "start_ms": 239360,
+          "end_ms": 239740
+        },
+        {
+          "word": "when",
+          "start_ms": 239740,
+          "end_ms": 240200
+        },
+        {
+          "word": "you",
+          "start_ms": 240200,
+          "end_ms": 240280
+        },
+        {
+          "word": "treat",
+          "start_ms": 240280,
+          "end_ms": 240460
+        },
+        {
+          "word": "AI",
+          "start_ms": 240460,
+          "end_ms": 240700
+        },
+        {
+          "word": "as",
+          "start_ms": 240700,
+          "end_ms": 241120
+        },
+        {
+          "word": "a",
+          "start_ms": 241120,
+          "end_ms": 241180
+        },
+        {
+          "word": "sparring",
+          "start_ms": 241180,
+          "end_ms": 241760
+        },
+        {
+          "word": "partner",
+          "start_ms": 241760,
+          "end_ms": 242000
+        },
+        {
+          "word": "rather",
+          "start_ms": 242000,
+          "end_ms": 242460
+        },
+        {
+          "word": "than",
+          "start_ms": 242460,
+          "end_ms": 242740
+        },
+        {
+          "word": "a",
+          "start_ms": 242740,
+          "end_ms": 242840
+        },
+        {
+          "word": "ghostwriter:",
+          "start_ms": 242840,
+          "end_ms": 243400
+        },
+        {
+          "word": "asking",
+          "start_ms": 244160,
+          "end_ms": 244420
+        },
+        {
+          "word": "it",
+          "start_ms": 244420,
+          "end_ms": 244600
+        },
+        {
+          "word": "'Where",
+          "start_ms": 244600,
+          "end_ms": 245020
+        },
+        {
+          "word": "is",
+          "start_ms": 245020,
+          "end_ms": 245160
+        },
+        {
+          "word": "my",
+          "start_ms": 245160,
+          "end_ms": 245280
+        },
+        {
+          "word": "argument",
+          "start_ms": 245280,
+          "end_ms": 245700
+        },
+        {
+          "word": "weakest?'",
+          "start_ms": 245700,
+          "end_ms": 246600
+        },
+        {
+          "word": "or",
+          "start_ms": 246620,
+          "end_ms": 246660
+        },
+        {
+          "word": "'Which",
+          "start_ms": 246660,
+          "end_ms": 247160
+        },
+        {
+          "word": "sentence",
+          "start_ms": 247160,
+          "end_ms": 247400
+        },
+        {
+          "word": "sounds",
+          "start_ms": 247400,
+          "end_ms": 247860
+        },
+        {
+          "word": "stiff",
+          "start_ms": 247860,
+          "end_ms": 248280
+        },
+        {
+          "word": "when",
+          "start_ms": 248280,
+          "end_ms": 248520
+        },
+        {
+          "word": "read",
+          "start_ms": 248520,
+          "end_ms": 248660
+        },
+        {
+          "word": "aloud?'",
+          "start_ms": 248660,
+          "end_ms": 249600
+        },
+        {
+          "word": "sharpens",
+          "start_ms": 249600,
+          "end_ms": 249840
+        },
+        {
+          "word": "your",
+          "start_ms": 249840,
+          "end_ms": 250000
+        },
+        {
+          "word": "own",
+          "start_ms": 250000,
+          "end_ms": 250220
+        },
+        {
+          "word": "thinking",
+          "start_ms": 250220,
+          "end_ms": 250520
+        },
+        {
+          "word": "instead",
+          "start_ms": 250520,
+          "end_ms": 251060
+        },
+        {
+          "word": "of",
+          "start_ms": 251060,
+          "end_ms": 251220
+        },
+        {
+          "word": "outsourcing",
+          "start_ms": 251220,
+          "end_ms": 251580
+        },
+        {
+          "word": "it.",
+          "start_ms": 251580,
+          "end_ms": 251700
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 12,
+      "text": "Think of AI writing like a high-powered electric bicycle on a hilly commute: it amplifies your pedalling magnificently, flattens steep climbs, and lets you cover twice the ground—yet you still have to keep both hands on the handlebars, watch the traffic lights, and choose the destination yourself.",
+      "start_ms": 252860,
+      "end_ms": 268800,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 252860,
+          "end_ms": 252960
+        },
+        {
+          "word": "of",
+          "start_ms": 252960,
+          "end_ms": 253080
+        },
+        {
+          "word": "AI",
+          "start_ms": 253080,
+          "end_ms": 253240
+        },
+        {
+          "word": "writing",
+          "start_ms": 253240,
+          "end_ms": 253640
+        },
+        {
+          "word": "like",
+          "start_ms": 253640,
+          "end_ms": 253900
+        },
+        {
+          "word": "a",
+          "start_ms": 253900,
+          "end_ms": 254020
+        },
+        {
+          "word": "high-powered",
+          "start_ms": 254140,
+          "end_ms": 254540
+        },
+        {
+          "word": "electric",
+          "start_ms": 254740,
+          "end_ms": 254920
+        },
+        {
+          "word": "bicycle",
+          "start_ms": 254920,
+          "end_ms": 255480
+        },
+        {
+          "word": "on",
+          "start_ms": 255480,
+          "end_ms": 255820
+        },
+        {
+          "word": "a",
+          "start_ms": 255820,
+          "end_ms": 255920
+        },
+        {
+          "word": "hilly",
+          "start_ms": 255920,
+          "end_ms": 256140
+        },
+        {
+          "word": "commute:",
+          "start_ms": 256140,
+          "end_ms": 256480
+        },
+        {
+          "word": "it",
+          "start_ms": 257320,
+          "end_ms": 257340
+        },
+        {
+          "word": "amplifies",
+          "start_ms": 257320,
+          "end_ms": 257840
+        },
+        {
+          "word": "your",
+          "start_ms": 257840,
+          "end_ms": 257920
+        },
+        {
+          "word": "pedalling",
+          "start_ms": 257920,
+          "end_ms": 258320
+        },
+        {
+          "word": "magnificently,",
+          "start_ms": 258320,
+          "end_ms": 259000
+        },
+        {
+          "word": "flattens",
+          "start_ms": 259620,
+          "end_ms": 259900
+        },
+        {
+          "word": "steep",
+          "start_ms": 259900,
+          "end_ms": 260180
+        },
+        {
+          "word": "climbs,",
+          "start_ms": 260180,
+          "end_ms": 260840
+        },
+        {
+          "word": "and",
+          "start_ms": 260840,
+          "end_ms": 260860
+        },
+        {
+          "word": "lets",
+          "start_ms": 260860,
+          "end_ms": 260980
+        },
+        {
+          "word": "you",
+          "start_ms": 260980,
+          "end_ms": 261120
+        },
+        {
+          "word": "cover",
+          "start_ms": 261120,
+          "end_ms": 261380
+        },
+        {
+          "word": "twice",
+          "start_ms": 261540,
+          "end_ms": 261640
+        },
+        {
+          "word": "the",
+          "start_ms": 261640,
+          "end_ms": 261980
+        },
+        {
+          "word": "ground—yet",
+          "start_ms": 261980,
+          "end_ms": 262940
+        },
+        {
+          "word": "you",
+          "start_ms": 262940,
+          "end_ms": 263260
+        },
+        {
+          "word": "still",
+          "start_ms": 263260,
+          "end_ms": 263480
+        },
+        {
+          "word": "have",
+          "start_ms": 263480,
+          "end_ms": 263580
+        },
+        {
+          "word": "to",
+          "start_ms": 263580,
+          "end_ms": 263680
+        },
+        {
+          "word": "keep",
+          "start_ms": 263680,
+          "end_ms": 263820
+        },
+        {
+          "word": "both",
+          "start_ms": 263820,
+          "end_ms": 264120
+        },
+        {
+          "word": "hands",
+          "start_ms": 264120,
+          "end_ms": 264520
+        },
+        {
+          "word": "on",
+          "start_ms": 264520,
+          "end_ms": 264760
+        },
+        {
+          "word": "the",
+          "start_ms": 264760,
+          "end_ms": 264860
+        },
+        {
+          "word": "handlebars,",
+          "start_ms": 264860,
+          "end_ms": 265380
+        },
+        {
+          "word": "watch",
+          "start_ms": 265940,
+          "end_ms": 266060
+        },
+        {
+          "word": "the",
+          "start_ms": 266060,
+          "end_ms": 266240
+        },
+        {
+          "word": "traffic",
+          "start_ms": 266240,
+          "end_ms": 266520
+        },
+        {
+          "word": "lights,",
+          "start_ms": 266520,
+          "end_ms": 267060
+        },
+        {
+          "word": "and",
+          "start_ms": 267300,
+          "end_ms": 267400
+        },
+        {
+          "word": "choose",
+          "start_ms": 267400,
+          "end_ms": 267580
+        },
+        {
+          "word": "the",
+          "start_ms": 267580,
+          "end_ms": 267820
+        },
+        {
+          "word": "destination",
+          "start_ms": 267820,
+          "end_ms": 268200
+        },
+        {
+          "word": "yourself.",
+          "start_ms": 268200,
+          "end_ms": 268800
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 12,
+      "text": "Hand over the steering wheel completely, and you end up somewhere flat, generic, and occasionally dangerously wrong.",
+      "start_ms": 270320,
+      "end_ms": 276420,
+      "words": [
+        {
+          "word": "Hand",
+          "start_ms": 270320,
+          "end_ms": 270380
+        },
+        {
+          "word": "over",
+          "start_ms": 270380,
+          "end_ms": 270600
+        },
+        {
+          "word": "the",
+          "start_ms": 270600,
+          "end_ms": 270720
+        },
+        {
+          "word": "steering",
+          "start_ms": 270720,
+          "end_ms": 270960
+        },
+        {
+          "word": "wheel",
+          "start_ms": 270960,
+          "end_ms": 271180
+        },
+        {
+          "word": "completely,",
+          "start_ms": 271180,
+          "end_ms": 271730
+        },
+        {
+          "word": "and",
+          "start_ms": 272280,
+          "end_ms": 272380
+        },
+        {
+          "word": "you",
+          "start_ms": 272380,
+          "end_ms": 272460
+        },
+        {
+          "word": "end",
+          "start_ms": 272460,
+          "end_ms": 272580
+        },
+        {
+          "word": "up",
+          "start_ms": 272580,
+          "end_ms": 272680
+        },
+        {
+          "word": "somewhere",
+          "start_ms": 272780,
+          "end_ms": 272940
+        },
+        {
+          "word": "flat,",
+          "start_ms": 272940,
+          "end_ms": 273240
+        },
+        {
+          "word": "generic,",
+          "start_ms": 274100,
+          "end_ms": 274420
+        },
+        {
+          "word": "and",
+          "start_ms": 274420,
+          "end_ms": 274440
+        },
+        {
+          "word": "occasionally",
+          "start_ms": 274440,
+          "end_ms": 275120
+        },
+        {
+          "word": "dangerously",
+          "start_ms": 275120,
+          "end_ms": 275720
+        },
+        {
+          "word": "wrong.",
+          "start_ms": 275720,
+          "end_ms": 276420
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 13,
+      "text": "The golden partnership, then, is wonderfully clear: stay the author, and let AI be the assistant.",
+      "start_ms": 277520,
+      "end_ms": 282660,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 277520,
+          "end_ms": 277540
+        },
+        {
+          "word": "golden",
+          "start_ms": 277540,
+          "end_ms": 277740
+        },
+        {
+          "word": "partnership,",
+          "start_ms": 277740,
+          "end_ms": 278240
+        },
+        {
+          "word": "then,",
+          "start_ms": 278500,
+          "end_ms": 278680
+        },
+        {
+          "word": "is",
+          "start_ms": 278700,
+          "end_ms": 278720
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 278700,
+          "end_ms": 278960
+        },
+        {
+          "word": "clear:",
+          "start_ms": 278960,
+          "end_ms": 279580
+        },
+        {
+          "word": "stay",
+          "start_ms": 280440,
+          "end_ms": 280460
+        },
+        {
+          "word": "the",
+          "start_ms": 280460,
+          "end_ms": 280620
+        },
+        {
+          "word": "author,",
+          "start_ms": 280620,
+          "end_ms": 281160
+        },
+        {
+          "word": "and",
+          "start_ms": 281380,
+          "end_ms": 281400
+        },
+        {
+          "word": "let",
+          "start_ms": 281400,
+          "end_ms": 281480
+        },
+        {
+          "word": "AI",
+          "start_ms": 281480,
+          "end_ms": 281780
+        },
+        {
+          "word": "be",
+          "start_ms": 281780,
+          "end_ms": 282140
+        },
+        {
+          "word": "the",
+          "start_ms": 282140,
+          "end_ms": 282260
+        },
+        {
+          "word": "assistant.",
+          "start_ms": 282260,
+          "end_ms": 282660
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 13,
+      "text": "Bring your own verified facts, your real opinion, and one concrete story only you could tell; use AI to brainstorm angles, tighten wordy paragraphs, and test clarity—then read every final sentence aloud with your own ear before hitting Send.",
+      "start_ms": 283720,
+      "end_ms": 298460,
+      "words": [
+        {
+          "word": "Bring",
+          "start_ms": 283720,
+          "end_ms": 283820
+        },
+        {
+          "word": "your",
+          "start_ms": 283820,
+          "end_ms": 283980
+        },
+        {
+          "word": "own",
+          "start_ms": 283980,
+          "end_ms": 284160
+        },
+        {
+          "word": "verified",
+          "start_ms": 284160,
+          "end_ms": 284460
+        },
+        {
+          "word": "facts,",
+          "start_ms": 284460,
+          "end_ms": 284910
+        },
+        {
+          "word": "your",
+          "start_ms": 285540,
+          "end_ms": 285640
+        },
+        {
+          "word": "real",
+          "start_ms": 285640,
+          "end_ms": 285920
+        },
+        {
+          "word": "opinion,",
+          "start_ms": 285920,
+          "end_ms": 286460
+        },
+        {
+          "word": "and",
+          "start_ms": 286740,
+          "end_ms": 286840
+        },
+        {
+          "word": "one",
+          "start_ms": 286840,
+          "end_ms": 286960
+        },
+        {
+          "word": "concrete",
+          "start_ms": 286960,
+          "end_ms": 287340
+        },
+        {
+          "word": "story",
+          "start_ms": 287340,
+          "end_ms": 287800
+        },
+        {
+          "word": "only",
+          "start_ms": 287800,
+          "end_ms": 288160
+        },
+        {
+          "word": "you",
+          "start_ms": 288160,
+          "end_ms": 288520
+        },
+        {
+          "word": "could",
+          "start_ms": 288520,
+          "end_ms": 288720
+        },
+        {
+          "word": "tell;",
+          "start_ms": 289150,
+          "end_ms": 290000
+        },
+        {
+          "word": "use",
+          "start_ms": 290000,
+          "end_ms": 290020
+        },
+        {
+          "word": "AI",
+          "start_ms": 290000,
+          "end_ms": 290200
+        },
+        {
+          "word": "to",
+          "start_ms": 290200,
+          "end_ms": 290480
+        },
+        {
+          "word": "brainstorm",
+          "start_ms": 290480,
+          "end_ms": 290820
+        },
+        {
+          "word": "angles,",
+          "start_ms": 290820,
+          "end_ms": 291500
+        },
+        {
+          "word": "tighten",
+          "start_ms": 291860,
+          "end_ms": 292060
+        },
+        {
+          "word": "wordy",
+          "start_ms": 292060,
+          "end_ms": 292340
+        },
+        {
+          "word": "paragraphs,",
+          "start_ms": 292340,
+          "end_ms": 292500
+        },
+        {
+          "word": "and",
+          "start_ms": 292500,
+          "end_ms": 293100
+        },
+        {
+          "word": "test",
+          "start_ms": 293100,
+          "end_ms": 293280
+        },
+        {
+          "word": "clarity—then",
+          "start_ms": 293280,
+          "end_ms": 294600
+        },
+        {
+          "word": "read",
+          "start_ms": 294600,
+          "end_ms": 294800
+        },
+        {
+          "word": "every",
+          "start_ms": 294800,
+          "end_ms": 295180
+        },
+        {
+          "word": "final",
+          "start_ms": 295180,
+          "end_ms": 295660
+        },
+        {
+          "word": "sentence",
+          "start_ms": 295660,
+          "end_ms": 296020
+        },
+        {
+          "word": "aloud",
+          "start_ms": 296020,
+          "end_ms": 296320
+        },
+        {
+          "word": "with",
+          "start_ms": 296320,
+          "end_ms": 296600
+        },
+        {
+          "word": "your",
+          "start_ms": 296600,
+          "end_ms": 296740
+        },
+        {
+          "word": "own",
+          "start_ms": 296740,
+          "end_ms": 297000
+        },
+        {
+          "word": "ear",
+          "start_ms": 297000,
+          "end_ms": 297300
+        },
+        {
+          "word": "before",
+          "start_ms": 297300,
+          "end_ms": 297600
+        },
+        {
+          "word": "hitting",
+          "start_ms": 297660,
+          "end_ms": 298000
+        },
+        {
+          "word": "Send.",
+          "start_ms": 298000,
+          "end_ms": 298460
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 13,
+      "text": "Your curiosity, integrity, and unmistakable voice are the exact parts no algorithm can ever replicate.",
+      "start_ms": 299580,
+      "end_ms": 305760,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 299580,
+          "end_ms": 299740
+        },
+        {
+          "word": "curiosity,",
+          "start_ms": 299740,
+          "end_ms": 301160
+        },
+        {
+          "word": "integrity,",
+          "start_ms": 301160,
+          "end_ms": 301300
+        },
+        {
+          "word": "and",
+          "start_ms": 301720,
+          "end_ms": 301760
+        },
+        {
+          "word": "unmistakable",
+          "start_ms": 301760,
+          "end_ms": 302500
+        },
+        {
+          "word": "voice",
+          "start_ms": 302500,
+          "end_ms": 302800
+        },
+        {
+          "word": "are",
+          "start_ms": 302800,
+          "end_ms": 303040
+        },
+        {
+          "word": "the",
+          "start_ms": 303040,
+          "end_ms": 303160
+        },
+        {
+          "word": "exact",
+          "start_ms": 303160,
+          "end_ms": 303340
+        },
+        {
+          "word": "parts",
+          "start_ms": 303340,
+          "end_ms": 303920
+        },
+        {
+          "word": "no",
+          "start_ms": 303920,
+          "end_ms": 304380
+        },
+        {
+          "word": "algorithm",
+          "start_ms": 304380,
+          "end_ms": 304800
+        },
+        {
+          "word": "can",
+          "start_ms": 304800,
+          "end_ms": 305220
+        },
+        {
+          "word": "ever",
+          "start_ms": 305220,
+          "end_ms": 305520
+        },
+        {
+          "word": "replicate.",
+          "start_ms": 305520,
+          "end_ms": 305760
+        }
+      ]
+    }
+  ]
+}

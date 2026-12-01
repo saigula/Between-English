@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Between Listening · Gemini-TTS A/B 试听与时间轴精度验收台</title>
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --surface: #fcf9f2;
+      --ink: #1f1c18;
+      --muted: #6b6358;
+      --border: #dfd6c7;
+      --vermilion: #c23b2b;
+      --vermilion-soft: rgba(194, 59, 43, 0.12);
+      --word-active: #c23b2b;
+      --word-bg: rgba(194, 59, 43, 0.18);
+      --sent-bg: rgba(194, 59, 43, 0.06);
+      --serif: Georgia, "Times New Roman", "Songti SC", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+    .shell {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .seal {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      background: var(--vermilion);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 1px;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .tab {
+      text-align: left;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .tab.active {
+      border-color: var(--vermilion);
+      background: var(--vermilion-soft);
+    }
+    .tab-tier {
+      font-size: 11px;
+      color: var(--vermilion);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .tab-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .player-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+      box-shadow: 0 6px 24px rgba(31, 28, 24, 0.06);
+      margin-bottom: 22px;
+    }
+    .ab-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .voice-switch {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .voice-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .voice-btn.active {
+      background: var(--vermilion);
+      border-color: var(--vermilion);
+      color: #fff;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .play-btn {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: none;
+      background: var(--ink);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      min-width: 84px;
+    }
+    .seek {
+      flex: 1;
+      accent-color: var(--vermilion);
+      cursor: pointer;
+    }
+    .time {
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      color: var(--muted);
+      min-width: 92px;
+      text-align: right;
+    }
+    .speed-select {
+      padding: 5px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 12px;
+    }
+    .meta-bar {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .transcript {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 30px;
+      font-family: var(--serif);
+      font-size: 19px;
+      line-height: 1.85;
+    }
+    .para {
+      margin: 0 0 20px;
+    }
+    .para:first-child {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 24px;
+    }
+    .sent {
+      padding: 2px 4px;
+      border-radius: 5px;
+      transition: background 0.12s;
+      cursor: pointer;
+    }
+    .sent.active {
+      background: var(--sent-bg);
+    }
+    .word {
+      display: inline;
+      padding: 1px 1px;
+      border-radius: 3px;
+      transition: background 0.08s, color 0.08s;
+    }
+    .word:hover {
+      text-decoration: underline;
+      text-decoration-color: var(--vermilion);
+    }
+    .word.active {
+      background: var(--word-bg);
+      color: var(--word-active);
+      font-weight: 600;
+    }
+    .empty-state {
+      padding: 40px 24px;
+      text-align: center;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+    code {
+      background: rgba(31, 28, 24, 0.07);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <div class="seal">听</div>
+        <div>
+          <h1>Between Listening · Gemini-TTS A/B 试听对比台</h1>
+          <p class="sub">逐句 / 逐词强制对齐联动高亮 · 支持一键切换音色对比同一句</p>
+        </div>
+      </div>
+    </header>
+
+    <div id="app">
+      <div class="empty-state">正在加载试听数据…</div>
+    </div>
+  </div>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="data.js"></script>
+  <script>
+    const audioEl = document.getElementById("audio");
+    const appEl = document.getElementById("app");
+
+    let manifest = window.__AB_MANIFEST__ || null;
+    let timelines = window.__AB_TIMELINES__ || {};
+    let state = { articleIdx: 0, voiceIdx: 0 };
+    let rafId = null;
+
+    function fmtTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return "00:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    async function loadManifest() {
+      if (!manifest) {
+        try {
+          const res = await fetch("manifest.json");
+          if (res.ok) manifest = await res.json();
+        } catch (_) {}
+      }
+      if (!manifest || !manifest.articles || !manifest.articles.length) {
+        appEl.innerHTML = `
+          <div class="empty-state">
+            <p><strong>尚未检测到试听样音数据</strong></p>
+            <p>请先配置 <code>GEMINI_API_KEY</code> 并运行：<br/>
+            <code>.venv-tts/bin/python -m tools.tts_pipeline.cli ab-test</code></p>
+          </div>`;
+        return;
+      }
+      render();
+      await loadTrack(false);
+    }
+
+    async function getTimeline(variant) {
+      if (timelines[variant.stem]) return timelines[variant.stem];
+      const res = await fetch(variant.timeline);
+      const data = await res.json();
+      timelines[variant.stem] = data;
+      return data;
+    }
+
+    function currentArticle() {
+      return manifest.articles[state.articleIdx];
+    }
+
+    function currentVariant() {
+      return currentArticle().variants[state.voiceIdx];
+    }
+
+    function render() {
+      const article = currentArticle();
+      const variant = currentVariant();
+
+      appEl.innerHTML = `
+        <div class="tabs">
+          ${manifest.articles.map((a, i) => `
+            <button class="tab ${i === state.articleIdx ? "active" : ""}" data-article="${i}">
+              <div class="tab-tier">${a.tier_label}</div>
+              <div class="tab-title">${a.article_id} · ${a.title_zh}</div>
+            </button>
+          `).join("")}
+        </div>
+
+        <div class="player-card">
+          <div class="ab-row">
+            <div class="voice-switch">
+              ${article.variants.map((v, i) => `
+                <button class="voice-btn ${i === state.voiceIdx ? "active" : ""}" data-voice="${i}">
+                  ${v.label}
+                </button>
+              `).join("")}
+            </div>
+            <select id="speed" class="speed-select" title="播放倍速">
+              <option value="0.85">0.85x</option>
+              <option value="1" selected>1.0x</option>
+              <option value="1.15">1.15x</option>
+              <option value="1.25">1.25x</option>
+            </select>
+          </div>
+
+          <div class="controls">
+            <button id="playBtn" class="play-btn">播放</button>
+            <input id="seek" class="seek" type="range" min="0" max="1000" value="0" />
+            <div id="timeLabel" class="time">00:00 / 00:00</div>
+          </div>
+
+          <div class="meta-bar">
+            <span>当前音色：<strong>${variant.voice_name}</strong></span>
+            <span>点击任意句子或单词即可跳转试听；切换 A/B 音色时将自动定位到当前句</span>
+          </div>
+        </div>
+
+        <div id="transcript" class="transcript">加载时间轴中…</div>
+      `;
+
+      appEl.querySelectorAll("[data-article]").forEach((btn) => {
+        btn.onclick = async () => {
+          state.articleIdx = Number(btn.dataset.article);
+          state.voiceIdx = 0;
+          render();
+          await loadTrack(false);
+        };
+      });
+
+      appEl.querySelectorAll("[data-voice]").forEach((btn) => {
+        btn.onclick = async () => {
+          const prevSent = findActiveSentenceIndex(audioEl.currentTime * 1000);
+          const wasPlaying = !audioEl.paused;
+          state.voiceIdx = Number(btn.dataset.voice);
+          render();
+          await loadTrack(wasPlaying, prevSent);
+        };
+      });
+
+      const playBtn = document.getElementById("playBtn");
+      const seek = document.getElementById("seek");
+      const speed = document.getElementById("speed");
+
+      playBtn.onclick = () => {
+        if (audioEl.paused) audioEl.play();
+        else audioEl.pause();
+      };
+      seek.oninput = () => {
+        if (audioEl.duration) {
+          audioEl.currentTime = (Number(seek.value) / 1000) * audioEl.duration;
+          syncHighlight();
+        }
+      };
+      speed.onchange = () => {
+        audioEl.playbackRate = Number(speed.value);
+      };
+    }
+
+    let activeTimeline = null;
+
+    async function loadTrack(autoPlay, jumpSentenceIdx = -1) {
+      const variant = currentVariant();
+      activeTimeline = await getTimeline(variant);
+      renderTranscript(activeTimeline);
+
+      audioEl.src = variant.mp3;
+      audioEl.playbackRate = Number(document.getElementById("speed")?.value || 1);
+      audioEl.onloadedmetadata = () => {
+        if (jumpSentenceIdx >= 0 && activeTimeline.sentences[jumpSentenceIdx]) {
+          audioEl.currentTime = activeTimeline.sentences[jumpSentenceIdx].start_ms / 1000;
+        }
+        updateTimeLabel();
+        syncHighlight();
+        if (autoPlay) audioEl.play();
+      };
+    }
+
+    function renderTranscript(tl) {
+      const container = document.getElementById("transcript");
+      const byPara = new Map();
+      for (const s of tl.sentences) {
+        if (!byPara.has(s.paragraph)) byPara.set(s.paragraph, []);
+        byPara.get(s.paragraph).push(s);
+      }
+
+      container.innerHTML = Array.from(byPara.values())
+        .map((sents) => {
+          const inner = sents
+            .map((s) => {
+              const wordsHtml = (s.words || [])
+                .map(
+                  (w, wi) =>
+                    `<span class="word" data-s="${s.index}" data-w="${wi}" data-start="${w.start_ms}">${w.word}</span>`
+                )
+                .join(" ");
+              return `<span class="sent" data-s="${s.index}" data-start="${s.start_ms}">${wordsHtml || s.text}</span>`;
+            })
+            .join(" ");
+          return `<p class="para">${inner}</p>`;
+        })
+        .join("");
+
+      container.querySelectorAll(".word").forEach((el) => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          audioEl.currentTime = Number(el.dataset.start) / 1000;
+          audioEl.play();
+        };
+      });
+      container.querySelectorAll(".sent").forEach((el) => {
+        el.onclick = () => {
+          audioEl.currentTime = Number(el.dataset.start) / 1000;
+          audioEl.play();
+        };
+      });
+    }
+
+    function findActiveSentenceIndex(ms) {
+      if (!activeTimeline) return -1;
+      return activeTimeline.sentences.findIndex((s) => ms >= s.start_ms && ms <= s.end_ms);
+    }
+
+    function syncHighlight() {
+      if (!activeTimeline) return;
+      const ms = audioEl.currentTime * 1000;
+      const sIdx = findActiveSentenceIndex(ms);
+
+      document.querySelectorAll(".sent.active").forEach((el) => el.classList.remove("active"));
+      document.querySelectorAll(".word.active").forEach((el) => el.classList.remove("active"));
+
+      if (sIdx >= 0) {
+        const sentEl = document.querySelector(`.sent[data-s="${sIdx}"]`);
+        if (sentEl) sentEl.classList.add("active");
+        const sent = activeTimeline.sentences[sIdx];
+        const wIdx = (sent.words || []).findIndex((w) => ms >= w.start_ms && ms <= w.end_ms);
+        if (wIdx >= 0) {
+          const wordEl = document.querySelector(`.word[data-s="${sIdx}"][data-w="${wIdx}"]`);
+          if (wordEl) wordEl.classList.add("active");
+        }
+      }
+      updateTimeLabel();
+    }
+
+    function updateTimeLabel() {
+      const seek = document.getElementById("seek");
+      const label = document.getElementById("timeLabel");
+      if (!seek || !label) return;
+      const cur = audioEl.currentTime || 0;
+      const dur = audioEl.duration || 0;
+      seek.value = dur ? Math.round((cur / dur) * 1000) : 0;
+      label.textContent = `${fmtTime(cur)} / ${fmtTime(dur)}`;
+    }
+
+    function tick() {
+      syncHighlight();
+      if (!audioEl.paused) rafId = requestAnimationFrame(tick);
+    }
+
+    audioEl.onplay = () => {
+      const btn = document.getElementById("playBtn");
+      if (btn) btn.textContent = "暂停";
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(tick);
+    };
+    audioEl.onpause = () => {
+      const btn = document.getElementById("playBtn");
+      if (btn) btn.textContent = "播放";
+      cancelAnimationFrame(rafId);
+      syncHighlight();
+    };
+    audioEl.onended = audioEl.onpause;
+
+    loadManifest();
+  </script>
+</body>
+</html>

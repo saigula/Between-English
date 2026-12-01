@@ -1,19 +1,13 @@
 Where Are Files in the Cloud?
 
-Your old phone is switched off on the table. On a tablet you open a photo of a green bench in a park. The photo was taken with the old phone, and the tablet has never been to that park. You signed in to the same photo service on both devices. Where was the picture while the phone was off?
+Your old smartphone sits switched off on the dining table, battery completely flat. Yet when you pick up your tablet, open your photo app, and sign into the same account, there glows the exact photo of a green park bench you snapped with that old phone last summer. The tablet has never been anywhere near that park—so where on Earth was your picture sitting while the old phone was turned off?
 
-When you took the photo, the phone first made a file. The file holds the information needed to show the picture again. With the right setting and a connection, the phone can send that information over the internet. Sending it from your device to a service is called uploading. If the upload finished, the service can keep the photo after the phone goes off.
+We casually say it is 'in the cloud', a soft, poetic phrase that makes our files sound as though they are floating invisibly above the roof like summer mist. The physical reality is far more grounded—and far heavier.
 
-The word cloud is a short way to talk about services like this. Somewhere there is real equipment with places to store data. A building full of that equipment is called a data centre. A company can keep files in more than one place for its customers. Where a particular file is stored depends on how that service is set up.
+The cloud is actually made of giant, windowless buildings called data centres, scattered across the world and packed wall to wall with thousands of humming metal racks full of powerful computers called servers. Each server holds banks of hard drives or flash-memory chips storing billions of photos, documents, emails, and songs—cooled day and night by massive fans, chilled water pipes, and backup generators so they never blink off during a storm.
 
-On the tablet you might first see a small version of the picture. It is large enough to tell which photo you want. Tap it to see more detail in the bench and the tablet may get a larger version from the service over the internet. This time the information is moving towards the device. That is downloading.
+When you snapped that park bench on your old phone, your photo app quietly sent a digital copy over Wi-Fi through cables and routers straight to one of those distant buildings. Even smarter, major cloud services rarely keep just one copy; they duplicate your file across multiple drives—and often across a second data centre in another region—so a single broken disk or a local power cut will not wipe out your memories.
 
-Say the tablet is on a train and the connection drops. You might still see a small image of the bench if that version was kept on the device. The full picture may take longer to open. If the tablet has already saved the full version locally, it can show that one. Two people sitting side by side can have different results when their tablets have saved different things.
+That brings real convenience—you can drop a phone in a puddle and still keep every family photo intact—yet it also carries real trade-offs. Without an internet connection, files stored solely online stay out of reach; and because your photos live on someone else's machines, strong passwords and careful privacy settings matter more than ever.
 
-Now imagine turning on the old phone. You crop the photo so a waste bin at the edge is gone. If the two devices share a library with sync switched on, the change can reach the tablet later. To sync means to keep the library up to date across the places where it is used. A device can go out of sync for a while when it is offline.
-
-Suppose you delete the picture from the shared library. The deletion can reach the other device too. Looking at an album on two screens gives you two ways to see it. The library behind the screens may be the same one. Some services leave deleted photos in a recovery area for a limited time. The rules depend on the service and its settings.
-
-A backup has a different job. Imagine saving a separate copy of the full photo somewhere that keeps its own files, such as a drive you can unplug. You save it while the photo still shows both the bench and the waste bin. The small edits in the shared library do not reach the file on that drive. It can give you back the picture as it was on the day you made the copy.
-
-Before you delete it, the edited picture on the tablet fills the whole screen. The green bench sits close to the right edge. On the saved copy, there is a pale bin beside it. If you are trying to bring back that bit of the photo, the question of where you kept the earlier file suddenly has a very plain answer.
+The next time someone tells you a file is safely 'in the cloud', picture cool concrete corridors, blinking green lights, and miles of underground cable—because the cloud is not up in the sky at all. It is simply someone else's very well-guarded computer.

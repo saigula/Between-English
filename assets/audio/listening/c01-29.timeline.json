@@ -1,0 +1,3925 @@
+{
+  "article_id": "C01-29",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "30008d363d80c84b632ead4e0a70aef38251fcebf96a5c58e23ec1b0065030a9",
+  "duration_ms": 296350,
+  "input_lufs": -18.31,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 8,
+  "align_model": "base.en",
+  "sentence_count": 41,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Does One Invention Have Many Contributors?",
+      "start_ms": 220,
+      "end_ms": 3130,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 220,
+          "end_ms": 300
+        },
+        {
+          "word": "Does",
+          "start_ms": 300,
+          "end_ms": 480
+        },
+        {
+          "word": "One",
+          "start_ms": 480,
+          "end_ms": 820
+        },
+        {
+          "word": "Invention",
+          "start_ms": 820,
+          "end_ms": 1120
+        },
+        {
+          "word": "Have",
+          "start_ms": 1120,
+          "end_ms": 1840
+        },
+        {
+          "word": "Many",
+          "start_ms": 1840,
+          "end_ms": 2280
+        },
+        {
+          "word": "Contributors?",
+          "start_ms": 2280,
+          "end_ms": 3130
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Open almost any school quiz and the questions sound delightfully tidy.",
+      "start_ms": 4320,
+      "end_ms": 8900,
+      "words": [
+        {
+          "word": "Open",
+          "start_ms": 4320,
+          "end_ms": 4440
+        },
+        {
+          "word": "almost",
+          "start_ms": 4440,
+          "end_ms": 4720
+        },
+        {
+          "word": "any",
+          "start_ms": 4720,
+          "end_ms": 5020
+        },
+        {
+          "word": "school",
+          "start_ms": 5020,
+          "end_ms": 5400
+        },
+        {
+          "word": "quiz",
+          "start_ms": 5400,
+          "end_ms": 5780
+        },
+        {
+          "word": "and",
+          "start_ms": 5780,
+          "end_ms": 6140
+        },
+        {
+          "word": "the",
+          "start_ms": 6140,
+          "end_ms": 6280
+        },
+        {
+          "word": "questions",
+          "start_ms": 6280,
+          "end_ms": 6580
+        },
+        {
+          "word": "sound",
+          "start_ms": 6580,
+          "end_ms": 6980
+        },
+        {
+          "word": "delightfully",
+          "start_ms": 6980,
+          "end_ms": 7720
+        },
+        {
+          "word": "tidy.",
+          "start_ms": 7720,
+          "end_ms": 8900
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Who invented the light bulb?",
+      "start_ms": 8900,
+      "end_ms": 9560,
+      "words": [
+        {
+          "word": "Who",
+          "start_ms": 8900,
+          "end_ms": 8920
+        },
+        {
+          "word": "invented",
+          "start_ms": 8920,
+          "end_ms": 9120
+        },
+        {
+          "word": "the",
+          "start_ms": 9120,
+          "end_ms": 9340
+        },
+        {
+          "word": "light",
+          "start_ms": 9340,
+          "end_ms": 9460
+        },
+        {
+          "word": "bulb?",
+          "start_ms": 9460,
+          "end_ms": 9560
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Thomas Edison.",
+      "start_ms": 10340,
+      "end_ms": 10780,
+      "words": [
+        {
+          "word": "Thomas",
+          "start_ms": 10340,
+          "end_ms": 10360
+        },
+        {
+          "word": "Edison.",
+          "start_ms": 10360,
+          "end_ms": 10780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Who invented the telephone?",
+      "start_ms": 11460,
+      "end_ms": 12500,
+      "words": [
+        {
+          "word": "Who",
+          "start_ms": 11460,
+          "end_ms": 11480
+        },
+        {
+          "word": "invented",
+          "start_ms": 11480,
+          "end_ms": 11720
+        },
+        {
+          "word": "the",
+          "start_ms": 11720,
+          "end_ms": 11900
+        },
+        {
+          "word": "telephone?",
+          "start_ms": 11900,
+          "end_ms": 12500
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "Alexander Graham Bell.",
+      "start_ms": 13000,
+      "end_ms": 13620,
+      "words": [
+        {
+          "word": "Alexander",
+          "start_ms": 13000,
+          "end_ms": 13020
+        },
+        {
+          "word": "Graham",
+          "start_ms": 13000,
+          "end_ms": 13380
+        },
+        {
+          "word": "Bell.",
+          "start_ms": 13380,
+          "end_ms": 13620
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 1,
+      "text": "Who discovered penicillin?",
+      "start_ms": 14260,
+      "end_ms": 15160,
+      "words": [
+        {
+          "word": "Who",
+          "start_ms": 14260,
+          "end_ms": 14320
+        },
+        {
+          "word": "discovered",
+          "start_ms": 14320,
+          "end_ms": 14560
+        },
+        {
+          "word": "penicillin?",
+          "start_ms": 14560,
+          "end_ms": 15160
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 1,
+      "text": "Alexander Fleming.",
+      "start_ms": 15800,
+      "end_ms": 16580,
+      "words": [
+        {
+          "word": "Alexander",
+          "start_ms": 15800,
+          "end_ms": 16100
+        },
+        {
+          "word": "Fleming.",
+          "start_ms": 16100,
+          "end_ms": 16580
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 1,
+      "text": "One invention, one hero, one neat date to memorise before Friday's test.",
+      "start_ms": 17400,
+      "end_ms": 21800,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 17400,
+          "end_ms": 17480
+        },
+        {
+          "word": "invention,",
+          "start_ms": 17480,
+          "end_ms": 18400
+        },
+        {
+          "word": "one",
+          "start_ms": 18420,
+          "end_ms": 18500
+        },
+        {
+          "word": "hero,",
+          "start_ms": 18500,
+          "end_ms": 19020
+        },
+        {
+          "word": "one",
+          "start_ms": 19380,
+          "end_ms": 19600
+        },
+        {
+          "word": "neat",
+          "start_ms": 19600,
+          "end_ms": 19840
+        },
+        {
+          "word": "date",
+          "start_ms": 19840,
+          "end_ms": 20140
+        },
+        {
+          "word": "to",
+          "start_ms": 20140,
+          "end_ms": 20360
+        },
+        {
+          "word": "memorise",
+          "start_ms": 20360,
+          "end_ms": 20800
+        },
+        {
+          "word": "before",
+          "start_ms": 20960,
+          "end_ms": 21060
+        },
+        {
+          "word": "Friday's",
+          "start_ms": 21060,
+          "end_ms": 21560
+        },
+        {
+          "word": "test.",
+          "start_ms": 21560,
+          "end_ms": 21800
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "Yet the moment historians open patent archives, laboratory notebooks, and old letters, that tidy single-hero picture falls apart.",
+      "start_ms": 22940,
+      "end_ms": 32390,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 22940,
+          "end_ms": 23120
+        },
+        {
+          "word": "the",
+          "start_ms": 23120,
+          "end_ms": 23520
+        },
+        {
+          "word": "moment",
+          "start_ms": 23520,
+          "end_ms": 23840
+        },
+        {
+          "word": "historians",
+          "start_ms": 23840,
+          "end_ms": 24260
+        },
+        {
+          "word": "open",
+          "start_ms": 24260,
+          "end_ms": 24780
+        },
+        {
+          "word": "patent",
+          "start_ms": 24780,
+          "end_ms": 25240
+        },
+        {
+          "word": "archives,",
+          "start_ms": 25240,
+          "end_ms": 26290
+        },
+        {
+          "word": "laboratory",
+          "start_ms": 26420,
+          "end_ms": 26660
+        },
+        {
+          "word": "notebooks,",
+          "start_ms": 26660,
+          "end_ms": 27680
+        },
+        {
+          "word": "and",
+          "start_ms": 27680,
+          "end_ms": 27740
+        },
+        {
+          "word": "old",
+          "start_ms": 27740,
+          "end_ms": 27920
+        },
+        {
+          "word": "letters,",
+          "start_ms": 27920,
+          "end_ms": 28370
+        },
+        {
+          "word": "that",
+          "start_ms": 28900,
+          "end_ms": 29000
+        },
+        {
+          "word": "tidy",
+          "start_ms": 29000,
+          "end_ms": 29400
+        },
+        {
+          "word": "single-hero",
+          "start_ms": 29400,
+          "end_ms": 29980
+        },
+        {
+          "word": "picture",
+          "start_ms": 29980,
+          "end_ms": 30680
+        },
+        {
+          "word": "falls",
+          "start_ms": 30680,
+          "end_ms": 30940
+        },
+        {
+          "word": "apart.",
+          "start_ms": 30940,
+          "end_ms": 32390
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 2,
+      "text": "Almost every landmark invention turns out to be less like a lightning bolt striking one lone genius and more like a crowded relay race stretching across decades, countries, and workshops.",
+      "start_ms": 32460,
+      "end_ms": 42680,
+      "words": [
+        {
+          "word": "Almost",
+          "start_ms": 32460,
+          "end_ms": 32540
+        },
+        {
+          "word": "every",
+          "start_ms": 32540,
+          "end_ms": 32780
+        },
+        {
+          "word": "landmark",
+          "start_ms": 32780,
+          "end_ms": 33340
+        },
+        {
+          "word": "invention",
+          "start_ms": 33340,
+          "end_ms": 33840
+        },
+        {
+          "word": "turns",
+          "start_ms": 33840,
+          "end_ms": 34160
+        },
+        {
+          "word": "out",
+          "start_ms": 34160,
+          "end_ms": 34360
+        },
+        {
+          "word": "to",
+          "start_ms": 34360,
+          "end_ms": 34480
+        },
+        {
+          "word": "be",
+          "start_ms": 34480,
+          "end_ms": 34560
+        },
+        {
+          "word": "less",
+          "start_ms": 34560,
+          "end_ms": 34780
+        },
+        {
+          "word": "like",
+          "start_ms": 34780,
+          "end_ms": 35040
+        },
+        {
+          "word": "a",
+          "start_ms": 35040,
+          "end_ms": 35200
+        },
+        {
+          "word": "lightning",
+          "start_ms": 35200,
+          "end_ms": 35620
+        },
+        {
+          "word": "bolt",
+          "start_ms": 35620,
+          "end_ms": 36020
+        },
+        {
+          "word": "striking",
+          "start_ms": 36020,
+          "end_ms": 36360
+        },
+        {
+          "word": "one",
+          "start_ms": 36360,
+          "end_ms": 36740
+        },
+        {
+          "word": "lone",
+          "start_ms": 36740,
+          "end_ms": 37020
+        },
+        {
+          "word": "genius",
+          "start_ms": 37020,
+          "end_ms": 37480
+        },
+        {
+          "word": "and",
+          "start_ms": 37480,
+          "end_ms": 38080
+        },
+        {
+          "word": "more",
+          "start_ms": 38080,
+          "end_ms": 38360
+        },
+        {
+          "word": "like",
+          "start_ms": 38360,
+          "end_ms": 38560
+        },
+        {
+          "word": "a",
+          "start_ms": 38560,
+          "end_ms": 38640
+        },
+        {
+          "word": "crowded",
+          "start_ms": 38640,
+          "end_ms": 39000
+        },
+        {
+          "word": "relay",
+          "start_ms": 39000,
+          "end_ms": 39360
+        },
+        {
+          "word": "race",
+          "start_ms": 39360,
+          "end_ms": 39800
+        },
+        {
+          "word": "stretching",
+          "start_ms": 39800,
+          "end_ms": 40160
+        },
+        {
+          "word": "across",
+          "start_ms": 40160,
+          "end_ms": 40580
+        },
+        {
+          "word": "decades,",
+          "start_ms": 40580,
+          "end_ms": 41480
+        },
+        {
+          "word": "countries,",
+          "start_ms": 41680,
+          "end_ms": 42220
+        },
+        {
+          "word": "and",
+          "start_ms": 42220,
+          "end_ms": 42240
+        },
+        {
+          "word": "workshops.",
+          "start_ms": 42240,
+          "end_ms": 42680
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Take the electric light bulb.",
+      "start_ms": 44000,
+      "end_ms": 45730,
+      "words": [
+        {
+          "word": "Take",
+          "start_ms": 44000,
+          "end_ms": 44080
+        },
+        {
+          "word": "the",
+          "start_ms": 44080,
+          "end_ms": 44380
+        },
+        {
+          "word": "electric",
+          "start_ms": 44380,
+          "end_ms": 44680
+        },
+        {
+          "word": "light",
+          "start_ms": 44720,
+          "end_ms": 44980
+        },
+        {
+          "word": "bulb.",
+          "start_ms": 44980,
+          "end_ms": 45730
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "Nearly eighty years before Edison's famous 1879 demonstration at Menlo Park, British chemist Humphry Davy passed an electric current through a thin platinum strip and watched it glow.",
+      "start_ms": 46120,
+      "end_ms": 56640,
+      "words": [
+        {
+          "word": "Nearly",
+          "start_ms": 46120,
+          "end_ms": 46260
+        },
+        {
+          "word": "eighty",
+          "start_ms": 46260,
+          "end_ms": 46600
+        },
+        {
+          "word": "years",
+          "start_ms": 46600,
+          "end_ms": 46960
+        },
+        {
+          "word": "before",
+          "start_ms": 46960,
+          "end_ms": 47260
+        },
+        {
+          "word": "Edison's",
+          "start_ms": 47260,
+          "end_ms": 47820
+        },
+        {
+          "word": "famous",
+          "start_ms": 47820,
+          "end_ms": 47980
+        },
+        {
+          "word": "1879",
+          "start_ms": 47980,
+          "end_ms": 49240
+        },
+        {
+          "word": "demonstration",
+          "start_ms": 49240,
+          "end_ms": 49700
+        },
+        {
+          "word": "at",
+          "start_ms": 49700,
+          "end_ms": 50100
+        },
+        {
+          "word": "Menlo",
+          "start_ms": 50100,
+          "end_ms": 50400
+        },
+        {
+          "word": "Park,",
+          "start_ms": 50400,
+          "end_ms": 50720
+        },
+        {
+          "word": "British",
+          "start_ms": 51320,
+          "end_ms": 51460
+        },
+        {
+          "word": "chemist",
+          "start_ms": 51460,
+          "end_ms": 51800
+        },
+        {
+          "word": "Humphry",
+          "start_ms": 51800,
+          "end_ms": 52320
+        },
+        {
+          "word": "Davy",
+          "start_ms": 52320,
+          "end_ms": 52760
+        },
+        {
+          "word": "passed",
+          "start_ms": 52760,
+          "end_ms": 53020
+        },
+        {
+          "word": "an",
+          "start_ms": 53020,
+          "end_ms": 53220
+        },
+        {
+          "word": "electric",
+          "start_ms": 53220,
+          "end_ms": 53440
+        },
+        {
+          "word": "current",
+          "start_ms": 53440,
+          "end_ms": 53840
+        },
+        {
+          "word": "through",
+          "start_ms": 53840,
+          "end_ms": 54080
+        },
+        {
+          "word": "a",
+          "start_ms": 54080,
+          "end_ms": 54180
+        },
+        {
+          "word": "thin",
+          "start_ms": 54180,
+          "end_ms": 54440
+        },
+        {
+          "word": "platinum",
+          "start_ms": 54440,
+          "end_ms": 54920
+        },
+        {
+          "word": "strip",
+          "start_ms": 54920,
+          "end_ms": 55300
+        },
+        {
+          "word": "and",
+          "start_ms": 55300,
+          "end_ms": 55820
+        },
+        {
+          "word": "watched",
+          "start_ms": 55820,
+          "end_ms": 56020
+        },
+        {
+          "word": "it",
+          "start_ms": 56020,
+          "end_ms": 56260
+        },
+        {
+          "word": "glow.",
+          "start_ms": 56260,
+          "end_ms": 56640
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 3,
+      "text": "Over the next seven decades, at least twenty other inventors—including Warren de la Rue, Joseph Swan in Britain, and Henry Woodward and Mathew Evans in Canada—built working incandescent lamps.",
+      "start_ms": 57620,
+      "end_ms": 68640,
+      "words": [
+        {
+          "word": "Over",
+          "start_ms": 57620,
+          "end_ms": 57720
+        },
+        {
+          "word": "the",
+          "start_ms": 57720,
+          "end_ms": 57880
+        },
+        {
+          "word": "next",
+          "start_ms": 57880,
+          "end_ms": 58000
+        },
+        {
+          "word": "seven",
+          "start_ms": 58000,
+          "end_ms": 58320
+        },
+        {
+          "word": "decades,",
+          "start_ms": 58320,
+          "end_ms": 58720
+        },
+        {
+          "word": "at",
+          "start_ms": 58980,
+          "end_ms": 59000
+        },
+        {
+          "word": "least",
+          "start_ms": 58980,
+          "end_ms": 59100
+        },
+        {
+          "word": "twenty",
+          "start_ms": 59100,
+          "end_ms": 59460
+        },
+        {
+          "word": "other",
+          "start_ms": 59460,
+          "end_ms": 59800
+        },
+        {
+          "word": "inventors—including",
+          "start_ms": 59880,
+          "end_ms": 60800
+        },
+        {
+          "word": "Warren",
+          "start_ms": 60800,
+          "end_ms": 61420
+        },
+        {
+          "word": "de",
+          "start_ms": 61420,
+          "end_ms": 61640
+        },
+        {
+          "word": "la",
+          "start_ms": 61640,
+          "end_ms": 61760
+        },
+        {
+          "word": "Rue,",
+          "start_ms": 61760,
+          "end_ms": 62180
+        },
+        {
+          "word": "Joseph",
+          "start_ms": 62540,
+          "end_ms": 62700
+        },
+        {
+          "word": "Swan",
+          "start_ms": 62820,
+          "end_ms": 63000
+        },
+        {
+          "word": "in",
+          "start_ms": 63000,
+          "end_ms": 63300
+        },
+        {
+          "word": "Britain,",
+          "start_ms": 63300,
+          "end_ms": 63740
+        },
+        {
+          "word": "and",
+          "start_ms": 64040,
+          "end_ms": 64140
+        },
+        {
+          "word": "Henry",
+          "start_ms": 64140,
+          "end_ms": 64520
+        },
+        {
+          "word": "Woodward",
+          "start_ms": 64520,
+          "end_ms": 64760
+        },
+        {
+          "word": "and",
+          "start_ms": 64760,
+          "end_ms": 65160
+        },
+        {
+          "word": "Mathew",
+          "start_ms": 65160,
+          "end_ms": 65580
+        },
+        {
+          "word": "Evans",
+          "start_ms": 65640,
+          "end_ms": 65760
+        },
+        {
+          "word": "in",
+          "start_ms": 65760,
+          "end_ms": 66060
+        },
+        {
+          "word": "Canada—built",
+          "start_ms": 66060,
+          "end_ms": 67040
+        },
+        {
+          "word": "working",
+          "start_ms": 67040,
+          "end_ms": 67460
+        },
+        {
+          "word": "incandescent",
+          "start_ms": 67460,
+          "end_ms": 68280
+        },
+        {
+          "word": "lamps.",
+          "start_ms": 68280,
+          "end_ms": 68640
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Why, then, does Edison's name dominate the story?",
+      "start_ms": 69640,
+      "end_ms": 72200,
+      "words": [
+        {
+          "word": "Why,",
+          "start_ms": 69640,
+          "end_ms": 70120
+        },
+        {
+          "word": "then,",
+          "start_ms": 70160,
+          "end_ms": 70280
+        },
+        {
+          "word": "does",
+          "start_ms": 70440,
+          "end_ms": 70460
+        },
+        {
+          "word": "Edison's",
+          "start_ms": 70440,
+          "end_ms": 70780
+        },
+        {
+          "word": "name",
+          "start_ms": 70780,
+          "end_ms": 71260
+        },
+        {
+          "word": "dominate",
+          "start_ms": 71260,
+          "end_ms": 71580
+        },
+        {
+          "word": "the",
+          "start_ms": 71580,
+          "end_ms": 71800
+        },
+        {
+          "word": "story?",
+          "start_ms": 71800,
+          "end_ms": 72200
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "Because early bulbs either burned out within minutes or required expensive platinum filaments no ordinary household could afford.",
+      "start_ms": 72960,
+      "end_ms": 79480,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 72960,
+          "end_ms": 73140
+        },
+        {
+          "word": "early",
+          "start_ms": 73140,
+          "end_ms": 73460
+        },
+        {
+          "word": "bulbs",
+          "start_ms": 73460,
+          "end_ms": 73740
+        },
+        {
+          "word": "either",
+          "start_ms": 73740,
+          "end_ms": 74080
+        },
+        {
+          "word": "burned",
+          "start_ms": 74080,
+          "end_ms": 74360
+        },
+        {
+          "word": "out",
+          "start_ms": 74360,
+          "end_ms": 74580
+        },
+        {
+          "word": "within",
+          "start_ms": 74580,
+          "end_ms": 74740
+        },
+        {
+          "word": "minutes",
+          "start_ms": 74740,
+          "end_ms": 75160
+        },
+        {
+          "word": "or",
+          "start_ms": 75160,
+          "end_ms": 75540
+        },
+        {
+          "word": "required",
+          "start_ms": 75540,
+          "end_ms": 75960
+        },
+        {
+          "word": "expensive",
+          "start_ms": 75960,
+          "end_ms": 76520
+        },
+        {
+          "word": "platinum",
+          "start_ms": 76520,
+          "end_ms": 77140
+        },
+        {
+          "word": "filaments",
+          "start_ms": 77140,
+          "end_ms": 77600
+        },
+        {
+          "word": "no",
+          "start_ms": 77600,
+          "end_ms": 77940
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 77940,
+          "end_ms": 78240
+        },
+        {
+          "word": "household",
+          "start_ms": 78240,
+          "end_ms": 78740
+        },
+        {
+          "word": "could",
+          "start_ms": 78740,
+          "end_ms": 79080
+        },
+        {
+          "word": "afford.",
+          "start_ms": 79080,
+          "end_ms": 79480
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "Edison did not work alone either: he ran an industrial 'invention factory' with dozens of skilled machinists, chemists, and glassblowers—including Lewis Latimer, who later patented a crucial carbon-filament manufacturing process that made bulbs far more durable.",
+      "start_ms": 80660,
+      "end_ms": 95750,
+      "words": [
+        {
+          "word": "Edison",
+          "start_ms": 80660,
+          "end_ms": 80880
+        },
+        {
+          "word": "did",
+          "start_ms": 80880,
+          "end_ms": 81140
+        },
+        {
+          "word": "not",
+          "start_ms": 81160,
+          "end_ms": 81320
+        },
+        {
+          "word": "work",
+          "start_ms": 81320,
+          "end_ms": 81520
+        },
+        {
+          "word": "alone",
+          "start_ms": 81520,
+          "end_ms": 81700
+        },
+        {
+          "word": "either:",
+          "start_ms": 81700,
+          "end_ms": 82260
+        },
+        {
+          "word": "he",
+          "start_ms": 82640,
+          "end_ms": 82660
+        },
+        {
+          "word": "ran",
+          "start_ms": 82640,
+          "end_ms": 82840
+        },
+        {
+          "word": "an",
+          "start_ms": 82840,
+          "end_ms": 83000
+        },
+        {
+          "word": "industrial",
+          "start_ms": 83000,
+          "end_ms": 83360
+        },
+        {
+          "word": "'invention",
+          "start_ms": 83440,
+          "end_ms": 84040
+        },
+        {
+          "word": "factory'",
+          "start_ms": 84040,
+          "end_ms": 84780
+        },
+        {
+          "word": "with",
+          "start_ms": 84960,
+          "end_ms": 84980
+        },
+        {
+          "word": "dozens",
+          "start_ms": 84960,
+          "end_ms": 85300
+        },
+        {
+          "word": "of",
+          "start_ms": 85300,
+          "end_ms": 85640
+        },
+        {
+          "word": "skilled",
+          "start_ms": 85640,
+          "end_ms": 85840
+        },
+        {
+          "word": "machinists,",
+          "start_ms": 85840,
+          "end_ms": 86690
+        },
+        {
+          "word": "chemists,",
+          "start_ms": 88880,
+          "end_ms": 88900
+        },
+        {
+          "word": "and",
+          "start_ms": 88900,
+          "end_ms": 88920
+        },
+        {
+          "word": "glassblowers—including",
+          "start_ms": 88900,
+          "end_ms": 88920
+        },
+        {
+          "word": "Lewis",
+          "start_ms": 88900,
+          "end_ms": 89320
+        },
+        {
+          "word": "Latimer,",
+          "start_ms": 89320,
+          "end_ms": 89840
+        },
+        {
+          "word": "who",
+          "start_ms": 90100,
+          "end_ms": 90120
+        },
+        {
+          "word": "later",
+          "start_ms": 90120,
+          "end_ms": 90280
+        },
+        {
+          "word": "patented",
+          "start_ms": 90280,
+          "end_ms": 90620
+        },
+        {
+          "word": "a",
+          "start_ms": 90620,
+          "end_ms": 90840
+        },
+        {
+          "word": "crucial",
+          "start_ms": 90840,
+          "end_ms": 91120
+        },
+        {
+          "word": "carbon-filament",
+          "start_ms": 91120,
+          "end_ms": 91820
+        },
+        {
+          "word": "manufacturing",
+          "start_ms": 92060,
+          "end_ms": 92360
+        },
+        {
+          "word": "process",
+          "start_ms": 92360,
+          "end_ms": 93160
+        },
+        {
+          "word": "that",
+          "start_ms": 93160,
+          "end_ms": 93660
+        },
+        {
+          "word": "made",
+          "start_ms": 93660,
+          "end_ms": 93780
+        },
+        {
+          "word": "bulbs",
+          "start_ms": 93780,
+          "end_ms": 94020
+        },
+        {
+          "word": "far",
+          "start_ms": 94020,
+          "end_ms": 94440
+        },
+        {
+          "word": "more",
+          "start_ms": 94440,
+          "end_ms": 94700
+        },
+        {
+          "word": "durable.",
+          "start_ms": 94700,
+          "end_ms": 95750
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 4,
+      "text": "Edison's real triumph was systemic: combining a high-resistance carbonised bamboo filament, an improved vacuum pump, and a practical power-distribution network that brought affordable light into ordinary streets and parlours.",
+      "start_ms": 96380,
+      "end_ms": 108220,
+      "words": [
+        {
+          "word": "Edison's",
+          "start_ms": 96380,
+          "end_ms": 96560
+        },
+        {
+          "word": "real",
+          "start_ms": 96560,
+          "end_ms": 96720
+        },
+        {
+          "word": "triumph",
+          "start_ms": 96720,
+          "end_ms": 97080
+        },
+        {
+          "word": "was",
+          "start_ms": 97080,
+          "end_ms": 97400
+        },
+        {
+          "word": "systemic:",
+          "start_ms": 97400,
+          "end_ms": 98080
+        },
+        {
+          "word": "combining",
+          "start_ms": 98680,
+          "end_ms": 98980
+        },
+        {
+          "word": "a",
+          "start_ms": 98980,
+          "end_ms": 99140
+        },
+        {
+          "word": "high-resistance",
+          "start_ms": 99140,
+          "end_ms": 99800
+        },
+        {
+          "word": "carbonised",
+          "start_ms": 99800,
+          "end_ms": 100500
+        },
+        {
+          "word": "bamboo",
+          "start_ms": 100500,
+          "end_ms": 100780
+        },
+        {
+          "word": "filament,",
+          "start_ms": 100780,
+          "end_ms": 101420
+        },
+        {
+          "word": "an",
+          "start_ms": 101720,
+          "end_ms": 101820
+        },
+        {
+          "word": "improved",
+          "start_ms": 101820,
+          "end_ms": 102060
+        },
+        {
+          "word": "vacuum",
+          "start_ms": 102060,
+          "end_ms": 102540
+        },
+        {
+          "word": "pump,",
+          "start_ms": 102540,
+          "end_ms": 102980
+        },
+        {
+          "word": "and",
+          "start_ms": 103260,
+          "end_ms": 103360
+        },
+        {
+          "word": "a",
+          "start_ms": 103360,
+          "end_ms": 103420
+        },
+        {
+          "word": "practical",
+          "start_ms": 103420,
+          "end_ms": 103860
+        },
+        {
+          "word": "power-distribution",
+          "start_ms": 103920,
+          "end_ms": 104900
+        },
+        {
+          "word": "network",
+          "start_ms": 104900,
+          "end_ms": 105140
+        },
+        {
+          "word": "that",
+          "start_ms": 105140,
+          "end_ms": 105440
+        },
+        {
+          "word": "brought",
+          "start_ms": 105520,
+          "end_ms": 105620
+        },
+        {
+          "word": "affordable",
+          "start_ms": 105620,
+          "end_ms": 105920
+        },
+        {
+          "word": "light",
+          "start_ms": 105920,
+          "end_ms": 106360
+        },
+        {
+          "word": "into",
+          "start_ms": 106360,
+          "end_ms": 106580
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 106580,
+          "end_ms": 106940
+        },
+        {
+          "word": "streets",
+          "start_ms": 106940,
+          "end_ms": 107480
+        },
+        {
+          "word": "and",
+          "start_ms": 107480,
+          "end_ms": 107720
+        },
+        {
+          "word": "parlours.",
+          "start_ms": 107720,
+          "end_ms": 108220
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "The telephone tells an even sharper story of simultaneous arrival.",
+      "start_ms": 109600,
+      "end_ms": 112820,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 109600,
+          "end_ms": 109620
+        },
+        {
+          "word": "telephone",
+          "start_ms": 109740,
+          "end_ms": 109960
+        },
+        {
+          "word": "tells",
+          "start_ms": 109960,
+          "end_ms": 110380
+        },
+        {
+          "word": "an",
+          "start_ms": 110380,
+          "end_ms": 110580
+        },
+        {
+          "word": "even",
+          "start_ms": 110580,
+          "end_ms": 110740
+        },
+        {
+          "word": "sharper",
+          "start_ms": 110740,
+          "end_ms": 111080
+        },
+        {
+          "word": "story",
+          "start_ms": 111080,
+          "end_ms": 111500
+        },
+        {
+          "word": "of",
+          "start_ms": 111500,
+          "end_ms": 111640
+        },
+        {
+          "word": "simultaneous",
+          "start_ms": 111640,
+          "end_ms": 112040
+        },
+        {
+          "word": "arrival.",
+          "start_ms": 112040,
+          "end_ms": 112820
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "On 14 February 1876, Alexander Graham Bell's lawyer filed a telephone patent application in Washington, D.C.—just hours before rival inventor Elisha Gray submitted a formal caveat describing a strikingly similar liquid-transmitter design on the exact same day.",
+      "start_ms": 113860,
+      "end_ms": 131100,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 113860,
+          "end_ms": 113880
+        },
+        {
+          "word": "14",
+          "start_ms": 113860,
+          "end_ms": 114120
+        },
+        {
+          "word": "February",
+          "start_ms": 114120,
+          "end_ms": 114720
+        },
+        {
+          "word": "1876,",
+          "start_ms": 114720,
+          "end_ms": 116220
+        },
+        {
+          "word": "Alexander",
+          "start_ms": 116620,
+          "end_ms": 116940
+        },
+        {
+          "word": "Graham",
+          "start_ms": 116940,
+          "end_ms": 117340
+        },
+        {
+          "word": "Bell's",
+          "start_ms": 117340,
+          "end_ms": 117680
+        },
+        {
+          "word": "lawyer",
+          "start_ms": 117680,
+          "end_ms": 117960
+        },
+        {
+          "word": "filed",
+          "start_ms": 117960,
+          "end_ms": 118340
+        },
+        {
+          "word": "a",
+          "start_ms": 118340,
+          "end_ms": 118520
+        },
+        {
+          "word": "telephone",
+          "start_ms": 118520,
+          "end_ms": 118980
+        },
+        {
+          "word": "patent",
+          "start_ms": 118980,
+          "end_ms": 119200
+        },
+        {
+          "word": "application",
+          "start_ms": 119200,
+          "end_ms": 119720
+        },
+        {
+          "word": "in",
+          "start_ms": 119720,
+          "end_ms": 120020
+        },
+        {
+          "word": "Washington,",
+          "start_ms": 120020,
+          "end_ms": 120620
+        },
+        {
+          "word": "D.C.—just",
+          "start_ms": 120630,
+          "end_ms": 121780
+        },
+        {
+          "word": "hours",
+          "start_ms": 121780,
+          "end_ms": 122220
+        },
+        {
+          "word": "before",
+          "start_ms": 122220,
+          "end_ms": 122680
+        },
+        {
+          "word": "rival",
+          "start_ms": 122680,
+          "end_ms": 123020
+        },
+        {
+          "word": "inventor",
+          "start_ms": 123020,
+          "end_ms": 123520
+        },
+        {
+          "word": "Elisha",
+          "start_ms": 123520,
+          "end_ms": 124100
+        },
+        {
+          "word": "Gray",
+          "start_ms": 124100,
+          "end_ms": 124280
+        },
+        {
+          "word": "submitted",
+          "start_ms": 124300,
+          "end_ms": 125100
+        },
+        {
+          "word": "a",
+          "start_ms": 125100,
+          "end_ms": 125300
+        },
+        {
+          "word": "formal",
+          "start_ms": 125300,
+          "end_ms": 125520
+        },
+        {
+          "word": "caveat",
+          "start_ms": 125520,
+          "end_ms": 125960
+        },
+        {
+          "word": "describing",
+          "start_ms": 126420,
+          "end_ms": 126520
+        },
+        {
+          "word": "a",
+          "start_ms": 126520,
+          "end_ms": 126820
+        },
+        {
+          "word": "strikingly",
+          "start_ms": 126820,
+          "end_ms": 127140
+        },
+        {
+          "word": "similar",
+          "start_ms": 127140,
+          "end_ms": 127760
+        },
+        {
+          "word": "liquid-transmitter",
+          "start_ms": 128070,
+          "end_ms": 128920
+        },
+        {
+          "word": "design",
+          "start_ms": 128920,
+          "end_ms": 129260
+        },
+        {
+          "word": "on",
+          "start_ms": 129760,
+          "end_ms": 129860
+        },
+        {
+          "word": "the",
+          "start_ms": 129860,
+          "end_ms": 129980
+        },
+        {
+          "word": "exact",
+          "start_ms": 129980,
+          "end_ms": 130160
+        },
+        {
+          "word": "same",
+          "start_ms": 130160,
+          "end_ms": 130640
+        },
+        {
+          "word": "day.",
+          "start_ms": 130640,
+          "end_ms": 131100
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 5,
+      "text": "Years earlier, Italian-American inventor Antonio Meucci had already built voice-transmitting devices in New York, yet lacked the money to renew his patent filing.",
+      "start_ms": 132000,
+      "end_ms": 140320,
+      "words": [
+        {
+          "word": "Years",
+          "start_ms": 132000,
+          "end_ms": 132160
+        },
+        {
+          "word": "earlier,",
+          "start_ms": 132160,
+          "end_ms": 132720
+        },
+        {
+          "word": "Italian-American",
+          "start_ms": 133180,
+          "end_ms": 133660
+        },
+        {
+          "word": "inventor",
+          "start_ms": 133660,
+          "end_ms": 134140
+        },
+        {
+          "word": "Antonio",
+          "start_ms": 134140,
+          "end_ms": 134600
+        },
+        {
+          "word": "Meucci",
+          "start_ms": 134600,
+          "end_ms": 135100
+        },
+        {
+          "word": "had",
+          "start_ms": 135120,
+          "end_ms": 135480
+        },
+        {
+          "word": "already",
+          "start_ms": 135480,
+          "end_ms": 135660
+        },
+        {
+          "word": "built",
+          "start_ms": 135660,
+          "end_ms": 136000
+        },
+        {
+          "word": "voice-transmitting",
+          "start_ms": 136000,
+          "end_ms": 136760
+        },
+        {
+          "word": "devices",
+          "start_ms": 136760,
+          "end_ms": 137020
+        },
+        {
+          "word": "in",
+          "start_ms": 137020,
+          "end_ms": 137400
+        },
+        {
+          "word": "New",
+          "start_ms": 137400,
+          "end_ms": 137540
+        },
+        {
+          "word": "York,",
+          "start_ms": 137540,
+          "end_ms": 137840
+        },
+        {
+          "word": "yet",
+          "start_ms": 138380,
+          "end_ms": 138480
+        },
+        {
+          "word": "lacked",
+          "start_ms": 138480,
+          "end_ms": 138660
+        },
+        {
+          "word": "the",
+          "start_ms": 138660,
+          "end_ms": 138880
+        },
+        {
+          "word": "money",
+          "start_ms": 138880,
+          "end_ms": 139080
+        },
+        {
+          "word": "to",
+          "start_ms": 139180,
+          "end_ms": 139280
+        },
+        {
+          "word": "renew",
+          "start_ms": 139280,
+          "end_ms": 139480
+        },
+        {
+          "word": "his",
+          "start_ms": 139480,
+          "end_ms": 139680
+        },
+        {
+          "word": "patent",
+          "start_ms": 139680,
+          "end_ms": 139940
+        },
+        {
+          "word": "filing.",
+          "start_ms": 139940,
+          "end_ms": 140320
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "How could several people working miles apart hit upon the same breakthrough almost at once?",
+      "start_ms": 141300,
+      "end_ms": 146040,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 141300,
+          "end_ms": 141420
+        },
+        {
+          "word": "could",
+          "start_ms": 141420,
+          "end_ms": 141600
+        },
+        {
+          "word": "several",
+          "start_ms": 141600,
+          "end_ms": 142000
+        },
+        {
+          "word": "people",
+          "start_ms": 142000,
+          "end_ms": 142440
+        },
+        {
+          "word": "working",
+          "start_ms": 142560,
+          "end_ms": 142860
+        },
+        {
+          "word": "miles",
+          "start_ms": 142860,
+          "end_ms": 143200
+        },
+        {
+          "word": "apart",
+          "start_ms": 143200,
+          "end_ms": 143600
+        },
+        {
+          "word": "hit",
+          "start_ms": 144080,
+          "end_ms": 144180
+        },
+        {
+          "word": "upon",
+          "start_ms": 144180,
+          "end_ms": 144400
+        },
+        {
+          "word": "the",
+          "start_ms": 144400,
+          "end_ms": 144560
+        },
+        {
+          "word": "same",
+          "start_ms": 144560,
+          "end_ms": 144740
+        },
+        {
+          "word": "breakthrough",
+          "start_ms": 144740,
+          "end_ms": 145040
+        },
+        {
+          "word": "almost",
+          "start_ms": 145040,
+          "end_ms": 145580
+        },
+        {
+          "word": "at",
+          "start_ms": 145580,
+          "end_ms": 145740
+        },
+        {
+          "word": "once?",
+          "start_ms": 145740,
+          "end_ms": 146040
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 6,
+      "text": "Historians of science call this 'multiple discovery.'",
+      "start_ms": 147060,
+      "end_ms": 149220,
+      "words": [
+        {
+          "word": "Historians",
+          "start_ms": 147060,
+          "end_ms": 147340
+        },
+        {
+          "word": "of",
+          "start_ms": 147340,
+          "end_ms": 147500
+        },
+        {
+          "word": "science",
+          "start_ms": 147500,
+          "end_ms": 147720
+        },
+        {
+          "word": "call",
+          "start_ms": 147720,
+          "end_ms": 148020
+        },
+        {
+          "word": "this",
+          "start_ms": 148020,
+          "end_ms": 148200
+        },
+        {
+          "word": "'multiple",
+          "start_ms": 148200,
+          "end_ms": 148520
+        },
+        {
+          "word": "discovery.'",
+          "start_ms": 148520,
+          "end_ms": 149220
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 6,
+      "text": "Once the underlying ingredients exist in the shared environment—reliable batteries, electromagnets, telegraph wires, and growing demand for faster business communication—the next step becomes almost ripe for plucking.",
+      "start_ms": 150160,
+      "end_ms": 162330,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 150160,
+          "end_ms": 150200
+        },
+        {
+          "word": "the",
+          "start_ms": 150200,
+          "end_ms": 150380
+        },
+        {
+          "word": "underlying",
+          "start_ms": 150380,
+          "end_ms": 150780
+        },
+        {
+          "word": "ingredients",
+          "start_ms": 150780,
+          "end_ms": 151180
+        },
+        {
+          "word": "exist",
+          "start_ms": 151180,
+          "end_ms": 151680
+        },
+        {
+          "word": "in",
+          "start_ms": 151680,
+          "end_ms": 151920
+        },
+        {
+          "word": "the",
+          "start_ms": 151920,
+          "end_ms": 152000
+        },
+        {
+          "word": "shared",
+          "start_ms": 152000,
+          "end_ms": 152160
+        },
+        {
+          "word": "environment—reliable",
+          "start_ms": 152160,
+          "end_ms": 153540
+        },
+        {
+          "word": "batteries,",
+          "start_ms": 153540,
+          "end_ms": 154460
+        },
+        {
+          "word": "electromagnets,",
+          "start_ms": 154540,
+          "end_ms": 155700
+        },
+        {
+          "word": "telegraph",
+          "start_ms": 155700,
+          "end_ms": 155820
+        },
+        {
+          "word": "wires,",
+          "start_ms": 155820,
+          "end_ms": 156940
+        },
+        {
+          "word": "and",
+          "start_ms": 156940,
+          "end_ms": 156960
+        },
+        {
+          "word": "growing",
+          "start_ms": 156940,
+          "end_ms": 157180
+        },
+        {
+          "word": "demand",
+          "start_ms": 157180,
+          "end_ms": 157560
+        },
+        {
+          "word": "for",
+          "start_ms": 157560,
+          "end_ms": 157820
+        },
+        {
+          "word": "faster",
+          "start_ms": 157920,
+          "end_ms": 158040
+        },
+        {
+          "word": "business",
+          "start_ms": 158040,
+          "end_ms": 158380
+        },
+        {
+          "word": "communication—the",
+          "start_ms": 158380,
+          "end_ms": 159030
+        },
+        {
+          "word": "next",
+          "start_ms": 159700,
+          "end_ms": 159840
+        },
+        {
+          "word": "step",
+          "start_ms": 159840,
+          "end_ms": 160140
+        },
+        {
+          "word": "becomes",
+          "start_ms": 160360,
+          "end_ms": 160460
+        },
+        {
+          "word": "almost",
+          "start_ms": 160460,
+          "end_ms": 161020
+        },
+        {
+          "word": "ripe",
+          "start_ms": 161020,
+          "end_ms": 161340
+        },
+        {
+          "word": "for",
+          "start_ms": 161340,
+          "end_ms": 161580
+        },
+        {
+          "word": "plucking.",
+          "start_ms": 161580,
+          "end_ms": 162330
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 6,
+      "text": "Several sharp minds standing on the same shoulders inevitably reach for the same fruit.",
+      "start_ms": 163000,
+      "end_ms": 167840,
+      "words": [
+        {
+          "word": "Several",
+          "start_ms": 163000,
+          "end_ms": 163220
+        },
+        {
+          "word": "sharp",
+          "start_ms": 163220,
+          "end_ms": 163520
+        },
+        {
+          "word": "minds",
+          "start_ms": 163520,
+          "end_ms": 163780
+        },
+        {
+          "word": "standing",
+          "start_ms": 163780,
+          "end_ms": 164140
+        },
+        {
+          "word": "on",
+          "start_ms": 164140,
+          "end_ms": 164380
+        },
+        {
+          "word": "the",
+          "start_ms": 164380,
+          "end_ms": 164460
+        },
+        {
+          "word": "same",
+          "start_ms": 164460,
+          "end_ms": 164660
+        },
+        {
+          "word": "shoulders",
+          "start_ms": 164660,
+          "end_ms": 165060
+        },
+        {
+          "word": "inevitably",
+          "start_ms": 165060,
+          "end_ms": 165760
+        },
+        {
+          "word": "reach",
+          "start_ms": 165760,
+          "end_ms": 166340
+        },
+        {
+          "word": "for",
+          "start_ms": 166340,
+          "end_ms": 166580
+        },
+        {
+          "word": "the",
+          "start_ms": 166580,
+          "end_ms": 166660
+        },
+        {
+          "word": "same",
+          "start_ms": 166660,
+          "end_ms": 166840
+        },
+        {
+          "word": "fruit.",
+          "start_ms": 166840,
+          "end_ms": 167840
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 7,
+      "text": "Even medical miracles rarely belong to one pair of hands.",
+      "start_ms": 168120,
+      "end_ms": 170660,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 168120,
+          "end_ms": 168140
+        },
+        {
+          "word": "medical",
+          "start_ms": 168140,
+          "end_ms": 168400
+        },
+        {
+          "word": "miracles",
+          "start_ms": 168400,
+          "end_ms": 168760
+        },
+        {
+          "word": "rarely",
+          "start_ms": 168760,
+          "end_ms": 169160
+        },
+        {
+          "word": "belong",
+          "start_ms": 169160,
+          "end_ms": 169580
+        },
+        {
+          "word": "to",
+          "start_ms": 169580,
+          "end_ms": 169800
+        },
+        {
+          "word": "one",
+          "start_ms": 169800,
+          "end_ms": 170000
+        },
+        {
+          "word": "pair",
+          "start_ms": 170000,
+          "end_ms": 170240
+        },
+        {
+          "word": "of",
+          "start_ms": 170240,
+          "end_ms": 170380
+        },
+        {
+          "word": "hands.",
+          "start_ms": 170380,
+          "end_ms": 170660
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 7,
+      "text": "In 1928, Scottish bacteriologist Alexander Fleming famously noticed mould killing bacteria on a forgotten Petri dish in London.",
+      "start_ms": 171440,
+      "end_ms": 178900,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 171440,
+          "end_ms": 171540
+        },
+        {
+          "word": "1928,",
+          "start_ms": 171540,
+          "end_ms": 172340
+        },
+        {
+          "word": "Scottish",
+          "start_ms": 172800,
+          "end_ms": 172940
+        },
+        {
+          "word": "bacteriologist",
+          "start_ms": 172940,
+          "end_ms": 173820
+        },
+        {
+          "word": "Alexander",
+          "start_ms": 173820,
+          "end_ms": 174100
+        },
+        {
+          "word": "Fleming",
+          "start_ms": 174100,
+          "end_ms": 174640
+        },
+        {
+          "word": "famously",
+          "start_ms": 174640,
+          "end_ms": 175380
+        },
+        {
+          "word": "noticed",
+          "start_ms": 175560,
+          "end_ms": 175840
+        },
+        {
+          "word": "mould",
+          "start_ms": 175840,
+          "end_ms": 176120
+        },
+        {
+          "word": "killing",
+          "start_ms": 176120,
+          "end_ms": 176500
+        },
+        {
+          "word": "bacteria",
+          "start_ms": 176500,
+          "end_ms": 177000
+        },
+        {
+          "word": "on",
+          "start_ms": 177000,
+          "end_ms": 177460
+        },
+        {
+          "word": "a",
+          "start_ms": 177460,
+          "end_ms": 177520
+        },
+        {
+          "word": "forgotten",
+          "start_ms": 177580,
+          "end_ms": 177760
+        },
+        {
+          "word": "Petri",
+          "start_ms": 177760,
+          "end_ms": 178200
+        },
+        {
+          "word": "dish",
+          "start_ms": 178200,
+          "end_ms": 178360
+        },
+        {
+          "word": "in",
+          "start_ms": 178360,
+          "end_ms": 178500
+        },
+        {
+          "word": "London.",
+          "start_ms": 178500,
+          "end_ms": 178900
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 7,
+      "text": "Yet Fleming struggled to purify the unstable substance and eventually set the project aside.",
+      "start_ms": 179620,
+      "end_ms": 184060,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 179620,
+          "end_ms": 179720
+        },
+        {
+          "word": "Fleming",
+          "start_ms": 179720,
+          "end_ms": 180080
+        },
+        {
+          "word": "struggled",
+          "start_ms": 180080,
+          "end_ms": 180480
+        },
+        {
+          "word": "to",
+          "start_ms": 180480,
+          "end_ms": 180740
+        },
+        {
+          "word": "purify",
+          "start_ms": 180740,
+          "end_ms": 181160
+        },
+        {
+          "word": "the",
+          "start_ms": 181160,
+          "end_ms": 181340
+        },
+        {
+          "word": "unstable",
+          "start_ms": 181340,
+          "end_ms": 181460
+        },
+        {
+          "word": "substance",
+          "start_ms": 181460,
+          "end_ms": 182040
+        },
+        {
+          "word": "and",
+          "start_ms": 182040,
+          "end_ms": 182380
+        },
+        {
+          "word": "eventually",
+          "start_ms": 182380,
+          "end_ms": 182860
+        },
+        {
+          "word": "set",
+          "start_ms": 182860,
+          "end_ms": 183220
+        },
+        {
+          "word": "the",
+          "start_ms": 183220,
+          "end_ms": 183320
+        },
+        {
+          "word": "project",
+          "start_ms": 183320,
+          "end_ms": 183620
+        },
+        {
+          "word": "aside.",
+          "start_ms": 183620,
+          "end_ms": 184060
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 7,
+      "text": "For over a decade, penicillin remained a laboratory curiosity rather than a medicine.",
+      "start_ms": 184860,
+      "end_ms": 189080,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 184860,
+          "end_ms": 184960
+        },
+        {
+          "word": "over",
+          "start_ms": 184960,
+          "end_ms": 185140
+        },
+        {
+          "word": "a",
+          "start_ms": 185140,
+          "end_ms": 185320
+        },
+        {
+          "word": "decade,",
+          "start_ms": 185320,
+          "end_ms": 185770
+        },
+        {
+          "word": "penicillin",
+          "start_ms": 185980,
+          "end_ms": 186240
+        },
+        {
+          "word": "remained",
+          "start_ms": 186240,
+          "end_ms": 186600
+        },
+        {
+          "word": "a",
+          "start_ms": 186600,
+          "end_ms": 186740
+        },
+        {
+          "word": "laboratory",
+          "start_ms": 186740,
+          "end_ms": 187080
+        },
+        {
+          "word": "curiosity",
+          "start_ms": 187080,
+          "end_ms": 187620
+        },
+        {
+          "word": "rather",
+          "start_ms": 187620,
+          "end_ms": 188260
+        },
+        {
+          "word": "than",
+          "start_ms": 188260,
+          "end_ms": 188580
+        },
+        {
+          "word": "a",
+          "start_ms": 188580,
+          "end_ms": 188660
+        },
+        {
+          "word": "medicine.",
+          "start_ms": 188660,
+          "end_ms": 189080
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 8,
+      "text": "It took an Oxford team led by Howard Florey and Ernst Chain—working alongside biochemist Norman Heatley, who improvised bedpans and ceramic vessels to culture mould during wartime shortages—to purify penicillin and prove it could save human lives in 1941.",
+      "start_ms": 189820,
+      "end_ms": 205600,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 189820,
+          "end_ms": 189920
+        },
+        {
+          "word": "took",
+          "start_ms": 189920,
+          "end_ms": 190040
+        },
+        {
+          "word": "an",
+          "start_ms": 190040,
+          "end_ms": 190140
+        },
+        {
+          "word": "Oxford",
+          "start_ms": 190140,
+          "end_ms": 190300
+        },
+        {
+          "word": "team",
+          "start_ms": 190300,
+          "end_ms": 190680
+        },
+        {
+          "word": "led",
+          "start_ms": 190680,
+          "end_ms": 190920
+        },
+        {
+          "word": "by",
+          "start_ms": 190920,
+          "end_ms": 191120
+        },
+        {
+          "word": "Howard",
+          "start_ms": 191120,
+          "end_ms": 191380
+        },
+        {
+          "word": "Florey",
+          "start_ms": 191380,
+          "end_ms": 191980
+        },
+        {
+          "word": "and",
+          "start_ms": 191980,
+          "end_ms": 192080
+        },
+        {
+          "word": "Ernst",
+          "start_ms": 192080,
+          "end_ms": 192260
+        },
+        {
+          "word": "Chain—working",
+          "start_ms": 192260,
+          "end_ms": 193340
+        },
+        {
+          "word": "alongside",
+          "start_ms": 193340,
+          "end_ms": 193800
+        },
+        {
+          "word": "biochemist",
+          "start_ms": 193800,
+          "end_ms": 194700
+        },
+        {
+          "word": "Norman",
+          "start_ms": 194700,
+          "end_ms": 194960
+        },
+        {
+          "word": "Heatley,",
+          "start_ms": 194960,
+          "end_ms": 195620
+        },
+        {
+          "word": "who",
+          "start_ms": 196060,
+          "end_ms": 196140
+        },
+        {
+          "word": "improvised",
+          "start_ms": 196140,
+          "end_ms": 196400
+        },
+        {
+          "word": "bedpans",
+          "start_ms": 196400,
+          "end_ms": 197160
+        },
+        {
+          "word": "and",
+          "start_ms": 197160,
+          "end_ms": 197280
+        },
+        {
+          "word": "ceramic",
+          "start_ms": 197280,
+          "end_ms": 197600
+        },
+        {
+          "word": "vessels",
+          "start_ms": 197600,
+          "end_ms": 197920
+        },
+        {
+          "word": "to",
+          "start_ms": 197920,
+          "end_ms": 198280
+        },
+        {
+          "word": "culture",
+          "start_ms": 198280,
+          "end_ms": 198500
+        },
+        {
+          "word": "mould",
+          "start_ms": 198500,
+          "end_ms": 198800
+        },
+        {
+          "word": "during",
+          "start_ms": 198800,
+          "end_ms": 199140
+        },
+        {
+          "word": "wartime",
+          "start_ms": 199140,
+          "end_ms": 199400
+        },
+        {
+          "word": "shortages—to",
+          "start_ms": 199400,
+          "end_ms": 200880
+        },
+        {
+          "word": "purify",
+          "start_ms": 200880,
+          "end_ms": 201240
+        },
+        {
+          "word": "penicillin",
+          "start_ms": 201240,
+          "end_ms": 201800
+        },
+        {
+          "word": "and",
+          "start_ms": 201800,
+          "end_ms": 202020
+        },
+        {
+          "word": "prove",
+          "start_ms": 202020,
+          "end_ms": 202280
+        },
+        {
+          "word": "it",
+          "start_ms": 202280,
+          "end_ms": 202520
+        },
+        {
+          "word": "could",
+          "start_ms": 202520,
+          "end_ms": 202640
+        },
+        {
+          "word": "save",
+          "start_ms": 202660,
+          "end_ms": 202900
+        },
+        {
+          "word": "human",
+          "start_ms": 202900,
+          "end_ms": 203220
+        },
+        {
+          "word": "lives",
+          "start_ms": 203220,
+          "end_ms": 203500
+        },
+        {
+          "word": "in",
+          "start_ms": 203500,
+          "end_ms": 203680
+        },
+        {
+          "word": "1941.",
+          "start_ms": 203680,
+          "end_ms": 205600
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 8,
+      "text": "Then American agricultural researchers in Peoria, Illinois—especially Mary Hunt, who found a hyper-productive strain growing on a mouldy cantaloupe at a local market—cracked the puzzle of mass production in time for World War II hospitals.",
+      "start_ms": 205600,
+      "end_ms": 217600,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 205600,
+          "end_ms": 205620
+        },
+        {
+          "word": "American",
+          "start_ms": 205600,
+          "end_ms": 206120
+        },
+        {
+          "word": "agricultural",
+          "start_ms": 206120,
+          "end_ms": 206640
+        },
+        {
+          "word": "researchers",
+          "start_ms": 206640,
+          "end_ms": 207380
+        },
+        {
+          "word": "in",
+          "start_ms": 207380,
+          "end_ms": 207600
+        },
+        {
+          "word": "Peoria,",
+          "start_ms": 207600,
+          "end_ms": 208180
+        },
+        {
+          "word": "Illinois—especially",
+          "start_ms": 209100,
+          "end_ms": 209200
+        },
+        {
+          "word": "Mary",
+          "start_ms": 209200,
+          "end_ms": 209700
+        },
+        {
+          "word": "Hunt,",
+          "start_ms": 209700,
+          "end_ms": 210300
+        },
+        {
+          "word": "who",
+          "start_ms": 210300,
+          "end_ms": 210320
+        },
+        {
+          "word": "found",
+          "start_ms": 210320,
+          "end_ms": 210520
+        },
+        {
+          "word": "a",
+          "start_ms": 210520,
+          "end_ms": 210700
+        },
+        {
+          "word": "hyper-productive",
+          "start_ms": 210700,
+          "end_ms": 211300
+        },
+        {
+          "word": "strain",
+          "start_ms": 211300,
+          "end_ms": 211780
+        },
+        {
+          "word": "growing",
+          "start_ms": 211780,
+          "end_ms": 212120
+        },
+        {
+          "word": "on",
+          "start_ms": 212120,
+          "end_ms": 212360
+        },
+        {
+          "word": "a",
+          "start_ms": 212360,
+          "end_ms": 212440
+        },
+        {
+          "word": "mouldy",
+          "start_ms": 212440,
+          "end_ms": 212800
+        },
+        {
+          "word": "cantaloupe",
+          "start_ms": 212840,
+          "end_ms": 213340
+        },
+        {
+          "word": "at",
+          "start_ms": 213340,
+          "end_ms": 213420
+        },
+        {
+          "word": "a",
+          "start_ms": 213420,
+          "end_ms": 213500
+        },
+        {
+          "word": "local",
+          "start_ms": 213500,
+          "end_ms": 213600
+        },
+        {
+          "word": "market—cracked",
+          "start_ms": 213600,
+          "end_ms": 214940
+        },
+        {
+          "word": "the",
+          "start_ms": 214960,
+          "end_ms": 215060
+        },
+        {
+          "word": "puzzle",
+          "start_ms": 215060,
+          "end_ms": 215300
+        },
+        {
+          "word": "of",
+          "start_ms": 215300,
+          "end_ms": 215500
+        },
+        {
+          "word": "mass",
+          "start_ms": 215500,
+          "end_ms": 215680
+        },
+        {
+          "word": "production",
+          "start_ms": 215680,
+          "end_ms": 215900
+        },
+        {
+          "word": "in",
+          "start_ms": 215900,
+          "end_ms": 216280
+        },
+        {
+          "word": "time",
+          "start_ms": 216280,
+          "end_ms": 216480
+        },
+        {
+          "word": "for",
+          "start_ms": 216480,
+          "end_ms": 216700
+        },
+        {
+          "word": "World",
+          "start_ms": 216760,
+          "end_ms": 216880
+        },
+        {
+          "word": "War",
+          "start_ms": 216880,
+          "end_ms": 217100
+        },
+        {
+          "word": "II",
+          "start_ms": 217100,
+          "end_ms": 217320
+        },
+        {
+          "word": "hospitals.",
+          "start_ms": 217320,
+          "end_ms": 217600
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 8,
+      "text": "Without Fleming there was no spark; without Florey, Chain, Heatley, and industrial microbiologists, there was no cure.",
+      "start_ms": 218660,
+      "end_ms": 225520,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 218660,
+          "end_ms": 218760
+        },
+        {
+          "word": "Fleming",
+          "start_ms": 218760,
+          "end_ms": 219060
+        },
+        {
+          "word": "there",
+          "start_ms": 219060,
+          "end_ms": 219480
+        },
+        {
+          "word": "was",
+          "start_ms": 219480,
+          "end_ms": 219580
+        },
+        {
+          "word": "no",
+          "start_ms": 219580,
+          "end_ms": 219700
+        },
+        {
+          "word": "spark;",
+          "start_ms": 219700,
+          "end_ms": 220600
+        },
+        {
+          "word": "without",
+          "start_ms": 220660,
+          "end_ms": 220820
+        },
+        {
+          "word": "Florey,",
+          "start_ms": 220820,
+          "end_ms": 221570
+        },
+        {
+          "word": "Chain,",
+          "start_ms": 221640,
+          "end_ms": 222200
+        },
+        {
+          "word": "Heatley,",
+          "start_ms": 222200,
+          "end_ms": 222740
+        },
+        {
+          "word": "and",
+          "start_ms": 222760,
+          "end_ms": 222780
+        },
+        {
+          "word": "industrial",
+          "start_ms": 222760,
+          "end_ms": 223040
+        },
+        {
+          "word": "microbiologists,",
+          "start_ms": 223040,
+          "end_ms": 223740
+        },
+        {
+          "word": "there",
+          "start_ms": 224680,
+          "end_ms": 224700
+        },
+        {
+          "word": "was",
+          "start_ms": 224700,
+          "end_ms": 224820
+        },
+        {
+          "word": "no",
+          "start_ms": 224820,
+          "end_ms": 225020
+        },
+        {
+          "word": "cure.",
+          "start_ms": 225020,
+          "end_ms": 225520
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 9,
+      "text": "Look at modern technology and the myth of the lone inventor collapses altogether.",
+      "start_ms": 226240,
+      "end_ms": 230260,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 226240,
+          "end_ms": 226360
+        },
+        {
+          "word": "at",
+          "start_ms": 226360,
+          "end_ms": 226460
+        },
+        {
+          "word": "modern",
+          "start_ms": 226460,
+          "end_ms": 226600
+        },
+        {
+          "word": "technology",
+          "start_ms": 226600,
+          "end_ms": 227020
+        },
+        {
+          "word": "and",
+          "start_ms": 227020,
+          "end_ms": 227480
+        },
+        {
+          "word": "the",
+          "start_ms": 227480,
+          "end_ms": 227640
+        },
+        {
+          "word": "myth",
+          "start_ms": 227640,
+          "end_ms": 227820
+        },
+        {
+          "word": "of",
+          "start_ms": 227820,
+          "end_ms": 228000
+        },
+        {
+          "word": "the",
+          "start_ms": 228000,
+          "end_ms": 228100
+        },
+        {
+          "word": "lone",
+          "start_ms": 228100,
+          "end_ms": 228340
+        },
+        {
+          "word": "inventor",
+          "start_ms": 228340,
+          "end_ms": 228740
+        },
+        {
+          "word": "collapses",
+          "start_ms": 228740,
+          "end_ms": 229260
+        },
+        {
+          "word": "altogether.",
+          "start_ms": 229260,
+          "end_ms": 230260
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 9,
+      "text": "Who invented the internet?",
+      "start_ms": 231000,
+      "end_ms": 231940,
+      "words": [
+        {
+          "word": "Who",
+          "start_ms": 231000,
+          "end_ms": 231020
+        },
+        {
+          "word": "invented",
+          "start_ms": 231000,
+          "end_ms": 231300
+        },
+        {
+          "word": "the",
+          "start_ms": 231300,
+          "end_ms": 231560
+        },
+        {
+          "word": "internet?",
+          "start_ms": 231560,
+          "end_ms": 231940
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 9,
+      "text": "Packet switching emerged independently from Paul Baran in the United States and Donald Davies in Britain; Vint Cerf and Bob Kahn designed the TCP/IP protocols; Tim Berners-Lee created the World Wide Web at CERN; and thousands of unnamed engineers laid undersea fibre-optic cables and wrote open-source software.",
+      "start_ms": 232780,
+      "end_ms": 252000,
+      "words": [
+        {
+          "word": "Packet",
+          "start_ms": 232780,
+          "end_ms": 233040
+        },
+        {
+          "word": "switching",
+          "start_ms": 233040,
+          "end_ms": 233240
+        },
+        {
+          "word": "emerged",
+          "start_ms": 233240,
+          "end_ms": 233680
+        },
+        {
+          "word": "independently",
+          "start_ms": 233680,
+          "end_ms": 234460
+        },
+        {
+          "word": "from",
+          "start_ms": 234460,
+          "end_ms": 234980
+        },
+        {
+          "word": "Paul",
+          "start_ms": 234980,
+          "end_ms": 235380
+        },
+        {
+          "word": "Baran",
+          "start_ms": 235380,
+          "end_ms": 235780
+        },
+        {
+          "word": "in",
+          "start_ms": 235780,
+          "end_ms": 236120
+        },
+        {
+          "word": "the",
+          "start_ms": 236120,
+          "end_ms": 236220
+        },
+        {
+          "word": "United",
+          "start_ms": 236220,
+          "end_ms": 236400
+        },
+        {
+          "word": "States",
+          "start_ms": 236400,
+          "end_ms": 236840
+        },
+        {
+          "word": "and",
+          "start_ms": 236840,
+          "end_ms": 237400
+        },
+        {
+          "word": "Donald",
+          "start_ms": 237400,
+          "end_ms": 237700
+        },
+        {
+          "word": "Davies",
+          "start_ms": 237700,
+          "end_ms": 238080
+        },
+        {
+          "word": "in",
+          "start_ms": 238080,
+          "end_ms": 238380
+        },
+        {
+          "word": "Britain;",
+          "start_ms": 239240,
+          "end_ms": 239340
+        },
+        {
+          "word": "Vint",
+          "start_ms": 239340,
+          "end_ms": 239520
+        },
+        {
+          "word": "Cerf",
+          "start_ms": 239520,
+          "end_ms": 239980
+        },
+        {
+          "word": "and",
+          "start_ms": 240000,
+          "end_ms": 240100
+        },
+        {
+          "word": "Bob",
+          "start_ms": 240100,
+          "end_ms": 240280
+        },
+        {
+          "word": "Kahn",
+          "start_ms": 240280,
+          "end_ms": 240580
+        },
+        {
+          "word": "designed",
+          "start_ms": 240580,
+          "end_ms": 241040
+        },
+        {
+          "word": "the",
+          "start_ms": 241040,
+          "end_ms": 241360
+        },
+        {
+          "word": "TCP/IP",
+          "start_ms": 241520,
+          "end_ms": 242270
+        },
+        {
+          "word": "protocols;",
+          "start_ms": 243120,
+          "end_ms": 243820
+        },
+        {
+          "word": "Tim",
+          "start_ms": 243820,
+          "end_ms": 243840
+        },
+        {
+          "word": "Berners-Lee",
+          "start_ms": 243820,
+          "end_ms": 244320
+        },
+        {
+          "word": "created",
+          "start_ms": 244320,
+          "end_ms": 244740
+        },
+        {
+          "word": "the",
+          "start_ms": 244740,
+          "end_ms": 244900
+        },
+        {
+          "word": "World",
+          "start_ms": 244900,
+          "end_ms": 245080
+        },
+        {
+          "word": "Wide",
+          "start_ms": 245080,
+          "end_ms": 245320
+        },
+        {
+          "word": "Web",
+          "start_ms": 245320,
+          "end_ms": 245600
+        },
+        {
+          "word": "at",
+          "start_ms": 245600,
+          "end_ms": 245740
+        },
+        {
+          "word": "CERN;",
+          "start_ms": 245740,
+          "end_ms": 246660
+        },
+        {
+          "word": "and",
+          "start_ms": 246660,
+          "end_ms": 246700
+        },
+        {
+          "word": "thousands",
+          "start_ms": 246700,
+          "end_ms": 247080
+        },
+        {
+          "word": "of",
+          "start_ms": 247080,
+          "end_ms": 247440
+        },
+        {
+          "word": "unnamed",
+          "start_ms": 247440,
+          "end_ms": 247740
+        },
+        {
+          "word": "engineers",
+          "start_ms": 247740,
+          "end_ms": 248280
+        },
+        {
+          "word": "laid",
+          "start_ms": 248280,
+          "end_ms": 248880
+        },
+        {
+          "word": "undersea",
+          "start_ms": 248880,
+          "end_ms": 249460
+        },
+        {
+          "word": "fibre-optic",
+          "start_ms": 249460,
+          "end_ms": 250120
+        },
+        {
+          "word": "cables",
+          "start_ms": 250300,
+          "end_ms": 250400
+        },
+        {
+          "word": "and",
+          "start_ms": 250400,
+          "end_ms": 250800
+        },
+        {
+          "word": "wrote",
+          "start_ms": 250800,
+          "end_ms": 251100
+        },
+        {
+          "word": "open-source",
+          "start_ms": 251100,
+          "end_ms": 251640
+        },
+        {
+          "word": "software.",
+          "start_ms": 251640,
+          "end_ms": 252000
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 10,
+      "text": "Why do we still cling to single-name credit?",
+      "start_ms": 253340,
+      "end_ms": 255420,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 253340,
+          "end_ms": 253440
+        },
+        {
+          "word": "do",
+          "start_ms": 253440,
+          "end_ms": 253500
+        },
+        {
+          "word": "we",
+          "start_ms": 253500,
+          "end_ms": 253580
+        },
+        {
+          "word": "still",
+          "start_ms": 253580,
+          "end_ms": 253800
+        },
+        {
+          "word": "cling",
+          "start_ms": 253800,
+          "end_ms": 254060
+        },
+        {
+          "word": "to",
+          "start_ms": 254060,
+          "end_ms": 254420
+        },
+        {
+          "word": "single-name",
+          "start_ms": 254420,
+          "end_ms": 255000
+        },
+        {
+          "word": "credit?",
+          "start_ms": 255000,
+          "end_ms": 255420
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 10,
+      "text": "Partly because human memory loves a clean story with a recognisable face, and partly because patent courts and prizes are built to reward individuals rather than ecosystems.",
+      "start_ms": 256320,
+      "end_ms": 266260,
+      "words": [
+        {
+          "word": "Partly",
+          "start_ms": 256320,
+          "end_ms": 256600
+        },
+        {
+          "word": "because",
+          "start_ms": 256600,
+          "end_ms": 256900
+        },
+        {
+          "word": "human",
+          "start_ms": 256900,
+          "end_ms": 257140
+        },
+        {
+          "word": "memory",
+          "start_ms": 257140,
+          "end_ms": 257500
+        },
+        {
+          "word": "loves",
+          "start_ms": 257500,
+          "end_ms": 257820
+        },
+        {
+          "word": "a",
+          "start_ms": 257820,
+          "end_ms": 257980
+        },
+        {
+          "word": "clean",
+          "start_ms": 258020,
+          "end_ms": 258180
+        },
+        {
+          "word": "story",
+          "start_ms": 258180,
+          "end_ms": 258580
+        },
+        {
+          "word": "with",
+          "start_ms": 258580,
+          "end_ms": 258880
+        },
+        {
+          "word": "a",
+          "start_ms": 258880,
+          "end_ms": 259020
+        },
+        {
+          "word": "recognisable",
+          "start_ms": 259020,
+          "end_ms": 259580
+        },
+        {
+          "word": "face,",
+          "start_ms": 259580,
+          "end_ms": 259960
+        },
+        {
+          "word": "and",
+          "start_ms": 260820,
+          "end_ms": 260840
+        },
+        {
+          "word": "partly",
+          "start_ms": 260840,
+          "end_ms": 261140
+        },
+        {
+          "word": "because",
+          "start_ms": 261140,
+          "end_ms": 261500
+        },
+        {
+          "word": "patent",
+          "start_ms": 261500,
+          "end_ms": 261780
+        },
+        {
+          "word": "courts",
+          "start_ms": 261880,
+          "end_ms": 262200
+        },
+        {
+          "word": "and",
+          "start_ms": 262200,
+          "end_ms": 262520
+        },
+        {
+          "word": "prizes",
+          "start_ms": 262520,
+          "end_ms": 262880
+        },
+        {
+          "word": "are",
+          "start_ms": 262880,
+          "end_ms": 263240
+        },
+        {
+          "word": "built",
+          "start_ms": 263240,
+          "end_ms": 263440
+        },
+        {
+          "word": "to",
+          "start_ms": 263440,
+          "end_ms": 263580
+        },
+        {
+          "word": "reward",
+          "start_ms": 263580,
+          "end_ms": 263900
+        },
+        {
+          "word": "individuals",
+          "start_ms": 263900,
+          "end_ms": 264460
+        },
+        {
+          "word": "rather",
+          "start_ms": 264460,
+          "end_ms": 265160
+        },
+        {
+          "word": "than",
+          "start_ms": 265160,
+          "end_ms": 265460
+        },
+        {
+          "word": "ecosystems.",
+          "start_ms": 265460,
+          "end_ms": 266260
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 10,
+      "text": "Naming one pioneer makes history easy to print on a plaque—even when it blurs the team standing right behind them.",
+      "start_ms": 267120,
+      "end_ms": 272720,
+      "words": [
+        {
+          "word": "Naming",
+          "start_ms": 267120,
+          "end_ms": 267260
+        },
+        {
+          "word": "one",
+          "start_ms": 267260,
+          "end_ms": 267560
+        },
+        {
+          "word": "pioneer",
+          "start_ms": 267560,
+          "end_ms": 267860
+        },
+        {
+          "word": "makes",
+          "start_ms": 267860,
+          "end_ms": 268380
+        },
+        {
+          "word": "history",
+          "start_ms": 268380,
+          "end_ms": 268700
+        },
+        {
+          "word": "easy",
+          "start_ms": 268700,
+          "end_ms": 269040
+        },
+        {
+          "word": "to",
+          "start_ms": 269040,
+          "end_ms": 269220
+        },
+        {
+          "word": "print",
+          "start_ms": 269220,
+          "end_ms": 269400
+        },
+        {
+          "word": "on",
+          "start_ms": 269400,
+          "end_ms": 269600
+        },
+        {
+          "word": "a",
+          "start_ms": 269600,
+          "end_ms": 269660
+        },
+        {
+          "word": "plaque—even",
+          "start_ms": 270120,
+          "end_ms": 270720
+        },
+        {
+          "word": "when",
+          "start_ms": 270720,
+          "end_ms": 270960
+        },
+        {
+          "word": "it",
+          "start_ms": 270960,
+          "end_ms": 271020
+        },
+        {
+          "word": "blurs",
+          "start_ms": 271020,
+          "end_ms": 271340
+        },
+        {
+          "word": "the",
+          "start_ms": 271340,
+          "end_ms": 271580
+        },
+        {
+          "word": "team",
+          "start_ms": 271640,
+          "end_ms": 271740
+        },
+        {
+          "word": "standing",
+          "start_ms": 271740,
+          "end_ms": 272020
+        },
+        {
+          "word": "right",
+          "start_ms": 272020,
+          "end_ms": 272300
+        },
+        {
+          "word": "behind",
+          "start_ms": 272300,
+          "end_ms": 272540
+        },
+        {
+          "word": "them.",
+          "start_ms": 272540,
+          "end_ms": 272720
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 11,
+      "text": "Seeing inventions as collaborative chains does not shrink great figures like Edison, Bell, or Fleming.",
+      "start_ms": 273820,
+      "end_ms": 280200,
+      "words": [
+        {
+          "word": "Seeing",
+          "start_ms": 273820,
+          "end_ms": 273960
+        },
+        {
+          "word": "inventions",
+          "start_ms": 273960,
+          "end_ms": 274240
+        },
+        {
+          "word": "as",
+          "start_ms": 274240,
+          "end_ms": 274760
+        },
+        {
+          "word": "collaborative",
+          "start_ms": 274760,
+          "end_ms": 275260
+        },
+        {
+          "word": "chains",
+          "start_ms": 275260,
+          "end_ms": 275720
+        },
+        {
+          "word": "does",
+          "start_ms": 275720,
+          "end_ms": 276180
+        },
+        {
+          "word": "not",
+          "start_ms": 276220,
+          "end_ms": 276360
+        },
+        {
+          "word": "shrink",
+          "start_ms": 276360,
+          "end_ms": 276620
+        },
+        {
+          "word": "great",
+          "start_ms": 276620,
+          "end_ms": 276980
+        },
+        {
+          "word": "figures",
+          "start_ms": 276980,
+          "end_ms": 277360
+        },
+        {
+          "word": "like",
+          "start_ms": 277360,
+          "end_ms": 277740
+        },
+        {
+          "word": "Edison,",
+          "start_ms": 277740,
+          "end_ms": 278660
+        },
+        {
+          "word": "Bell,",
+          "start_ms": 278660,
+          "end_ms": 279040
+        },
+        {
+          "word": "or",
+          "start_ms": 279100,
+          "end_ms": 279120
+        },
+        {
+          "word": "Fleming.",
+          "start_ms": 279100,
+          "end_ms": 280200
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 11,
+      "text": "Instead, it reveals something far more encouraging: breakthroughs are not reserved for solitary magicians born once a century.",
+      "start_ms": 280200,
+      "end_ms": 287100,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 280200,
+          "end_ms": 280560
+        },
+        {
+          "word": "it",
+          "start_ms": 280680,
+          "end_ms": 280700
+        },
+        {
+          "word": "reveals",
+          "start_ms": 280700,
+          "end_ms": 280940
+        },
+        {
+          "word": "something",
+          "start_ms": 280940,
+          "end_ms": 281280
+        },
+        {
+          "word": "far",
+          "start_ms": 281280,
+          "end_ms": 281660
+        },
+        {
+          "word": "more",
+          "start_ms": 281660,
+          "end_ms": 281860
+        },
+        {
+          "word": "encouraging:",
+          "start_ms": 281860,
+          "end_ms": 282460
+        },
+        {
+          "word": "breakthroughs",
+          "start_ms": 283160,
+          "end_ms": 283640
+        },
+        {
+          "word": "are",
+          "start_ms": 283640,
+          "end_ms": 283720
+        },
+        {
+          "word": "not",
+          "start_ms": 283720,
+          "end_ms": 283880
+        },
+        {
+          "word": "reserved",
+          "start_ms": 283880,
+          "end_ms": 284180
+        },
+        {
+          "word": "for",
+          "start_ms": 284180,
+          "end_ms": 284560
+        },
+        {
+          "word": "solitary",
+          "start_ms": 284560,
+          "end_ms": 284980
+        },
+        {
+          "word": "magicians",
+          "start_ms": 284980,
+          "end_ms": 285740
+        },
+        {
+          "word": "born",
+          "start_ms": 285740,
+          "end_ms": 286100
+        },
+        {
+          "word": "once",
+          "start_ms": 286100,
+          "end_ms": 286540
+        },
+        {
+          "word": "a",
+          "start_ms": 286540,
+          "end_ms": 286680
+        },
+        {
+          "word": "century.",
+          "start_ms": 286680,
+          "end_ms": 287100
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 11,
+      "text": "They are built step by step by people who notice a clue, refine a flaw, build a factory, or pass the baton cleanly to whoever runs next.",
+      "start_ms": 287780,
+      "end_ms": 295920,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 287780,
+          "end_ms": 287800
+        },
+        {
+          "word": "are",
+          "start_ms": 287800,
+          "end_ms": 287860
+        },
+        {
+          "word": "built",
+          "start_ms": 287860,
+          "end_ms": 288100
+        },
+        {
+          "word": "step",
+          "start_ms": 288320,
+          "end_ms": 288420
+        },
+        {
+          "word": "by",
+          "start_ms": 288420,
+          "end_ms": 288680
+        },
+        {
+          "word": "step",
+          "start_ms": 288680,
+          "end_ms": 289000
+        },
+        {
+          "word": "by",
+          "start_ms": 289000,
+          "end_ms": 289400
+        },
+        {
+          "word": "people",
+          "start_ms": 289400,
+          "end_ms": 289700
+        },
+        {
+          "word": "who",
+          "start_ms": 289700,
+          "end_ms": 289880
+        },
+        {
+          "word": "notice",
+          "start_ms": 289880,
+          "end_ms": 290120
+        },
+        {
+          "word": "a",
+          "start_ms": 290120,
+          "end_ms": 290280
+        },
+        {
+          "word": "clue,",
+          "start_ms": 290280,
+          "end_ms": 290880
+        },
+        {
+          "word": "refine",
+          "start_ms": 291080,
+          "end_ms": 291260
+        },
+        {
+          "word": "a",
+          "start_ms": 291260,
+          "end_ms": 291420
+        },
+        {
+          "word": "flaw,",
+          "start_ms": 291420,
+          "end_ms": 291870
+        },
+        {
+          "word": "build",
+          "start_ms": 292280,
+          "end_ms": 292360
+        },
+        {
+          "word": "a",
+          "start_ms": 292360,
+          "end_ms": 292460
+        },
+        {
+          "word": "factory,",
+          "start_ms": 292460,
+          "end_ms": 292710
+        },
+        {
+          "word": "or",
+          "start_ms": 293440,
+          "end_ms": 293540
+        },
+        {
+          "word": "pass",
+          "start_ms": 293540,
+          "end_ms": 293760
+        },
+        {
+          "word": "the",
+          "start_ms": 293760,
+          "end_ms": 294000
+        },
+        {
+          "word": "baton",
+          "start_ms": 294000,
+          "end_ms": 294300
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 294300,
+          "end_ms": 294820
+        },
+        {
+          "word": "to",
+          "start_ms": 294820,
+          "end_ms": 295060
+        },
+        {
+          "word": "whoever",
+          "start_ms": 295060,
+          "end_ms": 295240
+        },
+        {
+          "word": "runs",
+          "start_ms": 295240,
+          "end_ms": 295660
+        },
+        {
+          "word": "next.",
+          "start_ms": 295660,
+          "end_ms": 295920
+        }
+      ]
+    }
+  ]
+}

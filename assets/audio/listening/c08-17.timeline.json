@@ -1,0 +1,2068 @@
+{
+  "article_id": "C08-17",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "b313c081827b5bae7b7d2c5ea5b51ca9e60c48a9e89cc4aeae042b5b8d71e90e",
+  "duration_ms": 164470,
+  "input_lufs": -20.86,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 18,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Which Line Do You Notice First on a Poster?",
+      "start_ms": 60,
+      "end_ms": 3400,
+      "words": [
+        {
+          "word": "Which",
+          "start_ms": 60,
+          "end_ms": 140
+        },
+        {
+          "word": "Line",
+          "start_ms": 140,
+          "end_ms": 580
+        },
+        {
+          "word": "Do",
+          "start_ms": 580,
+          "end_ms": 940
+        },
+        {
+          "word": "You",
+          "start_ms": 940,
+          "end_ms": 1060
+        },
+        {
+          "word": "Notice",
+          "start_ms": 1060,
+          "end_ms": 1360
+        },
+        {
+          "word": "First",
+          "start_ms": 1360,
+          "end_ms": 1860
+        },
+        {
+          "word": "on",
+          "start_ms": 1860,
+          "end_ms": 2400
+        },
+        {
+          "word": "a",
+          "start_ms": 2400,
+          "end_ms": 2500
+        },
+        {
+          "word": "Poster?",
+          "start_ms": 2500,
+          "end_ms": 3400
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Walk briskly past a row of community noticeboards or subway advertisements, and give each poster barely two seconds.",
+      "start_ms": 4280,
+      "end_ms": 11580,
+      "words": [
+        {
+          "word": "Walk",
+          "start_ms": 4280,
+          "end_ms": 4300
+        },
+        {
+          "word": "briskly",
+          "start_ms": 4280,
+          "end_ms": 4880
+        },
+        {
+          "word": "past",
+          "start_ms": 4880,
+          "end_ms": 5080
+        },
+        {
+          "word": "a",
+          "start_ms": 5080,
+          "end_ms": 5300
+        },
+        {
+          "word": "row",
+          "start_ms": 5300,
+          "end_ms": 5500
+        },
+        {
+          "word": "of",
+          "start_ms": 5500,
+          "end_ms": 5780
+        },
+        {
+          "word": "community",
+          "start_ms": 6080,
+          "end_ms": 6220
+        },
+        {
+          "word": "noticeboards",
+          "start_ms": 6220,
+          "end_ms": 7100
+        },
+        {
+          "word": "or",
+          "start_ms": 7100,
+          "end_ms": 7440
+        },
+        {
+          "word": "subway",
+          "start_ms": 7440,
+          "end_ms": 8180
+        },
+        {
+          "word": "advertisements,",
+          "start_ms": 8180,
+          "end_ms": 9500
+        },
+        {
+          "word": "and",
+          "start_ms": 9520,
+          "end_ms": 9540
+        },
+        {
+          "word": "give",
+          "start_ms": 9540,
+          "end_ms": 9680
+        },
+        {
+          "word": "each",
+          "start_ms": 9680,
+          "end_ms": 9880
+        },
+        {
+          "word": "poster",
+          "start_ms": 9880,
+          "end_ms": 10180
+        },
+        {
+          "word": "barely",
+          "start_ms": 10180,
+          "end_ms": 10600
+        },
+        {
+          "word": "two",
+          "start_ms": 10600,
+          "end_ms": 10960
+        },
+        {
+          "word": "seconds.",
+          "start_ms": 10960,
+          "end_ms": 11580
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Without thinking, your eyes leap instantly to one specific line—ignoring ten smaller lines printed right above or below it.",
+      "start_ms": 12400,
+      "end_ms": 19880,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 12400,
+          "end_ms": 12500
+        },
+        {
+          "word": "thinking,",
+          "start_ms": 12500,
+          "end_ms": 13220
+        },
+        {
+          "word": "your",
+          "start_ms": 13280,
+          "end_ms": 13300
+        },
+        {
+          "word": "eyes",
+          "start_ms": 13280,
+          "end_ms": 13640
+        },
+        {
+          "word": "leap",
+          "start_ms": 13640,
+          "end_ms": 13920
+        },
+        {
+          "word": "instantly",
+          "start_ms": 13920,
+          "end_ms": 14580
+        },
+        {
+          "word": "to",
+          "start_ms": 14580,
+          "end_ms": 14940
+        },
+        {
+          "word": "one",
+          "start_ms": 14940,
+          "end_ms": 15220
+        },
+        {
+          "word": "specific",
+          "start_ms": 15220,
+          "end_ms": 15640
+        },
+        {
+          "word": "line—ignoring",
+          "start_ms": 15640,
+          "end_ms": 16540
+        },
+        {
+          "word": "ten",
+          "start_ms": 17320,
+          "end_ms": 17600
+        },
+        {
+          "word": "smaller",
+          "start_ms": 17600,
+          "end_ms": 18020
+        },
+        {
+          "word": "lines",
+          "start_ms": 18020,
+          "end_ms": 18400
+        },
+        {
+          "word": "printed",
+          "start_ms": 18400,
+          "end_ms": 18640
+        },
+        {
+          "word": "right",
+          "start_ms": 18640,
+          "end_ms": 19060
+        },
+        {
+          "word": "above",
+          "start_ms": 19060,
+          "end_ms": 19300
+        },
+        {
+          "word": "or",
+          "start_ms": 19300,
+          "end_ms": 19520
+        },
+        {
+          "word": "below",
+          "start_ms": 19520,
+          "end_ms": 19740
+        },
+        {
+          "word": "it.",
+          "start_ms": 19740,
+          "end_ms": 19880
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Why did that single line win your attention before you even realised you were reading?",
+      "start_ms": 20980,
+      "end_ms": 25140,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 20980,
+          "end_ms": 21080
+        },
+        {
+          "word": "did",
+          "start_ms": 21080,
+          "end_ms": 21200
+        },
+        {
+          "word": "that",
+          "start_ms": 21200,
+          "end_ms": 21340
+        },
+        {
+          "word": "single",
+          "start_ms": 21340,
+          "end_ms": 21680
+        },
+        {
+          "word": "line",
+          "start_ms": 21680,
+          "end_ms": 22220
+        },
+        {
+          "word": "win",
+          "start_ms": 22220,
+          "end_ms": 22480
+        },
+        {
+          "word": "your",
+          "start_ms": 22480,
+          "end_ms": 22660
+        },
+        {
+          "word": "attention",
+          "start_ms": 22660,
+          "end_ms": 22900
+        },
+        {
+          "word": "before",
+          "start_ms": 22900,
+          "end_ms": 23360
+        },
+        {
+          "word": "you",
+          "start_ms": 23380,
+          "end_ms": 23560
+        },
+        {
+          "word": "even",
+          "start_ms": 23560,
+          "end_ms": 23860
+        },
+        {
+          "word": "realised",
+          "start_ms": 23860,
+          "end_ms": 24280
+        },
+        {
+          "word": "you",
+          "start_ms": 24280,
+          "end_ms": 24640
+        },
+        {
+          "word": "were",
+          "start_ms": 24640,
+          "end_ms": 24760
+        },
+        {
+          "word": "reading?",
+          "start_ms": 24760,
+          "end_ms": 25140
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Graphic designers have a crisp name for this invisible choreography: visual hierarchy—the art of arranging words and shapes so a viewer's eye follows a clear first, second, and third path instead of drowning in a noisy wall of text.",
+      "start_ms": 26820,
+      "end_ms": 42150,
+      "words": [
+        {
+          "word": "Graphic",
+          "start_ms": 26820,
+          "end_ms": 27060
+        },
+        {
+          "word": "designers",
+          "start_ms": 27060,
+          "end_ms": 27320
+        },
+        {
+          "word": "have",
+          "start_ms": 27320,
+          "end_ms": 27740
+        },
+        {
+          "word": "a",
+          "start_ms": 27740,
+          "end_ms": 27840
+        },
+        {
+          "word": "crisp",
+          "start_ms": 27840,
+          "end_ms": 28080
+        },
+        {
+          "word": "name",
+          "start_ms": 28080,
+          "end_ms": 28420
+        },
+        {
+          "word": "for",
+          "start_ms": 28420,
+          "end_ms": 28680
+        },
+        {
+          "word": "this",
+          "start_ms": 28720,
+          "end_ms": 28820
+        },
+        {
+          "word": "invisible",
+          "start_ms": 28820,
+          "end_ms": 29200
+        },
+        {
+          "word": "choreography:",
+          "start_ms": 29200,
+          "end_ms": 29760
+        },
+        {
+          "word": "visual",
+          "start_ms": 31080,
+          "end_ms": 31100
+        },
+        {
+          "word": "hierarchy—the",
+          "start_ms": 31080,
+          "end_ms": 32660
+        },
+        {
+          "word": "art",
+          "start_ms": 32660,
+          "end_ms": 32860
+        },
+        {
+          "word": "of",
+          "start_ms": 32860,
+          "end_ms": 33020
+        },
+        {
+          "word": "arranging",
+          "start_ms": 33020,
+          "end_ms": 33240
+        },
+        {
+          "word": "words",
+          "start_ms": 33240,
+          "end_ms": 33780
+        },
+        {
+          "word": "and",
+          "start_ms": 34120,
+          "end_ms": 34220
+        },
+        {
+          "word": "shapes",
+          "start_ms": 34220,
+          "end_ms": 34540
+        },
+        {
+          "word": "so",
+          "start_ms": 34540,
+          "end_ms": 35260
+        },
+        {
+          "word": "a",
+          "start_ms": 35260,
+          "end_ms": 35380
+        },
+        {
+          "word": "viewer's",
+          "start_ms": 35380,
+          "end_ms": 35780
+        },
+        {
+          "word": "eye",
+          "start_ms": 35780,
+          "end_ms": 35940
+        },
+        {
+          "word": "follows",
+          "start_ms": 35940,
+          "end_ms": 36300
+        },
+        {
+          "word": "a",
+          "start_ms": 36300,
+          "end_ms": 36440
+        },
+        {
+          "word": "clear",
+          "start_ms": 36680,
+          "end_ms": 36780
+        },
+        {
+          "word": "first,",
+          "start_ms": 36780,
+          "end_ms": 37560
+        },
+        {
+          "word": "second,",
+          "start_ms": 37840,
+          "end_ms": 37940
+        },
+        {
+          "word": "and",
+          "start_ms": 38160,
+          "end_ms": 38180
+        },
+        {
+          "word": "third",
+          "start_ms": 38180,
+          "end_ms": 38420
+        },
+        {
+          "word": "path",
+          "start_ms": 38420,
+          "end_ms": 38800
+        },
+        {
+          "word": "instead",
+          "start_ms": 38800,
+          "end_ms": 39560
+        },
+        {
+          "word": "of",
+          "start_ms": 39560,
+          "end_ms": 39800
+        },
+        {
+          "word": "drowning",
+          "start_ms": 39800,
+          "end_ms": 40160
+        },
+        {
+          "word": "in",
+          "start_ms": 40160,
+          "end_ms": 40500
+        },
+        {
+          "word": "a",
+          "start_ms": 40500,
+          "end_ms": 40540
+        },
+        {
+          "word": "noisy",
+          "start_ms": 40540,
+          "end_ms": 40780
+        },
+        {
+          "word": "wall",
+          "start_ms": 40780,
+          "end_ms": 41140
+        },
+        {
+          "word": "of",
+          "start_ms": 41140,
+          "end_ms": 41300
+        },
+        {
+          "word": "text.",
+          "start_ms": 41300,
+          "end_ms": 42150
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Notice a common beginner mistake on homemade event flyers: someone wants every detail to feel important, so they make the concert title huge, the date huge, the venue huge, and the ticket price bright red and underlined.",
+      "start_ms": 43580,
+      "end_ms": 55180,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 43580,
+          "end_ms": 43600
+        },
+        {
+          "word": "a",
+          "start_ms": 43600,
+          "end_ms": 43860
+        },
+        {
+          "word": "common",
+          "start_ms": 43860,
+          "end_ms": 44160
+        },
+        {
+          "word": "beginner",
+          "start_ms": 44160,
+          "end_ms": 44400
+        },
+        {
+          "word": "mistake",
+          "start_ms": 44400,
+          "end_ms": 44960
+        },
+        {
+          "word": "on",
+          "start_ms": 45080,
+          "end_ms": 45220
+        },
+        {
+          "word": "homemade",
+          "start_ms": 45220,
+          "end_ms": 45520
+        },
+        {
+          "word": "event",
+          "start_ms": 45520,
+          "end_ms": 45900
+        },
+        {
+          "word": "flyers:",
+          "start_ms": 45900,
+          "end_ms": 46100
+        },
+        {
+          "word": "someone",
+          "start_ms": 47000,
+          "end_ms": 47180
+        },
+        {
+          "word": "wants",
+          "start_ms": 47180,
+          "end_ms": 47400
+        },
+        {
+          "word": "every",
+          "start_ms": 47400,
+          "end_ms": 47600
+        },
+        {
+          "word": "detail",
+          "start_ms": 47600,
+          "end_ms": 48040
+        },
+        {
+          "word": "to",
+          "start_ms": 48040,
+          "end_ms": 48320
+        },
+        {
+          "word": "feel",
+          "start_ms": 48380,
+          "end_ms": 48480
+        },
+        {
+          "word": "important,",
+          "start_ms": 48480,
+          "end_ms": 49030
+        },
+        {
+          "word": "so",
+          "start_ms": 49620,
+          "end_ms": 49700
+        },
+        {
+          "word": "they",
+          "start_ms": 49700,
+          "end_ms": 49780
+        },
+        {
+          "word": "make",
+          "start_ms": 49780,
+          "end_ms": 49920
+        },
+        {
+          "word": "the",
+          "start_ms": 49920,
+          "end_ms": 50020
+        },
+        {
+          "word": "concert",
+          "start_ms": 50020,
+          "end_ms": 50300
+        },
+        {
+          "word": "title",
+          "start_ms": 50300,
+          "end_ms": 50580
+        },
+        {
+          "word": "huge,",
+          "start_ms": 50580,
+          "end_ms": 50930
+        },
+        {
+          "word": "the",
+          "start_ms": 51440,
+          "end_ms": 51500
+        },
+        {
+          "word": "date",
+          "start_ms": 51500,
+          "end_ms": 51680
+        },
+        {
+          "word": "huge,",
+          "start_ms": 51680,
+          "end_ms": 52040
+        },
+        {
+          "word": "the",
+          "start_ms": 52040,
+          "end_ms": 52440
+        },
+        {
+          "word": "venue",
+          "start_ms": 52440,
+          "end_ms": 52720
+        },
+        {
+          "word": "huge,",
+          "start_ms": 52720,
+          "end_ms": 53460
+        },
+        {
+          "word": "and",
+          "start_ms": 53460,
+          "end_ms": 53500
+        },
+        {
+          "word": "the",
+          "start_ms": 53500,
+          "end_ms": 53580
+        },
+        {
+          "word": "ticket",
+          "start_ms": 53580,
+          "end_ms": 53780
+        },
+        {
+          "word": "price",
+          "start_ms": 53780,
+          "end_ms": 54040
+        },
+        {
+          "word": "bright",
+          "start_ms": 54040,
+          "end_ms": 54340
+        },
+        {
+          "word": "red",
+          "start_ms": 54340,
+          "end_ms": 54580
+        },
+        {
+          "word": "and",
+          "start_ms": 54580,
+          "end_ms": 54820
+        },
+        {
+          "word": "underlined.",
+          "start_ms": 54820,
+          "end_ms": 55180
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "The ironic result?",
+      "start_ms": 56140,
+      "end_ms": 57010,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 56140,
+          "end_ms": 56240
+        },
+        {
+          "word": "ironic",
+          "start_ms": 56240,
+          "end_ms": 56460
+        },
+        {
+          "word": "result?",
+          "start_ms": 56460,
+          "end_ms": 57010
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "When every line shouts at maximum volume, nothing stands out—the poster turns into visual static, and passers-by simply glance away.",
+      "start_ms": 57780,
+      "end_ms": 65740,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 57780,
+          "end_ms": 57880
+        },
+        {
+          "word": "every",
+          "start_ms": 57880,
+          "end_ms": 58140
+        },
+        {
+          "word": "line",
+          "start_ms": 58140,
+          "end_ms": 58500
+        },
+        {
+          "word": "shouts",
+          "start_ms": 58500,
+          "end_ms": 58820
+        },
+        {
+          "word": "at",
+          "start_ms": 58820,
+          "end_ms": 59120
+        },
+        {
+          "word": "maximum",
+          "start_ms": 59180,
+          "end_ms": 59340
+        },
+        {
+          "word": "volume,",
+          "start_ms": 59340,
+          "end_ms": 60090
+        },
+        {
+          "word": "nothing",
+          "start_ms": 60760,
+          "end_ms": 60940
+        },
+        {
+          "word": "stands",
+          "start_ms": 60940,
+          "end_ms": 61140
+        },
+        {
+          "word": "out—the",
+          "start_ms": 62060,
+          "end_ms": 62160
+        },
+        {
+          "word": "poster",
+          "start_ms": 62160,
+          "end_ms": 62320
+        },
+        {
+          "word": "turns",
+          "start_ms": 62320,
+          "end_ms": 62720
+        },
+        {
+          "word": "into",
+          "start_ms": 62720,
+          "end_ms": 62900
+        },
+        {
+          "word": "visual",
+          "start_ms": 62900,
+          "end_ms": 63160
+        },
+        {
+          "word": "static,",
+          "start_ms": 63160,
+          "end_ms": 63660
+        },
+        {
+          "word": "and",
+          "start_ms": 64120,
+          "end_ms": 64220
+        },
+        {
+          "word": "passers-by",
+          "start_ms": 64220,
+          "end_ms": 64780
+        },
+        {
+          "word": "simply",
+          "start_ms": 64780,
+          "end_ms": 65100
+        },
+        {
+          "word": "glance",
+          "start_ms": 65100,
+          "end_ms": 65260
+        },
+        {
+          "word": "away.",
+          "start_ms": 65260,
+          "end_ms": 65740
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Skilled designers guide your eye using four quiet levers—and surprisingly, the very top line isn't always Number One.",
+      "start_ms": 67260,
+      "end_ms": 74860,
+      "words": [
+        {
+          "word": "Skilled",
+          "start_ms": 67260,
+          "end_ms": 67500
+        },
+        {
+          "word": "designers",
+          "start_ms": 67500,
+          "end_ms": 67880
+        },
+        {
+          "word": "guide",
+          "start_ms": 67880,
+          "end_ms": 68620
+        },
+        {
+          "word": "your",
+          "start_ms": 68620,
+          "end_ms": 68900
+        },
+        {
+          "word": "eye",
+          "start_ms": 68900,
+          "end_ms": 69120
+        },
+        {
+          "word": "using",
+          "start_ms": 69120,
+          "end_ms": 69440
+        },
+        {
+          "word": "four",
+          "start_ms": 69440,
+          "end_ms": 69860
+        },
+        {
+          "word": "quiet",
+          "start_ms": 69860,
+          "end_ms": 70440
+        },
+        {
+          "word": "levers—and",
+          "start_ms": 71680,
+          "end_ms": 71780
+        },
+        {
+          "word": "surprisingly,",
+          "start_ms": 71780,
+          "end_ms": 72620
+        },
+        {
+          "word": "the",
+          "start_ms": 72640,
+          "end_ms": 72660
+        },
+        {
+          "word": "very",
+          "start_ms": 72660,
+          "end_ms": 72840
+        },
+        {
+          "word": "top",
+          "start_ms": 72840,
+          "end_ms": 73120
+        },
+        {
+          "word": "line",
+          "start_ms": 73120,
+          "end_ms": 73460
+        },
+        {
+          "word": "isn't",
+          "start_ms": 73460,
+          "end_ms": 73880
+        },
+        {
+          "word": "always",
+          "start_ms": 73880,
+          "end_ms": 74180
+        },
+        {
+          "word": "Number",
+          "start_ms": 74180,
+          "end_ms": 74420
+        },
+        {
+          "word": "One.",
+          "start_ms": 74420,
+          "end_ms": 74860
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Lever One is scale: a bold forty-point headline placed halfway down the page effortlessly beats tiny twelve-point words sitting at the top edge.",
+      "start_ms": 76400,
+      "end_ms": 85240,
+      "words": [
+        {
+          "word": "Lever",
+          "start_ms": 76400,
+          "end_ms": 76440
+        },
+        {
+          "word": "One",
+          "start_ms": 76440,
+          "end_ms": 76780
+        },
+        {
+          "word": "is",
+          "start_ms": 76780,
+          "end_ms": 77300
+        },
+        {
+          "word": "scale:",
+          "start_ms": 77300,
+          "end_ms": 77880
+        },
+        {
+          "word": "a",
+          "start_ms": 78660,
+          "end_ms": 78680
+        },
+        {
+          "word": "bold",
+          "start_ms": 78680,
+          "end_ms": 78880
+        },
+        {
+          "word": "forty-point",
+          "start_ms": 78880,
+          "end_ms": 79780
+        },
+        {
+          "word": "headline",
+          "start_ms": 79780,
+          "end_ms": 79980
+        },
+        {
+          "word": "placed",
+          "start_ms": 79980,
+          "end_ms": 80420
+        },
+        {
+          "word": "halfway",
+          "start_ms": 80420,
+          "end_ms": 80700
+        },
+        {
+          "word": "down",
+          "start_ms": 80700,
+          "end_ms": 81060
+        },
+        {
+          "word": "the",
+          "start_ms": 81060,
+          "end_ms": 81160
+        },
+        {
+          "word": "page",
+          "start_ms": 81160,
+          "end_ms": 81380
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 81380,
+          "end_ms": 82160
+        },
+        {
+          "word": "beats",
+          "start_ms": 82160,
+          "end_ms": 82640
+        },
+        {
+          "word": "tiny",
+          "start_ms": 82640,
+          "end_ms": 83040
+        },
+        {
+          "word": "twelve-point",
+          "start_ms": 83040,
+          "end_ms": 83880
+        },
+        {
+          "word": "words",
+          "start_ms": 83880,
+          "end_ms": 84100
+        },
+        {
+          "word": "sitting",
+          "start_ms": 84100,
+          "end_ms": 84520
+        },
+        {
+          "word": "at",
+          "start_ms": 84520,
+          "end_ms": 84740
+        },
+        {
+          "word": "the",
+          "start_ms": 84740,
+          "end_ms": 84820
+        },
+        {
+          "word": "top",
+          "start_ms": 84900,
+          "end_ms": 85000
+        },
+        {
+          "word": "edge.",
+          "start_ms": 85000,
+          "end_ms": 85240
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Lever Two is contrast—bright yellow lettering against deep midnight navy, or razor-sharp black type floating on crisp white paper, pulls human vision like a lighthouse.",
+      "start_ms": 86500,
+      "end_ms": 96880,
+      "words": [
+        {
+          "word": "Lever",
+          "start_ms": 86500,
+          "end_ms": 86600
+        },
+        {
+          "word": "Two",
+          "start_ms": 86600,
+          "end_ms": 86880
+        },
+        {
+          "word": "is",
+          "start_ms": 86880,
+          "end_ms": 87200
+        },
+        {
+          "word": "contrast—bright",
+          "start_ms": 87260,
+          "end_ms": 88780
+        },
+        {
+          "word": "yellow",
+          "start_ms": 88780,
+          "end_ms": 89080
+        },
+        {
+          "word": "lettering",
+          "start_ms": 89080,
+          "end_ms": 89640
+        },
+        {
+          "word": "against",
+          "start_ms": 89640,
+          "end_ms": 89840
+        },
+        {
+          "word": "deep",
+          "start_ms": 89840,
+          "end_ms": 90160
+        },
+        {
+          "word": "midnight",
+          "start_ms": 90160,
+          "end_ms": 90540
+        },
+        {
+          "word": "navy,",
+          "start_ms": 90540,
+          "end_ms": 91240
+        },
+        {
+          "word": "or",
+          "start_ms": 91640,
+          "end_ms": 91740
+        },
+        {
+          "word": "razor-sharp",
+          "start_ms": 91740,
+          "end_ms": 92380
+        },
+        {
+          "word": "black",
+          "start_ms": 92380,
+          "end_ms": 92740
+        },
+        {
+          "word": "type",
+          "start_ms": 92740,
+          "end_ms": 93100
+        },
+        {
+          "word": "floating",
+          "start_ms": 93100,
+          "end_ms": 93420
+        },
+        {
+          "word": "on",
+          "start_ms": 93420,
+          "end_ms": 93660
+        },
+        {
+          "word": "crisp",
+          "start_ms": 93660,
+          "end_ms": 93900
+        },
+        {
+          "word": "white",
+          "start_ms": 93900,
+          "end_ms": 94220
+        },
+        {
+          "word": "paper,",
+          "start_ms": 94220,
+          "end_ms": 94560
+        },
+        {
+          "word": "pulls",
+          "start_ms": 95080,
+          "end_ms": 95180
+        },
+        {
+          "word": "human",
+          "start_ms": 95180,
+          "end_ms": 95540
+        },
+        {
+          "word": "vision",
+          "start_ms": 95540,
+          "end_ms": 95800
+        },
+        {
+          "word": "like",
+          "start_ms": 95800,
+          "end_ms": 96080
+        },
+        {
+          "word": "a",
+          "start_ms": 96080,
+          "end_ms": 96180
+        },
+        {
+          "word": "lighthouse.",
+          "start_ms": 96180,
+          "end_ms": 96880
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Lever Three is the most underestimated tool of all: empty white space.",
+      "start_ms": 98040,
+      "end_ms": 102890,
+      "words": [
+        {
+          "word": "Lever",
+          "start_ms": 98040,
+          "end_ms": 98060
+        },
+        {
+          "word": "Three",
+          "start_ms": 98040,
+          "end_ms": 98400
+        },
+        {
+          "word": "is",
+          "start_ms": 98400,
+          "end_ms": 98720
+        },
+        {
+          "word": "the",
+          "start_ms": 98720,
+          "end_ms": 98840
+        },
+        {
+          "word": "most",
+          "start_ms": 98840,
+          "end_ms": 98980
+        },
+        {
+          "word": "underestimated",
+          "start_ms": 98980,
+          "end_ms": 99460
+        },
+        {
+          "word": "tool",
+          "start_ms": 99460,
+          "end_ms": 100000
+        },
+        {
+          "word": "of",
+          "start_ms": 100000,
+          "end_ms": 100180
+        },
+        {
+          "word": "all:",
+          "start_ms": 100180,
+          "end_ms": 101240
+        },
+        {
+          "word": "empty",
+          "start_ms": 101260,
+          "end_ms": 101280
+        },
+        {
+          "word": "white",
+          "start_ms": 101280,
+          "end_ms": 101540
+        },
+        {
+          "word": "space.",
+          "start_ms": 101540,
+          "end_ms": 102890
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Surround one short, intriguing line—'JAZZ IN THE COURTYARD'—with generous breathing room, and your brain locks onto it in half a heartbeat.",
+      "start_ms": 103120,
+      "end_ms": 110860,
+      "words": [
+        {
+          "word": "Surround",
+          "start_ms": 103120,
+          "end_ms": 103280
+        },
+        {
+          "word": "one",
+          "start_ms": 103280,
+          "end_ms": 103520
+        },
+        {
+          "word": "short,",
+          "start_ms": 103520,
+          "end_ms": 104100
+        },
+        {
+          "word": "intriguing",
+          "start_ms": 104300,
+          "end_ms": 104460
+        },
+        {
+          "word": "line—'JAZZ",
+          "start_ms": 104460,
+          "end_ms": 105920
+        },
+        {
+          "word": "IN",
+          "start_ms": 105920,
+          "end_ms": 106020
+        },
+        {
+          "word": "THE",
+          "start_ms": 106020,
+          "end_ms": 106100
+        },
+        {
+          "word": "COURTYARD'—with",
+          "start_ms": 106100,
+          "end_ms": 107120
+        },
+        {
+          "word": "generous",
+          "start_ms": 107120,
+          "end_ms": 107380
+        },
+        {
+          "word": "breathing",
+          "start_ms": 107380,
+          "end_ms": 107820
+        },
+        {
+          "word": "room,",
+          "start_ms": 107820,
+          "end_ms": 108300
+        },
+        {
+          "word": "and",
+          "start_ms": 108700,
+          "end_ms": 108800
+        },
+        {
+          "word": "your",
+          "start_ms": 108800,
+          "end_ms": 108900
+        },
+        {
+          "word": "brain",
+          "start_ms": 108900,
+          "end_ms": 109120
+        },
+        {
+          "word": "locks",
+          "start_ms": 109120,
+          "end_ms": 109560
+        },
+        {
+          "word": "onto",
+          "start_ms": 109560,
+          "end_ms": 109940
+        },
+        {
+          "word": "it",
+          "start_ms": 109940,
+          "end_ms": 110140
+        },
+        {
+          "word": "in",
+          "start_ms": 110140,
+          "end_ms": 110260
+        },
+        {
+          "word": "half",
+          "start_ms": 110260,
+          "end_ms": 110480
+        },
+        {
+          "word": "a",
+          "start_ms": 110480,
+          "end_ms": 110620
+        },
+        {
+          "word": "heartbeat.",
+          "start_ms": 110620,
+          "end_ms": 110860
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Cram five paragraphs right beside it, and its magic vanishes.",
+      "start_ms": 111900,
+      "end_ms": 115090,
+      "words": [
+        {
+          "word": "Cram",
+          "start_ms": 111900,
+          "end_ms": 112000
+        },
+        {
+          "word": "five",
+          "start_ms": 112000,
+          "end_ms": 112260
+        },
+        {
+          "word": "paragraphs",
+          "start_ms": 112260,
+          "end_ms": 112580
+        },
+        {
+          "word": "right",
+          "start_ms": 112580,
+          "end_ms": 113040
+        },
+        {
+          "word": "beside",
+          "start_ms": 113040,
+          "end_ms": 113360
+        },
+        {
+          "word": "it,",
+          "start_ms": 113360,
+          "end_ms": 113620
+        },
+        {
+          "word": "and",
+          "start_ms": 113800,
+          "end_ms": 113920
+        },
+        {
+          "word": "its",
+          "start_ms": 113920,
+          "end_ms": 114040
+        },
+        {
+          "word": "magic",
+          "start_ms": 114040,
+          "end_ms": 114340
+        },
+        {
+          "word": "vanishes.",
+          "start_ms": 114340,
+          "end_ms": 115090
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Lever Four is clear three-step distance design.",
+      "start_ms": 116400,
+      "end_ms": 119480,
+      "words": [
+        {
+          "word": "Lever",
+          "start_ms": 116400,
+          "end_ms": 116440
+        },
+        {
+          "word": "Four",
+          "start_ms": 116440,
+          "end_ms": 116780
+        },
+        {
+          "word": "is",
+          "start_ms": 116780,
+          "end_ms": 117380
+        },
+        {
+          "word": "clear",
+          "start_ms": 117380,
+          "end_ms": 117640
+        },
+        {
+          "word": "three-step",
+          "start_ms": 117660,
+          "end_ms": 118540
+        },
+        {
+          "word": "distance",
+          "start_ms": 118540,
+          "end_ms": 118880
+        },
+        {
+          "word": "design.",
+          "start_ms": 118880,
+          "end_ms": 119480
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "A great street poster actually speaks at three distinct ranges: from ten metres away, you catch the bold hook or striking image; at three metres, curiosity pulls you closer to read the date, venue, and subtitle; at arm's length, you scan the small fine print, website link, or QR code.",
+      "start_ms": 120600,
+      "end_ms": 139080,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 120600,
+          "end_ms": 120660
+        },
+        {
+          "word": "great",
+          "start_ms": 120660,
+          "end_ms": 120820
+        },
+        {
+          "word": "street",
+          "start_ms": 120820,
+          "end_ms": 121140
+        },
+        {
+          "word": "poster",
+          "start_ms": 121140,
+          "end_ms": 121440
+        },
+        {
+          "word": "actually",
+          "start_ms": 121440,
+          "end_ms": 122040
+        },
+        {
+          "word": "speaks",
+          "start_ms": 122040,
+          "end_ms": 122380
+        },
+        {
+          "word": "at",
+          "start_ms": 122380,
+          "end_ms": 122580
+        },
+        {
+          "word": "three",
+          "start_ms": 122580,
+          "end_ms": 122880
+        },
+        {
+          "word": "distinct",
+          "start_ms": 122880,
+          "end_ms": 123360
+        },
+        {
+          "word": "ranges:",
+          "start_ms": 123360,
+          "end_ms": 124100
+        },
+        {
+          "word": "from",
+          "start_ms": 124700,
+          "end_ms": 124740
+        },
+        {
+          "word": "ten",
+          "start_ms": 124740,
+          "end_ms": 124960
+        },
+        {
+          "word": "metres",
+          "start_ms": 124960,
+          "end_ms": 125180
+        },
+        {
+          "word": "away,",
+          "start_ms": 125180,
+          "end_ms": 125730
+        },
+        {
+          "word": "you",
+          "start_ms": 125760,
+          "end_ms": 125780
+        },
+        {
+          "word": "catch",
+          "start_ms": 125780,
+          "end_ms": 125960
+        },
+        {
+          "word": "the",
+          "start_ms": 125960,
+          "end_ms": 126200
+        },
+        {
+          "word": "bold",
+          "start_ms": 126200,
+          "end_ms": 126360
+        },
+        {
+          "word": "hook",
+          "start_ms": 126360,
+          "end_ms": 126660
+        },
+        {
+          "word": "or",
+          "start_ms": 126660,
+          "end_ms": 126920
+        },
+        {
+          "word": "striking",
+          "start_ms": 126960,
+          "end_ms": 127200
+        },
+        {
+          "word": "image;",
+          "start_ms": 127200,
+          "end_ms": 128280
+        },
+        {
+          "word": "at",
+          "start_ms": 128280,
+          "end_ms": 128340
+        },
+        {
+          "word": "three",
+          "start_ms": 128460,
+          "end_ms": 128560
+        },
+        {
+          "word": "metres,",
+          "start_ms": 128560,
+          "end_ms": 129000
+        },
+        {
+          "word": "curiosity",
+          "start_ms": 129420,
+          "end_ms": 129880
+        },
+        {
+          "word": "pulls",
+          "start_ms": 129880,
+          "end_ms": 130100
+        },
+        {
+          "word": "you",
+          "start_ms": 130100,
+          "end_ms": 130260
+        },
+        {
+          "word": "closer",
+          "start_ms": 130260,
+          "end_ms": 130560
+        },
+        {
+          "word": "to",
+          "start_ms": 130560,
+          "end_ms": 130740
+        },
+        {
+          "word": "read",
+          "start_ms": 130740,
+          "end_ms": 130880
+        },
+        {
+          "word": "the",
+          "start_ms": 130880,
+          "end_ms": 131020
+        },
+        {
+          "word": "date,",
+          "start_ms": 131020,
+          "end_ms": 131220
+        },
+        {
+          "word": "venue,",
+          "start_ms": 131220,
+          "end_ms": 131840
+        },
+        {
+          "word": "and",
+          "start_ms": 131880,
+          "end_ms": 131900
+        },
+        {
+          "word": "subtitle;",
+          "start_ms": 131900,
+          "end_ms": 133020
+        },
+        {
+          "word": "at",
+          "start_ms": 133080,
+          "end_ms": 133180
+        },
+        {
+          "word": "arm's",
+          "start_ms": 133180,
+          "end_ms": 133580
+        },
+        {
+          "word": "length,",
+          "start_ms": 133580,
+          "end_ms": 133900
+        },
+        {
+          "word": "you",
+          "start_ms": 134440,
+          "end_ms": 134520
+        },
+        {
+          "word": "scan",
+          "start_ms": 134520,
+          "end_ms": 134840
+        },
+        {
+          "word": "the",
+          "start_ms": 134840,
+          "end_ms": 135120
+        },
+        {
+          "word": "small",
+          "start_ms": 135120,
+          "end_ms": 135480
+        },
+        {
+          "word": "fine",
+          "start_ms": 135480,
+          "end_ms": 136060
+        },
+        {
+          "word": "print,",
+          "start_ms": 136060,
+          "end_ms": 136480
+        },
+        {
+          "word": "website",
+          "start_ms": 137080,
+          "end_ms": 137440
+        },
+        {
+          "word": "link,",
+          "start_ms": 137440,
+          "end_ms": 138240
+        },
+        {
+          "word": "or",
+          "start_ms": 138240,
+          "end_ms": 138360
+        },
+        {
+          "word": "QR",
+          "start_ms": 138360,
+          "end_ms": 138600
+        },
+        {
+          "word": "code.",
+          "start_ms": 138600,
+          "end_ms": 139080
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Next time you wait on a metro platform, play a ten-second game with the poster opposite you: trace exactly where your eyes landed first, second, and third.",
+      "start_ms": 141120,
+      "end_ms": 152140,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 141120,
+          "end_ms": 141300
+        },
+        {
+          "word": "time",
+          "start_ms": 141300,
+          "end_ms": 141640
+        },
+        {
+          "word": "you",
+          "start_ms": 141640,
+          "end_ms": 141840
+        },
+        {
+          "word": "wait",
+          "start_ms": 141840,
+          "end_ms": 142020
+        },
+        {
+          "word": "on",
+          "start_ms": 142020,
+          "end_ms": 142200
+        },
+        {
+          "word": "a",
+          "start_ms": 142200,
+          "end_ms": 142320
+        },
+        {
+          "word": "metro",
+          "start_ms": 142320,
+          "end_ms": 142620
+        },
+        {
+          "word": "platform,",
+          "start_ms": 142620,
+          "end_ms": 143120
+        },
+        {
+          "word": "play",
+          "start_ms": 143880,
+          "end_ms": 143980
+        },
+        {
+          "word": "a",
+          "start_ms": 144000,
+          "end_ms": 144160
+        },
+        {
+          "word": "ten-second",
+          "start_ms": 144160,
+          "end_ms": 144860
+        },
+        {
+          "word": "game",
+          "start_ms": 144860,
+          "end_ms": 145220
+        },
+        {
+          "word": "with",
+          "start_ms": 145220,
+          "end_ms": 145620
+        },
+        {
+          "word": "the",
+          "start_ms": 145620,
+          "end_ms": 145720
+        },
+        {
+          "word": "poster",
+          "start_ms": 145720,
+          "end_ms": 145980
+        },
+        {
+          "word": "opposite",
+          "start_ms": 145980,
+          "end_ms": 146360
+        },
+        {
+          "word": "you:",
+          "start_ms": 146360,
+          "end_ms": 146640
+        },
+        {
+          "word": "trace",
+          "start_ms": 147700,
+          "end_ms": 147980
+        },
+        {
+          "word": "exactly",
+          "start_ms": 147980,
+          "end_ms": 148360
+        },
+        {
+          "word": "where",
+          "start_ms": 148360,
+          "end_ms": 148940
+        },
+        {
+          "word": "your",
+          "start_ms": 148940,
+          "end_ms": 149080
+        },
+        {
+          "word": "eyes",
+          "start_ms": 149080,
+          "end_ms": 149400
+        },
+        {
+          "word": "landed",
+          "start_ms": 149400,
+          "end_ms": 149820
+        },
+        {
+          "word": "first,",
+          "start_ms": 149820,
+          "end_ms": 150480
+        },
+        {
+          "word": "second,",
+          "start_ms": 151040,
+          "end_ms": 151420
+        },
+        {
+          "word": "and",
+          "start_ms": 151740,
+          "end_ms": 151820
+        },
+        {
+          "word": "third.",
+          "start_ms": 151820,
+          "end_ms": 152140
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Once you spot visual hierarchy in action, you start seeing the hidden architecture behind menus, book covers, app screens, and every sign on your street.",
+      "start_ms": 153880,
+      "end_ms": 163860,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 153880,
+          "end_ms": 153900
+        },
+        {
+          "word": "you",
+          "start_ms": 153900,
+          "end_ms": 154020
+        },
+        {
+          "word": "spot",
+          "start_ms": 154020,
+          "end_ms": 154260
+        },
+        {
+          "word": "visual",
+          "start_ms": 154260,
+          "end_ms": 154700
+        },
+        {
+          "word": "hierarchy",
+          "start_ms": 154700,
+          "end_ms": 155120
+        },
+        {
+          "word": "in",
+          "start_ms": 155120,
+          "end_ms": 155580
+        },
+        {
+          "word": "action,",
+          "start_ms": 155580,
+          "end_ms": 156080
+        },
+        {
+          "word": "you",
+          "start_ms": 156580,
+          "end_ms": 156640
+        },
+        {
+          "word": "start",
+          "start_ms": 156640,
+          "end_ms": 156880
+        },
+        {
+          "word": "seeing",
+          "start_ms": 156880,
+          "end_ms": 157240
+        },
+        {
+          "word": "the",
+          "start_ms": 157240,
+          "end_ms": 157480
+        },
+        {
+          "word": "hidden",
+          "start_ms": 157480,
+          "end_ms": 157720
+        },
+        {
+          "word": "architecture",
+          "start_ms": 157720,
+          "end_ms": 158360
+        },
+        {
+          "word": "behind",
+          "start_ms": 158360,
+          "end_ms": 158860
+        },
+        {
+          "word": "menus,",
+          "start_ms": 158860,
+          "end_ms": 159760
+        },
+        {
+          "word": "book",
+          "start_ms": 160200,
+          "end_ms": 160300
+        },
+        {
+          "word": "covers,",
+          "start_ms": 160300,
+          "end_ms": 160880
+        },
+        {
+          "word": "app",
+          "start_ms": 161420,
+          "end_ms": 161520
+        },
+        {
+          "word": "screens,",
+          "start_ms": 161520,
+          "end_ms": 162300
+        },
+        {
+          "word": "and",
+          "start_ms": 162720,
+          "end_ms": 162800
+        },
+        {
+          "word": "every",
+          "start_ms": 162800,
+          "end_ms": 163000
+        },
+        {
+          "word": "sign",
+          "start_ms": 163000,
+          "end_ms": 163320
+        },
+        {
+          "word": "on",
+          "start_ms": 163320,
+          "end_ms": 163520
+        },
+        {
+          "word": "your",
+          "start_ms": 163520,
+          "end_ms": 163660
+        },
+        {
+          "word": "street.",
+          "start_ms": 163660,
+          "end_ms": 163860
+        }
+      ]
+    }
+  ]
+}

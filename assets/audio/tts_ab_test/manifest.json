@@ -1,0 +1,150 @@
+{
+  "articles": [
+    {
+      "article_id": "C01-01",
+      "title_zh": "姚明的篮球日常",
+      "tier_label": "简单档 (D1-D3 · 日常叙事)",
+      "style_prompt": "Deliver this as a relaxed, friendly English podcast story for intermediate learners. Keep a slightly unhurried pace with clear articulation and gentle comprehension pauses between sentences, while preserving genuine conversational warmth and natural rhythm—never sounding artificially slowed down.",
+      "variants": [
+        {
+          "voice_key": "A",
+          "voice_name": "Charon",
+          "label": "音色 A · 温暖沉稳美音男声 (Charon)",
+          "mp3": "samples/C01-01_A_Charon.mp3",
+          "srt": "samples/C01-01_A_Charon.srt",
+          "timeline": "samples/C01-01_A_Charon.timeline.json",
+          "stem": "C01-01_A_Charon"
+        },
+        {
+          "voice_key": "B",
+          "voice_name": "Aoede",
+          "label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+          "mp3": "samples/C01-01_B_Aoede.mp3",
+          "srt": "samples/C01-01_B_Aoede.srt",
+          "timeline": "samples/C01-01_B_Aoede.timeline.json",
+          "stem": "C01-01_B_Aoede"
+        }
+      ]
+    },
+    {
+      "article_id": "C09-01",
+      "title_zh": "精卫填海",
+      "tier_label": "经典叙事档 (神话与情绪张力)",
+      "style_prompt": "Deliver this classical myth with vivid literary imagery and restrained emotional depth. Let the pacing rise and fall naturally—quiet wonder in the opening, solemn stillness when the sea takes her, and steady, evocative resolve as she carries stones across the waves.",
+      "variants": [
+        {
+          "voice_key": "A",
+          "voice_name": "Charon",
+          "label": "音色 A · 温暖沉稳美音男声 (Charon)",
+          "mp3": "samples/C09-01_A_Charon.mp3",
+          "srt": "samples/C09-01_A_Charon.srt",
+          "timeline": "samples/C09-01_A_Charon.timeline.json",
+          "stem": "C09-01_A_Charon"
+        },
+        {
+          "voice_key": "B",
+          "voice_name": "Aoede",
+          "label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+          "mp3": "samples/C09-01_B_Aoede.mp3",
+          "srt": "samples/C09-01_B_Aoede.srt",
+          "timeline": "samples/C09-01_B_Aoede.timeline.json",
+          "stem": "C09-01_B_Aoede"
+        }
+      ]
+    },
+    {
+      "article_id": "C07-30",
+      "title_zh": "让AI作决定责任留给谁",
+      "tier_label": "极难压轴档 (D10 · 长难句思辨)",
+      "style_prompt": "Deliver this at a natural native-speaker analytical podcast pace, similar to The Economist or NPR Ideas. Use crisp logical stress on contrasts, rhetorical questions, and multi-clause transitions so dense arguments sound effortless and intellectually engaging.",
+      "variants": [
+        {
+          "voice_key": "A",
+          "voice_name": "Charon",
+          "label": "音色 A · 温暖沉稳美音男声 (Charon)",
+          "mp3": "samples/C07-30_A_Charon.mp3",
+          "srt": "samples/C07-30_A_Charon.srt",
+          "timeline": "samples/C07-30_A_Charon.timeline.json",
+          "stem": "C07-30_A_Charon"
+        },
+        {
+          "voice_key": "B",
+          "voice_name": "Aoede",
+          "label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+          "mp3": "samples/C07-30_B_Aoede.mp3",
+          "srt": "samples/C07-30_B_Aoede.srt",
+          "timeline": "samples/C07-30_B_Aoede.timeline.json",
+          "stem": "C07-30_B_Aoede"
+        }
+      ]
+    },
+    {
+      "article_id": "C01-02",
+      "title_zh": "博尔特跑的是什么比赛",
+      "tier_label": "C01 · D1 新音色试听",
+      "style_prompt": "You are a warm, empathetic female biographical storyteller. Deliver stories with gentle richness, human warmth, and unhurried clarity. Warm, human-centered biographical storytelling with authentic conversational warmth. Keep a slightly relaxed, learner-friendly pace with clear articulation and gentle pauses between sentences—warm and natural, never robotic.",
+      "variants": [
+        {
+          "voice_key": "CAST",
+          "voice_name": "Sulafat",
+          "label": "新阵容试听 · Sulafat",
+          "mp3": "samples/C01-02_cast_Sulafat.mp3",
+          "srt": "samples/C01-02_cast_Sulafat.srt",
+          "timeline": "samples/C01-02_cast_Sulafat.timeline.json",
+          "stem": "C01-02_cast_Sulafat"
+        }
+      ]
+    },
+    {
+      "article_id": "C05-01",
+      "title_zh": "第一次开口说英语",
+      "tier_label": "C05 · D1 新音色试听",
+      "style_prompt": "You are a soft-spoken, reflective male late-night radio essayist. Keep a gentle breathy warmth, unhurried pauses, and intimate sincerity. Reflective humanities and psychology essayist with intimate, thoughtful pauses. Keep a slightly relaxed, learner-friendly pace with clear articulation and gentle pauses between sentences—warm and natural, never robotic.",
+      "variants": [
+        {
+          "voice_key": "CAST",
+          "voice_name": "Enceladus",
+          "label": "新阵容试听 · Enceladus",
+          "mp3": "samples/C05-01_cast_Enceladus.mp3",
+          "srt": "samples/C05-01_cast_Enceladus.srt",
+          "timeline": "samples/C05-01_cast_Enceladus.timeline.json",
+          "stem": "C05-01_cast_Enceladus"
+        }
+      ]
+    },
+    {
+      "article_id": "C06-01",
+      "title_zh": "猫的一天",
+      "tier_label": "C06 · D1 新音色试听",
+      "style_prompt": "You are a calm, resonant male nature-documentary narrator in the spirit of BBC wildlife films. Let observations breathe with quiet awe. Calm nature documentary narration with quiet wonder and generous breathing room. Keep a slightly relaxed, learner-friendly pace with clear articulation and gentle pauses between sentences—warm and natural, never robotic.",
+      "variants": [
+        {
+          "voice_key": "CAST",
+          "voice_name": "Umbriel",
+          "label": "新阵容试听 · Umbriel",
+          "mp3": "samples/C06-01_cast_Umbriel.mp3",
+          "srt": "samples/C06-01_cast_Umbriel.srt",
+          "timeline": "samples/C06-01_cast_Umbriel.timeline.json",
+          "stem": "C06-01_cast_Umbriel"
+        }
+      ]
+    },
+    {
+      "article_id": "C07-01",
+      "title_zh": "手机地图怎样帮助我们",
+      "tier_label": "C07 · D1 新音色试听",
+      "style_prompt": "You are an authoritative, analytical male podcast host similar to The Economist. Highlight logical contrasts, rhetorical questions, and complex clauses cleanly. Analytical technology and society podcast with crisp logical stress on contrasts. Keep a slightly relaxed, learner-friendly pace with clear articulation and gentle pauses between sentences—warm and natural, never robotic.",
+      "variants": [
+        {
+          "voice_key": "CAST",
+          "voice_name": "Orus",
+          "label": "新阵容试听 · Orus",
+          "mp3": "samples/C07-01_cast_Orus.mp3",
+          "srt": "samples/C07-01_cast_Orus.srt",
+          "timeline": "samples/C07-01_cast_Orus.timeline.json",
+          "stem": "C07-01_cast_Orus"
+        }
+      ]
+    }
+  ]
+}

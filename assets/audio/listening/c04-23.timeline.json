@@ -1,0 +1,4175 @@
+{
+  "article_id": "C04-23",
+  "voice_name": "Schedar",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "8c9699c54f1a2398a512271b60dc03d46b69585c69d06db4b1c9400099cfcb99",
+  "duration_ms": 333320,
+  "input_lufs": -18.61,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Two Cities on Australia's Coast",
+      "start_ms": 80,
+      "end_ms": 2040,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 80,
+          "end_ms": 200
+        },
+        {
+          "word": "Cities",
+          "start_ms": 200,
+          "end_ms": 500
+        },
+        {
+          "word": "on",
+          "start_ms": 500,
+          "end_ms": 980
+        },
+        {
+          "word": "Australia's",
+          "start_ms": 980,
+          "end_ms": 1880
+        },
+        {
+          "word": "Coast",
+          "start_ms": 1880,
+          "end_ms": 2040
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Ask an Australian which city is better—Sydney or Melbourne—and you might accidentally start a lively dinner debate lasting well past dessert.",
+      "start_ms": 2040,
+      "end_ms": 13180,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 2040,
+          "end_ms": 3980
+        },
+        {
+          "word": "an",
+          "start_ms": 3980,
+          "end_ms": 4120
+        },
+        {
+          "word": "Australian",
+          "start_ms": 4120,
+          "end_ms": 4500
+        },
+        {
+          "word": "which",
+          "start_ms": 4500,
+          "end_ms": 4900
+        },
+        {
+          "word": "city",
+          "start_ms": 4900,
+          "end_ms": 5260
+        },
+        {
+          "word": "is",
+          "start_ms": 5260,
+          "end_ms": 5500
+        },
+        {
+          "word": "better—Sydney",
+          "start_ms": 5620,
+          "end_ms": 6820
+        },
+        {
+          "word": "or",
+          "start_ms": 6820,
+          "end_ms": 7200
+        },
+        {
+          "word": "Melbourne—and",
+          "start_ms": 7200,
+          "end_ms": 8420
+        },
+        {
+          "word": "you",
+          "start_ms": 8420,
+          "end_ms": 8640
+        },
+        {
+          "word": "might",
+          "start_ms": 8640,
+          "end_ms": 9060
+        },
+        {
+          "word": "accidentally",
+          "start_ms": 9060,
+          "end_ms": 9940
+        },
+        {
+          "word": "start",
+          "start_ms": 9940,
+          "end_ms": 10500
+        },
+        {
+          "word": "a",
+          "start_ms": 10500,
+          "end_ms": 10660
+        },
+        {
+          "word": "lively",
+          "start_ms": 10660,
+          "end_ms": 11000
+        },
+        {
+          "word": "dinner",
+          "start_ms": 11000,
+          "end_ms": 11380
+        },
+        {
+          "word": "debate",
+          "start_ms": 11380,
+          "end_ms": 11700
+        },
+        {
+          "word": "lasting",
+          "start_ms": 11700,
+          "end_ms": 12120
+        },
+        {
+          "word": "well",
+          "start_ms": 12120,
+          "end_ms": 12520
+        },
+        {
+          "word": "past",
+          "start_ms": 12520,
+          "end_ms": 12800
+        },
+        {
+          "word": "dessert.",
+          "start_ms": 12800,
+          "end_ms": 13180
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Separated by roughly nine hundred kilometres of southeastern coastline, these two Pacific neighbours share a language, a coastline, and a love for morning coffee, yet they feel like siblings with completely opposite personalities.",
+      "start_ms": 14440,
+      "end_ms": 28910,
+      "words": [
+        {
+          "word": "Separated",
+          "start_ms": 14440,
+          "end_ms": 14860
+        },
+        {
+          "word": "by",
+          "start_ms": 14860,
+          "end_ms": 15080
+        },
+        {
+          "word": "roughly",
+          "start_ms": 15080,
+          "end_ms": 15340
+        },
+        {
+          "word": "nine",
+          "start_ms": 15380,
+          "end_ms": 15720
+        },
+        {
+          "word": "hundred",
+          "start_ms": 15720,
+          "end_ms": 16220
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 16220,
+          "end_ms": 16480
+        },
+        {
+          "word": "of",
+          "start_ms": 16480,
+          "end_ms": 17040
+        },
+        {
+          "word": "southeastern",
+          "start_ms": 17040,
+          "end_ms": 17360
+        },
+        {
+          "word": "coastline,",
+          "start_ms": 17360,
+          "end_ms": 18180
+        },
+        {
+          "word": "these",
+          "start_ms": 18760,
+          "end_ms": 18900
+        },
+        {
+          "word": "two",
+          "start_ms": 18900,
+          "end_ms": 19140
+        },
+        {
+          "word": "Pacific",
+          "start_ms": 19140,
+          "end_ms": 19520
+        },
+        {
+          "word": "neighbours",
+          "start_ms": 19520,
+          "end_ms": 19960
+        },
+        {
+          "word": "share",
+          "start_ms": 19960,
+          "end_ms": 20400
+        },
+        {
+          "word": "a",
+          "start_ms": 20400,
+          "end_ms": 20640
+        },
+        {
+          "word": "language,",
+          "start_ms": 20640,
+          "end_ms": 21080
+        },
+        {
+          "word": "a",
+          "start_ms": 21080,
+          "end_ms": 21880
+        },
+        {
+          "word": "coastline,",
+          "start_ms": 21880,
+          "end_ms": 22700
+        },
+        {
+          "word": "and",
+          "start_ms": 23060,
+          "end_ms": 23280
+        },
+        {
+          "word": "a",
+          "start_ms": 23280,
+          "end_ms": 23440
+        },
+        {
+          "word": "love",
+          "start_ms": 23440,
+          "end_ms": 23620
+        },
+        {
+          "word": "for",
+          "start_ms": 23620,
+          "end_ms": 23900
+        },
+        {
+          "word": "morning",
+          "start_ms": 23900,
+          "end_ms": 24140
+        },
+        {
+          "word": "coffee,",
+          "start_ms": 24140,
+          "end_ms": 24580
+        },
+        {
+          "word": "yet",
+          "start_ms": 25500,
+          "end_ms": 25640
+        },
+        {
+          "word": "they",
+          "start_ms": 25640,
+          "end_ms": 25840
+        },
+        {
+          "word": "feel",
+          "start_ms": 25840,
+          "end_ms": 26100
+        },
+        {
+          "word": "like",
+          "start_ms": 26100,
+          "end_ms": 26340
+        },
+        {
+          "word": "siblings",
+          "start_ms": 26340,
+          "end_ms": 26720
+        },
+        {
+          "word": "with",
+          "start_ms": 26720,
+          "end_ms": 27060
+        },
+        {
+          "word": "completely",
+          "start_ms": 27060,
+          "end_ms": 27400
+        },
+        {
+          "word": "opposite",
+          "start_ms": 27520,
+          "end_ms": 28060
+        },
+        {
+          "word": "personalities.",
+          "start_ms": 28060,
+          "end_ms": 28910
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Their friendly rivalry is so famous that it literally shaped Australia's political map.",
+      "start_ms": 30200,
+      "end_ms": 34560,
+      "words": [
+        {
+          "word": "Their",
+          "start_ms": 30200,
+          "end_ms": 30260
+        },
+        {
+          "word": "friendly",
+          "start_ms": 30260,
+          "end_ms": 30480
+        },
+        {
+          "word": "rivalry",
+          "start_ms": 30480,
+          "end_ms": 30820
+        },
+        {
+          "word": "is",
+          "start_ms": 30820,
+          "end_ms": 31280
+        },
+        {
+          "word": "so",
+          "start_ms": 31280,
+          "end_ms": 31440
+        },
+        {
+          "word": "famous",
+          "start_ms": 31440,
+          "end_ms": 31800
+        },
+        {
+          "word": "that",
+          "start_ms": 31800,
+          "end_ms": 32080
+        },
+        {
+          "word": "it",
+          "start_ms": 32080,
+          "end_ms": 32180
+        },
+        {
+          "word": "literally",
+          "start_ms": 32180,
+          "end_ms": 32580
+        },
+        {
+          "word": "shaped",
+          "start_ms": 32580,
+          "end_ms": 33040
+        },
+        {
+          "word": "Australia's",
+          "start_ms": 33040,
+          "end_ms": 33920
+        },
+        {
+          "word": "political",
+          "start_ms": 33920,
+          "end_ms": 34120
+        },
+        {
+          "word": "map.",
+          "start_ms": 34120,
+          "end_ms": 34560
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "When the Australian colonies united into a single nation in 1901, neither Sydney nor Melbourne would let the other become the national capital.",
+      "start_ms": 35360,
+      "end_ms": 42660,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 35360,
+          "end_ms": 35380
+        },
+        {
+          "word": "the",
+          "start_ms": 35380,
+          "end_ms": 35480
+        },
+        {
+          "word": "Australian",
+          "start_ms": 35480,
+          "end_ms": 35820
+        },
+        {
+          "word": "colonies",
+          "start_ms": 35820,
+          "end_ms": 36200
+        },
+        {
+          "word": "united",
+          "start_ms": 36200,
+          "end_ms": 36700
+        },
+        {
+          "word": "into",
+          "start_ms": 36700,
+          "end_ms": 37080
+        },
+        {
+          "word": "a",
+          "start_ms": 37080,
+          "end_ms": 37200
+        },
+        {
+          "word": "single",
+          "start_ms": 37200,
+          "end_ms": 37380
+        },
+        {
+          "word": "nation",
+          "start_ms": 37380,
+          "end_ms": 37840
+        },
+        {
+          "word": "in",
+          "start_ms": 37840,
+          "end_ms": 38200
+        },
+        {
+          "word": "1901,",
+          "start_ms": 38200,
+          "end_ms": 38980
+        },
+        {
+          "word": "neither",
+          "start_ms": 39500,
+          "end_ms": 39680
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 39680,
+          "end_ms": 39920
+        },
+        {
+          "word": "nor",
+          "start_ms": 39920,
+          "end_ms": 40380
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 40380,
+          "end_ms": 40700
+        },
+        {
+          "word": "would",
+          "start_ms": 40700,
+          "end_ms": 40960
+        },
+        {
+          "word": "let",
+          "start_ms": 40960,
+          "end_ms": 41160
+        },
+        {
+          "word": "the",
+          "start_ms": 41160,
+          "end_ms": 41260
+        },
+        {
+          "word": "other",
+          "start_ms": 41380,
+          "end_ms": 41520
+        },
+        {
+          "word": "become",
+          "start_ms": 41520,
+          "end_ms": 41880
+        },
+        {
+          "word": "the",
+          "start_ms": 41880,
+          "end_ms": 42040
+        },
+        {
+          "word": "national",
+          "start_ms": 42040,
+          "end_ms": 42320
+        },
+        {
+          "word": "capital.",
+          "start_ms": 42320,
+          "end_ms": 42660
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "The compromise?",
+      "start_ms": 43480,
+      "end_ms": 44280,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 43480,
+          "end_ms": 43660
+        },
+        {
+          "word": "compromise?",
+          "start_ms": 43660,
+          "end_ms": 44280
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Build a brand-new planned capital—Canberra—neatly tucked inland between them.",
+      "start_ms": 44760,
+      "end_ms": 49480,
+      "words": [
+        {
+          "word": "Build",
+          "start_ms": 44760,
+          "end_ms": 44860
+        },
+        {
+          "word": "a",
+          "start_ms": 44860,
+          "end_ms": 45000
+        },
+        {
+          "word": "brand-new",
+          "start_ms": 45000,
+          "end_ms": 45560
+        },
+        {
+          "word": "planned",
+          "start_ms": 45560,
+          "end_ms": 45940
+        },
+        {
+          "word": "capital—Canberra—neatly",
+          "start_ms": 45940,
+          "end_ms": 46890
+        },
+        {
+          "word": "tucked",
+          "start_ms": 48300,
+          "end_ms": 48500
+        },
+        {
+          "word": "inland",
+          "start_ms": 48500,
+          "end_ms": 48780
+        },
+        {
+          "word": "between",
+          "start_ms": 48780,
+          "end_ms": 49260
+        },
+        {
+          "word": "them.",
+          "start_ms": 49260,
+          "end_ms": 49480
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "To feel why the two cities grew so differently, start with geography.",
+      "start_ms": 50500,
+      "end_ms": 53920,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 50500,
+          "end_ms": 50600
+        },
+        {
+          "word": "feel",
+          "start_ms": 50600,
+          "end_ms": 50800
+        },
+        {
+          "word": "why",
+          "start_ms": 50800,
+          "end_ms": 51200
+        },
+        {
+          "word": "the",
+          "start_ms": 51200,
+          "end_ms": 51360
+        },
+        {
+          "word": "two",
+          "start_ms": 51360,
+          "end_ms": 51520
+        },
+        {
+          "word": "cities",
+          "start_ms": 51520,
+          "end_ms": 51840
+        },
+        {
+          "word": "grew",
+          "start_ms": 52000,
+          "end_ms": 52100
+        },
+        {
+          "word": "so",
+          "start_ms": 52100,
+          "end_ms": 52340
+        },
+        {
+          "word": "differently,",
+          "start_ms": 52340,
+          "end_ms": 52840
+        },
+        {
+          "word": "start",
+          "start_ms": 53300,
+          "end_ms": 53380
+        },
+        {
+          "word": "with",
+          "start_ms": 53380,
+          "end_ms": 53540
+        },
+        {
+          "word": "geography.",
+          "start_ms": 53540,
+          "end_ms": 53920
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Sydney is pure outdoor theatre sculpted by water.",
+      "start_ms": 55040,
+      "end_ms": 58360,
+      "words": [
+        {
+          "word": "Sydney",
+          "start_ms": 55040,
+          "end_ms": 55340
+        },
+        {
+          "word": "is",
+          "start_ms": 55340,
+          "end_ms": 55620
+        },
+        {
+          "word": "pure",
+          "start_ms": 55620,
+          "end_ms": 55940
+        },
+        {
+          "word": "outdoor",
+          "start_ms": 55940,
+          "end_ms": 56360
+        },
+        {
+          "word": "theatre",
+          "start_ms": 56360,
+          "end_ms": 57020
+        },
+        {
+          "word": "sculpted",
+          "start_ms": 57020,
+          "end_ms": 57780
+        },
+        {
+          "word": "by",
+          "start_ms": 57780,
+          "end_ms": 57940
+        },
+        {
+          "word": "water.",
+          "start_ms": 57940,
+          "end_ms": 58360
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Built around Port Jackson—one of the largest natural drowned-valley harbours on Earth—its shoreline twists into more than a hundred coves, rocky headlands, and golden surf beaches like Bondi and Manly.",
+      "start_ms": 59180,
+      "end_ms": 70900,
+      "words": [
+        {
+          "word": "Built",
+          "start_ms": 59180,
+          "end_ms": 59280
+        },
+        {
+          "word": "around",
+          "start_ms": 59280,
+          "end_ms": 59560
+        },
+        {
+          "word": "Port",
+          "start_ms": 59560,
+          "end_ms": 59820
+        },
+        {
+          "word": "Jackson—one",
+          "start_ms": 59960,
+          "end_ms": 60700
+        },
+        {
+          "word": "of",
+          "start_ms": 60700,
+          "end_ms": 60760
+        },
+        {
+          "word": "the",
+          "start_ms": 60760,
+          "end_ms": 60860
+        },
+        {
+          "word": "largest",
+          "start_ms": 60860,
+          "end_ms": 61160
+        },
+        {
+          "word": "natural",
+          "start_ms": 61160,
+          "end_ms": 61520
+        },
+        {
+          "word": "drowned-valley",
+          "start_ms": 61520,
+          "end_ms": 62540
+        },
+        {
+          "word": "harbours",
+          "start_ms": 62540,
+          "end_ms": 62960
+        },
+        {
+          "word": "on",
+          "start_ms": 62960,
+          "end_ms": 63080
+        },
+        {
+          "word": "Earth—its",
+          "start_ms": 63880,
+          "end_ms": 63980
+        },
+        {
+          "word": "shoreline",
+          "start_ms": 63980,
+          "end_ms": 64440
+        },
+        {
+          "word": "twists",
+          "start_ms": 64640,
+          "end_ms": 64740
+        },
+        {
+          "word": "into",
+          "start_ms": 64740,
+          "end_ms": 65160
+        },
+        {
+          "word": "more",
+          "start_ms": 65160,
+          "end_ms": 65380
+        },
+        {
+          "word": "than",
+          "start_ms": 65380,
+          "end_ms": 65500
+        },
+        {
+          "word": "a",
+          "start_ms": 65500,
+          "end_ms": 65600
+        },
+        {
+          "word": "hundred",
+          "start_ms": 65600,
+          "end_ms": 65980
+        },
+        {
+          "word": "coves,",
+          "start_ms": 65980,
+          "end_ms": 66530
+        },
+        {
+          "word": "rocky",
+          "start_ms": 67120,
+          "end_ms": 67380
+        },
+        {
+          "word": "headlands,",
+          "start_ms": 67380,
+          "end_ms": 68000
+        },
+        {
+          "word": "and",
+          "start_ms": 68340,
+          "end_ms": 68440
+        },
+        {
+          "word": "golden",
+          "start_ms": 68440,
+          "end_ms": 68680
+        },
+        {
+          "word": "surf",
+          "start_ms": 68680,
+          "end_ms": 69080
+        },
+        {
+          "word": "beaches",
+          "start_ms": 69080,
+          "end_ms": 69340
+        },
+        {
+          "word": "like",
+          "start_ms": 69340,
+          "end_ms": 69760
+        },
+        {
+          "word": "Bondi",
+          "start_ms": 69880,
+          "end_ms": 70240
+        },
+        {
+          "word": "and",
+          "start_ms": 70240,
+          "end_ms": 70460
+        },
+        {
+          "word": "Manly.",
+          "start_ms": 70460,
+          "end_ms": 70900
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Because Sydney's hills and inlets fold around the water, streets rarely run in neat straight lines; they curve along ridges and drop suddenly toward ferry wharves.",
+      "start_ms": 71760,
+      "end_ms": 81080,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 71760,
+          "end_ms": 72000
+        },
+        {
+          "word": "Sydney's",
+          "start_ms": 72000,
+          "end_ms": 72400
+        },
+        {
+          "word": "hills",
+          "start_ms": 72400,
+          "end_ms": 72600
+        },
+        {
+          "word": "and",
+          "start_ms": 72600,
+          "end_ms": 72840
+        },
+        {
+          "word": "inlets",
+          "start_ms": 72840,
+          "end_ms": 73160
+        },
+        {
+          "word": "fold",
+          "start_ms": 73160,
+          "end_ms": 73480
+        },
+        {
+          "word": "around",
+          "start_ms": 73480,
+          "end_ms": 73900
+        },
+        {
+          "word": "the",
+          "start_ms": 73900,
+          "end_ms": 74080
+        },
+        {
+          "word": "water,",
+          "start_ms": 74080,
+          "end_ms": 74480
+        },
+        {
+          "word": "streets",
+          "start_ms": 74860,
+          "end_ms": 75100
+        },
+        {
+          "word": "rarely",
+          "start_ms": 75100,
+          "end_ms": 75440
+        },
+        {
+          "word": "run",
+          "start_ms": 75440,
+          "end_ms": 75920
+        },
+        {
+          "word": "in",
+          "start_ms": 75920,
+          "end_ms": 76080
+        },
+        {
+          "word": "neat",
+          "start_ms": 76080,
+          "end_ms": 76320
+        },
+        {
+          "word": "straight",
+          "start_ms": 76320,
+          "end_ms": 76580
+        },
+        {
+          "word": "lines;",
+          "start_ms": 76580,
+          "end_ms": 77540
+        },
+        {
+          "word": "they",
+          "start_ms": 77540,
+          "end_ms": 77640
+        },
+        {
+          "word": "curve",
+          "start_ms": 77640,
+          "end_ms": 77860
+        },
+        {
+          "word": "along",
+          "start_ms": 77860,
+          "end_ms": 78160
+        },
+        {
+          "word": "ridges",
+          "start_ms": 78160,
+          "end_ms": 78680
+        },
+        {
+          "word": "and",
+          "start_ms": 78680,
+          "end_ms": 78960
+        },
+        {
+          "word": "drop",
+          "start_ms": 79380,
+          "end_ms": 79480
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 79480,
+          "end_ms": 79880
+        },
+        {
+          "word": "toward",
+          "start_ms": 79880,
+          "end_ms": 80240
+        },
+        {
+          "word": "ferry",
+          "start_ms": 80240,
+          "end_ms": 80460
+        },
+        {
+          "word": "wharves.",
+          "start_ms": 80460,
+          "end_ms": 81080
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Life leans naturally outdoors.",
+      "start_ms": 81840,
+      "end_ms": 84220,
+      "words": [
+        {
+          "word": "Life",
+          "start_ms": 81840,
+          "end_ms": 82060
+        },
+        {
+          "word": "leans",
+          "start_ms": 82060,
+          "end_ms": 82400
+        },
+        {
+          "word": "naturally",
+          "start_ms": 82400,
+          "end_ms": 82920
+        },
+        {
+          "word": "outdoors.",
+          "start_ms": 82920,
+          "end_ms": 84220
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Office workers swim ocean laps in saltwater rock pools at six in the morning before putting on suits, and Sunday afternoons belong to coastal cliff walks, harbour sails, and bright, forgiving sunshine.",
+      "start_ms": 84540,
+      "end_ms": 95780,
+      "words": [
+        {
+          "word": "Office",
+          "start_ms": 84540,
+          "end_ms": 84560
+        },
+        {
+          "word": "workers",
+          "start_ms": 84540,
+          "end_ms": 84820
+        },
+        {
+          "word": "swim",
+          "start_ms": 84820,
+          "end_ms": 85220
+        },
+        {
+          "word": "ocean",
+          "start_ms": 85220,
+          "end_ms": 85640
+        },
+        {
+          "word": "laps",
+          "start_ms": 85640,
+          "end_ms": 86000
+        },
+        {
+          "word": "in",
+          "start_ms": 86000,
+          "end_ms": 86260
+        },
+        {
+          "word": "saltwater",
+          "start_ms": 86260,
+          "end_ms": 86800
+        },
+        {
+          "word": "rock",
+          "start_ms": 86800,
+          "end_ms": 87040
+        },
+        {
+          "word": "pools",
+          "start_ms": 87040,
+          "end_ms": 87320
+        },
+        {
+          "word": "at",
+          "start_ms": 87420,
+          "end_ms": 87600
+        },
+        {
+          "word": "six",
+          "start_ms": 87640,
+          "end_ms": 87820
+        },
+        {
+          "word": "in",
+          "start_ms": 87820,
+          "end_ms": 87980
+        },
+        {
+          "word": "the",
+          "start_ms": 87980,
+          "end_ms": 88060
+        },
+        {
+          "word": "morning",
+          "start_ms": 88060,
+          "end_ms": 88320
+        },
+        {
+          "word": "before",
+          "start_ms": 88320,
+          "end_ms": 88660
+        },
+        {
+          "word": "putting",
+          "start_ms": 88660,
+          "end_ms": 88920
+        },
+        {
+          "word": "on",
+          "start_ms": 88920,
+          "end_ms": 89060
+        },
+        {
+          "word": "suits,",
+          "start_ms": 89060,
+          "end_ms": 89520
+        },
+        {
+          "word": "and",
+          "start_ms": 90180,
+          "end_ms": 90200
+        },
+        {
+          "word": "Sunday",
+          "start_ms": 90200,
+          "end_ms": 90360
+        },
+        {
+          "word": "afternoons",
+          "start_ms": 90360,
+          "end_ms": 91160
+        },
+        {
+          "word": "belong",
+          "start_ms": 91200,
+          "end_ms": 91320
+        },
+        {
+          "word": "to",
+          "start_ms": 91320,
+          "end_ms": 91520
+        },
+        {
+          "word": "coastal",
+          "start_ms": 91520,
+          "end_ms": 91820
+        },
+        {
+          "word": "cliff",
+          "start_ms": 91820,
+          "end_ms": 92240
+        },
+        {
+          "word": "walks,",
+          "start_ms": 92240,
+          "end_ms": 92760
+        },
+        {
+          "word": "harbour",
+          "start_ms": 93080,
+          "end_ms": 93200
+        },
+        {
+          "word": "sails,",
+          "start_ms": 93200,
+          "end_ms": 93820
+        },
+        {
+          "word": "and",
+          "start_ms": 94120,
+          "end_ms": 94240
+        },
+        {
+          "word": "bright,",
+          "start_ms": 94240,
+          "end_ms": 94680
+        },
+        {
+          "word": "forgiving",
+          "start_ms": 94940,
+          "end_ms": 95260
+        },
+        {
+          "word": "sunshine.",
+          "start_ms": 95260,
+          "end_ms": 95780
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Fly ninety minutes southwest to Melbourne, and the stage design flips completely.",
+      "start_ms": 96960,
+      "end_ms": 100820,
+      "words": [
+        {
+          "word": "Fly",
+          "start_ms": 96960,
+          "end_ms": 96980
+        },
+        {
+          "word": "ninety",
+          "start_ms": 96980,
+          "end_ms": 97160
+        },
+        {
+          "word": "minutes",
+          "start_ms": 97160,
+          "end_ms": 97680
+        },
+        {
+          "word": "southwest",
+          "start_ms": 97680,
+          "end_ms": 98000
+        },
+        {
+          "word": "to",
+          "start_ms": 98000,
+          "end_ms": 98700
+        },
+        {
+          "word": "Melbourne,",
+          "start_ms": 98700,
+          "end_ms": 99160
+        },
+        {
+          "word": "and",
+          "start_ms": 99540,
+          "end_ms": 99640
+        },
+        {
+          "word": "the",
+          "start_ms": 99640,
+          "end_ms": 99720
+        },
+        {
+          "word": "stage",
+          "start_ms": 99720,
+          "end_ms": 99960
+        },
+        {
+          "word": "design",
+          "start_ms": 99960,
+          "end_ms": 100340
+        },
+        {
+          "word": "flips",
+          "start_ms": 100340,
+          "end_ms": 100620
+        },
+        {
+          "word": "completely.",
+          "start_ms": 100620,
+          "end_ms": 100820
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Set along the winding Yarra River at the top of broad Port Phillip Bay, Melbourne sits on flatter land—and back in 1837, surveyor Robert Hoddle laid out its downtown in a crisp, wide rectangular grid of grand boulevards intersected by narrow service alleys.",
+      "start_ms": 102260,
+      "end_ms": 117540,
+      "words": [
+        {
+          "word": "Set",
+          "start_ms": 102260,
+          "end_ms": 102360
+        },
+        {
+          "word": "along",
+          "start_ms": 102360,
+          "end_ms": 102580
+        },
+        {
+          "word": "the",
+          "start_ms": 102580,
+          "end_ms": 102720
+        },
+        {
+          "word": "winding",
+          "start_ms": 102720,
+          "end_ms": 102960
+        },
+        {
+          "word": "Yarra",
+          "start_ms": 102960,
+          "end_ms": 103520
+        },
+        {
+          "word": "River",
+          "start_ms": 103520,
+          "end_ms": 103800
+        },
+        {
+          "word": "at",
+          "start_ms": 103800,
+          "end_ms": 103980
+        },
+        {
+          "word": "the",
+          "start_ms": 103980,
+          "end_ms": 104060
+        },
+        {
+          "word": "top",
+          "start_ms": 104080,
+          "end_ms": 104280
+        },
+        {
+          "word": "of",
+          "start_ms": 104280,
+          "end_ms": 104420
+        },
+        {
+          "word": "broad",
+          "start_ms": 104420,
+          "end_ms": 104680
+        },
+        {
+          "word": "Port",
+          "start_ms": 104680,
+          "end_ms": 104980
+        },
+        {
+          "word": "Phillip",
+          "start_ms": 104980,
+          "end_ms": 105260
+        },
+        {
+          "word": "Bay,",
+          "start_ms": 105260,
+          "end_ms": 105910
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 106180,
+          "end_ms": 106320
+        },
+        {
+          "word": "sits",
+          "start_ms": 106320,
+          "end_ms": 106540
+        },
+        {
+          "word": "on",
+          "start_ms": 106540,
+          "end_ms": 106720
+        },
+        {
+          "word": "flatter",
+          "start_ms": 106720,
+          "end_ms": 107080
+        },
+        {
+          "word": "land—and",
+          "start_ms": 107080,
+          "end_ms": 108220
+        },
+        {
+          "word": "back",
+          "start_ms": 108220,
+          "end_ms": 108400
+        },
+        {
+          "word": "in",
+          "start_ms": 108400,
+          "end_ms": 108560
+        },
+        {
+          "word": "1837,",
+          "start_ms": 108560,
+          "end_ms": 109110
+        },
+        {
+          "word": "surveyor",
+          "start_ms": 109740,
+          "end_ms": 110100
+        },
+        {
+          "word": "Robert",
+          "start_ms": 110100,
+          "end_ms": 110320
+        },
+        {
+          "word": "Hoddle",
+          "start_ms": 110320,
+          "end_ms": 110840
+        },
+        {
+          "word": "laid",
+          "start_ms": 110840,
+          "end_ms": 111060
+        },
+        {
+          "word": "out",
+          "start_ms": 111060,
+          "end_ms": 111260
+        },
+        {
+          "word": "its",
+          "start_ms": 111260,
+          "end_ms": 111420
+        },
+        {
+          "word": "downtown",
+          "start_ms": 111420,
+          "end_ms": 111680
+        },
+        {
+          "word": "in",
+          "start_ms": 111680,
+          "end_ms": 112140
+        },
+        {
+          "word": "a",
+          "start_ms": 112140,
+          "end_ms": 112240
+        },
+        {
+          "word": "crisp,",
+          "start_ms": 112240,
+          "end_ms": 112680
+        },
+        {
+          "word": "wide",
+          "start_ms": 113060,
+          "end_ms": 113420
+        },
+        {
+          "word": "rectangular",
+          "start_ms": 113420,
+          "end_ms": 113880
+        },
+        {
+          "word": "grid",
+          "start_ms": 113880,
+          "end_ms": 114500
+        },
+        {
+          "word": "of",
+          "start_ms": 114500,
+          "end_ms": 114720
+        },
+        {
+          "word": "grand",
+          "start_ms": 114840,
+          "end_ms": 114980
+        },
+        {
+          "word": "boulevards",
+          "start_ms": 114980,
+          "end_ms": 115640
+        },
+        {
+          "word": "intersected",
+          "start_ms": 115930,
+          "end_ms": 116580
+        },
+        {
+          "word": "by",
+          "start_ms": 116580,
+          "end_ms": 116740
+        },
+        {
+          "word": "narrow",
+          "start_ms": 116740,
+          "end_ms": 117000
+        },
+        {
+          "word": "service",
+          "start_ms": 117000,
+          "end_ms": 117440
+        },
+        {
+          "word": "alleys.",
+          "start_ms": 117440,
+          "end_ms": 117540
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Over the past century, Melbourne turned those humble narrow service alleys—known locally as laneways—into its beating cultural heart.",
+      "start_ms": 118780,
+      "end_ms": 126030,
+      "words": [
+        {
+          "word": "Over",
+          "start_ms": 118780,
+          "end_ms": 118840
+        },
+        {
+          "word": "the",
+          "start_ms": 118840,
+          "end_ms": 118980
+        },
+        {
+          "word": "past",
+          "start_ms": 118980,
+          "end_ms": 119120
+        },
+        {
+          "word": "century,",
+          "start_ms": 119120,
+          "end_ms": 119470
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 120000,
+          "end_ms": 120120
+        },
+        {
+          "word": "turned",
+          "start_ms": 120120,
+          "end_ms": 120400
+        },
+        {
+          "word": "those",
+          "start_ms": 120400,
+          "end_ms": 120660
+        },
+        {
+          "word": "humble",
+          "start_ms": 120660,
+          "end_ms": 120940
+        },
+        {
+          "word": "narrow",
+          "start_ms": 120940,
+          "end_ms": 121320
+        },
+        {
+          "word": "service",
+          "start_ms": 121320,
+          "end_ms": 121680
+        },
+        {
+          "word": "alleys—known",
+          "start_ms": 121680,
+          "end_ms": 122380
+        },
+        {
+          "word": "locally",
+          "start_ms": 122760,
+          "end_ms": 123100
+        },
+        {
+          "word": "as",
+          "start_ms": 123100,
+          "end_ms": 123300
+        },
+        {
+          "word": "laneways—into",
+          "start_ms": 123300,
+          "end_ms": 124360
+        },
+        {
+          "word": "its",
+          "start_ms": 124360,
+          "end_ms": 124500
+        },
+        {
+          "word": "beating",
+          "start_ms": 124500,
+          "end_ms": 124760
+        },
+        {
+          "word": "cultural",
+          "start_ms": 124760,
+          "end_ms": 125180
+        },
+        {
+          "word": "heart.",
+          "start_ms": 125180,
+          "end_ms": 126030
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Duck off a main boulevard into Hosier Lane or Degraves Street, and blank brick walls explode with ever-changing street murals while tiny espresso bars squeeze wooden stools onto cobblestones beneath strings of warm bulbs.",
+      "start_ms": 126560,
+      "end_ms": 140320,
+      "words": [
+        {
+          "word": "Duck",
+          "start_ms": 126560,
+          "end_ms": 126580
+        },
+        {
+          "word": "off",
+          "start_ms": 126560,
+          "end_ms": 126700
+        },
+        {
+          "word": "a",
+          "start_ms": 126700,
+          "end_ms": 126720
+        },
+        {
+          "word": "main",
+          "start_ms": 126700,
+          "end_ms": 126980
+        },
+        {
+          "word": "boulevard",
+          "start_ms": 126980,
+          "end_ms": 127500
+        },
+        {
+          "word": "into",
+          "start_ms": 127500,
+          "end_ms": 127700
+        },
+        {
+          "word": "Hosier",
+          "start_ms": 127700,
+          "end_ms": 128340
+        },
+        {
+          "word": "Lane",
+          "start_ms": 128340,
+          "end_ms": 128580
+        },
+        {
+          "word": "or",
+          "start_ms": 128580,
+          "end_ms": 129060
+        },
+        {
+          "word": "Degraves",
+          "start_ms": 129060,
+          "end_ms": 129740
+        },
+        {
+          "word": "Street,",
+          "start_ms": 129740,
+          "end_ms": 130020
+        },
+        {
+          "word": "and",
+          "start_ms": 130020,
+          "end_ms": 130340
+        },
+        {
+          "word": "blank",
+          "start_ms": 130340,
+          "end_ms": 130780
+        },
+        {
+          "word": "brick",
+          "start_ms": 130780,
+          "end_ms": 131120
+        },
+        {
+          "word": "walls",
+          "start_ms": 131120,
+          "end_ms": 131480
+        },
+        {
+          "word": "explode",
+          "start_ms": 131480,
+          "end_ms": 131980
+        },
+        {
+          "word": "with",
+          "start_ms": 132020,
+          "end_ms": 132420
+        },
+        {
+          "word": "ever-changing",
+          "start_ms": 132420,
+          "end_ms": 133180
+        },
+        {
+          "word": "street",
+          "start_ms": 133180,
+          "end_ms": 133700
+        },
+        {
+          "word": "murals",
+          "start_ms": 133700,
+          "end_ms": 134180
+        },
+        {
+          "word": "while",
+          "start_ms": 134740,
+          "end_ms": 134840
+        },
+        {
+          "word": "tiny",
+          "start_ms": 134840,
+          "end_ms": 135060
+        },
+        {
+          "word": "espresso",
+          "start_ms": 135060,
+          "end_ms": 135500
+        },
+        {
+          "word": "bars",
+          "start_ms": 135540,
+          "end_ms": 135980
+        },
+        {
+          "word": "squeeze",
+          "start_ms": 135980,
+          "end_ms": 136340
+        },
+        {
+          "word": "wooden",
+          "start_ms": 136340,
+          "end_ms": 136740
+        },
+        {
+          "word": "stools",
+          "start_ms": 136740,
+          "end_ms": 137280
+        },
+        {
+          "word": "onto",
+          "start_ms": 137280,
+          "end_ms": 137500
+        },
+        {
+          "word": "cobblestones",
+          "start_ms": 137500,
+          "end_ms": 138180
+        },
+        {
+          "word": "beneath",
+          "start_ms": 138180,
+          "end_ms": 138560
+        },
+        {
+          "word": "strings",
+          "start_ms": 138560,
+          "end_ms": 139000
+        },
+        {
+          "word": "of",
+          "start_ms": 139000,
+          "end_ms": 139320
+        },
+        {
+          "word": "warm",
+          "start_ms": 139320,
+          "end_ms": 139560
+        },
+        {
+          "word": "bulbs.",
+          "start_ms": 139560,
+          "end_ms": 140320
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Where Sydney dazzles you instantly from a ferry deck, Melbourne asks you to turn a corner, push open an unmarked timber door, and discover a hidden bookshop or jazz cellar.",
+      "start_ms": 141240,
+      "end_ms": 151930,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 141240,
+          "end_ms": 141340
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 141340,
+          "end_ms": 141760
+        },
+        {
+          "word": "dazzles",
+          "start_ms": 141760,
+          "end_ms": 142520
+        },
+        {
+          "word": "you",
+          "start_ms": 142520,
+          "end_ms": 142640
+        },
+        {
+          "word": "instantly",
+          "start_ms": 142640,
+          "end_ms": 142980
+        },
+        {
+          "word": "from",
+          "start_ms": 142980,
+          "end_ms": 143380
+        },
+        {
+          "word": "a",
+          "start_ms": 143380,
+          "end_ms": 143460
+        },
+        {
+          "word": "ferry",
+          "start_ms": 143580,
+          "end_ms": 143680
+        },
+        {
+          "word": "deck,",
+          "start_ms": 143680,
+          "end_ms": 144530
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 144700,
+          "end_ms": 144880
+        },
+        {
+          "word": "asks",
+          "start_ms": 144880,
+          "end_ms": 145220
+        },
+        {
+          "word": "you",
+          "start_ms": 145220,
+          "end_ms": 145540
+        },
+        {
+          "word": "to",
+          "start_ms": 145540,
+          "end_ms": 145660
+        },
+        {
+          "word": "turn",
+          "start_ms": 145660,
+          "end_ms": 145980
+        },
+        {
+          "word": "a",
+          "start_ms": 145980,
+          "end_ms": 146040
+        },
+        {
+          "word": "corner,",
+          "start_ms": 146040,
+          "end_ms": 146580
+        },
+        {
+          "word": "push",
+          "start_ms": 146940,
+          "end_ms": 147020
+        },
+        {
+          "word": "open",
+          "start_ms": 147020,
+          "end_ms": 147340
+        },
+        {
+          "word": "an",
+          "start_ms": 147340,
+          "end_ms": 147540
+        },
+        {
+          "word": "unmarked",
+          "start_ms": 147540,
+          "end_ms": 147980
+        },
+        {
+          "word": "timber",
+          "start_ms": 147980,
+          "end_ms": 148400
+        },
+        {
+          "word": "door,",
+          "start_ms": 148400,
+          "end_ms": 148960
+        },
+        {
+          "word": "and",
+          "start_ms": 149320,
+          "end_ms": 149420
+        },
+        {
+          "word": "discover",
+          "start_ms": 149420,
+          "end_ms": 149720
+        },
+        {
+          "word": "a",
+          "start_ms": 149720,
+          "end_ms": 149980
+        },
+        {
+          "word": "hidden",
+          "start_ms": 149980,
+          "end_ms": 150220
+        },
+        {
+          "word": "bookshop",
+          "start_ms": 150220,
+          "end_ms": 150860
+        },
+        {
+          "word": "or",
+          "start_ms": 150860,
+          "end_ms": 151080
+        },
+        {
+          "word": "jazz",
+          "start_ms": 151180,
+          "end_ms": 151280
+        },
+        {
+          "word": "cellar.",
+          "start_ms": 151280,
+          "end_ms": 151930
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Even the way people move reflects their contrasting rhythms.",
+      "start_ms": 153020,
+      "end_ms": 155720,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 153020,
+          "end_ms": 153140
+        },
+        {
+          "word": "the",
+          "start_ms": 153140,
+          "end_ms": 153300
+        },
+        {
+          "word": "way",
+          "start_ms": 153300,
+          "end_ms": 153440
+        },
+        {
+          "word": "people",
+          "start_ms": 153440,
+          "end_ms": 153660
+        },
+        {
+          "word": "move",
+          "start_ms": 153660,
+          "end_ms": 154080
+        },
+        {
+          "word": "reflects",
+          "start_ms": 154080,
+          "end_ms": 154400
+        },
+        {
+          "word": "their",
+          "start_ms": 154400,
+          "end_ms": 154820
+        },
+        {
+          "word": "contrasting",
+          "start_ms": 154820,
+          "end_ms": 155180
+        },
+        {
+          "word": "rhythms.",
+          "start_ms": 155180,
+          "end_ms": 155720
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Sydney belongs to ferries gliding across choppy blue water; Melbourne belongs to the largest operational tram network in the world, where green-and-yellow trams clang gently past Victorian stone arcades, botanical gardens, and packed cricket stadiums.",
+      "start_ms": 156640,
+      "end_ms": 172080,
+      "words": [
+        {
+          "word": "Sydney",
+          "start_ms": 156640,
+          "end_ms": 156880
+        },
+        {
+          "word": "belongs",
+          "start_ms": 156880,
+          "end_ms": 157280
+        },
+        {
+          "word": "to",
+          "start_ms": 157280,
+          "end_ms": 157600
+        },
+        {
+          "word": "ferries",
+          "start_ms": 157600,
+          "end_ms": 158120
+        },
+        {
+          "word": "gliding",
+          "start_ms": 158120,
+          "end_ms": 158660
+        },
+        {
+          "word": "across",
+          "start_ms": 158660,
+          "end_ms": 158960
+        },
+        {
+          "word": "choppy",
+          "start_ms": 158960,
+          "end_ms": 159560
+        },
+        {
+          "word": "blue",
+          "start_ms": 159560,
+          "end_ms": 159800
+        },
+        {
+          "word": "water;",
+          "start_ms": 159800,
+          "end_ms": 160620
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 160740,
+          "end_ms": 161020
+        },
+        {
+          "word": "belongs",
+          "start_ms": 161020,
+          "end_ms": 161440
+        },
+        {
+          "word": "to",
+          "start_ms": 161440,
+          "end_ms": 161740
+        },
+        {
+          "word": "the",
+          "start_ms": 161740,
+          "end_ms": 161840
+        },
+        {
+          "word": "largest",
+          "start_ms": 161840,
+          "end_ms": 162200
+        },
+        {
+          "word": "operational",
+          "start_ms": 162200,
+          "end_ms": 162940
+        },
+        {
+          "word": "tram",
+          "start_ms": 162940,
+          "end_ms": 163220
+        },
+        {
+          "word": "network",
+          "start_ms": 163220,
+          "end_ms": 163580
+        },
+        {
+          "word": "in",
+          "start_ms": 163580,
+          "end_ms": 163900
+        },
+        {
+          "word": "the",
+          "start_ms": 163900,
+          "end_ms": 164020
+        },
+        {
+          "word": "world,",
+          "start_ms": 164020,
+          "end_ms": 164480
+        },
+        {
+          "word": "where",
+          "start_ms": 164960,
+          "end_ms": 165060
+        },
+        {
+          "word": "green-and-yellow",
+          "start_ms": 165060,
+          "end_ms": 165780
+        },
+        {
+          "word": "trams",
+          "start_ms": 165780,
+          "end_ms": 166320
+        },
+        {
+          "word": "clang",
+          "start_ms": 166320,
+          "end_ms": 166760
+        },
+        {
+          "word": "gently",
+          "start_ms": 166760,
+          "end_ms": 167180
+        },
+        {
+          "word": "past",
+          "start_ms": 167200,
+          "end_ms": 167560
+        },
+        {
+          "word": "Victorian",
+          "start_ms": 167560,
+          "end_ms": 168160
+        },
+        {
+          "word": "stone",
+          "start_ms": 168160,
+          "end_ms": 168580
+        },
+        {
+          "word": "arcades,",
+          "start_ms": 168580,
+          "end_ms": 169040
+        },
+        {
+          "word": "botanical",
+          "start_ms": 169040,
+          "end_ms": 169940
+        },
+        {
+          "word": "gardens,",
+          "start_ms": 169940,
+          "end_ms": 170700
+        },
+        {
+          "word": "and",
+          "start_ms": 170700,
+          "end_ms": 170760
+        },
+        {
+          "word": "packed",
+          "start_ms": 170760,
+          "end_ms": 171020
+        },
+        {
+          "word": "cricket",
+          "start_ms": 171020,
+          "end_ms": 171340
+        },
+        {
+          "word": "stadiums.",
+          "start_ms": 171340,
+          "end_ms": 172080
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Weather sharpens the contrast further.",
+      "start_ms": 173100,
+      "end_ms": 175080,
+      "words": [
+        {
+          "word": "Weather",
+          "start_ms": 173100,
+          "end_ms": 173320
+        },
+        {
+          "word": "sharpens",
+          "start_ms": 173320,
+          "end_ms": 173980
+        },
+        {
+          "word": "the",
+          "start_ms": 173980,
+          "end_ms": 174100
+        },
+        {
+          "word": "contrast",
+          "start_ms": 174100,
+          "end_ms": 174380
+        },
+        {
+          "word": "further.",
+          "start_ms": 174380,
+          "end_ms": 175080
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Sydney enjoys warm, bright coastal winters, whereas Melbourne famously jokes about 'four seasons in one day'—bright sunshine at ten, brisk wind off the Southern Ocean at noon, a sudden rain shower at two, and a crisp clear dusk by five.",
+      "start_ms": 175980,
+      "end_ms": 190230,
+      "words": [
+        {
+          "word": "Sydney",
+          "start_ms": 175980,
+          "end_ms": 176000
+        },
+        {
+          "word": "enjoys",
+          "start_ms": 175980,
+          "end_ms": 176360
+        },
+        {
+          "word": "warm,",
+          "start_ms": 176360,
+          "end_ms": 176880
+        },
+        {
+          "word": "bright",
+          "start_ms": 177400,
+          "end_ms": 177440
+        },
+        {
+          "word": "coastal",
+          "start_ms": 177440,
+          "end_ms": 177720
+        },
+        {
+          "word": "winters,",
+          "start_ms": 177720,
+          "end_ms": 178380
+        },
+        {
+          "word": "whereas",
+          "start_ms": 178740,
+          "end_ms": 178880
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 178880,
+          "end_ms": 179240
+        },
+        {
+          "word": "famously",
+          "start_ms": 179240,
+          "end_ms": 179840
+        },
+        {
+          "word": "jokes",
+          "start_ms": 179840,
+          "end_ms": 180100
+        },
+        {
+          "word": "about",
+          "start_ms": 180100,
+          "end_ms": 180360
+        },
+        {
+          "word": "'four",
+          "start_ms": 180360,
+          "end_ms": 180800
+        },
+        {
+          "word": "seasons",
+          "start_ms": 180800,
+          "end_ms": 181240
+        },
+        {
+          "word": "in",
+          "start_ms": 181240,
+          "end_ms": 181520
+        },
+        {
+          "word": "one",
+          "start_ms": 181520,
+          "end_ms": 181680
+        },
+        {
+          "word": "day'—bright",
+          "start_ms": 181680,
+          "end_ms": 182740
+        },
+        {
+          "word": "sunshine",
+          "start_ms": 182740,
+          "end_ms": 183020
+        },
+        {
+          "word": "at",
+          "start_ms": 183020,
+          "end_ms": 183360
+        },
+        {
+          "word": "ten,",
+          "start_ms": 183360,
+          "end_ms": 184160
+        },
+        {
+          "word": "brisk",
+          "start_ms": 184160,
+          "end_ms": 184240
+        },
+        {
+          "word": "wind",
+          "start_ms": 184240,
+          "end_ms": 184500
+        },
+        {
+          "word": "off",
+          "start_ms": 184500,
+          "end_ms": 184780
+        },
+        {
+          "word": "the",
+          "start_ms": 184860,
+          "end_ms": 184960
+        },
+        {
+          "word": "Southern",
+          "start_ms": 184960,
+          "end_ms": 185220
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 185220,
+          "end_ms": 185360
+        },
+        {
+          "word": "at",
+          "start_ms": 185360,
+          "end_ms": 185700
+        },
+        {
+          "word": "noon,",
+          "start_ms": 185700,
+          "end_ms": 186120
+        },
+        {
+          "word": "a",
+          "start_ms": 186400,
+          "end_ms": 186480
+        },
+        {
+          "word": "sudden",
+          "start_ms": 186480,
+          "end_ms": 186700
+        },
+        {
+          "word": "rain",
+          "start_ms": 186700,
+          "end_ms": 186980
+        },
+        {
+          "word": "shower",
+          "start_ms": 186980,
+          "end_ms": 187260
+        },
+        {
+          "word": "at",
+          "start_ms": 187260,
+          "end_ms": 187580
+        },
+        {
+          "word": "two,",
+          "start_ms": 187580,
+          "end_ms": 188000
+        },
+        {
+          "word": "and",
+          "start_ms": 188160,
+          "end_ms": 188220
+        },
+        {
+          "word": "a",
+          "start_ms": 188220,
+          "end_ms": 188320
+        },
+        {
+          "word": "crisp",
+          "start_ms": 188320,
+          "end_ms": 188580
+        },
+        {
+          "word": "clear",
+          "start_ms": 188580,
+          "end_ms": 189020
+        },
+        {
+          "word": "dusk",
+          "start_ms": 189020,
+          "end_ms": 189280
+        },
+        {
+          "word": "by",
+          "start_ms": 189280,
+          "end_ms": 189580
+        },
+        {
+          "word": "five.",
+          "start_ms": 189580,
+          "end_ms": 190230
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Perhaps that unpredictable sky is precisely why Melburnians perfected cosy indoor culture: independent theatres, late-night galleries, world-famous specialty coffee roasters, and passionate sports crowds filling the Melbourne Cricket Ground.",
+      "start_ms": 190920,
+      "end_ms": 204080,
+      "words": [
+        {
+          "word": "Perhaps",
+          "start_ms": 190920,
+          "end_ms": 191040
+        },
+        {
+          "word": "that",
+          "start_ms": 191040,
+          "end_ms": 191260
+        },
+        {
+          "word": "unpredictable",
+          "start_ms": 191260,
+          "end_ms": 191640
+        },
+        {
+          "word": "sky",
+          "start_ms": 191640,
+          "end_ms": 192220
+        },
+        {
+          "word": "is",
+          "start_ms": 192220,
+          "end_ms": 192500
+        },
+        {
+          "word": "precisely",
+          "start_ms": 192500,
+          "end_ms": 192920
+        },
+        {
+          "word": "why",
+          "start_ms": 192920,
+          "end_ms": 193420
+        },
+        {
+          "word": "Melburnians",
+          "start_ms": 193420,
+          "end_ms": 194000
+        },
+        {
+          "word": "perfected",
+          "start_ms": 194000,
+          "end_ms": 194340
+        },
+        {
+          "word": "cosy",
+          "start_ms": 194480,
+          "end_ms": 195060
+        },
+        {
+          "word": "indoor",
+          "start_ms": 195060,
+          "end_ms": 195300
+        },
+        {
+          "word": "culture:",
+          "start_ms": 195300,
+          "end_ms": 195860
+        },
+        {
+          "word": "independent",
+          "start_ms": 196440,
+          "end_ms": 196540
+        },
+        {
+          "word": "theatres,",
+          "start_ms": 196540,
+          "end_ms": 197540
+        },
+        {
+          "word": "late-night",
+          "start_ms": 197740,
+          "end_ms": 198020
+        },
+        {
+          "word": "galleries,",
+          "start_ms": 198020,
+          "end_ms": 199020
+        },
+        {
+          "word": "world-famous",
+          "start_ms": 199020,
+          "end_ms": 199600
+        },
+        {
+          "word": "specialty",
+          "start_ms": 199600,
+          "end_ms": 199940
+        },
+        {
+          "word": "coffee",
+          "start_ms": 199940,
+          "end_ms": 200380
+        },
+        {
+          "word": "roasters,",
+          "start_ms": 200380,
+          "end_ms": 201080
+        },
+        {
+          "word": "and",
+          "start_ms": 201500,
+          "end_ms": 201520
+        },
+        {
+          "word": "passionate",
+          "start_ms": 201500,
+          "end_ms": 201920
+        },
+        {
+          "word": "sports",
+          "start_ms": 201920,
+          "end_ms": 202300
+        },
+        {
+          "word": "crowds",
+          "start_ms": 202400,
+          "end_ms": 202740
+        },
+        {
+          "word": "filling",
+          "start_ms": 202740,
+          "end_ms": 203140
+        },
+        {
+          "word": "the",
+          "start_ms": 203140,
+          "end_ms": 203380
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 203380,
+          "end_ms": 203660
+        },
+        {
+          "word": "Cricket",
+          "start_ms": 203660,
+          "end_ms": 203940
+        },
+        {
+          "word": "Ground.",
+          "start_ms": 203940,
+          "end_ms": 204080
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 9,
+      "text": "Food tells the same story of shared excellence with different accents.",
+      "start_ms": 205480,
+      "end_ms": 208840,
+      "words": [
+        {
+          "word": "Food",
+          "start_ms": 205480,
+          "end_ms": 205560
+        },
+        {
+          "word": "tells",
+          "start_ms": 205560,
+          "end_ms": 205900
+        },
+        {
+          "word": "the",
+          "start_ms": 205900,
+          "end_ms": 206120
+        },
+        {
+          "word": "same",
+          "start_ms": 206120,
+          "end_ms": 206280
+        },
+        {
+          "word": "story",
+          "start_ms": 206280,
+          "end_ms": 206600
+        },
+        {
+          "word": "of",
+          "start_ms": 206600,
+          "end_ms": 206860
+        },
+        {
+          "word": "shared",
+          "start_ms": 206860,
+          "end_ms": 207100
+        },
+        {
+          "word": "excellence",
+          "start_ms": 207100,
+          "end_ms": 207560
+        },
+        {
+          "word": "with",
+          "start_ms": 207560,
+          "end_ms": 208040
+        },
+        {
+          "word": "different",
+          "start_ms": 208040,
+          "end_ms": 208420
+        },
+        {
+          "word": "accents.",
+          "start_ms": 208420,
+          "end_ms": 208840
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Both cities boast extraordinary multicultural dining shaped by waves of Italian, Greek, Vietnamese, Chinese, and Middle Eastern migrants—yet in Sydney you might eat freshly shucked oysters gazing across shimmering water, while in Melbourne you might linger over a velvety flat white and handmade pasta tucked inside a brick lane humming with conversation.",
+      "start_ms": 209740,
+      "end_ms": 230620,
+      "words": [
+        {
+          "word": "Both",
+          "start_ms": 209740,
+          "end_ms": 209840
+        },
+        {
+          "word": "cities",
+          "start_ms": 209840,
+          "end_ms": 210160
+        },
+        {
+          "word": "boast",
+          "start_ms": 210160,
+          "end_ms": 210420
+        },
+        {
+          "word": "extraordinary",
+          "start_ms": 210420,
+          "end_ms": 211160
+        },
+        {
+          "word": "multicultural",
+          "start_ms": 211160,
+          "end_ms": 211880
+        },
+        {
+          "word": "dining",
+          "start_ms": 211880,
+          "end_ms": 212380
+        },
+        {
+          "word": "shaped",
+          "start_ms": 212380,
+          "end_ms": 212840
+        },
+        {
+          "word": "by",
+          "start_ms": 212840,
+          "end_ms": 213160
+        },
+        {
+          "word": "waves",
+          "start_ms": 213160,
+          "end_ms": 213420
+        },
+        {
+          "word": "of",
+          "start_ms": 213420,
+          "end_ms": 213620
+        },
+        {
+          "word": "Italian,",
+          "start_ms": 213620,
+          "end_ms": 214580
+        },
+        {
+          "word": "Greek,",
+          "start_ms": 214580,
+          "end_ms": 215280
+        },
+        {
+          "word": "Vietnamese,",
+          "start_ms": 215280,
+          "end_ms": 216020
+        },
+        {
+          "word": "Chinese,",
+          "start_ms": 216160,
+          "end_ms": 216580
+        },
+        {
+          "word": "and",
+          "start_ms": 216600,
+          "end_ms": 216620
+        },
+        {
+          "word": "Middle",
+          "start_ms": 216600,
+          "end_ms": 216760
+        },
+        {
+          "word": "Eastern",
+          "start_ms": 216760,
+          "end_ms": 217100
+        },
+        {
+          "word": "migrants—yet",
+          "start_ms": 218080,
+          "end_ms": 218180
+        },
+        {
+          "word": "in",
+          "start_ms": 218180,
+          "end_ms": 218480
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 218480,
+          "end_ms": 218760
+        },
+        {
+          "word": "you",
+          "start_ms": 218760,
+          "end_ms": 219280
+        },
+        {
+          "word": "might",
+          "start_ms": 219280,
+          "end_ms": 219440
+        },
+        {
+          "word": "eat",
+          "start_ms": 219440,
+          "end_ms": 219600
+        },
+        {
+          "word": "freshly",
+          "start_ms": 219600,
+          "end_ms": 219980
+        },
+        {
+          "word": "shucked",
+          "start_ms": 219980,
+          "end_ms": 220520
+        },
+        {
+          "word": "oysters",
+          "start_ms": 220540,
+          "end_ms": 220960
+        },
+        {
+          "word": "gazing",
+          "start_ms": 220960,
+          "end_ms": 221460
+        },
+        {
+          "word": "across",
+          "start_ms": 221460,
+          "end_ms": 221900
+        },
+        {
+          "word": "shimmering",
+          "start_ms": 221900,
+          "end_ms": 222460
+        },
+        {
+          "word": "water,",
+          "start_ms": 222460,
+          "end_ms": 222860
+        },
+        {
+          "word": "while",
+          "start_ms": 223260,
+          "end_ms": 223360
+        },
+        {
+          "word": "in",
+          "start_ms": 223360,
+          "end_ms": 223500
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 223500,
+          "end_ms": 223700
+        },
+        {
+          "word": "you",
+          "start_ms": 223700,
+          "end_ms": 224180
+        },
+        {
+          "word": "might",
+          "start_ms": 224180,
+          "end_ms": 224320
+        },
+        {
+          "word": "linger",
+          "start_ms": 224320,
+          "end_ms": 224560
+        },
+        {
+          "word": "over",
+          "start_ms": 224560,
+          "end_ms": 224920
+        },
+        {
+          "word": "a",
+          "start_ms": 224920,
+          "end_ms": 225080
+        },
+        {
+          "word": "velvety",
+          "start_ms": 225080,
+          "end_ms": 225540
+        },
+        {
+          "word": "flat",
+          "start_ms": 225540,
+          "end_ms": 225820
+        },
+        {
+          "word": "white",
+          "start_ms": 225820,
+          "end_ms": 226120
+        },
+        {
+          "word": "and",
+          "start_ms": 226120,
+          "end_ms": 226380
+        },
+        {
+          "word": "handmade",
+          "start_ms": 226380,
+          "end_ms": 226780
+        },
+        {
+          "word": "pasta",
+          "start_ms": 226780,
+          "end_ms": 227220
+        },
+        {
+          "word": "tucked",
+          "start_ms": 227220,
+          "end_ms": 227880
+        },
+        {
+          "word": "inside",
+          "start_ms": 227880,
+          "end_ms": 228260
+        },
+        {
+          "word": "a",
+          "start_ms": 228260,
+          "end_ms": 228380
+        },
+        {
+          "word": "brick",
+          "start_ms": 228380,
+          "end_ms": 228580
+        },
+        {
+          "word": "lane",
+          "start_ms": 228580,
+          "end_ms": 228860
+        },
+        {
+          "word": "humming",
+          "start_ms": 228860,
+          "end_ms": 229280
+        },
+        {
+          "word": "with",
+          "start_ms": 229280,
+          "end_ms": 229560
+        },
+        {
+          "word": "conversation.",
+          "start_ms": 229620,
+          "end_ms": 230620
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "Even their approach to neighbourhood architecture tells two contrasting stories.",
+      "start_ms": 231400,
+      "end_ms": 235280,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 231400,
+          "end_ms": 231420
+        },
+        {
+          "word": "their",
+          "start_ms": 231400,
+          "end_ms": 231580
+        },
+        {
+          "word": "approach",
+          "start_ms": 231580,
+          "end_ms": 231880
+        },
+        {
+          "word": "to",
+          "start_ms": 231880,
+          "end_ms": 232160
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 232160,
+          "end_ms": 232360
+        },
+        {
+          "word": "architecture",
+          "start_ms": 232360,
+          "end_ms": 233120
+        },
+        {
+          "word": "tells",
+          "start_ms": 233120,
+          "end_ms": 233500
+        },
+        {
+          "word": "two",
+          "start_ms": 233500,
+          "end_ms": 233740
+        },
+        {
+          "word": "contrasting",
+          "start_ms": 233740,
+          "end_ms": 234180
+        },
+        {
+          "word": "stories.",
+          "start_ms": 234180,
+          "end_ms": 235280
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Wander through Paddington or Balmain in Sydney and you climb hilly streets lined with delicate Victorian iron-lace terraces painted pale cream and sandstone, opening onto sudden flashes of blue bay between rooftops.",
+      "start_ms": 235820,
+      "end_ms": 249470,
+      "words": [
+        {
+          "word": "Wander",
+          "start_ms": 235820,
+          "end_ms": 236000
+        },
+        {
+          "word": "through",
+          "start_ms": 236000,
+          "end_ms": 236260
+        },
+        {
+          "word": "Paddington",
+          "start_ms": 236260,
+          "end_ms": 236760
+        },
+        {
+          "word": "or",
+          "start_ms": 236760,
+          "end_ms": 237260
+        },
+        {
+          "word": "Balmain",
+          "start_ms": 237260,
+          "end_ms": 237720
+        },
+        {
+          "word": "in",
+          "start_ms": 237720,
+          "end_ms": 237920
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 237920,
+          "end_ms": 238200
+        },
+        {
+          "word": "and",
+          "start_ms": 238200,
+          "end_ms": 238860
+        },
+        {
+          "word": "you",
+          "start_ms": 238860,
+          "end_ms": 238920
+        },
+        {
+          "word": "climb",
+          "start_ms": 238920,
+          "end_ms": 239160
+        },
+        {
+          "word": "hilly",
+          "start_ms": 239160,
+          "end_ms": 239520
+        },
+        {
+          "word": "streets",
+          "start_ms": 239520,
+          "end_ms": 240000
+        },
+        {
+          "word": "lined",
+          "start_ms": 240000,
+          "end_ms": 240480
+        },
+        {
+          "word": "with",
+          "start_ms": 240480,
+          "end_ms": 240740
+        },
+        {
+          "word": "delicate",
+          "start_ms": 240740,
+          "end_ms": 240960
+        },
+        {
+          "word": "Victorian",
+          "start_ms": 240960,
+          "end_ms": 241720
+        },
+        {
+          "word": "iron-lace",
+          "start_ms": 241720,
+          "end_ms": 242580
+        },
+        {
+          "word": "terraces",
+          "start_ms": 242580,
+          "end_ms": 243140
+        },
+        {
+          "word": "painted",
+          "start_ms": 243600,
+          "end_ms": 243760
+        },
+        {
+          "word": "pale",
+          "start_ms": 243760,
+          "end_ms": 244060
+        },
+        {
+          "word": "cream",
+          "start_ms": 244060,
+          "end_ms": 244560
+        },
+        {
+          "word": "and",
+          "start_ms": 244560,
+          "end_ms": 244900
+        },
+        {
+          "word": "sandstone,",
+          "start_ms": 244900,
+          "end_ms": 245560
+        },
+        {
+          "word": "opening",
+          "start_ms": 246100,
+          "end_ms": 246280
+        },
+        {
+          "word": "onto",
+          "start_ms": 246280,
+          "end_ms": 246460
+        },
+        {
+          "word": "sudden",
+          "start_ms": 246460,
+          "end_ms": 246860
+        },
+        {
+          "word": "flashes",
+          "start_ms": 246860,
+          "end_ms": 247420
+        },
+        {
+          "word": "of",
+          "start_ms": 247420,
+          "end_ms": 247760
+        },
+        {
+          "word": "blue",
+          "start_ms": 247760,
+          "end_ms": 247940
+        },
+        {
+          "word": "bay",
+          "start_ms": 247940,
+          "end_ms": 248240
+        },
+        {
+          "word": "between",
+          "start_ms": 248240,
+          "end_ms": 248620
+        },
+        {
+          "word": "rooftops.",
+          "start_ms": 248620,
+          "end_ms": 249470
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Stroll through Fitzroy or Carlton in Melbourne instead, and broad leafy avenues open onto converted red-brick textile warehouses, independent bookshops, and corner pubs where live indie bands play to packed rooms every Friday night.",
+      "start_ms": 250020,
+      "end_ms": 265500,
+      "words": [
+        {
+          "word": "Stroll",
+          "start_ms": 250020,
+          "end_ms": 250180
+        },
+        {
+          "word": "through",
+          "start_ms": 250180,
+          "end_ms": 250520
+        },
+        {
+          "word": "Fitzroy",
+          "start_ms": 250520,
+          "end_ms": 251180
+        },
+        {
+          "word": "or",
+          "start_ms": 251180,
+          "end_ms": 251500
+        },
+        {
+          "word": "Carlton",
+          "start_ms": 251500,
+          "end_ms": 251820
+        },
+        {
+          "word": "in",
+          "start_ms": 251820,
+          "end_ms": 252880
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 252880,
+          "end_ms": 252900
+        },
+        {
+          "word": "instead,",
+          "start_ms": 252880,
+          "end_ms": 253730
+        },
+        {
+          "word": "and",
+          "start_ms": 254120,
+          "end_ms": 254280
+        },
+        {
+          "word": "broad",
+          "start_ms": 254280,
+          "end_ms": 254700
+        },
+        {
+          "word": "leafy",
+          "start_ms": 254700,
+          "end_ms": 255380
+        },
+        {
+          "word": "avenues",
+          "start_ms": 255380,
+          "end_ms": 255720
+        },
+        {
+          "word": "open",
+          "start_ms": 255720,
+          "end_ms": 256260
+        },
+        {
+          "word": "onto",
+          "start_ms": 256260,
+          "end_ms": 256560
+        },
+        {
+          "word": "converted",
+          "start_ms": 256560,
+          "end_ms": 257160
+        },
+        {
+          "word": "red-brick",
+          "start_ms": 257160,
+          "end_ms": 257940
+        },
+        {
+          "word": "textile",
+          "start_ms": 257940,
+          "end_ms": 258280
+        },
+        {
+          "word": "warehouses,",
+          "start_ms": 259420,
+          "end_ms": 259440
+        },
+        {
+          "word": "independent",
+          "start_ms": 260120,
+          "end_ms": 260140
+        },
+        {
+          "word": "bookshops,",
+          "start_ms": 260120,
+          "end_ms": 261240
+        },
+        {
+          "word": "and",
+          "start_ms": 261300,
+          "end_ms": 261320
+        },
+        {
+          "word": "corner",
+          "start_ms": 261300,
+          "end_ms": 261640
+        },
+        {
+          "word": "pubs",
+          "start_ms": 261640,
+          "end_ms": 261980
+        },
+        {
+          "word": "where",
+          "start_ms": 261980,
+          "end_ms": 262400
+        },
+        {
+          "word": "live",
+          "start_ms": 262400,
+          "end_ms": 262780
+        },
+        {
+          "word": "indie",
+          "start_ms": 262780,
+          "end_ms": 263160
+        },
+        {
+          "word": "bands",
+          "start_ms": 263160,
+          "end_ms": 263600
+        },
+        {
+          "word": "play",
+          "start_ms": 263600,
+          "end_ms": 263900
+        },
+        {
+          "word": "to",
+          "start_ms": 263900,
+          "end_ms": 264000
+        },
+        {
+          "word": "packed",
+          "start_ms": 264000,
+          "end_ms": 264220
+        },
+        {
+          "word": "rooms",
+          "start_ms": 264220,
+          "end_ms": 264660
+        },
+        {
+          "word": "every",
+          "start_ms": 264660,
+          "end_ms": 264880
+        },
+        {
+          "word": "Friday",
+          "start_ms": 264880,
+          "end_ms": 265140
+        },
+        {
+          "word": "night.",
+          "start_ms": 265140,
+          "end_ms": 265500
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "Drive barely an hour outside either city, and nature still keeps the contrast alive.",
+      "start_ms": 266340,
+      "end_ms": 270800,
+      "words": [
+        {
+          "word": "Drive",
+          "start_ms": 266340,
+          "end_ms": 266440
+        },
+        {
+          "word": "barely",
+          "start_ms": 266440,
+          "end_ms": 266800
+        },
+        {
+          "word": "an",
+          "start_ms": 266800,
+          "end_ms": 267040
+        },
+        {
+          "word": "hour",
+          "start_ms": 267040,
+          "end_ms": 267240
+        },
+        {
+          "word": "outside",
+          "start_ms": 267240,
+          "end_ms": 267560
+        },
+        {
+          "word": "either",
+          "start_ms": 267560,
+          "end_ms": 267960
+        },
+        {
+          "word": "city,",
+          "start_ms": 267960,
+          "end_ms": 268640
+        },
+        {
+          "word": "and",
+          "start_ms": 268680,
+          "end_ms": 268860
+        },
+        {
+          "word": "nature",
+          "start_ms": 268860,
+          "end_ms": 269260
+        },
+        {
+          "word": "still",
+          "start_ms": 269260,
+          "end_ms": 269640
+        },
+        {
+          "word": "keeps",
+          "start_ms": 269640,
+          "end_ms": 269960
+        },
+        {
+          "word": "the",
+          "start_ms": 269960,
+          "end_ms": 270160
+        },
+        {
+          "word": "contrast",
+          "start_ms": 270160,
+          "end_ms": 270480
+        },
+        {
+          "word": "alive.",
+          "start_ms": 270480,
+          "end_ms": 270800
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 11,
+      "text": "West of Sydney rise the eucalyptus-scented sandstone cliffs of the Blue Mountains, veiled in a faint blue haze of natural tree oil; south of Melbourne curves the dramatic Great Ocean Road, where roaring Southern Ocean swells carve towering limestone stacks out of golden coastal headlands.",
+      "start_ms": 272000,
+      "end_ms": 290220,
+      "words": [
+        {
+          "word": "West",
+          "start_ms": 272000,
+          "end_ms": 272140
+        },
+        {
+          "word": "of",
+          "start_ms": 272140,
+          "end_ms": 272380
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 272380,
+          "end_ms": 272640
+        },
+        {
+          "word": "rise",
+          "start_ms": 272640,
+          "end_ms": 273000
+        },
+        {
+          "word": "the",
+          "start_ms": 273000,
+          "end_ms": 273280
+        },
+        {
+          "word": "eucalyptus-scented",
+          "start_ms": 273280,
+          "end_ms": 273980
+        },
+        {
+          "word": "sandstone",
+          "start_ms": 274340,
+          "end_ms": 275000
+        },
+        {
+          "word": "cliffs",
+          "start_ms": 275000,
+          "end_ms": 275340
+        },
+        {
+          "word": "of",
+          "start_ms": 275340,
+          "end_ms": 275700
+        },
+        {
+          "word": "the",
+          "start_ms": 275700,
+          "end_ms": 275800
+        },
+        {
+          "word": "Blue",
+          "start_ms": 275880,
+          "end_ms": 275980
+        },
+        {
+          "word": "Mountains,",
+          "start_ms": 275980,
+          "end_ms": 276620
+        },
+        {
+          "word": "veiled",
+          "start_ms": 277100,
+          "end_ms": 277240
+        },
+        {
+          "word": "in",
+          "start_ms": 277240,
+          "end_ms": 277520
+        },
+        {
+          "word": "a",
+          "start_ms": 277520,
+          "end_ms": 277600
+        },
+        {
+          "word": "faint",
+          "start_ms": 277600,
+          "end_ms": 277900
+        },
+        {
+          "word": "blue",
+          "start_ms": 277900,
+          "end_ms": 278240
+        },
+        {
+          "word": "haze",
+          "start_ms": 278240,
+          "end_ms": 278620
+        },
+        {
+          "word": "of",
+          "start_ms": 278620,
+          "end_ms": 278900
+        },
+        {
+          "word": "natural",
+          "start_ms": 279000,
+          "end_ms": 279200
+        },
+        {
+          "word": "tree",
+          "start_ms": 279200,
+          "end_ms": 279640
+        },
+        {
+          "word": "oil;",
+          "start_ms": 279640,
+          "end_ms": 280560
+        },
+        {
+          "word": "south",
+          "start_ms": 280680,
+          "end_ms": 280900
+        },
+        {
+          "word": "of",
+          "start_ms": 280900,
+          "end_ms": 281120
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 281120,
+          "end_ms": 281320
+        },
+        {
+          "word": "curves",
+          "start_ms": 281320,
+          "end_ms": 282020
+        },
+        {
+          "word": "the",
+          "start_ms": 282020,
+          "end_ms": 282300
+        },
+        {
+          "word": "dramatic",
+          "start_ms": 282300,
+          "end_ms": 282540
+        },
+        {
+          "word": "Great",
+          "start_ms": 282540,
+          "end_ms": 282980
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 282980,
+          "end_ms": 283380
+        },
+        {
+          "word": "Road,",
+          "start_ms": 283380,
+          "end_ms": 283980
+        },
+        {
+          "word": "where",
+          "start_ms": 284320,
+          "end_ms": 284420
+        },
+        {
+          "word": "roaring",
+          "start_ms": 284420,
+          "end_ms": 284700
+        },
+        {
+          "word": "Southern",
+          "start_ms": 284700,
+          "end_ms": 285240
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 285240,
+          "end_ms": 285640
+        },
+        {
+          "word": "swells",
+          "start_ms": 285640,
+          "end_ms": 286240
+        },
+        {
+          "word": "carve",
+          "start_ms": 286240,
+          "end_ms": 286620
+        },
+        {
+          "word": "towering",
+          "start_ms": 286620,
+          "end_ms": 287180
+        },
+        {
+          "word": "limestone",
+          "start_ms": 287180,
+          "end_ms": 287560
+        },
+        {
+          "word": "stacks",
+          "start_ms": 287560,
+          "end_ms": 288200
+        },
+        {
+          "word": "out",
+          "start_ms": 288200,
+          "end_ms": 288620
+        },
+        {
+          "word": "of",
+          "start_ms": 288620,
+          "end_ms": 288720
+        },
+        {
+          "word": "golden",
+          "start_ms": 288980,
+          "end_ms": 289180
+        },
+        {
+          "word": "coastal",
+          "start_ms": 289180,
+          "end_ms": 289520
+        },
+        {
+          "word": "headlands.",
+          "start_ms": 289520,
+          "end_ms": 290220
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 12,
+      "text": "Even sporting calendars underline the friendly duel: Sydney cheers passionately for rugby league matches and ocean yacht races gliding out of the Heads on Boxing Day, while Melbourne practically pauses every spring for Australian Rules football finals and the world-famous Melbourne Cup.",
+      "start_ms": 291160,
+      "end_ms": 307600,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 291160,
+          "end_ms": 291280
+        },
+        {
+          "word": "sporting",
+          "start_ms": 291280,
+          "end_ms": 291740
+        },
+        {
+          "word": "calendars",
+          "start_ms": 291740,
+          "end_ms": 292160
+        },
+        {
+          "word": "underline",
+          "start_ms": 292160,
+          "end_ms": 292920
+        },
+        {
+          "word": "the",
+          "start_ms": 292920,
+          "end_ms": 293080
+        },
+        {
+          "word": "friendly",
+          "start_ms": 293080,
+          "end_ms": 293420
+        },
+        {
+          "word": "duel:",
+          "start_ms": 293420,
+          "end_ms": 293960
+        },
+        {
+          "word": "Sydney",
+          "start_ms": 294820,
+          "end_ms": 294960
+        },
+        {
+          "word": "cheers",
+          "start_ms": 294960,
+          "end_ms": 295300
+        },
+        {
+          "word": "passionately",
+          "start_ms": 295300,
+          "end_ms": 296000
+        },
+        {
+          "word": "for",
+          "start_ms": 296000,
+          "end_ms": 296320
+        },
+        {
+          "word": "rugby",
+          "start_ms": 296360,
+          "end_ms": 296500
+        },
+        {
+          "word": "league",
+          "start_ms": 296500,
+          "end_ms": 296860
+        },
+        {
+          "word": "matches",
+          "start_ms": 296860,
+          "end_ms": 297180
+        },
+        {
+          "word": "and",
+          "start_ms": 297180,
+          "end_ms": 297540
+        },
+        {
+          "word": "ocean",
+          "start_ms": 297540,
+          "end_ms": 297900
+        },
+        {
+          "word": "yacht",
+          "start_ms": 297900,
+          "end_ms": 298280
+        },
+        {
+          "word": "races",
+          "start_ms": 298280,
+          "end_ms": 298760
+        },
+        {
+          "word": "gliding",
+          "start_ms": 298760,
+          "end_ms": 299220
+        },
+        {
+          "word": "out",
+          "start_ms": 299220,
+          "end_ms": 299480
+        },
+        {
+          "word": "of",
+          "start_ms": 299480,
+          "end_ms": 299560
+        },
+        {
+          "word": "the",
+          "start_ms": 299560,
+          "end_ms": 299640
+        },
+        {
+          "word": "Heads",
+          "start_ms": 299640,
+          "end_ms": 299860
+        },
+        {
+          "word": "on",
+          "start_ms": 299860,
+          "end_ms": 300100
+        },
+        {
+          "word": "Boxing",
+          "start_ms": 300100,
+          "end_ms": 300300
+        },
+        {
+          "word": "Day,",
+          "start_ms": 300300,
+          "end_ms": 300600
+        },
+        {
+          "word": "while",
+          "start_ms": 301300,
+          "end_ms": 301400
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 301400,
+          "end_ms": 301840
+        },
+        {
+          "word": "practically",
+          "start_ms": 301840,
+          "end_ms": 302380
+        },
+        {
+          "word": "pauses",
+          "start_ms": 302480,
+          "end_ms": 303000
+        },
+        {
+          "word": "every",
+          "start_ms": 303000,
+          "end_ms": 303380
+        },
+        {
+          "word": "spring",
+          "start_ms": 303380,
+          "end_ms": 303680
+        },
+        {
+          "word": "for",
+          "start_ms": 303680,
+          "end_ms": 304040
+        },
+        {
+          "word": "Australian",
+          "start_ms": 304040,
+          "end_ms": 304480
+        },
+        {
+          "word": "Rules",
+          "start_ms": 304480,
+          "end_ms": 304800
+        },
+        {
+          "word": "football",
+          "start_ms": 304800,
+          "end_ms": 305140
+        },
+        {
+          "word": "finals",
+          "start_ms": 305140,
+          "end_ms": 305660
+        },
+        {
+          "word": "and",
+          "start_ms": 305740,
+          "end_ms": 306280
+        },
+        {
+          "word": "the",
+          "start_ms": 306280,
+          "end_ms": 306420
+        },
+        {
+          "word": "world-famous",
+          "start_ms": 306420,
+          "end_ms": 306980
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 306980,
+          "end_ms": 307240
+        },
+        {
+          "word": "Cup.",
+          "start_ms": 307240,
+          "end_ms": 307600
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 13,
+      "text": "So who wins Australia's oldest argument?",
+      "start_ms": 308400,
+      "end_ms": 311280,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 308400,
+          "end_ms": 308540
+        },
+        {
+          "word": "who",
+          "start_ms": 308540,
+          "end_ms": 308980
+        },
+        {
+          "word": "wins",
+          "start_ms": 308980,
+          "end_ms": 309240
+        },
+        {
+          "word": "Australia's",
+          "start_ms": 309240,
+          "end_ms": 310060
+        },
+        {
+          "word": "oldest",
+          "start_ms": 310060,
+          "end_ms": 310380
+        },
+        {
+          "word": "argument?",
+          "start_ms": 310380,
+          "end_ms": 311280
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 13,
+      "text": "Neither—and travellers win most of all.",
+      "start_ms": 311910,
+      "end_ms": 314280,
+      "words": [
+        {
+          "word": "Neither—and",
+          "start_ms": 311910,
+          "end_ms": 312760
+        },
+        {
+          "word": "travellers",
+          "start_ms": 312760,
+          "end_ms": 313320
+        },
+        {
+          "word": "win",
+          "start_ms": 313320,
+          "end_ms": 313660
+        },
+        {
+          "word": "most",
+          "start_ms": 313660,
+          "end_ms": 313920
+        },
+        {
+          "word": "of",
+          "start_ms": 313920,
+          "end_ms": 314080
+        },
+        {
+          "word": "all.",
+          "start_ms": 314080,
+          "end_ms": 314280
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 13,
+      "text": "Sydney gives you salt spray, soaring sails, and effortless beauty; Melbourne gives you hidden doors, trams in the rain, and creative grit.",
+      "start_ms": 315140,
+      "end_ms": 324930,
+      "words": [
+        {
+          "word": "Sydney",
+          "start_ms": 315140,
+          "end_ms": 315400
+        },
+        {
+          "word": "gives",
+          "start_ms": 315400,
+          "end_ms": 315680
+        },
+        {
+          "word": "you",
+          "start_ms": 315680,
+          "end_ms": 315900
+        },
+        {
+          "word": "salt",
+          "start_ms": 315900,
+          "end_ms": 316160
+        },
+        {
+          "word": "spray,",
+          "start_ms": 316160,
+          "end_ms": 316810
+        },
+        {
+          "word": "soaring",
+          "start_ms": 317140,
+          "end_ms": 317320
+        },
+        {
+          "word": "sails,",
+          "start_ms": 317320,
+          "end_ms": 318160
+        },
+        {
+          "word": "and",
+          "start_ms": 318220,
+          "end_ms": 318240
+        },
+        {
+          "word": "effortless",
+          "start_ms": 318580,
+          "end_ms": 318880
+        },
+        {
+          "word": "beauty;",
+          "start_ms": 318880,
+          "end_ms": 320300
+        },
+        {
+          "word": "Melbourne",
+          "start_ms": 320300,
+          "end_ms": 320320
+        },
+        {
+          "word": "gives",
+          "start_ms": 320300,
+          "end_ms": 320680
+        },
+        {
+          "word": "you",
+          "start_ms": 320680,
+          "end_ms": 320840
+        },
+        {
+          "word": "hidden",
+          "start_ms": 320840,
+          "end_ms": 321060
+        },
+        {
+          "word": "doors,",
+          "start_ms": 321060,
+          "end_ms": 321760
+        },
+        {
+          "word": "trams",
+          "start_ms": 322060,
+          "end_ms": 322320
+        },
+        {
+          "word": "in",
+          "start_ms": 322320,
+          "end_ms": 322480
+        },
+        {
+          "word": "the",
+          "start_ms": 322480,
+          "end_ms": 322560
+        },
+        {
+          "word": "rain,",
+          "start_ms": 322560,
+          "end_ms": 322900
+        },
+        {
+          "word": "and",
+          "start_ms": 323360,
+          "end_ms": 323460
+        },
+        {
+          "word": "creative",
+          "start_ms": 323460,
+          "end_ms": 323880
+        },
+        {
+          "word": "grit.",
+          "start_ms": 323880,
+          "end_ms": 324930
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 13,
+      "text": "Visiting only one is like reading half a great novel.",
+      "start_ms": 325260,
+      "end_ms": 327820,
+      "words": [
+        {
+          "word": "Visiting",
+          "start_ms": 325260,
+          "end_ms": 325480
+        },
+        {
+          "word": "only",
+          "start_ms": 325480,
+          "end_ms": 325660
+        },
+        {
+          "word": "one",
+          "start_ms": 325660,
+          "end_ms": 326000
+        },
+        {
+          "word": "is",
+          "start_ms": 326000,
+          "end_ms": 326380
+        },
+        {
+          "word": "like",
+          "start_ms": 326380,
+          "end_ms": 326640
+        },
+        {
+          "word": "reading",
+          "start_ms": 326640,
+          "end_ms": 326880
+        },
+        {
+          "word": "half",
+          "start_ms": 326880,
+          "end_ms": 327300
+        },
+        {
+          "word": "a",
+          "start_ms": 327300,
+          "end_ms": 327480
+        },
+        {
+          "word": "great",
+          "start_ms": 327600,
+          "end_ms": 327720
+        },
+        {
+          "word": "novel.",
+          "start_ms": 327720,
+          "end_ms": 327820
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 13,
+      "text": "Together, they show two vivid faces of modern coastal Australia.",
+      "start_ms": 329180,
+      "end_ms": 332800,
+      "words": [
+        {
+          "word": "Together,",
+          "start_ms": 329180,
+          "end_ms": 329480
+        },
+        {
+          "word": "they",
+          "start_ms": 329800,
+          "end_ms": 329840
+        },
+        {
+          "word": "show",
+          "start_ms": 329840,
+          "end_ms": 329980
+        },
+        {
+          "word": "two",
+          "start_ms": 329980,
+          "end_ms": 330220
+        },
+        {
+          "word": "vivid",
+          "start_ms": 330220,
+          "end_ms": 330560
+        },
+        {
+          "word": "faces",
+          "start_ms": 330560,
+          "end_ms": 330980
+        },
+        {
+          "word": "of",
+          "start_ms": 330980,
+          "end_ms": 331320
+        },
+        {
+          "word": "modern",
+          "start_ms": 331680,
+          "end_ms": 331880
+        },
+        {
+          "word": "coastal",
+          "start_ms": 331880,
+          "end_ms": 332360
+        },
+        {
+          "word": "Australia.",
+          "start_ms": 332360,
+          "end_ms": 332800
+        }
+      ]
+    }
+  ]
+}

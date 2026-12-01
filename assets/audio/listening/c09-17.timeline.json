@@ -1,0 +1,3669 @@
+{
+  "article_id": "C09-17",
+  "voice_name": "Fenrir",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5b38e0e0b8ec3431c69a8d4e94b29a74a8a18bbd495373c2e987c250e8a9375c",
+  "duration_ms": 277690,
+  "input_lufs": -22.03,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 27,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Musicians Who Set Out for Bremen",
+      "start_ms": 0,
+      "end_ms": 2480,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 0,
+          "end_ms": 120
+        },
+        {
+          "word": "Musicians",
+          "start_ms": 120,
+          "end_ms": 720
+        },
+        {
+          "word": "Who",
+          "start_ms": 720,
+          "end_ms": 1140
+        },
+        {
+          "word": "Set",
+          "start_ms": 1140,
+          "end_ms": 1400
+        },
+        {
+          "word": "Out",
+          "start_ms": 1400,
+          "end_ms": 1680
+        },
+        {
+          "word": "for",
+          "start_ms": 1680,
+          "end_ms": 1940
+        },
+        {
+          "word": "Bremen",
+          "start_ms": 1940,
+          "end_ms": 2480
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In the famous 1857 edition of fairy tales collected by Jacob and Wilhelm Grimm, four unlikely runaways set off down a dusty German road toward the city of Bremen—and here is the funniest secret of the whole classic: not a single one of them ever actually reaches Bremen.",
+      "start_ms": 4340,
+      "end_ms": 25020,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 4340,
+          "end_ms": 4440
+        },
+        {
+          "word": "the",
+          "start_ms": 4440,
+          "end_ms": 4560
+        },
+        {
+          "word": "famous",
+          "start_ms": 4560,
+          "end_ms": 4880
+        },
+        {
+          "word": "1857",
+          "start_ms": 4880,
+          "end_ms": 6240
+        },
+        {
+          "word": "edition",
+          "start_ms": 6240,
+          "end_ms": 6580
+        },
+        {
+          "word": "of",
+          "start_ms": 6580,
+          "end_ms": 6960
+        },
+        {
+          "word": "fairy",
+          "start_ms": 7100,
+          "end_ms": 7200
+        },
+        {
+          "word": "tales",
+          "start_ms": 7200,
+          "end_ms": 7760
+        },
+        {
+          "word": "collected",
+          "start_ms": 7760,
+          "end_ms": 8060
+        },
+        {
+          "word": "by",
+          "start_ms": 8060,
+          "end_ms": 8560
+        },
+        {
+          "word": "Jacob",
+          "start_ms": 8560,
+          "end_ms": 8900
+        },
+        {
+          "word": "and",
+          "start_ms": 8900,
+          "end_ms": 9300
+        },
+        {
+          "word": "Wilhelm",
+          "start_ms": 9300,
+          "end_ms": 9600
+        },
+        {
+          "word": "Grimm,",
+          "start_ms": 9600,
+          "end_ms": 10340
+        },
+        {
+          "word": "four",
+          "start_ms": 11120,
+          "end_ms": 11240
+        },
+        {
+          "word": "unlikely",
+          "start_ms": 11240,
+          "end_ms": 11900
+        },
+        {
+          "word": "runaways",
+          "start_ms": 11900,
+          "end_ms": 12600
+        },
+        {
+          "word": "set",
+          "start_ms": 12600,
+          "end_ms": 13160
+        },
+        {
+          "word": "off",
+          "start_ms": 13160,
+          "end_ms": 13340
+        },
+        {
+          "word": "down",
+          "start_ms": 13340,
+          "end_ms": 13740
+        },
+        {
+          "word": "a",
+          "start_ms": 13740,
+          "end_ms": 13840
+        },
+        {
+          "word": "dusty",
+          "start_ms": 13840,
+          "end_ms": 14220
+        },
+        {
+          "word": "German",
+          "start_ms": 14220,
+          "end_ms": 14860
+        },
+        {
+          "word": "road",
+          "start_ms": 14860,
+          "end_ms": 15300
+        },
+        {
+          "word": "toward",
+          "start_ms": 15300,
+          "end_ms": 15880
+        },
+        {
+          "word": "the",
+          "start_ms": 15880,
+          "end_ms": 16060
+        },
+        {
+          "word": "city",
+          "start_ms": 16060,
+          "end_ms": 16340
+        },
+        {
+          "word": "of",
+          "start_ms": 16340,
+          "end_ms": 16520
+        },
+        {
+          "word": "Bremen—and",
+          "start_ms": 16520,
+          "end_ms": 18000
+        },
+        {
+          "word": "here",
+          "start_ms": 18080,
+          "end_ms": 18240
+        },
+        {
+          "word": "is",
+          "start_ms": 18600,
+          "end_ms": 18700
+        },
+        {
+          "word": "the",
+          "start_ms": 18700,
+          "end_ms": 18840
+        },
+        {
+          "word": "funniest",
+          "start_ms": 18840,
+          "end_ms": 19340
+        },
+        {
+          "word": "secret",
+          "start_ms": 19340,
+          "end_ms": 19660
+        },
+        {
+          "word": "of",
+          "start_ms": 19660,
+          "end_ms": 20040
+        },
+        {
+          "word": "the",
+          "start_ms": 20040,
+          "end_ms": 20140
+        },
+        {
+          "word": "whole",
+          "start_ms": 20140,
+          "end_ms": 20340
+        },
+        {
+          "word": "classic:",
+          "start_ms": 20340,
+          "end_ms": 20780
+        },
+        {
+          "word": "not",
+          "start_ms": 21680,
+          "end_ms": 21780
+        },
+        {
+          "word": "a",
+          "start_ms": 21780,
+          "end_ms": 21880
+        },
+        {
+          "word": "single",
+          "start_ms": 21880,
+          "end_ms": 22140
+        },
+        {
+          "word": "one",
+          "start_ms": 22140,
+          "end_ms": 22520
+        },
+        {
+          "word": "of",
+          "start_ms": 22520,
+          "end_ms": 22620
+        },
+        {
+          "word": "them",
+          "start_ms": 22620,
+          "end_ms": 22780
+        },
+        {
+          "word": "ever",
+          "start_ms": 22780,
+          "end_ms": 23260
+        },
+        {
+          "word": "actually",
+          "start_ms": 23260,
+          "end_ms": 23940
+        },
+        {
+          "word": "reaches",
+          "start_ms": 23940,
+          "end_ms": 24420
+        },
+        {
+          "word": "Bremen.",
+          "start_ms": 24420,
+          "end_ms": 25020
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "And yet, by the final page, you realise they never actually needed to get there at all.",
+      "start_ms": 25720,
+      "end_ms": 31940,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 25720,
+          "end_ms": 25920
+        },
+        {
+          "word": "yet,",
+          "start_ms": 25920,
+          "end_ms": 26220
+        },
+        {
+          "word": "by",
+          "start_ms": 26760,
+          "end_ms": 26820
+        },
+        {
+          "word": "the",
+          "start_ms": 26820,
+          "end_ms": 26920
+        },
+        {
+          "word": "final",
+          "start_ms": 26920,
+          "end_ms": 27140
+        },
+        {
+          "word": "page,",
+          "start_ms": 27140,
+          "end_ms": 27800
+        },
+        {
+          "word": "you",
+          "start_ms": 28080,
+          "end_ms": 28180
+        },
+        {
+          "word": "realise",
+          "start_ms": 28180,
+          "end_ms": 28460
+        },
+        {
+          "word": "they",
+          "start_ms": 29000,
+          "end_ms": 29100
+        },
+        {
+          "word": "never",
+          "start_ms": 29100,
+          "end_ms": 29400
+        },
+        {
+          "word": "actually",
+          "start_ms": 29400,
+          "end_ms": 29920
+        },
+        {
+          "word": "needed",
+          "start_ms": 29980,
+          "end_ms": 30420
+        },
+        {
+          "word": "to",
+          "start_ms": 30420,
+          "end_ms": 30720
+        },
+        {
+          "word": "get",
+          "start_ms": 30720,
+          "end_ms": 30980
+        },
+        {
+          "word": "there",
+          "start_ms": 30980,
+          "end_ms": 31320
+        },
+        {
+          "word": "at",
+          "start_ms": 31320,
+          "end_ms": 31620
+        },
+        {
+          "word": "all.",
+          "start_ms": 31620,
+          "end_ms": 31940
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "The journey starts with an ageing donkey who has carried heavy sacks of grain to the mill for years.",
+      "start_ms": 33760,
+      "end_ms": 39400,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 33760,
+          "end_ms": 33780
+        },
+        {
+          "word": "journey",
+          "start_ms": 33760,
+          "end_ms": 33940
+        },
+        {
+          "word": "starts",
+          "start_ms": 33940,
+          "end_ms": 34380
+        },
+        {
+          "word": "with",
+          "start_ms": 34380,
+          "end_ms": 34700
+        },
+        {
+          "word": "an",
+          "start_ms": 34700,
+          "end_ms": 34800
+        },
+        {
+          "word": "ageing",
+          "start_ms": 34800,
+          "end_ms": 35180
+        },
+        {
+          "word": "donkey",
+          "start_ms": 35180,
+          "end_ms": 35640
+        },
+        {
+          "word": "who",
+          "start_ms": 35640,
+          "end_ms": 36360
+        },
+        {
+          "word": "has",
+          "start_ms": 36360,
+          "end_ms": 36440
+        },
+        {
+          "word": "carried",
+          "start_ms": 36440,
+          "end_ms": 36720
+        },
+        {
+          "word": "heavy",
+          "start_ms": 36720,
+          "end_ms": 36980
+        },
+        {
+          "word": "sacks",
+          "start_ms": 36980,
+          "end_ms": 37400
+        },
+        {
+          "word": "of",
+          "start_ms": 37400,
+          "end_ms": 37700
+        },
+        {
+          "word": "grain",
+          "start_ms": 37700,
+          "end_ms": 38000
+        },
+        {
+          "word": "to",
+          "start_ms": 38000,
+          "end_ms": 38400
+        },
+        {
+          "word": "the",
+          "start_ms": 38400,
+          "end_ms": 38500
+        },
+        {
+          "word": "mill",
+          "start_ms": 38500,
+          "end_ms": 38700
+        },
+        {
+          "word": "for",
+          "start_ms": 38900,
+          "end_ms": 39000
+        },
+        {
+          "word": "years.",
+          "start_ms": 39000,
+          "end_ms": 39400
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Now that his legs are stiff and his strength is fading, he realises his master plans to get rid of him.",
+      "start_ms": 40260,
+      "end_ms": 47000,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 40260,
+          "end_ms": 40320
+        },
+        {
+          "word": "that",
+          "start_ms": 40320,
+          "end_ms": 40760
+        },
+        {
+          "word": "his",
+          "start_ms": 40760,
+          "end_ms": 40900
+        },
+        {
+          "word": "legs",
+          "start_ms": 40900,
+          "end_ms": 41160
+        },
+        {
+          "word": "are",
+          "start_ms": 41160,
+          "end_ms": 41480
+        },
+        {
+          "word": "stiff",
+          "start_ms": 41480,
+          "end_ms": 41780
+        },
+        {
+          "word": "and",
+          "start_ms": 42320,
+          "end_ms": 42420
+        },
+        {
+          "word": "his",
+          "start_ms": 42420,
+          "end_ms": 42480
+        },
+        {
+          "word": "strength",
+          "start_ms": 42480,
+          "end_ms": 42800
+        },
+        {
+          "word": "is",
+          "start_ms": 42800,
+          "end_ms": 43180
+        },
+        {
+          "word": "fading,",
+          "start_ms": 43180,
+          "end_ms": 43980
+        },
+        {
+          "word": "he",
+          "start_ms": 44280,
+          "end_ms": 44300
+        },
+        {
+          "word": "realises",
+          "start_ms": 44280,
+          "end_ms": 44820
+        },
+        {
+          "word": "his",
+          "start_ms": 44820,
+          "end_ms": 45080
+        },
+        {
+          "word": "master",
+          "start_ms": 45080,
+          "end_ms": 45340
+        },
+        {
+          "word": "plans",
+          "start_ms": 45340,
+          "end_ms": 45900
+        },
+        {
+          "word": "to",
+          "start_ms": 46100,
+          "end_ms": 46200
+        },
+        {
+          "word": "get",
+          "start_ms": 46200,
+          "end_ms": 46320
+        },
+        {
+          "word": "rid",
+          "start_ms": 46460,
+          "end_ms": 46600
+        },
+        {
+          "word": "of",
+          "start_ms": 46600,
+          "end_ms": 46720
+        },
+        {
+          "word": "him.",
+          "start_ms": 46720,
+          "end_ms": 47000
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Refusing to wait around for a gloomy ending, the donkey slips out of the barn and heads for Bremen, reasoning cheerfully that a sturdy voice like his could surely land a job as a town musician.",
+      "start_ms": 47900,
+      "end_ms": 60000,
+      "words": [
+        {
+          "word": "Refusing",
+          "start_ms": 47900,
+          "end_ms": 48280
+        },
+        {
+          "word": "to",
+          "start_ms": 48280,
+          "end_ms": 48580
+        },
+        {
+          "word": "wait",
+          "start_ms": 48580,
+          "end_ms": 48780
+        },
+        {
+          "word": "around",
+          "start_ms": 48780,
+          "end_ms": 49100
+        },
+        {
+          "word": "for",
+          "start_ms": 49440,
+          "end_ms": 49540
+        },
+        {
+          "word": "a",
+          "start_ms": 49540,
+          "end_ms": 49620
+        },
+        {
+          "word": "gloomy",
+          "start_ms": 49620,
+          "end_ms": 49900
+        },
+        {
+          "word": "ending,",
+          "start_ms": 49900,
+          "end_ms": 50650
+        },
+        {
+          "word": "the",
+          "start_ms": 51320,
+          "end_ms": 51400
+        },
+        {
+          "word": "donkey",
+          "start_ms": 51400,
+          "end_ms": 51700
+        },
+        {
+          "word": "slips",
+          "start_ms": 51700,
+          "end_ms": 52020
+        },
+        {
+          "word": "out",
+          "start_ms": 52020,
+          "end_ms": 52440
+        },
+        {
+          "word": "of",
+          "start_ms": 52440,
+          "end_ms": 52540
+        },
+        {
+          "word": "the",
+          "start_ms": 52540,
+          "end_ms": 52640
+        },
+        {
+          "word": "barn",
+          "start_ms": 52640,
+          "end_ms": 52880
+        },
+        {
+          "word": "and",
+          "start_ms": 52880,
+          "end_ms": 53400
+        },
+        {
+          "word": "heads",
+          "start_ms": 53400,
+          "end_ms": 53620
+        },
+        {
+          "word": "for",
+          "start_ms": 53620,
+          "end_ms": 54020
+        },
+        {
+          "word": "Bremen,",
+          "start_ms": 54020,
+          "end_ms": 54360
+        },
+        {
+          "word": "reasoning",
+          "start_ms": 54940,
+          "end_ms": 55260
+        },
+        {
+          "word": "cheerfully",
+          "start_ms": 55260,
+          "end_ms": 55840
+        },
+        {
+          "word": "that",
+          "start_ms": 55840,
+          "end_ms": 56300
+        },
+        {
+          "word": "a",
+          "start_ms": 56300,
+          "end_ms": 56380
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 56380,
+          "end_ms": 56660
+        },
+        {
+          "word": "voice",
+          "start_ms": 56660,
+          "end_ms": 57060
+        },
+        {
+          "word": "like",
+          "start_ms": 57060,
+          "end_ms": 57360
+        },
+        {
+          "word": "his",
+          "start_ms": 57360,
+          "end_ms": 57600
+        },
+        {
+          "word": "could",
+          "start_ms": 57600,
+          "end_ms": 57900
+        },
+        {
+          "word": "surely",
+          "start_ms": 57900,
+          "end_ms": 58200
+        },
+        {
+          "word": "land",
+          "start_ms": 58200,
+          "end_ms": 58580
+        },
+        {
+          "word": "a",
+          "start_ms": 58580,
+          "end_ms": 58680
+        },
+        {
+          "word": "job",
+          "start_ms": 58680,
+          "end_ms": 58900
+        },
+        {
+          "word": "as",
+          "start_ms": 58900,
+          "end_ms": 59200
+        },
+        {
+          "word": "a",
+          "start_ms": 59200,
+          "end_ms": 59260
+        },
+        {
+          "word": "town",
+          "start_ms": 59340,
+          "end_ms": 59440
+        },
+        {
+          "word": "musician.",
+          "start_ms": 59440,
+          "end_ms": 60000
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Before long, he comes across an old hunting hound panting miserably beside a ditch—too slow to chase hares any longer, and running for his life.",
+      "start_ms": 61960,
+      "end_ms": 71580,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 61960,
+          "end_ms": 62140
+        },
+        {
+          "word": "long,",
+          "start_ms": 62140,
+          "end_ms": 62540
+        },
+        {
+          "word": "he",
+          "start_ms": 63000,
+          "end_ms": 63020
+        },
+        {
+          "word": "comes",
+          "start_ms": 63060,
+          "end_ms": 63160
+        },
+        {
+          "word": "across",
+          "start_ms": 63160,
+          "end_ms": 63560
+        },
+        {
+          "word": "an",
+          "start_ms": 63560,
+          "end_ms": 63800
+        },
+        {
+          "word": "old",
+          "start_ms": 63800,
+          "end_ms": 64000
+        },
+        {
+          "word": "hunting",
+          "start_ms": 64000,
+          "end_ms": 64360
+        },
+        {
+          "word": "hound",
+          "start_ms": 64360,
+          "end_ms": 64960
+        },
+        {
+          "word": "panting",
+          "start_ms": 65500,
+          "end_ms": 65860
+        },
+        {
+          "word": "miserably",
+          "start_ms": 65860,
+          "end_ms": 66520
+        },
+        {
+          "word": "beside",
+          "start_ms": 66720,
+          "end_ms": 66820
+        },
+        {
+          "word": "a",
+          "start_ms": 66820,
+          "end_ms": 67000
+        },
+        {
+          "word": "ditch—too",
+          "start_ms": 67000,
+          "end_ms": 68000
+        },
+        {
+          "word": "slow",
+          "start_ms": 68000,
+          "end_ms": 68460
+        },
+        {
+          "word": "to",
+          "start_ms": 68460,
+          "end_ms": 68760
+        },
+        {
+          "word": "chase",
+          "start_ms": 68760,
+          "end_ms": 68960
+        },
+        {
+          "word": "hares",
+          "start_ms": 69480,
+          "end_ms": 69580
+        },
+        {
+          "word": "any",
+          "start_ms": 69580,
+          "end_ms": 69720
+        },
+        {
+          "word": "longer,",
+          "start_ms": 69720,
+          "end_ms": 70260
+        },
+        {
+          "word": "and",
+          "start_ms": 70460,
+          "end_ms": 70560
+        },
+        {
+          "word": "running",
+          "start_ms": 70560,
+          "end_ms": 70780
+        },
+        {
+          "word": "for",
+          "start_ms": 70780,
+          "end_ms": 71100
+        },
+        {
+          "word": "his",
+          "start_ms": 71140,
+          "end_ms": 71240
+        },
+        {
+          "word": "life.",
+          "start_ms": 71240,
+          "end_ms": 71580
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "'Come with me to Bremen!' says the donkey.",
+      "start_ms": 72740,
+      "end_ms": 74860,
+      "words": [
+        {
+          "word": "'Come",
+          "start_ms": 72740,
+          "end_ms": 72880
+        },
+        {
+          "word": "with",
+          "start_ms": 72880,
+          "end_ms": 73060
+        },
+        {
+          "word": "me",
+          "start_ms": 73060,
+          "end_ms": 73300
+        },
+        {
+          "word": "to",
+          "start_ms": 73300,
+          "end_ms": 73600
+        },
+        {
+          "word": "Bremen!'",
+          "start_ms": 73600,
+          "end_ms": 74120
+        },
+        {
+          "word": "says",
+          "start_ms": 74380,
+          "end_ms": 74480
+        },
+        {
+          "word": "the",
+          "start_ms": 74480,
+          "end_ms": 74620
+        },
+        {
+          "word": "donkey.",
+          "start_ms": 74620,
+          "end_ms": 74860
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "'I'll play the lute, and you can beat the kettle-drum.'",
+      "start_ms": 75520,
+      "end_ms": 78210,
+      "words": [
+        {
+          "word": "'I'll",
+          "start_ms": 75520,
+          "end_ms": 75720
+        },
+        {
+          "word": "play",
+          "start_ms": 75720,
+          "end_ms": 75940
+        },
+        {
+          "word": "the",
+          "start_ms": 75940,
+          "end_ms": 76080
+        },
+        {
+          "word": "lute,",
+          "start_ms": 76080,
+          "end_ms": 76360
+        },
+        {
+          "word": "and",
+          "start_ms": 76620,
+          "end_ms": 76720
+        },
+        {
+          "word": "you",
+          "start_ms": 76720,
+          "end_ms": 76920
+        },
+        {
+          "word": "can",
+          "start_ms": 76920,
+          "end_ms": 77140
+        },
+        {
+          "word": "beat",
+          "start_ms": 77140,
+          "end_ms": 77460
+        },
+        {
+          "word": "the",
+          "start_ms": 77460,
+          "end_ms": 77660
+        },
+        {
+          "word": "kettle-drum.'",
+          "start_ms": 77660,
+          "end_ms": 78210
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "The dog agrees on the spot.",
+      "start_ms": 79080,
+      "end_ms": 80760,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 79080,
+          "end_ms": 79180
+        },
+        {
+          "word": "dog",
+          "start_ms": 79180,
+          "end_ms": 79440
+        },
+        {
+          "word": "agrees",
+          "start_ms": 79440,
+          "end_ms": 79820
+        },
+        {
+          "word": "on",
+          "start_ms": 79820,
+          "end_ms": 80220
+        },
+        {
+          "word": "the",
+          "start_ms": 80220,
+          "end_ms": 80340
+        },
+        {
+          "word": "spot.",
+          "start_ms": 80340,
+          "end_ms": 80760
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Down the lane they meet a grey cat with a face like three days of rainy weather, tossed out because her teeth are blunt and she would rather nap by the stove than chase mice.",
+      "start_ms": 82120,
+      "end_ms": 91980,
+      "words": [
+        {
+          "word": "Down",
+          "start_ms": 82120,
+          "end_ms": 82220
+        },
+        {
+          "word": "the",
+          "start_ms": 82220,
+          "end_ms": 82420
+        },
+        {
+          "word": "lane",
+          "start_ms": 82420,
+          "end_ms": 82620
+        },
+        {
+          "word": "they",
+          "start_ms": 82620,
+          "end_ms": 82980
+        },
+        {
+          "word": "meet",
+          "start_ms": 82980,
+          "end_ms": 83140
+        },
+        {
+          "word": "a",
+          "start_ms": 83140,
+          "end_ms": 83260
+        },
+        {
+          "word": "grey",
+          "start_ms": 83260,
+          "end_ms": 83440
+        },
+        {
+          "word": "cat",
+          "start_ms": 83440,
+          "end_ms": 83760
+        },
+        {
+          "word": "with",
+          "start_ms": 84080,
+          "end_ms": 84180
+        },
+        {
+          "word": "a",
+          "start_ms": 84180,
+          "end_ms": 84280
+        },
+        {
+          "word": "face",
+          "start_ms": 84280,
+          "end_ms": 84480
+        },
+        {
+          "word": "like",
+          "start_ms": 84480,
+          "end_ms": 84840
+        },
+        {
+          "word": "three",
+          "start_ms": 84840,
+          "end_ms": 85180
+        },
+        {
+          "word": "days",
+          "start_ms": 85180,
+          "end_ms": 85520
+        },
+        {
+          "word": "of",
+          "start_ms": 85520,
+          "end_ms": 85800
+        },
+        {
+          "word": "rainy",
+          "start_ms": 85800,
+          "end_ms": 86060
+        },
+        {
+          "word": "weather,",
+          "start_ms": 86060,
+          "end_ms": 86660
+        },
+        {
+          "word": "tossed",
+          "start_ms": 87260,
+          "end_ms": 87280
+        },
+        {
+          "word": "out",
+          "start_ms": 87280,
+          "end_ms": 87680
+        },
+        {
+          "word": "because",
+          "start_ms": 87680,
+          "end_ms": 87960
+        },
+        {
+          "word": "her",
+          "start_ms": 87960,
+          "end_ms": 88180
+        },
+        {
+          "word": "teeth",
+          "start_ms": 88180,
+          "end_ms": 88440
+        },
+        {
+          "word": "are",
+          "start_ms": 88440,
+          "end_ms": 88660
+        },
+        {
+          "word": "blunt",
+          "start_ms": 88660,
+          "end_ms": 88820
+        },
+        {
+          "word": "and",
+          "start_ms": 88820,
+          "end_ms": 89400
+        },
+        {
+          "word": "she",
+          "start_ms": 89400,
+          "end_ms": 89500
+        },
+        {
+          "word": "would",
+          "start_ms": 89500,
+          "end_ms": 89600
+        },
+        {
+          "word": "rather",
+          "start_ms": 89600,
+          "end_ms": 89800
+        },
+        {
+          "word": "nap",
+          "start_ms": 89800,
+          "end_ms": 90080
+        },
+        {
+          "word": "by",
+          "start_ms": 90080,
+          "end_ms": 90380
+        },
+        {
+          "word": "the",
+          "start_ms": 90380,
+          "end_ms": 90460
+        },
+        {
+          "word": "stove",
+          "start_ms": 90460,
+          "end_ms": 90800
+        },
+        {
+          "word": "than",
+          "start_ms": 90800,
+          "end_ms": 91180
+        },
+        {
+          "word": "chase",
+          "start_ms": 91300,
+          "end_ms": 91420
+        },
+        {
+          "word": "mice.",
+          "start_ms": 91420,
+          "end_ms": 91980
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Since she knows plenty about 'night music', she joins the band.",
+      "start_ms": 92780,
+      "end_ms": 96930,
+      "words": [
+        {
+          "word": "Since",
+          "start_ms": 92780,
+          "end_ms": 92880
+        },
+        {
+          "word": "she",
+          "start_ms": 92880,
+          "end_ms": 93080
+        },
+        {
+          "word": "knows",
+          "start_ms": 93080,
+          "end_ms": 93240
+        },
+        {
+          "word": "plenty",
+          "start_ms": 93240,
+          "end_ms": 93540
+        },
+        {
+          "word": "about",
+          "start_ms": 93540,
+          "end_ms": 93900
+        },
+        {
+          "word": "'night",
+          "start_ms": 93900,
+          "end_ms": 94460
+        },
+        {
+          "word": "music',",
+          "start_ms": 94460,
+          "end_ms": 95100
+        },
+        {
+          "word": "she",
+          "start_ms": 95520,
+          "end_ms": 95640
+        },
+        {
+          "word": "joins",
+          "start_ms": 95640,
+          "end_ms": 95940
+        },
+        {
+          "word": "the",
+          "start_ms": 95940,
+          "end_ms": 96180
+        },
+        {
+          "word": "band.",
+          "start_ms": 96180,
+          "end_ms": 96930
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Finally, perched on a farm gate, they spot a rooster crowing at the top of his lungs—tomorrow is Sunday, and the cook plans to toss him into the soup pot.",
+      "start_ms": 98400,
+      "end_ms": 107940,
+      "words": [
+        {
+          "word": "Finally,",
+          "start_ms": 98400,
+          "end_ms": 98500
+        },
+        {
+          "word": "perched",
+          "start_ms": 98880,
+          "end_ms": 98980
+        },
+        {
+          "word": "on",
+          "start_ms": 98980,
+          "end_ms": 99260
+        },
+        {
+          "word": "a",
+          "start_ms": 99260,
+          "end_ms": 99340
+        },
+        {
+          "word": "farm",
+          "start_ms": 99480,
+          "end_ms": 99600
+        },
+        {
+          "word": "gate,",
+          "start_ms": 99600,
+          "end_ms": 99900
+        },
+        {
+          "word": "they",
+          "start_ms": 100160,
+          "end_ms": 100220
+        },
+        {
+          "word": "spot",
+          "start_ms": 100220,
+          "end_ms": 100460
+        },
+        {
+          "word": "a",
+          "start_ms": 100460,
+          "end_ms": 100760
+        },
+        {
+          "word": "rooster",
+          "start_ms": 100760,
+          "end_ms": 101220
+        },
+        {
+          "word": "crowing",
+          "start_ms": 101220,
+          "end_ms": 102040
+        },
+        {
+          "word": "at",
+          "start_ms": 102040,
+          "end_ms": 102300
+        },
+        {
+          "word": "the",
+          "start_ms": 102300,
+          "end_ms": 102360
+        },
+        {
+          "word": "top",
+          "start_ms": 102360,
+          "end_ms": 102780
+        },
+        {
+          "word": "of",
+          "start_ms": 102780,
+          "end_ms": 102940
+        },
+        {
+          "word": "his",
+          "start_ms": 102940,
+          "end_ms": 103120
+        },
+        {
+          "word": "lungs—tomorrow",
+          "start_ms": 103120,
+          "end_ms": 104420
+        },
+        {
+          "word": "is",
+          "start_ms": 104420,
+          "end_ms": 104660
+        },
+        {
+          "word": "Sunday,",
+          "start_ms": 104660,
+          "end_ms": 105040
+        },
+        {
+          "word": "and",
+          "start_ms": 105420,
+          "end_ms": 105520
+        },
+        {
+          "word": "the",
+          "start_ms": 105520,
+          "end_ms": 105620
+        },
+        {
+          "word": "cook",
+          "start_ms": 105620,
+          "end_ms": 105740
+        },
+        {
+          "word": "plans",
+          "start_ms": 105740,
+          "end_ms": 106240
+        },
+        {
+          "word": "to",
+          "start_ms": 106240,
+          "end_ms": 106500
+        },
+        {
+          "word": "toss",
+          "start_ms": 106720,
+          "end_ms": 106840
+        },
+        {
+          "word": "him",
+          "start_ms": 106840,
+          "end_ms": 107100
+        },
+        {
+          "word": "into",
+          "start_ms": 107100,
+          "end_ms": 107440
+        },
+        {
+          "word": "the",
+          "start_ms": 107440,
+          "end_ms": 107640
+        },
+        {
+          "word": "soup",
+          "start_ms": 107640,
+          "end_ms": 107840
+        },
+        {
+          "word": "pot.",
+          "start_ms": 107840,
+          "end_ms": 107940
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "'Something better than death can be found anywhere,' the donkey tells him warmly, and the four misfits march onward together.",
+      "start_ms": 109360,
+      "end_ms": 116860,
+      "words": [
+        {
+          "word": "'Something",
+          "start_ms": 109360,
+          "end_ms": 109660
+        },
+        {
+          "word": "better",
+          "start_ms": 109660,
+          "end_ms": 110060
+        },
+        {
+          "word": "than",
+          "start_ms": 110300,
+          "end_ms": 110400
+        },
+        {
+          "word": "death",
+          "start_ms": 110400,
+          "end_ms": 110660
+        },
+        {
+          "word": "can",
+          "start_ms": 110860,
+          "end_ms": 110960
+        },
+        {
+          "word": "be",
+          "start_ms": 110960,
+          "end_ms": 111080
+        },
+        {
+          "word": "found",
+          "start_ms": 111080,
+          "end_ms": 111320
+        },
+        {
+          "word": "anywhere,'",
+          "start_ms": 111320,
+          "end_ms": 111880
+        },
+        {
+          "word": "the",
+          "start_ms": 112400,
+          "end_ms": 112460
+        },
+        {
+          "word": "donkey",
+          "start_ms": 112460,
+          "end_ms": 112680
+        },
+        {
+          "word": "tells",
+          "start_ms": 112680,
+          "end_ms": 113000
+        },
+        {
+          "word": "him",
+          "start_ms": 113000,
+          "end_ms": 113240
+        },
+        {
+          "word": "warmly,",
+          "start_ms": 113240,
+          "end_ms": 113480
+        },
+        {
+          "word": "and",
+          "start_ms": 114340,
+          "end_ms": 114440
+        },
+        {
+          "word": "the",
+          "start_ms": 114440,
+          "end_ms": 114520
+        },
+        {
+          "word": "four",
+          "start_ms": 114520,
+          "end_ms": 114760
+        },
+        {
+          "word": "misfits",
+          "start_ms": 114760,
+          "end_ms": 115260
+        },
+        {
+          "word": "march",
+          "start_ms": 115320,
+          "end_ms": 115660
+        },
+        {
+          "word": "onward",
+          "start_ms": 115660,
+          "end_ms": 116100
+        },
+        {
+          "word": "together.",
+          "start_ms": 116100,
+          "end_ms": 116860
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Bremen is still far away when night falls in a thick, dark forest.",
+      "start_ms": 118500,
+      "end_ms": 123740,
+      "words": [
+        {
+          "word": "Bremen",
+          "start_ms": 118500,
+          "end_ms": 118780
+        },
+        {
+          "word": "is",
+          "start_ms": 118780,
+          "end_ms": 119160
+        },
+        {
+          "word": "still",
+          "start_ms": 119160,
+          "end_ms": 119420
+        },
+        {
+          "word": "far",
+          "start_ms": 119420,
+          "end_ms": 119720
+        },
+        {
+          "word": "away",
+          "start_ms": 119720,
+          "end_ms": 119980
+        },
+        {
+          "word": "when",
+          "start_ms": 119980,
+          "end_ms": 120440
+        },
+        {
+          "word": "night",
+          "start_ms": 120440,
+          "end_ms": 120660
+        },
+        {
+          "word": "falls",
+          "start_ms": 120660,
+          "end_ms": 121020
+        },
+        {
+          "word": "in",
+          "start_ms": 121020,
+          "end_ms": 121380
+        },
+        {
+          "word": "a",
+          "start_ms": 121380,
+          "end_ms": 121440
+        },
+        {
+          "word": "thick,",
+          "start_ms": 121440,
+          "end_ms": 121960
+        },
+        {
+          "word": "dark",
+          "start_ms": 122180,
+          "end_ms": 122260
+        },
+        {
+          "word": "forest.",
+          "start_ms": 122260,
+          "end_ms": 123740
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Settling beneath a huge oak tree, the rooster flies up to the highest branch to scout around—and spots a warm yellow light flickering through the trees.",
+      "start_ms": 123740,
+      "end_ms": 133420,
+      "words": [
+        {
+          "word": "Settling",
+          "start_ms": 123740,
+          "end_ms": 123980
+        },
+        {
+          "word": "beneath",
+          "start_ms": 123980,
+          "end_ms": 124340
+        },
+        {
+          "word": "a",
+          "start_ms": 124340,
+          "end_ms": 124560
+        },
+        {
+          "word": "huge",
+          "start_ms": 124560,
+          "end_ms": 124880
+        },
+        {
+          "word": "oak",
+          "start_ms": 124880,
+          "end_ms": 125220
+        },
+        {
+          "word": "tree,",
+          "start_ms": 125220,
+          "end_ms": 125680
+        },
+        {
+          "word": "the",
+          "start_ms": 126040,
+          "end_ms": 126140
+        },
+        {
+          "word": "rooster",
+          "start_ms": 126140,
+          "end_ms": 126480
+        },
+        {
+          "word": "flies",
+          "start_ms": 126480,
+          "end_ms": 126780
+        },
+        {
+          "word": "up",
+          "start_ms": 126780,
+          "end_ms": 127080
+        },
+        {
+          "word": "to",
+          "start_ms": 127080,
+          "end_ms": 127300
+        },
+        {
+          "word": "the",
+          "start_ms": 127300,
+          "end_ms": 127380
+        },
+        {
+          "word": "highest",
+          "start_ms": 127380,
+          "end_ms": 127740
+        },
+        {
+          "word": "branch",
+          "start_ms": 127740,
+          "end_ms": 128120
+        },
+        {
+          "word": "to",
+          "start_ms": 128120,
+          "end_ms": 128460
+        },
+        {
+          "word": "scout",
+          "start_ms": 128460,
+          "end_ms": 128640
+        },
+        {
+          "word": "around—and",
+          "start_ms": 128640,
+          "end_ms": 129880
+        },
+        {
+          "word": "spots",
+          "start_ms": 129880,
+          "end_ms": 130200
+        },
+        {
+          "word": "a",
+          "start_ms": 130200,
+          "end_ms": 130680
+        },
+        {
+          "word": "warm",
+          "start_ms": 130680,
+          "end_ms": 131000
+        },
+        {
+          "word": "yellow",
+          "start_ms": 131000,
+          "end_ms": 131460
+        },
+        {
+          "word": "light",
+          "start_ms": 131460,
+          "end_ms": 131880
+        },
+        {
+          "word": "flickering",
+          "start_ms": 132420,
+          "end_ms": 132520
+        },
+        {
+          "word": "through",
+          "start_ms": 132520,
+          "end_ms": 133000
+        },
+        {
+          "word": "the",
+          "start_ms": 133000,
+          "end_ms": 133140
+        },
+        {
+          "word": "trees.",
+          "start_ms": 133140,
+          "end_ms": 133420
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Hoping for food and shelter, the four creep up to a lonely woodland cottage and peer through the window.",
+      "start_ms": 134620,
+      "end_ms": 141240,
+      "words": [
+        {
+          "word": "Hoping",
+          "start_ms": 134620,
+          "end_ms": 134840
+        },
+        {
+          "word": "for",
+          "start_ms": 134840,
+          "end_ms": 135060
+        },
+        {
+          "word": "food",
+          "start_ms": 135060,
+          "end_ms": 135320
+        },
+        {
+          "word": "and",
+          "start_ms": 135320,
+          "end_ms": 135560
+        },
+        {
+          "word": "shelter,",
+          "start_ms": 135560,
+          "end_ms": 135920
+        },
+        {
+          "word": "the",
+          "start_ms": 136460,
+          "end_ms": 136560
+        },
+        {
+          "word": "four",
+          "start_ms": 136560,
+          "end_ms": 136720
+        },
+        {
+          "word": "creep",
+          "start_ms": 136720,
+          "end_ms": 136960
+        },
+        {
+          "word": "up",
+          "start_ms": 136960,
+          "end_ms": 137240
+        },
+        {
+          "word": "to",
+          "start_ms": 137240,
+          "end_ms": 137480
+        },
+        {
+          "word": "a",
+          "start_ms": 137480,
+          "end_ms": 137580
+        },
+        {
+          "word": "lonely",
+          "start_ms": 137580,
+          "end_ms": 137840
+        },
+        {
+          "word": "woodland",
+          "start_ms": 137840,
+          "end_ms": 138340
+        },
+        {
+          "word": "cottage",
+          "start_ms": 138340,
+          "end_ms": 138780
+        },
+        {
+          "word": "and",
+          "start_ms": 138780,
+          "end_ms": 139420
+        },
+        {
+          "word": "peer",
+          "start_ms": 139420,
+          "end_ms": 139660
+        },
+        {
+          "word": "through",
+          "start_ms": 139920,
+          "end_ms": 140020
+        },
+        {
+          "word": "the",
+          "start_ms": 140020,
+          "end_ms": 140140
+        },
+        {
+          "word": "window.",
+          "start_ms": 140140,
+          "end_ms": 141240
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Inside sits a band of rough robbers feasting merrily around a table piled high with roast meat and wine.",
+      "start_ms": 141820,
+      "end_ms": 149760,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 141820,
+          "end_ms": 141840
+        },
+        {
+          "word": "sits",
+          "start_ms": 141820,
+          "end_ms": 142340
+        },
+        {
+          "word": "a",
+          "start_ms": 142340,
+          "end_ms": 142540
+        },
+        {
+          "word": "band",
+          "start_ms": 142540,
+          "end_ms": 142860
+        },
+        {
+          "word": "of",
+          "start_ms": 142860,
+          "end_ms": 143180
+        },
+        {
+          "word": "rough",
+          "start_ms": 143320,
+          "end_ms": 143480
+        },
+        {
+          "word": "robbers",
+          "start_ms": 143480,
+          "end_ms": 143900
+        },
+        {
+          "word": "feasting",
+          "start_ms": 143900,
+          "end_ms": 145220
+        },
+        {
+          "word": "merrily",
+          "start_ms": 145220,
+          "end_ms": 145840
+        },
+        {
+          "word": "around",
+          "start_ms": 145840,
+          "end_ms": 146140
+        },
+        {
+          "word": "a",
+          "start_ms": 146140,
+          "end_ms": 146340
+        },
+        {
+          "word": "table",
+          "start_ms": 146340,
+          "end_ms": 146760
+        },
+        {
+          "word": "piled",
+          "start_ms": 146760,
+          "end_ms": 147140
+        },
+        {
+          "word": "high",
+          "start_ms": 147140,
+          "end_ms": 147780
+        },
+        {
+          "word": "with",
+          "start_ms": 147780,
+          "end_ms": 148180
+        },
+        {
+          "word": "roast",
+          "start_ms": 148180,
+          "end_ms": 148460
+        },
+        {
+          "word": "meat",
+          "start_ms": 148460,
+          "end_ms": 148900
+        },
+        {
+          "word": "and",
+          "start_ms": 148900,
+          "end_ms": 149320
+        },
+        {
+          "word": "wine.",
+          "start_ms": 149320,
+          "end_ms": 149760
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Four tired animals cannot fight armed robbers head-on, so they hatch a brilliantly ridiculous plan.",
+      "start_ms": 151120,
+      "end_ms": 158460,
+      "words": [
+        {
+          "word": "Four",
+          "start_ms": 151120,
+          "end_ms": 151280
+        },
+        {
+          "word": "tired",
+          "start_ms": 151280,
+          "end_ms": 151600
+        },
+        {
+          "word": "animals",
+          "start_ms": 151600,
+          "end_ms": 152260
+        },
+        {
+          "word": "cannot",
+          "start_ms": 152660,
+          "end_ms": 152760
+        },
+        {
+          "word": "fight",
+          "start_ms": 152760,
+          "end_ms": 153180
+        },
+        {
+          "word": "armed",
+          "start_ms": 153180,
+          "end_ms": 153580
+        },
+        {
+          "word": "robbers",
+          "start_ms": 153580,
+          "end_ms": 154120
+        },
+        {
+          "word": "head-on,",
+          "start_ms": 154120,
+          "end_ms": 154840
+        },
+        {
+          "word": "so",
+          "start_ms": 155440,
+          "end_ms": 155460
+        },
+        {
+          "word": "they",
+          "start_ms": 155460,
+          "end_ms": 155580
+        },
+        {
+          "word": "hatch",
+          "start_ms": 155580,
+          "end_ms": 155820
+        },
+        {
+          "word": "a",
+          "start_ms": 155820,
+          "end_ms": 156180
+        },
+        {
+          "word": "brilliantly",
+          "start_ms": 156180,
+          "end_ms": 156740
+        },
+        {
+          "word": "ridiculous",
+          "start_ms": 156740,
+          "end_ms": 157620
+        },
+        {
+          "word": "plan.",
+          "start_ms": 157620,
+          "end_ms": 158460
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "The donkey plants his front hooves on the windowsill; the hound leaps onto the donkey's back; the cat scrambles onto the dog; and the rooster flaps cleanly onto the cat's head.",
+      "start_ms": 159280,
+      "end_ms": 170900,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 159280,
+          "end_ms": 159380
+        },
+        {
+          "word": "donkey",
+          "start_ms": 159380,
+          "end_ms": 159620
+        },
+        {
+          "word": "plants",
+          "start_ms": 159620,
+          "end_ms": 160280
+        },
+        {
+          "word": "his",
+          "start_ms": 160280,
+          "end_ms": 160640
+        },
+        {
+          "word": "front",
+          "start_ms": 160640,
+          "end_ms": 160920
+        },
+        {
+          "word": "hooves",
+          "start_ms": 160920,
+          "end_ms": 161340
+        },
+        {
+          "word": "on",
+          "start_ms": 161340,
+          "end_ms": 161520
+        },
+        {
+          "word": "the",
+          "start_ms": 161520,
+          "end_ms": 161640
+        },
+        {
+          "word": "windowsill;",
+          "start_ms": 161640,
+          "end_ms": 162920
+        },
+        {
+          "word": "the",
+          "start_ms": 162920,
+          "end_ms": 162960
+        },
+        {
+          "word": "hound",
+          "start_ms": 162960,
+          "end_ms": 163340
+        },
+        {
+          "word": "leaps",
+          "start_ms": 163340,
+          "end_ms": 163640
+        },
+        {
+          "word": "onto",
+          "start_ms": 163640,
+          "end_ms": 164020
+        },
+        {
+          "word": "the",
+          "start_ms": 164020,
+          "end_ms": 164280
+        },
+        {
+          "word": "donkey's",
+          "start_ms": 164280,
+          "end_ms": 164760
+        },
+        {
+          "word": "back;",
+          "start_ms": 164760,
+          "end_ms": 165700
+        },
+        {
+          "word": "the",
+          "start_ms": 165700,
+          "end_ms": 165800
+        },
+        {
+          "word": "cat",
+          "start_ms": 165800,
+          "end_ms": 166000
+        },
+        {
+          "word": "scrambles",
+          "start_ms": 166000,
+          "end_ms": 166860
+        },
+        {
+          "word": "onto",
+          "start_ms": 166860,
+          "end_ms": 167100
+        },
+        {
+          "word": "the",
+          "start_ms": 167100,
+          "end_ms": 167400
+        },
+        {
+          "word": "dog;",
+          "start_ms": 167400,
+          "end_ms": 168040
+        },
+        {
+          "word": "and",
+          "start_ms": 168040,
+          "end_ms": 168120
+        },
+        {
+          "word": "the",
+          "start_ms": 168120,
+          "end_ms": 168240
+        },
+        {
+          "word": "rooster",
+          "start_ms": 168240,
+          "end_ms": 168600
+        },
+        {
+          "word": "flaps",
+          "start_ms": 168600,
+          "end_ms": 169200
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 169200,
+          "end_ms": 169820
+        },
+        {
+          "word": "onto",
+          "start_ms": 169820,
+          "end_ms": 170020
+        },
+        {
+          "word": "the",
+          "start_ms": 170020,
+          "end_ms": 170260
+        },
+        {
+          "word": "cat's",
+          "start_ms": 170260,
+          "end_ms": 170620
+        },
+        {
+          "word": "head.",
+          "start_ms": 170620,
+          "end_ms": 170900
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "At a silent signal, they unleash their grand concert all at once: the donkey brays, the dog barks, the cat screeches, and the rooster crows—and together they crash straight through the windowpane in a storm of glass and shadow.",
+      "start_ms": 171960,
+      "end_ms": 188680,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 171960,
+          "end_ms": 172060
+        },
+        {
+          "word": "a",
+          "start_ms": 172060,
+          "end_ms": 172140
+        },
+        {
+          "word": "silent",
+          "start_ms": 172140,
+          "end_ms": 172420
+        },
+        {
+          "word": "signal,",
+          "start_ms": 172420,
+          "end_ms": 173120
+        },
+        {
+          "word": "they",
+          "start_ms": 173740,
+          "end_ms": 173760
+        },
+        {
+          "word": "unleash",
+          "start_ms": 173740,
+          "end_ms": 174100
+        },
+        {
+          "word": "their",
+          "start_ms": 174100,
+          "end_ms": 174500
+        },
+        {
+          "word": "grand",
+          "start_ms": 174500,
+          "end_ms": 174940
+        },
+        {
+          "word": "concert",
+          "start_ms": 174940,
+          "end_ms": 175720
+        },
+        {
+          "word": "all",
+          "start_ms": 175720,
+          "end_ms": 176040
+        },
+        {
+          "word": "at",
+          "start_ms": 176040,
+          "end_ms": 176240
+        },
+        {
+          "word": "once:",
+          "start_ms": 176240,
+          "end_ms": 176740
+        },
+        {
+          "word": "the",
+          "start_ms": 177560,
+          "end_ms": 177580
+        },
+        {
+          "word": "donkey",
+          "start_ms": 177580,
+          "end_ms": 177860
+        },
+        {
+          "word": "brays,",
+          "start_ms": 177860,
+          "end_ms": 178560
+        },
+        {
+          "word": "the",
+          "start_ms": 178860,
+          "end_ms": 178960
+        },
+        {
+          "word": "dog",
+          "start_ms": 178960,
+          "end_ms": 179180
+        },
+        {
+          "word": "barks,",
+          "start_ms": 179180,
+          "end_ms": 179730
+        },
+        {
+          "word": "the",
+          "start_ms": 180140,
+          "end_ms": 180340
+        },
+        {
+          "word": "cat",
+          "start_ms": 180440,
+          "end_ms": 180560
+        },
+        {
+          "word": "screeches,",
+          "start_ms": 180560,
+          "end_ms": 181060
+        },
+        {
+          "word": "and",
+          "start_ms": 181720,
+          "end_ms": 181820
+        },
+        {
+          "word": "the",
+          "start_ms": 181820,
+          "end_ms": 181920
+        },
+        {
+          "word": "rooster",
+          "start_ms": 181920,
+          "end_ms": 182170
+        },
+        {
+          "word": "crows—and",
+          "start_ms": 183500,
+          "end_ms": 183600
+        },
+        {
+          "word": "together",
+          "start_ms": 183600,
+          "end_ms": 183820
+        },
+        {
+          "word": "they",
+          "start_ms": 183820,
+          "end_ms": 184200
+        },
+        {
+          "word": "crash",
+          "start_ms": 184200,
+          "end_ms": 184460
+        },
+        {
+          "word": "straight",
+          "start_ms": 184460,
+          "end_ms": 185120
+        },
+        {
+          "word": "through",
+          "start_ms": 185120,
+          "end_ms": 185460
+        },
+        {
+          "word": "the",
+          "start_ms": 185460,
+          "end_ms": 185620
+        },
+        {
+          "word": "windowpane",
+          "start_ms": 185620,
+          "end_ms": 186260
+        },
+        {
+          "word": "in",
+          "start_ms": 186260,
+          "end_ms": 186600
+        },
+        {
+          "word": "a",
+          "start_ms": 186600,
+          "end_ms": 186680
+        },
+        {
+          "word": "storm",
+          "start_ms": 186680,
+          "end_ms": 187120
+        },
+        {
+          "word": "of",
+          "start_ms": 187120,
+          "end_ms": 187360
+        },
+        {
+          "word": "glass",
+          "start_ms": 187360,
+          "end_ms": 187680
+        },
+        {
+          "word": "and",
+          "start_ms": 187680,
+          "end_ms": 188100
+        },
+        {
+          "word": "shadow.",
+          "start_ms": 188100,
+          "end_ms": 188680
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "Convinced a towering monster has stormed the house, the terrified robbers bolt out the back door and vanish into the woods.",
+      "start_ms": 189500,
+      "end_ms": 197080,
+      "words": [
+        {
+          "word": "Convinced",
+          "start_ms": 189500,
+          "end_ms": 189940
+        },
+        {
+          "word": "a",
+          "start_ms": 189940,
+          "end_ms": 190040
+        },
+        {
+          "word": "towering",
+          "start_ms": 190040,
+          "end_ms": 190580
+        },
+        {
+          "word": "monster",
+          "start_ms": 190580,
+          "end_ms": 190960
+        },
+        {
+          "word": "has",
+          "start_ms": 190960,
+          "end_ms": 191320
+        },
+        {
+          "word": "stormed",
+          "start_ms": 191320,
+          "end_ms": 191600
+        },
+        {
+          "word": "the",
+          "start_ms": 191600,
+          "end_ms": 191940
+        },
+        {
+          "word": "house,",
+          "start_ms": 191940,
+          "end_ms": 192400
+        },
+        {
+          "word": "the",
+          "start_ms": 192700,
+          "end_ms": 192800
+        },
+        {
+          "word": "terrified",
+          "start_ms": 192800,
+          "end_ms": 193140
+        },
+        {
+          "word": "robbers",
+          "start_ms": 193140,
+          "end_ms": 193660
+        },
+        {
+          "word": "bolt",
+          "start_ms": 193660,
+          "end_ms": 194140
+        },
+        {
+          "word": "out",
+          "start_ms": 194140,
+          "end_ms": 194440
+        },
+        {
+          "word": "the",
+          "start_ms": 194440,
+          "end_ms": 194580
+        },
+        {
+          "word": "back",
+          "start_ms": 194660,
+          "end_ms": 194800
+        },
+        {
+          "word": "door",
+          "start_ms": 194800,
+          "end_ms": 195080
+        },
+        {
+          "word": "and",
+          "start_ms": 195080,
+          "end_ms": 195500
+        },
+        {
+          "word": "vanish",
+          "start_ms": 195500,
+          "end_ms": 195920
+        },
+        {
+          "word": "into",
+          "start_ms": 195920,
+          "end_ms": 196300
+        },
+        {
+          "word": "the",
+          "start_ms": 196300,
+          "end_ms": 196560
+        },
+        {
+          "word": "woods.",
+          "start_ms": 196560,
+          "end_ms": 197080
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "The four musicians feast like kings until the table is clean, put out the lamp, and each curls up in their own favourite spot—the donkey on the soft straw pile outside, the dog behind the door, the cat by the warm hearth ashes, and the rooster high on the roof beam.",
+      "start_ms": 198380,
+      "end_ms": 217080,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 198380,
+          "end_ms": 198480
+        },
+        {
+          "word": "four",
+          "start_ms": 198480,
+          "end_ms": 198660
+        },
+        {
+          "word": "musicians",
+          "start_ms": 198660,
+          "end_ms": 199000
+        },
+        {
+          "word": "feast",
+          "start_ms": 199000,
+          "end_ms": 199780
+        },
+        {
+          "word": "like",
+          "start_ms": 199780,
+          "end_ms": 200240
+        },
+        {
+          "word": "kings",
+          "start_ms": 200240,
+          "end_ms": 200580
+        },
+        {
+          "word": "until",
+          "start_ms": 200580,
+          "end_ms": 200980
+        },
+        {
+          "word": "the",
+          "start_ms": 200980,
+          "end_ms": 201220
+        },
+        {
+          "word": "table",
+          "start_ms": 201220,
+          "end_ms": 201520
+        },
+        {
+          "word": "is",
+          "start_ms": 201520,
+          "end_ms": 201720
+        },
+        {
+          "word": "clean,",
+          "start_ms": 201720,
+          "end_ms": 202220
+        },
+        {
+          "word": "put",
+          "start_ms": 202820,
+          "end_ms": 202840
+        },
+        {
+          "word": "out",
+          "start_ms": 202820,
+          "end_ms": 202960
+        },
+        {
+          "word": "the",
+          "start_ms": 202960,
+          "end_ms": 203100
+        },
+        {
+          "word": "lamp,",
+          "start_ms": 203100,
+          "end_ms": 203450
+        },
+        {
+          "word": "and",
+          "start_ms": 203880,
+          "end_ms": 203980
+        },
+        {
+          "word": "each",
+          "start_ms": 203980,
+          "end_ms": 204180
+        },
+        {
+          "word": "curls",
+          "start_ms": 204180,
+          "end_ms": 204580
+        },
+        {
+          "word": "up",
+          "start_ms": 204580,
+          "end_ms": 204900
+        },
+        {
+          "word": "in",
+          "start_ms": 204900,
+          "end_ms": 205160
+        },
+        {
+          "word": "their",
+          "start_ms": 205160,
+          "end_ms": 205300
+        },
+        {
+          "word": "own",
+          "start_ms": 205300,
+          "end_ms": 205540
+        },
+        {
+          "word": "favourite",
+          "start_ms": 205540,
+          "end_ms": 205960
+        },
+        {
+          "word": "spot—the",
+          "start_ms": 206770,
+          "end_ms": 207620
+        },
+        {
+          "word": "donkey",
+          "start_ms": 207620,
+          "end_ms": 207940
+        },
+        {
+          "word": "on",
+          "start_ms": 207940,
+          "end_ms": 208280
+        },
+        {
+          "word": "the",
+          "start_ms": 208280,
+          "end_ms": 208400
+        },
+        {
+          "word": "soft",
+          "start_ms": 208400,
+          "end_ms": 208660
+        },
+        {
+          "word": "straw",
+          "start_ms": 208660,
+          "end_ms": 209140
+        },
+        {
+          "word": "pile",
+          "start_ms": 209140,
+          "end_ms": 209400
+        },
+        {
+          "word": "outside,",
+          "start_ms": 209400,
+          "end_ms": 210200
+        },
+        {
+          "word": "the",
+          "start_ms": 210680,
+          "end_ms": 210780
+        },
+        {
+          "word": "dog",
+          "start_ms": 210780,
+          "end_ms": 211020
+        },
+        {
+          "word": "behind",
+          "start_ms": 211020,
+          "end_ms": 211380
+        },
+        {
+          "word": "the",
+          "start_ms": 211380,
+          "end_ms": 211740
+        },
+        {
+          "word": "door,",
+          "start_ms": 211740,
+          "end_ms": 212160
+        },
+        {
+          "word": "the",
+          "start_ms": 212400,
+          "end_ms": 212720
+        },
+        {
+          "word": "cat",
+          "start_ms": 212820,
+          "end_ms": 212920
+        },
+        {
+          "word": "by",
+          "start_ms": 212920,
+          "end_ms": 213280
+        },
+        {
+          "word": "the",
+          "start_ms": 213280,
+          "end_ms": 213400
+        },
+        {
+          "word": "warm",
+          "start_ms": 213400,
+          "end_ms": 213680
+        },
+        {
+          "word": "hearth",
+          "start_ms": 213680,
+          "end_ms": 214280
+        },
+        {
+          "word": "ashes,",
+          "start_ms": 214280,
+          "end_ms": 214780
+        },
+        {
+          "word": "and",
+          "start_ms": 215100,
+          "end_ms": 215200
+        },
+        {
+          "word": "the",
+          "start_ms": 215200,
+          "end_ms": 215320
+        },
+        {
+          "word": "rooster",
+          "start_ms": 215320,
+          "end_ms": 215680
+        },
+        {
+          "word": "high",
+          "start_ms": 215680,
+          "end_ms": 216260
+        },
+        {
+          "word": "on",
+          "start_ms": 216260,
+          "end_ms": 216680
+        },
+        {
+          "word": "the",
+          "start_ms": 216680,
+          "end_ms": 216800
+        },
+        {
+          "word": "roof",
+          "start_ms": 216800,
+          "end_ms": 216980
+        },
+        {
+          "word": "beam.",
+          "start_ms": 216980,
+          "end_ms": 217080
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "Later that midnight, one bold robber creeps back in the dark to check whether the coast is clear—only to mistake the cat's glowing eyes for hot coals, get scratched across the face, bitten on the leg by the dog, kicked sky-high by the donkey, and chased off by the rooster's furious crow.",
+      "start_ms": 218720,
+      "end_ms": 236600,
+      "words": [
+        {
+          "word": "Later",
+          "start_ms": 218720,
+          "end_ms": 218920
+        },
+        {
+          "word": "that",
+          "start_ms": 218920,
+          "end_ms": 219140
+        },
+        {
+          "word": "midnight,",
+          "start_ms": 219140,
+          "end_ms": 219680
+        },
+        {
+          "word": "one",
+          "start_ms": 220240,
+          "end_ms": 220400
+        },
+        {
+          "word": "bold",
+          "start_ms": 220400,
+          "end_ms": 220800
+        },
+        {
+          "word": "robber",
+          "start_ms": 220800,
+          "end_ms": 221240
+        },
+        {
+          "word": "creeps",
+          "start_ms": 221240,
+          "end_ms": 221660
+        },
+        {
+          "word": "back",
+          "start_ms": 221660,
+          "end_ms": 222100
+        },
+        {
+          "word": "in",
+          "start_ms": 222100,
+          "end_ms": 222320
+        },
+        {
+          "word": "the",
+          "start_ms": 222320,
+          "end_ms": 222420
+        },
+        {
+          "word": "dark",
+          "start_ms": 222420,
+          "end_ms": 222660
+        },
+        {
+          "word": "to",
+          "start_ms": 222660,
+          "end_ms": 222980
+        },
+        {
+          "word": "check",
+          "start_ms": 223080,
+          "end_ms": 223200
+        },
+        {
+          "word": "whether",
+          "start_ms": 223200,
+          "end_ms": 223560
+        },
+        {
+          "word": "the",
+          "start_ms": 223560,
+          "end_ms": 223700
+        },
+        {
+          "word": "coast",
+          "start_ms": 223700,
+          "end_ms": 223940
+        },
+        {
+          "word": "is",
+          "start_ms": 223940,
+          "end_ms": 224140
+        },
+        {
+          "word": "clear—only",
+          "start_ms": 224300,
+          "end_ms": 225360
+        },
+        {
+          "word": "to",
+          "start_ms": 225360,
+          "end_ms": 225640
+        },
+        {
+          "word": "mistake",
+          "start_ms": 225640,
+          "end_ms": 225940
+        },
+        {
+          "word": "the",
+          "start_ms": 225940,
+          "end_ms": 226200
+        },
+        {
+          "word": "cat's",
+          "start_ms": 226380,
+          "end_ms": 226640
+        },
+        {
+          "word": "glowing",
+          "start_ms": 226640,
+          "end_ms": 226860
+        },
+        {
+          "word": "eyes",
+          "start_ms": 226860,
+          "end_ms": 227360
+        },
+        {
+          "word": "for",
+          "start_ms": 227360,
+          "end_ms": 227640
+        },
+        {
+          "word": "hot",
+          "start_ms": 227640,
+          "end_ms": 227820
+        },
+        {
+          "word": "coals,",
+          "start_ms": 227820,
+          "end_ms": 228320
+        },
+        {
+          "word": "get",
+          "start_ms": 228700,
+          "end_ms": 228800
+        },
+        {
+          "word": "scratched",
+          "start_ms": 228800,
+          "end_ms": 229060
+        },
+        {
+          "word": "across",
+          "start_ms": 229080,
+          "end_ms": 229500
+        },
+        {
+          "word": "the",
+          "start_ms": 229500,
+          "end_ms": 229800
+        },
+        {
+          "word": "face,",
+          "start_ms": 229800,
+          "end_ms": 230260
+        },
+        {
+          "word": "bitten",
+          "start_ms": 230460,
+          "end_ms": 230560
+        },
+        {
+          "word": "on",
+          "start_ms": 230620,
+          "end_ms": 230740
+        },
+        {
+          "word": "the",
+          "start_ms": 230740,
+          "end_ms": 230900
+        },
+        {
+          "word": "leg",
+          "start_ms": 230900,
+          "end_ms": 231140
+        },
+        {
+          "word": "by",
+          "start_ms": 231140,
+          "end_ms": 231320
+        },
+        {
+          "word": "the",
+          "start_ms": 231320,
+          "end_ms": 231480
+        },
+        {
+          "word": "dog,",
+          "start_ms": 231480,
+          "end_ms": 231880
+        },
+        {
+          "word": "kicked",
+          "start_ms": 232200,
+          "end_ms": 232260
+        },
+        {
+          "word": "sky-high",
+          "start_ms": 232260,
+          "end_ms": 233060
+        },
+        {
+          "word": "by",
+          "start_ms": 233060,
+          "end_ms": 233280
+        },
+        {
+          "word": "the",
+          "start_ms": 233280,
+          "end_ms": 233400
+        },
+        {
+          "word": "donkey,",
+          "start_ms": 233400,
+          "end_ms": 233580
+        },
+        {
+          "word": "and",
+          "start_ms": 233580,
+          "end_ms": 234220
+        },
+        {
+          "word": "chased",
+          "start_ms": 234220,
+          "end_ms": 234440
+        },
+        {
+          "word": "off",
+          "start_ms": 234440,
+          "end_ms": 234800
+        },
+        {
+          "word": "by",
+          "start_ms": 234800,
+          "end_ms": 235060
+        },
+        {
+          "word": "the",
+          "start_ms": 235060,
+          "end_ms": 235160
+        },
+        {
+          "word": "rooster's",
+          "start_ms": 235160,
+          "end_ms": 235620
+        },
+        {
+          "word": "furious",
+          "start_ms": 235620,
+          "end_ms": 235880
+        },
+        {
+          "word": "crow.",
+          "start_ms": 235880,
+          "end_ms": 236600
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "After his wild report of a witch with sharp knives, a man with a blade behind the door, and a black giant swinging a wooden club, the robbers never dare set foot near the cottage again.",
+      "start_ms": 238020,
+      "end_ms": 249730,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 238020,
+          "end_ms": 238140
+        },
+        {
+          "word": "his",
+          "start_ms": 238140,
+          "end_ms": 238360
+        },
+        {
+          "word": "wild",
+          "start_ms": 238360,
+          "end_ms": 238660
+        },
+        {
+          "word": "report",
+          "start_ms": 238660,
+          "end_ms": 239120
+        },
+        {
+          "word": "of",
+          "start_ms": 239180,
+          "end_ms": 239700
+        },
+        {
+          "word": "a",
+          "start_ms": 239700,
+          "end_ms": 239780
+        },
+        {
+          "word": "witch",
+          "start_ms": 239780,
+          "end_ms": 239980
+        },
+        {
+          "word": "with",
+          "start_ms": 239980,
+          "end_ms": 240340
+        },
+        {
+          "word": "sharp",
+          "start_ms": 240340,
+          "end_ms": 240640
+        },
+        {
+          "word": "knives,",
+          "start_ms": 240640,
+          "end_ms": 241020
+        },
+        {
+          "word": "a",
+          "start_ms": 241020,
+          "end_ms": 241700
+        },
+        {
+          "word": "man",
+          "start_ms": 241700,
+          "end_ms": 241900
+        },
+        {
+          "word": "with",
+          "start_ms": 241900,
+          "end_ms": 242100
+        },
+        {
+          "word": "a",
+          "start_ms": 242100,
+          "end_ms": 242200
+        },
+        {
+          "word": "blade",
+          "start_ms": 242200,
+          "end_ms": 242440
+        },
+        {
+          "word": "behind",
+          "start_ms": 242440,
+          "end_ms": 242780
+        },
+        {
+          "word": "the",
+          "start_ms": 242780,
+          "end_ms": 243060
+        },
+        {
+          "word": "door,",
+          "start_ms": 243060,
+          "end_ms": 243520
+        },
+        {
+          "word": "and",
+          "start_ms": 243680,
+          "end_ms": 243780
+        },
+        {
+          "word": "a",
+          "start_ms": 243780,
+          "end_ms": 243860
+        },
+        {
+          "word": "black",
+          "start_ms": 243860,
+          "end_ms": 244140
+        },
+        {
+          "word": "giant",
+          "start_ms": 244140,
+          "end_ms": 244720
+        },
+        {
+          "word": "swinging",
+          "start_ms": 244720,
+          "end_ms": 245160
+        },
+        {
+          "word": "a",
+          "start_ms": 245160,
+          "end_ms": 245520
+        },
+        {
+          "word": "wooden",
+          "start_ms": 245520,
+          "end_ms": 245700
+        },
+        {
+          "word": "club,",
+          "start_ms": 245700,
+          "end_ms": 246280
+        },
+        {
+          "word": "the",
+          "start_ms": 246780,
+          "end_ms": 246880
+        },
+        {
+          "word": "robbers",
+          "start_ms": 246880,
+          "end_ms": 247060
+        },
+        {
+          "word": "never",
+          "start_ms": 247060,
+          "end_ms": 247460
+        },
+        {
+          "word": "dare",
+          "start_ms": 247460,
+          "end_ms": 247760
+        },
+        {
+          "word": "set",
+          "start_ms": 247760,
+          "end_ms": 248120
+        },
+        {
+          "word": "foot",
+          "start_ms": 248120,
+          "end_ms": 248320
+        },
+        {
+          "word": "near",
+          "start_ms": 248320,
+          "end_ms": 248580
+        },
+        {
+          "word": "the",
+          "start_ms": 248580,
+          "end_ms": 248680
+        },
+        {
+          "word": "cottage",
+          "start_ms": 248680,
+          "end_ms": 248980
+        },
+        {
+          "word": "again.",
+          "start_ms": 248980,
+          "end_ms": 249730
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "As for our four ageing musicians, they liked their warm woodland house so much that they never bothered walking the rest of the way to Bremen.",
+      "start_ms": 251240,
+      "end_ms": 259700,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 251240,
+          "end_ms": 251360
+        },
+        {
+          "word": "for",
+          "start_ms": 251360,
+          "end_ms": 251560
+        },
+        {
+          "word": "our",
+          "start_ms": 251560,
+          "end_ms": 251720
+        },
+        {
+          "word": "four",
+          "start_ms": 251720,
+          "end_ms": 251980
+        },
+        {
+          "word": "ageing",
+          "start_ms": 251980,
+          "end_ms": 252440
+        },
+        {
+          "word": "musicians,",
+          "start_ms": 252440,
+          "end_ms": 253090
+        },
+        {
+          "word": "they",
+          "start_ms": 253940,
+          "end_ms": 254040
+        },
+        {
+          "word": "liked",
+          "start_ms": 254040,
+          "end_ms": 254220
+        },
+        {
+          "word": "their",
+          "start_ms": 254220,
+          "end_ms": 254480
+        },
+        {
+          "word": "warm",
+          "start_ms": 254480,
+          "end_ms": 254780
+        },
+        {
+          "word": "woodland",
+          "start_ms": 254780,
+          "end_ms": 255180
+        },
+        {
+          "word": "house",
+          "start_ms": 255180,
+          "end_ms": 255520
+        },
+        {
+          "word": "so",
+          "start_ms": 255520,
+          "end_ms": 255880
+        },
+        {
+          "word": "much",
+          "start_ms": 255880,
+          "end_ms": 256140
+        },
+        {
+          "word": "that",
+          "start_ms": 256140,
+          "end_ms": 256820
+        },
+        {
+          "word": "they",
+          "start_ms": 256820,
+          "end_ms": 256920
+        },
+        {
+          "word": "never",
+          "start_ms": 256920,
+          "end_ms": 257160
+        },
+        {
+          "word": "bothered",
+          "start_ms": 257160,
+          "end_ms": 257400
+        },
+        {
+          "word": "walking",
+          "start_ms": 257400,
+          "end_ms": 257800
+        },
+        {
+          "word": "the",
+          "start_ms": 257800,
+          "end_ms": 258200
+        },
+        {
+          "word": "rest",
+          "start_ms": 258200,
+          "end_ms": 258380
+        },
+        {
+          "word": "of",
+          "start_ms": 258380,
+          "end_ms": 258660
+        },
+        {
+          "word": "the",
+          "start_ms": 258660,
+          "end_ms": 258780
+        },
+        {
+          "word": "way",
+          "start_ms": 258780,
+          "end_ms": 259000
+        },
+        {
+          "word": "to",
+          "start_ms": 259060,
+          "end_ms": 259360
+        },
+        {
+          "word": "Bremen.",
+          "start_ms": 259360,
+          "end_ms": 259700
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "That is the quiet charm of the Grimms' tale: four castoffs everyone else had written off as useless combined their odd, imperfect voices—and discovered that home was not a distant city waiting on a map, but the place they claimed together.",
+      "start_ms": 261000,
+      "end_ms": 276610,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 261000,
+          "end_ms": 261040
+        },
+        {
+          "word": "is",
+          "start_ms": 261040,
+          "end_ms": 261300
+        },
+        {
+          "word": "the",
+          "start_ms": 261300,
+          "end_ms": 261500
+        },
+        {
+          "word": "quiet",
+          "start_ms": 261500,
+          "end_ms": 261840
+        },
+        {
+          "word": "charm",
+          "start_ms": 261840,
+          "end_ms": 262220
+        },
+        {
+          "word": "of",
+          "start_ms": 262220,
+          "end_ms": 262600
+        },
+        {
+          "word": "the",
+          "start_ms": 262600,
+          "end_ms": 262720
+        },
+        {
+          "word": "Grimms'",
+          "start_ms": 262720,
+          "end_ms": 263260
+        },
+        {
+          "word": "tale:",
+          "start_ms": 263340,
+          "end_ms": 264760
+        },
+        {
+          "word": "four",
+          "start_ms": 264760,
+          "end_ms": 264780
+        },
+        {
+          "word": "castoffs",
+          "start_ms": 264760,
+          "end_ms": 265320
+        },
+        {
+          "word": "everyone",
+          "start_ms": 265320,
+          "end_ms": 265900
+        },
+        {
+          "word": "else",
+          "start_ms": 265900,
+          "end_ms": 266200
+        },
+        {
+          "word": "had",
+          "start_ms": 266200,
+          "end_ms": 266360
+        },
+        {
+          "word": "written",
+          "start_ms": 266360,
+          "end_ms": 266600
+        },
+        {
+          "word": "off",
+          "start_ms": 266600,
+          "end_ms": 266920
+        },
+        {
+          "word": "as",
+          "start_ms": 266920,
+          "end_ms": 267120
+        },
+        {
+          "word": "useless",
+          "start_ms": 267120,
+          "end_ms": 267440
+        },
+        {
+          "word": "combined",
+          "start_ms": 267440,
+          "end_ms": 268180
+        },
+        {
+          "word": "their",
+          "start_ms": 268180,
+          "end_ms": 268720
+        },
+        {
+          "word": "odd,",
+          "start_ms": 268720,
+          "end_ms": 269120
+        },
+        {
+          "word": "imperfect",
+          "start_ms": 269480,
+          "end_ms": 269760
+        },
+        {
+          "word": "voices—and",
+          "start_ms": 269760,
+          "end_ms": 271140
+        },
+        {
+          "word": "discovered",
+          "start_ms": 271140,
+          "end_ms": 271500
+        },
+        {
+          "word": "that",
+          "start_ms": 271500,
+          "end_ms": 272040
+        },
+        {
+          "word": "home",
+          "start_ms": 272040,
+          "end_ms": 272260
+        },
+        {
+          "word": "was",
+          "start_ms": 272260,
+          "end_ms": 272520
+        },
+        {
+          "word": "not",
+          "start_ms": 272520,
+          "end_ms": 272720
+        },
+        {
+          "word": "a",
+          "start_ms": 272720,
+          "end_ms": 272820
+        },
+        {
+          "word": "distant",
+          "start_ms": 272820,
+          "end_ms": 273060
+        },
+        {
+          "word": "city",
+          "start_ms": 273060,
+          "end_ms": 273560
+        },
+        {
+          "word": "waiting",
+          "start_ms": 273560,
+          "end_ms": 273900
+        },
+        {
+          "word": "on",
+          "start_ms": 273900,
+          "end_ms": 274180
+        },
+        {
+          "word": "a",
+          "start_ms": 274180,
+          "end_ms": 274260
+        },
+        {
+          "word": "map,",
+          "start_ms": 274260,
+          "end_ms": 274480
+        },
+        {
+          "word": "but",
+          "start_ms": 275160,
+          "end_ms": 275260
+        },
+        {
+          "word": "the",
+          "start_ms": 275260,
+          "end_ms": 275380
+        },
+        {
+          "word": "place",
+          "start_ms": 275520,
+          "end_ms": 275660
+        },
+        {
+          "word": "they",
+          "start_ms": 275660,
+          "end_ms": 275960
+        },
+        {
+          "word": "claimed",
+          "start_ms": 276160,
+          "end_ms": 276260
+        },
+        {
+          "word": "together.",
+          "start_ms": 276260,
+          "end_ms": 276610
+        }
+      ]
+    }
+  ]
+}

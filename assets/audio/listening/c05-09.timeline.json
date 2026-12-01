@@ -1,0 +1,1630 @@
+{
+  "article_id": "C05-09",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "7f18741a9950dc4944bd1c3ee23a73f484aa3902355bc71666001efc44383773",
+  "duration_ms": 106610,
+  "input_lufs": -20.36,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C05",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "A Clear Way to Say Thank You",
+      "start_ms": 0,
+      "end_ms": 1680,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 0,
+          "end_ms": 60
+        },
+        {
+          "word": "Clear",
+          "start_ms": 160,
+          "end_ms": 300
+        },
+        {
+          "word": "Way",
+          "start_ms": 300,
+          "end_ms": 600
+        },
+        {
+          "word": "to",
+          "start_ms": 600,
+          "end_ms": 1020
+        },
+        {
+          "word": "Say",
+          "start_ms": 1020,
+          "end_ms": 1180
+        },
+        {
+          "word": "Thank",
+          "start_ms": 1180,
+          "end_ms": 1500
+        },
+        {
+          "word": "You",
+          "start_ms": 1580,
+          "end_ms": 1680
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "By the time I reached the top of the stairs, the cardboard box in my arms stretched from my waist to my chin.",
+      "start_ms": 1680,
+      "end_ms": 9060,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 1680,
+          "end_ms": 2840
+        },
+        {
+          "word": "the",
+          "start_ms": 2980,
+          "end_ms": 3140
+        },
+        {
+          "word": "time",
+          "start_ms": 3140,
+          "end_ms": 3360
+        },
+        {
+          "word": "I",
+          "start_ms": 3360,
+          "end_ms": 3540
+        },
+        {
+          "word": "reached",
+          "start_ms": 3540,
+          "end_ms": 3700
+        },
+        {
+          "word": "the",
+          "start_ms": 3700,
+          "end_ms": 3920
+        },
+        {
+          "word": "top",
+          "start_ms": 3920,
+          "end_ms": 4160
+        },
+        {
+          "word": "of",
+          "start_ms": 4160,
+          "end_ms": 4260
+        },
+        {
+          "word": "the",
+          "start_ms": 4260,
+          "end_ms": 4340
+        },
+        {
+          "word": "stairs,",
+          "start_ms": 4340,
+          "end_ms": 4860
+        },
+        {
+          "word": "the",
+          "start_ms": 5480,
+          "end_ms": 5500
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 5560,
+          "end_ms": 5780
+        },
+        {
+          "word": "box",
+          "start_ms": 5780,
+          "end_ms": 6280
+        },
+        {
+          "word": "in",
+          "start_ms": 6280,
+          "end_ms": 6540
+        },
+        {
+          "word": "my",
+          "start_ms": 6540,
+          "end_ms": 6680
+        },
+        {
+          "word": "arms",
+          "start_ms": 6680,
+          "end_ms": 7020
+        },
+        {
+          "word": "stretched",
+          "start_ms": 7280,
+          "end_ms": 7380
+        },
+        {
+          "word": "from",
+          "start_ms": 7380,
+          "end_ms": 7740
+        },
+        {
+          "word": "my",
+          "start_ms": 7740,
+          "end_ms": 7920
+        },
+        {
+          "word": "waist",
+          "start_ms": 7920,
+          "end_ms": 8200
+        },
+        {
+          "word": "to",
+          "start_ms": 8200,
+          "end_ms": 8560
+        },
+        {
+          "word": "my",
+          "start_ms": 8560,
+          "end_ms": 8700
+        },
+        {
+          "word": "chin.",
+          "start_ms": 8700,
+          "end_ms": 9060
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "My front-door keys sat buried deep in my coat pocket, and every time I leaned forward to fish them out, the box threatened to slide straight off my knees.",
+      "start_ms": 10220,
+      "end_ms": 19040,
+      "words": [
+        {
+          "word": "My",
+          "start_ms": 10220,
+          "end_ms": 10340
+        },
+        {
+          "word": "front-door",
+          "start_ms": 10340,
+          "end_ms": 10780
+        },
+        {
+          "word": "keys",
+          "start_ms": 10780,
+          "end_ms": 11040
+        },
+        {
+          "word": "sat",
+          "start_ms": 11040,
+          "end_ms": 11420
+        },
+        {
+          "word": "buried",
+          "start_ms": 11420,
+          "end_ms": 11900
+        },
+        {
+          "word": "deep",
+          "start_ms": 11900,
+          "end_ms": 12340
+        },
+        {
+          "word": "in",
+          "start_ms": 12340,
+          "end_ms": 12560
+        },
+        {
+          "word": "my",
+          "start_ms": 12560,
+          "end_ms": 12700
+        },
+        {
+          "word": "coat",
+          "start_ms": 12700,
+          "end_ms": 12880
+        },
+        {
+          "word": "pocket,",
+          "start_ms": 12880,
+          "end_ms": 13280
+        },
+        {
+          "word": "and",
+          "start_ms": 13720,
+          "end_ms": 13960
+        },
+        {
+          "word": "every",
+          "start_ms": 13960,
+          "end_ms": 14260
+        },
+        {
+          "word": "time",
+          "start_ms": 14260,
+          "end_ms": 14520
+        },
+        {
+          "word": "I",
+          "start_ms": 14520,
+          "end_ms": 14640
+        },
+        {
+          "word": "leaned",
+          "start_ms": 14640,
+          "end_ms": 14840
+        },
+        {
+          "word": "forward",
+          "start_ms": 14840,
+          "end_ms": 15300
+        },
+        {
+          "word": "to",
+          "start_ms": 15300,
+          "end_ms": 15560
+        },
+        {
+          "word": "fish",
+          "start_ms": 15560,
+          "end_ms": 15760
+        },
+        {
+          "word": "them",
+          "start_ms": 15760,
+          "end_ms": 15980
+        },
+        {
+          "word": "out,",
+          "start_ms": 15980,
+          "end_ms": 16260
+        },
+        {
+          "word": "the",
+          "start_ms": 16600,
+          "end_ms": 16700
+        },
+        {
+          "word": "box",
+          "start_ms": 16700,
+          "end_ms": 16880
+        },
+        {
+          "word": "threatened",
+          "start_ms": 16880,
+          "end_ms": 17300
+        },
+        {
+          "word": "to",
+          "start_ms": 17300,
+          "end_ms": 17520
+        },
+        {
+          "word": "slide",
+          "start_ms": 17520,
+          "end_ms": 17780
+        },
+        {
+          "word": "straight",
+          "start_ms": 17780,
+          "end_ms": 18140
+        },
+        {
+          "word": "off",
+          "start_ms": 18160,
+          "end_ms": 18440
+        },
+        {
+          "word": "my",
+          "start_ms": 18440,
+          "end_ms": 18620
+        },
+        {
+          "word": "knees.",
+          "start_ms": 18620,
+          "end_ms": 19040
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Just then, my neighbour June stepped out of her flat with her shopping bag.",
+      "start_ms": 20300,
+      "end_ms": 23940,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 20300,
+          "end_ms": 20420
+        },
+        {
+          "word": "then,",
+          "start_ms": 20420,
+          "end_ms": 20780
+        },
+        {
+          "word": "my",
+          "start_ms": 21320,
+          "end_ms": 21400
+        },
+        {
+          "word": "neighbour",
+          "start_ms": 21400,
+          "end_ms": 21540
+        },
+        {
+          "word": "June",
+          "start_ms": 21540,
+          "end_ms": 21840
+        },
+        {
+          "word": "stepped",
+          "start_ms": 21840,
+          "end_ms": 22340
+        },
+        {
+          "word": "out",
+          "start_ms": 22340,
+          "end_ms": 22580
+        },
+        {
+          "word": "of",
+          "start_ms": 22580,
+          "end_ms": 22700
+        },
+        {
+          "word": "her",
+          "start_ms": 22700,
+          "end_ms": 22780
+        },
+        {
+          "word": "flat",
+          "start_ms": 22780,
+          "end_ms": 23040
+        },
+        {
+          "word": "with",
+          "start_ms": 23040,
+          "end_ms": 23280
+        },
+        {
+          "word": "her",
+          "start_ms": 23280,
+          "end_ms": 23360
+        },
+        {
+          "word": "shopping",
+          "start_ms": 23360,
+          "end_ms": 23580
+        },
+        {
+          "word": "bag.",
+          "start_ms": 23580,
+          "end_ms": 23940
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Without being asked, she set her bag down, took the front weight of my box smoothly with both hands, and held it steady while I unlocked the door.",
+      "start_ms": 24940,
+      "end_ms": 33080,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 24940,
+          "end_ms": 25060
+        },
+        {
+          "word": "being",
+          "start_ms": 25060,
+          "end_ms": 25280
+        },
+        {
+          "word": "asked,",
+          "start_ms": 25280,
+          "end_ms": 25740
+        },
+        {
+          "word": "she",
+          "start_ms": 26180,
+          "end_ms": 26300
+        },
+        {
+          "word": "set",
+          "start_ms": 26300,
+          "end_ms": 26500
+        },
+        {
+          "word": "her",
+          "start_ms": 26500,
+          "end_ms": 26640
+        },
+        {
+          "word": "bag",
+          "start_ms": 26640,
+          "end_ms": 26800
+        },
+        {
+          "word": "down,",
+          "start_ms": 26800,
+          "end_ms": 26900
+        },
+        {
+          "word": "took",
+          "start_ms": 27740,
+          "end_ms": 27760
+        },
+        {
+          "word": "the",
+          "start_ms": 27800,
+          "end_ms": 27900
+        },
+        {
+          "word": "front",
+          "start_ms": 27900,
+          "end_ms": 28120
+        },
+        {
+          "word": "weight",
+          "start_ms": 28120,
+          "end_ms": 28380
+        },
+        {
+          "word": "of",
+          "start_ms": 28380,
+          "end_ms": 28560
+        },
+        {
+          "word": "my",
+          "start_ms": 28560,
+          "end_ms": 28720
+        },
+        {
+          "word": "box",
+          "start_ms": 28720,
+          "end_ms": 28980
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 28980,
+          "end_ms": 29420
+        },
+        {
+          "word": "with",
+          "start_ms": 29420,
+          "end_ms": 29880
+        },
+        {
+          "word": "both",
+          "start_ms": 29920,
+          "end_ms": 30020
+        },
+        {
+          "word": "hands,",
+          "start_ms": 30020,
+          "end_ms": 30570
+        },
+        {
+          "word": "and",
+          "start_ms": 31080,
+          "end_ms": 31180
+        },
+        {
+          "word": "held",
+          "start_ms": 31180,
+          "end_ms": 31400
+        },
+        {
+          "word": "it",
+          "start_ms": 31400,
+          "end_ms": 31520
+        },
+        {
+          "word": "steady",
+          "start_ms": 31520,
+          "end_ms": 31840
+        },
+        {
+          "word": "while",
+          "start_ms": 31840,
+          "end_ms": 32220
+        },
+        {
+          "word": "I",
+          "start_ms": 32220,
+          "end_ms": 32380
+        },
+        {
+          "word": "unlocked",
+          "start_ms": 32380,
+          "end_ms": 32540
+        },
+        {
+          "word": "the",
+          "start_ms": 32540,
+          "end_ms": 32760
+        },
+        {
+          "word": "door.",
+          "start_ms": 32760,
+          "end_ms": 33080
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "'Thanks!'",
+      "start_ms": 34020,
+      "end_ms": 34620,
+      "words": [
+        {
+          "word": "'Thanks!'",
+          "start_ms": 34020,
+          "end_ms": 34620
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "I called over my shoulder as I shuffled inside.",
+      "start_ms": 35000,
+      "end_ms": 37020,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 35000,
+          "end_ms": 35020
+        },
+        {
+          "word": "called",
+          "start_ms": 35020,
+          "end_ms": 35180
+        },
+        {
+          "word": "over",
+          "start_ms": 35180,
+          "end_ms": 35420
+        },
+        {
+          "word": "my",
+          "start_ms": 35420,
+          "end_ms": 35560
+        },
+        {
+          "word": "shoulder",
+          "start_ms": 35560,
+          "end_ms": 35820
+        },
+        {
+          "word": "as",
+          "start_ms": 35820,
+          "end_ms": 36140
+        },
+        {
+          "word": "I",
+          "start_ms": 36140,
+          "end_ms": 36260
+        },
+        {
+          "word": "shuffled",
+          "start_ms": 36260,
+          "end_ms": 36560
+        },
+        {
+          "word": "inside.",
+          "start_ms": 36560,
+          "end_ms": 37020
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "It was polite, true—and over in half a second.",
+      "start_ms": 37940,
+      "end_ms": 41400,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 37940,
+          "end_ms": 38040
+        },
+        {
+          "word": "was",
+          "start_ms": 38040,
+          "end_ms": 38140
+        },
+        {
+          "word": "polite,",
+          "start_ms": 38140,
+          "end_ms": 38390
+        },
+        {
+          "word": "true—and",
+          "start_ms": 40180,
+          "end_ms": 40280
+        },
+        {
+          "word": "over",
+          "start_ms": 40280,
+          "end_ms": 40600
+        },
+        {
+          "word": "in",
+          "start_ms": 40600,
+          "end_ms": 40820
+        },
+        {
+          "word": "half",
+          "start_ms": 40820,
+          "end_ms": 41040
+        },
+        {
+          "word": "a",
+          "start_ms": 41040,
+          "end_ms": 41180
+        },
+        {
+          "word": "second.",
+          "start_ms": 41180,
+          "end_ms": 41400
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Later that evening, I noticed how often we toss out an automatic 'thanks' the exact same way we say 'fine' when someone asks how we are.",
+      "start_ms": 42860,
+      "end_ms": 51380,
+      "words": [
+        {
+          "word": "Later",
+          "start_ms": 42860,
+          "end_ms": 43040
+        },
+        {
+          "word": "that",
+          "start_ms": 43040,
+          "end_ms": 43200
+        },
+        {
+          "word": "evening,",
+          "start_ms": 43200,
+          "end_ms": 43640
+        },
+        {
+          "word": "I",
+          "start_ms": 44160,
+          "end_ms": 44240
+        },
+        {
+          "word": "noticed",
+          "start_ms": 44240,
+          "end_ms": 44480
+        },
+        {
+          "word": "how",
+          "start_ms": 44480,
+          "end_ms": 44780
+        },
+        {
+          "word": "often",
+          "start_ms": 44780,
+          "end_ms": 45240
+        },
+        {
+          "word": "we",
+          "start_ms": 45240,
+          "end_ms": 45440
+        },
+        {
+          "word": "toss",
+          "start_ms": 45440,
+          "end_ms": 45660
+        },
+        {
+          "word": "out",
+          "start_ms": 45660,
+          "end_ms": 45960
+        },
+        {
+          "word": "an",
+          "start_ms": 45960,
+          "end_ms": 46100
+        },
+        {
+          "word": "automatic",
+          "start_ms": 46100,
+          "end_ms": 46380
+        },
+        {
+          "word": "'thanks'",
+          "start_ms": 46860,
+          "end_ms": 47360
+        },
+        {
+          "word": "the",
+          "start_ms": 47740,
+          "end_ms": 47840
+        },
+        {
+          "word": "exact",
+          "start_ms": 47840,
+          "end_ms": 47980
+        },
+        {
+          "word": "same",
+          "start_ms": 47980,
+          "end_ms": 48380
+        },
+        {
+          "word": "way",
+          "start_ms": 48380,
+          "end_ms": 48560
+        },
+        {
+          "word": "we",
+          "start_ms": 48560,
+          "end_ms": 48760
+        },
+        {
+          "word": "say",
+          "start_ms": 48760,
+          "end_ms": 48960
+        },
+        {
+          "word": "'fine'",
+          "start_ms": 48960,
+          "end_ms": 49460
+        },
+        {
+          "word": "when",
+          "start_ms": 50060,
+          "end_ms": 50080
+        },
+        {
+          "word": "someone",
+          "start_ms": 50080,
+          "end_ms": 50280
+        },
+        {
+          "word": "asks",
+          "start_ms": 50280,
+          "end_ms": 50580
+        },
+        {
+          "word": "how",
+          "start_ms": 50580,
+          "end_ms": 50920
+        },
+        {
+          "word": "we",
+          "start_ms": 50920,
+          "end_ms": 51060
+        },
+        {
+          "word": "are.",
+          "start_ms": 51060,
+          "end_ms": 51380
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "A quick reflex is lovely for someone holding a shop door, yet when a friend, colleague, or neighbour actually steps in to help, a vague 'thanks' barely scratches the surface.",
+      "start_ms": 52440,
+      "end_ms": 63630,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 52440,
+          "end_ms": 52540
+        },
+        {
+          "word": "quick",
+          "start_ms": 52540,
+          "end_ms": 52700
+        },
+        {
+          "word": "reflex",
+          "start_ms": 52700,
+          "end_ms": 53140
+        },
+        {
+          "word": "is",
+          "start_ms": 53140,
+          "end_ms": 53520
+        },
+        {
+          "word": "lovely",
+          "start_ms": 53520,
+          "end_ms": 53780
+        },
+        {
+          "word": "for",
+          "start_ms": 53780,
+          "end_ms": 54200
+        },
+        {
+          "word": "someone",
+          "start_ms": 54200,
+          "end_ms": 54420
+        },
+        {
+          "word": "holding",
+          "start_ms": 54420,
+          "end_ms": 54660
+        },
+        {
+          "word": "a",
+          "start_ms": 54660,
+          "end_ms": 54800
+        },
+        {
+          "word": "shop",
+          "start_ms": 54800,
+          "end_ms": 54980
+        },
+        {
+          "word": "door,",
+          "start_ms": 54980,
+          "end_ms": 55580
+        },
+        {
+          "word": "yet",
+          "start_ms": 56180,
+          "end_ms": 56200
+        },
+        {
+          "word": "when",
+          "start_ms": 56200,
+          "end_ms": 56320
+        },
+        {
+          "word": "a",
+          "start_ms": 56320,
+          "end_ms": 56360
+        },
+        {
+          "word": "friend,",
+          "start_ms": 56360,
+          "end_ms": 56660
+        },
+        {
+          "word": "colleague,",
+          "start_ms": 57280,
+          "end_ms": 57840
+        },
+        {
+          "word": "or",
+          "start_ms": 57840,
+          "end_ms": 57900
+        },
+        {
+          "word": "neighbour",
+          "start_ms": 57900,
+          "end_ms": 58180
+        },
+        {
+          "word": "actually",
+          "start_ms": 58180,
+          "end_ms": 58760
+        },
+        {
+          "word": "steps",
+          "start_ms": 58760,
+          "end_ms": 59100
+        },
+        {
+          "word": "in",
+          "start_ms": 59100,
+          "end_ms": 59360
+        },
+        {
+          "word": "to",
+          "start_ms": 59360,
+          "end_ms": 59480
+        },
+        {
+          "word": "help,",
+          "start_ms": 59480,
+          "end_ms": 60180
+        },
+        {
+          "word": "a",
+          "start_ms": 60420,
+          "end_ms": 60440
+        },
+        {
+          "word": "vague",
+          "start_ms": 60420,
+          "end_ms": 60660
+        },
+        {
+          "word": "'thanks'",
+          "start_ms": 60660,
+          "end_ms": 61600
+        },
+        {
+          "word": "barely",
+          "start_ms": 62020,
+          "end_ms": 62040
+        },
+        {
+          "word": "scratches",
+          "start_ms": 62020,
+          "end_ms": 62440
+        },
+        {
+          "word": "the",
+          "start_ms": 62440,
+          "end_ms": 62780
+        },
+        {
+          "word": "surface.",
+          "start_ms": 62780,
+          "end_ms": 63630
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Making gratitude land takes just one tiny extra detail: name the exact thing they did, or why it mattered.",
+      "start_ms": 64440,
+      "end_ms": 71440,
+      "words": [
+        {
+          "word": "Making",
+          "start_ms": 64440,
+          "end_ms": 64620
+        },
+        {
+          "word": "gratitude",
+          "start_ms": 64620,
+          "end_ms": 64900
+        },
+        {
+          "word": "land",
+          "start_ms": 64900,
+          "end_ms": 65380
+        },
+        {
+          "word": "takes",
+          "start_ms": 65380,
+          "end_ms": 65900
+        },
+        {
+          "word": "just",
+          "start_ms": 65900,
+          "end_ms": 66140
+        },
+        {
+          "word": "one",
+          "start_ms": 66140,
+          "end_ms": 66420
+        },
+        {
+          "word": "tiny",
+          "start_ms": 66420,
+          "end_ms": 66840
+        },
+        {
+          "word": "extra",
+          "start_ms": 66840,
+          "end_ms": 67160
+        },
+        {
+          "word": "detail:",
+          "start_ms": 67160,
+          "end_ms": 67820
+        },
+        {
+          "word": "name",
+          "start_ms": 68620,
+          "end_ms": 68860
+        },
+        {
+          "word": "the",
+          "start_ms": 68860,
+          "end_ms": 69080
+        },
+        {
+          "word": "exact",
+          "start_ms": 69080,
+          "end_ms": 69300
+        },
+        {
+          "word": "thing",
+          "start_ms": 69300,
+          "end_ms": 69760
+        },
+        {
+          "word": "they",
+          "start_ms": 69760,
+          "end_ms": 69900
+        },
+        {
+          "word": "did,",
+          "start_ms": 69900,
+          "end_ms": 70320
+        },
+        {
+          "word": "or",
+          "start_ms": 70660,
+          "end_ms": 70760
+        },
+        {
+          "word": "why",
+          "start_ms": 70760,
+          "end_ms": 70980
+        },
+        {
+          "word": "it",
+          "start_ms": 70980,
+          "end_ms": 71140
+        },
+        {
+          "word": "mattered.",
+          "start_ms": 71140,
+          "end_ms": 71440
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Instead of 'Thanks for helping earlier', try: 'Thank you for holding that heavy box while I found my keys—I was about two seconds from dropping the whole thing.'",
+      "start_ms": 72400,
+      "end_ms": 80360,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 72400,
+          "end_ms": 72580
+        },
+        {
+          "word": "of",
+          "start_ms": 72580,
+          "end_ms": 72740
+        },
+        {
+          "word": "'Thanks",
+          "start_ms": 72740,
+          "end_ms": 73260
+        },
+        {
+          "word": "for",
+          "start_ms": 73260,
+          "end_ms": 73460
+        },
+        {
+          "word": "helping",
+          "start_ms": 73460,
+          "end_ms": 73640
+        },
+        {
+          "word": "earlier',",
+          "start_ms": 73640,
+          "end_ms": 74260
+        },
+        {
+          "word": "try:",
+          "start_ms": 74440,
+          "end_ms": 74860
+        },
+        {
+          "word": "'Thank",
+          "start_ms": 75380,
+          "end_ms": 75400
+        },
+        {
+          "word": "you",
+          "start_ms": 75380,
+          "end_ms": 75600
+        },
+        {
+          "word": "for",
+          "start_ms": 75600,
+          "end_ms": 75740
+        },
+        {
+          "word": "holding",
+          "start_ms": 75740,
+          "end_ms": 75980
+        },
+        {
+          "word": "that",
+          "start_ms": 75980,
+          "end_ms": 76180
+        },
+        {
+          "word": "heavy",
+          "start_ms": 76180,
+          "end_ms": 76380
+        },
+        {
+          "word": "box",
+          "start_ms": 76380,
+          "end_ms": 76660
+        },
+        {
+          "word": "while",
+          "start_ms": 76660,
+          "end_ms": 76940
+        },
+        {
+          "word": "I",
+          "start_ms": 76940,
+          "end_ms": 77080
+        },
+        {
+          "word": "found",
+          "start_ms": 77080,
+          "end_ms": 77240
+        },
+        {
+          "word": "my",
+          "start_ms": 77240,
+          "end_ms": 77420
+        },
+        {
+          "word": "keys—I",
+          "start_ms": 77610,
+          "end_ms": 78260
+        },
+        {
+          "word": "was",
+          "start_ms": 78260,
+          "end_ms": 78380
+        },
+        {
+          "word": "about",
+          "start_ms": 78380,
+          "end_ms": 78540
+        },
+        {
+          "word": "two",
+          "start_ms": 78540,
+          "end_ms": 78840
+        },
+        {
+          "word": "seconds",
+          "start_ms": 79080,
+          "end_ms": 79180
+        },
+        {
+          "word": "from",
+          "start_ms": 79180,
+          "end_ms": 79440
+        },
+        {
+          "word": "dropping",
+          "start_ms": 79440,
+          "end_ms": 79640
+        },
+        {
+          "word": "the",
+          "start_ms": 79640,
+          "end_ms": 79920
+        },
+        {
+          "word": "whole",
+          "start_ms": 79920,
+          "end_ms": 80040
+        },
+        {
+          "word": "thing.'",
+          "start_ms": 80040,
+          "end_ms": 80360
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Or at work: 'Thank you for catching that date typo before the slides went out.'",
+      "start_ms": 81340,
+      "end_ms": 85240,
+      "words": [
+        {
+          "word": "Or",
+          "start_ms": 81340,
+          "end_ms": 81440
+        },
+        {
+          "word": "at",
+          "start_ms": 81440,
+          "end_ms": 81520
+        },
+        {
+          "word": "work:",
+          "start_ms": 81520,
+          "end_ms": 81770
+        },
+        {
+          "word": "'Thank",
+          "start_ms": 82600,
+          "end_ms": 82620
+        },
+        {
+          "word": "you",
+          "start_ms": 82600,
+          "end_ms": 82760
+        },
+        {
+          "word": "for",
+          "start_ms": 82760,
+          "end_ms": 82880
+        },
+        {
+          "word": "catching",
+          "start_ms": 82880,
+          "end_ms": 83140
+        },
+        {
+          "word": "that",
+          "start_ms": 83140,
+          "end_ms": 83440
+        },
+        {
+          "word": "date",
+          "start_ms": 83440,
+          "end_ms": 83640
+        },
+        {
+          "word": "typo",
+          "start_ms": 83640,
+          "end_ms": 83940
+        },
+        {
+          "word": "before",
+          "start_ms": 83940,
+          "end_ms": 84440
+        },
+        {
+          "word": "the",
+          "start_ms": 84440,
+          "end_ms": 84600
+        },
+        {
+          "word": "slides",
+          "start_ms": 84600,
+          "end_ms": 84820
+        },
+        {
+          "word": "went",
+          "start_ms": 84820,
+          "end_ms": 85040
+        },
+        {
+          "word": "out.'",
+          "start_ms": 85040,
+          "end_ms": 85240
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "You do not need a grand speech or dramatic praise.",
+      "start_ms": 86340,
+      "end_ms": 88880,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 86340,
+          "end_ms": 86420
+        },
+        {
+          "word": "do",
+          "start_ms": 86420,
+          "end_ms": 86520
+        },
+        {
+          "word": "not",
+          "start_ms": 86520,
+          "end_ms": 86700
+        },
+        {
+          "word": "need",
+          "start_ms": 86700,
+          "end_ms": 86860
+        },
+        {
+          "word": "a",
+          "start_ms": 86860,
+          "end_ms": 86940
+        },
+        {
+          "word": "grand",
+          "start_ms": 86940,
+          "end_ms": 87200
+        },
+        {
+          "word": "speech",
+          "start_ms": 87200,
+          "end_ms": 87600
+        },
+        {
+          "word": "or",
+          "start_ms": 87600,
+          "end_ms": 88040
+        },
+        {
+          "word": "dramatic",
+          "start_ms": 88040,
+          "end_ms": 88280
+        },
+        {
+          "word": "praise.",
+          "start_ms": 88280,
+          "end_ms": 88880
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Naming the specific kindness shows the other person that you actually noticed their effort—turning a passing courtesy into a moment that genuinely warms both sides.",
+      "start_ms": 89760,
+      "end_ms": 98500,
+      "words": [
+        {
+          "word": "Naming",
+          "start_ms": 89760,
+          "end_ms": 89880
+        },
+        {
+          "word": "the",
+          "start_ms": 89880,
+          "end_ms": 90100
+        },
+        {
+          "word": "specific",
+          "start_ms": 90100,
+          "end_ms": 90400
+        },
+        {
+          "word": "kindness",
+          "start_ms": 90400,
+          "end_ms": 90840
+        },
+        {
+          "word": "shows",
+          "start_ms": 90840,
+          "end_ms": 91340
+        },
+        {
+          "word": "the",
+          "start_ms": 91340,
+          "end_ms": 91520
+        },
+        {
+          "word": "other",
+          "start_ms": 91520,
+          "end_ms": 91680
+        },
+        {
+          "word": "person",
+          "start_ms": 91680,
+          "end_ms": 92020
+        },
+        {
+          "word": "that",
+          "start_ms": 92020,
+          "end_ms": 92200
+        },
+        {
+          "word": "you",
+          "start_ms": 92200,
+          "end_ms": 92320
+        },
+        {
+          "word": "actually",
+          "start_ms": 92320,
+          "end_ms": 92620
+        },
+        {
+          "word": "noticed",
+          "start_ms": 92620,
+          "end_ms": 93000
+        },
+        {
+          "word": "their",
+          "start_ms": 93000,
+          "end_ms": 93360
+        },
+        {
+          "word": "effort—turning",
+          "start_ms": 93360,
+          "end_ms": 94620
+        },
+        {
+          "word": "a",
+          "start_ms": 94620,
+          "end_ms": 94680
+        },
+        {
+          "word": "passing",
+          "start_ms": 94680,
+          "end_ms": 95020
+        },
+        {
+          "word": "courtesy",
+          "start_ms": 95020,
+          "end_ms": 95320
+        },
+        {
+          "word": "into",
+          "start_ms": 95320,
+          "end_ms": 96220
+        },
+        {
+          "word": "a",
+          "start_ms": 96220,
+          "end_ms": 96340
+        },
+        {
+          "word": "moment",
+          "start_ms": 96340,
+          "end_ms": 96640
+        },
+        {
+          "word": "that",
+          "start_ms": 96640,
+          "end_ms": 96840
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 96840,
+          "end_ms": 97300
+        },
+        {
+          "word": "warms",
+          "start_ms": 97300,
+          "end_ms": 97980
+        },
+        {
+          "word": "both",
+          "start_ms": 97980,
+          "end_ms": 98100
+        },
+        {
+          "word": "sides.",
+          "start_ms": 98100,
+          "end_ms": 98500
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Next time someone saves your afternoon with a small favour, add that one concrete sentence and watch their face light up.",
+      "start_ms": 99800,
+      "end_ms": 106200,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 99800,
+          "end_ms": 99900
+        },
+        {
+          "word": "time",
+          "start_ms": 99900,
+          "end_ms": 100140
+        },
+        {
+          "word": "someone",
+          "start_ms": 100140,
+          "end_ms": 100440
+        },
+        {
+          "word": "saves",
+          "start_ms": 100440,
+          "end_ms": 100700
+        },
+        {
+          "word": "your",
+          "start_ms": 100700,
+          "end_ms": 100920
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 100920,
+          "end_ms": 101240
+        },
+        {
+          "word": "with",
+          "start_ms": 101240,
+          "end_ms": 101480
+        },
+        {
+          "word": "a",
+          "start_ms": 101480,
+          "end_ms": 101560
+        },
+        {
+          "word": "small",
+          "start_ms": 101560,
+          "end_ms": 101760
+        },
+        {
+          "word": "favour,",
+          "start_ms": 101760,
+          "end_ms": 102360
+        },
+        {
+          "word": "add",
+          "start_ms": 102700,
+          "end_ms": 102780
+        },
+        {
+          "word": "that",
+          "start_ms": 102780,
+          "end_ms": 102920
+        },
+        {
+          "word": "one",
+          "start_ms": 102920,
+          "end_ms": 103220
+        },
+        {
+          "word": "concrete",
+          "start_ms": 103220,
+          "end_ms": 103760
+        },
+        {
+          "word": "sentence",
+          "start_ms": 103760,
+          "end_ms": 104180
+        },
+        {
+          "word": "and",
+          "start_ms": 105000,
+          "end_ms": 105100
+        },
+        {
+          "word": "watch",
+          "start_ms": 105100,
+          "end_ms": 105260
+        },
+        {
+          "word": "their",
+          "start_ms": 105260,
+          "end_ms": 105460
+        },
+        {
+          "word": "face",
+          "start_ms": 105460,
+          "end_ms": 105720
+        },
+        {
+          "word": "light",
+          "start_ms": 105720,
+          "end_ms": 105920
+        },
+        {
+          "word": "up.",
+          "start_ms": 105920,
+          "end_ms": 106200
+        }
+      ]
+    }
+  ]
+}

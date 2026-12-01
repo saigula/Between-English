@@ -1,0 +1,1642 @@
+{
+  "article_id": "C06-01",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "47531a9546c91f63569a45970283fa1ab5bee887f8a6785e0c58986fe1f3fccc",
+  "duration_ms": 124540,
+  "input_lufs": -19.99,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 14,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "A Cat's Day",
+      "start_ms": 0,
+      "end_ms": 880,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 0,
+          "end_ms": 60
+        },
+        {
+          "word": "Cat's",
+          "start_ms": 200,
+          "end_ms": 640
+        },
+        {
+          "word": "Day",
+          "start_ms": 640,
+          "end_ms": 880
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "To a busy human rushing off to work, a house cat's schedule looks like the easiest job on Earth: eat breakfast, nap on the sofa, move three feet to follow a patch of sunlight, and nap again.",
+      "start_ms": 880,
+      "end_ms": 16300,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 880,
+          "end_ms": 2780
+        },
+        {
+          "word": "a",
+          "start_ms": 2780,
+          "end_ms": 2900
+        },
+        {
+          "word": "busy",
+          "start_ms": 2900,
+          "end_ms": 3060
+        },
+        {
+          "word": "human",
+          "start_ms": 3060,
+          "end_ms": 3640
+        },
+        {
+          "word": "rushing",
+          "start_ms": 3920,
+          "end_ms": 4040
+        },
+        {
+          "word": "off",
+          "start_ms": 4040,
+          "end_ms": 4400
+        },
+        {
+          "word": "to",
+          "start_ms": 4400,
+          "end_ms": 4560
+        },
+        {
+          "word": "work,",
+          "start_ms": 4560,
+          "end_ms": 4860
+        },
+        {
+          "word": "a",
+          "start_ms": 5420,
+          "end_ms": 5440
+        },
+        {
+          "word": "house",
+          "start_ms": 5420,
+          "end_ms": 5660
+        },
+        {
+          "word": "cat's",
+          "start_ms": 5660,
+          "end_ms": 6180
+        },
+        {
+          "word": "schedule",
+          "start_ms": 6180,
+          "end_ms": 6540
+        },
+        {
+          "word": "looks",
+          "start_ms": 6540,
+          "end_ms": 6760
+        },
+        {
+          "word": "like",
+          "start_ms": 6760,
+          "end_ms": 7040
+        },
+        {
+          "word": "the",
+          "start_ms": 7040,
+          "end_ms": 7220
+        },
+        {
+          "word": "easiest",
+          "start_ms": 7220,
+          "end_ms": 7680
+        },
+        {
+          "word": "job",
+          "start_ms": 7680,
+          "end_ms": 8160
+        },
+        {
+          "word": "on",
+          "start_ms": 8160,
+          "end_ms": 8440
+        },
+        {
+          "word": "Earth:",
+          "start_ms": 8440,
+          "end_ms": 8780
+        },
+        {
+          "word": "eat",
+          "start_ms": 9540,
+          "end_ms": 9620
+        },
+        {
+          "word": "breakfast,",
+          "start_ms": 9620,
+          "end_ms": 10200
+        },
+        {
+          "word": "nap",
+          "start_ms": 10640,
+          "end_ms": 10800
+        },
+        {
+          "word": "on",
+          "start_ms": 10800,
+          "end_ms": 10980
+        },
+        {
+          "word": "the",
+          "start_ms": 10980,
+          "end_ms": 11080
+        },
+        {
+          "word": "sofa,",
+          "start_ms": 11080,
+          "end_ms": 11530
+        },
+        {
+          "word": "move",
+          "start_ms": 12200,
+          "end_ms": 12520
+        },
+        {
+          "word": "three",
+          "start_ms": 12520,
+          "end_ms": 12780
+        },
+        {
+          "word": "feet",
+          "start_ms": 12780,
+          "end_ms": 13120
+        },
+        {
+          "word": "to",
+          "start_ms": 13120,
+          "end_ms": 13440
+        },
+        {
+          "word": "follow",
+          "start_ms": 13520,
+          "end_ms": 13700
+        },
+        {
+          "word": "a",
+          "start_ms": 13700,
+          "end_ms": 13840
+        },
+        {
+          "word": "patch",
+          "start_ms": 13840,
+          "end_ms": 14100
+        },
+        {
+          "word": "of",
+          "start_ms": 14100,
+          "end_ms": 14200
+        },
+        {
+          "word": "sunlight,",
+          "start_ms": 14200,
+          "end_ms": 14680
+        },
+        {
+          "word": "and",
+          "start_ms": 15320,
+          "end_ms": 15540
+        },
+        {
+          "word": "nap",
+          "start_ms": 15540,
+          "end_ms": 15920
+        },
+        {
+          "word": "again.",
+          "start_ms": 15920,
+          "end_ms": 16300
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Yet watch a cat closely from dawn to midnight, and that sleepy routine actually follows the ancient blueprint of a wild hunter.",
+      "start_ms": 17500,
+      "end_ms": 25880,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 17500,
+          "end_ms": 17620
+        },
+        {
+          "word": "watch",
+          "start_ms": 17620,
+          "end_ms": 18080
+        },
+        {
+          "word": "a",
+          "start_ms": 18080,
+          "end_ms": 18300
+        },
+        {
+          "word": "cat",
+          "start_ms": 18300,
+          "end_ms": 18540
+        },
+        {
+          "word": "closely",
+          "start_ms": 18540,
+          "end_ms": 18960
+        },
+        {
+          "word": "from",
+          "start_ms": 18960,
+          "end_ms": 19460
+        },
+        {
+          "word": "dawn",
+          "start_ms": 19460,
+          "end_ms": 19700
+        },
+        {
+          "word": "to",
+          "start_ms": 19700,
+          "end_ms": 20020
+        },
+        {
+          "word": "midnight,",
+          "start_ms": 20020,
+          "end_ms": 20520
+        },
+        {
+          "word": "and",
+          "start_ms": 21160,
+          "end_ms": 21260
+        },
+        {
+          "word": "that",
+          "start_ms": 21260,
+          "end_ms": 21400
+        },
+        {
+          "word": "sleepy",
+          "start_ms": 21400,
+          "end_ms": 21720
+        },
+        {
+          "word": "routine",
+          "start_ms": 21720,
+          "end_ms": 22380
+        },
+        {
+          "word": "actually",
+          "start_ms": 22380,
+          "end_ms": 22940
+        },
+        {
+          "word": "follows",
+          "start_ms": 22940,
+          "end_ms": 23480
+        },
+        {
+          "word": "the",
+          "start_ms": 23480,
+          "end_ms": 23740
+        },
+        {
+          "word": "ancient",
+          "start_ms": 23740,
+          "end_ms": 24080
+        },
+        {
+          "word": "blueprint",
+          "start_ms": 24080,
+          "end_ms": 24480
+        },
+        {
+          "word": "of",
+          "start_ms": 24880,
+          "end_ms": 24980
+        },
+        {
+          "word": "a",
+          "start_ms": 24980,
+          "end_ms": 25060
+        },
+        {
+          "word": "wild",
+          "start_ms": 25060,
+          "end_ms": 25380
+        },
+        {
+          "word": "hunter.",
+          "start_ms": 25380,
+          "end_ms": 25880
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Long before your alarm rings at seven, your cat is already wide awake.",
+      "start_ms": 27260,
+      "end_ms": 31260,
+      "words": [
+        {
+          "word": "Long",
+          "start_ms": 27260,
+          "end_ms": 27400
+        },
+        {
+          "word": "before",
+          "start_ms": 27400,
+          "end_ms": 27580
+        },
+        {
+          "word": "your",
+          "start_ms": 27580,
+          "end_ms": 27880
+        },
+        {
+          "word": "alarm",
+          "start_ms": 27880,
+          "end_ms": 28200
+        },
+        {
+          "word": "rings",
+          "start_ms": 28200,
+          "end_ms": 28440
+        },
+        {
+          "word": "at",
+          "start_ms": 28440,
+          "end_ms": 28660
+        },
+        {
+          "word": "seven,",
+          "start_ms": 28660,
+          "end_ms": 29180
+        },
+        {
+          "word": "your",
+          "start_ms": 29440,
+          "end_ms": 29540
+        },
+        {
+          "word": "cat",
+          "start_ms": 29540,
+          "end_ms": 29800
+        },
+        {
+          "word": "is",
+          "start_ms": 29980,
+          "end_ms": 30060
+        },
+        {
+          "word": "already",
+          "start_ms": 30060,
+          "end_ms": 30480
+        },
+        {
+          "word": "wide",
+          "start_ms": 30480,
+          "end_ms": 30900
+        },
+        {
+          "word": "awake.",
+          "start_ms": 30900,
+          "end_ms": 31260
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Cats are crepuscular—meaning they are naturally most alert at dawn and dusk, the exact hours when small rodents and birds stir outdoors.",
+      "start_ms": 32420,
+      "end_ms": 41360,
+      "words": [
+        {
+          "word": "Cats",
+          "start_ms": 32420,
+          "end_ms": 32460
+        },
+        {
+          "word": "are",
+          "start_ms": 32460,
+          "end_ms": 32820
+        },
+        {
+          "word": "crepuscular—meaning",
+          "start_ms": 32820,
+          "end_ms": 34340
+        },
+        {
+          "word": "they",
+          "start_ms": 34340,
+          "end_ms": 34580
+        },
+        {
+          "word": "are",
+          "start_ms": 34580,
+          "end_ms": 34680
+        },
+        {
+          "word": "naturally",
+          "start_ms": 34680,
+          "end_ms": 35080
+        },
+        {
+          "word": "most",
+          "start_ms": 35080,
+          "end_ms": 35400
+        },
+        {
+          "word": "alert",
+          "start_ms": 35400,
+          "end_ms": 35760
+        },
+        {
+          "word": "at",
+          "start_ms": 35760,
+          "end_ms": 36060
+        },
+        {
+          "word": "dawn",
+          "start_ms": 36060,
+          "end_ms": 36340
+        },
+        {
+          "word": "and",
+          "start_ms": 36340,
+          "end_ms": 36640
+        },
+        {
+          "word": "dusk,",
+          "start_ms": 36640,
+          "end_ms": 37140
+        },
+        {
+          "word": "the",
+          "start_ms": 37620,
+          "end_ms": 37700
+        },
+        {
+          "word": "exact",
+          "start_ms": 37700,
+          "end_ms": 37920
+        },
+        {
+          "word": "hours",
+          "start_ms": 37920,
+          "end_ms": 38420
+        },
+        {
+          "word": "when",
+          "start_ms": 38420,
+          "end_ms": 38720
+        },
+        {
+          "word": "small",
+          "start_ms": 38720,
+          "end_ms": 39000
+        },
+        {
+          "word": "rodents",
+          "start_ms": 39000,
+          "end_ms": 39440
+        },
+        {
+          "word": "and",
+          "start_ms": 39440,
+          "end_ms": 39800
+        },
+        {
+          "word": "birds",
+          "start_ms": 39800,
+          "end_ms": 40040
+        },
+        {
+          "word": "stir",
+          "start_ms": 40040,
+          "end_ms": 40500
+        },
+        {
+          "word": "outdoors.",
+          "start_ms": 40500,
+          "end_ms": 41360
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "That explains why a gentle paw taps your nose at five-thirty demanding breakfast, and why a cat suddenly sprints full speed across the hallway right after sunset.",
+      "start_ms": 42260,
+      "end_ms": 51300,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 42260,
+          "end_ms": 42360
+        },
+        {
+          "word": "explains",
+          "start_ms": 42360,
+          "end_ms": 42620
+        },
+        {
+          "word": "why",
+          "start_ms": 42620,
+          "end_ms": 42940
+        },
+        {
+          "word": "a",
+          "start_ms": 42940,
+          "end_ms": 43060
+        },
+        {
+          "word": "gentle",
+          "start_ms": 43060,
+          "end_ms": 43320
+        },
+        {
+          "word": "paw",
+          "start_ms": 43320,
+          "end_ms": 43740
+        },
+        {
+          "word": "taps",
+          "start_ms": 43940,
+          "end_ms": 44040
+        },
+        {
+          "word": "your",
+          "start_ms": 44040,
+          "end_ms": 44360
+        },
+        {
+          "word": "nose",
+          "start_ms": 44360,
+          "end_ms": 44620
+        },
+        {
+          "word": "at",
+          "start_ms": 44620,
+          "end_ms": 44820
+        },
+        {
+          "word": "five-thirty",
+          "start_ms": 44940,
+          "end_ms": 45460
+        },
+        {
+          "word": "demanding",
+          "start_ms": 45460,
+          "end_ms": 45900
+        },
+        {
+          "word": "breakfast,",
+          "start_ms": 45900,
+          "end_ms": 46600
+        },
+        {
+          "word": "and",
+          "start_ms": 47100,
+          "end_ms": 47200
+        },
+        {
+          "word": "why",
+          "start_ms": 47200,
+          "end_ms": 47400
+        },
+        {
+          "word": "a",
+          "start_ms": 47400,
+          "end_ms": 47520
+        },
+        {
+          "word": "cat",
+          "start_ms": 47520,
+          "end_ms": 47680
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 47680,
+          "end_ms": 48220
+        },
+        {
+          "word": "sprints",
+          "start_ms": 48220,
+          "end_ms": 48940
+        },
+        {
+          "word": "full",
+          "start_ms": 48940,
+          "end_ms": 49140
+        },
+        {
+          "word": "speed",
+          "start_ms": 49140,
+          "end_ms": 49540
+        },
+        {
+          "word": "across",
+          "start_ms": 49540,
+          "end_ms": 49760
+        },
+        {
+          "word": "the",
+          "start_ms": 49760,
+          "end_ms": 50020
+        },
+        {
+          "word": "hallway",
+          "start_ms": 50020,
+          "end_ms": 50180
+        },
+        {
+          "word": "right",
+          "start_ms": 50180,
+          "end_ms": 50580
+        },
+        {
+          "word": "after",
+          "start_ms": 50760,
+          "end_ms": 50860
+        },
+        {
+          "word": "sunset.",
+          "start_ms": 50860,
+          "end_ms": 51300
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Between meals, a cat sleeps roughly twelve to sixteen hours a day—not out of laziness, but to save fuel for short, explosive bursts of stalking and pouncing.",
+      "start_ms": 52720,
+      "end_ms": 63480,
+      "words": [
+        {
+          "word": "Between",
+          "start_ms": 52720,
+          "end_ms": 52860
+        },
+        {
+          "word": "meals,",
+          "start_ms": 52860,
+          "end_ms": 53420
+        },
+        {
+          "word": "a",
+          "start_ms": 53700,
+          "end_ms": 53760
+        },
+        {
+          "word": "cat",
+          "start_ms": 53840,
+          "end_ms": 53940
+        },
+        {
+          "word": "sleeps",
+          "start_ms": 53940,
+          "end_ms": 54260
+        },
+        {
+          "word": "roughly",
+          "start_ms": 54260,
+          "end_ms": 54660
+        },
+        {
+          "word": "twelve",
+          "start_ms": 54660,
+          "end_ms": 55120
+        },
+        {
+          "word": "to",
+          "start_ms": 55120,
+          "end_ms": 55500
+        },
+        {
+          "word": "sixteen",
+          "start_ms": 55500,
+          "end_ms": 55840
+        },
+        {
+          "word": "hours",
+          "start_ms": 55960,
+          "end_ms": 56420
+        },
+        {
+          "word": "a",
+          "start_ms": 56420,
+          "end_ms": 56660
+        },
+        {
+          "word": "day—not",
+          "start_ms": 57860,
+          "end_ms": 57960
+        },
+        {
+          "word": "out",
+          "start_ms": 57960,
+          "end_ms": 58100
+        },
+        {
+          "word": "of",
+          "start_ms": 58100,
+          "end_ms": 58240
+        },
+        {
+          "word": "laziness,",
+          "start_ms": 58240,
+          "end_ms": 58590
+        },
+        {
+          "word": "but",
+          "start_ms": 59000,
+          "end_ms": 59100
+        },
+        {
+          "word": "to",
+          "start_ms": 59100,
+          "end_ms": 59380
+        },
+        {
+          "word": "save",
+          "start_ms": 59380,
+          "end_ms": 59580
+        },
+        {
+          "word": "fuel",
+          "start_ms": 59640,
+          "end_ms": 59980
+        },
+        {
+          "word": "for",
+          "start_ms": 59980,
+          "end_ms": 60300
+        },
+        {
+          "word": "short,",
+          "start_ms": 60300,
+          "end_ms": 60660
+        },
+        {
+          "word": "explosive",
+          "start_ms": 61560,
+          "end_ms": 61680
+        },
+        {
+          "word": "bursts",
+          "start_ms": 61680,
+          "end_ms": 61940
+        },
+        {
+          "word": "of",
+          "start_ms": 61940,
+          "end_ms": 62280
+        },
+        {
+          "word": "stalking",
+          "start_ms": 62280,
+          "end_ms": 62740
+        },
+        {
+          "word": "and",
+          "start_ms": 62740,
+          "end_ms": 62940
+        },
+        {
+          "word": "pouncing.",
+          "start_ms": 62940,
+          "end_ms": 63480
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Even during a sunny afternoon 'catnap,' notice how those triangular ears swivel silently toward a distant key jingling in the lock.",
+      "start_ms": 64720,
+      "end_ms": 72400,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 64720,
+          "end_ms": 64780
+        },
+        {
+          "word": "during",
+          "start_ms": 64780,
+          "end_ms": 65040
+        },
+        {
+          "word": "a",
+          "start_ms": 65040,
+          "end_ms": 65180
+        },
+        {
+          "word": "sunny",
+          "start_ms": 65180,
+          "end_ms": 65400
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 65400,
+          "end_ms": 65900
+        },
+        {
+          "word": "'catnap,'",
+          "start_ms": 65900,
+          "end_ms": 66550
+        },
+        {
+          "word": "notice",
+          "start_ms": 67180,
+          "end_ms": 67340
+        },
+        {
+          "word": "how",
+          "start_ms": 67340,
+          "end_ms": 67600
+        },
+        {
+          "word": "those",
+          "start_ms": 67600,
+          "end_ms": 67760
+        },
+        {
+          "word": "triangular",
+          "start_ms": 67760,
+          "end_ms": 68120
+        },
+        {
+          "word": "ears",
+          "start_ms": 68120,
+          "end_ms": 68800
+        },
+        {
+          "word": "swivel",
+          "start_ms": 68800,
+          "end_ms": 70160
+        },
+        {
+          "word": "silently",
+          "start_ms": 70160,
+          "end_ms": 70180
+        },
+        {
+          "word": "toward",
+          "start_ms": 70160,
+          "end_ms": 70440
+        },
+        {
+          "word": "a",
+          "start_ms": 70440,
+          "end_ms": 70600
+        },
+        {
+          "word": "distant",
+          "start_ms": 70600,
+          "end_ms": 70920
+        },
+        {
+          "word": "key",
+          "start_ms": 71200,
+          "end_ms": 71300
+        },
+        {
+          "word": "jingling",
+          "start_ms": 71300,
+          "end_ms": 71880
+        },
+        {
+          "word": "in",
+          "start_ms": 71880,
+          "end_ms": 72020
+        },
+        {
+          "word": "the",
+          "start_ms": 72020,
+          "end_ms": 72120
+        },
+        {
+          "word": "lock.",
+          "start_ms": 72120,
+          "end_ms": 72400
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Most of a cat's sleep is light enough for instant takeoff.",
+      "start_ms": 73340,
+      "end_ms": 75680,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 73340,
+          "end_ms": 73460
+        },
+        {
+          "word": "of",
+          "start_ms": 73460,
+          "end_ms": 73560
+        },
+        {
+          "word": "a",
+          "start_ms": 73560,
+          "end_ms": 73600
+        },
+        {
+          "word": "cat's",
+          "start_ms": 73600,
+          "end_ms": 73900
+        },
+        {
+          "word": "sleep",
+          "start_ms": 73900,
+          "end_ms": 74040
+        },
+        {
+          "word": "is",
+          "start_ms": 74040,
+          "end_ms": 74240
+        },
+        {
+          "word": "light",
+          "start_ms": 74240,
+          "end_ms": 74480
+        },
+        {
+          "word": "enough",
+          "start_ms": 74480,
+          "end_ms": 74680
+        },
+        {
+          "word": "for",
+          "start_ms": 74680,
+          "end_ms": 74920
+        },
+        {
+          "word": "instant",
+          "start_ms": 75060,
+          "end_ms": 75180
+        },
+        {
+          "word": "takeoff.",
+          "start_ms": 75180,
+          "end_ms": 75680
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Afternoons also belong to serious grooming.",
+      "start_ms": 77200,
+      "end_ms": 79720,
+      "words": [
+        {
+          "word": "Afternoons",
+          "start_ms": 77200,
+          "end_ms": 77760
+        },
+        {
+          "word": "also",
+          "start_ms": 77760,
+          "end_ms": 77940
+        },
+        {
+          "word": "belong",
+          "start_ms": 77940,
+          "end_ms": 78340
+        },
+        {
+          "word": "to",
+          "start_ms": 78340,
+          "end_ms": 78560
+        },
+        {
+          "word": "serious",
+          "start_ms": 78580,
+          "end_ms": 79000
+        },
+        {
+          "word": "grooming.",
+          "start_ms": 79000,
+          "end_ms": 79720
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Using a tiny comb-like tongue covered in curved bristles, a cat brushes away loose fur, spreads natural skin oils, cools down in warm weather, and erases food smells that might warn prey in the wild.",
+      "start_ms": 80620,
+      "end_ms": 94010,
+      "words": [
+        {
+          "word": "Using",
+          "start_ms": 80620,
+          "end_ms": 80780
+        },
+        {
+          "word": "a",
+          "start_ms": 80780,
+          "end_ms": 80920
+        },
+        {
+          "word": "tiny",
+          "start_ms": 80920,
+          "end_ms": 81240
+        },
+        {
+          "word": "comb-like",
+          "start_ms": 81240,
+          "end_ms": 82260
+        },
+        {
+          "word": "tongue",
+          "start_ms": 82260,
+          "end_ms": 82680
+        },
+        {
+          "word": "covered",
+          "start_ms": 82680,
+          "end_ms": 83080
+        },
+        {
+          "word": "in",
+          "start_ms": 83180,
+          "end_ms": 83280
+        },
+        {
+          "word": "curved",
+          "start_ms": 83280,
+          "end_ms": 83620
+        },
+        {
+          "word": "bristles,",
+          "start_ms": 83620,
+          "end_ms": 84400
+        },
+        {
+          "word": "a",
+          "start_ms": 84580,
+          "end_ms": 84800
+        },
+        {
+          "word": "cat",
+          "start_ms": 84900,
+          "end_ms": 85020
+        },
+        {
+          "word": "brushes",
+          "start_ms": 85020,
+          "end_ms": 85400
+        },
+        {
+          "word": "away",
+          "start_ms": 85400,
+          "end_ms": 85760
+        },
+        {
+          "word": "loose",
+          "start_ms": 85760,
+          "end_ms": 86020
+        },
+        {
+          "word": "fur,",
+          "start_ms": 86020,
+          "end_ms": 86600
+        },
+        {
+          "word": "spreads",
+          "start_ms": 87020,
+          "end_ms": 87200
+        },
+        {
+          "word": "natural",
+          "start_ms": 87200,
+          "end_ms": 87560
+        },
+        {
+          "word": "skin",
+          "start_ms": 87560,
+          "end_ms": 87980
+        },
+        {
+          "word": "oils,",
+          "start_ms": 88080,
+          "end_ms": 88520
+        },
+        {
+          "word": "cools",
+          "start_ms": 88940,
+          "end_ms": 89120
+        },
+        {
+          "word": "down",
+          "start_ms": 89120,
+          "end_ms": 89320
+        },
+        {
+          "word": "in",
+          "start_ms": 89320,
+          "end_ms": 89480
+        },
+        {
+          "word": "warm",
+          "start_ms": 89480,
+          "end_ms": 89640
+        },
+        {
+          "word": "weather,",
+          "start_ms": 89640,
+          "end_ms": 90090
+        },
+        {
+          "word": "and",
+          "start_ms": 90360,
+          "end_ms": 90480
+        },
+        {
+          "word": "erases",
+          "start_ms": 90480,
+          "end_ms": 90900
+        },
+        {
+          "word": "food",
+          "start_ms": 90900,
+          "end_ms": 91300
+        },
+        {
+          "word": "smells",
+          "start_ms": 91300,
+          "end_ms": 91700
+        },
+        {
+          "word": "that",
+          "start_ms": 91700,
+          "end_ms": 92100
+        },
+        {
+          "word": "might",
+          "start_ms": 92100,
+          "end_ms": 92220
+        },
+        {
+          "word": "warn",
+          "start_ms": 92220,
+          "end_ms": 92560
+        },
+        {
+          "word": "prey",
+          "start_ms": 92560,
+          "end_ms": 92880
+        },
+        {
+          "word": "in",
+          "start_ms": 92880,
+          "end_ms": 93080
+        },
+        {
+          "word": "the",
+          "start_ms": 93080,
+          "end_ms": 93160
+        },
+        {
+          "word": "wild.",
+          "start_ms": 93160,
+          "end_ms": 94010
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Afterward comes territory patrol: rubbing cheeks gently against chair legs and your ankles to leave invisible scent markers saying, 'Safe home—mine.'",
+      "start_ms": 94680,
+      "end_ms": 103620,
+      "words": [
+        {
+          "word": "Afterward",
+          "start_ms": 94680,
+          "end_ms": 94920
+        },
+        {
+          "word": "comes",
+          "start_ms": 94920,
+          "end_ms": 95260
+        },
+        {
+          "word": "territory",
+          "start_ms": 95260,
+          "end_ms": 95680
+        },
+        {
+          "word": "patrol:",
+          "start_ms": 95680,
+          "end_ms": 96460
+        },
+        {
+          "word": "rubbing",
+          "start_ms": 97180,
+          "end_ms": 97340
+        },
+        {
+          "word": "cheeks",
+          "start_ms": 97340,
+          "end_ms": 97580
+        },
+        {
+          "word": "gently",
+          "start_ms": 97580,
+          "end_ms": 98080
+        },
+        {
+          "word": "against",
+          "start_ms": 98080,
+          "end_ms": 98460
+        },
+        {
+          "word": "chair",
+          "start_ms": 98460,
+          "end_ms": 98780
+        },
+        {
+          "word": "legs",
+          "start_ms": 98780,
+          "end_ms": 99080
+        },
+        {
+          "word": "and",
+          "start_ms": 99080,
+          "end_ms": 99360
+        },
+        {
+          "word": "your",
+          "start_ms": 99360,
+          "end_ms": 99460
+        },
+        {
+          "word": "ankles",
+          "start_ms": 99460,
+          "end_ms": 99740
+        },
+        {
+          "word": "to",
+          "start_ms": 100120,
+          "end_ms": 100220
+        },
+        {
+          "word": "leave",
+          "start_ms": 100220,
+          "end_ms": 100360
+        },
+        {
+          "word": "invisible",
+          "start_ms": 100360,
+          "end_ms": 100540
+        },
+        {
+          "word": "scent",
+          "start_ms": 100540,
+          "end_ms": 101160
+        },
+        {
+          "word": "markers",
+          "start_ms": 101160,
+          "end_ms": 101440
+        },
+        {
+          "word": "saying,",
+          "start_ms": 101440,
+          "end_ms": 102140
+        },
+        {
+          "word": "'Safe",
+          "start_ms": 102360,
+          "end_ms": 102440
+        },
+        {
+          "word": "home—mine.'",
+          "start_ms": 102440,
+          "end_ms": 103620
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "By late evening, after one last burst of chasing a crumpled paper ball across the rug, the tiny lion curls into a warm comma beside your feet and starts to purr.",
+      "start_ms": 104700,
+      "end_ms": 114640,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 104700,
+          "end_ms": 104800
+        },
+        {
+          "word": "late",
+          "start_ms": 104800,
+          "end_ms": 105000
+        },
+        {
+          "word": "evening,",
+          "start_ms": 105000,
+          "end_ms": 105500
+        },
+        {
+          "word": "after",
+          "start_ms": 105860,
+          "end_ms": 105960
+        },
+        {
+          "word": "one",
+          "start_ms": 105960,
+          "end_ms": 106160
+        },
+        {
+          "word": "last",
+          "start_ms": 106160,
+          "end_ms": 106360
+        },
+        {
+          "word": "burst",
+          "start_ms": 106360,
+          "end_ms": 106740
+        },
+        {
+          "word": "of",
+          "start_ms": 106740,
+          "end_ms": 107020
+        },
+        {
+          "word": "chasing",
+          "start_ms": 107020,
+          "end_ms": 107320
+        },
+        {
+          "word": "a",
+          "start_ms": 107320,
+          "end_ms": 107580
+        },
+        {
+          "word": "crumpled",
+          "start_ms": 107580,
+          "end_ms": 107960
+        },
+        {
+          "word": "paper",
+          "start_ms": 107960,
+          "end_ms": 108220
+        },
+        {
+          "word": "ball",
+          "start_ms": 108220,
+          "end_ms": 108520
+        },
+        {
+          "word": "across",
+          "start_ms": 108520,
+          "end_ms": 108820
+        },
+        {
+          "word": "the",
+          "start_ms": 108820,
+          "end_ms": 109020
+        },
+        {
+          "word": "rug,",
+          "start_ms": 109020,
+          "end_ms": 109360
+        },
+        {
+          "word": "the",
+          "start_ms": 109820,
+          "end_ms": 109920
+        },
+        {
+          "word": "tiny",
+          "start_ms": 109920,
+          "end_ms": 110180
+        },
+        {
+          "word": "lion",
+          "start_ms": 110180,
+          "end_ms": 110740
+        },
+        {
+          "word": "curls",
+          "start_ms": 110740,
+          "end_ms": 111260
+        },
+        {
+          "word": "into",
+          "start_ms": 111260,
+          "end_ms": 111680
+        },
+        {
+          "word": "a",
+          "start_ms": 111680,
+          "end_ms": 111820
+        },
+        {
+          "word": "warm",
+          "start_ms": 111820,
+          "end_ms": 112100
+        },
+        {
+          "word": "comma",
+          "start_ms": 112100,
+          "end_ms": 112400
+        },
+        {
+          "word": "beside",
+          "start_ms": 112400,
+          "end_ms": 112860
+        },
+        {
+          "word": "your",
+          "start_ms": 112860,
+          "end_ms": 113120
+        },
+        {
+          "word": "feet",
+          "start_ms": 113120,
+          "end_ms": 113340
+        },
+        {
+          "word": "and",
+          "start_ms": 113720,
+          "end_ms": 113820
+        },
+        {
+          "word": "starts",
+          "start_ms": 113820,
+          "end_ms": 114060
+        },
+        {
+          "word": "to",
+          "start_ms": 114060,
+          "end_ms": 114320
+        },
+        {
+          "word": "purr.",
+          "start_ms": 114320,
+          "end_ms": 114640
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "A cat's day may look quiet from across the room, yet every stretch, stare, and sunbeam nap carries thousands of years of wild wisdom.",
+      "start_ms": 115320,
+      "end_ms": 124100,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 115320,
+          "end_ms": 115780
+        },
+        {
+          "word": "cat's",
+          "start_ms": 115840,
+          "end_ms": 116060
+        },
+        {
+          "word": "day",
+          "start_ms": 116100,
+          "end_ms": 116260
+        },
+        {
+          "word": "may",
+          "start_ms": 116260,
+          "end_ms": 116460
+        },
+        {
+          "word": "look",
+          "start_ms": 116460,
+          "end_ms": 116700
+        },
+        {
+          "word": "quiet",
+          "start_ms": 116700,
+          "end_ms": 117060
+        },
+        {
+          "word": "from",
+          "start_ms": 117060,
+          "end_ms": 117340
+        },
+        {
+          "word": "across",
+          "start_ms": 117340,
+          "end_ms": 117500
+        },
+        {
+          "word": "the",
+          "start_ms": 117500,
+          "end_ms": 117740
+        },
+        {
+          "word": "room,",
+          "start_ms": 117740,
+          "end_ms": 118080
+        },
+        {
+          "word": "yet",
+          "start_ms": 118560,
+          "end_ms": 118600
+        },
+        {
+          "word": "every",
+          "start_ms": 118600,
+          "end_ms": 118920
+        },
+        {
+          "word": "stretch,",
+          "start_ms": 118920,
+          "end_ms": 119720
+        },
+        {
+          "word": "stare,",
+          "start_ms": 120200,
+          "end_ms": 120580
+        },
+        {
+          "word": "and",
+          "start_ms": 120640,
+          "end_ms": 120660
+        },
+        {
+          "word": "sunbeam",
+          "start_ms": 120640,
+          "end_ms": 121100
+        },
+        {
+          "word": "nap",
+          "start_ms": 121100,
+          "end_ms": 121360
+        },
+        {
+          "word": "carries",
+          "start_ms": 121360,
+          "end_ms": 121940
+        },
+        {
+          "word": "thousands",
+          "start_ms": 121940,
+          "end_ms": 122280
+        },
+        {
+          "word": "of",
+          "start_ms": 122280,
+          "end_ms": 122760
+        },
+        {
+          "word": "years",
+          "start_ms": 122760,
+          "end_ms": 123000
+        },
+        {
+          "word": "of",
+          "start_ms": 123000,
+          "end_ms": 123300
+        },
+        {
+          "word": "wild",
+          "start_ms": 123300,
+          "end_ms": 123540
+        },
+        {
+          "word": "wisdom.",
+          "start_ms": 123540,
+          "end_ms": 124100
+        }
+      ]
+    }
+  ]
+}

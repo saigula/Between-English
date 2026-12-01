@@ -1,0 +1,4163 @@
+{
+  "article_id": "C06-27",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "3d15e66fad741675018d6ea8b15c378a8192de1e6a2749bb42673c14cd6b8160",
+  "duration_ms": 393440,
+  "input_lufs": -20.01,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 6,
+  "align_model": "base.en",
+  "sentence_count": 33,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Do Wetlands Matter?",
+      "start_ms": 40,
+      "end_ms": 1980,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 40,
+          "end_ms": 200
+        },
+        {
+          "word": "Do",
+          "start_ms": 200,
+          "end_ms": 480
+        },
+        {
+          "word": "Wetlands",
+          "start_ms": 480,
+          "end_ms": 1100
+        },
+        {
+          "word": "Matter?",
+          "start_ms": 1100,
+          "end_ms": 1980
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "For centuries, wetlands had the worst public relations problem in all of nature.",
+      "start_ms": 3040,
+      "end_ms": 8410,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 3040,
+          "end_ms": 3060
+        },
+        {
+          "word": "centuries,",
+          "start_ms": 3060,
+          "end_ms": 4000
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 4120,
+          "end_ms": 4260
+        },
+        {
+          "word": "had",
+          "start_ms": 4260,
+          "end_ms": 4760
+        },
+        {
+          "word": "the",
+          "start_ms": 4760,
+          "end_ms": 4880
+        },
+        {
+          "word": "worst",
+          "start_ms": 4880,
+          "end_ms": 5260
+        },
+        {
+          "word": "public",
+          "start_ms": 5260,
+          "end_ms": 5660
+        },
+        {
+          "word": "relations",
+          "start_ms": 5660,
+          "end_ms": 6160
+        },
+        {
+          "word": "problem",
+          "start_ms": 6160,
+          "end_ms": 6520
+        },
+        {
+          "word": "in",
+          "start_ms": 6520,
+          "end_ms": 6920
+        },
+        {
+          "word": "all",
+          "start_ms": 6920,
+          "end_ms": 7200
+        },
+        {
+          "word": "of",
+          "start_ms": 7200,
+          "end_ms": 7460
+        },
+        {
+          "word": "nature.",
+          "start_ms": 7460,
+          "end_ms": 8410
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Marshes, bogs, mudflats, and mangrove swamps were dismissed as soggy, mosquito-ridden wastelands—places to drain, fill with rubble, and turn as fast as possible into tidy farmland, factories, or waterfront apartments.",
+      "start_ms": 8720,
+      "end_ms": 24570,
+      "words": [
+        {
+          "word": "Marshes,",
+          "start_ms": 8720,
+          "end_ms": 9240
+        },
+        {
+          "word": "bogs,",
+          "start_ms": 9520,
+          "end_ms": 10180
+        },
+        {
+          "word": "mudflats,",
+          "start_ms": 10460,
+          "end_ms": 10860
+        },
+        {
+          "word": "and",
+          "start_ms": 10860,
+          "end_ms": 11160
+        },
+        {
+          "word": "mangrove",
+          "start_ms": 11160,
+          "end_ms": 11680
+        },
+        {
+          "word": "swamps",
+          "start_ms": 11680,
+          "end_ms": 11940
+        },
+        {
+          "word": "were",
+          "start_ms": 11940,
+          "end_ms": 12480
+        },
+        {
+          "word": "dismissed",
+          "start_ms": 12480,
+          "end_ms": 12720
+        },
+        {
+          "word": "as",
+          "start_ms": 12720,
+          "end_ms": 13220
+        },
+        {
+          "word": "soggy,",
+          "start_ms": 13220,
+          "end_ms": 14080
+        },
+        {
+          "word": "mosquito-ridden",
+          "start_ms": 14080,
+          "end_ms": 15060
+        },
+        {
+          "word": "wastelands—places",
+          "start_ms": 15080,
+          "end_ms": 16800
+        },
+        {
+          "word": "to",
+          "start_ms": 16800,
+          "end_ms": 17040
+        },
+        {
+          "word": "drain,",
+          "start_ms": 17040,
+          "end_ms": 17480
+        },
+        {
+          "word": "fill",
+          "start_ms": 18020,
+          "end_ms": 18040
+        },
+        {
+          "word": "with",
+          "start_ms": 18020,
+          "end_ms": 18240
+        },
+        {
+          "word": "rubble,",
+          "start_ms": 18240,
+          "end_ms": 18660
+        },
+        {
+          "word": "and",
+          "start_ms": 18920,
+          "end_ms": 19020
+        },
+        {
+          "word": "turn",
+          "start_ms": 19020,
+          "end_ms": 19260
+        },
+        {
+          "word": "as",
+          "start_ms": 19260,
+          "end_ms": 19560
+        },
+        {
+          "word": "fast",
+          "start_ms": 19560,
+          "end_ms": 19840
+        },
+        {
+          "word": "as",
+          "start_ms": 19840,
+          "end_ms": 20160
+        },
+        {
+          "word": "possible",
+          "start_ms": 20160,
+          "end_ms": 20560
+        },
+        {
+          "word": "into",
+          "start_ms": 20560,
+          "end_ms": 20900
+        },
+        {
+          "word": "tidy",
+          "start_ms": 20900,
+          "end_ms": 21320
+        },
+        {
+          "word": "farmland,",
+          "start_ms": 21320,
+          "end_ms": 22120
+        },
+        {
+          "word": "factories,",
+          "start_ms": 22340,
+          "end_ms": 23480
+        },
+        {
+          "word": "or",
+          "start_ms": 23480,
+          "end_ms": 23520
+        },
+        {
+          "word": "waterfront",
+          "start_ms": 23520,
+          "end_ms": 23820
+        },
+        {
+          "word": "apartments.",
+          "start_ms": 23820,
+          "end_ms": 24570
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Since 1900 alone, humanity has drained or lost more than half of the world's natural wetlands.",
+      "start_ms": 25660,
+      "end_ms": 32180,
+      "words": [
+        {
+          "word": "Since",
+          "start_ms": 25660,
+          "end_ms": 25680
+        },
+        {
+          "word": "1900",
+          "start_ms": 25660,
+          "end_ms": 26140
+        },
+        {
+          "word": "alone,",
+          "start_ms": 26140,
+          "end_ms": 26980
+        },
+        {
+          "word": "humanity",
+          "start_ms": 27380,
+          "end_ms": 27720
+        },
+        {
+          "word": "has",
+          "start_ms": 27720,
+          "end_ms": 28000
+        },
+        {
+          "word": "drained",
+          "start_ms": 28000,
+          "end_ms": 28320
+        },
+        {
+          "word": "or",
+          "start_ms": 28320,
+          "end_ms": 28720
+        },
+        {
+          "word": "lost",
+          "start_ms": 28720,
+          "end_ms": 28980
+        },
+        {
+          "word": "more",
+          "start_ms": 28980,
+          "end_ms": 29360
+        },
+        {
+          "word": "than",
+          "start_ms": 29360,
+          "end_ms": 29540
+        },
+        {
+          "word": "half",
+          "start_ms": 29540,
+          "end_ms": 29860
+        },
+        {
+          "word": "of",
+          "start_ms": 29860,
+          "end_ms": 30260
+        },
+        {
+          "word": "the",
+          "start_ms": 30260,
+          "end_ms": 30360
+        },
+        {
+          "word": "world's",
+          "start_ms": 30360,
+          "end_ms": 30800
+        },
+        {
+          "word": "natural",
+          "start_ms": 30800,
+          "end_ms": 31180
+        },
+        {
+          "word": "wetlands.",
+          "start_ms": 31180,
+          "end_ms": 32180
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Only after bulldozing millions of hectares did cities and scientists wake up to a staggering realisation: those muddy, tangled corners between dry land and open water are not useless leftover land at all.",
+      "start_ms": 32840,
+      "end_ms": 46360,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 32840,
+          "end_ms": 32860
+        },
+        {
+          "word": "after",
+          "start_ms": 32840,
+          "end_ms": 33080
+        },
+        {
+          "word": "bulldozing",
+          "start_ms": 33080,
+          "end_ms": 33960
+        },
+        {
+          "word": "millions",
+          "start_ms": 33960,
+          "end_ms": 34240
+        },
+        {
+          "word": "of",
+          "start_ms": 34240,
+          "end_ms": 34620
+        },
+        {
+          "word": "hectares",
+          "start_ms": 34620,
+          "end_ms": 34780
+        },
+        {
+          "word": "did",
+          "start_ms": 34780,
+          "end_ms": 35600
+        },
+        {
+          "word": "cities",
+          "start_ms": 35600,
+          "end_ms": 35960
+        },
+        {
+          "word": "and",
+          "start_ms": 35960,
+          "end_ms": 36220
+        },
+        {
+          "word": "scientists",
+          "start_ms": 36220,
+          "end_ms": 36780
+        },
+        {
+          "word": "wake",
+          "start_ms": 36780,
+          "end_ms": 37040
+        },
+        {
+          "word": "up",
+          "start_ms": 37040,
+          "end_ms": 37240
+        },
+        {
+          "word": "to",
+          "start_ms": 37340,
+          "end_ms": 37440
+        },
+        {
+          "word": "a",
+          "start_ms": 37440,
+          "end_ms": 37560
+        },
+        {
+          "word": "staggering",
+          "start_ms": 37560,
+          "end_ms": 38100
+        },
+        {
+          "word": "realisation:",
+          "start_ms": 38100,
+          "end_ms": 38750
+        },
+        {
+          "word": "those",
+          "start_ms": 39860,
+          "end_ms": 39980
+        },
+        {
+          "word": "muddy,",
+          "start_ms": 39980,
+          "end_ms": 40560
+        },
+        {
+          "word": "tangled",
+          "start_ms": 41080,
+          "end_ms": 41400
+        },
+        {
+          "word": "corners",
+          "start_ms": 41400,
+          "end_ms": 41800
+        },
+        {
+          "word": "between",
+          "start_ms": 41800,
+          "end_ms": 42200
+        },
+        {
+          "word": "dry",
+          "start_ms": 42200,
+          "end_ms": 42520
+        },
+        {
+          "word": "land",
+          "start_ms": 42520,
+          "end_ms": 42780
+        },
+        {
+          "word": "and",
+          "start_ms": 42780,
+          "end_ms": 43060
+        },
+        {
+          "word": "open",
+          "start_ms": 43060,
+          "end_ms": 43240
+        },
+        {
+          "word": "water",
+          "start_ms": 43240,
+          "end_ms": 43720
+        },
+        {
+          "word": "are",
+          "start_ms": 44240,
+          "end_ms": 44340
+        },
+        {
+          "word": "not",
+          "start_ms": 44340,
+          "end_ms": 44480
+        },
+        {
+          "word": "useless",
+          "start_ms": 44480,
+          "end_ms": 45000
+        },
+        {
+          "word": "leftover",
+          "start_ms": 45000,
+          "end_ms": 45460
+        },
+        {
+          "word": "land",
+          "start_ms": 45460,
+          "end_ms": 45880
+        },
+        {
+          "word": "at",
+          "start_ms": 45880,
+          "end_ms": 46060
+        },
+        {
+          "word": "all.",
+          "start_ms": 46060,
+          "end_ms": 46360
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "They are Earth's most overworked, underpaid survival machinery.",
+      "start_ms": 47120,
+      "end_ms": 52120,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 47120,
+          "end_ms": 47220
+        },
+        {
+          "word": "are",
+          "start_ms": 47220,
+          "end_ms": 47360
+        },
+        {
+          "word": "Earth's",
+          "start_ms": 47360,
+          "end_ms": 47860
+        },
+        {
+          "word": "most",
+          "start_ms": 47860,
+          "end_ms": 48120
+        },
+        {
+          "word": "overworked,",
+          "start_ms": 48120,
+          "end_ms": 48770
+        },
+        {
+          "word": "underpaid",
+          "start_ms": 49400,
+          "end_ms": 49880
+        },
+        {
+          "word": "survival",
+          "start_ms": 49880,
+          "end_ms": 50520
+        },
+        {
+          "word": "machinery.",
+          "start_ms": 50520,
+          "end_ms": 52120
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "First, wetlands act as giant natural sponges protecting cities from floods and droughts alike.",
+      "start_ms": 52520,
+      "end_ms": 58960,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 52520,
+          "end_ms": 53200
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 53200,
+          "end_ms": 53440
+        },
+        {
+          "word": "act",
+          "start_ms": 53440,
+          "end_ms": 53720
+        },
+        {
+          "word": "as",
+          "start_ms": 53720,
+          "end_ms": 54020
+        },
+        {
+          "word": "giant",
+          "start_ms": 54020,
+          "end_ms": 54500
+        },
+        {
+          "word": "natural",
+          "start_ms": 54500,
+          "end_ms": 55140
+        },
+        {
+          "word": "sponges",
+          "start_ms": 55140,
+          "end_ms": 55900
+        },
+        {
+          "word": "protecting",
+          "start_ms": 56440,
+          "end_ms": 56540
+        },
+        {
+          "word": "cities",
+          "start_ms": 56540,
+          "end_ms": 57120
+        },
+        {
+          "word": "from",
+          "start_ms": 57120,
+          "end_ms": 57340
+        },
+        {
+          "word": "floods",
+          "start_ms": 57340,
+          "end_ms": 57660
+        },
+        {
+          "word": "and",
+          "start_ms": 57660,
+          "end_ms": 58140
+        },
+        {
+          "word": "droughts",
+          "start_ms": 58140,
+          "end_ms": 58640
+        },
+        {
+          "word": "alike.",
+          "start_ms": 58640,
+          "end_ms": 58960
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "When a fierce monsoon or hurricane dumps twenty centimetres of rain in a single afternoon, paved asphalt streets shed water instantly like a tin roof, sending raging flash floods straight into basements and subways.",
+      "start_ms": 60040,
+      "end_ms": 72960,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 60040,
+          "end_ms": 60060
+        },
+        {
+          "word": "a",
+          "start_ms": 60060,
+          "end_ms": 60140
+        },
+        {
+          "word": "fierce",
+          "start_ms": 60140,
+          "end_ms": 60440
+        },
+        {
+          "word": "monsoon",
+          "start_ms": 60440,
+          "end_ms": 61060
+        },
+        {
+          "word": "or",
+          "start_ms": 61080,
+          "end_ms": 61360
+        },
+        {
+          "word": "hurricane",
+          "start_ms": 61360,
+          "end_ms": 61720
+        },
+        {
+          "word": "dumps",
+          "start_ms": 61720,
+          "end_ms": 62160
+        },
+        {
+          "word": "twenty",
+          "start_ms": 62160,
+          "end_ms": 62580
+        },
+        {
+          "word": "centimetres",
+          "start_ms": 62890,
+          "end_ms": 63440
+        },
+        {
+          "word": "of",
+          "start_ms": 63440,
+          "end_ms": 63500
+        },
+        {
+          "word": "rain",
+          "start_ms": 63500,
+          "end_ms": 63720
+        },
+        {
+          "word": "in",
+          "start_ms": 63720,
+          "end_ms": 63940
+        },
+        {
+          "word": "a",
+          "start_ms": 63940,
+          "end_ms": 64020
+        },
+        {
+          "word": "single",
+          "start_ms": 64020,
+          "end_ms": 64220
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 64220,
+          "end_ms": 64770
+        },
+        {
+          "word": "paved",
+          "start_ms": 65600,
+          "end_ms": 65820
+        },
+        {
+          "word": "asphalt",
+          "start_ms": 65820,
+          "end_ms": 66140
+        },
+        {
+          "word": "streets",
+          "start_ms": 66140,
+          "end_ms": 66680
+        },
+        {
+          "word": "shed",
+          "start_ms": 66680,
+          "end_ms": 67160
+        },
+        {
+          "word": "water",
+          "start_ms": 67160,
+          "end_ms": 67460
+        },
+        {
+          "word": "instantly",
+          "start_ms": 67460,
+          "end_ms": 67780
+        },
+        {
+          "word": "like",
+          "start_ms": 67780,
+          "end_ms": 68420
+        },
+        {
+          "word": "a",
+          "start_ms": 68420,
+          "end_ms": 68520
+        },
+        {
+          "word": "tin",
+          "start_ms": 68520,
+          "end_ms": 68680
+        },
+        {
+          "word": "roof,",
+          "start_ms": 68680,
+          "end_ms": 69040
+        },
+        {
+          "word": "sending",
+          "start_ms": 69640,
+          "end_ms": 69840
+        },
+        {
+          "word": "raging",
+          "start_ms": 69840,
+          "end_ms": 70180
+        },
+        {
+          "word": "flash",
+          "start_ms": 70180,
+          "end_ms": 70800
+        },
+        {
+          "word": "floods",
+          "start_ms": 70800,
+          "end_ms": 71180
+        },
+        {
+          "word": "straight",
+          "start_ms": 71180,
+          "end_ms": 71600
+        },
+        {
+          "word": "into",
+          "start_ms": 71600,
+          "end_ms": 71880
+        },
+        {
+          "word": "basements",
+          "start_ms": 71880,
+          "end_ms": 72320
+        },
+        {
+          "word": "and",
+          "start_ms": 72320,
+          "end_ms": 72500
+        },
+        {
+          "word": "subways.",
+          "start_ms": 72500,
+          "end_ms": 72960
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "A healthy wetland, by contrast, drinks up enormous volumes of storm surge—its dense reeds, tangled mangrove roots, and spongy peat soils slowing rushing water down and releasing it gently over weeks, keeping rivers flowing even during dry summer months.",
+      "start_ms": 73900,
+      "end_ms": 90980,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 73900,
+          "end_ms": 74000
+        },
+        {
+          "word": "healthy",
+          "start_ms": 74000,
+          "end_ms": 74180
+        },
+        {
+          "word": "wetland,",
+          "start_ms": 74180,
+          "end_ms": 74630
+        },
+        {
+          "word": "by",
+          "start_ms": 75040,
+          "end_ms": 75060
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 75060,
+          "end_ms": 75940
+        },
+        {
+          "word": "drinks",
+          "start_ms": 75940,
+          "end_ms": 76120
+        },
+        {
+          "word": "up",
+          "start_ms": 76120,
+          "end_ms": 76280
+        },
+        {
+          "word": "enormous",
+          "start_ms": 76280,
+          "end_ms": 76540
+        },
+        {
+          "word": "volumes",
+          "start_ms": 76540,
+          "end_ms": 77420
+        },
+        {
+          "word": "of",
+          "start_ms": 77420,
+          "end_ms": 77720
+        },
+        {
+          "word": "storm",
+          "start_ms": 77720,
+          "end_ms": 77940
+        },
+        {
+          "word": "surge—its",
+          "start_ms": 77940,
+          "end_ms": 79100
+        },
+        {
+          "word": "dense",
+          "start_ms": 79100,
+          "end_ms": 79400
+        },
+        {
+          "word": "reeds,",
+          "start_ms": 79400,
+          "end_ms": 80150
+        },
+        {
+          "word": "tangled",
+          "start_ms": 80680,
+          "end_ms": 80980
+        },
+        {
+          "word": "mangrove",
+          "start_ms": 80980,
+          "end_ms": 81640
+        },
+        {
+          "word": "roots,",
+          "start_ms": 81640,
+          "end_ms": 82020
+        },
+        {
+          "word": "and",
+          "start_ms": 82100,
+          "end_ms": 82160
+        },
+        {
+          "word": "spongy",
+          "start_ms": 82160,
+          "end_ms": 82720
+        },
+        {
+          "word": "peat",
+          "start_ms": 82720,
+          "end_ms": 83080
+        },
+        {
+          "word": "soils",
+          "start_ms": 83080,
+          "end_ms": 83400
+        },
+        {
+          "word": "slowing",
+          "start_ms": 83400,
+          "end_ms": 84060
+        },
+        {
+          "word": "rushing",
+          "start_ms": 84060,
+          "end_ms": 84540
+        },
+        {
+          "word": "water",
+          "start_ms": 84540,
+          "end_ms": 84880
+        },
+        {
+          "word": "down",
+          "start_ms": 84880,
+          "end_ms": 85260
+        },
+        {
+          "word": "and",
+          "start_ms": 85260,
+          "end_ms": 85740
+        },
+        {
+          "word": "releasing",
+          "start_ms": 85740,
+          "end_ms": 86020
+        },
+        {
+          "word": "it",
+          "start_ms": 86020,
+          "end_ms": 86300
+        },
+        {
+          "word": "gently",
+          "start_ms": 86300,
+          "end_ms": 86560
+        },
+        {
+          "word": "over",
+          "start_ms": 86560,
+          "end_ms": 87140
+        },
+        {
+          "word": "weeks,",
+          "start_ms": 87140,
+          "end_ms": 87660
+        },
+        {
+          "word": "keeping",
+          "start_ms": 88280,
+          "end_ms": 88300
+        },
+        {
+          "word": "rivers",
+          "start_ms": 88280,
+          "end_ms": 88480
+        },
+        {
+          "word": "flowing",
+          "start_ms": 88480,
+          "end_ms": 88880
+        },
+        {
+          "word": "even",
+          "start_ms": 88880,
+          "end_ms": 89240
+        },
+        {
+          "word": "during",
+          "start_ms": 89240,
+          "end_ms": 89560
+        },
+        {
+          "word": "dry",
+          "start_ms": 89560,
+          "end_ms": 89860
+        },
+        {
+          "word": "summer",
+          "start_ms": 89860,
+          "end_ms": 90180
+        },
+        {
+          "word": "months.",
+          "start_ms": 90180,
+          "end_ms": 90980
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Along tropical and subtropical coastlines, tangled mangrove forests act as living seawalls that slash incoming cyclone wave energy dramatically—often protecting coastal fishing villages far more cheaply and effectively than brittle concrete dykes that crack and require constant repair.",
+      "start_ms": 91620,
+      "end_ms": 109200,
+      "words": [
+        {
+          "word": "Along",
+          "start_ms": 91620,
+          "end_ms": 91720
+        },
+        {
+          "word": "tropical",
+          "start_ms": 91720,
+          "end_ms": 92200
+        },
+        {
+          "word": "and",
+          "start_ms": 92200,
+          "end_ms": 92480
+        },
+        {
+          "word": "subtropical",
+          "start_ms": 92480,
+          "end_ms": 93120
+        },
+        {
+          "word": "coastlines,",
+          "start_ms": 93120,
+          "end_ms": 93640
+        },
+        {
+          "word": "tangled",
+          "start_ms": 94260,
+          "end_ms": 94520
+        },
+        {
+          "word": "mangrove",
+          "start_ms": 94980,
+          "end_ms": 95080
+        },
+        {
+          "word": "forests",
+          "start_ms": 95080,
+          "end_ms": 95400
+        },
+        {
+          "word": "act",
+          "start_ms": 95400,
+          "end_ms": 95680
+        },
+        {
+          "word": "as",
+          "start_ms": 95680,
+          "end_ms": 95960
+        },
+        {
+          "word": "living",
+          "start_ms": 95960,
+          "end_ms": 96280
+        },
+        {
+          "word": "seawalls",
+          "start_ms": 96280,
+          "end_ms": 97140
+        },
+        {
+          "word": "that",
+          "start_ms": 97140,
+          "end_ms": 97800
+        },
+        {
+          "word": "slash",
+          "start_ms": 97800,
+          "end_ms": 98060
+        },
+        {
+          "word": "incoming",
+          "start_ms": 98060,
+          "end_ms": 98560
+        },
+        {
+          "word": "cyclone",
+          "start_ms": 98560,
+          "end_ms": 99340
+        },
+        {
+          "word": "wave",
+          "start_ms": 99340,
+          "end_ms": 99540
+        },
+        {
+          "word": "energy",
+          "start_ms": 99540,
+          "end_ms": 99800
+        },
+        {
+          "word": "dramatically—often",
+          "start_ms": 99800,
+          "end_ms": 101360
+        },
+        {
+          "word": "protecting",
+          "start_ms": 101360,
+          "end_ms": 101720
+        },
+        {
+          "word": "coastal",
+          "start_ms": 101720,
+          "end_ms": 102080
+        },
+        {
+          "word": "fishing",
+          "start_ms": 102080,
+          "end_ms": 102480
+        },
+        {
+          "word": "villages",
+          "start_ms": 102480,
+          "end_ms": 102760
+        },
+        {
+          "word": "far",
+          "start_ms": 102760,
+          "end_ms": 103180
+        },
+        {
+          "word": "more",
+          "start_ms": 103180,
+          "end_ms": 103400
+        },
+        {
+          "word": "cheaply",
+          "start_ms": 103400,
+          "end_ms": 103720
+        },
+        {
+          "word": "and",
+          "start_ms": 103720,
+          "end_ms": 104080
+        },
+        {
+          "word": "effectively",
+          "start_ms": 104080,
+          "end_ms": 104440
+        },
+        {
+          "word": "than",
+          "start_ms": 105000,
+          "end_ms": 105100
+        },
+        {
+          "word": "brittle",
+          "start_ms": 105100,
+          "end_ms": 105380
+        },
+        {
+          "word": "concrete",
+          "start_ms": 105380,
+          "end_ms": 105820
+        },
+        {
+          "word": "dykes",
+          "start_ms": 105820,
+          "end_ms": 106400
+        },
+        {
+          "word": "that",
+          "start_ms": 106400,
+          "end_ms": 106520
+        },
+        {
+          "word": "crack",
+          "start_ms": 106520,
+          "end_ms": 106800
+        },
+        {
+          "word": "and",
+          "start_ms": 106800,
+          "end_ms": 107320
+        },
+        {
+          "word": "require",
+          "start_ms": 107320,
+          "end_ms": 107580
+        },
+        {
+          "word": "constant",
+          "start_ms": 107580,
+          "end_ms": 108100
+        },
+        {
+          "word": "repair.",
+          "start_ms": 108100,
+          "end_ms": 109200
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Second, ecologists affectionately call wetlands 'the kidneys of the Earth.'",
+      "start_ms": 109560,
+      "end_ms": 113460,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 109560,
+          "end_ms": 109820
+        },
+        {
+          "word": "ecologists",
+          "start_ms": 110300,
+          "end_ms": 110740
+        },
+        {
+          "word": "affectionately",
+          "start_ms": 110740,
+          "end_ms": 111460
+        },
+        {
+          "word": "call",
+          "start_ms": 111460,
+          "end_ms": 111660
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 111660,
+          "end_ms": 111880
+        },
+        {
+          "word": "'the",
+          "start_ms": 111880,
+          "end_ms": 112420
+        },
+        {
+          "word": "kidneys",
+          "start_ms": 112420,
+          "end_ms": 112680
+        },
+        {
+          "word": "of",
+          "start_ms": 112680,
+          "end_ms": 113120
+        },
+        {
+          "word": "the",
+          "start_ms": 113120,
+          "end_ms": 113260
+        },
+        {
+          "word": "Earth.'",
+          "start_ms": 113260,
+          "end_ms": 113460
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Runoff washing off city roads and fertilised farms carries excess nitrogen, phosphorus, heavy metals, and fine silt.",
+      "start_ms": 114520,
+      "end_ms": 121700,
+      "words": [
+        {
+          "word": "Runoff",
+          "start_ms": 114520,
+          "end_ms": 114800
+        },
+        {
+          "word": "washing",
+          "start_ms": 114800,
+          "end_ms": 115140
+        },
+        {
+          "word": "off",
+          "start_ms": 115140,
+          "end_ms": 115500
+        },
+        {
+          "word": "city",
+          "start_ms": 115500,
+          "end_ms": 115700
+        },
+        {
+          "word": "roads",
+          "start_ms": 115700,
+          "end_ms": 116060
+        },
+        {
+          "word": "and",
+          "start_ms": 116060,
+          "end_ms": 116360
+        },
+        {
+          "word": "fertilised",
+          "start_ms": 116360,
+          "end_ms": 116960
+        },
+        {
+          "word": "farms",
+          "start_ms": 117300,
+          "end_ms": 117320
+        },
+        {
+          "word": "carries",
+          "start_ms": 117760,
+          "end_ms": 117860
+        },
+        {
+          "word": "excess",
+          "start_ms": 117860,
+          "end_ms": 118300
+        },
+        {
+          "word": "nitrogen,",
+          "start_ms": 118300,
+          "end_ms": 118880
+        },
+        {
+          "word": "phosphorus,",
+          "start_ms": 119440,
+          "end_ms": 119800
+        },
+        {
+          "word": "heavy",
+          "start_ms": 120380,
+          "end_ms": 120460
+        },
+        {
+          "word": "metals,",
+          "start_ms": 120460,
+          "end_ms": 121040
+        },
+        {
+          "word": "and",
+          "start_ms": 121040,
+          "end_ms": 121060
+        },
+        {
+          "word": "fine",
+          "start_ms": 121060,
+          "end_ms": 121280
+        },
+        {
+          "word": "silt.",
+          "start_ms": 121280,
+          "end_ms": 121700
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "As muddy water drifts slowly through reed beds and wetland mud, silt settles calmly out of suspension, plant roots absorb excess nutrients to fuel lush growth, and specialised soil microbes transform harmful pollutants into harmless gases—delivering noticeably cleaner water downstream for free.",
+      "start_ms": 122520,
+      "end_ms": 149840,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 122520,
+          "end_ms": 122640
+        },
+        {
+          "word": "muddy",
+          "start_ms": 122640,
+          "end_ms": 123060
+        },
+        {
+          "word": "water",
+          "start_ms": 123060,
+          "end_ms": 123580
+        },
+        {
+          "word": "drifts",
+          "start_ms": 123580,
+          "end_ms": 124400
+        },
+        {
+          "word": "slowly",
+          "start_ms": 124440,
+          "end_ms": 124960
+        },
+        {
+          "word": "through",
+          "start_ms": 124960,
+          "end_ms": 125720
+        },
+        {
+          "word": "reed",
+          "start_ms": 125720,
+          "end_ms": 126280
+        },
+        {
+          "word": "beds",
+          "start_ms": 126280,
+          "end_ms": 126480
+        },
+        {
+          "word": "and",
+          "start_ms": 126480,
+          "end_ms": 127120
+        },
+        {
+          "word": "wetland",
+          "start_ms": 127120,
+          "end_ms": 127600
+        },
+        {
+          "word": "mud,",
+          "start_ms": 127600,
+          "end_ms": 128200
+        },
+        {
+          "word": "silt",
+          "start_ms": 128740,
+          "end_ms": 129100
+        },
+        {
+          "word": "settles",
+          "start_ms": 129560,
+          "end_ms": 129980
+        },
+        {
+          "word": "calmly",
+          "start_ms": 129980,
+          "end_ms": 130340
+        },
+        {
+          "word": "out",
+          "start_ms": 130340,
+          "end_ms": 130840
+        },
+        {
+          "word": "of",
+          "start_ms": 130840,
+          "end_ms": 131020
+        },
+        {
+          "word": "suspension,",
+          "start_ms": 131020,
+          "end_ms": 131640
+        },
+        {
+          "word": "plant",
+          "start_ms": 132740,
+          "end_ms": 132900
+        },
+        {
+          "word": "roots",
+          "start_ms": 132900,
+          "end_ms": 133220
+        },
+        {
+          "word": "absorb",
+          "start_ms": 133220,
+          "end_ms": 133780
+        },
+        {
+          "word": "excess",
+          "start_ms": 133780,
+          "end_ms": 134520
+        },
+        {
+          "word": "nutrients",
+          "start_ms": 134520,
+          "end_ms": 134940
+        },
+        {
+          "word": "to",
+          "start_ms": 134940,
+          "end_ms": 135400
+        },
+        {
+          "word": "fuel",
+          "start_ms": 135400,
+          "end_ms": 135620
+        },
+        {
+          "word": "lush",
+          "start_ms": 135620,
+          "end_ms": 136060
+        },
+        {
+          "word": "growth,",
+          "start_ms": 136060,
+          "end_ms": 136520
+        },
+        {
+          "word": "and",
+          "start_ms": 137300,
+          "end_ms": 137400
+        },
+        {
+          "word": "specialised",
+          "start_ms": 137400,
+          "end_ms": 138220
+        },
+        {
+          "word": "soil",
+          "start_ms": 138220,
+          "end_ms": 138560
+        },
+        {
+          "word": "microbes",
+          "start_ms": 138560,
+          "end_ms": 139040
+        },
+        {
+          "word": "transform",
+          "start_ms": 139040,
+          "end_ms": 139960
+        },
+        {
+          "word": "harmful",
+          "start_ms": 139960,
+          "end_ms": 140580
+        },
+        {
+          "word": "pollutants",
+          "start_ms": 140580,
+          "end_ms": 141280
+        },
+        {
+          "word": "into",
+          "start_ms": 141300,
+          "end_ms": 142000
+        },
+        {
+          "word": "harmless",
+          "start_ms": 142000,
+          "end_ms": 142420
+        },
+        {
+          "word": "gases—delivering",
+          "start_ms": 142420,
+          "end_ms": 144200
+        },
+        {
+          "word": "noticeably",
+          "start_ms": 144200,
+          "end_ms": 144960
+        },
+        {
+          "word": "cleaner",
+          "start_ms": 144960,
+          "end_ms": 145520
+        },
+        {
+          "word": "water",
+          "start_ms": 145520,
+          "end_ms": 145940
+        },
+        {
+          "word": "downstream",
+          "start_ms": 145940,
+          "end_ms": 146620
+        },
+        {
+          "word": "for",
+          "start_ms": 147460,
+          "end_ms": 147560
+        },
+        {
+          "word": "free.",
+          "start_ms": 147560,
+          "end_ms": 149840
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Third—and perhaps least appreciated by the general public—wetlands are planetary climate vaults.",
+      "start_ms": 149870,
+      "end_ms": 156460,
+      "words": [
+        {
+          "word": "Third—and",
+          "start_ms": 149870,
+          "end_ms": 150620
+        },
+        {
+          "word": "perhaps",
+          "start_ms": 150620,
+          "end_ms": 150820
+        },
+        {
+          "word": "least",
+          "start_ms": 150820,
+          "end_ms": 151220
+        },
+        {
+          "word": "appreciated",
+          "start_ms": 151220,
+          "end_ms": 151520
+        },
+        {
+          "word": "by",
+          "start_ms": 151520,
+          "end_ms": 152140
+        },
+        {
+          "word": "the",
+          "start_ms": 152140,
+          "end_ms": 152260
+        },
+        {
+          "word": "general",
+          "start_ms": 152260,
+          "end_ms": 152520
+        },
+        {
+          "word": "public—wetlands",
+          "start_ms": 152520,
+          "end_ms": 154000
+        },
+        {
+          "word": "are",
+          "start_ms": 154000,
+          "end_ms": 154400
+        },
+        {
+          "word": "planetary",
+          "start_ms": 154400,
+          "end_ms": 154940
+        },
+        {
+          "word": "climate",
+          "start_ms": 154940,
+          "end_ms": 155640
+        },
+        {
+          "word": "vaults.",
+          "start_ms": 155640,
+          "end_ms": 156460
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Walk across a chilly northern peatland bog in Scotland, Canada, or western China's Zoigê plateau.",
+      "start_ms": 157540,
+      "end_ms": 165300,
+      "words": [
+        {
+          "word": "Walk",
+          "start_ms": 157540,
+          "end_ms": 157760
+        },
+        {
+          "word": "across",
+          "start_ms": 157760,
+          "end_ms": 158180
+        },
+        {
+          "word": "a",
+          "start_ms": 158180,
+          "end_ms": 158360
+        },
+        {
+          "word": "chilly",
+          "start_ms": 158360,
+          "end_ms": 158900
+        },
+        {
+          "word": "northern",
+          "start_ms": 158900,
+          "end_ms": 159500
+        },
+        {
+          "word": "peatland",
+          "start_ms": 159500,
+          "end_ms": 160120
+        },
+        {
+          "word": "bog",
+          "start_ms": 160120,
+          "end_ms": 160480
+        },
+        {
+          "word": "in",
+          "start_ms": 160480,
+          "end_ms": 160820
+        },
+        {
+          "word": "Scotland,",
+          "start_ms": 160820,
+          "end_ms": 161760
+        },
+        {
+          "word": "Canada,",
+          "start_ms": 162200,
+          "end_ms": 162360
+        },
+        {
+          "word": "or",
+          "start_ms": 162900,
+          "end_ms": 162920
+        },
+        {
+          "word": "western",
+          "start_ms": 162920,
+          "end_ms": 163140
+        },
+        {
+          "word": "China's",
+          "start_ms": 163140,
+          "end_ms": 164020
+        },
+        {
+          "word": "Zoigê",
+          "start_ms": 164020,
+          "end_ms": 164640
+        },
+        {
+          "word": "plateau.",
+          "start_ms": 164640,
+          "end_ms": 165300
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Because waterlogged soil lacks oxygen, dead mosses and reeds do not rot completely; instead, they lock carbon away underground layer upon layer for thousands of years.",
+      "start_ms": 166140,
+      "end_ms": 178520,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 166140,
+          "end_ms": 166260
+        },
+        {
+          "word": "waterlogged",
+          "start_ms": 166260,
+          "end_ms": 167120
+        },
+        {
+          "word": "soil",
+          "start_ms": 167120,
+          "end_ms": 167380
+        },
+        {
+          "word": "lacks",
+          "start_ms": 167380,
+          "end_ms": 167960
+        },
+        {
+          "word": "oxygen,",
+          "start_ms": 167960,
+          "end_ms": 169340
+        },
+        {
+          "word": "dead",
+          "start_ms": 169340,
+          "end_ms": 169500
+        },
+        {
+          "word": "mosses",
+          "start_ms": 169500,
+          "end_ms": 169960
+        },
+        {
+          "word": "and",
+          "start_ms": 169960,
+          "end_ms": 170120
+        },
+        {
+          "word": "reeds",
+          "start_ms": 170120,
+          "end_ms": 170520
+        },
+        {
+          "word": "do",
+          "start_ms": 170520,
+          "end_ms": 170860
+        },
+        {
+          "word": "not",
+          "start_ms": 170860,
+          "end_ms": 170980
+        },
+        {
+          "word": "rot",
+          "start_ms": 170980,
+          "end_ms": 171160
+        },
+        {
+          "word": "completely;",
+          "start_ms": 171160,
+          "end_ms": 172260
+        },
+        {
+          "word": "instead,",
+          "start_ms": 172260,
+          "end_ms": 173110
+        },
+        {
+          "word": "they",
+          "start_ms": 173280,
+          "end_ms": 173300
+        },
+        {
+          "word": "lock",
+          "start_ms": 173300,
+          "end_ms": 173560
+        },
+        {
+          "word": "carbon",
+          "start_ms": 173560,
+          "end_ms": 174180
+        },
+        {
+          "word": "away",
+          "start_ms": 174180,
+          "end_ms": 174500
+        },
+        {
+          "word": "underground",
+          "start_ms": 174500,
+          "end_ms": 175040
+        },
+        {
+          "word": "layer",
+          "start_ms": 175040,
+          "end_ms": 176100
+        },
+        {
+          "word": "upon",
+          "start_ms": 176620,
+          "end_ms": 176720
+        },
+        {
+          "word": "layer",
+          "start_ms": 176720,
+          "end_ms": 177000
+        },
+        {
+          "word": "for",
+          "start_ms": 177000,
+          "end_ms": 177540
+        },
+        {
+          "word": "thousands",
+          "start_ms": 177740,
+          "end_ms": 178000
+        },
+        {
+          "word": "of",
+          "start_ms": 178000,
+          "end_ms": 178240
+        },
+        {
+          "word": "years.",
+          "start_ms": 178240,
+          "end_ms": 178520
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Covering barely three percent of Earth's land surface, peatlands store roughly twice as much carbon as all the world's forests combined!",
+      "start_ms": 179780,
+      "end_ms": 188420,
+      "words": [
+        {
+          "word": "Covering",
+          "start_ms": 179780,
+          "end_ms": 180000
+        },
+        {
+          "word": "barely",
+          "start_ms": 180000,
+          "end_ms": 180180
+        },
+        {
+          "word": "three",
+          "start_ms": 180180,
+          "end_ms": 180660
+        },
+        {
+          "word": "percent",
+          "start_ms": 180660,
+          "end_ms": 181140
+        },
+        {
+          "word": "of",
+          "start_ms": 181140,
+          "end_ms": 181340
+        },
+        {
+          "word": "Earth's",
+          "start_ms": 181460,
+          "end_ms": 181760
+        },
+        {
+          "word": "land",
+          "start_ms": 181760,
+          "end_ms": 181940
+        },
+        {
+          "word": "surface,",
+          "start_ms": 181940,
+          "end_ms": 182690
+        },
+        {
+          "word": "peatlands",
+          "start_ms": 183060,
+          "end_ms": 183320
+        },
+        {
+          "word": "store",
+          "start_ms": 183320,
+          "end_ms": 183780
+        },
+        {
+          "word": "roughly",
+          "start_ms": 183780,
+          "end_ms": 184280
+        },
+        {
+          "word": "twice",
+          "start_ms": 184280,
+          "end_ms": 184600
+        },
+        {
+          "word": "as",
+          "start_ms": 184620,
+          "end_ms": 185080
+        },
+        {
+          "word": "much",
+          "start_ms": 185080,
+          "end_ms": 185260
+        },
+        {
+          "word": "carbon",
+          "start_ms": 185260,
+          "end_ms": 185620
+        },
+        {
+          "word": "as",
+          "start_ms": 186060,
+          "end_ms": 186160
+        },
+        {
+          "word": "all",
+          "start_ms": 186160,
+          "end_ms": 186440
+        },
+        {
+          "word": "the",
+          "start_ms": 186440,
+          "end_ms": 186660
+        },
+        {
+          "word": "world's",
+          "start_ms": 186660,
+          "end_ms": 187100
+        },
+        {
+          "word": "forests",
+          "start_ms": 187100,
+          "end_ms": 187540
+        },
+        {
+          "word": "combined!",
+          "start_ms": 187540,
+          "end_ms": 188420
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Drain and dry a peatland, and that ancient locked carbon leaks swiftly back into the atmosphere.",
+      "start_ms": 189620,
+      "end_ms": 196500,
+      "words": [
+        {
+          "word": "Drain",
+          "start_ms": 189620,
+          "end_ms": 189720
+        },
+        {
+          "word": "and",
+          "start_ms": 189720,
+          "end_ms": 190040
+        },
+        {
+          "word": "dry",
+          "start_ms": 190040,
+          "end_ms": 190380
+        },
+        {
+          "word": "a",
+          "start_ms": 190380,
+          "end_ms": 190640
+        },
+        {
+          "word": "peatland,",
+          "start_ms": 190640,
+          "end_ms": 191160
+        },
+        {
+          "word": "and",
+          "start_ms": 191560,
+          "end_ms": 191620
+        },
+        {
+          "word": "that",
+          "start_ms": 191620,
+          "end_ms": 191720
+        },
+        {
+          "word": "ancient",
+          "start_ms": 191720,
+          "end_ms": 192080
+        },
+        {
+          "word": "locked",
+          "start_ms": 192080,
+          "end_ms": 192640
+        },
+        {
+          "word": "carbon",
+          "start_ms": 192640,
+          "end_ms": 193140
+        },
+        {
+          "word": "leaks",
+          "start_ms": 193140,
+          "end_ms": 193740
+        },
+        {
+          "word": "swiftly",
+          "start_ms": 193740,
+          "end_ms": 194320
+        },
+        {
+          "word": "back",
+          "start_ms": 194320,
+          "end_ms": 194840
+        },
+        {
+          "word": "into",
+          "start_ms": 194840,
+          "end_ms": 195020
+        },
+        {
+          "word": "the",
+          "start_ms": 195020,
+          "end_ms": 195200
+        },
+        {
+          "word": "atmosphere.",
+          "start_ms": 195200,
+          "end_ms": 196500
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Fourth, wetlands are astonishing cradles of biodiversity.",
+      "start_ms": 197480,
+      "end_ms": 202060,
+      "words": [
+        {
+          "word": "Fourth,",
+          "start_ms": 197480,
+          "end_ms": 198760
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 198760,
+          "end_ms": 198860
+        },
+        {
+          "word": "are",
+          "start_ms": 198860,
+          "end_ms": 199160
+        },
+        {
+          "word": "astonishing",
+          "start_ms": 199160,
+          "end_ms": 199860
+        },
+        {
+          "word": "cradles",
+          "start_ms": 199860,
+          "end_ms": 200760
+        },
+        {
+          "word": "of",
+          "start_ms": 200760,
+          "end_ms": 200960
+        },
+        {
+          "word": "biodiversity.",
+          "start_ms": 200960,
+          "end_ms": 202060
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Covering only a tiny sliver of our planet, freshwater and coastal wetlands support roughly forty percent of all known plant and animal species at some stage of their lives—sheltering baby fish among submerged roots, feeding flocks of migrating cranes and shorebirds along international flyways, and sustaining frogs, otters, dragonflies, and water lilies.",
+      "start_ms": 202840,
+      "end_ms": 228180,
+      "words": [
+        {
+          "word": "Covering",
+          "start_ms": 202840,
+          "end_ms": 203120
+        },
+        {
+          "word": "only",
+          "start_ms": 203120,
+          "end_ms": 203360
+        },
+        {
+          "word": "a",
+          "start_ms": 203360,
+          "end_ms": 203520
+        },
+        {
+          "word": "tiny",
+          "start_ms": 203520,
+          "end_ms": 203840
+        },
+        {
+          "word": "sliver",
+          "start_ms": 203840,
+          "end_ms": 204400
+        },
+        {
+          "word": "of",
+          "start_ms": 204400,
+          "end_ms": 204600
+        },
+        {
+          "word": "our",
+          "start_ms": 204600,
+          "end_ms": 204720
+        },
+        {
+          "word": "planet,",
+          "start_ms": 204720,
+          "end_ms": 205080
+        },
+        {
+          "word": "freshwater",
+          "start_ms": 205700,
+          "end_ms": 206080
+        },
+        {
+          "word": "and",
+          "start_ms": 206080,
+          "end_ms": 206480
+        },
+        {
+          "word": "coastal",
+          "start_ms": 206620,
+          "end_ms": 206820
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 206820,
+          "end_ms": 207220
+        },
+        {
+          "word": "support",
+          "start_ms": 207320,
+          "end_ms": 207960
+        },
+        {
+          "word": "roughly",
+          "start_ms": 207960,
+          "end_ms": 208460
+        },
+        {
+          "word": "forty",
+          "start_ms": 208460,
+          "end_ms": 208860
+        },
+        {
+          "word": "percent",
+          "start_ms": 208860,
+          "end_ms": 209380
+        },
+        {
+          "word": "of",
+          "start_ms": 209380,
+          "end_ms": 209720
+        },
+        {
+          "word": "all",
+          "start_ms": 209720,
+          "end_ms": 209960
+        },
+        {
+          "word": "known",
+          "start_ms": 209960,
+          "end_ms": 210280
+        },
+        {
+          "word": "plant",
+          "start_ms": 210280,
+          "end_ms": 210720
+        },
+        {
+          "word": "and",
+          "start_ms": 210720,
+          "end_ms": 211080
+        },
+        {
+          "word": "animal",
+          "start_ms": 211200,
+          "end_ms": 211400
+        },
+        {
+          "word": "species",
+          "start_ms": 211400,
+          "end_ms": 211820
+        },
+        {
+          "word": "at",
+          "start_ms": 211820,
+          "end_ms": 212300
+        },
+        {
+          "word": "some",
+          "start_ms": 212340,
+          "end_ms": 212540
+        },
+        {
+          "word": "stage",
+          "start_ms": 212540,
+          "end_ms": 212880
+        },
+        {
+          "word": "of",
+          "start_ms": 212880,
+          "end_ms": 213040
+        },
+        {
+          "word": "their",
+          "start_ms": 213040,
+          "end_ms": 213160
+        },
+        {
+          "word": "lives—sheltering",
+          "start_ms": 213160,
+          "end_ms": 214820
+        },
+        {
+          "word": "baby",
+          "start_ms": 214820,
+          "end_ms": 215100
+        },
+        {
+          "word": "fish",
+          "start_ms": 215100,
+          "end_ms": 215540
+        },
+        {
+          "word": "among",
+          "start_ms": 215540,
+          "end_ms": 215880
+        },
+        {
+          "word": "submerged",
+          "start_ms": 215880,
+          "end_ms": 216240
+        },
+        {
+          "word": "roots,",
+          "start_ms": 216240,
+          "end_ms": 217120
+        },
+        {
+          "word": "feeding",
+          "start_ms": 217800,
+          "end_ms": 217900
+        },
+        {
+          "word": "flocks",
+          "start_ms": 217900,
+          "end_ms": 218380
+        },
+        {
+          "word": "of",
+          "start_ms": 218460,
+          "end_ms": 218640
+        },
+        {
+          "word": "migrating",
+          "start_ms": 218640,
+          "end_ms": 218960
+        },
+        {
+          "word": "cranes",
+          "start_ms": 218960,
+          "end_ms": 219720
+        },
+        {
+          "word": "and",
+          "start_ms": 219720,
+          "end_ms": 219920
+        },
+        {
+          "word": "shorebirds",
+          "start_ms": 219920,
+          "end_ms": 220500
+        },
+        {
+          "word": "along",
+          "start_ms": 220660,
+          "end_ms": 221000
+        },
+        {
+          "word": "international",
+          "start_ms": 221000,
+          "end_ms": 221500
+        },
+        {
+          "word": "flyways,",
+          "start_ms": 221500,
+          "end_ms": 222260
+        },
+        {
+          "word": "and",
+          "start_ms": 223060,
+          "end_ms": 223160
+        },
+        {
+          "word": "sustaining",
+          "start_ms": 223160,
+          "end_ms": 223400
+        },
+        {
+          "word": "frogs,",
+          "start_ms": 223400,
+          "end_ms": 224000
+        },
+        {
+          "word": "otters,",
+          "start_ms": 224820,
+          "end_ms": 226200
+        },
+        {
+          "word": "dragonflies,",
+          "start_ms": 226200,
+          "end_ms": 226760
+        },
+        {
+          "word": "and",
+          "start_ms": 227260,
+          "end_ms": 227360
+        },
+        {
+          "word": "water",
+          "start_ms": 227360,
+          "end_ms": 227640
+        },
+        {
+          "word": "lilies.",
+          "start_ms": 227640,
+          "end_ms": 228180
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Look how smart cities are finally turning the tide.",
+      "start_ms": 229840,
+      "end_ms": 232780,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 229840,
+          "end_ms": 229860
+        },
+        {
+          "word": "how",
+          "start_ms": 229840,
+          "end_ms": 230080
+        },
+        {
+          "word": "smart",
+          "start_ms": 230080,
+          "end_ms": 230400
+        },
+        {
+          "word": "cities",
+          "start_ms": 230400,
+          "end_ms": 230980
+        },
+        {
+          "word": "are",
+          "start_ms": 230980,
+          "end_ms": 231380
+        },
+        {
+          "word": "finally",
+          "start_ms": 231380,
+          "end_ms": 231860
+        },
+        {
+          "word": "turning",
+          "start_ms": 231860,
+          "end_ms": 232240
+        },
+        {
+          "word": "the",
+          "start_ms": 232240,
+          "end_ms": 232460
+        },
+        {
+          "word": "tide.",
+          "start_ms": 232460,
+          "end_ms": 232780
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Across China and around the globe, 'sponge city' projects—from Hangzhou's historic Xixi Wetland to Shenzhen's mangrove parks and London's urban wetland centres—are restoring marshes right inside metropolitan borders, turning former concrete drainage ditches into lush boardwalk parks where commuters watch kingfishers dive at lunchtime while quietly shielding neighbourhoods from summer downpours.",
+      "start_ms": 233760,
+      "end_ms": 260780,
+      "words": [
+        {
+          "word": "Across",
+          "start_ms": 233760,
+          "end_ms": 233860
+        },
+        {
+          "word": "China",
+          "start_ms": 233860,
+          "end_ms": 234260
+        },
+        {
+          "word": "and",
+          "start_ms": 234260,
+          "end_ms": 234680
+        },
+        {
+          "word": "around",
+          "start_ms": 234680,
+          "end_ms": 234920
+        },
+        {
+          "word": "the",
+          "start_ms": 234920,
+          "end_ms": 235080
+        },
+        {
+          "word": "globe,",
+          "start_ms": 235080,
+          "end_ms": 235520
+        },
+        {
+          "word": "'sponge",
+          "start_ms": 236140,
+          "end_ms": 236160
+        },
+        {
+          "word": "city'",
+          "start_ms": 236140,
+          "end_ms": 236720
+        },
+        {
+          "word": "projects—from",
+          "start_ms": 237640,
+          "end_ms": 237740
+        },
+        {
+          "word": "Hangzhou's",
+          "start_ms": 237740,
+          "end_ms": 238560
+        },
+        {
+          "word": "historic",
+          "start_ms": 238560,
+          "end_ms": 238860
+        },
+        {
+          "word": "Xixi",
+          "start_ms": 238860,
+          "end_ms": 239580
+        },
+        {
+          "word": "Wetland",
+          "start_ms": 239580,
+          "end_ms": 239960
+        },
+        {
+          "word": "to",
+          "start_ms": 240400,
+          "end_ms": 240500
+        },
+        {
+          "word": "Shenzhen's",
+          "start_ms": 240500,
+          "end_ms": 241200
+        },
+        {
+          "word": "mangrove",
+          "start_ms": 241200,
+          "end_ms": 241740
+        },
+        {
+          "word": "parks",
+          "start_ms": 241820,
+          "end_ms": 241960
+        },
+        {
+          "word": "and",
+          "start_ms": 242620,
+          "end_ms": 242720
+        },
+        {
+          "word": "London's",
+          "start_ms": 242720,
+          "end_ms": 243320
+        },
+        {
+          "word": "urban",
+          "start_ms": 243320,
+          "end_ms": 243640
+        },
+        {
+          "word": "wetland",
+          "start_ms": 243640,
+          "end_ms": 244200
+        },
+        {
+          "word": "centres—are",
+          "start_ms": 244200,
+          "end_ms": 245380
+        },
+        {
+          "word": "restoring",
+          "start_ms": 245380,
+          "end_ms": 245760
+        },
+        {
+          "word": "marshes",
+          "start_ms": 245760,
+          "end_ms": 246440
+        },
+        {
+          "word": "right",
+          "start_ms": 246440,
+          "end_ms": 246840
+        },
+        {
+          "word": "inside",
+          "start_ms": 246840,
+          "end_ms": 247260
+        },
+        {
+          "word": "metropolitan",
+          "start_ms": 247260,
+          "end_ms": 247920
+        },
+        {
+          "word": "borders,",
+          "start_ms": 247920,
+          "end_ms": 248740
+        },
+        {
+          "word": "turning",
+          "start_ms": 249440,
+          "end_ms": 249660
+        },
+        {
+          "word": "former",
+          "start_ms": 249660,
+          "end_ms": 250000
+        },
+        {
+          "word": "concrete",
+          "start_ms": 250000,
+          "end_ms": 250480
+        },
+        {
+          "word": "drainage",
+          "start_ms": 250480,
+          "end_ms": 250960
+        },
+        {
+          "word": "ditches",
+          "start_ms": 250960,
+          "end_ms": 251740
+        },
+        {
+          "word": "into",
+          "start_ms": 252120,
+          "end_ms": 252220
+        },
+        {
+          "word": "lush",
+          "start_ms": 252220,
+          "end_ms": 252580
+        },
+        {
+          "word": "boardwalk",
+          "start_ms": 252580,
+          "end_ms": 253360
+        },
+        {
+          "word": "parks",
+          "start_ms": 253360,
+          "end_ms": 253780
+        },
+        {
+          "word": "where",
+          "start_ms": 253780,
+          "end_ms": 254640
+        },
+        {
+          "word": "commuters",
+          "start_ms": 254640,
+          "end_ms": 254840
+        },
+        {
+          "word": "watch",
+          "start_ms": 254840,
+          "end_ms": 255400
+        },
+        {
+          "word": "kingfishers",
+          "start_ms": 255400,
+          "end_ms": 256160
+        },
+        {
+          "word": "dive",
+          "start_ms": 256160,
+          "end_ms": 256520
+        },
+        {
+          "word": "at",
+          "start_ms": 256520,
+          "end_ms": 256820
+        },
+        {
+          "word": "lunchtime",
+          "start_ms": 256820,
+          "end_ms": 257320
+        },
+        {
+          "word": "while",
+          "start_ms": 257320,
+          "end_ms": 257920
+        },
+        {
+          "word": "quietly",
+          "start_ms": 257920,
+          "end_ms": 258280
+        },
+        {
+          "word": "shielding",
+          "start_ms": 258280,
+          "end_ms": 258820
+        },
+        {
+          "word": "neighbourhoods",
+          "start_ms": 258820,
+          "end_ms": 259360
+        },
+        {
+          "word": "from",
+          "start_ms": 259360,
+          "end_ms": 260060
+        },
+        {
+          "word": "summer",
+          "start_ms": 260060,
+          "end_ms": 260360
+        },
+        {
+          "word": "downpours.",
+          "start_ms": 260360,
+          "end_ms": 260780
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Wetlands also quietly sustain human livelihoods and food tables across every continent.",
+      "start_ms": 262440,
+      "end_ms": 269010,
+      "words": [
+        {
+          "word": "Wetlands",
+          "start_ms": 262440,
+          "end_ms": 262800
+        },
+        {
+          "word": "also",
+          "start_ms": 262800,
+          "end_ms": 263180
+        },
+        {
+          "word": "quietly",
+          "start_ms": 263180,
+          "end_ms": 263860
+        },
+        {
+          "word": "sustain",
+          "start_ms": 263860,
+          "end_ms": 264500
+        },
+        {
+          "word": "human",
+          "start_ms": 264500,
+          "end_ms": 265020
+        },
+        {
+          "word": "livelihoods",
+          "start_ms": 265020,
+          "end_ms": 266020
+        },
+        {
+          "word": "and",
+          "start_ms": 266240,
+          "end_ms": 266340
+        },
+        {
+          "word": "food",
+          "start_ms": 266340,
+          "end_ms": 266660
+        },
+        {
+          "word": "tables",
+          "start_ms": 266660,
+          "end_ms": 267080
+        },
+        {
+          "word": "across",
+          "start_ms": 267180,
+          "end_ms": 267520
+        },
+        {
+          "word": "every",
+          "start_ms": 267520,
+          "end_ms": 267960
+        },
+        {
+          "word": "continent.",
+          "start_ms": 267960,
+          "end_ms": 269010
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 9,
+      "text": "Coastal estuaries and salt marshes act as calm, nutrient-rich nurseries for young shrimp, crabs, oysters, and commercially vital ocean fish before they venture out into deeper waters.",
+      "start_ms": 269840,
+      "end_ms": 283160,
+      "words": [
+        {
+          "word": "Coastal",
+          "start_ms": 269840,
+          "end_ms": 270100
+        },
+        {
+          "word": "estuaries",
+          "start_ms": 270100,
+          "end_ms": 270860
+        },
+        {
+          "word": "and",
+          "start_ms": 270860,
+          "end_ms": 271460
+        },
+        {
+          "word": "salt",
+          "start_ms": 271460,
+          "end_ms": 271780
+        },
+        {
+          "word": "marshes",
+          "start_ms": 271780,
+          "end_ms": 272320
+        },
+        {
+          "word": "act",
+          "start_ms": 272320,
+          "end_ms": 272920
+        },
+        {
+          "word": "as",
+          "start_ms": 272920,
+          "end_ms": 273140
+        },
+        {
+          "word": "calm,",
+          "start_ms": 273140,
+          "end_ms": 274040
+        },
+        {
+          "word": "nutrient-rich",
+          "start_ms": 274260,
+          "end_ms": 274840
+        },
+        {
+          "word": "nurseries",
+          "start_ms": 274840,
+          "end_ms": 275620
+        },
+        {
+          "word": "for",
+          "start_ms": 275620,
+          "end_ms": 275800
+        },
+        {
+          "word": "young",
+          "start_ms": 275800,
+          "end_ms": 275980
+        },
+        {
+          "word": "shrimp,",
+          "start_ms": 275980,
+          "end_ms": 276520
+        },
+        {
+          "word": "crabs,",
+          "start_ms": 276740,
+          "end_ms": 277260
+        },
+        {
+          "word": "oysters,",
+          "start_ms": 277560,
+          "end_ms": 278320
+        },
+        {
+          "word": "and",
+          "start_ms": 278320,
+          "end_ms": 278340
+        },
+        {
+          "word": "commercially",
+          "start_ms": 278340,
+          "end_ms": 278900
+        },
+        {
+          "word": "vital",
+          "start_ms": 278900,
+          "end_ms": 279260
+        },
+        {
+          "word": "ocean",
+          "start_ms": 279260,
+          "end_ms": 279700
+        },
+        {
+          "word": "fish",
+          "start_ms": 279700,
+          "end_ms": 280140
+        },
+        {
+          "word": "before",
+          "start_ms": 280140,
+          "end_ms": 280940
+        },
+        {
+          "word": "they",
+          "start_ms": 280940,
+          "end_ms": 281120
+        },
+        {
+          "word": "venture",
+          "start_ms": 281120,
+          "end_ms": 281440
+        },
+        {
+          "word": "out",
+          "start_ms": 281440,
+          "end_ms": 281760
+        },
+        {
+          "word": "into",
+          "start_ms": 281760,
+          "end_ms": 282020
+        },
+        {
+          "word": "deeper",
+          "start_ms": 282020,
+          "end_ms": 282360
+        },
+        {
+          "word": "waters.",
+          "start_ms": 282360,
+          "end_ms": 283160
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Inland floodplains fertilise traditional rice paddies, supply reeds for weaving and thatched roofs, and recharge underground aquifers that rural wells rely on all year long.",
+      "start_ms": 284440,
+      "end_ms": 295800,
+      "words": [
+        {
+          "word": "Inland",
+          "start_ms": 284440,
+          "end_ms": 284680
+        },
+        {
+          "word": "floodplains",
+          "start_ms": 284680,
+          "end_ms": 285460
+        },
+        {
+          "word": "fertilise",
+          "start_ms": 285480,
+          "end_ms": 286320
+        },
+        {
+          "word": "traditional",
+          "start_ms": 286320,
+          "end_ms": 286760
+        },
+        {
+          "word": "rice",
+          "start_ms": 286760,
+          "end_ms": 287060
+        },
+        {
+          "word": "paddies,",
+          "start_ms": 287060,
+          "end_ms": 287460
+        },
+        {
+          "word": "supply",
+          "start_ms": 288200,
+          "end_ms": 288320
+        },
+        {
+          "word": "reeds",
+          "start_ms": 288720,
+          "end_ms": 288820
+        },
+        {
+          "word": "for",
+          "start_ms": 288820,
+          "end_ms": 288940
+        },
+        {
+          "word": "weaving",
+          "start_ms": 288940,
+          "end_ms": 289180
+        },
+        {
+          "word": "and",
+          "start_ms": 289180,
+          "end_ms": 289600
+        },
+        {
+          "word": "thatched",
+          "start_ms": 289600,
+          "end_ms": 290020
+        },
+        {
+          "word": "roofs,",
+          "start_ms": 290020,
+          "end_ms": 290500
+        },
+        {
+          "word": "and",
+          "start_ms": 290860,
+          "end_ms": 290960
+        },
+        {
+          "word": "recharge",
+          "start_ms": 290960,
+          "end_ms": 291300
+        },
+        {
+          "word": "underground",
+          "start_ms": 291300,
+          "end_ms": 291960
+        },
+        {
+          "word": "aquifers",
+          "start_ms": 291960,
+          "end_ms": 292960
+        },
+        {
+          "word": "that",
+          "start_ms": 292960,
+          "end_ms": 293240
+        },
+        {
+          "word": "rural",
+          "start_ms": 293240,
+          "end_ms": 293460
+        },
+        {
+          "word": "wells",
+          "start_ms": 293460,
+          "end_ms": 293880
+        },
+        {
+          "word": "rely",
+          "start_ms": 293880,
+          "end_ms": 294260
+        },
+        {
+          "word": "on",
+          "start_ms": 294260,
+          "end_ms": 294660
+        },
+        {
+          "word": "all",
+          "start_ms": 294660,
+          "end_ms": 295140
+        },
+        {
+          "word": "year",
+          "start_ms": 295140,
+          "end_ms": 295380
+        },
+        {
+          "word": "long.",
+          "start_ms": 295380,
+          "end_ms": 295800
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "Wait—what about the old worry that wetlands only breed swarms of mosquitoes?",
+      "start_ms": 297680,
+      "end_ms": 303690,
+      "words": [
+        {
+          "word": "Wait—what",
+          "start_ms": 297680,
+          "end_ms": 298580
+        },
+        {
+          "word": "about",
+          "start_ms": 298580,
+          "end_ms": 298740
+        },
+        {
+          "word": "the",
+          "start_ms": 298740,
+          "end_ms": 298880
+        },
+        {
+          "word": "old",
+          "start_ms": 298880,
+          "end_ms": 299140
+        },
+        {
+          "word": "worry",
+          "start_ms": 299140,
+          "end_ms": 299500
+        },
+        {
+          "word": "that",
+          "start_ms": 299500,
+          "end_ms": 299880
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 299960,
+          "end_ms": 300160
+        },
+        {
+          "word": "only",
+          "start_ms": 300160,
+          "end_ms": 300820
+        },
+        {
+          "word": "breed",
+          "start_ms": 300820,
+          "end_ms": 301220
+        },
+        {
+          "word": "swarms",
+          "start_ms": 301220,
+          "end_ms": 301900
+        },
+        {
+          "word": "of",
+          "start_ms": 301900,
+          "end_ms": 302040
+        },
+        {
+          "word": "mosquitoes?",
+          "start_ms": 302040,
+          "end_ms": 303690
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Ecologists point out an ironic twist: stagnant rainwater sitting inside discarded tyres, clogged gutters, or bare concrete puddles breeds far more pest mosquitoes than a healthy natural marsh—because a balanced wetland teems with mosquito-eating dragonflies, diving beetles, frogs, swallows, and tiny surface fish that keep biting insects naturally under control.",
+      "start_ms": 304040,
+      "end_ms": 329840,
+      "words": [
+        {
+          "word": "Ecologists",
+          "start_ms": 304040,
+          "end_ms": 304420
+        },
+        {
+          "word": "point",
+          "start_ms": 304420,
+          "end_ms": 304880
+        },
+        {
+          "word": "out",
+          "start_ms": 304880,
+          "end_ms": 305140
+        },
+        {
+          "word": "an",
+          "start_ms": 305140,
+          "end_ms": 305340
+        },
+        {
+          "word": "ironic",
+          "start_ms": 305340,
+          "end_ms": 305560
+        },
+        {
+          "word": "twist:",
+          "start_ms": 305560,
+          "end_ms": 306460
+        },
+        {
+          "word": "stagnant",
+          "start_ms": 307300,
+          "end_ms": 307580
+        },
+        {
+          "word": "rainwater",
+          "start_ms": 307580,
+          "end_ms": 308260
+        },
+        {
+          "word": "sitting",
+          "start_ms": 308280,
+          "end_ms": 308620
+        },
+        {
+          "word": "inside",
+          "start_ms": 308620,
+          "end_ms": 309160
+        },
+        {
+          "word": "discarded",
+          "start_ms": 309160,
+          "end_ms": 309460
+        },
+        {
+          "word": "tyres,",
+          "start_ms": 309460,
+          "end_ms": 310700
+        },
+        {
+          "word": "clogged",
+          "start_ms": 310940,
+          "end_ms": 311180
+        },
+        {
+          "word": "gutters,",
+          "start_ms": 311180,
+          "end_ms": 311800
+        },
+        {
+          "word": "or",
+          "start_ms": 312100,
+          "end_ms": 312200
+        },
+        {
+          "word": "bare",
+          "start_ms": 312200,
+          "end_ms": 312420
+        },
+        {
+          "word": "concrete",
+          "start_ms": 312420,
+          "end_ms": 312960
+        },
+        {
+          "word": "puddles",
+          "start_ms": 312960,
+          "end_ms": 313600
+        },
+        {
+          "word": "breeds",
+          "start_ms": 313660,
+          "end_ms": 313880
+        },
+        {
+          "word": "far",
+          "start_ms": 313880,
+          "end_ms": 314420
+        },
+        {
+          "word": "more",
+          "start_ms": 314420,
+          "end_ms": 314680
+        },
+        {
+          "word": "pest",
+          "start_ms": 314680,
+          "end_ms": 314940
+        },
+        {
+          "word": "mosquitoes",
+          "start_ms": 314940,
+          "end_ms": 315380
+        },
+        {
+          "word": "than",
+          "start_ms": 315380,
+          "end_ms": 316120
+        },
+        {
+          "word": "a",
+          "start_ms": 316120,
+          "end_ms": 316200
+        },
+        {
+          "word": "healthy",
+          "start_ms": 316200,
+          "end_ms": 316500
+        },
+        {
+          "word": "natural",
+          "start_ms": 316560,
+          "end_ms": 316920
+        },
+        {
+          "word": "marsh—because",
+          "start_ms": 316920,
+          "end_ms": 318380
+        },
+        {
+          "word": "a",
+          "start_ms": 318380,
+          "end_ms": 318480
+        },
+        {
+          "word": "balanced",
+          "start_ms": 318480,
+          "end_ms": 318860
+        },
+        {
+          "word": "wetland",
+          "start_ms": 318860,
+          "end_ms": 319420
+        },
+        {
+          "word": "teems",
+          "start_ms": 319900,
+          "end_ms": 320300
+        },
+        {
+          "word": "with",
+          "start_ms": 320300,
+          "end_ms": 320500
+        },
+        {
+          "word": "mosquito-eating",
+          "start_ms": 320500,
+          "end_ms": 321300
+        },
+        {
+          "word": "dragonflies,",
+          "start_ms": 321300,
+          "end_ms": 321960
+        },
+        {
+          "word": "diving",
+          "start_ms": 322700,
+          "end_ms": 323080
+        },
+        {
+          "word": "beetles,",
+          "start_ms": 323080,
+          "end_ms": 323720
+        },
+        {
+          "word": "frogs,",
+          "start_ms": 323940,
+          "end_ms": 324900
+        },
+        {
+          "word": "swallows,",
+          "start_ms": 324900,
+          "end_ms": 325360
+        },
+        {
+          "word": "and",
+          "start_ms": 325720,
+          "end_ms": 325780
+        },
+        {
+          "word": "tiny",
+          "start_ms": 325780,
+          "end_ms": 326040
+        },
+        {
+          "word": "surface",
+          "start_ms": 326040,
+          "end_ms": 326500
+        },
+        {
+          "word": "fish",
+          "start_ms": 326500,
+          "end_ms": 326960
+        },
+        {
+          "word": "that",
+          "start_ms": 326960,
+          "end_ms": 327340
+        },
+        {
+          "word": "keep",
+          "start_ms": 327340,
+          "end_ms": 327460
+        },
+        {
+          "word": "biting",
+          "start_ms": 327460,
+          "end_ms": 327760
+        },
+        {
+          "word": "insects",
+          "start_ms": 327760,
+          "end_ms": 328220
+        },
+        {
+          "word": "naturally",
+          "start_ms": 328220,
+          "end_ms": 328840
+        },
+        {
+          "word": "under",
+          "start_ms": 328840,
+          "end_ms": 329240
+        },
+        {
+          "word": "control.",
+          "start_ms": 329240,
+          "end_ms": 329840
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 11,
+      "text": "That is why international treaties like the Ramsar Convention—and local community volunteers pulling plastic out of neighbourhood reed beds every weekend—treat every remaining marsh as irreplaceable civic infrastructure.",
+      "start_ms": 331380,
+      "end_ms": 344240,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 331380,
+          "end_ms": 331400
+        },
+        {
+          "word": "is",
+          "start_ms": 331380,
+          "end_ms": 331500
+        },
+        {
+          "word": "why",
+          "start_ms": 331500,
+          "end_ms": 331720
+        },
+        {
+          "word": "international",
+          "start_ms": 331720,
+          "end_ms": 332140
+        },
+        {
+          "word": "treaties",
+          "start_ms": 332140,
+          "end_ms": 332800
+        },
+        {
+          "word": "like",
+          "start_ms": 332800,
+          "end_ms": 333380
+        },
+        {
+          "word": "the",
+          "start_ms": 333380,
+          "end_ms": 333520
+        },
+        {
+          "word": "Ramsar",
+          "start_ms": 333520,
+          "end_ms": 334040
+        },
+        {
+          "word": "Convention—and",
+          "start_ms": 334040,
+          "end_ms": 335180
+        },
+        {
+          "word": "local",
+          "start_ms": 335180,
+          "end_ms": 335400
+        },
+        {
+          "word": "community",
+          "start_ms": 335400,
+          "end_ms": 335800
+        },
+        {
+          "word": "volunteers",
+          "start_ms": 335800,
+          "end_ms": 336220
+        },
+        {
+          "word": "pulling",
+          "start_ms": 336220,
+          "end_ms": 337040
+        },
+        {
+          "word": "plastic",
+          "start_ms": 337040,
+          "end_ms": 337540
+        },
+        {
+          "word": "out",
+          "start_ms": 337540,
+          "end_ms": 337820
+        },
+        {
+          "word": "of",
+          "start_ms": 337820,
+          "end_ms": 337920
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 337920,
+          "end_ms": 338280
+        },
+        {
+          "word": "reed",
+          "start_ms": 338280,
+          "end_ms": 338700
+        },
+        {
+          "word": "beds",
+          "start_ms": 338700,
+          "end_ms": 338880
+        },
+        {
+          "word": "every",
+          "start_ms": 338880,
+          "end_ms": 339200
+        },
+        {
+          "word": "weekend—treat",
+          "start_ms": 339240,
+          "end_ms": 340400
+        },
+        {
+          "word": "every",
+          "start_ms": 340400,
+          "end_ms": 340700
+        },
+        {
+          "word": "remaining",
+          "start_ms": 340700,
+          "end_ms": 341240
+        },
+        {
+          "word": "marsh",
+          "start_ms": 341240,
+          "end_ms": 341560
+        },
+        {
+          "word": "as",
+          "start_ms": 341560,
+          "end_ms": 341920
+        },
+        {
+          "word": "irreplaceable",
+          "start_ms": 341920,
+          "end_ms": 342880
+        },
+        {
+          "word": "civic",
+          "start_ms": 342880,
+          "end_ms": 343220
+        },
+        {
+          "word": "infrastructure.",
+          "start_ms": 343220,
+          "end_ms": 344240
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 12,
+      "text": "Protecting a neighbourhood marsh or coastal mudflat is never merely a favour to ducks and frogs—it is practical, everyday insurance for every household living downstream.",
+      "start_ms": 345640,
+      "end_ms": 356580,
+      "words": [
+        {
+          "word": "Protecting",
+          "start_ms": 345640,
+          "end_ms": 346060
+        },
+        {
+          "word": "a",
+          "start_ms": 346060,
+          "end_ms": 346160
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 346160,
+          "end_ms": 346460
+        },
+        {
+          "word": "marsh",
+          "start_ms": 346460,
+          "end_ms": 346940
+        },
+        {
+          "word": "or",
+          "start_ms": 346940,
+          "end_ms": 347300
+        },
+        {
+          "word": "coastal",
+          "start_ms": 347300,
+          "end_ms": 347580
+        },
+        {
+          "word": "mudflat",
+          "start_ms": 347580,
+          "end_ms": 348200
+        },
+        {
+          "word": "is",
+          "start_ms": 348600,
+          "end_ms": 348700
+        },
+        {
+          "word": "never",
+          "start_ms": 348700,
+          "end_ms": 349000
+        },
+        {
+          "word": "merely",
+          "start_ms": 349000,
+          "end_ms": 349380
+        },
+        {
+          "word": "a",
+          "start_ms": 349380,
+          "end_ms": 349660
+        },
+        {
+          "word": "favour",
+          "start_ms": 349660,
+          "end_ms": 349920
+        },
+        {
+          "word": "to",
+          "start_ms": 349920,
+          "end_ms": 350160
+        },
+        {
+          "word": "ducks",
+          "start_ms": 350160,
+          "end_ms": 350440
+        },
+        {
+          "word": "and",
+          "start_ms": 350440,
+          "end_ms": 350780
+        },
+        {
+          "word": "frogs—it",
+          "start_ms": 350780,
+          "end_ms": 352020
+        },
+        {
+          "word": "is",
+          "start_ms": 352020,
+          "end_ms": 352100
+        },
+        {
+          "word": "practical,",
+          "start_ms": 352100,
+          "end_ms": 352850
+        },
+        {
+          "word": "everyday",
+          "start_ms": 353200,
+          "end_ms": 353700
+        },
+        {
+          "word": "insurance",
+          "start_ms": 353700,
+          "end_ms": 354180
+        },
+        {
+          "word": "for",
+          "start_ms": 354180,
+          "end_ms": 354500
+        },
+        {
+          "word": "every",
+          "start_ms": 354500,
+          "end_ms": 354780
+        },
+        {
+          "word": "household",
+          "start_ms": 354940,
+          "end_ms": 355480
+        },
+        {
+          "word": "living",
+          "start_ms": 355480,
+          "end_ms": 355820
+        },
+        {
+          "word": "downstream.",
+          "start_ms": 355820,
+          "end_ms": 356580
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 13,
+      "text": "A muddy marsh may never look as dramatic on a postcard as a snow-capped volcano.",
+      "start_ms": 358120,
+      "end_ms": 362740,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 358120,
+          "end_ms": 358140
+        },
+        {
+          "word": "muddy",
+          "start_ms": 358140,
+          "end_ms": 358320
+        },
+        {
+          "word": "marsh",
+          "start_ms": 358320,
+          "end_ms": 358680
+        },
+        {
+          "word": "may",
+          "start_ms": 358680,
+          "end_ms": 359140
+        },
+        {
+          "word": "never",
+          "start_ms": 359140,
+          "end_ms": 359380
+        },
+        {
+          "word": "look",
+          "start_ms": 359380,
+          "end_ms": 359620
+        },
+        {
+          "word": "as",
+          "start_ms": 359620,
+          "end_ms": 359740
+        },
+        {
+          "word": "dramatic",
+          "start_ms": 359740,
+          "end_ms": 360020
+        },
+        {
+          "word": "on",
+          "start_ms": 360020,
+          "end_ms": 360440
+        },
+        {
+          "word": "a",
+          "start_ms": 360440,
+          "end_ms": 360500
+        },
+        {
+          "word": "postcard",
+          "start_ms": 360500,
+          "end_ms": 361040
+        },
+        {
+          "word": "as",
+          "start_ms": 361040,
+          "end_ms": 361280
+        },
+        {
+          "word": "a",
+          "start_ms": 361280,
+          "end_ms": 361400
+        },
+        {
+          "word": "snow-capped",
+          "start_ms": 361400,
+          "end_ms": 362000
+        },
+        {
+          "word": "volcano.",
+          "start_ms": 362000,
+          "end_ms": 362740
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 13,
+      "text": "Yet the next time you cross a boardwalk smelling of damp reeds and hearing frogs chorus at dusk, tip your hat to that quiet expanse of water and mud—it is filtering our water, calming our storms, locking away carbon, and keeping the living world stitched together.",
+      "start_ms": 363620,
+      "end_ms": 381980,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 363620,
+          "end_ms": 363740
+        },
+        {
+          "word": "the",
+          "start_ms": 363740,
+          "end_ms": 363900
+        },
+        {
+          "word": "next",
+          "start_ms": 363900,
+          "end_ms": 364080
+        },
+        {
+          "word": "time",
+          "start_ms": 364080,
+          "end_ms": 364440
+        },
+        {
+          "word": "you",
+          "start_ms": 364440,
+          "end_ms": 364600
+        },
+        {
+          "word": "cross",
+          "start_ms": 364600,
+          "end_ms": 364800
+        },
+        {
+          "word": "a",
+          "start_ms": 364800,
+          "end_ms": 365020
+        },
+        {
+          "word": "boardwalk",
+          "start_ms": 365020,
+          "end_ms": 365480
+        },
+        {
+          "word": "smelling",
+          "start_ms": 365480,
+          "end_ms": 365980
+        },
+        {
+          "word": "of",
+          "start_ms": 365980,
+          "end_ms": 366300
+        },
+        {
+          "word": "damp",
+          "start_ms": 366300,
+          "end_ms": 366540
+        },
+        {
+          "word": "reeds",
+          "start_ms": 366540,
+          "end_ms": 367280
+        },
+        {
+          "word": "and",
+          "start_ms": 367280,
+          "end_ms": 367400
+        },
+        {
+          "word": "hearing",
+          "start_ms": 367400,
+          "end_ms": 367620
+        },
+        {
+          "word": "frogs",
+          "start_ms": 367620,
+          "end_ms": 367980
+        },
+        {
+          "word": "chorus",
+          "start_ms": 367980,
+          "end_ms": 368520
+        },
+        {
+          "word": "at",
+          "start_ms": 368520,
+          "end_ms": 368840
+        },
+        {
+          "word": "dusk,",
+          "start_ms": 368840,
+          "end_ms": 369200
+        },
+        {
+          "word": "tip",
+          "start_ms": 370040,
+          "end_ms": 370100
+        },
+        {
+          "word": "your",
+          "start_ms": 370100,
+          "end_ms": 370300
+        },
+        {
+          "word": "hat",
+          "start_ms": 370300,
+          "end_ms": 370620
+        },
+        {
+          "word": "to",
+          "start_ms": 370620,
+          "end_ms": 371040
+        },
+        {
+          "word": "that",
+          "start_ms": 371040,
+          "end_ms": 371160
+        },
+        {
+          "word": "quiet",
+          "start_ms": 371160,
+          "end_ms": 371500
+        },
+        {
+          "word": "expanse",
+          "start_ms": 371500,
+          "end_ms": 372220
+        },
+        {
+          "word": "of",
+          "start_ms": 372220,
+          "end_ms": 372400
+        },
+        {
+          "word": "water",
+          "start_ms": 372400,
+          "end_ms": 372720
+        },
+        {
+          "word": "and",
+          "start_ms": 372720,
+          "end_ms": 372880
+        },
+        {
+          "word": "mud—it",
+          "start_ms": 374340,
+          "end_ms": 374440
+        },
+        {
+          "word": "is",
+          "start_ms": 374440,
+          "end_ms": 374560
+        },
+        {
+          "word": "filtering",
+          "start_ms": 374560,
+          "end_ms": 374840
+        },
+        {
+          "word": "our",
+          "start_ms": 374840,
+          "end_ms": 375300
+        },
+        {
+          "word": "water,",
+          "start_ms": 375300,
+          "end_ms": 376000
+        },
+        {
+          "word": "calming",
+          "start_ms": 376460,
+          "end_ms": 376640
+        },
+        {
+          "word": "our",
+          "start_ms": 376640,
+          "end_ms": 376920
+        },
+        {
+          "word": "storms,",
+          "start_ms": 376920,
+          "end_ms": 377620
+        },
+        {
+          "word": "locking",
+          "start_ms": 378200,
+          "end_ms": 378320
+        },
+        {
+          "word": "away",
+          "start_ms": 378320,
+          "end_ms": 378620
+        },
+        {
+          "word": "carbon,",
+          "start_ms": 378620,
+          "end_ms": 379180
+        },
+        {
+          "word": "and",
+          "start_ms": 379640,
+          "end_ms": 379740
+        },
+        {
+          "word": "keeping",
+          "start_ms": 379740,
+          "end_ms": 379980
+        },
+        {
+          "word": "the",
+          "start_ms": 379980,
+          "end_ms": 380280
+        },
+        {
+          "word": "living",
+          "start_ms": 380280,
+          "end_ms": 380560
+        },
+        {
+          "word": "world",
+          "start_ms": 380560,
+          "end_ms": 380880
+        },
+        {
+          "word": "stitched",
+          "start_ms": 380880,
+          "end_ms": 381560
+        },
+        {
+          "word": "together.",
+          "start_ms": 381560,
+          "end_ms": 381980
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 13,
+      "text": "Save the marsh, and the marsh quietly saves the city right back.",
+      "start_ms": 383400,
+      "end_ms": 387120,
+      "words": [
+        {
+          "word": "Save",
+          "start_ms": 383400,
+          "end_ms": 383580
+        },
+        {
+          "word": "the",
+          "start_ms": 383580,
+          "end_ms": 383740
+        },
+        {
+          "word": "marsh,",
+          "start_ms": 383740,
+          "end_ms": 384220
+        },
+        {
+          "word": "and",
+          "start_ms": 384500,
+          "end_ms": 384760
+        },
+        {
+          "word": "the",
+          "start_ms": 385880,
+          "end_ms": 385900
+        },
+        {
+          "word": "marsh",
+          "start_ms": 385880,
+          "end_ms": 385900
+        },
+        {
+          "word": "quietly",
+          "start_ms": 385880,
+          "end_ms": 385900
+        },
+        {
+          "word": "saves",
+          "start_ms": 385880,
+          "end_ms": 386320
+        },
+        {
+          "word": "the",
+          "start_ms": 386320,
+          "end_ms": 386460
+        },
+        {
+          "word": "city",
+          "start_ms": 386460,
+          "end_ms": 386760
+        },
+        {
+          "word": "right",
+          "start_ms": 386760,
+          "end_ms": 387000
+        },
+        {
+          "word": "back.",
+          "start_ms": 387000,
+          "end_ms": 387120
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 13,
+      "text": "Every preserved reed bed is a quiet shield for generations ahead.",
+      "start_ms": 388700,
+      "end_ms": 392600,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 388700,
+          "end_ms": 388760
+        },
+        {
+          "word": "preserved",
+          "start_ms": 388760,
+          "end_ms": 389200
+        },
+        {
+          "word": "reed",
+          "start_ms": 389200,
+          "end_ms": 389620
+        },
+        {
+          "word": "bed",
+          "start_ms": 389620,
+          "end_ms": 389780
+        },
+        {
+          "word": "is",
+          "start_ms": 390320,
+          "end_ms": 390420
+        },
+        {
+          "word": "a",
+          "start_ms": 390420,
+          "end_ms": 390520
+        },
+        {
+          "word": "quiet",
+          "start_ms": 390520,
+          "end_ms": 390840
+        },
+        {
+          "word": "shield",
+          "start_ms": 390840,
+          "end_ms": 391320
+        },
+        {
+          "word": "for",
+          "start_ms": 391860,
+          "end_ms": 391960
+        },
+        {
+          "word": "generations",
+          "start_ms": 391960,
+          "end_ms": 392260
+        },
+        {
+          "word": "ahead.",
+          "start_ms": 392260,
+          "end_ms": 392600
+        }
+      ]
+    }
+  ]
+}

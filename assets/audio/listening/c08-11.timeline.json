@@ -1,0 +1,3638 @@
+{
+  "article_id": "C08-11",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "bf3ed80b807c1a780801ceacfdeb19cd4250bc86bfd12d675dfceaa923c6bad4",
+  "duration_ms": 304150,
+  "input_lufs": -21.91,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 33,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Making a Small Photo Album for a Friend",
+      "start_ms": 280,
+      "end_ms": 2400,
+      "words": [
+        {
+          "word": "Making",
+          "start_ms": 280,
+          "end_ms": 300
+        },
+        {
+          "word": "a",
+          "start_ms": 300,
+          "end_ms": 500
+        },
+        {
+          "word": "Small",
+          "start_ms": 500,
+          "end_ms": 800
+        },
+        {
+          "word": "Photo",
+          "start_ms": 800,
+          "end_ms": 1320
+        },
+        {
+          "word": "Album",
+          "start_ms": 1320,
+          "end_ms": 1680
+        },
+        {
+          "word": "for",
+          "start_ms": 1680,
+          "end_ms": 2020
+        },
+        {
+          "word": "a",
+          "start_ms": 2020,
+          "end_ms": 2140
+        },
+        {
+          "word": "Friend",
+          "start_ms": 2140,
+          "end_ms": 2400
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Open the photo gallery on your smartphone right now, and you probably carry five thousand—or fifteen thousand—pictures in your pocket.",
+      "start_ms": 3860,
+      "end_ms": 12820,
+      "words": [
+        {
+          "word": "Open",
+          "start_ms": 3860,
+          "end_ms": 4100
+        },
+        {
+          "word": "the",
+          "start_ms": 4100,
+          "end_ms": 4300
+        },
+        {
+          "word": "photo",
+          "start_ms": 4300,
+          "end_ms": 4580
+        },
+        {
+          "word": "gallery",
+          "start_ms": 4580,
+          "end_ms": 5040
+        },
+        {
+          "word": "on",
+          "start_ms": 5040,
+          "end_ms": 5420
+        },
+        {
+          "word": "your",
+          "start_ms": 5420,
+          "end_ms": 5540
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 5540,
+          "end_ms": 6000
+        },
+        {
+          "word": "right",
+          "start_ms": 6000,
+          "end_ms": 6320
+        },
+        {
+          "word": "now,",
+          "start_ms": 6320,
+          "end_ms": 6860
+        },
+        {
+          "word": "and",
+          "start_ms": 7100,
+          "end_ms": 7120
+        },
+        {
+          "word": "you",
+          "start_ms": 7120,
+          "end_ms": 7280
+        },
+        {
+          "word": "probably",
+          "start_ms": 7420,
+          "end_ms": 7640
+        },
+        {
+          "word": "carry",
+          "start_ms": 7640,
+          "end_ms": 8060
+        },
+        {
+          "word": "five",
+          "start_ms": 8060,
+          "end_ms": 8780
+        },
+        {
+          "word": "thousand—or",
+          "start_ms": 8780,
+          "end_ms": 9830
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 10300,
+          "end_ms": 10800
+        },
+        {
+          "word": "thousand—pictures",
+          "start_ms": 10840,
+          "end_ms": 12060
+        },
+        {
+          "word": "in",
+          "start_ms": 12060,
+          "end_ms": 12280
+        },
+        {
+          "word": "your",
+          "start_ms": 12280,
+          "end_ms": 12360
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 12360,
+          "end_ms": 12820
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Holidays, café coffees, blurry sunsets, screenshots of bus timetables, and twenty nearly identical tries of the exact same group selfie.",
+      "start_ms": 13720,
+      "end_ms": 24860,
+      "words": [
+        {
+          "word": "Holidays,",
+          "start_ms": 13720,
+          "end_ms": 14660
+        },
+        {
+          "word": "café",
+          "start_ms": 14840,
+          "end_ms": 14940
+        },
+        {
+          "word": "coffees,",
+          "start_ms": 14940,
+          "end_ms": 15980
+        },
+        {
+          "word": "blurry",
+          "start_ms": 16480,
+          "end_ms": 16640
+        },
+        {
+          "word": "sunsets,",
+          "start_ms": 16640,
+          "end_ms": 17640
+        },
+        {
+          "word": "screenshots",
+          "start_ms": 18000,
+          "end_ms": 18420
+        },
+        {
+          "word": "of",
+          "start_ms": 18420,
+          "end_ms": 18860
+        },
+        {
+          "word": "bus",
+          "start_ms": 18860,
+          "end_ms": 19080
+        },
+        {
+          "word": "timetables,",
+          "start_ms": 19080,
+          "end_ms": 20080
+        },
+        {
+          "word": "and",
+          "start_ms": 20540,
+          "end_ms": 20640
+        },
+        {
+          "word": "twenty",
+          "start_ms": 20640,
+          "end_ms": 21160
+        },
+        {
+          "word": "nearly",
+          "start_ms": 21160,
+          "end_ms": 21600
+        },
+        {
+          "word": "identical",
+          "start_ms": 21600,
+          "end_ms": 22360
+        },
+        {
+          "word": "tries",
+          "start_ms": 22360,
+          "end_ms": 22860
+        },
+        {
+          "word": "of",
+          "start_ms": 22860,
+          "end_ms": 23160
+        },
+        {
+          "word": "the",
+          "start_ms": 23160,
+          "end_ms": 23300
+        },
+        {
+          "word": "exact",
+          "start_ms": 23300,
+          "end_ms": 23480
+        },
+        {
+          "word": "same",
+          "start_ms": 23500,
+          "end_ms": 24120
+        },
+        {
+          "word": "group",
+          "start_ms": 24120,
+          "end_ms": 24400
+        },
+        {
+          "word": "selfie.",
+          "start_ms": 24400,
+          "end_ms": 24860
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Yet ask yourself honestly: how often do you actually sit down with a friend and look back through those endless glowing squares?",
+      "start_ms": 26040,
+      "end_ms": 34250,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 26040,
+          "end_ms": 26160
+        },
+        {
+          "word": "ask",
+          "start_ms": 26160,
+          "end_ms": 26800
+        },
+        {
+          "word": "yourself",
+          "start_ms": 26800,
+          "end_ms": 27080
+        },
+        {
+          "word": "honestly:",
+          "start_ms": 27080,
+          "end_ms": 27620
+        },
+        {
+          "word": "how",
+          "start_ms": 28520,
+          "end_ms": 28720
+        },
+        {
+          "word": "often",
+          "start_ms": 28720,
+          "end_ms": 29120
+        },
+        {
+          "word": "do",
+          "start_ms": 29120,
+          "end_ms": 29300
+        },
+        {
+          "word": "you",
+          "start_ms": 29300,
+          "end_ms": 29400
+        },
+        {
+          "word": "actually",
+          "start_ms": 29400,
+          "end_ms": 29880
+        },
+        {
+          "word": "sit",
+          "start_ms": 29980,
+          "end_ms": 30240
+        },
+        {
+          "word": "down",
+          "start_ms": 30240,
+          "end_ms": 30580
+        },
+        {
+          "word": "with",
+          "start_ms": 30580,
+          "end_ms": 30740
+        },
+        {
+          "word": "a",
+          "start_ms": 30740,
+          "end_ms": 30820
+        },
+        {
+          "word": "friend",
+          "start_ms": 30820,
+          "end_ms": 31120
+        },
+        {
+          "word": "and",
+          "start_ms": 31120,
+          "end_ms": 31580
+        },
+        {
+          "word": "look",
+          "start_ms": 31580,
+          "end_ms": 31820
+        },
+        {
+          "word": "back",
+          "start_ms": 31820,
+          "end_ms": 32120
+        },
+        {
+          "word": "through",
+          "start_ms": 32120,
+          "end_ms": 32460
+        },
+        {
+          "word": "those",
+          "start_ms": 32460,
+          "end_ms": 32640
+        },
+        {
+          "word": "endless",
+          "start_ms": 32640,
+          "end_ms": 33060
+        },
+        {
+          "word": "glowing",
+          "start_ms": 33060,
+          "end_ms": 33400
+        },
+        {
+          "word": "squares?",
+          "start_ms": 33400,
+          "end_ms": 34250
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "When everything is saved automatically in the cloud, somehow almost nothing feels truly kept.",
+      "start_ms": 35460,
+      "end_ms": 41140,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 35460,
+          "end_ms": 35560
+        },
+        {
+          "word": "everything",
+          "start_ms": 35560,
+          "end_ms": 35880
+        },
+        {
+          "word": "is",
+          "start_ms": 35880,
+          "end_ms": 36080
+        },
+        {
+          "word": "saved",
+          "start_ms": 36080,
+          "end_ms": 36440
+        },
+        {
+          "word": "automatically",
+          "start_ms": 36440,
+          "end_ms": 36820
+        },
+        {
+          "word": "in",
+          "start_ms": 36820,
+          "end_ms": 37240
+        },
+        {
+          "word": "the",
+          "start_ms": 37240,
+          "end_ms": 37320
+        },
+        {
+          "word": "cloud,",
+          "start_ms": 37320,
+          "end_ms": 37800
+        },
+        {
+          "word": "somehow",
+          "start_ms": 38380,
+          "end_ms": 38620
+        },
+        {
+          "word": "almost",
+          "start_ms": 38620,
+          "end_ms": 39160
+        },
+        {
+          "word": "nothing",
+          "start_ms": 39160,
+          "end_ms": 39740
+        },
+        {
+          "word": "feels",
+          "start_ms": 39740,
+          "end_ms": 40100
+        },
+        {
+          "word": "truly",
+          "start_ms": 40100,
+          "end_ms": 40660
+        },
+        {
+          "word": "kept.",
+          "start_ms": 40660,
+          "end_ms": 41140
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "That is why making a small, physical photo album for a close friend—barely thirty printed pictures tucked inside a linen-bound book—still hits harder than almost any expensive shop-bought gift.",
+      "start_ms": 42320,
+      "end_ms": 55080,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 42320,
+          "end_ms": 42400
+        },
+        {
+          "word": "is",
+          "start_ms": 42400,
+          "end_ms": 42540
+        },
+        {
+          "word": "why",
+          "start_ms": 42540,
+          "end_ms": 42720
+        },
+        {
+          "word": "making",
+          "start_ms": 42720,
+          "end_ms": 43080
+        },
+        {
+          "word": "a",
+          "start_ms": 43080,
+          "end_ms": 43260
+        },
+        {
+          "word": "small,",
+          "start_ms": 43260,
+          "end_ms": 43710
+        },
+        {
+          "word": "physical",
+          "start_ms": 44440,
+          "end_ms": 44620
+        },
+        {
+          "word": "photo",
+          "start_ms": 44620,
+          "end_ms": 44980
+        },
+        {
+          "word": "album",
+          "start_ms": 44980,
+          "end_ms": 45280
+        },
+        {
+          "word": "for",
+          "start_ms": 45280,
+          "end_ms": 45560
+        },
+        {
+          "word": "a",
+          "start_ms": 45560,
+          "end_ms": 45660
+        },
+        {
+          "word": "close",
+          "start_ms": 45660,
+          "end_ms": 45840
+        },
+        {
+          "word": "friend—barely",
+          "start_ms": 45840,
+          "end_ms": 47140
+        },
+        {
+          "word": "thirty",
+          "start_ms": 47140,
+          "end_ms": 47620
+        },
+        {
+          "word": "printed",
+          "start_ms": 47620,
+          "end_ms": 48180
+        },
+        {
+          "word": "pictures",
+          "start_ms": 48180,
+          "end_ms": 48680
+        },
+        {
+          "word": "tucked",
+          "start_ms": 48680,
+          "end_ms": 49020
+        },
+        {
+          "word": "inside",
+          "start_ms": 49020,
+          "end_ms": 49460
+        },
+        {
+          "word": "a",
+          "start_ms": 49460,
+          "end_ms": 49760
+        },
+        {
+          "word": "linen-bound",
+          "start_ms": 49860,
+          "end_ms": 50240
+        },
+        {
+          "word": "book—still",
+          "start_ms": 50240,
+          "end_ms": 51340
+        },
+        {
+          "word": "hits",
+          "start_ms": 51400,
+          "end_ms": 51800
+        },
+        {
+          "word": "harder",
+          "start_ms": 51800,
+          "end_ms": 52100
+        },
+        {
+          "word": "than",
+          "start_ms": 52100,
+          "end_ms": 52460
+        },
+        {
+          "word": "almost",
+          "start_ms": 52460,
+          "end_ms": 52680
+        },
+        {
+          "word": "any",
+          "start_ms": 52680,
+          "end_ms": 53200
+        },
+        {
+          "word": "expensive",
+          "start_ms": 53200,
+          "end_ms": 53780
+        },
+        {
+          "word": "shop-bought",
+          "start_ms": 53780,
+          "end_ms": 54700
+        },
+        {
+          "word": "gift.",
+          "start_ms": 54700,
+          "end_ms": 55080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Wait—you do not need fancy scrapbooking supplies, glitter glue, or an art degree to make a small album look wonderfully thoughtful.",
+      "start_ms": 56400,
+      "end_ms": 63540,
+      "words": [
+        {
+          "word": "Wait—you",
+          "start_ms": 56400,
+          "end_ms": 57000
+        },
+        {
+          "word": "do",
+          "start_ms": 57000,
+          "end_ms": 57120
+        },
+        {
+          "word": "not",
+          "start_ms": 57120,
+          "end_ms": 57360
+        },
+        {
+          "word": "need",
+          "start_ms": 57360,
+          "end_ms": 57580
+        },
+        {
+          "word": "fancy",
+          "start_ms": 57580,
+          "end_ms": 57960
+        },
+        {
+          "word": "scrapbooking",
+          "start_ms": 57960,
+          "end_ms": 58780
+        },
+        {
+          "word": "supplies,",
+          "start_ms": 58780,
+          "end_ms": 59000
+        },
+        {
+          "word": "glitter",
+          "start_ms": 59060,
+          "end_ms": 59860
+        },
+        {
+          "word": "glue,",
+          "start_ms": 59900,
+          "end_ms": 60300
+        },
+        {
+          "word": "or",
+          "start_ms": 60760,
+          "end_ms": 60780
+        },
+        {
+          "word": "an",
+          "start_ms": 60760,
+          "end_ms": 60840
+        },
+        {
+          "word": "art",
+          "start_ms": 60840,
+          "end_ms": 61040
+        },
+        {
+          "word": "degree",
+          "start_ms": 61040,
+          "end_ms": 61320
+        },
+        {
+          "word": "to",
+          "start_ms": 61320,
+          "end_ms": 61520
+        },
+        {
+          "word": "make",
+          "start_ms": 61520,
+          "end_ms": 61640
+        },
+        {
+          "word": "a",
+          "start_ms": 61640,
+          "end_ms": 61760
+        },
+        {
+          "word": "small",
+          "start_ms": 61760,
+          "end_ms": 61980
+        },
+        {
+          "word": "album",
+          "start_ms": 61980,
+          "end_ms": 62500
+        },
+        {
+          "word": "look",
+          "start_ms": 62500,
+          "end_ms": 62700
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 62700,
+          "end_ms": 63040
+        },
+        {
+          "word": "thoughtful.",
+          "start_ms": 63040,
+          "end_ms": 63540
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "In fact, the finest handmade albums succeed because of quiet editing rather than noisy decoration.",
+      "start_ms": 64700,
+      "end_ms": 71170,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 64700,
+          "end_ms": 64720
+        },
+        {
+          "word": "fact,",
+          "start_ms": 64720,
+          "end_ms": 65580
+        },
+        {
+          "word": "the",
+          "start_ms": 65580,
+          "end_ms": 65600
+        },
+        {
+          "word": "finest",
+          "start_ms": 65600,
+          "end_ms": 66000
+        },
+        {
+          "word": "handmade",
+          "start_ms": 66000,
+          "end_ms": 66380
+        },
+        {
+          "word": "albums",
+          "start_ms": 66380,
+          "end_ms": 67000
+        },
+        {
+          "word": "succeed",
+          "start_ms": 67000,
+          "end_ms": 67520
+        },
+        {
+          "word": "because",
+          "start_ms": 67520,
+          "end_ms": 68040
+        },
+        {
+          "word": "of",
+          "start_ms": 68040,
+          "end_ms": 68180
+        },
+        {
+          "word": "quiet",
+          "start_ms": 68180,
+          "end_ms": 68440
+        },
+        {
+          "word": "editing",
+          "start_ms": 68480,
+          "end_ms": 69020
+        },
+        {
+          "word": "rather",
+          "start_ms": 69020,
+          "end_ms": 69480
+        },
+        {
+          "word": "than",
+          "start_ms": 69560,
+          "end_ms": 69740
+        },
+        {
+          "word": "noisy",
+          "start_ms": 69740,
+          "end_ms": 70020
+        },
+        {
+          "word": "decoration.",
+          "start_ms": 70020,
+          "end_ms": 71170
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Step One is the hardest and most rewarding part: ruthless selection.",
+      "start_ms": 71860,
+      "end_ms": 76100,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 71860,
+          "end_ms": 71880
+        },
+        {
+          "word": "One",
+          "start_ms": 71860,
+          "end_ms": 72140
+        },
+        {
+          "word": "is",
+          "start_ms": 72140,
+          "end_ms": 72360
+        },
+        {
+          "word": "the",
+          "start_ms": 72360,
+          "end_ms": 72500
+        },
+        {
+          "word": "hardest",
+          "start_ms": 72500,
+          "end_ms": 72780
+        },
+        {
+          "word": "and",
+          "start_ms": 72780,
+          "end_ms": 73300
+        },
+        {
+          "word": "most",
+          "start_ms": 73300,
+          "end_ms": 73500
+        },
+        {
+          "word": "rewarding",
+          "start_ms": 73500,
+          "end_ms": 73880
+        },
+        {
+          "word": "part:",
+          "start_ms": 73880,
+          "end_ms": 75380
+        },
+        {
+          "word": "ruthless",
+          "start_ms": 75380,
+          "end_ms": 75400
+        },
+        {
+          "word": "selection.",
+          "start_ms": 75400,
+          "end_ms": 76100
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Scroll back across the past year—or the past five years—of shared memories, and set yourself a strict ceiling of twenty-four to thirty-six prints.",
+      "start_ms": 77440,
+      "end_ms": 86040,
+      "words": [
+        {
+          "word": "Scroll",
+          "start_ms": 77440,
+          "end_ms": 77460
+        },
+        {
+          "word": "back",
+          "start_ms": 77440,
+          "end_ms": 77700
+        },
+        {
+          "word": "across",
+          "start_ms": 77700,
+          "end_ms": 78020
+        },
+        {
+          "word": "the",
+          "start_ms": 78020,
+          "end_ms": 78320
+        },
+        {
+          "word": "past",
+          "start_ms": 78320,
+          "end_ms": 78540
+        },
+        {
+          "word": "year—or",
+          "start_ms": 78540,
+          "end_ms": 79290
+        },
+        {
+          "word": "the",
+          "start_ms": 79520,
+          "end_ms": 79780
+        },
+        {
+          "word": "past",
+          "start_ms": 79820,
+          "end_ms": 79940
+        },
+        {
+          "word": "five",
+          "start_ms": 79940,
+          "end_ms": 80260
+        },
+        {
+          "word": "years—of",
+          "start_ms": 80260,
+          "end_ms": 80980
+        },
+        {
+          "word": "shared",
+          "start_ms": 80980,
+          "end_ms": 81240
+        },
+        {
+          "word": "memories,",
+          "start_ms": 81240,
+          "end_ms": 81900
+        },
+        {
+          "word": "and",
+          "start_ms": 82320,
+          "end_ms": 82420
+        },
+        {
+          "word": "set",
+          "start_ms": 82420,
+          "end_ms": 82640
+        },
+        {
+          "word": "yourself",
+          "start_ms": 82640,
+          "end_ms": 82980
+        },
+        {
+          "word": "a",
+          "start_ms": 82980,
+          "end_ms": 83160
+        },
+        {
+          "word": "strict",
+          "start_ms": 83160,
+          "end_ms": 83420
+        },
+        {
+          "word": "ceiling",
+          "start_ms": 83420,
+          "end_ms": 83780
+        },
+        {
+          "word": "of",
+          "start_ms": 83780,
+          "end_ms": 84100
+        },
+        {
+          "word": "twenty-four",
+          "start_ms": 84360,
+          "end_ms": 84800
+        },
+        {
+          "word": "to",
+          "start_ms": 84940,
+          "end_ms": 85040
+        },
+        {
+          "word": "thirty-six",
+          "start_ms": 85040,
+          "end_ms": 85600
+        },
+        {
+          "word": "prints.",
+          "start_ms": 85600,
+          "end_ms": 86040
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Why keep it small?",
+      "start_ms": 86840,
+      "end_ms": 87720,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 86840,
+          "end_ms": 86940
+        },
+        {
+          "word": "keep",
+          "start_ms": 86940,
+          "end_ms": 87140
+        },
+        {
+          "word": "it",
+          "start_ms": 87140,
+          "end_ms": 87260
+        },
+        {
+          "word": "small?",
+          "start_ms": 87260,
+          "end_ms": 87720
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Because limits force you to pick the photographs that truly carry a pulse.",
+      "start_ms": 88300,
+      "end_ms": 92410,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 88300,
+          "end_ms": 88460
+        },
+        {
+          "word": "limits",
+          "start_ms": 88460,
+          "end_ms": 88680
+        },
+        {
+          "word": "force",
+          "start_ms": 88680,
+          "end_ms": 89060
+        },
+        {
+          "word": "you",
+          "start_ms": 89060,
+          "end_ms": 89320
+        },
+        {
+          "word": "to",
+          "start_ms": 89320,
+          "end_ms": 89400
+        },
+        {
+          "word": "pick",
+          "start_ms": 89400,
+          "end_ms": 89540
+        },
+        {
+          "word": "the",
+          "start_ms": 89600,
+          "end_ms": 89700
+        },
+        {
+          "word": "photographs",
+          "start_ms": 89880,
+          "end_ms": 90120
+        },
+        {
+          "word": "that",
+          "start_ms": 90120,
+          "end_ms": 90460
+        },
+        {
+          "word": "truly",
+          "start_ms": 90600,
+          "end_ms": 90860
+        },
+        {
+          "word": "carry",
+          "start_ms": 90860,
+          "end_ms": 91400
+        },
+        {
+          "word": "a",
+          "start_ms": 91400,
+          "end_ms": 91560
+        },
+        {
+          "word": "pulse.",
+          "start_ms": 91560,
+          "end_ms": 92410
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Here is a quiet curator's secret: skip the stiff, posed smiles where everyone stares straight at the lens saying 'cheese.'",
+      "start_ms": 93000,
+      "end_ms": 99680,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 93000,
+          "end_ms": 93060
+        },
+        {
+          "word": "is",
+          "start_ms": 93060,
+          "end_ms": 93200
+        },
+        {
+          "word": "a",
+          "start_ms": 93200,
+          "end_ms": 93300
+        },
+        {
+          "word": "quiet",
+          "start_ms": 93300,
+          "end_ms": 93600
+        },
+        {
+          "word": "curator's",
+          "start_ms": 93600,
+          "end_ms": 94260
+        },
+        {
+          "word": "secret:",
+          "start_ms": 94260,
+          "end_ms": 94560
+        },
+        {
+          "word": "skip",
+          "start_ms": 95540,
+          "end_ms": 95560
+        },
+        {
+          "word": "the",
+          "start_ms": 95540,
+          "end_ms": 95760
+        },
+        {
+          "word": "stiff,",
+          "start_ms": 95760,
+          "end_ms": 95980
+        },
+        {
+          "word": "posed",
+          "start_ms": 96340,
+          "end_ms": 96440
+        },
+        {
+          "word": "smiles",
+          "start_ms": 96440,
+          "end_ms": 96860
+        },
+        {
+          "word": "where",
+          "start_ms": 96860,
+          "end_ms": 97180
+        },
+        {
+          "word": "everyone",
+          "start_ms": 97180,
+          "end_ms": 97520
+        },
+        {
+          "word": "stares",
+          "start_ms": 97520,
+          "end_ms": 97840
+        },
+        {
+          "word": "straight",
+          "start_ms": 97840,
+          "end_ms": 98240
+        },
+        {
+          "word": "at",
+          "start_ms": 98240,
+          "end_ms": 98380
+        },
+        {
+          "word": "the",
+          "start_ms": 98380,
+          "end_ms": 98480
+        },
+        {
+          "word": "lens",
+          "start_ms": 98480,
+          "end_ms": 98720
+        },
+        {
+          "word": "saying",
+          "start_ms": 98720,
+          "end_ms": 99060
+        },
+        {
+          "word": "'cheese.'",
+          "start_ms": 99060,
+          "end_ms": 99680
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Hunt instead for the in-between frames—your friend laughing mid-sentence with wind blowing hair across her eyes, two muddy pairs of hiking boots resting side by side outside a mountain hut, the lopsided birthday cake you baked during a power cut, or a quiet sunlit window from the train you took together.",
+      "start_ms": 100540,
+      "end_ms": 119110,
+      "words": [
+        {
+          "word": "Hunt",
+          "start_ms": 100540,
+          "end_ms": 100560
+        },
+        {
+          "word": "instead",
+          "start_ms": 100540,
+          "end_ms": 100980
+        },
+        {
+          "word": "for",
+          "start_ms": 100980,
+          "end_ms": 101240
+        },
+        {
+          "word": "the",
+          "start_ms": 101240,
+          "end_ms": 101360
+        },
+        {
+          "word": "in-between",
+          "start_ms": 101360,
+          "end_ms": 101900
+        },
+        {
+          "word": "frames—your",
+          "start_ms": 101920,
+          "end_ms": 103360
+        },
+        {
+          "word": "friend",
+          "start_ms": 103360,
+          "end_ms": 103640
+        },
+        {
+          "word": "laughing",
+          "start_ms": 103640,
+          "end_ms": 104020
+        },
+        {
+          "word": "mid-sentence",
+          "start_ms": 104130,
+          "end_ms": 104980
+        },
+        {
+          "word": "with",
+          "start_ms": 104980,
+          "end_ms": 105180
+        },
+        {
+          "word": "wind",
+          "start_ms": 105180,
+          "end_ms": 105400
+        },
+        {
+          "word": "blowing",
+          "start_ms": 105400,
+          "end_ms": 105820
+        },
+        {
+          "word": "hair",
+          "start_ms": 105820,
+          "end_ms": 106160
+        },
+        {
+          "word": "across",
+          "start_ms": 106160,
+          "end_ms": 106460
+        },
+        {
+          "word": "her",
+          "start_ms": 106460,
+          "end_ms": 106720
+        },
+        {
+          "word": "eyes,",
+          "start_ms": 106720,
+          "end_ms": 107100
+        },
+        {
+          "word": "two",
+          "start_ms": 107760,
+          "end_ms": 107860
+        },
+        {
+          "word": "muddy",
+          "start_ms": 107860,
+          "end_ms": 108100
+        },
+        {
+          "word": "pairs",
+          "start_ms": 108100,
+          "end_ms": 108460
+        },
+        {
+          "word": "of",
+          "start_ms": 108460,
+          "end_ms": 108720
+        },
+        {
+          "word": "hiking",
+          "start_ms": 108720,
+          "end_ms": 108960
+        },
+        {
+          "word": "boots",
+          "start_ms": 108960,
+          "end_ms": 109280
+        },
+        {
+          "word": "resting",
+          "start_ms": 109520,
+          "end_ms": 109620
+        },
+        {
+          "word": "side",
+          "start_ms": 109620,
+          "end_ms": 110080
+        },
+        {
+          "word": "by",
+          "start_ms": 110080,
+          "end_ms": 110320
+        },
+        {
+          "word": "side",
+          "start_ms": 110320,
+          "end_ms": 110660
+        },
+        {
+          "word": "outside",
+          "start_ms": 110660,
+          "end_ms": 110900
+        },
+        {
+          "word": "a",
+          "start_ms": 110900,
+          "end_ms": 110920
+        },
+        {
+          "word": "mountain",
+          "start_ms": 110900,
+          "end_ms": 111300
+        },
+        {
+          "word": "hut,",
+          "start_ms": 111300,
+          "end_ms": 111720
+        },
+        {
+          "word": "the",
+          "start_ms": 112540,
+          "end_ms": 112640
+        },
+        {
+          "word": "lopsided",
+          "start_ms": 112640,
+          "end_ms": 113080
+        },
+        {
+          "word": "birthday",
+          "start_ms": 113080,
+          "end_ms": 113420
+        },
+        {
+          "word": "cake",
+          "start_ms": 113420,
+          "end_ms": 113820
+        },
+        {
+          "word": "you",
+          "start_ms": 113820,
+          "end_ms": 114060
+        },
+        {
+          "word": "baked",
+          "start_ms": 114060,
+          "end_ms": 114240
+        },
+        {
+          "word": "during",
+          "start_ms": 114240,
+          "end_ms": 114540
+        },
+        {
+          "word": "a",
+          "start_ms": 114540,
+          "end_ms": 114720
+        },
+        {
+          "word": "power",
+          "start_ms": 114720,
+          "end_ms": 114880
+        },
+        {
+          "word": "cut,",
+          "start_ms": 114880,
+          "end_ms": 115220
+        },
+        {
+          "word": "or",
+          "start_ms": 115940,
+          "end_ms": 116060
+        },
+        {
+          "word": "a",
+          "start_ms": 116060,
+          "end_ms": 116100
+        },
+        {
+          "word": "quiet",
+          "start_ms": 116100,
+          "end_ms": 116380
+        },
+        {
+          "word": "sunlit",
+          "start_ms": 116380,
+          "end_ms": 117020
+        },
+        {
+          "word": "window",
+          "start_ms": 117020,
+          "end_ms": 117380
+        },
+        {
+          "word": "from",
+          "start_ms": 117380,
+          "end_ms": 117700
+        },
+        {
+          "word": "the",
+          "start_ms": 117720,
+          "end_ms": 117840
+        },
+        {
+          "word": "train",
+          "start_ms": 117840,
+          "end_ms": 118100
+        },
+        {
+          "word": "you",
+          "start_ms": 118100,
+          "end_ms": 118300
+        },
+        {
+          "word": "took",
+          "start_ms": 118300,
+          "end_ms": 118460
+        },
+        {
+          "word": "together.",
+          "start_ms": 118460,
+          "end_ms": 119110
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Those unguarded scraps unlock real memories ten times faster than formal portraits.",
+      "start_ms": 119760,
+      "end_ms": 124690,
+      "words": [
+        {
+          "word": "Those",
+          "start_ms": 119760,
+          "end_ms": 119780
+        },
+        {
+          "word": "unguarded",
+          "start_ms": 119760,
+          "end_ms": 120340
+        },
+        {
+          "word": "scraps",
+          "start_ms": 120340,
+          "end_ms": 120660
+        },
+        {
+          "word": "unlock",
+          "start_ms": 120660,
+          "end_ms": 121100
+        },
+        {
+          "word": "real",
+          "start_ms": 121100,
+          "end_ms": 121540
+        },
+        {
+          "word": "memories",
+          "start_ms": 121540,
+          "end_ms": 121940
+        },
+        {
+          "word": "ten",
+          "start_ms": 121940,
+          "end_ms": 122320
+        },
+        {
+          "word": "times",
+          "start_ms": 122320,
+          "end_ms": 122700
+        },
+        {
+          "word": "faster",
+          "start_ms": 122700,
+          "end_ms": 123040
+        },
+        {
+          "word": "than",
+          "start_ms": 123040,
+          "end_ms": 123520
+        },
+        {
+          "word": "formal",
+          "start_ms": 123520,
+          "end_ms": 123740
+        },
+        {
+          "word": "portraits.",
+          "start_ms": 123740,
+          "end_ms": 124690
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Step Two is choosing your paper and print style.",
+      "start_ms": 125540,
+      "end_ms": 127740,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 125540,
+          "end_ms": 125560
+        },
+        {
+          "word": "Two",
+          "start_ms": 125540,
+          "end_ms": 125800
+        },
+        {
+          "word": "is",
+          "start_ms": 125800,
+          "end_ms": 125980
+        },
+        {
+          "word": "choosing",
+          "start_ms": 125980,
+          "end_ms": 126220
+        },
+        {
+          "word": "your",
+          "start_ms": 126220,
+          "end_ms": 126460
+        },
+        {
+          "word": "paper",
+          "start_ms": 126460,
+          "end_ms": 126760
+        },
+        {
+          "word": "and",
+          "start_ms": 126780,
+          "end_ms": 126980
+        },
+        {
+          "word": "print",
+          "start_ms": 126980,
+          "end_ms": 127140
+        },
+        {
+          "word": "style.",
+          "start_ms": 127140,
+          "end_ms": 127740
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Matte photographic paper—soft and low-glare—feels warm beneath fingertips and refuses to show fingerprints, unlike shiny glossy prints.",
+      "start_ms": 128680,
+      "end_ms": 137660,
+      "words": [
+        {
+          "word": "Matte",
+          "start_ms": 128680,
+          "end_ms": 128840
+        },
+        {
+          "word": "photographic",
+          "start_ms": 128840,
+          "end_ms": 129200
+        },
+        {
+          "word": "paper—soft",
+          "start_ms": 129200,
+          "end_ms": 130460
+        },
+        {
+          "word": "and",
+          "start_ms": 130460,
+          "end_ms": 130860
+        },
+        {
+          "word": "low-glare—feels",
+          "start_ms": 130860,
+          "end_ms": 132280
+        },
+        {
+          "word": "warm",
+          "start_ms": 132280,
+          "end_ms": 132760
+        },
+        {
+          "word": "beneath",
+          "start_ms": 132760,
+          "end_ms": 133080
+        },
+        {
+          "word": "fingertips",
+          "start_ms": 133080,
+          "end_ms": 133480
+        },
+        {
+          "word": "and",
+          "start_ms": 133480,
+          "end_ms": 134100
+        },
+        {
+          "word": "refuses",
+          "start_ms": 134100,
+          "end_ms": 134420
+        },
+        {
+          "word": "to",
+          "start_ms": 134420,
+          "end_ms": 134740
+        },
+        {
+          "word": "show",
+          "start_ms": 134740,
+          "end_ms": 134940
+        },
+        {
+          "word": "fingerprints,",
+          "start_ms": 134940,
+          "end_ms": 135720
+        },
+        {
+          "word": "unlike",
+          "start_ms": 135880,
+          "end_ms": 136000
+        },
+        {
+          "word": "shiny",
+          "start_ms": 136000,
+          "end_ms": 136400
+        },
+        {
+          "word": "glossy",
+          "start_ms": 136400,
+          "end_ms": 136660
+        },
+        {
+          "word": "prints.",
+          "start_ms": 136660,
+          "end_ms": 137660
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Printing photographs with a clean five-millimetre white border immediately gives even casual phone snapshots the calm, timeless look of vintage film postcards.",
+      "start_ms": 138140,
+      "end_ms": 149760,
+      "words": [
+        {
+          "word": "Printing",
+          "start_ms": 138140,
+          "end_ms": 138160
+        },
+        {
+          "word": "photographs",
+          "start_ms": 138140,
+          "end_ms": 138540
+        },
+        {
+          "word": "with",
+          "start_ms": 138540,
+          "end_ms": 139060
+        },
+        {
+          "word": "a",
+          "start_ms": 139060,
+          "end_ms": 139160
+        },
+        {
+          "word": "clean",
+          "start_ms": 139300,
+          "end_ms": 139480
+        },
+        {
+          "word": "five-millimetre",
+          "start_ms": 139480,
+          "end_ms": 140980
+        },
+        {
+          "word": "white",
+          "start_ms": 140980,
+          "end_ms": 141220
+        },
+        {
+          "word": "border",
+          "start_ms": 141220,
+          "end_ms": 141600
+        },
+        {
+          "word": "immediately",
+          "start_ms": 141600,
+          "end_ms": 142500
+        },
+        {
+          "word": "gives",
+          "start_ms": 142500,
+          "end_ms": 143100
+        },
+        {
+          "word": "even",
+          "start_ms": 143100,
+          "end_ms": 143580
+        },
+        {
+          "word": "casual",
+          "start_ms": 143580,
+          "end_ms": 144120
+        },
+        {
+          "word": "phone",
+          "start_ms": 144120,
+          "end_ms": 144560
+        },
+        {
+          "word": "snapshots",
+          "start_ms": 144560,
+          "end_ms": 145160
+        },
+        {
+          "word": "the",
+          "start_ms": 145160,
+          "end_ms": 145960
+        },
+        {
+          "word": "calm,",
+          "start_ms": 145960,
+          "end_ms": 146920
+        },
+        {
+          "word": "timeless",
+          "start_ms": 146920,
+          "end_ms": 147280
+        },
+        {
+          "word": "look",
+          "start_ms": 147380,
+          "end_ms": 147640
+        },
+        {
+          "word": "of",
+          "start_ms": 147920,
+          "end_ms": 148020
+        },
+        {
+          "word": "vintage",
+          "start_ms": 148020,
+          "end_ms": 148340
+        },
+        {
+          "word": "film",
+          "start_ms": 148340,
+          "end_ms": 148860
+        },
+        {
+          "word": "postcards.",
+          "start_ms": 148860,
+          "end_ms": 149760
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Step Three is sequencing—turning a random stack of prints into a gentle visual story.",
+      "start_ms": 151080,
+      "end_ms": 157340,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 151080,
+          "end_ms": 151100
+        },
+        {
+          "word": "Three",
+          "start_ms": 151080,
+          "end_ms": 151480
+        },
+        {
+          "word": "is",
+          "start_ms": 151480,
+          "end_ms": 152020
+        },
+        {
+          "word": "sequencing—turning",
+          "start_ms": 152020,
+          "end_ms": 153860
+        },
+        {
+          "word": "a",
+          "start_ms": 153860,
+          "end_ms": 153940
+        },
+        {
+          "word": "random",
+          "start_ms": 153940,
+          "end_ms": 154280
+        },
+        {
+          "word": "stack",
+          "start_ms": 154280,
+          "end_ms": 154660
+        },
+        {
+          "word": "of",
+          "start_ms": 154660,
+          "end_ms": 154860
+        },
+        {
+          "word": "prints",
+          "start_ms": 154860,
+          "end_ms": 155100
+        },
+        {
+          "word": "into",
+          "start_ms": 155100,
+          "end_ms": 155600
+        },
+        {
+          "word": "a",
+          "start_ms": 155600,
+          "end_ms": 155760
+        },
+        {
+          "word": "gentle",
+          "start_ms": 155760,
+          "end_ms": 156120
+        },
+        {
+          "word": "visual",
+          "start_ms": 156120,
+          "end_ms": 156520
+        },
+        {
+          "word": "story.",
+          "start_ms": 156520,
+          "end_ms": 157340
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Spread all thirty photographs across your dining table before gluing a single one down.",
+      "start_ms": 158360,
+      "end_ms": 163100,
+      "words": [
+        {
+          "word": "Spread",
+          "start_ms": 158360,
+          "end_ms": 158500
+        },
+        {
+          "word": "all",
+          "start_ms": 158500,
+          "end_ms": 158900
+        },
+        {
+          "word": "thirty",
+          "start_ms": 158900,
+          "end_ms": 159240
+        },
+        {
+          "word": "photographs",
+          "start_ms": 159240,
+          "end_ms": 159720
+        },
+        {
+          "word": "across",
+          "start_ms": 159720,
+          "end_ms": 160240
+        },
+        {
+          "word": "your",
+          "start_ms": 160240,
+          "end_ms": 160540
+        },
+        {
+          "word": "dining",
+          "start_ms": 160540,
+          "end_ms": 160740
+        },
+        {
+          "word": "table",
+          "start_ms": 160740,
+          "end_ms": 161200
+        },
+        {
+          "word": "before",
+          "start_ms": 161480,
+          "end_ms": 161580
+        },
+        {
+          "word": "gluing",
+          "start_ms": 161580,
+          "end_ms": 162020
+        },
+        {
+          "word": "a",
+          "start_ms": 162020,
+          "end_ms": 162120
+        },
+        {
+          "word": "single",
+          "start_ms": 162120,
+          "end_ms": 162340
+        },
+        {
+          "word": "one",
+          "start_ms": 162340,
+          "end_ms": 162680
+        },
+        {
+          "word": "down.",
+          "start_ms": 162680,
+          "end_ms": 163100
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Group them not strictly by calendar date, but by colour, season, and pacing.",
+      "start_ms": 164060,
+      "end_ms": 169310,
+      "words": [
+        {
+          "word": "Group",
+          "start_ms": 164060,
+          "end_ms": 164100
+        },
+        {
+          "word": "them",
+          "start_ms": 164100,
+          "end_ms": 164340
+        },
+        {
+          "word": "not",
+          "start_ms": 164340,
+          "end_ms": 164620
+        },
+        {
+          "word": "strictly",
+          "start_ms": 164620,
+          "end_ms": 165020
+        },
+        {
+          "word": "by",
+          "start_ms": 165020,
+          "end_ms": 165340
+        },
+        {
+          "word": "calendar",
+          "start_ms": 165340,
+          "end_ms": 165740
+        },
+        {
+          "word": "date,",
+          "start_ms": 165740,
+          "end_ms": 166100
+        },
+        {
+          "word": "but",
+          "start_ms": 166640,
+          "end_ms": 166660
+        },
+        {
+          "word": "by",
+          "start_ms": 166660,
+          "end_ms": 166860
+        },
+        {
+          "word": "colour,",
+          "start_ms": 166860,
+          "end_ms": 167940
+        },
+        {
+          "word": "season,",
+          "start_ms": 167940,
+          "end_ms": 168200
+        },
+        {
+          "word": "and",
+          "start_ms": 168580,
+          "end_ms": 168660
+        },
+        {
+          "word": "pacing.",
+          "start_ms": 168660,
+          "end_ms": 169310
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "Pair a wide misty landscape on the left page with a close-up of two steaming mugs on the right.",
+      "start_ms": 170420,
+      "end_ms": 176480,
+      "words": [
+        {
+          "word": "Pair",
+          "start_ms": 170420,
+          "end_ms": 170440
+        },
+        {
+          "word": "a",
+          "start_ms": 170420,
+          "end_ms": 170620
+        },
+        {
+          "word": "wide",
+          "start_ms": 170620,
+          "end_ms": 170980
+        },
+        {
+          "word": "misty",
+          "start_ms": 170980,
+          "end_ms": 171800
+        },
+        {
+          "word": "landscape",
+          "start_ms": 171800,
+          "end_ms": 172200
+        },
+        {
+          "word": "on",
+          "start_ms": 172200,
+          "end_ms": 172540
+        },
+        {
+          "word": "the",
+          "start_ms": 172540,
+          "end_ms": 172640
+        },
+        {
+          "word": "left",
+          "start_ms": 172640,
+          "end_ms": 172820
+        },
+        {
+          "word": "page",
+          "start_ms": 172820,
+          "end_ms": 173160
+        },
+        {
+          "word": "with",
+          "start_ms": 173680,
+          "end_ms": 173780
+        },
+        {
+          "word": "a",
+          "start_ms": 173780,
+          "end_ms": 173880
+        },
+        {
+          "word": "close-up",
+          "start_ms": 173880,
+          "end_ms": 174460
+        },
+        {
+          "word": "of",
+          "start_ms": 174460,
+          "end_ms": 174800
+        },
+        {
+          "word": "two",
+          "start_ms": 174880,
+          "end_ms": 174980
+        },
+        {
+          "word": "steaming",
+          "start_ms": 174980,
+          "end_ms": 175520
+        },
+        {
+          "word": "mugs",
+          "start_ms": 175520,
+          "end_ms": 175920
+        },
+        {
+          "word": "on",
+          "start_ms": 175980,
+          "end_ms": 176120
+        },
+        {
+          "word": "the",
+          "start_ms": 176120,
+          "end_ms": 176200
+        },
+        {
+          "word": "right.",
+          "start_ms": 176200,
+          "end_ms": 176480
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 7,
+      "text": "Let one special, funny photograph stand totally alone on a crisp page surrounded by generous empty paper so the eye pauses and smiles.",
+      "start_ms": 177480,
+      "end_ms": 187670,
+      "words": [
+        {
+          "word": "Let",
+          "start_ms": 177480,
+          "end_ms": 177500
+        },
+        {
+          "word": "one",
+          "start_ms": 177480,
+          "end_ms": 177760
+        },
+        {
+          "word": "special,",
+          "start_ms": 177760,
+          "end_ms": 178260
+        },
+        {
+          "word": "funny",
+          "start_ms": 178920,
+          "end_ms": 178960
+        },
+        {
+          "word": "photograph",
+          "start_ms": 178960,
+          "end_ms": 179260
+        },
+        {
+          "word": "stand",
+          "start_ms": 179260,
+          "end_ms": 179800
+        },
+        {
+          "word": "totally",
+          "start_ms": 179800,
+          "end_ms": 180300
+        },
+        {
+          "word": "alone",
+          "start_ms": 180300,
+          "end_ms": 180720
+        },
+        {
+          "word": "on",
+          "start_ms": 180720,
+          "end_ms": 181120
+        },
+        {
+          "word": "a",
+          "start_ms": 181120,
+          "end_ms": 181200
+        },
+        {
+          "word": "crisp",
+          "start_ms": 181300,
+          "end_ms": 181400
+        },
+        {
+          "word": "page",
+          "start_ms": 181400,
+          "end_ms": 181860
+        },
+        {
+          "word": "surrounded",
+          "start_ms": 181860,
+          "end_ms": 182560
+        },
+        {
+          "word": "by",
+          "start_ms": 182560,
+          "end_ms": 183000
+        },
+        {
+          "word": "generous",
+          "start_ms": 183000,
+          "end_ms": 183440
+        },
+        {
+          "word": "empty",
+          "start_ms": 183440,
+          "end_ms": 183920
+        },
+        {
+          "word": "paper",
+          "start_ms": 183920,
+          "end_ms": 184480
+        },
+        {
+          "word": "so",
+          "start_ms": 185020,
+          "end_ms": 185120
+        },
+        {
+          "word": "the",
+          "start_ms": 185120,
+          "end_ms": 185260
+        },
+        {
+          "word": "eye",
+          "start_ms": 185260,
+          "end_ms": 185500
+        },
+        {
+          "word": "pauses",
+          "start_ms": 185500,
+          "end_ms": 186060
+        },
+        {
+          "word": "and",
+          "start_ms": 186060,
+          "end_ms": 186520
+        },
+        {
+          "word": "smiles.",
+          "start_ms": 186520,
+          "end_ms": 187670
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "Step Four adds the magic no digital folder ever matches: tiny handwritten notes in plain pencil or dark ink tucked right underneath each image.",
+      "start_ms": 188560,
+      "end_ms": 199080,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 188560,
+          "end_ms": 188580
+        },
+        {
+          "word": "Four",
+          "start_ms": 188560,
+          "end_ms": 188940
+        },
+        {
+          "word": "adds",
+          "start_ms": 188940,
+          "end_ms": 189520
+        },
+        {
+          "word": "the",
+          "start_ms": 189520,
+          "end_ms": 189760
+        },
+        {
+          "word": "magic",
+          "start_ms": 189760,
+          "end_ms": 190180
+        },
+        {
+          "word": "no",
+          "start_ms": 190180,
+          "end_ms": 190540
+        },
+        {
+          "word": "digital",
+          "start_ms": 190540,
+          "end_ms": 191020
+        },
+        {
+          "word": "folder",
+          "start_ms": 191020,
+          "end_ms": 191400
+        },
+        {
+          "word": "ever",
+          "start_ms": 191400,
+          "end_ms": 191800
+        },
+        {
+          "word": "matches:",
+          "start_ms": 191800,
+          "end_ms": 192440
+        },
+        {
+          "word": "tiny",
+          "start_ms": 193100,
+          "end_ms": 193260
+        },
+        {
+          "word": "handwritten",
+          "start_ms": 193260,
+          "end_ms": 193960
+        },
+        {
+          "word": "notes",
+          "start_ms": 193960,
+          "end_ms": 194460
+        },
+        {
+          "word": "in",
+          "start_ms": 194460,
+          "end_ms": 195020
+        },
+        {
+          "word": "plain",
+          "start_ms": 195160,
+          "end_ms": 195260
+        },
+        {
+          "word": "pencil",
+          "start_ms": 195260,
+          "end_ms": 195620
+        },
+        {
+          "word": "or",
+          "start_ms": 195620,
+          "end_ms": 196140
+        },
+        {
+          "word": "dark",
+          "start_ms": 196140,
+          "end_ms": 196340
+        },
+        {
+          "word": "ink",
+          "start_ms": 196340,
+          "end_ms": 196660
+        },
+        {
+          "word": "tucked",
+          "start_ms": 197200,
+          "end_ms": 197300
+        },
+        {
+          "word": "right",
+          "start_ms": 197300,
+          "end_ms": 197780
+        },
+        {
+          "word": "underneath",
+          "start_ms": 197780,
+          "end_ms": 198100
+        },
+        {
+          "word": "each",
+          "start_ms": 198100,
+          "end_ms": 198560
+        },
+        {
+          "word": "image.",
+          "start_ms": 198560,
+          "end_ms": 199080
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 8,
+      "text": "Skip heavy speeches—write concrete micro-details only the two of you remember: 'Rainstorm at 4 p.m.—still worth the wet socks,' 'The waiter who gave us free dumplings,' or simply the exact date and street corner.",
+      "start_ms": 199760,
+      "end_ms": 214360,
+      "words": [
+        {
+          "word": "Skip",
+          "start_ms": 199760,
+          "end_ms": 200000
+        },
+        {
+          "word": "heavy",
+          "start_ms": 200000,
+          "end_ms": 200240
+        },
+        {
+          "word": "speeches—write",
+          "start_ms": 200240,
+          "end_ms": 201380
+        },
+        {
+          "word": "concrete",
+          "start_ms": 201380,
+          "end_ms": 202000
+        },
+        {
+          "word": "micro-details",
+          "start_ms": 202310,
+          "end_ms": 202860
+        },
+        {
+          "word": "only",
+          "start_ms": 202860,
+          "end_ms": 203760
+        },
+        {
+          "word": "the",
+          "start_ms": 203760,
+          "end_ms": 203960
+        },
+        {
+          "word": "two",
+          "start_ms": 203960,
+          "end_ms": 204180
+        },
+        {
+          "word": "of",
+          "start_ms": 204180,
+          "end_ms": 204360
+        },
+        {
+          "word": "you",
+          "start_ms": 204360,
+          "end_ms": 204480
+        },
+        {
+          "word": "remember:",
+          "start_ms": 204480,
+          "end_ms": 204980
+        },
+        {
+          "word": "'Rainstorm",
+          "start_ms": 205920,
+          "end_ms": 206240
+        },
+        {
+          "word": "at",
+          "start_ms": 206240,
+          "end_ms": 206520
+        },
+        {
+          "word": "4",
+          "start_ms": 206700,
+          "end_ms": 206760
+        },
+        {
+          "word": "p.m.—still",
+          "start_ms": 206760,
+          "end_ms": 207780
+        },
+        {
+          "word": "worth",
+          "start_ms": 207780,
+          "end_ms": 208060
+        },
+        {
+          "word": "the",
+          "start_ms": 208060,
+          "end_ms": 208260
+        },
+        {
+          "word": "wet",
+          "start_ms": 208260,
+          "end_ms": 208400
+        },
+        {
+          "word": "socks,'",
+          "start_ms": 208400,
+          "end_ms": 208980
+        },
+        {
+          "word": "'The",
+          "start_ms": 209560,
+          "end_ms": 209660
+        },
+        {
+          "word": "waiter",
+          "start_ms": 209660,
+          "end_ms": 209860
+        },
+        {
+          "word": "who",
+          "start_ms": 209860,
+          "end_ms": 210260
+        },
+        {
+          "word": "gave",
+          "start_ms": 210260,
+          "end_ms": 210440
+        },
+        {
+          "word": "us",
+          "start_ms": 210440,
+          "end_ms": 210640
+        },
+        {
+          "word": "free",
+          "start_ms": 210640,
+          "end_ms": 210840
+        },
+        {
+          "word": "dumplings,'",
+          "start_ms": 210840,
+          "end_ms": 211340
+        },
+        {
+          "word": "or",
+          "start_ms": 211900,
+          "end_ms": 212020
+        },
+        {
+          "word": "simply",
+          "start_ms": 212020,
+          "end_ms": 212540
+        },
+        {
+          "word": "the",
+          "start_ms": 212540,
+          "end_ms": 212740
+        },
+        {
+          "word": "exact",
+          "start_ms": 212740,
+          "end_ms": 212940
+        },
+        {
+          "word": "date",
+          "start_ms": 212940,
+          "end_ms": 213360
+        },
+        {
+          "word": "and",
+          "start_ms": 213360,
+          "end_ms": 213780
+        },
+        {
+          "word": "street",
+          "start_ms": 213780,
+          "end_ms": 214000
+        },
+        {
+          "word": "corner.",
+          "start_ms": 214000,
+          "end_ms": 214360
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 8,
+      "text": "Even a flattened train ticket, a dried autumn ginkgo leaf, or a bakery receipt taped lightly into one corner turns a page into a miniature time capsule.",
+      "start_ms": 215960,
+      "end_ms": 225880,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 215960,
+          "end_ms": 216120
+        },
+        {
+          "word": "a",
+          "start_ms": 216120,
+          "end_ms": 216240
+        },
+        {
+          "word": "flattened",
+          "start_ms": 216240,
+          "end_ms": 216560
+        },
+        {
+          "word": "train",
+          "start_ms": 216560,
+          "end_ms": 216980
+        },
+        {
+          "word": "ticket,",
+          "start_ms": 216980,
+          "end_ms": 217320
+        },
+        {
+          "word": "a",
+          "start_ms": 217880,
+          "end_ms": 217960
+        },
+        {
+          "word": "dried",
+          "start_ms": 218040,
+          "end_ms": 218200
+        },
+        {
+          "word": "autumn",
+          "start_ms": 218200,
+          "end_ms": 218780
+        },
+        {
+          "word": "ginkgo",
+          "start_ms": 218780,
+          "end_ms": 219380
+        },
+        {
+          "word": "leaf,",
+          "start_ms": 219380,
+          "end_ms": 219700
+        },
+        {
+          "word": "or",
+          "start_ms": 220140,
+          "end_ms": 220300
+        },
+        {
+          "word": "a",
+          "start_ms": 220300,
+          "end_ms": 220460
+        },
+        {
+          "word": "bakery",
+          "start_ms": 220460,
+          "end_ms": 220700
+        },
+        {
+          "word": "receipt",
+          "start_ms": 220700,
+          "end_ms": 221200
+        },
+        {
+          "word": "taped",
+          "start_ms": 221200,
+          "end_ms": 221640
+        },
+        {
+          "word": "lightly",
+          "start_ms": 221640,
+          "end_ms": 221980
+        },
+        {
+          "word": "into",
+          "start_ms": 221980,
+          "end_ms": 222360
+        },
+        {
+          "word": "one",
+          "start_ms": 222360,
+          "end_ms": 222580
+        },
+        {
+          "word": "corner",
+          "start_ms": 222580,
+          "end_ms": 222980
+        },
+        {
+          "word": "turns",
+          "start_ms": 222980,
+          "end_ms": 223600
+        },
+        {
+          "word": "a",
+          "start_ms": 223600,
+          "end_ms": 223760
+        },
+        {
+          "word": "page",
+          "start_ms": 223760,
+          "end_ms": 224040
+        },
+        {
+          "word": "into",
+          "start_ms": 224040,
+          "end_ms": 224400
+        },
+        {
+          "word": "a",
+          "start_ms": 224400,
+          "end_ms": 224520
+        },
+        {
+          "word": "miniature",
+          "start_ms": 224520,
+          "end_ms": 224920
+        },
+        {
+          "word": "time",
+          "start_ms": 224920,
+          "end_ms": 225320
+        },
+        {
+          "word": "capsule.",
+          "start_ms": 225320,
+          "end_ms": 225880
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 9,
+      "text": "Use archival photo corners or acid-free double-sided tape rather than wet liquid glue—wet glue ripples thin paper and yellows precious prints over the years.",
+      "start_ms": 227400,
+      "end_ms": 238300,
+      "words": [
+        {
+          "word": "Use",
+          "start_ms": 227400,
+          "end_ms": 227680
+        },
+        {
+          "word": "archival",
+          "start_ms": 227680,
+          "end_ms": 228240
+        },
+        {
+          "word": "photo",
+          "start_ms": 228240,
+          "end_ms": 228640
+        },
+        {
+          "word": "corners",
+          "start_ms": 228640,
+          "end_ms": 228960
+        },
+        {
+          "word": "or",
+          "start_ms": 228960,
+          "end_ms": 229600
+        },
+        {
+          "word": "acid-free",
+          "start_ms": 229600,
+          "end_ms": 230280
+        },
+        {
+          "word": "double-sided",
+          "start_ms": 230280,
+          "end_ms": 231000
+        },
+        {
+          "word": "tape",
+          "start_ms": 231000,
+          "end_ms": 231280
+        },
+        {
+          "word": "rather",
+          "start_ms": 231280,
+          "end_ms": 231880
+        },
+        {
+          "word": "than",
+          "start_ms": 231880,
+          "end_ms": 232240
+        },
+        {
+          "word": "wet",
+          "start_ms": 232240,
+          "end_ms": 232420
+        },
+        {
+          "word": "liquid",
+          "start_ms": 232420,
+          "end_ms": 232800
+        },
+        {
+          "word": "glue—wet",
+          "start_ms": 232800,
+          "end_ms": 234100
+        },
+        {
+          "word": "glue",
+          "start_ms": 234100,
+          "end_ms": 234320
+        },
+        {
+          "word": "ripples",
+          "start_ms": 234320,
+          "end_ms": 234680
+        },
+        {
+          "word": "thin",
+          "start_ms": 234680,
+          "end_ms": 235040
+        },
+        {
+          "word": "paper",
+          "start_ms": 235040,
+          "end_ms": 235440
+        },
+        {
+          "word": "and",
+          "start_ms": 235440,
+          "end_ms": 235860
+        },
+        {
+          "word": "yellows",
+          "start_ms": 235860,
+          "end_ms": 236320
+        },
+        {
+          "word": "precious",
+          "start_ms": 236560,
+          "end_ms": 236760
+        },
+        {
+          "word": "prints",
+          "start_ms": 236760,
+          "end_ms": 237000
+        },
+        {
+          "word": "over",
+          "start_ms": 237000,
+          "end_ms": 237280
+        },
+        {
+          "word": "the",
+          "start_ms": 237280,
+          "end_ms": 237400
+        },
+        {
+          "word": "years.",
+          "start_ms": 237400,
+          "end_ms": 238300
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Leave the final four pages deliberately blank—with a small handwritten line on the last sheet: 'Reserved for next year's adventures.'",
+      "start_ms": 239420,
+      "end_ms": 247800,
+      "words": [
+        {
+          "word": "Leave",
+          "start_ms": 239420,
+          "end_ms": 239440
+        },
+        {
+          "word": "the",
+          "start_ms": 239420,
+          "end_ms": 239600
+        },
+        {
+          "word": "final",
+          "start_ms": 239600,
+          "end_ms": 239940
+        },
+        {
+          "word": "four",
+          "start_ms": 239940,
+          "end_ms": 240360
+        },
+        {
+          "word": "pages",
+          "start_ms": 240360,
+          "end_ms": 240860
+        },
+        {
+          "word": "deliberately",
+          "start_ms": 240860,
+          "end_ms": 241440
+        },
+        {
+          "word": "blank—with",
+          "start_ms": 242560,
+          "end_ms": 242660
+        },
+        {
+          "word": "a",
+          "start_ms": 242660,
+          "end_ms": 242760
+        },
+        {
+          "word": "small",
+          "start_ms": 242760,
+          "end_ms": 243060
+        },
+        {
+          "word": "handwritten",
+          "start_ms": 243060,
+          "end_ms": 243600
+        },
+        {
+          "word": "line",
+          "start_ms": 243600,
+          "end_ms": 244140
+        },
+        {
+          "word": "on",
+          "start_ms": 244140,
+          "end_ms": 244420
+        },
+        {
+          "word": "the",
+          "start_ms": 244420,
+          "end_ms": 244540
+        },
+        {
+          "word": "last",
+          "start_ms": 244540,
+          "end_ms": 244720
+        },
+        {
+          "word": "sheet:",
+          "start_ms": 244720,
+          "end_ms": 245040
+        },
+        {
+          "word": "'Reserved",
+          "start_ms": 245800,
+          "end_ms": 246100
+        },
+        {
+          "word": "for",
+          "start_ms": 246100,
+          "end_ms": 246520
+        },
+        {
+          "word": "next",
+          "start_ms": 246520,
+          "end_ms": 246720
+        },
+        {
+          "word": "year's",
+          "start_ms": 246720,
+          "end_ms": 247220
+        },
+        {
+          "word": "adventures.'",
+          "start_ms": 247220,
+          "end_ms": 247800
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "Even choosing the cover colour becomes part of the personal message—a warm mustard linen for a friend who loves autumn hikes, or soft coastal blue for memories gathered beside the sea.",
+      "start_ms": 249020,
+      "end_ms": 260280,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 249020,
+          "end_ms": 249160
+        },
+        {
+          "word": "choosing",
+          "start_ms": 249160,
+          "end_ms": 249480
+        },
+        {
+          "word": "the",
+          "start_ms": 249480,
+          "end_ms": 249780
+        },
+        {
+          "word": "cover",
+          "start_ms": 249780,
+          "end_ms": 250000
+        },
+        {
+          "word": "colour",
+          "start_ms": 250000,
+          "end_ms": 250360
+        },
+        {
+          "word": "becomes",
+          "start_ms": 250680,
+          "end_ms": 250780
+        },
+        {
+          "word": "part",
+          "start_ms": 250780,
+          "end_ms": 251140
+        },
+        {
+          "word": "of",
+          "start_ms": 251140,
+          "end_ms": 251300
+        },
+        {
+          "word": "the",
+          "start_ms": 251300,
+          "end_ms": 251380
+        },
+        {
+          "word": "personal",
+          "start_ms": 251380,
+          "end_ms": 251740
+        },
+        {
+          "word": "message—a",
+          "start_ms": 252860,
+          "end_ms": 252960
+        },
+        {
+          "word": "warm",
+          "start_ms": 252960,
+          "end_ms": 253260
+        },
+        {
+          "word": "mustard",
+          "start_ms": 253260,
+          "end_ms": 253860
+        },
+        {
+          "word": "linen",
+          "start_ms": 253860,
+          "end_ms": 254140
+        },
+        {
+          "word": "for",
+          "start_ms": 254140,
+          "end_ms": 254540
+        },
+        {
+          "word": "a",
+          "start_ms": 254540,
+          "end_ms": 254620
+        },
+        {
+          "word": "friend",
+          "start_ms": 254760,
+          "end_ms": 254860
+        },
+        {
+          "word": "who",
+          "start_ms": 254860,
+          "end_ms": 255100
+        },
+        {
+          "word": "loves",
+          "start_ms": 255100,
+          "end_ms": 255380
+        },
+        {
+          "word": "autumn",
+          "start_ms": 255380,
+          "end_ms": 255820
+        },
+        {
+          "word": "hikes,",
+          "start_ms": 255820,
+          "end_ms": 256280
+        },
+        {
+          "word": "or",
+          "start_ms": 256780,
+          "end_ms": 256880
+        },
+        {
+          "word": "soft",
+          "start_ms": 256880,
+          "end_ms": 257280
+        },
+        {
+          "word": "coastal",
+          "start_ms": 257280,
+          "end_ms": 257740
+        },
+        {
+          "word": "blue",
+          "start_ms": 257740,
+          "end_ms": 258180
+        },
+        {
+          "word": "for",
+          "start_ms": 258180,
+          "end_ms": 258680
+        },
+        {
+          "word": "memories",
+          "start_ms": 258680,
+          "end_ms": 258980
+        },
+        {
+          "word": "gathered",
+          "start_ms": 258980,
+          "end_ms": 259360
+        },
+        {
+          "word": "beside",
+          "start_ms": 259360,
+          "end_ms": 259700
+        },
+        {
+          "word": "the",
+          "start_ms": 259700,
+          "end_ms": 260040
+        },
+        {
+          "word": "sea.",
+          "start_ms": 260040,
+          "end_ms": 260280
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 11,
+      "text": "Keep the cover title crisp and quiet, perhaps just two words and a year stamped gently in pencil or gold pen.",
+      "start_ms": 261520,
+      "end_ms": 268550,
+      "words": [
+        {
+          "word": "Keep",
+          "start_ms": 261520,
+          "end_ms": 261540
+        },
+        {
+          "word": "the",
+          "start_ms": 261520,
+          "end_ms": 261700
+        },
+        {
+          "word": "cover",
+          "start_ms": 261800,
+          "end_ms": 261920
+        },
+        {
+          "word": "title",
+          "start_ms": 261920,
+          "end_ms": 262300
+        },
+        {
+          "word": "crisp",
+          "start_ms": 262300,
+          "end_ms": 262580
+        },
+        {
+          "word": "and",
+          "start_ms": 262580,
+          "end_ms": 262980
+        },
+        {
+          "word": "quiet,",
+          "start_ms": 262980,
+          "end_ms": 263380
+        },
+        {
+          "word": "perhaps",
+          "start_ms": 264040,
+          "end_ms": 264200
+        },
+        {
+          "word": "just",
+          "start_ms": 264200,
+          "end_ms": 264520
+        },
+        {
+          "word": "two",
+          "start_ms": 264520,
+          "end_ms": 264820
+        },
+        {
+          "word": "words",
+          "start_ms": 264820,
+          "end_ms": 265120
+        },
+        {
+          "word": "and",
+          "start_ms": 265120,
+          "end_ms": 265520
+        },
+        {
+          "word": "a",
+          "start_ms": 265520,
+          "end_ms": 265620
+        },
+        {
+          "word": "year",
+          "start_ms": 265620,
+          "end_ms": 265840
+        },
+        {
+          "word": "stamped",
+          "start_ms": 266280,
+          "end_ms": 266460
+        },
+        {
+          "word": "gently",
+          "start_ms": 266580,
+          "end_ms": 266700
+        },
+        {
+          "word": "in",
+          "start_ms": 266700,
+          "end_ms": 267060
+        },
+        {
+          "word": "pencil",
+          "start_ms": 267220,
+          "end_ms": 267360
+        },
+        {
+          "word": "or",
+          "start_ms": 267360,
+          "end_ms": 267780
+        },
+        {
+          "word": "gold",
+          "start_ms": 267780,
+          "end_ms": 268000
+        },
+        {
+          "word": "pen.",
+          "start_ms": 268000,
+          "end_ms": 268550
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 12,
+      "text": "When you hand that slim linen book across a café table, watch your friend's face as their thumb turns the very first thick paper page.",
+      "start_ms": 269680,
+      "end_ms": 277800,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 269680,
+          "end_ms": 269700
+        },
+        {
+          "word": "you",
+          "start_ms": 269700,
+          "end_ms": 269840
+        },
+        {
+          "word": "hand",
+          "start_ms": 269840,
+          "end_ms": 270080
+        },
+        {
+          "word": "that",
+          "start_ms": 270080,
+          "end_ms": 270320
+        },
+        {
+          "word": "slim",
+          "start_ms": 270320,
+          "end_ms": 270680
+        },
+        {
+          "word": "linen",
+          "start_ms": 270680,
+          "end_ms": 271120
+        },
+        {
+          "word": "book",
+          "start_ms": 271120,
+          "end_ms": 271420
+        },
+        {
+          "word": "across",
+          "start_ms": 271420,
+          "end_ms": 271860
+        },
+        {
+          "word": "a",
+          "start_ms": 271860,
+          "end_ms": 272040
+        },
+        {
+          "word": "café",
+          "start_ms": 272040,
+          "end_ms": 272220
+        },
+        {
+          "word": "table,",
+          "start_ms": 272220,
+          "end_ms": 272820
+        },
+        {
+          "word": "watch",
+          "start_ms": 273400,
+          "end_ms": 273480
+        },
+        {
+          "word": "your",
+          "start_ms": 273480,
+          "end_ms": 273700
+        },
+        {
+          "word": "friend's",
+          "start_ms": 273700,
+          "end_ms": 274080
+        },
+        {
+          "word": "face",
+          "start_ms": 274080,
+          "end_ms": 274300
+        },
+        {
+          "word": "as",
+          "start_ms": 274300,
+          "end_ms": 274840
+        },
+        {
+          "word": "their",
+          "start_ms": 274840,
+          "end_ms": 275000
+        },
+        {
+          "word": "thumb",
+          "start_ms": 275000,
+          "end_ms": 275320
+        },
+        {
+          "word": "turns",
+          "start_ms": 275320,
+          "end_ms": 275660
+        },
+        {
+          "word": "the",
+          "start_ms": 275660,
+          "end_ms": 276000
+        },
+        {
+          "word": "very",
+          "start_ms": 276000,
+          "end_ms": 276320
+        },
+        {
+          "word": "first",
+          "start_ms": 276320,
+          "end_ms": 276640
+        },
+        {
+          "word": "thick",
+          "start_ms": 276640,
+          "end_ms": 277160
+        },
+        {
+          "word": "paper",
+          "start_ms": 277360,
+          "end_ms": 277460
+        },
+        {
+          "word": "page.",
+          "start_ms": 277460,
+          "end_ms": 277800
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 12,
+      "text": "In a world of disposable messages and disappearing feeds, thirty carefully chosen photographs held in two hands whisper one unmistakable message: 'Our time together mattered enough to slow down, print out, and keep.'",
+      "start_ms": 278620,
+      "end_ms": 297000,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 278620,
+          "end_ms": 278720
+        },
+        {
+          "word": "a",
+          "start_ms": 278720,
+          "end_ms": 278800
+        },
+        {
+          "word": "world",
+          "start_ms": 278800,
+          "end_ms": 279100
+        },
+        {
+          "word": "of",
+          "start_ms": 279100,
+          "end_ms": 279380
+        },
+        {
+          "word": "disposable",
+          "start_ms": 279380,
+          "end_ms": 280100
+        },
+        {
+          "word": "messages",
+          "start_ms": 280100,
+          "end_ms": 280840
+        },
+        {
+          "word": "and",
+          "start_ms": 280840,
+          "end_ms": 281420
+        },
+        {
+          "word": "disappearing",
+          "start_ms": 281420,
+          "end_ms": 282160
+        },
+        {
+          "word": "feeds,",
+          "start_ms": 282160,
+          "end_ms": 283040
+        },
+        {
+          "word": "thirty",
+          "start_ms": 283880,
+          "end_ms": 284080
+        },
+        {
+          "word": "carefully",
+          "start_ms": 284080,
+          "end_ms": 284760
+        },
+        {
+          "word": "chosen",
+          "start_ms": 284780,
+          "end_ms": 285220
+        },
+        {
+          "word": "photographs",
+          "start_ms": 285220,
+          "end_ms": 285880
+        },
+        {
+          "word": "held",
+          "start_ms": 285880,
+          "end_ms": 286660
+        },
+        {
+          "word": "in",
+          "start_ms": 286660,
+          "end_ms": 286860
+        },
+        {
+          "word": "two",
+          "start_ms": 286860,
+          "end_ms": 287080
+        },
+        {
+          "word": "hands",
+          "start_ms": 287080,
+          "end_ms": 287460
+        },
+        {
+          "word": "whisper",
+          "start_ms": 287460,
+          "end_ms": 288480
+        },
+        {
+          "word": "one",
+          "start_ms": 288480,
+          "end_ms": 289080
+        },
+        {
+          "word": "unmistakable",
+          "start_ms": 289080,
+          "end_ms": 290300
+        },
+        {
+          "word": "message:",
+          "start_ms": 290300,
+          "end_ms": 291100
+        },
+        {
+          "word": "'Our",
+          "start_ms": 291960,
+          "end_ms": 292060
+        },
+        {
+          "word": "time",
+          "start_ms": 292060,
+          "end_ms": 292380
+        },
+        {
+          "word": "together",
+          "start_ms": 292380,
+          "end_ms": 292740
+        },
+        {
+          "word": "mattered",
+          "start_ms": 292740,
+          "end_ms": 293440
+        },
+        {
+          "word": "enough",
+          "start_ms": 293440,
+          "end_ms": 293800
+        },
+        {
+          "word": "to",
+          "start_ms": 293800,
+          "end_ms": 294060
+        },
+        {
+          "word": "slow",
+          "start_ms": 294080,
+          "end_ms": 294360
+        },
+        {
+          "word": "down,",
+          "start_ms": 294360,
+          "end_ms": 294800
+        },
+        {
+          "word": "print",
+          "start_ms": 295380,
+          "end_ms": 295480
+        },
+        {
+          "word": "out,",
+          "start_ms": 295480,
+          "end_ms": 295860
+        },
+        {
+          "word": "and",
+          "start_ms": 296660,
+          "end_ms": 296700
+        },
+        {
+          "word": "keep.'",
+          "start_ms": 296700,
+          "end_ms": 297000
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 12,
+      "text": "Few gifts age more gracefully than thirty moments printed in warm ink.",
+      "start_ms": 298500,
+      "end_ms": 303500,
+      "words": [
+        {
+          "word": "Few",
+          "start_ms": 298500,
+          "end_ms": 298620
+        },
+        {
+          "word": "gifts",
+          "start_ms": 298620,
+          "end_ms": 298880
+        },
+        {
+          "word": "age",
+          "start_ms": 298880,
+          "end_ms": 299360
+        },
+        {
+          "word": "more",
+          "start_ms": 299360,
+          "end_ms": 299740
+        },
+        {
+          "word": "gracefully",
+          "start_ms": 299740,
+          "end_ms": 300400
+        },
+        {
+          "word": "than",
+          "start_ms": 300980,
+          "end_ms": 301080
+        },
+        {
+          "word": "thirty",
+          "start_ms": 301080,
+          "end_ms": 301400
+        },
+        {
+          "word": "moments",
+          "start_ms": 301400,
+          "end_ms": 301860
+        },
+        {
+          "word": "printed",
+          "start_ms": 301860,
+          "end_ms": 302580
+        },
+        {
+          "word": "in",
+          "start_ms": 302580,
+          "end_ms": 302840
+        },
+        {
+          "word": "warm",
+          "start_ms": 302840,
+          "end_ms": 303080
+        },
+        {
+          "word": "ink.",
+          "start_ms": 303080,
+          "end_ms": 303500
+        }
+      ]
+    }
+  ]
+}

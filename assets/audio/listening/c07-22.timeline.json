@@ -1,0 +1,4067 @@
+{
+  "article_id": "C07-22",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "b4f0836c136821ada7ca9476baa08a2c67ca60c2a4f8b19d62d9828aa4d5e1f7",
+  "duration_ms": 295650,
+  "input_lufs": -17.33,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 29,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Still Works When the Internet Stops?",
+      "start_ms": 60,
+      "end_ms": 2320,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 60,
+          "end_ms": 100
+        },
+        {
+          "word": "Still",
+          "start_ms": 100,
+          "end_ms": 440
+        },
+        {
+          "word": "Works",
+          "start_ms": 440,
+          "end_ms": 760
+        },
+        {
+          "word": "When",
+          "start_ms": 760,
+          "end_ms": 1100
+        },
+        {
+          "word": "the",
+          "start_ms": 1100,
+          "end_ms": 1200
+        },
+        {
+          "word": "Internet",
+          "start_ms": 1200,
+          "end_ms": 1520
+        },
+        {
+          "word": "Stops?",
+          "start_ms": 1520,
+          "end_ms": 2320
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "On a stormy Thursday evening, the tiny green globe light on your home router suddenly blinks orange—and then turns stubbornly red.",
+      "start_ms": 3440,
+      "end_ms": 11080,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 3440,
+          "end_ms": 3460
+        },
+        {
+          "word": "a",
+          "start_ms": 3440,
+          "end_ms": 3520
+        },
+        {
+          "word": "stormy",
+          "start_ms": 3520,
+          "end_ms": 3960
+        },
+        {
+          "word": "Thursday",
+          "start_ms": 3960,
+          "end_ms": 4160
+        },
+        {
+          "word": "evening,",
+          "start_ms": 4160,
+          "end_ms": 4660
+        },
+        {
+          "word": "the",
+          "start_ms": 5060,
+          "end_ms": 5080
+        },
+        {
+          "word": "tiny",
+          "start_ms": 5260,
+          "end_ms": 5360
+        },
+        {
+          "word": "green",
+          "start_ms": 5360,
+          "end_ms": 5760
+        },
+        {
+          "word": "globe",
+          "start_ms": 5760,
+          "end_ms": 6200
+        },
+        {
+          "word": "light",
+          "start_ms": 6200,
+          "end_ms": 6460
+        },
+        {
+          "word": "on",
+          "start_ms": 6460,
+          "end_ms": 6640
+        },
+        {
+          "word": "your",
+          "start_ms": 6640,
+          "end_ms": 6760
+        },
+        {
+          "word": "home",
+          "start_ms": 6760,
+          "end_ms": 6940
+        },
+        {
+          "word": "router",
+          "start_ms": 6940,
+          "end_ms": 7220
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 7220,
+          "end_ms": 7780
+        },
+        {
+          "word": "blinks",
+          "start_ms": 7780,
+          "end_ms": 8300
+        },
+        {
+          "word": "orange—and",
+          "start_ms": 8300,
+          "end_ms": 9400
+        },
+        {
+          "word": "then",
+          "start_ms": 9400,
+          "end_ms": 9540
+        },
+        {
+          "word": "turns",
+          "start_ms": 9540,
+          "end_ms": 9880
+        },
+        {
+          "word": "stubbornly",
+          "start_ms": 9880,
+          "end_ms": 10660
+        },
+        {
+          "word": "red.",
+          "start_ms": 10660,
+          "end_ms": 11080
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Instantly, the film on your television freezes, your smart speaker apologises politely that it 'cannot connect right now,' and half the apps on your laptop spin endless grey loading circles.",
+      "start_ms": 12200,
+      "end_ms": 23460,
+      "words": [
+        {
+          "word": "Instantly,",
+          "start_ms": 12200,
+          "end_ms": 12720
+        },
+        {
+          "word": "the",
+          "start_ms": 13200,
+          "end_ms": 13220
+        },
+        {
+          "word": "film",
+          "start_ms": 13340,
+          "end_ms": 13460
+        },
+        {
+          "word": "on",
+          "start_ms": 13460,
+          "end_ms": 13600
+        },
+        {
+          "word": "your",
+          "start_ms": 13600,
+          "end_ms": 13700
+        },
+        {
+          "word": "television",
+          "start_ms": 13700,
+          "end_ms": 13960
+        },
+        {
+          "word": "freezes,",
+          "start_ms": 13960,
+          "end_ms": 14310
+        },
+        {
+          "word": "your",
+          "start_ms": 15060,
+          "end_ms": 15160
+        },
+        {
+          "word": "smart",
+          "start_ms": 15160,
+          "end_ms": 15320
+        },
+        {
+          "word": "speaker",
+          "start_ms": 15320,
+          "end_ms": 15740
+        },
+        {
+          "word": "apologises",
+          "start_ms": 15740,
+          "end_ms": 16700
+        },
+        {
+          "word": "politely",
+          "start_ms": 16700,
+          "end_ms": 16960
+        },
+        {
+          "word": "that",
+          "start_ms": 16960,
+          "end_ms": 17380
+        },
+        {
+          "word": "it",
+          "start_ms": 17380,
+          "end_ms": 17480
+        },
+        {
+          "word": "'cannot",
+          "start_ms": 17520,
+          "end_ms": 18120
+        },
+        {
+          "word": "connect",
+          "start_ms": 18120,
+          "end_ms": 18560
+        },
+        {
+          "word": "right",
+          "start_ms": 18560,
+          "end_ms": 18860
+        },
+        {
+          "word": "now,'",
+          "start_ms": 18860,
+          "end_ms": 19320
+        },
+        {
+          "word": "and",
+          "start_ms": 19800,
+          "end_ms": 19900
+        },
+        {
+          "word": "half",
+          "start_ms": 19900,
+          "end_ms": 20100
+        },
+        {
+          "word": "the",
+          "start_ms": 20100,
+          "end_ms": 20320
+        },
+        {
+          "word": "apps",
+          "start_ms": 20320,
+          "end_ms": 20560
+        },
+        {
+          "word": "on",
+          "start_ms": 20560,
+          "end_ms": 20760
+        },
+        {
+          "word": "your",
+          "start_ms": 20760,
+          "end_ms": 20860
+        },
+        {
+          "word": "laptop",
+          "start_ms": 20860,
+          "end_ms": 21100
+        },
+        {
+          "word": "spin",
+          "start_ms": 21100,
+          "end_ms": 21660
+        },
+        {
+          "word": "endless",
+          "start_ms": 21660,
+          "end_ms": 22300
+        },
+        {
+          "word": "grey",
+          "start_ms": 22300,
+          "end_ms": 22780
+        },
+        {
+          "word": "loading",
+          "start_ms": 22780,
+          "end_ms": 23120
+        },
+        {
+          "word": "circles.",
+          "start_ms": 23120,
+          "end_ms": 23460
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "A sudden home outage feels startling because we rarely pause to notice which parts of our modern lives live right inside our own rooms—and which parts are actually borrowing someone else's computer hundreds of kilometres away.",
+      "start_ms": 24480,
+      "end_ms": 38080,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 24480,
+          "end_ms": 24580
+        },
+        {
+          "word": "sudden",
+          "start_ms": 24580,
+          "end_ms": 24760
+        },
+        {
+          "word": "home",
+          "start_ms": 24760,
+          "end_ms": 25000
+        },
+        {
+          "word": "outage",
+          "start_ms": 25000,
+          "end_ms": 25340
+        },
+        {
+          "word": "feels",
+          "start_ms": 25340,
+          "end_ms": 25720
+        },
+        {
+          "word": "startling",
+          "start_ms": 25720,
+          "end_ms": 26180
+        },
+        {
+          "word": "because",
+          "start_ms": 26180,
+          "end_ms": 26760
+        },
+        {
+          "word": "we",
+          "start_ms": 26760,
+          "end_ms": 27400
+        },
+        {
+          "word": "rarely",
+          "start_ms": 27400,
+          "end_ms": 27680
+        },
+        {
+          "word": "pause",
+          "start_ms": 27680,
+          "end_ms": 28100
+        },
+        {
+          "word": "to",
+          "start_ms": 28100,
+          "end_ms": 28340
+        },
+        {
+          "word": "notice",
+          "start_ms": 28340,
+          "end_ms": 28600
+        },
+        {
+          "word": "which",
+          "start_ms": 28600,
+          "end_ms": 29280
+        },
+        {
+          "word": "parts",
+          "start_ms": 29280,
+          "end_ms": 29540
+        },
+        {
+          "word": "of",
+          "start_ms": 29540,
+          "end_ms": 29740
+        },
+        {
+          "word": "our",
+          "start_ms": 29740,
+          "end_ms": 29820
+        },
+        {
+          "word": "modern",
+          "start_ms": 29980,
+          "end_ms": 30160
+        },
+        {
+          "word": "lives",
+          "start_ms": 30160,
+          "end_ms": 30340
+        },
+        {
+          "word": "live",
+          "start_ms": 30340,
+          "end_ms": 30620
+        },
+        {
+          "word": "right",
+          "start_ms": 30620,
+          "end_ms": 31060
+        },
+        {
+          "word": "inside",
+          "start_ms": 31060,
+          "end_ms": 31440
+        },
+        {
+          "word": "our",
+          "start_ms": 31440,
+          "end_ms": 31720
+        },
+        {
+          "word": "own",
+          "start_ms": 31720,
+          "end_ms": 31880
+        },
+        {
+          "word": "rooms—and",
+          "start_ms": 31880,
+          "end_ms": 33040
+        },
+        {
+          "word": "which",
+          "start_ms": 33040,
+          "end_ms": 33300
+        },
+        {
+          "word": "parts",
+          "start_ms": 33300,
+          "end_ms": 33600
+        },
+        {
+          "word": "are",
+          "start_ms": 33600,
+          "end_ms": 33940
+        },
+        {
+          "word": "actually",
+          "start_ms": 33940,
+          "end_ms": 34480
+        },
+        {
+          "word": "borrowing",
+          "start_ms": 34480,
+          "end_ms": 35100
+        },
+        {
+          "word": "someone",
+          "start_ms": 35100,
+          "end_ms": 35500
+        },
+        {
+          "word": "else's",
+          "start_ms": 35500,
+          "end_ms": 35960
+        },
+        {
+          "word": "computer",
+          "start_ms": 35960,
+          "end_ms": 36300
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 36300,
+          "end_ms": 36820
+        },
+        {
+          "word": "of",
+          "start_ms": 36820,
+          "end_ms": 37180
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 37180,
+          "end_ms": 37360
+        },
+        {
+          "word": "away.",
+          "start_ms": 37360,
+          "end_ms": 38080
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 3,
+      "text": "Yet even when your fibre cable snaps outside in the rain, far more of your home technology keeps humming quietly than you might expect.",
+      "start_ms": 39240,
+      "end_ms": 46140,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 39240,
+          "end_ms": 39260
+        },
+        {
+          "word": "even",
+          "start_ms": 39260,
+          "end_ms": 39840
+        },
+        {
+          "word": "when",
+          "start_ms": 39840,
+          "end_ms": 40080
+        },
+        {
+          "word": "your",
+          "start_ms": 40080,
+          "end_ms": 40220
+        },
+        {
+          "word": "fibre",
+          "start_ms": 40220,
+          "end_ms": 40440
+        },
+        {
+          "word": "cable",
+          "start_ms": 40440,
+          "end_ms": 40780
+        },
+        {
+          "word": "snaps",
+          "start_ms": 40780,
+          "end_ms": 41220
+        },
+        {
+          "word": "outside",
+          "start_ms": 41220,
+          "end_ms": 41680
+        },
+        {
+          "word": "in",
+          "start_ms": 41680,
+          "end_ms": 41820
+        },
+        {
+          "word": "the",
+          "start_ms": 41820,
+          "end_ms": 41860
+        },
+        {
+          "word": "rain,",
+          "start_ms": 41860,
+          "end_ms": 42120
+        },
+        {
+          "word": "far",
+          "start_ms": 42800,
+          "end_ms": 42900
+        },
+        {
+          "word": "more",
+          "start_ms": 42900,
+          "end_ms": 43140
+        },
+        {
+          "word": "of",
+          "start_ms": 43140,
+          "end_ms": 43260
+        },
+        {
+          "word": "your",
+          "start_ms": 43260,
+          "end_ms": 43320
+        },
+        {
+          "word": "home",
+          "start_ms": 43320,
+          "end_ms": 43460
+        },
+        {
+          "word": "technology",
+          "start_ms": 43460,
+          "end_ms": 43880
+        },
+        {
+          "word": "keeps",
+          "start_ms": 43880,
+          "end_ms": 44230
+        },
+        {
+          "word": "humming",
+          "start_ms": 44300,
+          "end_ms": 44620
+        },
+        {
+          "word": "quietly",
+          "start_ms": 44620,
+          "end_ms": 45000
+        },
+        {
+          "word": "than",
+          "start_ms": 45000,
+          "end_ms": 45440
+        },
+        {
+          "word": "you",
+          "start_ms": 45440,
+          "end_ms": 45520
+        },
+        {
+          "word": "might",
+          "start_ms": 45520,
+          "end_ms": 45660
+        },
+        {
+          "word": "expect.",
+          "start_ms": 45660,
+          "end_ms": 46140
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "The secret lies in a simple distinction engineers call local versus cloud.",
+      "start_ms": 46800,
+      "end_ms": 51080,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 46800,
+          "end_ms": 46900
+        },
+        {
+          "word": "secret",
+          "start_ms": 46900,
+          "end_ms": 47200
+        },
+        {
+          "word": "lies",
+          "start_ms": 47200,
+          "end_ms": 47560
+        },
+        {
+          "word": "in",
+          "start_ms": 47560,
+          "end_ms": 47780
+        },
+        {
+          "word": "a",
+          "start_ms": 47780,
+          "end_ms": 47880
+        },
+        {
+          "word": "simple",
+          "start_ms": 47880,
+          "end_ms": 48200
+        },
+        {
+          "word": "distinction",
+          "start_ms": 48200,
+          "end_ms": 48540
+        },
+        {
+          "word": "engineers",
+          "start_ms": 48540,
+          "end_ms": 49100
+        },
+        {
+          "word": "call",
+          "start_ms": 49100,
+          "end_ms": 49540
+        },
+        {
+          "word": "local",
+          "start_ms": 49540,
+          "end_ms": 49980
+        },
+        {
+          "word": "versus",
+          "start_ms": 49980,
+          "end_ms": 50580
+        },
+        {
+          "word": "cloud.",
+          "start_ms": 50580,
+          "end_ms": 51080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 4,
+      "text": "Start right inside your smartphone and laptop.",
+      "start_ms": 51860,
+      "end_ms": 53380,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 51860,
+          "end_ms": 51980
+        },
+        {
+          "word": "right",
+          "start_ms": 51980,
+          "end_ms": 52200
+        },
+        {
+          "word": "inside",
+          "start_ms": 52200,
+          "end_ms": 52380
+        },
+        {
+          "word": "your",
+          "start_ms": 52380,
+          "end_ms": 52600
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 52600,
+          "end_ms": 52940
+        },
+        {
+          "word": "and",
+          "start_ms": 52960,
+          "end_ms": 53200
+        },
+        {
+          "word": "laptop.",
+          "start_ms": 53200,
+          "end_ms": 53380
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Any file physically saved on your device's internal storage—downloaded podcasts, offline playlists, saved e-books, local photo libraries, plain text editors, spreadsheets, and offline navigation maps you cached beforehand—continues working without missing a single beat.",
+      "start_ms": 54120,
+      "end_ms": 69480,
+      "words": [
+        {
+          "word": "Any",
+          "start_ms": 54120,
+          "end_ms": 54200
+        },
+        {
+          "word": "file",
+          "start_ms": 54200,
+          "end_ms": 54500
+        },
+        {
+          "word": "physically",
+          "start_ms": 54500,
+          "end_ms": 54880
+        },
+        {
+          "word": "saved",
+          "start_ms": 54880,
+          "end_ms": 55520
+        },
+        {
+          "word": "on",
+          "start_ms": 55520,
+          "end_ms": 55680
+        },
+        {
+          "word": "your",
+          "start_ms": 55680,
+          "end_ms": 55760
+        },
+        {
+          "word": "device's",
+          "start_ms": 55760,
+          "end_ms": 56180
+        },
+        {
+          "word": "internal",
+          "start_ms": 56180,
+          "end_ms": 56420
+        },
+        {
+          "word": "storage—downloaded",
+          "start_ms": 56540,
+          "end_ms": 57920
+        },
+        {
+          "word": "podcasts,",
+          "start_ms": 57920,
+          "end_ms": 59180
+        },
+        {
+          "word": "offline",
+          "start_ms": 59180,
+          "end_ms": 59260
+        },
+        {
+          "word": "playlists,",
+          "start_ms": 59260,
+          "end_ms": 59960
+        },
+        {
+          "word": "saved",
+          "start_ms": 60520,
+          "end_ms": 60580
+        },
+        {
+          "word": "e-books,",
+          "start_ms": 60580,
+          "end_ms": 61340
+        },
+        {
+          "word": "local",
+          "start_ms": 61460,
+          "end_ms": 61560
+        },
+        {
+          "word": "photo",
+          "start_ms": 61560,
+          "end_ms": 61880
+        },
+        {
+          "word": "libraries,",
+          "start_ms": 61880,
+          "end_ms": 62620
+        },
+        {
+          "word": "plain",
+          "start_ms": 62700,
+          "end_ms": 62800
+        },
+        {
+          "word": "text",
+          "start_ms": 62800,
+          "end_ms": 63000
+        },
+        {
+          "word": "editors,",
+          "start_ms": 63000,
+          "end_ms": 63220
+        },
+        {
+          "word": "spreadsheets,",
+          "start_ms": 64000,
+          "end_ms": 64620
+        },
+        {
+          "word": "and",
+          "start_ms": 64620,
+          "end_ms": 64640
+        },
+        {
+          "word": "offline",
+          "start_ms": 64640,
+          "end_ms": 64900
+        },
+        {
+          "word": "navigation",
+          "start_ms": 64900,
+          "end_ms": 65400
+        },
+        {
+          "word": "maps",
+          "start_ms": 65400,
+          "end_ms": 65860
+        },
+        {
+          "word": "you",
+          "start_ms": 65860,
+          "end_ms": 66040
+        },
+        {
+          "word": "cached",
+          "start_ms": 66160,
+          "end_ms": 66260
+        },
+        {
+          "word": "beforehand—continues",
+          "start_ms": 67090,
+          "end_ms": 67840
+        },
+        {
+          "word": "working",
+          "start_ms": 67840,
+          "end_ms": 68060
+        },
+        {
+          "word": "without",
+          "start_ms": 68060,
+          "end_ms": 68360
+        },
+        {
+          "word": "missing",
+          "start_ms": 68360,
+          "end_ms": 68820
+        },
+        {
+          "word": "a",
+          "start_ms": 68820,
+          "end_ms": 68960
+        },
+        {
+          "word": "single",
+          "start_ms": 68960,
+          "end_ms": 69100
+        },
+        {
+          "word": "beat.",
+          "start_ms": 69100,
+          "end_ms": 69480
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Your phone's GPS receiver doesn't even need the internet to pinpoint your latitude and longitude; it listens directly to radio signals broadcast by satellites orbiting twenty thousand kilometres overhead, needing only a pre-saved map to draw the streets underneath your blue dot.",
+      "start_ms": 70320,
+      "end_ms": 84800,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 70320,
+          "end_ms": 70400
+        },
+        {
+          "word": "phone's",
+          "start_ms": 70400,
+          "end_ms": 70760
+        },
+        {
+          "word": "GPS",
+          "start_ms": 70760,
+          "end_ms": 71000
+        },
+        {
+          "word": "receiver",
+          "start_ms": 71000,
+          "end_ms": 71440
+        },
+        {
+          "word": "doesn't",
+          "start_ms": 71440,
+          "end_ms": 72060
+        },
+        {
+          "word": "even",
+          "start_ms": 72060,
+          "end_ms": 72180
+        },
+        {
+          "word": "need",
+          "start_ms": 72180,
+          "end_ms": 72480
+        },
+        {
+          "word": "the",
+          "start_ms": 72480,
+          "end_ms": 72620
+        },
+        {
+          "word": "internet",
+          "start_ms": 72620,
+          "end_ms": 72880
+        },
+        {
+          "word": "to",
+          "start_ms": 72880,
+          "end_ms": 73220
+        },
+        {
+          "word": "pinpoint",
+          "start_ms": 73320,
+          "end_ms": 73420
+        },
+        {
+          "word": "your",
+          "start_ms": 73420,
+          "end_ms": 73780
+        },
+        {
+          "word": "latitude",
+          "start_ms": 73780,
+          "end_ms": 74020
+        },
+        {
+          "word": "and",
+          "start_ms": 74020,
+          "end_ms": 74380
+        },
+        {
+          "word": "longitude;",
+          "start_ms": 74380,
+          "end_ms": 75160
+        },
+        {
+          "word": "it",
+          "start_ms": 75480,
+          "end_ms": 75580
+        },
+        {
+          "word": "listens",
+          "start_ms": 75580,
+          "end_ms": 75820
+        },
+        {
+          "word": "directly",
+          "start_ms": 75820,
+          "end_ms": 76200
+        },
+        {
+          "word": "to",
+          "start_ms": 76200,
+          "end_ms": 76480
+        },
+        {
+          "word": "radio",
+          "start_ms": 76480,
+          "end_ms": 76680
+        },
+        {
+          "word": "signals",
+          "start_ms": 76680,
+          "end_ms": 77040
+        },
+        {
+          "word": "broadcast",
+          "start_ms": 77040,
+          "end_ms": 77500
+        },
+        {
+          "word": "by",
+          "start_ms": 77500,
+          "end_ms": 77860
+        },
+        {
+          "word": "satellites",
+          "start_ms": 77860,
+          "end_ms": 78280
+        },
+        {
+          "word": "orbiting",
+          "start_ms": 78280,
+          "end_ms": 79020
+        },
+        {
+          "word": "twenty",
+          "start_ms": 79300,
+          "end_ms": 79400
+        },
+        {
+          "word": "thousand",
+          "start_ms": 79400,
+          "end_ms": 79980
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 79980,
+          "end_ms": 80200
+        },
+        {
+          "word": "overhead,",
+          "start_ms": 80200,
+          "end_ms": 80900
+        },
+        {
+          "word": "needing",
+          "start_ms": 81460,
+          "end_ms": 81620
+        },
+        {
+          "word": "only",
+          "start_ms": 81620,
+          "end_ms": 82020
+        },
+        {
+          "word": "a",
+          "start_ms": 82020,
+          "end_ms": 82140
+        },
+        {
+          "word": "pre-saved",
+          "start_ms": 82140,
+          "end_ms": 82560
+        },
+        {
+          "word": "map",
+          "start_ms": 82560,
+          "end_ms": 82720
+        },
+        {
+          "word": "to",
+          "start_ms": 82720,
+          "end_ms": 83000
+        },
+        {
+          "word": "draw",
+          "start_ms": 83000,
+          "end_ms": 83200
+        },
+        {
+          "word": "the",
+          "start_ms": 83200,
+          "end_ms": 83340
+        },
+        {
+          "word": "streets",
+          "start_ms": 83340,
+          "end_ms": 83580
+        },
+        {
+          "word": "underneath",
+          "start_ms": 83580,
+          "end_ms": 83940
+        },
+        {
+          "word": "your",
+          "start_ms": 83980,
+          "end_ms": 84280
+        },
+        {
+          "word": "blue",
+          "start_ms": 84300,
+          "end_ms": 84400
+        },
+        {
+          "word": "dot.",
+          "start_ms": 84400,
+          "end_ms": 84800
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 5,
+      "text": "Next, notice a surprising fact about your home Wi-Fi router itself: Wi-Fi is not the internet!",
+      "start_ms": 85400,
+      "end_ms": 91880,
+      "words": [
+        {
+          "word": "Next,",
+          "start_ms": 85400,
+          "end_ms": 86380
+        },
+        {
+          "word": "notice",
+          "start_ms": 86640,
+          "end_ms": 86660
+        },
+        {
+          "word": "a",
+          "start_ms": 86640,
+          "end_ms": 86720
+        },
+        {
+          "word": "surprising",
+          "start_ms": 86720,
+          "end_ms": 87040
+        },
+        {
+          "word": "fact",
+          "start_ms": 87040,
+          "end_ms": 87380
+        },
+        {
+          "word": "about",
+          "start_ms": 87380,
+          "end_ms": 87720
+        },
+        {
+          "word": "your",
+          "start_ms": 87720,
+          "end_ms": 87900
+        },
+        {
+          "word": "home",
+          "start_ms": 87900,
+          "end_ms": 88200
+        },
+        {
+          "word": "Wi-Fi",
+          "start_ms": 88200,
+          "end_ms": 88620
+        },
+        {
+          "word": "router",
+          "start_ms": 88620,
+          "end_ms": 88840
+        },
+        {
+          "word": "itself:",
+          "start_ms": 88840,
+          "end_ms": 90200
+        },
+        {
+          "word": "Wi-Fi",
+          "start_ms": 90240,
+          "end_ms": 90580
+        },
+        {
+          "word": "is",
+          "start_ms": 90580,
+          "end_ms": 90900
+        },
+        {
+          "word": "not",
+          "start_ms": 90900,
+          "end_ms": 91140
+        },
+        {
+          "word": "the",
+          "start_ms": 91140,
+          "end_ms": 91340
+        },
+        {
+          "word": "internet!",
+          "start_ms": 91340,
+          "end_ms": 91880
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Even when the outside cable to your internet provider goes dead, a powered-on router still maintains your private local-area network—LAN—inside your apartment.",
+      "start_ms": 92720,
+      "end_ms": 101280,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 92720,
+          "end_ms": 92760
+        },
+        {
+          "word": "when",
+          "start_ms": 92760,
+          "end_ms": 92960
+        },
+        {
+          "word": "the",
+          "start_ms": 92960,
+          "end_ms": 93080
+        },
+        {
+          "word": "outside",
+          "start_ms": 93080,
+          "end_ms": 93320
+        },
+        {
+          "word": "cable",
+          "start_ms": 93320,
+          "end_ms": 93700
+        },
+        {
+          "word": "to",
+          "start_ms": 93700,
+          "end_ms": 93900
+        },
+        {
+          "word": "your",
+          "start_ms": 93900,
+          "end_ms": 93980
+        },
+        {
+          "word": "internet",
+          "start_ms": 93980,
+          "end_ms": 94200
+        },
+        {
+          "word": "provider",
+          "start_ms": 94200,
+          "end_ms": 94600
+        },
+        {
+          "word": "goes",
+          "start_ms": 94600,
+          "end_ms": 95020
+        },
+        {
+          "word": "dead,",
+          "start_ms": 95020,
+          "end_ms": 95440
+        },
+        {
+          "word": "a",
+          "start_ms": 96000,
+          "end_ms": 96040
+        },
+        {
+          "word": "powered-on",
+          "start_ms": 96120,
+          "end_ms": 96560
+        },
+        {
+          "word": "router",
+          "start_ms": 96560,
+          "end_ms": 96760
+        },
+        {
+          "word": "still",
+          "start_ms": 97060,
+          "end_ms": 97160
+        },
+        {
+          "word": "maintains",
+          "start_ms": 97160,
+          "end_ms": 97540
+        },
+        {
+          "word": "your",
+          "start_ms": 97540,
+          "end_ms": 97900
+        },
+        {
+          "word": "private",
+          "start_ms": 98120,
+          "end_ms": 98220
+        },
+        {
+          "word": "local-area",
+          "start_ms": 98220,
+          "end_ms": 99100
+        },
+        {
+          "word": "network—LAN—inside",
+          "start_ms": 99100,
+          "end_ms": 100640
+        },
+        {
+          "word": "your",
+          "start_ms": 100640,
+          "end_ms": 100920
+        },
+        {
+          "word": "apartment.",
+          "start_ms": 100920,
+          "end_ms": 101280
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "That means your laptop can still print a document wirelessly to your home printer, cast a locally saved movie from your phone to a smart TV, or open family photo albums stored on a home hard-drive hub—a NAS box—sitting in your study.",
+      "start_ms": 102100,
+      "end_ms": 115110,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 102100,
+          "end_ms": 102180
+        },
+        {
+          "word": "means",
+          "start_ms": 102180,
+          "end_ms": 102380
+        },
+        {
+          "word": "your",
+          "start_ms": 102380,
+          "end_ms": 102580
+        },
+        {
+          "word": "laptop",
+          "start_ms": 102580,
+          "end_ms": 102840
+        },
+        {
+          "word": "can",
+          "start_ms": 102880,
+          "end_ms": 103240
+        },
+        {
+          "word": "still",
+          "start_ms": 103240,
+          "end_ms": 103480
+        },
+        {
+          "word": "print",
+          "start_ms": 103480,
+          "end_ms": 103700
+        },
+        {
+          "word": "a",
+          "start_ms": 103700,
+          "end_ms": 103840
+        },
+        {
+          "word": "document",
+          "start_ms": 103840,
+          "end_ms": 104120
+        },
+        {
+          "word": "wirelessly",
+          "start_ms": 104140,
+          "end_ms": 104740
+        },
+        {
+          "word": "to",
+          "start_ms": 104740,
+          "end_ms": 105040
+        },
+        {
+          "word": "your",
+          "start_ms": 105040,
+          "end_ms": 105120
+        },
+        {
+          "word": "home",
+          "start_ms": 105120,
+          "end_ms": 105260
+        },
+        {
+          "word": "printer,",
+          "start_ms": 105260,
+          "end_ms": 105760
+        },
+        {
+          "word": "cast",
+          "start_ms": 106200,
+          "end_ms": 106300
+        },
+        {
+          "word": "a",
+          "start_ms": 106300,
+          "end_ms": 106540
+        },
+        {
+          "word": "locally",
+          "start_ms": 106540,
+          "end_ms": 106680
+        },
+        {
+          "word": "saved",
+          "start_ms": 106680,
+          "end_ms": 107020
+        },
+        {
+          "word": "movie",
+          "start_ms": 107020,
+          "end_ms": 107280
+        },
+        {
+          "word": "from",
+          "start_ms": 107280,
+          "end_ms": 107600
+        },
+        {
+          "word": "your",
+          "start_ms": 107600,
+          "end_ms": 107760
+        },
+        {
+          "word": "phone",
+          "start_ms": 107760,
+          "end_ms": 107980
+        },
+        {
+          "word": "to",
+          "start_ms": 107980,
+          "end_ms": 108180
+        },
+        {
+          "word": "a",
+          "start_ms": 108180,
+          "end_ms": 108260
+        },
+        {
+          "word": "smart",
+          "start_ms": 108260,
+          "end_ms": 108420
+        },
+        {
+          "word": "TV,",
+          "start_ms": 108420,
+          "end_ms": 108970
+        },
+        {
+          "word": "or",
+          "start_ms": 109460,
+          "end_ms": 109560
+        },
+        {
+          "word": "open",
+          "start_ms": 109560,
+          "end_ms": 109880
+        },
+        {
+          "word": "family",
+          "start_ms": 109880,
+          "end_ms": 110140
+        },
+        {
+          "word": "photo",
+          "start_ms": 110140,
+          "end_ms": 110520
+        },
+        {
+          "word": "albums",
+          "start_ms": 110520,
+          "end_ms": 110900
+        },
+        {
+          "word": "stored",
+          "start_ms": 110900,
+          "end_ms": 111160
+        },
+        {
+          "word": "on",
+          "start_ms": 111160,
+          "end_ms": 111440
+        },
+        {
+          "word": "a",
+          "start_ms": 111440,
+          "end_ms": 111560
+        },
+        {
+          "word": "home",
+          "start_ms": 111640,
+          "end_ms": 111740
+        },
+        {
+          "word": "hard-drive",
+          "start_ms": 111960,
+          "end_ms": 112260
+        },
+        {
+          "word": "hub—a",
+          "start_ms": 112260,
+          "end_ms": 112860
+        },
+        {
+          "word": "NAS",
+          "start_ms": 112860,
+          "end_ms": 113020
+        },
+        {
+          "word": "box—sitting",
+          "start_ms": 113020,
+          "end_ms": 114080
+        },
+        {
+          "word": "in",
+          "start_ms": 114080,
+          "end_ms": 114260
+        },
+        {
+          "word": "your",
+          "start_ms": 114260,
+          "end_ms": 114360
+        },
+        {
+          "word": "study.",
+          "start_ms": 114360,
+          "end_ms": 115110
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 6,
+      "text": "Short-range wireless links keep humming happily too.",
+      "start_ms": 116000,
+      "end_ms": 118500,
+      "words": [
+        {
+          "word": "Short-range",
+          "start_ms": 116000,
+          "end_ms": 116180
+        },
+        {
+          "word": "wireless",
+          "start_ms": 116180,
+          "end_ms": 116580
+        },
+        {
+          "word": "links",
+          "start_ms": 116580,
+          "end_ms": 116820
+        },
+        {
+          "word": "keep",
+          "start_ms": 116820,
+          "end_ms": 117100
+        },
+        {
+          "word": "humming",
+          "start_ms": 117100,
+          "end_ms": 117380
+        },
+        {
+          "word": "happily",
+          "start_ms": 117380,
+          "end_ms": 117800
+        },
+        {
+          "word": "too.",
+          "start_ms": 117800,
+          "end_ms": 118500
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Bluetooth connects your wireless headphones, keyboard, and portable speaker directly across the room without touching a single server.",
+      "start_ms": 119120,
+      "end_ms": 126280,
+      "words": [
+        {
+          "word": "Bluetooth",
+          "start_ms": 119120,
+          "end_ms": 119140
+        },
+        {
+          "word": "connects",
+          "start_ms": 119120,
+          "end_ms": 119660
+        },
+        {
+          "word": "your",
+          "start_ms": 119660,
+          "end_ms": 119860
+        },
+        {
+          "word": "wireless",
+          "start_ms": 119860,
+          "end_ms": 120180
+        },
+        {
+          "word": "headphones,",
+          "start_ms": 120180,
+          "end_ms": 120980
+        },
+        {
+          "word": "keyboard,",
+          "start_ms": 121120,
+          "end_ms": 121720
+        },
+        {
+          "word": "and",
+          "start_ms": 121720,
+          "end_ms": 121760
+        },
+        {
+          "word": "portable",
+          "start_ms": 121760,
+          "end_ms": 122000
+        },
+        {
+          "word": "speaker",
+          "start_ms": 122000,
+          "end_ms": 122460
+        },
+        {
+          "word": "directly",
+          "start_ms": 122460,
+          "end_ms": 122940
+        },
+        {
+          "word": "across",
+          "start_ms": 122940,
+          "end_ms": 123360
+        },
+        {
+          "word": "the",
+          "start_ms": 123380,
+          "end_ms": 123720
+        },
+        {
+          "word": "room",
+          "start_ms": 123720,
+          "end_ms": 123980
+        },
+        {
+          "word": "without",
+          "start_ms": 123980,
+          "end_ms": 124560
+        },
+        {
+          "word": "touching",
+          "start_ms": 124600,
+          "end_ms": 125040
+        },
+        {
+          "word": "a",
+          "start_ms": 125040,
+          "end_ms": 125160
+        },
+        {
+          "word": "single",
+          "start_ms": 125160,
+          "end_ms": 125320
+        },
+        {
+          "word": "server.",
+          "start_ms": 125320,
+          "end_ms": 126280
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Even NFC transit cards and local-mode door locks work smoothly without a signal bar.",
+      "start_ms": 126280,
+      "end_ms": 131730,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 126280,
+          "end_ms": 126440
+        },
+        {
+          "word": "NFC",
+          "start_ms": 126440,
+          "end_ms": 126780
+        },
+        {
+          "word": "transit",
+          "start_ms": 126780,
+          "end_ms": 127200
+        },
+        {
+          "word": "cards",
+          "start_ms": 127200,
+          "end_ms": 127600
+        },
+        {
+          "word": "and",
+          "start_ms": 127600,
+          "end_ms": 127940
+        },
+        {
+          "word": "local-mode",
+          "start_ms": 127940,
+          "end_ms": 128540
+        },
+        {
+          "word": "door",
+          "start_ms": 128540,
+          "end_ms": 128740
+        },
+        {
+          "word": "locks",
+          "start_ms": 128740,
+          "end_ms": 129080
+        },
+        {
+          "word": "work",
+          "start_ms": 129080,
+          "end_ms": 129400
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 129400,
+          "end_ms": 129900
+        },
+        {
+          "word": "without",
+          "start_ms": 129900,
+          "end_ms": 130420
+        },
+        {
+          "word": "a",
+          "start_ms": 130520,
+          "end_ms": 130660
+        },
+        {
+          "word": "signal",
+          "start_ms": 130660,
+          "end_ms": 130880
+        },
+        {
+          "word": "bar.",
+          "start_ms": 130880,
+          "end_ms": 131730
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 7,
+      "text": "Now comes the real stress test: smart home gadgets.",
+      "start_ms": 132260,
+      "end_ms": 135430,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 132260,
+          "end_ms": 132360
+        },
+        {
+          "word": "comes",
+          "start_ms": 132360,
+          "end_ms": 132620
+        },
+        {
+          "word": "the",
+          "start_ms": 132620,
+          "end_ms": 132980
+        },
+        {
+          "word": "real",
+          "start_ms": 132980,
+          "end_ms": 133160
+        },
+        {
+          "word": "stress",
+          "start_ms": 133160,
+          "end_ms": 133420
+        },
+        {
+          "word": "test:",
+          "start_ms": 133420,
+          "end_ms": 134540
+        },
+        {
+          "word": "smart",
+          "start_ms": 134540,
+          "end_ms": 134560
+        },
+        {
+          "word": "home",
+          "start_ms": 134540,
+          "end_ms": 134780
+        },
+        {
+          "word": "gadgets.",
+          "start_ms": 134780,
+          "end_ms": 135430
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Here, an internet outage instantly separates thoughtful engineering from lazy design.",
+      "start_ms": 135960,
+      "end_ms": 140400,
+      "words": [
+        {
+          "word": "Here,",
+          "start_ms": 135960,
+          "end_ms": 136180
+        },
+        {
+          "word": "an",
+          "start_ms": 136260,
+          "end_ms": 136280
+        },
+        {
+          "word": "internet",
+          "start_ms": 136260,
+          "end_ms": 136500
+        },
+        {
+          "word": "outage",
+          "start_ms": 136500,
+          "end_ms": 136880
+        },
+        {
+          "word": "instantly",
+          "start_ms": 136880,
+          "end_ms": 137460
+        },
+        {
+          "word": "separates",
+          "start_ms": 137460,
+          "end_ms": 137980
+        },
+        {
+          "word": "thoughtful",
+          "start_ms": 137980,
+          "end_ms": 138380
+        },
+        {
+          "word": "engineering",
+          "start_ms": 138380,
+          "end_ms": 138840
+        },
+        {
+          "word": "from",
+          "start_ms": 138840,
+          "end_ms": 139480
+        },
+        {
+          "word": "lazy",
+          "start_ms": 139480,
+          "end_ms": 139720
+        },
+        {
+          "word": "design.",
+          "start_ms": 139720,
+          "end_ms": 140400
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "A smart bulb or thermostat built around local protocols—such as Zigbee, Thread, or local Matter hubs—keeps responding to wall switches, motion sensors, and evening dimming schedules right inside your hallway.",
+      "start_ms": 140920,
+      "end_ms": 153140,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 140920,
+          "end_ms": 141020
+        },
+        {
+          "word": "smart",
+          "start_ms": 141020,
+          "end_ms": 141200
+        },
+        {
+          "word": "bulb",
+          "start_ms": 141280,
+          "end_ms": 141460
+        },
+        {
+          "word": "or",
+          "start_ms": 141460,
+          "end_ms": 141720
+        },
+        {
+          "word": "thermostat",
+          "start_ms": 141720,
+          "end_ms": 142320
+        },
+        {
+          "word": "built",
+          "start_ms": 142320,
+          "end_ms": 142560
+        },
+        {
+          "word": "around",
+          "start_ms": 142560,
+          "end_ms": 142880
+        },
+        {
+          "word": "local",
+          "start_ms": 142880,
+          "end_ms": 143200
+        },
+        {
+          "word": "protocols—such",
+          "start_ms": 143200,
+          "end_ms": 144420
+        },
+        {
+          "word": "as",
+          "start_ms": 144420,
+          "end_ms": 144680
+        },
+        {
+          "word": "Zigbee,",
+          "start_ms": 144680,
+          "end_ms": 145340
+        },
+        {
+          "word": "Thread,",
+          "start_ms": 145460,
+          "end_ms": 145840
+        },
+        {
+          "word": "or",
+          "start_ms": 145860,
+          "end_ms": 145880
+        },
+        {
+          "word": "local",
+          "start_ms": 145860,
+          "end_ms": 146080
+        },
+        {
+          "word": "Matter",
+          "start_ms": 146080,
+          "end_ms": 146460
+        },
+        {
+          "word": "hubs—keeps",
+          "start_ms": 146460,
+          "end_ms": 147560
+        },
+        {
+          "word": "responding",
+          "start_ms": 147560,
+          "end_ms": 147920
+        },
+        {
+          "word": "to",
+          "start_ms": 147920,
+          "end_ms": 148160
+        },
+        {
+          "word": "wall",
+          "start_ms": 148160,
+          "end_ms": 148380
+        },
+        {
+          "word": "switches,",
+          "start_ms": 148380,
+          "end_ms": 149060
+        },
+        {
+          "word": "motion",
+          "start_ms": 149080,
+          "end_ms": 149200
+        },
+        {
+          "word": "sensors,",
+          "start_ms": 149200,
+          "end_ms": 149940
+        },
+        {
+          "word": "and",
+          "start_ms": 150280,
+          "end_ms": 150320
+        },
+        {
+          "word": "evening",
+          "start_ms": 150320,
+          "end_ms": 150580
+        },
+        {
+          "word": "dimming",
+          "start_ms": 150580,
+          "end_ms": 151100
+        },
+        {
+          "word": "schedules",
+          "start_ms": 151100,
+          "end_ms": 151420
+        },
+        {
+          "word": "right",
+          "start_ms": 151420,
+          "end_ms": 152000
+        },
+        {
+          "word": "inside",
+          "start_ms": 152000,
+          "end_ms": 152400
+        },
+        {
+          "word": "your",
+          "start_ms": 152400,
+          "end_ms": 152680
+        },
+        {
+          "word": "hallway.",
+          "start_ms": 152680,
+          "end_ms": 153140
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "By contrast, a cheap cloud-only smart plug that insists on sending your 'turn off the kettle' tap to a distant data centre and back turns completely deaf the second your router blinks red.",
+      "start_ms": 153760,
+      "end_ms": 164520,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 153760,
+          "end_ms": 153820
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 153820,
+          "end_ms": 154560
+        },
+        {
+          "word": "a",
+          "start_ms": 154680,
+          "end_ms": 154700
+        },
+        {
+          "word": "cheap",
+          "start_ms": 154760,
+          "end_ms": 154900
+        },
+        {
+          "word": "cloud-only",
+          "start_ms": 154900,
+          "end_ms": 155740
+        },
+        {
+          "word": "smart",
+          "start_ms": 155740,
+          "end_ms": 156020
+        },
+        {
+          "word": "plug",
+          "start_ms": 156020,
+          "end_ms": 156340
+        },
+        {
+          "word": "that",
+          "start_ms": 156340,
+          "end_ms": 156980
+        },
+        {
+          "word": "insists",
+          "start_ms": 156980,
+          "end_ms": 157260
+        },
+        {
+          "word": "on",
+          "start_ms": 157260,
+          "end_ms": 157700
+        },
+        {
+          "word": "sending",
+          "start_ms": 157700,
+          "end_ms": 157980
+        },
+        {
+          "word": "your",
+          "start_ms": 157980,
+          "end_ms": 158240
+        },
+        {
+          "word": "'turn",
+          "start_ms": 158560,
+          "end_ms": 158660
+        },
+        {
+          "word": "off",
+          "start_ms": 158660,
+          "end_ms": 158840
+        },
+        {
+          "word": "the",
+          "start_ms": 158840,
+          "end_ms": 159000
+        },
+        {
+          "word": "kettle'",
+          "start_ms": 159000,
+          "end_ms": 159460
+        },
+        {
+          "word": "tap",
+          "start_ms": 159460,
+          "end_ms": 159480
+        },
+        {
+          "word": "to",
+          "start_ms": 159660,
+          "end_ms": 159760
+        },
+        {
+          "word": "a",
+          "start_ms": 159760,
+          "end_ms": 159900
+        },
+        {
+          "word": "distant",
+          "start_ms": 159900,
+          "end_ms": 160080
+        },
+        {
+          "word": "data",
+          "start_ms": 160080,
+          "end_ms": 160400
+        },
+        {
+          "word": "centre",
+          "start_ms": 160400,
+          "end_ms": 160780
+        },
+        {
+          "word": "and",
+          "start_ms": 160780,
+          "end_ms": 160960
+        },
+        {
+          "word": "back",
+          "start_ms": 160960,
+          "end_ms": 161140
+        },
+        {
+          "word": "turns",
+          "start_ms": 161140,
+          "end_ms": 161820
+        },
+        {
+          "word": "completely",
+          "start_ms": 161820,
+          "end_ms": 162240
+        },
+        {
+          "word": "deaf",
+          "start_ms": 162240,
+          "end_ms": 162600
+        },
+        {
+          "word": "the",
+          "start_ms": 162880,
+          "end_ms": 162980
+        },
+        {
+          "word": "second",
+          "start_ms": 162980,
+          "end_ms": 163380
+        },
+        {
+          "word": "your",
+          "start_ms": 163380,
+          "end_ms": 163580
+        },
+        {
+          "word": "router",
+          "start_ms": 163580,
+          "end_ms": 163800
+        },
+        {
+          "word": "blinks",
+          "start_ms": 163800,
+          "end_ms": 164240
+        },
+        {
+          "word": "red.",
+          "start_ms": 164240,
+          "end_ms": 164520
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "And don't forget the older, wonderfully resilient technologies waiting quietly in the wings: battery-powered FM radios that broadcast live weather and emergency updates even if mobile towers lose power, traditional paper books that never run out of charge, board games tucked inside hall closets, and—if the outage is just home Wi-Fi—your smartphone's mobile cellular network acting as an instant emergency hotspot.",
+      "start_ms": 165380,
+      "end_ms": 188420,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 165380,
+          "end_ms": 165480
+        },
+        {
+          "word": "don't",
+          "start_ms": 165480,
+          "end_ms": 165680
+        },
+        {
+          "word": "forget",
+          "start_ms": 165680,
+          "end_ms": 165840
+        },
+        {
+          "word": "the",
+          "start_ms": 165840,
+          "end_ms": 166040
+        },
+        {
+          "word": "older,",
+          "start_ms": 166040,
+          "end_ms": 166540
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 166860,
+          "end_ms": 167140
+        },
+        {
+          "word": "resilient",
+          "start_ms": 167140,
+          "end_ms": 167540
+        },
+        {
+          "word": "technologies",
+          "start_ms": 167540,
+          "end_ms": 168180
+        },
+        {
+          "word": "waiting",
+          "start_ms": 168180,
+          "end_ms": 168780
+        },
+        {
+          "word": "quietly",
+          "start_ms": 168780,
+          "end_ms": 169200
+        },
+        {
+          "word": "in",
+          "start_ms": 169200,
+          "end_ms": 169560
+        },
+        {
+          "word": "the",
+          "start_ms": 169560,
+          "end_ms": 169640
+        },
+        {
+          "word": "wings:",
+          "start_ms": 169640,
+          "end_ms": 170640
+        },
+        {
+          "word": "battery-powered",
+          "start_ms": 170640,
+          "end_ms": 171120
+        },
+        {
+          "word": "FM",
+          "start_ms": 171120,
+          "end_ms": 171320
+        },
+        {
+          "word": "radios",
+          "start_ms": 171320,
+          "end_ms": 171780
+        },
+        {
+          "word": "that",
+          "start_ms": 171780,
+          "end_ms": 172040
+        },
+        {
+          "word": "broadcast",
+          "start_ms": 172040,
+          "end_ms": 172380
+        },
+        {
+          "word": "live",
+          "start_ms": 172380,
+          "end_ms": 172780
+        },
+        {
+          "word": "weather",
+          "start_ms": 172780,
+          "end_ms": 173080
+        },
+        {
+          "word": "and",
+          "start_ms": 173080,
+          "end_ms": 173360
+        },
+        {
+          "word": "emergency",
+          "start_ms": 173360,
+          "end_ms": 173760
+        },
+        {
+          "word": "updates",
+          "start_ms": 173760,
+          "end_ms": 174160
+        },
+        {
+          "word": "even",
+          "start_ms": 174160,
+          "end_ms": 174920
+        },
+        {
+          "word": "if",
+          "start_ms": 174920,
+          "end_ms": 175280
+        },
+        {
+          "word": "mobile",
+          "start_ms": 175280,
+          "end_ms": 175460
+        },
+        {
+          "word": "towers",
+          "start_ms": 175460,
+          "end_ms": 175820
+        },
+        {
+          "word": "lose",
+          "start_ms": 175820,
+          "end_ms": 176140
+        },
+        {
+          "word": "power,",
+          "start_ms": 176140,
+          "end_ms": 176580
+        },
+        {
+          "word": "traditional",
+          "start_ms": 177140,
+          "end_ms": 177360
+        },
+        {
+          "word": "paper",
+          "start_ms": 177360,
+          "end_ms": 177580
+        },
+        {
+          "word": "books",
+          "start_ms": 177580,
+          "end_ms": 177900
+        },
+        {
+          "word": "that",
+          "start_ms": 177900,
+          "end_ms": 178300
+        },
+        {
+          "word": "never",
+          "start_ms": 178420,
+          "end_ms": 178520
+        },
+        {
+          "word": "run",
+          "start_ms": 178520,
+          "end_ms": 178720
+        },
+        {
+          "word": "out",
+          "start_ms": 178720,
+          "end_ms": 178860
+        },
+        {
+          "word": "of",
+          "start_ms": 178860,
+          "end_ms": 178940
+        },
+        {
+          "word": "charge,",
+          "start_ms": 178940,
+          "end_ms": 179490
+        },
+        {
+          "word": "board",
+          "start_ms": 179860,
+          "end_ms": 180000
+        },
+        {
+          "word": "games",
+          "start_ms": 180000,
+          "end_ms": 180240
+        },
+        {
+          "word": "tucked",
+          "start_ms": 180420,
+          "end_ms": 180520
+        },
+        {
+          "word": "inside",
+          "start_ms": 180520,
+          "end_ms": 180940
+        },
+        {
+          "word": "hall",
+          "start_ms": 180940,
+          "end_ms": 181140
+        },
+        {
+          "word": "closets,",
+          "start_ms": 181140,
+          "end_ms": 181640
+        },
+        {
+          "word": "and—if",
+          "start_ms": 182100,
+          "end_ms": 182500
+        },
+        {
+          "word": "the",
+          "start_ms": 182540,
+          "end_ms": 182640
+        },
+        {
+          "word": "outage",
+          "start_ms": 182640,
+          "end_ms": 182820
+        },
+        {
+          "word": "is",
+          "start_ms": 182820,
+          "end_ms": 183060
+        },
+        {
+          "word": "just",
+          "start_ms": 183060,
+          "end_ms": 183280
+        },
+        {
+          "word": "home",
+          "start_ms": 183280,
+          "end_ms": 183480
+        },
+        {
+          "word": "Wi-Fi—your",
+          "start_ms": 183480,
+          "end_ms": 184460
+        },
+        {
+          "word": "smartphone's",
+          "start_ms": 184460,
+          "end_ms": 185060
+        },
+        {
+          "word": "mobile",
+          "start_ms": 185060,
+          "end_ms": 185280
+        },
+        {
+          "word": "cellular",
+          "start_ms": 185280,
+          "end_ms": 185780
+        },
+        {
+          "word": "network",
+          "start_ms": 185780,
+          "end_ms": 186160
+        },
+        {
+          "word": "acting",
+          "start_ms": 186160,
+          "end_ms": 186700
+        },
+        {
+          "word": "as",
+          "start_ms": 186720,
+          "end_ms": 187020
+        },
+        {
+          "word": "an",
+          "start_ms": 187020,
+          "end_ms": 187120
+        },
+        {
+          "word": "instant",
+          "start_ms": 187120,
+          "end_ms": 187500
+        },
+        {
+          "word": "emergency",
+          "start_ms": 187500,
+          "end_ms": 187880
+        },
+        {
+          "word": "hotspot.",
+          "start_ms": 187880,
+          "end_ms": 188420
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 9,
+      "text": "Living through an occasional two-hour outage actually teaches a smart modern habit engineers call 'graceful degradation': making sure your essential daily life still works smoothly when the cloud disappears.",
+      "start_ms": 189620,
+      "end_ms": 200760,
+      "words": [
+        {
+          "word": "Living",
+          "start_ms": 189620,
+          "end_ms": 189880
+        },
+        {
+          "word": "through",
+          "start_ms": 189880,
+          "end_ms": 190120
+        },
+        {
+          "word": "an",
+          "start_ms": 190120,
+          "end_ms": 190220
+        },
+        {
+          "word": "occasional",
+          "start_ms": 190220,
+          "end_ms": 190500
+        },
+        {
+          "word": "two-hour",
+          "start_ms": 190500,
+          "end_ms": 191180
+        },
+        {
+          "word": "outage",
+          "start_ms": 191180,
+          "end_ms": 191540
+        },
+        {
+          "word": "actually",
+          "start_ms": 191540,
+          "end_ms": 191960
+        },
+        {
+          "word": "teaches",
+          "start_ms": 191960,
+          "end_ms": 192320
+        },
+        {
+          "word": "a",
+          "start_ms": 192380,
+          "end_ms": 192640
+        },
+        {
+          "word": "smart",
+          "start_ms": 192640,
+          "end_ms": 192920
+        },
+        {
+          "word": "modern",
+          "start_ms": 192920,
+          "end_ms": 193200
+        },
+        {
+          "word": "habit",
+          "start_ms": 193200,
+          "end_ms": 193740
+        },
+        {
+          "word": "engineers",
+          "start_ms": 193740,
+          "end_ms": 194480
+        },
+        {
+          "word": "call",
+          "start_ms": 194480,
+          "end_ms": 194860
+        },
+        {
+          "word": "'graceful",
+          "start_ms": 194860,
+          "end_ms": 195480
+        },
+        {
+          "word": "degradation':",
+          "start_ms": 195480,
+          "end_ms": 196100
+        },
+        {
+          "word": "making",
+          "start_ms": 196840,
+          "end_ms": 196900
+        },
+        {
+          "word": "sure",
+          "start_ms": 196900,
+          "end_ms": 197280
+        },
+        {
+          "word": "your",
+          "start_ms": 197280,
+          "end_ms": 197500
+        },
+        {
+          "word": "essential",
+          "start_ms": 197500,
+          "end_ms": 197800
+        },
+        {
+          "word": "daily",
+          "start_ms": 197800,
+          "end_ms": 198180
+        },
+        {
+          "word": "life",
+          "start_ms": 198180,
+          "end_ms": 198520
+        },
+        {
+          "word": "still",
+          "start_ms": 198520,
+          "end_ms": 198760
+        },
+        {
+          "word": "works",
+          "start_ms": 198760,
+          "end_ms": 199000
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 199000,
+          "end_ms": 199320
+        },
+        {
+          "word": "when",
+          "start_ms": 199320,
+          "end_ms": 199780
+        },
+        {
+          "word": "the",
+          "start_ms": 199780,
+          "end_ms": 199880
+        },
+        {
+          "word": "cloud",
+          "start_ms": 199880,
+          "end_ms": 200080
+        },
+        {
+          "word": "disappears.",
+          "start_ms": 200080,
+          "end_ms": 200760
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Keep local backups of vital documents and favourite books, download an offline city map before travelling, and choose home appliances that always honour a physical button.",
+      "start_ms": 201360,
+      "end_ms": 210260,
+      "words": [
+        {
+          "word": "Keep",
+          "start_ms": 201360,
+          "end_ms": 201440
+        },
+        {
+          "word": "local",
+          "start_ms": 201440,
+          "end_ms": 201660
+        },
+        {
+          "word": "backups",
+          "start_ms": 201660,
+          "end_ms": 202060
+        },
+        {
+          "word": "of",
+          "start_ms": 202060,
+          "end_ms": 202380
+        },
+        {
+          "word": "vital",
+          "start_ms": 202380,
+          "end_ms": 202620
+        },
+        {
+          "word": "documents",
+          "start_ms": 202940,
+          "end_ms": 203040
+        },
+        {
+          "word": "and",
+          "start_ms": 203040,
+          "end_ms": 203420
+        },
+        {
+          "word": "favourite",
+          "start_ms": 203500,
+          "end_ms": 203600
+        },
+        {
+          "word": "books,",
+          "start_ms": 203600,
+          "end_ms": 204060
+        },
+        {
+          "word": "download",
+          "start_ms": 204600,
+          "end_ms": 204840
+        },
+        {
+          "word": "an",
+          "start_ms": 204840,
+          "end_ms": 205100
+        },
+        {
+          "word": "offline",
+          "start_ms": 205100,
+          "end_ms": 205340
+        },
+        {
+          "word": "city",
+          "start_ms": 205340,
+          "end_ms": 205760
+        },
+        {
+          "word": "map",
+          "start_ms": 205760,
+          "end_ms": 206020
+        },
+        {
+          "word": "before",
+          "start_ms": 206240,
+          "end_ms": 206340
+        },
+        {
+          "word": "travelling,",
+          "start_ms": 206340,
+          "end_ms": 206760
+        },
+        {
+          "word": "and",
+          "start_ms": 207300,
+          "end_ms": 207400
+        },
+        {
+          "word": "choose",
+          "start_ms": 207400,
+          "end_ms": 207560
+        },
+        {
+          "word": "home",
+          "start_ms": 207560,
+          "end_ms": 207860
+        },
+        {
+          "word": "appliances",
+          "start_ms": 207860,
+          "end_ms": 208280
+        },
+        {
+          "word": "that",
+          "start_ms": 208280,
+          "end_ms": 208660
+        },
+        {
+          "word": "always",
+          "start_ms": 208660,
+          "end_ms": 209020
+        },
+        {
+          "word": "honour",
+          "start_ms": 209020,
+          "end_ms": 209380
+        },
+        {
+          "word": "a",
+          "start_ms": 209380,
+          "end_ms": 209760
+        },
+        {
+          "word": "physical",
+          "start_ms": 209900,
+          "end_ms": 210020
+        },
+        {
+          "word": "button.",
+          "start_ms": 210020,
+          "end_ms": 210260
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 10,
+      "text": "Notice too what happens to banking, shopping, and everyday transit when wider networks blink out.",
+      "start_ms": 211300,
+      "end_ms": 217040,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 211300,
+          "end_ms": 211540
+        },
+        {
+          "word": "too",
+          "start_ms": 211540,
+          "end_ms": 211840
+        },
+        {
+          "word": "what",
+          "start_ms": 211840,
+          "end_ms": 212000
+        },
+        {
+          "word": "happens",
+          "start_ms": 212160,
+          "end_ms": 212260
+        },
+        {
+          "word": "to",
+          "start_ms": 212260,
+          "end_ms": 212500
+        },
+        {
+          "word": "banking,",
+          "start_ms": 212500,
+          "end_ms": 213020
+        },
+        {
+          "word": "shopping,",
+          "start_ms": 213020,
+          "end_ms": 213580
+        },
+        {
+          "word": "and",
+          "start_ms": 213600,
+          "end_ms": 213620
+        },
+        {
+          "word": "everyday",
+          "start_ms": 213600,
+          "end_ms": 213920
+        },
+        {
+          "word": "transit",
+          "start_ms": 213920,
+          "end_ms": 214320
+        },
+        {
+          "word": "when",
+          "start_ms": 214320,
+          "end_ms": 215000
+        },
+        {
+          "word": "wider",
+          "start_ms": 215000,
+          "end_ms": 215240
+        },
+        {
+          "word": "networks",
+          "start_ms": 215240,
+          "end_ms": 215680
+        },
+        {
+          "word": "blink",
+          "start_ms": 215680,
+          "end_ms": 216040
+        },
+        {
+          "word": "out.",
+          "start_ms": 216040,
+          "end_ms": 217040
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "Physical cash tucked inside a wallet and offline-capable metro cards keep working effortlessly at corner bakeries and ticket barriers when cloud-based mobile payment terminals freeze.",
+      "start_ms": 217260,
+      "end_ms": 227190,
+      "words": [
+        {
+          "word": "Physical",
+          "start_ms": 217260,
+          "end_ms": 217280
+        },
+        {
+          "word": "cash",
+          "start_ms": 217260,
+          "end_ms": 217520
+        },
+        {
+          "word": "tucked",
+          "start_ms": 217520,
+          "end_ms": 217820
+        },
+        {
+          "word": "inside",
+          "start_ms": 218080,
+          "end_ms": 218180
+        },
+        {
+          "word": "a",
+          "start_ms": 218180,
+          "end_ms": 218300
+        },
+        {
+          "word": "wallet",
+          "start_ms": 218300,
+          "end_ms": 218500
+        },
+        {
+          "word": "and",
+          "start_ms": 218500,
+          "end_ms": 219080
+        },
+        {
+          "word": "offline-capable",
+          "start_ms": 219080,
+          "end_ms": 219860
+        },
+        {
+          "word": "metro",
+          "start_ms": 219860,
+          "end_ms": 220140
+        },
+        {
+          "word": "cards",
+          "start_ms": 220140,
+          "end_ms": 220540
+        },
+        {
+          "word": "keep",
+          "start_ms": 220540,
+          "end_ms": 220920
+        },
+        {
+          "word": "working",
+          "start_ms": 220920,
+          "end_ms": 221160
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 221160,
+          "end_ms": 221620
+        },
+        {
+          "word": "at",
+          "start_ms": 221620,
+          "end_ms": 222220
+        },
+        {
+          "word": "corner",
+          "start_ms": 222220,
+          "end_ms": 222480
+        },
+        {
+          "word": "bakeries",
+          "start_ms": 222480,
+          "end_ms": 223100
+        },
+        {
+          "word": "and",
+          "start_ms": 223100,
+          "end_ms": 223260
+        },
+        {
+          "word": "ticket",
+          "start_ms": 223260,
+          "end_ms": 223480
+        },
+        {
+          "word": "barriers",
+          "start_ms": 223480,
+          "end_ms": 223740
+        },
+        {
+          "word": "when",
+          "start_ms": 223740,
+          "end_ms": 224480
+        },
+        {
+          "word": "cloud-based",
+          "start_ms": 224480,
+          "end_ms": 224980
+        },
+        {
+          "word": "mobile",
+          "start_ms": 224980,
+          "end_ms": 225180
+        },
+        {
+          "word": "payment",
+          "start_ms": 225180,
+          "end_ms": 225580
+        },
+        {
+          "word": "terminals",
+          "start_ms": 225580,
+          "end_ms": 226040
+        },
+        {
+          "word": "freeze.",
+          "start_ms": 226040,
+          "end_ms": 227190
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 10,
+      "text": "That is why emergency planners across Europe and Asia still advise keeping a small envelope of cash, a charged power bank, and printed copies of vital family phone numbers inside a hallway drawer.",
+      "start_ms": 227420,
+      "end_ms": 238540,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 227420,
+          "end_ms": 227440
+        },
+        {
+          "word": "is",
+          "start_ms": 227420,
+          "end_ms": 227600
+        },
+        {
+          "word": "why",
+          "start_ms": 227600,
+          "end_ms": 227820
+        },
+        {
+          "word": "emergency",
+          "start_ms": 227820,
+          "end_ms": 228140
+        },
+        {
+          "word": "planners",
+          "start_ms": 228140,
+          "end_ms": 228820
+        },
+        {
+          "word": "across",
+          "start_ms": 228820,
+          "end_ms": 229140
+        },
+        {
+          "word": "Europe",
+          "start_ms": 229140,
+          "end_ms": 229600
+        },
+        {
+          "word": "and",
+          "start_ms": 229600,
+          "end_ms": 229780
+        },
+        {
+          "word": "Asia",
+          "start_ms": 229780,
+          "end_ms": 230140
+        },
+        {
+          "word": "still",
+          "start_ms": 230140,
+          "end_ms": 230840
+        },
+        {
+          "word": "advise",
+          "start_ms": 230860,
+          "end_ms": 231320
+        },
+        {
+          "word": "keeping",
+          "start_ms": 231320,
+          "end_ms": 231740
+        },
+        {
+          "word": "a",
+          "start_ms": 231780,
+          "end_ms": 232000
+        },
+        {
+          "word": "small",
+          "start_ms": 232000,
+          "end_ms": 232340
+        },
+        {
+          "word": "envelope",
+          "start_ms": 232340,
+          "end_ms": 232620
+        },
+        {
+          "word": "of",
+          "start_ms": 232620,
+          "end_ms": 232940
+        },
+        {
+          "word": "cash,",
+          "start_ms": 232940,
+          "end_ms": 233820
+        },
+        {
+          "word": "a",
+          "start_ms": 233860,
+          "end_ms": 233880
+        },
+        {
+          "word": "charged",
+          "start_ms": 233860,
+          "end_ms": 234080
+        },
+        {
+          "word": "power",
+          "start_ms": 234080,
+          "end_ms": 234360
+        },
+        {
+          "word": "bank,",
+          "start_ms": 234360,
+          "end_ms": 234800
+        },
+        {
+          "word": "and",
+          "start_ms": 235060,
+          "end_ms": 235100
+        },
+        {
+          "word": "printed",
+          "start_ms": 235100,
+          "end_ms": 235380
+        },
+        {
+          "word": "copies",
+          "start_ms": 235380,
+          "end_ms": 235780
+        },
+        {
+          "word": "of",
+          "start_ms": 235780,
+          "end_ms": 236060
+        },
+        {
+          "word": "vital",
+          "start_ms": 236060,
+          "end_ms": 236340
+        },
+        {
+          "word": "family",
+          "start_ms": 236340,
+          "end_ms": 236660
+        },
+        {
+          "word": "phone",
+          "start_ms": 236660,
+          "end_ms": 237020
+        },
+        {
+          "word": "numbers",
+          "start_ms": 237020,
+          "end_ms": 237280
+        },
+        {
+          "word": "inside",
+          "start_ms": 237280,
+          "end_ms": 237660
+        },
+        {
+          "word": "a",
+          "start_ms": 237660,
+          "end_ms": 237900
+        },
+        {
+          "word": "hallway",
+          "start_ms": 237900,
+          "end_ms": 238040
+        },
+        {
+          "word": "drawer.",
+          "start_ms": 238040,
+          "end_ms": 238540
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 11,
+      "text": "For writers, photographers, and small-business owners, a sudden outage also delivers a crisp reminder about file ownership: keeping your working drafts synced to a local folder—not trapped exclusively inside a browser tab—ensures a stormy evening never holds your own work hostage.",
+      "start_ms": 239100,
+      "end_ms": 255590,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 239100,
+          "end_ms": 239180
+        },
+        {
+          "word": "writers,",
+          "start_ms": 239180,
+          "end_ms": 239780
+        },
+        {
+          "word": "photographers,",
+          "start_ms": 239940,
+          "end_ms": 240640
+        },
+        {
+          "word": "and",
+          "start_ms": 240640,
+          "end_ms": 240660
+        },
+        {
+          "word": "small-business",
+          "start_ms": 240660,
+          "end_ms": 241200
+        },
+        {
+          "word": "owners,",
+          "start_ms": 241200,
+          "end_ms": 241760
+        },
+        {
+          "word": "a",
+          "start_ms": 242000,
+          "end_ms": 242100
+        },
+        {
+          "word": "sudden",
+          "start_ms": 242100,
+          "end_ms": 242320
+        },
+        {
+          "word": "outage",
+          "start_ms": 242320,
+          "end_ms": 242640
+        },
+        {
+          "word": "also",
+          "start_ms": 242640,
+          "end_ms": 243000
+        },
+        {
+          "word": "delivers",
+          "start_ms": 243000,
+          "end_ms": 243320
+        },
+        {
+          "word": "a",
+          "start_ms": 243320,
+          "end_ms": 243600
+        },
+        {
+          "word": "crisp",
+          "start_ms": 243600,
+          "end_ms": 243920
+        },
+        {
+          "word": "reminder",
+          "start_ms": 243920,
+          "end_ms": 244480
+        },
+        {
+          "word": "about",
+          "start_ms": 244480,
+          "end_ms": 244860
+        },
+        {
+          "word": "file",
+          "start_ms": 244860,
+          "end_ms": 245160
+        },
+        {
+          "word": "ownership:",
+          "start_ms": 245360,
+          "end_ms": 245960
+        },
+        {
+          "word": "keeping",
+          "start_ms": 246400,
+          "end_ms": 246500
+        },
+        {
+          "word": "your",
+          "start_ms": 246500,
+          "end_ms": 246740
+        },
+        {
+          "word": "working",
+          "start_ms": 246740,
+          "end_ms": 247100
+        },
+        {
+          "word": "drafts",
+          "start_ms": 247120,
+          "end_ms": 247380
+        },
+        {
+          "word": "synced",
+          "start_ms": 247380,
+          "end_ms": 247840
+        },
+        {
+          "word": "to",
+          "start_ms": 247840,
+          "end_ms": 247960
+        },
+        {
+          "word": "a",
+          "start_ms": 247960,
+          "end_ms": 248060
+        },
+        {
+          "word": "local",
+          "start_ms": 248060,
+          "end_ms": 248200
+        },
+        {
+          "word": "folder—not",
+          "start_ms": 248200,
+          "end_ms": 249260
+        },
+        {
+          "word": "trapped",
+          "start_ms": 249260,
+          "end_ms": 249600
+        },
+        {
+          "word": "exclusively",
+          "start_ms": 249600,
+          "end_ms": 250180
+        },
+        {
+          "word": "inside",
+          "start_ms": 250180,
+          "end_ms": 250780
+        },
+        {
+          "word": "a",
+          "start_ms": 250780,
+          "end_ms": 250940
+        },
+        {
+          "word": "browser",
+          "start_ms": 250940,
+          "end_ms": 251080
+        },
+        {
+          "word": "tab—ensures",
+          "start_ms": 251080,
+          "end_ms": 252240
+        },
+        {
+          "word": "a",
+          "start_ms": 252240,
+          "end_ms": 252480
+        },
+        {
+          "word": "stormy",
+          "start_ms": 252480,
+          "end_ms": 252980
+        },
+        {
+          "word": "evening",
+          "start_ms": 252980,
+          "end_ms": 253240
+        },
+        {
+          "word": "never",
+          "start_ms": 253240,
+          "end_ms": 253760
+        },
+        {
+          "word": "holds",
+          "start_ms": 253760,
+          "end_ms": 254060
+        },
+        {
+          "word": "your",
+          "start_ms": 254060,
+          "end_ms": 254260
+        },
+        {
+          "word": "own",
+          "start_ms": 254260,
+          "end_ms": 254600
+        },
+        {
+          "word": "work",
+          "start_ms": 254600,
+          "end_ms": 254840
+        },
+        {
+          "word": "hostage.",
+          "start_ms": 254840,
+          "end_ms": 255590
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 12,
+      "text": "Even better, testing your home's offline readiness takes barely ten minutes on a calm Sunday afternoon: unplug the fibre cable briefly, check whether your bedside lamps still answer wall switches, verify your favourite music playlist plays without Wi-Fi, and make sure essential travel tickets sit saved locally inside your phone.",
+      "start_ms": 256180,
+      "end_ms": 273240,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 256180,
+          "end_ms": 256200
+        },
+        {
+          "word": "better,",
+          "start_ms": 256180,
+          "end_ms": 256600
+        },
+        {
+          "word": "testing",
+          "start_ms": 257060,
+          "end_ms": 257080
+        },
+        {
+          "word": "your",
+          "start_ms": 257080,
+          "end_ms": 257380
+        },
+        {
+          "word": "home's",
+          "start_ms": 257380,
+          "end_ms": 257700
+        },
+        {
+          "word": "offline",
+          "start_ms": 257700,
+          "end_ms": 257960
+        },
+        {
+          "word": "readiness",
+          "start_ms": 257960,
+          "end_ms": 258480
+        },
+        {
+          "word": "takes",
+          "start_ms": 258480,
+          "end_ms": 258860
+        },
+        {
+          "word": "barely",
+          "start_ms": 258860,
+          "end_ms": 259140
+        },
+        {
+          "word": "ten",
+          "start_ms": 259140,
+          "end_ms": 259520
+        },
+        {
+          "word": "minutes",
+          "start_ms": 259520,
+          "end_ms": 259780
+        },
+        {
+          "word": "on",
+          "start_ms": 259780,
+          "end_ms": 259960
+        },
+        {
+          "word": "a",
+          "start_ms": 259960,
+          "end_ms": 260060
+        },
+        {
+          "word": "calm",
+          "start_ms": 260060,
+          "end_ms": 260220
+        },
+        {
+          "word": "Sunday",
+          "start_ms": 260220,
+          "end_ms": 260460
+        },
+        {
+          "word": "afternoon:",
+          "start_ms": 260460,
+          "end_ms": 261640
+        },
+        {
+          "word": "unplug",
+          "start_ms": 261660,
+          "end_ms": 261880
+        },
+        {
+          "word": "the",
+          "start_ms": 261880,
+          "end_ms": 262060
+        },
+        {
+          "word": "fibre",
+          "start_ms": 262060,
+          "end_ms": 262200
+        },
+        {
+          "word": "cable",
+          "start_ms": 262200,
+          "end_ms": 262480
+        },
+        {
+          "word": "briefly,",
+          "start_ms": 262480,
+          "end_ms": 263030
+        },
+        {
+          "word": "check",
+          "start_ms": 263500,
+          "end_ms": 263580
+        },
+        {
+          "word": "whether",
+          "start_ms": 263580,
+          "end_ms": 263840
+        },
+        {
+          "word": "your",
+          "start_ms": 263840,
+          "end_ms": 264040
+        },
+        {
+          "word": "bedside",
+          "start_ms": 264040,
+          "end_ms": 264440
+        },
+        {
+          "word": "lamps",
+          "start_ms": 264440,
+          "end_ms": 264740
+        },
+        {
+          "word": "still",
+          "start_ms": 264740,
+          "end_ms": 265120
+        },
+        {
+          "word": "answer",
+          "start_ms": 265140,
+          "end_ms": 265440
+        },
+        {
+          "word": "wall",
+          "start_ms": 265440,
+          "end_ms": 265660
+        },
+        {
+          "word": "switches,",
+          "start_ms": 265660,
+          "end_ms": 266240
+        },
+        {
+          "word": "verify",
+          "start_ms": 266660,
+          "end_ms": 266800
+        },
+        {
+          "word": "your",
+          "start_ms": 266800,
+          "end_ms": 267240
+        },
+        {
+          "word": "favourite",
+          "start_ms": 267240,
+          "end_ms": 267500
+        },
+        {
+          "word": "music",
+          "start_ms": 267500,
+          "end_ms": 267840
+        },
+        {
+          "word": "playlist",
+          "start_ms": 267840,
+          "end_ms": 268300
+        },
+        {
+          "word": "plays",
+          "start_ms": 268300,
+          "end_ms": 268600
+        },
+        {
+          "word": "without",
+          "start_ms": 268600,
+          "end_ms": 268900
+        },
+        {
+          "word": "Wi-Fi,",
+          "start_ms": 268900,
+          "end_ms": 269560
+        },
+        {
+          "word": "and",
+          "start_ms": 269900,
+          "end_ms": 270000
+        },
+        {
+          "word": "make",
+          "start_ms": 270000,
+          "end_ms": 270200
+        },
+        {
+          "word": "sure",
+          "start_ms": 270200,
+          "end_ms": 270420
+        },
+        {
+          "word": "essential",
+          "start_ms": 270420,
+          "end_ms": 270620
+        },
+        {
+          "word": "travel",
+          "start_ms": 270620,
+          "end_ms": 271220
+        },
+        {
+          "word": "tickets",
+          "start_ms": 271240,
+          "end_ms": 271500
+        },
+        {
+          "word": "sit",
+          "start_ms": 271580,
+          "end_ms": 271880
+        },
+        {
+          "word": "saved",
+          "start_ms": 271880,
+          "end_ms": 272100
+        },
+        {
+          "word": "locally",
+          "start_ms": 272320,
+          "end_ms": 272420
+        },
+        {
+          "word": "inside",
+          "start_ms": 272420,
+          "end_ms": 272720
+        },
+        {
+          "word": "your",
+          "start_ms": 272720,
+          "end_ms": 272980
+        },
+        {
+          "word": "phone.",
+          "start_ms": 272980,
+          "end_ms": 273240
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 13,
+      "text": "Even better, when the red light finally stays off for an evening, notice what else magically comes back online inside the room: unhurried conversation, a real pot of tea, and the quiet relief of a house that belongs entirely to the people sitting in it.",
+      "start_ms": 273860,
+      "end_ms": 288160,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 273860,
+          "end_ms": 274040
+        },
+        {
+          "word": "better,",
+          "start_ms": 274040,
+          "end_ms": 274520
+        },
+        {
+          "word": "when",
+          "start_ms": 274780,
+          "end_ms": 274820
+        },
+        {
+          "word": "the",
+          "start_ms": 274820,
+          "end_ms": 274940
+        },
+        {
+          "word": "red",
+          "start_ms": 274940,
+          "end_ms": 275160
+        },
+        {
+          "word": "light",
+          "start_ms": 275160,
+          "end_ms": 275440
+        },
+        {
+          "word": "finally",
+          "start_ms": 275440,
+          "end_ms": 275780
+        },
+        {
+          "word": "stays",
+          "start_ms": 275780,
+          "end_ms": 276240
+        },
+        {
+          "word": "off",
+          "start_ms": 276240,
+          "end_ms": 276460
+        },
+        {
+          "word": "for",
+          "start_ms": 276460,
+          "end_ms": 276640
+        },
+        {
+          "word": "an",
+          "start_ms": 276640,
+          "end_ms": 276760
+        },
+        {
+          "word": "evening,",
+          "start_ms": 276760,
+          "end_ms": 277180
+        },
+        {
+          "word": "notice",
+          "start_ms": 277540,
+          "end_ms": 277720
+        },
+        {
+          "word": "what",
+          "start_ms": 277720,
+          "end_ms": 277940
+        },
+        {
+          "word": "else",
+          "start_ms": 277940,
+          "end_ms": 278140
+        },
+        {
+          "word": "magically",
+          "start_ms": 278140,
+          "end_ms": 278500
+        },
+        {
+          "word": "comes",
+          "start_ms": 278500,
+          "end_ms": 279000
+        },
+        {
+          "word": "back",
+          "start_ms": 279000,
+          "end_ms": 279300
+        },
+        {
+          "word": "online",
+          "start_ms": 279300,
+          "end_ms": 279620
+        },
+        {
+          "word": "inside",
+          "start_ms": 279620,
+          "end_ms": 280280
+        },
+        {
+          "word": "the",
+          "start_ms": 280540,
+          "end_ms": 280640
+        },
+        {
+          "word": "room:",
+          "start_ms": 280640,
+          "end_ms": 281660
+        },
+        {
+          "word": "unhurried",
+          "start_ms": 281660,
+          "end_ms": 281920
+        },
+        {
+          "word": "conversation,",
+          "start_ms": 281920,
+          "end_ms": 282880
+        },
+        {
+          "word": "a",
+          "start_ms": 283080,
+          "end_ms": 283100
+        },
+        {
+          "word": "real",
+          "start_ms": 283100,
+          "end_ms": 283220
+        },
+        {
+          "word": "pot",
+          "start_ms": 283220,
+          "end_ms": 283440
+        },
+        {
+          "word": "of",
+          "start_ms": 283440,
+          "end_ms": 283560
+        },
+        {
+          "word": "tea,",
+          "start_ms": 283560,
+          "end_ms": 283860
+        },
+        {
+          "word": "and",
+          "start_ms": 284260,
+          "end_ms": 284360
+        },
+        {
+          "word": "the",
+          "start_ms": 284360,
+          "end_ms": 284460
+        },
+        {
+          "word": "quiet",
+          "start_ms": 284460,
+          "end_ms": 284800
+        },
+        {
+          "word": "relief",
+          "start_ms": 284800,
+          "end_ms": 285180
+        },
+        {
+          "word": "of",
+          "start_ms": 285180,
+          "end_ms": 285400
+        },
+        {
+          "word": "a",
+          "start_ms": 285400,
+          "end_ms": 285480
+        },
+        {
+          "word": "house",
+          "start_ms": 285480,
+          "end_ms": 285720
+        },
+        {
+          "word": "that",
+          "start_ms": 285720,
+          "end_ms": 285900
+        },
+        {
+          "word": "belongs",
+          "start_ms": 285900,
+          "end_ms": 286200
+        },
+        {
+          "word": "entirely",
+          "start_ms": 286200,
+          "end_ms": 286680
+        },
+        {
+          "word": "to",
+          "start_ms": 286700,
+          "end_ms": 287220
+        },
+        {
+          "word": "the",
+          "start_ms": 287220,
+          "end_ms": 287300
+        },
+        {
+          "word": "people",
+          "start_ms": 287300,
+          "end_ms": 287540
+        },
+        {
+          "word": "sitting",
+          "start_ms": 287560,
+          "end_ms": 287800
+        },
+        {
+          "word": "in",
+          "start_ms": 287800,
+          "end_ms": 288060
+        },
+        {
+          "word": "it.",
+          "start_ms": 288060,
+          "end_ms": 288160
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 13,
+      "text": "Keeping a few local tools ready guarantees that even an offline evening stays calm, useful, and completely yours.",
+      "start_ms": 288760,
+      "end_ms": 295120,
+      "words": [
+        {
+          "word": "Keeping",
+          "start_ms": 288760,
+          "end_ms": 288820
+        },
+        {
+          "word": "a",
+          "start_ms": 288820,
+          "end_ms": 289060
+        },
+        {
+          "word": "few",
+          "start_ms": 289060,
+          "end_ms": 289260
+        },
+        {
+          "word": "local",
+          "start_ms": 289260,
+          "end_ms": 289580
+        },
+        {
+          "word": "tools",
+          "start_ms": 289580,
+          "end_ms": 289940
+        },
+        {
+          "word": "ready",
+          "start_ms": 289940,
+          "end_ms": 290260
+        },
+        {
+          "word": "guarantees",
+          "start_ms": 290260,
+          "end_ms": 290860
+        },
+        {
+          "word": "that",
+          "start_ms": 290920,
+          "end_ms": 291160
+        },
+        {
+          "word": "even",
+          "start_ms": 291160,
+          "end_ms": 291480
+        },
+        {
+          "word": "an",
+          "start_ms": 291480,
+          "end_ms": 291700
+        },
+        {
+          "word": "offline",
+          "start_ms": 291700,
+          "end_ms": 292100
+        },
+        {
+          "word": "evening",
+          "start_ms": 292100,
+          "end_ms": 292540
+        },
+        {
+          "word": "stays",
+          "start_ms": 292540,
+          "end_ms": 292920
+        },
+        {
+          "word": "calm,",
+          "start_ms": 292920,
+          "end_ms": 293520
+        },
+        {
+          "word": "useful,",
+          "start_ms": 293660,
+          "end_ms": 294320
+        },
+        {
+          "word": "and",
+          "start_ms": 294320,
+          "end_ms": 294340
+        },
+        {
+          "word": "completely",
+          "start_ms": 294340,
+          "end_ms": 294680
+        },
+        {
+          "word": "yours.",
+          "start_ms": 294680,
+          "end_ms": 295120
+        }
+      ]
+    }
+  ]
+}

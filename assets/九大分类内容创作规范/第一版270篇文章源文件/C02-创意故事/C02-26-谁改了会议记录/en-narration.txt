@@ -1,0 +1,31 @@
+Who Changed the Meeting Notes?
+
+On Thursday morning, the product team at Linden Studio opened their shared project document—and immediately froze. Under Item 4, 'Autumn Launch Date,' the agreed date of 15 October had quietly vanished. In its place stood a bold new line: '30 October—pending final accessibility review.'
+
+Nobody remembered agreeing to a two-week delay. Worse still, the shared office tablet logged edits under a single generic account—'MeetingRoom_02'—so the version history showed only a crisp timestamp: Wednesday, 6:42 p.m.
+
+Within ten minutes, polite office tension began to simmer. Project manager Ryan tapped his pen impatiently. 'We promised Marketing the fifteenth,' he said, glancing toward senior designer Elena. 'Elena, you stayed late on Wednesday, didn't you?'
+
+Elena raised her eyebrows defensively. 'Yes, finishing colour palettes—at my own desk, logged into my own account. Why would I sneak into Conference Room Two just to move a date anonymously? Maybe ask Marcus—he was the one complaining all week that testing felt rushed.'
+
+Marcus, the lead engineer, leaned back and folded his arms. 'If I want a delay, I say it straight to Ryan's face—you know I don't play games with shared docs. Besides, I caught the six-fifteen train home yesterday. Check my transit card if you like.'
+
+That left junior researcher Lin, who had spent Wednesday afternoon running user tests with three volunteers—including an older reader who used screen-magnification software. Everyone turned slightly toward Lin, who blushed furiously and stammered, 'Wait—I didn't touch the tablet! I packed up my notes at six-thirty and went straight downstairs.'
+
+Silence hung heavily over the table. Suspicion had turned four friendly colleagues into awkward suspects in less than fifteen minutes. Before Ryan could escalate the mystery into a formal complaint, Lin frowned and leaned closer to the projected screen. 'Hold on,' she murmured. 'Look at the exact wording—and look at the spelling of accessibility.'
+
+Zooming into the version history panel, Lin spotted a tiny detail everyone else had missed: at 6:41 p.m., someone had first opened the Accessibility Testing Checklist right beside the meeting notes, left a single comment reading 'Font contrast on checkout button fails zoom test—needs 10 days,' and one minute later updated Item 4.
+
+Just then, the glass door swung open and Priya—the company's quiet operations director—walked in holding a mug of mint tea. Seeing four stunned faces staring at the projection, she smiled apologetically. 'Oh! Did I forget to sign out of the room tablet again?'
+
+Everything clicked instantly. After Lin left at six-thirty, Priya had stayed behind in Conference Room Two to review the volunteer test recordings, spotted the glaring contrast failure on the checkout screen, and realised shipping on 15 October would lock out thousands of low-vision users. Thinking she was logged into her own profile, she had updated the launch schedule—and had meant to mention it at nine o'clock stand-up.
+
+Ryan exhaled a sheepish laugh, Elena and Marcus exchanged apologetic nods, and Lin felt a huge weight lift from her shoulders. 'Honestly,' Marcus admitted, grinning at Priya, 'that's probably the best sneaky edit anyone's ever made around here—we really did need those extra two weeks.'
+
+Before Priya walked in, Ryan had even considered calling IT to pull the building's security-badge records—a move that would have poisoned team trust for months. Watching four sharp, hardworking colleagues glare across a conference table over a single edited date made everyone realise how fragile workplace goodwill becomes the instant transparency slips.
+
+Priya herself looked genuinely horrified when she realised the awkward storm her accidental anonymous edit had triggered. 'I am so sorry, everyone,' she said, setting her mint tea down beside the projector. 'I saw Lin's volunteer recording with Mr. Alvarez struggling to read that pale grey button, panicked that we'd embarrass ourselves on launch day, and typed straight into the room tablet without glancing at the top-right corner. I should have sent a message to the group chat immediately.'
+
+Hearing that, Elena walked over to the whiteboard and sketched two high-contrast navy button options in thirty seconds flat, while Marcus opened his laptop to estimate the front-end fix. Within ten minutes, the cold suspicion that had frozen Conference Room Two melted completely into practical problem-solving.
+
+Before the meeting ended, the team agreed on two sensible upgrades: first, retire the anonymous shared tablet login forever; second, never jump to accusing a teammate before reading the full version history. After all, sometimes a mysterious edit isn't sabotage—it's just someone quietly saving the project from itself. And when the product finally shipped on 30 October, the very first five-star review came from an older reader thanking the team for a checkout button she could read effortlessly.

@@ -1,0 +1,2075 @@
+{
+  "article_id": "C07-09",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "e93779cb35fd2ff7d552b1f8c8e1879d39bfc50d0a9ca5beeef4c9f41a7d9612",
+  "duration_ms": 142630,
+  "input_lufs": -18.48,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Happens When a Card Opens a Door?",
+      "start_ms": 100,
+      "end_ms": 3000,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 100,
+          "end_ms": 160
+        },
+        {
+          "word": "Happens",
+          "start_ms": 160,
+          "end_ms": 620
+        },
+        {
+          "word": "When",
+          "start_ms": 620,
+          "end_ms": 900
+        },
+        {
+          "word": "a",
+          "start_ms": 900,
+          "end_ms": 980
+        },
+        {
+          "word": "Card",
+          "start_ms": 980,
+          "end_ms": 1380
+        },
+        {
+          "word": "Opens",
+          "start_ms": 1380,
+          "end_ms": 1900
+        },
+        {
+          "word": "a",
+          "start_ms": 1900,
+          "end_ms": 2020
+        },
+        {
+          "word": "Door?",
+          "start_ms": 2020,
+          "end_ms": 3000
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Walk up to your office entrance, a hotel room, or a subway turnstile, tap a flat piece of plastic against a glowing black pad, and—*beep!*—the heavy lock clicks open in less than half a second.",
+      "start_ms": 3000,
+      "end_ms": 14280,
+      "words": [
+        {
+          "word": "Walk",
+          "start_ms": 3000,
+          "end_ms": 3020
+        },
+        {
+          "word": "up",
+          "start_ms": 3020,
+          "end_ms": 3240
+        },
+        {
+          "word": "to",
+          "start_ms": 3240,
+          "end_ms": 3360
+        },
+        {
+          "word": "your",
+          "start_ms": 3360,
+          "end_ms": 3480
+        },
+        {
+          "word": "office",
+          "start_ms": 3480,
+          "end_ms": 3660
+        },
+        {
+          "word": "entrance,",
+          "start_ms": 3660,
+          "end_ms": 3760
+        },
+        {
+          "word": "a",
+          "start_ms": 4560,
+          "end_ms": 4580
+        },
+        {
+          "word": "hotel",
+          "start_ms": 4600,
+          "end_ms": 4860
+        },
+        {
+          "word": "room,",
+          "start_ms": 4860,
+          "end_ms": 5360
+        },
+        {
+          "word": "or",
+          "start_ms": 5600,
+          "end_ms": 5680
+        },
+        {
+          "word": "a",
+          "start_ms": 5680,
+          "end_ms": 5740
+        },
+        {
+          "word": "subway",
+          "start_ms": 5740,
+          "end_ms": 5980
+        },
+        {
+          "word": "turnstile,",
+          "start_ms": 5980,
+          "end_ms": 6580
+        },
+        {
+          "word": "tap",
+          "start_ms": 7260,
+          "end_ms": 7360
+        },
+        {
+          "word": "a",
+          "start_ms": 7360,
+          "end_ms": 7500
+        },
+        {
+          "word": "flat",
+          "start_ms": 7500,
+          "end_ms": 7700
+        },
+        {
+          "word": "piece",
+          "start_ms": 7700,
+          "end_ms": 8000
+        },
+        {
+          "word": "of",
+          "start_ms": 8000,
+          "end_ms": 8140
+        },
+        {
+          "word": "plastic",
+          "start_ms": 8140,
+          "end_ms": 8380
+        },
+        {
+          "word": "against",
+          "start_ms": 8380,
+          "end_ms": 8820
+        },
+        {
+          "word": "a",
+          "start_ms": 8820,
+          "end_ms": 9040
+        },
+        {
+          "word": "glowing",
+          "start_ms": 9040,
+          "end_ms": 9340
+        },
+        {
+          "word": "black",
+          "start_ms": 9340,
+          "end_ms": 9780
+        },
+        {
+          "word": "pad,",
+          "start_ms": 9780,
+          "end_ms": 10360
+        },
+        {
+          "word": "and—*beep!*—the",
+          "start_ms": 11570,
+          "end_ms": 12120
+        },
+        {
+          "word": "heavy",
+          "start_ms": 12120,
+          "end_ms": 12280
+        },
+        {
+          "word": "lock",
+          "start_ms": 12280,
+          "end_ms": 12520
+        },
+        {
+          "word": "clicks",
+          "start_ms": 12520,
+          "end_ms": 12940
+        },
+        {
+          "word": "open",
+          "start_ms": 12960,
+          "end_ms": 13140
+        },
+        {
+          "word": "in",
+          "start_ms": 13140,
+          "end_ms": 13380
+        },
+        {
+          "word": "less",
+          "start_ms": 13380,
+          "end_ms": 13520
+        },
+        {
+          "word": "than",
+          "start_ms": 13520,
+          "end_ms": 13680
+        },
+        {
+          "word": "half",
+          "start_ms": 13680,
+          "end_ms": 13900
+        },
+        {
+          "word": "a",
+          "start_ms": 13900,
+          "end_ms": 14060
+        },
+        {
+          "word": "second.",
+          "start_ms": 14060,
+          "end_ms": 14280
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "No metal teeth turning inside a keyhole, no battery inside the slim plastic card, yet somehow that tiny silent tap knew exactly who you were.",
+      "start_ms": 15060,
+      "end_ms": 24300,
+      "words": [
+        {
+          "word": "No",
+          "start_ms": 15060,
+          "end_ms": 15220
+        },
+        {
+          "word": "metal",
+          "start_ms": 15220,
+          "end_ms": 15360
+        },
+        {
+          "word": "teeth",
+          "start_ms": 15360,
+          "end_ms": 15720
+        },
+        {
+          "word": "turning",
+          "start_ms": 15720,
+          "end_ms": 16080
+        },
+        {
+          "word": "inside",
+          "start_ms": 16080,
+          "end_ms": 16400
+        },
+        {
+          "word": "a",
+          "start_ms": 16400,
+          "end_ms": 16500
+        },
+        {
+          "word": "keyhole,",
+          "start_ms": 16500,
+          "end_ms": 17240
+        },
+        {
+          "word": "no",
+          "start_ms": 17280,
+          "end_ms": 17440
+        },
+        {
+          "word": "battery",
+          "start_ms": 17440,
+          "end_ms": 17800
+        },
+        {
+          "word": "inside",
+          "start_ms": 17800,
+          "end_ms": 18180
+        },
+        {
+          "word": "the",
+          "start_ms": 18180,
+          "end_ms": 18420
+        },
+        {
+          "word": "slim",
+          "start_ms": 18420,
+          "end_ms": 18640
+        },
+        {
+          "word": "plastic",
+          "start_ms": 18640,
+          "end_ms": 19040
+        },
+        {
+          "word": "card,",
+          "start_ms": 19040,
+          "end_ms": 19520
+        },
+        {
+          "word": "yet",
+          "start_ms": 19880,
+          "end_ms": 19980
+        },
+        {
+          "word": "somehow",
+          "start_ms": 19980,
+          "end_ms": 20400
+        },
+        {
+          "word": "that",
+          "start_ms": 20400,
+          "end_ms": 20640
+        },
+        {
+          "word": "tiny",
+          "start_ms": 20640,
+          "end_ms": 21040
+        },
+        {
+          "word": "silent",
+          "start_ms": 21040,
+          "end_ms": 21720
+        },
+        {
+          "word": "tap",
+          "start_ms": 21720,
+          "end_ms": 22080
+        },
+        {
+          "word": "knew",
+          "start_ms": 22080,
+          "end_ms": 22420
+        },
+        {
+          "word": "exactly",
+          "start_ms": 22420,
+          "end_ms": 22680
+        },
+        {
+          "word": "who",
+          "start_ms": 22680,
+          "end_ms": 23240
+        },
+        {
+          "word": "you",
+          "start_ms": 23240,
+          "end_ms": 23400
+        },
+        {
+          "word": "were.",
+          "start_ms": 23400,
+          "end_ms": 24300
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "What invisible conversation just took place across those two centimetres of air?",
+      "start_ms": 24420,
+      "end_ms": 28400,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 24420,
+          "end_ms": 24460
+        },
+        {
+          "word": "invisible",
+          "start_ms": 24460,
+          "end_ms": 24860
+        },
+        {
+          "word": "conversation",
+          "start_ms": 24860,
+          "end_ms": 25460
+        },
+        {
+          "word": "just",
+          "start_ms": 25460,
+          "end_ms": 25900
+        },
+        {
+          "word": "took",
+          "start_ms": 25900,
+          "end_ms": 26120
+        },
+        {
+          "word": "place",
+          "start_ms": 26120,
+          "end_ms": 26420
+        },
+        {
+          "word": "across",
+          "start_ms": 26420,
+          "end_ms": 26700
+        },
+        {
+          "word": "those",
+          "start_ms": 26720,
+          "end_ms": 26920
+        },
+        {
+          "word": "two",
+          "start_ms": 26920,
+          "end_ms": 27400
+        },
+        {
+          "word": "centimetres",
+          "start_ms": 27400,
+          "end_ms": 28080
+        },
+        {
+          "word": "of",
+          "start_ms": 28080,
+          "end_ms": 28160
+        },
+        {
+          "word": "air?",
+          "start_ms": 28160,
+          "end_ms": 28400
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "The secret is a clever wireless technology called RFID—Radio Frequency Identification—alongside its close cousin NFC used inside modern smartphones and transit cards.",
+      "start_ms": 29480,
+      "end_ms": 39240,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 29480,
+          "end_ms": 29500
+        },
+        {
+          "word": "secret",
+          "start_ms": 29500,
+          "end_ms": 29760
+        },
+        {
+          "word": "is",
+          "start_ms": 29760,
+          "end_ms": 30100
+        },
+        {
+          "word": "a",
+          "start_ms": 30100,
+          "end_ms": 30200
+        },
+        {
+          "word": "clever",
+          "start_ms": 30200,
+          "end_ms": 30500
+        },
+        {
+          "word": "wireless",
+          "start_ms": 30500,
+          "end_ms": 30920
+        },
+        {
+          "word": "technology",
+          "start_ms": 30920,
+          "end_ms": 31380
+        },
+        {
+          "word": "called",
+          "start_ms": 31400,
+          "end_ms": 32040
+        },
+        {
+          "word": "RFID—Radio",
+          "start_ms": 32040,
+          "end_ms": 32890
+        },
+        {
+          "word": "Frequency",
+          "start_ms": 33460,
+          "end_ms": 33820
+        },
+        {
+          "word": "Identification—alongside",
+          "start_ms": 33820,
+          "end_ms": 35540
+        },
+        {
+          "word": "its",
+          "start_ms": 35540,
+          "end_ms": 35700
+        },
+        {
+          "word": "close",
+          "start_ms": 35700,
+          "end_ms": 35900
+        },
+        {
+          "word": "cousin",
+          "start_ms": 35900,
+          "end_ms": 36300
+        },
+        {
+          "word": "NFC",
+          "start_ms": 36300,
+          "end_ms": 36600
+        },
+        {
+          "word": "used",
+          "start_ms": 36600,
+          "end_ms": 37300
+        },
+        {
+          "word": "inside",
+          "start_ms": 37300,
+          "end_ms": 37640
+        },
+        {
+          "word": "modern",
+          "start_ms": 37640,
+          "end_ms": 37960
+        },
+        {
+          "word": "smartphones",
+          "start_ms": 37960,
+          "end_ms": 38500
+        },
+        {
+          "word": "and",
+          "start_ms": 38500,
+          "end_ms": 38820
+        },
+        {
+          "word": "transit",
+          "start_ms": 38820,
+          "end_ms": 39060
+        },
+        {
+          "word": "cards.",
+          "start_ms": 39060,
+          "end_ms": 39240
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Hold a white office keycard right up against a bright torch, and you might spot a faint shadow hidden inside the plastic: a delicate flat loop of copper wire connected to a silicon microchip smaller than a grain of rice.",
+      "start_ms": 40340,
+      "end_ms": 51580,
+      "words": [
+        {
+          "word": "Hold",
+          "start_ms": 40340,
+          "end_ms": 40440
+        },
+        {
+          "word": "a",
+          "start_ms": 40440,
+          "end_ms": 40540
+        },
+        {
+          "word": "white",
+          "start_ms": 40540,
+          "end_ms": 40700
+        },
+        {
+          "word": "office",
+          "start_ms": 40700,
+          "end_ms": 41020
+        },
+        {
+          "word": "keycard",
+          "start_ms": 41020,
+          "end_ms": 41500
+        },
+        {
+          "word": "right",
+          "start_ms": 41500,
+          "end_ms": 41780
+        },
+        {
+          "word": "up",
+          "start_ms": 41780,
+          "end_ms": 41940
+        },
+        {
+          "word": "against",
+          "start_ms": 41940,
+          "end_ms": 42120
+        },
+        {
+          "word": "a",
+          "start_ms": 42120,
+          "end_ms": 42280
+        },
+        {
+          "word": "bright",
+          "start_ms": 42280,
+          "end_ms": 42500
+        },
+        {
+          "word": "torch,",
+          "start_ms": 42500,
+          "end_ms": 42950
+        },
+        {
+          "word": "and",
+          "start_ms": 43480,
+          "end_ms": 43520
+        },
+        {
+          "word": "you",
+          "start_ms": 43520,
+          "end_ms": 43580
+        },
+        {
+          "word": "might",
+          "start_ms": 43580,
+          "end_ms": 43700
+        },
+        {
+          "word": "spot",
+          "start_ms": 43700,
+          "end_ms": 43960
+        },
+        {
+          "word": "a",
+          "start_ms": 43960,
+          "end_ms": 44040
+        },
+        {
+          "word": "faint",
+          "start_ms": 44040,
+          "end_ms": 44280
+        },
+        {
+          "word": "shadow",
+          "start_ms": 44280,
+          "end_ms": 44740
+        },
+        {
+          "word": "hidden",
+          "start_ms": 44740,
+          "end_ms": 45020
+        },
+        {
+          "word": "inside",
+          "start_ms": 45020,
+          "end_ms": 45340
+        },
+        {
+          "word": "the",
+          "start_ms": 45340,
+          "end_ms": 45500
+        },
+        {
+          "word": "plastic:",
+          "start_ms": 45500,
+          "end_ms": 45880
+        },
+        {
+          "word": "a",
+          "start_ms": 46340,
+          "end_ms": 46420
+        },
+        {
+          "word": "delicate",
+          "start_ms": 46540,
+          "end_ms": 46720
+        },
+        {
+          "word": "flat",
+          "start_ms": 47120,
+          "end_ms": 47220
+        },
+        {
+          "word": "loop",
+          "start_ms": 47220,
+          "end_ms": 47580
+        },
+        {
+          "word": "of",
+          "start_ms": 47580,
+          "end_ms": 47760
+        },
+        {
+          "word": "copper",
+          "start_ms": 47760,
+          "end_ms": 47980
+        },
+        {
+          "word": "wire",
+          "start_ms": 47980,
+          "end_ms": 48360
+        },
+        {
+          "word": "connected",
+          "start_ms": 48360,
+          "end_ms": 48910
+        },
+        {
+          "word": "to",
+          "start_ms": 48980,
+          "end_ms": 49220
+        },
+        {
+          "word": "a",
+          "start_ms": 49220,
+          "end_ms": 49300
+        },
+        {
+          "word": "silicon",
+          "start_ms": 49300,
+          "end_ms": 49560
+        },
+        {
+          "word": "microchip",
+          "start_ms": 49560,
+          "end_ms": 50140
+        },
+        {
+          "word": "smaller",
+          "start_ms": 50140,
+          "end_ms": 50520
+        },
+        {
+          "word": "than",
+          "start_ms": 50520,
+          "end_ms": 50840
+        },
+        {
+          "word": "a",
+          "start_ms": 50840,
+          "end_ms": 50920
+        },
+        {
+          "word": "grain",
+          "start_ms": 50920,
+          "end_ms": 51060
+        },
+        {
+          "word": "of",
+          "start_ms": 51060,
+          "end_ms": 51200
+        },
+        {
+          "word": "rice.",
+          "start_ms": 51200,
+          "end_ms": 51580
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Wait—if there is no battery inside that card, how does a dead microchip wake up and speak?",
+      "start_ms": 52220,
+      "end_ms": 56740,
+      "words": [
+        {
+          "word": "Wait—if",
+          "start_ms": 52220,
+          "end_ms": 52740
+        },
+        {
+          "word": "there",
+          "start_ms": 52820,
+          "end_ms": 52920
+        },
+        {
+          "word": "is",
+          "start_ms": 52920,
+          "end_ms": 53020
+        },
+        {
+          "word": "no",
+          "start_ms": 53020,
+          "end_ms": 53160
+        },
+        {
+          "word": "battery",
+          "start_ms": 53160,
+          "end_ms": 53380
+        },
+        {
+          "word": "inside",
+          "start_ms": 53380,
+          "end_ms": 53760
+        },
+        {
+          "word": "that",
+          "start_ms": 53760,
+          "end_ms": 53940
+        },
+        {
+          "word": "card,",
+          "start_ms": 53940,
+          "end_ms": 54300
+        },
+        {
+          "word": "how",
+          "start_ms": 54740,
+          "end_ms": 54760
+        },
+        {
+          "word": "does",
+          "start_ms": 54740,
+          "end_ms": 54840
+        },
+        {
+          "word": "a",
+          "start_ms": 54840,
+          "end_ms": 54940
+        },
+        {
+          "word": "dead",
+          "start_ms": 54940,
+          "end_ms": 55200
+        },
+        {
+          "word": "microchip",
+          "start_ms": 55200,
+          "end_ms": 55780
+        },
+        {
+          "word": "wake",
+          "start_ms": 55780,
+          "end_ms": 56120
+        },
+        {
+          "word": "up",
+          "start_ms": 56120,
+          "end_ms": 56320
+        },
+        {
+          "word": "and",
+          "start_ms": 56320,
+          "end_ms": 56440
+        },
+        {
+          "word": "speak?",
+          "start_ms": 56440,
+          "end_ms": 56740
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "The trick is wireless power transfer—pure everyday electromagnetism.",
+      "start_ms": 57840,
+      "end_ms": 62140,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 57840,
+          "end_ms": 57880
+        },
+        {
+          "word": "trick",
+          "start_ms": 57880,
+          "end_ms": 58060
+        },
+        {
+          "word": "is",
+          "start_ms": 58060,
+          "end_ms": 58380
+        },
+        {
+          "word": "wireless",
+          "start_ms": 58380,
+          "end_ms": 58720
+        },
+        {
+          "word": "power",
+          "start_ms": 58720,
+          "end_ms": 59220
+        },
+        {
+          "word": "transfer—pure",
+          "start_ms": 59220,
+          "end_ms": 60340
+        },
+        {
+          "word": "everyday",
+          "start_ms": 60340,
+          "end_ms": 60940
+        },
+        {
+          "word": "electromagnetism.",
+          "start_ms": 60940,
+          "end_ms": 62140
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "The black reader mounted on the wall is constantly broadcasting a tiny, harmless invisible magnetic field just a few centimetres outward.",
+      "start_ms": 62760,
+      "end_ms": 70040,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 62760,
+          "end_ms": 62860
+        },
+        {
+          "word": "black",
+          "start_ms": 62860,
+          "end_ms": 63020
+        },
+        {
+          "word": "reader",
+          "start_ms": 63020,
+          "end_ms": 63300
+        },
+        {
+          "word": "mounted",
+          "start_ms": 63300,
+          "end_ms": 63580
+        },
+        {
+          "word": "on",
+          "start_ms": 63580,
+          "end_ms": 63820
+        },
+        {
+          "word": "the",
+          "start_ms": 63820,
+          "end_ms": 63900
+        },
+        {
+          "word": "wall",
+          "start_ms": 63900,
+          "end_ms": 64120
+        },
+        {
+          "word": "is",
+          "start_ms": 64120,
+          "end_ms": 64540
+        },
+        {
+          "word": "constantly",
+          "start_ms": 64540,
+          "end_ms": 65040
+        },
+        {
+          "word": "broadcasting",
+          "start_ms": 65040,
+          "end_ms": 65580
+        },
+        {
+          "word": "a",
+          "start_ms": 65760,
+          "end_ms": 65980
+        },
+        {
+          "word": "tiny,",
+          "start_ms": 65980,
+          "end_ms": 66960
+        },
+        {
+          "word": "harmless",
+          "start_ms": 66960,
+          "end_ms": 67160
+        },
+        {
+          "word": "invisible",
+          "start_ms": 67160,
+          "end_ms": 67420
+        },
+        {
+          "word": "magnetic",
+          "start_ms": 67420,
+          "end_ms": 68220
+        },
+        {
+          "word": "field",
+          "start_ms": 68220,
+          "end_ms": 68560
+        },
+        {
+          "word": "just",
+          "start_ms": 68900,
+          "end_ms": 69000
+        },
+        {
+          "word": "a",
+          "start_ms": 69000,
+          "end_ms": 69140
+        },
+        {
+          "word": "few",
+          "start_ms": 69140,
+          "end_ms": 69300
+        },
+        {
+          "word": "centimetres",
+          "start_ms": 69300,
+          "end_ms": 69800
+        },
+        {
+          "word": "outward.",
+          "start_ms": 69800,
+          "end_ms": 70040
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "The instant your keycard enters that bubble, the reader's field sweeps across the card's hidden copper coil and induces a tiny pulse of electricity—waking the microchip up on the spot using borrowed energy straight out of thin air!",
+      "start_ms": 70840,
+      "end_ms": 82620,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 70840,
+          "end_ms": 70900
+        },
+        {
+          "word": "instant",
+          "start_ms": 70900,
+          "end_ms": 71200
+        },
+        {
+          "word": "your",
+          "start_ms": 71200,
+          "end_ms": 71460
+        },
+        {
+          "word": "keycard",
+          "start_ms": 71460,
+          "end_ms": 71900
+        },
+        {
+          "word": "enters",
+          "start_ms": 71900,
+          "end_ms": 72200
+        },
+        {
+          "word": "that",
+          "start_ms": 72200,
+          "end_ms": 72400
+        },
+        {
+          "word": "bubble,",
+          "start_ms": 72400,
+          "end_ms": 72800
+        },
+        {
+          "word": "the",
+          "start_ms": 73080,
+          "end_ms": 73180
+        },
+        {
+          "word": "reader's",
+          "start_ms": 73180,
+          "end_ms": 73500
+        },
+        {
+          "word": "field",
+          "start_ms": 73500,
+          "end_ms": 73700
+        },
+        {
+          "word": "sweeps",
+          "start_ms": 73700,
+          "end_ms": 74140
+        },
+        {
+          "word": "across",
+          "start_ms": 74140,
+          "end_ms": 74660
+        },
+        {
+          "word": "the",
+          "start_ms": 74660,
+          "end_ms": 74880
+        },
+        {
+          "word": "card's",
+          "start_ms": 74880,
+          "end_ms": 75260
+        },
+        {
+          "word": "hidden",
+          "start_ms": 75260,
+          "end_ms": 75440
+        },
+        {
+          "word": "copper",
+          "start_ms": 75440,
+          "end_ms": 75700
+        },
+        {
+          "word": "coil",
+          "start_ms": 75700,
+          "end_ms": 76000
+        },
+        {
+          "word": "and",
+          "start_ms": 76480,
+          "end_ms": 76580
+        },
+        {
+          "word": "induces",
+          "start_ms": 76580,
+          "end_ms": 76840
+        },
+        {
+          "word": "a",
+          "start_ms": 76840,
+          "end_ms": 77100
+        },
+        {
+          "word": "tiny",
+          "start_ms": 77100,
+          "end_ms": 77360
+        },
+        {
+          "word": "pulse",
+          "start_ms": 77360,
+          "end_ms": 77660
+        },
+        {
+          "word": "of",
+          "start_ms": 77660,
+          "end_ms": 77840
+        },
+        {
+          "word": "electricity—waking",
+          "start_ms": 77840,
+          "end_ms": 78880
+        },
+        {
+          "word": "the",
+          "start_ms": 78880,
+          "end_ms": 79060
+        },
+        {
+          "word": "microchip",
+          "start_ms": 79060,
+          "end_ms": 79400
+        },
+        {
+          "word": "up",
+          "start_ms": 79420,
+          "end_ms": 79640
+        },
+        {
+          "word": "on",
+          "start_ms": 79640,
+          "end_ms": 79780
+        },
+        {
+          "word": "the",
+          "start_ms": 79780,
+          "end_ms": 79880
+        },
+        {
+          "word": "spot",
+          "start_ms": 79880,
+          "end_ms": 80120
+        },
+        {
+          "word": "using",
+          "start_ms": 80120,
+          "end_ms": 80660
+        },
+        {
+          "word": "borrowed",
+          "start_ms": 80660,
+          "end_ms": 81040
+        },
+        {
+          "word": "energy",
+          "start_ms": 81040,
+          "end_ms": 81380
+        },
+        {
+          "word": "straight",
+          "start_ms": 81380,
+          "end_ms": 81820
+        },
+        {
+          "word": "out",
+          "start_ms": 81820,
+          "end_ms": 82080
+        },
+        {
+          "word": "of",
+          "start_ms": 82080,
+          "end_ms": 82180
+        },
+        {
+          "word": "thin",
+          "start_ms": 82180,
+          "end_ms": 82340
+        },
+        {
+          "word": "air!",
+          "start_ms": 82340,
+          "end_ms": 82620
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Awake for a fraction of a second, the microchip whispers back its unique encrypted ID number via faint radio waves.",
+      "start_ms": 83600,
+      "end_ms": 89240,
+      "words": [
+        {
+          "word": "Awake",
+          "start_ms": 83600,
+          "end_ms": 83780
+        },
+        {
+          "word": "for",
+          "start_ms": 83780,
+          "end_ms": 84000
+        },
+        {
+          "word": "a",
+          "start_ms": 84000,
+          "end_ms": 84100
+        },
+        {
+          "word": "fraction",
+          "start_ms": 84100,
+          "end_ms": 84400
+        },
+        {
+          "word": "of",
+          "start_ms": 84400,
+          "end_ms": 84660
+        },
+        {
+          "word": "a",
+          "start_ms": 84660,
+          "end_ms": 84720
+        },
+        {
+          "word": "second,",
+          "start_ms": 84720,
+          "end_ms": 84920
+        },
+        {
+          "word": "the",
+          "start_ms": 85440,
+          "end_ms": 85460
+        },
+        {
+          "word": "microchip",
+          "start_ms": 85440,
+          "end_ms": 85840
+        },
+        {
+          "word": "whispers",
+          "start_ms": 85840,
+          "end_ms": 86040
+        },
+        {
+          "word": "back",
+          "start_ms": 86040,
+          "end_ms": 86500
+        },
+        {
+          "word": "its",
+          "start_ms": 86500,
+          "end_ms": 86660
+        },
+        {
+          "word": "unique",
+          "start_ms": 86660,
+          "end_ms": 86960
+        },
+        {
+          "word": "encrypted",
+          "start_ms": 86960,
+          "end_ms": 87420
+        },
+        {
+          "word": "ID",
+          "start_ms": 87500,
+          "end_ms": 87700
+        },
+        {
+          "word": "number",
+          "start_ms": 87700,
+          "end_ms": 88120
+        },
+        {
+          "word": "via",
+          "start_ms": 88120,
+          "end_ms": 88380
+        },
+        {
+          "word": "faint",
+          "start_ms": 88380,
+          "end_ms": 88660
+        },
+        {
+          "word": "radio",
+          "start_ms": 88660,
+          "end_ms": 88960
+        },
+        {
+          "word": "waves.",
+          "start_ms": 88960,
+          "end_ms": 89240
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "The wall reader catches that whisper and passes it down a hidden cable to a small controller computer—often checking a central permission list: 'Is Card 4829 active?",
+      "start_ms": 90020,
+      "end_ms": 99100,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 90020,
+          "end_ms": 90100
+        },
+        {
+          "word": "wall",
+          "start_ms": 90100,
+          "end_ms": 90220
+        },
+        {
+          "word": "reader",
+          "start_ms": 90220,
+          "end_ms": 90520
+        },
+        {
+          "word": "catches",
+          "start_ms": 90520,
+          "end_ms": 90940
+        },
+        {
+          "word": "that",
+          "start_ms": 90940,
+          "end_ms": 91180
+        },
+        {
+          "word": "whisper",
+          "start_ms": 91180,
+          "end_ms": 91440
+        },
+        {
+          "word": "and",
+          "start_ms": 91440,
+          "end_ms": 91960
+        },
+        {
+          "word": "passes",
+          "start_ms": 91960,
+          "end_ms": 92220
+        },
+        {
+          "word": "it",
+          "start_ms": 92220,
+          "end_ms": 92500
+        },
+        {
+          "word": "down",
+          "start_ms": 92500,
+          "end_ms": 92740
+        },
+        {
+          "word": "a",
+          "start_ms": 92740,
+          "end_ms": 92920
+        },
+        {
+          "word": "hidden",
+          "start_ms": 92920,
+          "end_ms": 93100
+        },
+        {
+          "word": "cable",
+          "start_ms": 93100,
+          "end_ms": 93380
+        },
+        {
+          "word": "to",
+          "start_ms": 93380,
+          "end_ms": 93680
+        },
+        {
+          "word": "a",
+          "start_ms": 93680,
+          "end_ms": 93760
+        },
+        {
+          "word": "small",
+          "start_ms": 93760,
+          "end_ms": 94020
+        },
+        {
+          "word": "controller",
+          "start_ms": 94020,
+          "end_ms": 94360
+        },
+        {
+          "word": "computer—often",
+          "start_ms": 94800,
+          "end_ms": 95500
+        },
+        {
+          "word": "checking",
+          "start_ms": 95500,
+          "end_ms": 95780
+        },
+        {
+          "word": "a",
+          "start_ms": 95780,
+          "end_ms": 96040
+        },
+        {
+          "word": "central",
+          "start_ms": 96040,
+          "end_ms": 96300
+        },
+        {
+          "word": "permission",
+          "start_ms": 96300,
+          "end_ms": 96520
+        },
+        {
+          "word": "list:",
+          "start_ms": 96520,
+          "end_ms": 96920
+        },
+        {
+          "word": "'Is",
+          "start_ms": 97520,
+          "end_ms": 97580
+        },
+        {
+          "word": "Card",
+          "start_ms": 97580,
+          "end_ms": 97800
+        },
+        {
+          "word": "4829",
+          "start_ms": 97800,
+          "end_ms": 98500
+        },
+        {
+          "word": "active?",
+          "start_ms": 98500,
+          "end_ms": 99100
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Is it allowed inside Lab B on a Saturday morning?'",
+      "start_ms": 99460,
+      "end_ms": 101920,
+      "words": [
+        {
+          "word": "Is",
+          "start_ms": 99460,
+          "end_ms": 99560
+        },
+        {
+          "word": "it",
+          "start_ms": 99560,
+          "end_ms": 99620
+        },
+        {
+          "word": "allowed",
+          "start_ms": 99620,
+          "end_ms": 99860
+        },
+        {
+          "word": "inside",
+          "start_ms": 99860,
+          "end_ms": 100180
+        },
+        {
+          "word": "Lab",
+          "start_ms": 100180,
+          "end_ms": 100580
+        },
+        {
+          "word": "B",
+          "start_ms": 100580,
+          "end_ms": 100880
+        },
+        {
+          "word": "on",
+          "start_ms": 100880,
+          "end_ms": 101120
+        },
+        {
+          "word": "a",
+          "start_ms": 101120,
+          "end_ms": 101200
+        },
+        {
+          "word": "Saturday",
+          "start_ms": 101200,
+          "end_ms": 101380
+        },
+        {
+          "word": "morning?'",
+          "start_ms": 101380,
+          "end_ms": 101920
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "If the answer is yes, the controller sends an instant electric signal to the door frame—either briefly cutting power to a powerful electromagnetic lock holding the door shut, or pulling back a spring-loaded steel latch—while flashing a cheerful green light and sounding that reassuring beep.",
+      "start_ms": 102820,
+      "end_ms": 120580,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 102820,
+          "end_ms": 102920
+        },
+        {
+          "word": "the",
+          "start_ms": 102920,
+          "end_ms": 103020
+        },
+        {
+          "word": "answer",
+          "start_ms": 103020,
+          "end_ms": 103200
+        },
+        {
+          "word": "is",
+          "start_ms": 103200,
+          "end_ms": 103400
+        },
+        {
+          "word": "yes,",
+          "start_ms": 103400,
+          "end_ms": 103850
+        },
+        {
+          "word": "the",
+          "start_ms": 104280,
+          "end_ms": 104300
+        },
+        {
+          "word": "controller",
+          "start_ms": 104280,
+          "end_ms": 104600
+        },
+        {
+          "word": "sends",
+          "start_ms": 104600,
+          "end_ms": 105080
+        },
+        {
+          "word": "an",
+          "start_ms": 105080,
+          "end_ms": 105240
+        },
+        {
+          "word": "instant",
+          "start_ms": 105240,
+          "end_ms": 105700
+        },
+        {
+          "word": "electric",
+          "start_ms": 105700,
+          "end_ms": 106160
+        },
+        {
+          "word": "signal",
+          "start_ms": 106160,
+          "end_ms": 106840
+        },
+        {
+          "word": "to",
+          "start_ms": 106840,
+          "end_ms": 107000
+        },
+        {
+          "word": "the",
+          "start_ms": 107000,
+          "end_ms": 107080
+        },
+        {
+          "word": "door",
+          "start_ms": 107080,
+          "end_ms": 107240
+        },
+        {
+          "word": "frame—either",
+          "start_ms": 107240,
+          "end_ms": 108300
+        },
+        {
+          "word": "briefly",
+          "start_ms": 108300,
+          "end_ms": 108580
+        },
+        {
+          "word": "cutting",
+          "start_ms": 108580,
+          "end_ms": 108980
+        },
+        {
+          "word": "power",
+          "start_ms": 108980,
+          "end_ms": 109260
+        },
+        {
+          "word": "to",
+          "start_ms": 109260,
+          "end_ms": 109560
+        },
+        {
+          "word": "a",
+          "start_ms": 109560,
+          "end_ms": 109700
+        },
+        {
+          "word": "powerful",
+          "start_ms": 109700,
+          "end_ms": 110340
+        },
+        {
+          "word": "electromagnetic",
+          "start_ms": 110340,
+          "end_ms": 111140
+        },
+        {
+          "word": "lock",
+          "start_ms": 111140,
+          "end_ms": 111820
+        },
+        {
+          "word": "holding",
+          "start_ms": 111820,
+          "end_ms": 112280
+        },
+        {
+          "word": "the",
+          "start_ms": 112280,
+          "end_ms": 112420
+        },
+        {
+          "word": "door",
+          "start_ms": 112420,
+          "end_ms": 112560
+        },
+        {
+          "word": "shut,",
+          "start_ms": 112560,
+          "end_ms": 112960
+        },
+        {
+          "word": "or",
+          "start_ms": 113540,
+          "end_ms": 113640
+        },
+        {
+          "word": "pulling",
+          "start_ms": 113640,
+          "end_ms": 114060
+        },
+        {
+          "word": "back",
+          "start_ms": 114060,
+          "end_ms": 114360
+        },
+        {
+          "word": "a",
+          "start_ms": 114360,
+          "end_ms": 114580
+        },
+        {
+          "word": "spring-loaded",
+          "start_ms": 114580,
+          "end_ms": 115380
+        },
+        {
+          "word": "steel",
+          "start_ms": 115380,
+          "end_ms": 115740
+        },
+        {
+          "word": "latch—while",
+          "start_ms": 115740,
+          "end_ms": 116860
+        },
+        {
+          "word": "flashing",
+          "start_ms": 116860,
+          "end_ms": 117380
+        },
+        {
+          "word": "a",
+          "start_ms": 117380,
+          "end_ms": 117520
+        },
+        {
+          "word": "cheerful",
+          "start_ms": 117520,
+          "end_ms": 117820
+        },
+        {
+          "word": "green",
+          "start_ms": 117820,
+          "end_ms": 118220
+        },
+        {
+          "word": "light",
+          "start_ms": 118220,
+          "end_ms": 118520
+        },
+        {
+          "word": "and",
+          "start_ms": 118520,
+          "end_ms": 118760
+        },
+        {
+          "word": "sounding",
+          "start_ms": 119080,
+          "end_ms": 119240
+        },
+        {
+          "word": "that",
+          "start_ms": 119240,
+          "end_ms": 119520
+        },
+        {
+          "word": "reassuring",
+          "start_ms": 119520,
+          "end_ms": 119980
+        },
+        {
+          "word": "beep.",
+          "start_ms": 119980,
+          "end_ms": 120580
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 7,
+      "text": "And that explains why managers love keycards far more than brass keys: if someone loses a card on the bus, nobody has to hire a locksmith to replace fifty doors—one click cancels that single ID number immediately.",
+      "start_ms": 121480,
+      "end_ms": 135310,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 121480,
+          "end_ms": 121580
+        },
+        {
+          "word": "that",
+          "start_ms": 121580,
+          "end_ms": 121700
+        },
+        {
+          "word": "explains",
+          "start_ms": 121700,
+          "end_ms": 122000
+        },
+        {
+          "word": "why",
+          "start_ms": 122000,
+          "end_ms": 122300
+        },
+        {
+          "word": "managers",
+          "start_ms": 122300,
+          "end_ms": 122720
+        },
+        {
+          "word": "love",
+          "start_ms": 122720,
+          "end_ms": 123380
+        },
+        {
+          "word": "keycards",
+          "start_ms": 123380,
+          "end_ms": 123980
+        },
+        {
+          "word": "far",
+          "start_ms": 123980,
+          "end_ms": 124400
+        },
+        {
+          "word": "more",
+          "start_ms": 124400,
+          "end_ms": 124780
+        },
+        {
+          "word": "than",
+          "start_ms": 124780,
+          "end_ms": 125040
+        },
+        {
+          "word": "brass",
+          "start_ms": 125040,
+          "end_ms": 125180
+        },
+        {
+          "word": "keys:",
+          "start_ms": 125180,
+          "end_ms": 125780
+        },
+        {
+          "word": "if",
+          "start_ms": 126380,
+          "end_ms": 126480
+        },
+        {
+          "word": "someone",
+          "start_ms": 126480,
+          "end_ms": 126700
+        },
+        {
+          "word": "loses",
+          "start_ms": 126700,
+          "end_ms": 127040
+        },
+        {
+          "word": "a",
+          "start_ms": 127040,
+          "end_ms": 127220
+        },
+        {
+          "word": "card",
+          "start_ms": 127220,
+          "end_ms": 127400
+        },
+        {
+          "word": "on",
+          "start_ms": 127400,
+          "end_ms": 127540
+        },
+        {
+          "word": "the",
+          "start_ms": 127540,
+          "end_ms": 127660
+        },
+        {
+          "word": "bus,",
+          "start_ms": 127660,
+          "end_ms": 128020
+        },
+        {
+          "word": "nobody",
+          "start_ms": 128440,
+          "end_ms": 128700
+        },
+        {
+          "word": "has",
+          "start_ms": 128700,
+          "end_ms": 128920
+        },
+        {
+          "word": "to",
+          "start_ms": 128920,
+          "end_ms": 129080
+        },
+        {
+          "word": "hire",
+          "start_ms": 129080,
+          "end_ms": 129320
+        },
+        {
+          "word": "a",
+          "start_ms": 129320,
+          "end_ms": 129500
+        },
+        {
+          "word": "locksmith",
+          "start_ms": 129500,
+          "end_ms": 129960
+        },
+        {
+          "word": "to",
+          "start_ms": 129960,
+          "end_ms": 130260
+        },
+        {
+          "word": "replace",
+          "start_ms": 130260,
+          "end_ms": 130400
+        },
+        {
+          "word": "fifty",
+          "start_ms": 130420,
+          "end_ms": 130780
+        },
+        {
+          "word": "doors—one",
+          "start_ms": 130780,
+          "end_ms": 131430
+        },
+        {
+          "word": "click",
+          "start_ms": 131920,
+          "end_ms": 132260
+        },
+        {
+          "word": "cancels",
+          "start_ms": 132260,
+          "end_ms": 133000
+        },
+        {
+          "word": "that",
+          "start_ms": 133000,
+          "end_ms": 133140
+        },
+        {
+          "word": "single",
+          "start_ms": 133260,
+          "end_ms": 133420
+        },
+        {
+          "word": "ID",
+          "start_ms": 133420,
+          "end_ms": 133840
+        },
+        {
+          "word": "number",
+          "start_ms": 133840,
+          "end_ms": 134260
+        },
+        {
+          "word": "immediately.",
+          "start_ms": 134260,
+          "end_ms": 135310
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 7,
+      "text": "Next time your card clicks a door open, remember the tiny battery-free miracle waking up in your fingers.",
+      "start_ms": 136240,
+      "end_ms": 142320,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 136240,
+          "end_ms": 136260
+        },
+        {
+          "word": "time",
+          "start_ms": 136240,
+          "end_ms": 136420
+        },
+        {
+          "word": "your",
+          "start_ms": 136420,
+          "end_ms": 136560
+        },
+        {
+          "word": "card",
+          "start_ms": 136560,
+          "end_ms": 136800
+        },
+        {
+          "word": "clicks",
+          "start_ms": 136800,
+          "end_ms": 137100
+        },
+        {
+          "word": "a",
+          "start_ms": 137100,
+          "end_ms": 137300
+        },
+        {
+          "word": "door",
+          "start_ms": 137300,
+          "end_ms": 137420
+        },
+        {
+          "word": "open,",
+          "start_ms": 137420,
+          "end_ms": 137920
+        },
+        {
+          "word": "remember",
+          "start_ms": 138340,
+          "end_ms": 138520
+        },
+        {
+          "word": "the",
+          "start_ms": 138520,
+          "end_ms": 138800
+        },
+        {
+          "word": "tiny",
+          "start_ms": 138800,
+          "end_ms": 139220
+        },
+        {
+          "word": "battery-free",
+          "start_ms": 139220,
+          "end_ms": 140220
+        },
+        {
+          "word": "miracle",
+          "start_ms": 140220,
+          "end_ms": 140640
+        },
+        {
+          "word": "waking",
+          "start_ms": 140640,
+          "end_ms": 141020
+        },
+        {
+          "word": "up",
+          "start_ms": 141020,
+          "end_ms": 141340
+        },
+        {
+          "word": "in",
+          "start_ms": 141340,
+          "end_ms": 141620
+        },
+        {
+          "word": "your",
+          "start_ms": 141620,
+          "end_ms": 141720
+        },
+        {
+          "word": "fingers.",
+          "start_ms": 141720,
+          "end_ms": 142320
+        }
+      ]
+    }
+  ]
+}

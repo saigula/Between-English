@@ -1,0 +1,1590 @@
+{
+  "article_id": "C01-04",
+  "voice_name": "Sulafat",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "0b05e13845f291bc5908a7333873c6eda85ffdb14c849d212cbe14aadd4a6036",
+  "duration_ms": 123490,
+  "input_lufs": -17.52,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Did Jane Goodall Watch?",
+      "start_ms": 220,
+      "end_ms": 2150,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 220,
+          "end_ms": 360
+        },
+        {
+          "word": "Did",
+          "start_ms": 360,
+          "end_ms": 560
+        },
+        {
+          "word": "Jane",
+          "start_ms": 560,
+          "end_ms": 860
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 860,
+          "end_ms": 1400
+        },
+        {
+          "word": "Watch?",
+          "start_ms": 1400,
+          "end_ms": 2150
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In July 1960, a twenty-six-year-old British woman named Jane Goodall stepped off a small boat onto the shore of Lake Tanganyika in Tanzania.",
+      "start_ms": 2960,
+      "end_ms": 12400,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 2960,
+          "end_ms": 2980
+        },
+        {
+          "word": "July",
+          "start_ms": 2960,
+          "end_ms": 3120
+        },
+        {
+          "word": "1960,",
+          "start_ms": 3120,
+          "end_ms": 3520
+        },
+        {
+          "word": "a",
+          "start_ms": 4760,
+          "end_ms": 4780
+        },
+        {
+          "word": "twenty-six-year-old",
+          "start_ms": 4920,
+          "end_ms": 5720
+        },
+        {
+          "word": "British",
+          "start_ms": 5720,
+          "end_ms": 5940
+        },
+        {
+          "word": "woman",
+          "start_ms": 5940,
+          "end_ms": 6280
+        },
+        {
+          "word": "named",
+          "start_ms": 6280,
+          "end_ms": 6600
+        },
+        {
+          "word": "Jane",
+          "start_ms": 6600,
+          "end_ms": 6900
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 6900,
+          "end_ms": 7440
+        },
+        {
+          "word": "stepped",
+          "start_ms": 7440,
+          "end_ms": 8060
+        },
+        {
+          "word": "off",
+          "start_ms": 8060,
+          "end_ms": 8420
+        },
+        {
+          "word": "a",
+          "start_ms": 8420,
+          "end_ms": 8620
+        },
+        {
+          "word": "small",
+          "start_ms": 8620,
+          "end_ms": 8880
+        },
+        {
+          "word": "boat",
+          "start_ms": 8880,
+          "end_ms": 9280
+        },
+        {
+          "word": "onto",
+          "start_ms": 9280,
+          "end_ms": 9640
+        },
+        {
+          "word": "the",
+          "start_ms": 9640,
+          "end_ms": 9860
+        },
+        {
+          "word": "shore",
+          "start_ms": 9860,
+          "end_ms": 10140
+        },
+        {
+          "word": "of",
+          "start_ms": 10140,
+          "end_ms": 10420
+        },
+        {
+          "word": "Lake",
+          "start_ms": 10420,
+          "end_ms": 10640
+        },
+        {
+          "word": "Tanganyika",
+          "start_ms": 10640,
+          "end_ms": 11440
+        },
+        {
+          "word": "in",
+          "start_ms": 11440,
+          "end_ms": 11720
+        },
+        {
+          "word": "Tanzania.",
+          "start_ms": 11720,
+          "end_ms": 12400
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "She had no university degree in science—only a notebook, a pair of binoculars, and a quiet determination to study wild chimpanzees.",
+      "start_ms": 13360,
+      "end_ms": 22360,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 13360,
+          "end_ms": 13460
+        },
+        {
+          "word": "had",
+          "start_ms": 13460,
+          "end_ms": 13640
+        },
+        {
+          "word": "no",
+          "start_ms": 13640,
+          "end_ms": 13920
+        },
+        {
+          "word": "university",
+          "start_ms": 13920,
+          "end_ms": 14380
+        },
+        {
+          "word": "degree",
+          "start_ms": 14380,
+          "end_ms": 14920
+        },
+        {
+          "word": "in",
+          "start_ms": 14920,
+          "end_ms": 15120
+        },
+        {
+          "word": "science—only",
+          "start_ms": 15120,
+          "end_ms": 16340
+        },
+        {
+          "word": "a",
+          "start_ms": 16340,
+          "end_ms": 16460
+        },
+        {
+          "word": "notebook,",
+          "start_ms": 16460,
+          "end_ms": 16980
+        },
+        {
+          "word": "a",
+          "start_ms": 17280,
+          "end_ms": 17300
+        },
+        {
+          "word": "pair",
+          "start_ms": 17420,
+          "end_ms": 17520
+        },
+        {
+          "word": "of",
+          "start_ms": 17520,
+          "end_ms": 17660
+        },
+        {
+          "word": "binoculars,",
+          "start_ms": 17660,
+          "end_ms": 18010
+        },
+        {
+          "word": "and",
+          "start_ms": 18920,
+          "end_ms": 19020
+        },
+        {
+          "word": "a",
+          "start_ms": 19020,
+          "end_ms": 19100
+        },
+        {
+          "word": "quiet",
+          "start_ms": 19100,
+          "end_ms": 19480
+        },
+        {
+          "word": "determination",
+          "start_ms": 19480,
+          "end_ms": 19960
+        },
+        {
+          "word": "to",
+          "start_ms": 19960,
+          "end_ms": 20680
+        },
+        {
+          "word": "study",
+          "start_ms": 20680,
+          "end_ms": 21000
+        },
+        {
+          "word": "wild",
+          "start_ms": 21000,
+          "end_ms": 21400
+        },
+        {
+          "word": "chimpanzees.",
+          "start_ms": 21400,
+          "end_ms": 22360
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "For weeks, the chimpanzees bolted into the dense forest the moment they caught sight of her.",
+      "start_ms": 23360,
+      "end_ms": 28320,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 23360,
+          "end_ms": 23460
+        },
+        {
+          "word": "weeks,",
+          "start_ms": 23460,
+          "end_ms": 23760
+        },
+        {
+          "word": "the",
+          "start_ms": 24220,
+          "end_ms": 24320
+        },
+        {
+          "word": "chimpanzees",
+          "start_ms": 24320,
+          "end_ms": 24820
+        },
+        {
+          "word": "bolted",
+          "start_ms": 24820,
+          "end_ms": 25280
+        },
+        {
+          "word": "into",
+          "start_ms": 25280,
+          "end_ms": 25800
+        },
+        {
+          "word": "the",
+          "start_ms": 25800,
+          "end_ms": 25940
+        },
+        {
+          "word": "dense",
+          "start_ms": 25940,
+          "end_ms": 26120
+        },
+        {
+          "word": "forest",
+          "start_ms": 26120,
+          "end_ms": 26480
+        },
+        {
+          "word": "the",
+          "start_ms": 26480,
+          "end_ms": 27000
+        },
+        {
+          "word": "moment",
+          "start_ms": 27000,
+          "end_ms": 27340
+        },
+        {
+          "word": "they",
+          "start_ms": 27340,
+          "end_ms": 27500
+        },
+        {
+          "word": "caught",
+          "start_ms": 27500,
+          "end_ms": 27680
+        },
+        {
+          "word": "sight",
+          "start_ms": 27680,
+          "end_ms": 27940
+        },
+        {
+          "word": "of",
+          "start_ms": 27940,
+          "end_ms": 28100
+        },
+        {
+          "word": "her.",
+          "start_ms": 28100,
+          "end_ms": 28320
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Rather than chasing them, Goodall sat still on a high ridge every morning, wearing the same plain clothes so she would blend into the hillside.",
+      "start_ms": 29260,
+      "end_ms": 37400,
+      "words": [
+        {
+          "word": "Rather",
+          "start_ms": 29260,
+          "end_ms": 29360
+        },
+        {
+          "word": "than",
+          "start_ms": 29360,
+          "end_ms": 29660
+        },
+        {
+          "word": "chasing",
+          "start_ms": 29660,
+          "end_ms": 29880
+        },
+        {
+          "word": "them,",
+          "start_ms": 29880,
+          "end_ms": 30500
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 30940,
+          "end_ms": 31120
+        },
+        {
+          "word": "sat",
+          "start_ms": 31120,
+          "end_ms": 31380
+        },
+        {
+          "word": "still",
+          "start_ms": 31380,
+          "end_ms": 31920
+        },
+        {
+          "word": "on",
+          "start_ms": 31920,
+          "end_ms": 32160
+        },
+        {
+          "word": "a",
+          "start_ms": 32160,
+          "end_ms": 32240
+        },
+        {
+          "word": "high",
+          "start_ms": 32240,
+          "end_ms": 32460
+        },
+        {
+          "word": "ridge",
+          "start_ms": 32460,
+          "end_ms": 32760
+        },
+        {
+          "word": "every",
+          "start_ms": 32760,
+          "end_ms": 33020
+        },
+        {
+          "word": "morning,",
+          "start_ms": 33020,
+          "end_ms": 33670
+        },
+        {
+          "word": "wearing",
+          "start_ms": 34080,
+          "end_ms": 34160
+        },
+        {
+          "word": "the",
+          "start_ms": 34160,
+          "end_ms": 34380
+        },
+        {
+          "word": "same",
+          "start_ms": 34380,
+          "end_ms": 34680
+        },
+        {
+          "word": "plain",
+          "start_ms": 34680,
+          "end_ms": 35080
+        },
+        {
+          "word": "clothes",
+          "start_ms": 35080,
+          "end_ms": 35460
+        },
+        {
+          "word": "so",
+          "start_ms": 35460,
+          "end_ms": 36120
+        },
+        {
+          "word": "she",
+          "start_ms": 36120,
+          "end_ms": 36260
+        },
+        {
+          "word": "would",
+          "start_ms": 36260,
+          "end_ms": 36360
+        },
+        {
+          "word": "blend",
+          "start_ms": 36360,
+          "end_ms": 36540
+        },
+        {
+          "word": "into",
+          "start_ms": 36540,
+          "end_ms": 36840
+        },
+        {
+          "word": "the",
+          "start_ms": 36840,
+          "end_ms": 36960
+        },
+        {
+          "word": "hillside.",
+          "start_ms": 36960,
+          "end_ms": 37400
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Slowly, the troop grew used to the quiet figure who never shouted or threw stones.",
+      "start_ms": 38280,
+      "end_ms": 43360,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 38280,
+          "end_ms": 39120
+        },
+        {
+          "word": "the",
+          "start_ms": 39140,
+          "end_ms": 39160
+        },
+        {
+          "word": "troop",
+          "start_ms": 39140,
+          "end_ms": 39440
+        },
+        {
+          "word": "grew",
+          "start_ms": 39440,
+          "end_ms": 39720
+        },
+        {
+          "word": "used",
+          "start_ms": 39720,
+          "end_ms": 40080
+        },
+        {
+          "word": "to",
+          "start_ms": 40080,
+          "end_ms": 40280
+        },
+        {
+          "word": "the",
+          "start_ms": 40280,
+          "end_ms": 40380
+        },
+        {
+          "word": "quiet",
+          "start_ms": 40380,
+          "end_ms": 40680
+        },
+        {
+          "word": "figure",
+          "start_ms": 40680,
+          "end_ms": 41060
+        },
+        {
+          "word": "who",
+          "start_ms": 41440,
+          "end_ms": 41540
+        },
+        {
+          "word": "never",
+          "start_ms": 41540,
+          "end_ms": 41820
+        },
+        {
+          "word": "shouted",
+          "start_ms": 41820,
+          "end_ms": 42140
+        },
+        {
+          "word": "or",
+          "start_ms": 42140,
+          "end_ms": 42680
+        },
+        {
+          "word": "threw",
+          "start_ms": 42680,
+          "end_ms": 42880
+        },
+        {
+          "word": "stones.",
+          "start_ms": 42880,
+          "end_ms": 43360
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Patience unlocked a hidden world.",
+      "start_ms": 44500,
+      "end_ms": 46620,
+      "words": [
+        {
+          "word": "Patience",
+          "start_ms": 44500,
+          "end_ms": 44800
+        },
+        {
+          "word": "unlocked",
+          "start_ms": 44800,
+          "end_ms": 45300
+        },
+        {
+          "word": "a",
+          "start_ms": 45300,
+          "end_ms": 45780
+        },
+        {
+          "word": "hidden",
+          "start_ms": 45780,
+          "end_ms": 46080
+        },
+        {
+          "word": "world.",
+          "start_ms": 46080,
+          "end_ms": 46620
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Watching hour after hour in the humid forest, Goodall noticed mothers gently cradling infants, brothers grooming each other's backs, and friends greeting one another with warm embraces or playful pats on the shoulder.",
+      "start_ms": 47540,
+      "end_ms": 61360,
+      "words": [
+        {
+          "word": "Watching",
+          "start_ms": 47540,
+          "end_ms": 47840
+        },
+        {
+          "word": "hour",
+          "start_ms": 47840,
+          "end_ms": 48240
+        },
+        {
+          "word": "after",
+          "start_ms": 48240,
+          "end_ms": 48660
+        },
+        {
+          "word": "hour",
+          "start_ms": 48700,
+          "end_ms": 49080
+        },
+        {
+          "word": "in",
+          "start_ms": 49080,
+          "end_ms": 49280
+        },
+        {
+          "word": "the",
+          "start_ms": 49280,
+          "end_ms": 49380
+        },
+        {
+          "word": "humid",
+          "start_ms": 49380,
+          "end_ms": 49600
+        },
+        {
+          "word": "forest,",
+          "start_ms": 49600,
+          "end_ms": 50240
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 50740,
+          "end_ms": 50940
+        },
+        {
+          "word": "noticed",
+          "start_ms": 50940,
+          "end_ms": 51280
+        },
+        {
+          "word": "mothers",
+          "start_ms": 51280,
+          "end_ms": 51800
+        },
+        {
+          "word": "gently",
+          "start_ms": 51800,
+          "end_ms": 52500
+        },
+        {
+          "word": "cradling",
+          "start_ms": 52500,
+          "end_ms": 53140
+        },
+        {
+          "word": "infants,",
+          "start_ms": 53140,
+          "end_ms": 53740
+        },
+        {
+          "word": "brothers",
+          "start_ms": 54360,
+          "end_ms": 54640
+        },
+        {
+          "word": "grooming",
+          "start_ms": 54640,
+          "end_ms": 55020
+        },
+        {
+          "word": "each",
+          "start_ms": 55020,
+          "end_ms": 55400
+        },
+        {
+          "word": "other's",
+          "start_ms": 55400,
+          "end_ms": 55740
+        },
+        {
+          "word": "backs,",
+          "start_ms": 55740,
+          "end_ms": 56080
+        },
+        {
+          "word": "and",
+          "start_ms": 56700,
+          "end_ms": 56800
+        },
+        {
+          "word": "friends",
+          "start_ms": 56800,
+          "end_ms": 57160
+        },
+        {
+          "word": "greeting",
+          "start_ms": 57160,
+          "end_ms": 57680
+        },
+        {
+          "word": "one",
+          "start_ms": 57680,
+          "end_ms": 58040
+        },
+        {
+          "word": "another",
+          "start_ms": 58040,
+          "end_ms": 58320
+        },
+        {
+          "word": "with",
+          "start_ms": 58320,
+          "end_ms": 58580
+        },
+        {
+          "word": "warm",
+          "start_ms": 58580,
+          "end_ms": 58880
+        },
+        {
+          "word": "embraces",
+          "start_ms": 58880,
+          "end_ms": 59520
+        },
+        {
+          "word": "or",
+          "start_ms": 59640,
+          "end_ms": 60020
+        },
+        {
+          "word": "playful",
+          "start_ms": 60020,
+          "end_ms": 60240
+        },
+        {
+          "word": "pats",
+          "start_ms": 60240,
+          "end_ms": 60880
+        },
+        {
+          "word": "on",
+          "start_ms": 60880,
+          "end_ms": 60980
+        },
+        {
+          "word": "the",
+          "start_ms": 60980,
+          "end_ms": 61060
+        },
+        {
+          "word": "shoulder.",
+          "start_ms": 61060,
+          "end_ms": 61360
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Then came an October morning that changed biology forever.",
+      "start_ms": 62640,
+      "end_ms": 65970,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 62640,
+          "end_ms": 62700
+        },
+        {
+          "word": "came",
+          "start_ms": 62700,
+          "end_ms": 63000
+        },
+        {
+          "word": "an",
+          "start_ms": 63000,
+          "end_ms": 63180
+        },
+        {
+          "word": "October",
+          "start_ms": 63180,
+          "end_ms": 63380
+        },
+        {
+          "word": "morning",
+          "start_ms": 63420,
+          "end_ms": 63940
+        },
+        {
+          "word": "that",
+          "start_ms": 63940,
+          "end_ms": 64320
+        },
+        {
+          "word": "changed",
+          "start_ms": 64320,
+          "end_ms": 64660
+        },
+        {
+          "word": "biology",
+          "start_ms": 64660,
+          "end_ms": 65120
+        },
+        {
+          "word": "forever.",
+          "start_ms": 65120,
+          "end_ms": 65970
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Watching through her binoculars, Goodall saw a gentle male she had named David Greybeard crouch beside a termite mound.",
+      "start_ms": 67340,
+      "end_ms": 74100,
+      "words": [
+        {
+          "word": "Watching",
+          "start_ms": 67340,
+          "end_ms": 67460
+        },
+        {
+          "word": "through",
+          "start_ms": 67460,
+          "end_ms": 67800
+        },
+        {
+          "word": "her",
+          "start_ms": 67800,
+          "end_ms": 67920
+        },
+        {
+          "word": "binoculars,",
+          "start_ms": 67920,
+          "end_ms": 68620
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 69160,
+          "end_ms": 69400
+        },
+        {
+          "word": "saw",
+          "start_ms": 69400,
+          "end_ms": 69620
+        },
+        {
+          "word": "a",
+          "start_ms": 69620,
+          "end_ms": 69800
+        },
+        {
+          "word": "gentle",
+          "start_ms": 69800,
+          "end_ms": 70120
+        },
+        {
+          "word": "male",
+          "start_ms": 70120,
+          "end_ms": 70500
+        },
+        {
+          "word": "she",
+          "start_ms": 70500,
+          "end_ms": 70880
+        },
+        {
+          "word": "had",
+          "start_ms": 70880,
+          "end_ms": 71020
+        },
+        {
+          "word": "named",
+          "start_ms": 71020,
+          "end_ms": 71220
+        },
+        {
+          "word": "David",
+          "start_ms": 71220,
+          "end_ms": 71620
+        },
+        {
+          "word": "Greybeard",
+          "start_ms": 71620,
+          "end_ms": 72220
+        },
+        {
+          "word": "crouch",
+          "start_ms": 72640,
+          "end_ms": 72920
+        },
+        {
+          "word": "beside",
+          "start_ms": 72980,
+          "end_ms": 73140
+        },
+        {
+          "word": "a",
+          "start_ms": 73140,
+          "end_ms": 73360
+        },
+        {
+          "word": "termite",
+          "start_ms": 73360,
+          "end_ms": 73740
+        },
+        {
+          "word": "mound.",
+          "start_ms": 73740,
+          "end_ms": 74100
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "He picked a blade of grass, stripped away its leaves, poked the bare stem into a tiny tunnel, and pulled it out covered in insects to eat.",
+      "start_ms": 75080,
+      "end_ms": 83960,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 75080,
+          "end_ms": 75160
+        },
+        {
+          "word": "picked",
+          "start_ms": 75260,
+          "end_ms": 75360
+        },
+        {
+          "word": "a",
+          "start_ms": 75360,
+          "end_ms": 75560
+        },
+        {
+          "word": "blade",
+          "start_ms": 75560,
+          "end_ms": 75740
+        },
+        {
+          "word": "of",
+          "start_ms": 75740,
+          "end_ms": 75920
+        },
+        {
+          "word": "grass,",
+          "start_ms": 75920,
+          "end_ms": 76370
+        },
+        {
+          "word": "stripped",
+          "start_ms": 76920,
+          "end_ms": 76960
+        },
+        {
+          "word": "away",
+          "start_ms": 76960,
+          "end_ms": 77300
+        },
+        {
+          "word": "its",
+          "start_ms": 77300,
+          "end_ms": 77520
+        },
+        {
+          "word": "leaves,",
+          "start_ms": 77520,
+          "end_ms": 77620
+        },
+        {
+          "word": "poked",
+          "start_ms": 78560,
+          "end_ms": 78700
+        },
+        {
+          "word": "the",
+          "start_ms": 78700,
+          "end_ms": 78960
+        },
+        {
+          "word": "bare",
+          "start_ms": 78960,
+          "end_ms": 79160
+        },
+        {
+          "word": "stem",
+          "start_ms": 79160,
+          "end_ms": 79460
+        },
+        {
+          "word": "into",
+          "start_ms": 79460,
+          "end_ms": 79800
+        },
+        {
+          "word": "a",
+          "start_ms": 79800,
+          "end_ms": 79980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 79980,
+          "end_ms": 80280
+        },
+        {
+          "word": "tunnel,",
+          "start_ms": 80280,
+          "end_ms": 80960
+        },
+        {
+          "word": "and",
+          "start_ms": 81260,
+          "end_ms": 81360
+        },
+        {
+          "word": "pulled",
+          "start_ms": 81360,
+          "end_ms": 81580
+        },
+        {
+          "word": "it",
+          "start_ms": 81580,
+          "end_ms": 81800
+        },
+        {
+          "word": "out",
+          "start_ms": 81800,
+          "end_ms": 81960
+        },
+        {
+          "word": "covered",
+          "start_ms": 81960,
+          "end_ms": 82460
+        },
+        {
+          "word": "in",
+          "start_ms": 82460,
+          "end_ms": 82700
+        },
+        {
+          "word": "insects",
+          "start_ms": 82700,
+          "end_ms": 83040
+        },
+        {
+          "word": "to",
+          "start_ms": 83060,
+          "end_ms": 83360
+        },
+        {
+          "word": "eat.",
+          "start_ms": 83360,
+          "end_ms": 83960
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "At the time, scientists defined human beings as 'Man the Toolmaker'—believing no other animal shaped objects for a purpose.",
+      "start_ms": 84740,
+      "end_ms": 92600,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 84740,
+          "end_ms": 84760
+        },
+        {
+          "word": "the",
+          "start_ms": 84740,
+          "end_ms": 84840
+        },
+        {
+          "word": "time,",
+          "start_ms": 84840,
+          "end_ms": 85090
+        },
+        {
+          "word": "scientists",
+          "start_ms": 85660,
+          "end_ms": 86080
+        },
+        {
+          "word": "defined",
+          "start_ms": 86080,
+          "end_ms": 86380
+        },
+        {
+          "word": "human",
+          "start_ms": 86380,
+          "end_ms": 86820
+        },
+        {
+          "word": "beings",
+          "start_ms": 86820,
+          "end_ms": 87180
+        },
+        {
+          "word": "as",
+          "start_ms": 87180,
+          "end_ms": 87580
+        },
+        {
+          "word": "'Man",
+          "start_ms": 87580,
+          "end_ms": 88020
+        },
+        {
+          "word": "the",
+          "start_ms": 88020,
+          "end_ms": 88480
+        },
+        {
+          "word": "Toolmaker'—believing",
+          "start_ms": 88480,
+          "end_ms": 89580
+        },
+        {
+          "word": "no",
+          "start_ms": 89820,
+          "end_ms": 90140
+        },
+        {
+          "word": "other",
+          "start_ms": 90140,
+          "end_ms": 90460
+        },
+        {
+          "word": "animal",
+          "start_ms": 90460,
+          "end_ms": 90820
+        },
+        {
+          "word": "shaped",
+          "start_ms": 90820,
+          "end_ms": 91220
+        },
+        {
+          "word": "objects",
+          "start_ms": 91220,
+          "end_ms": 91520
+        },
+        {
+          "word": "for",
+          "start_ms": 91520,
+          "end_ms": 91980
+        },
+        {
+          "word": "a",
+          "start_ms": 91980,
+          "end_ms": 92060
+        },
+        {
+          "word": "purpose.",
+          "start_ms": 92060,
+          "end_ms": 92600
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "When Goodall telegrammed her mentor Louis Leakey, he sent back a famous reply: now they had to redefine tool, redefine man, or accept chimpanzees as humans.",
+      "start_ms": 93360,
+      "end_ms": 104280,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 93360,
+          "end_ms": 93460
+        },
+        {
+          "word": "Goodall",
+          "start_ms": 93460,
+          "end_ms": 93740
+        },
+        {
+          "word": "telegrammed",
+          "start_ms": 93740,
+          "end_ms": 94400
+        },
+        {
+          "word": "her",
+          "start_ms": 94400,
+          "end_ms": 94520
+        },
+        {
+          "word": "mentor",
+          "start_ms": 94520,
+          "end_ms": 94900
+        },
+        {
+          "word": "Louis",
+          "start_ms": 94900,
+          "end_ms": 95160
+        },
+        {
+          "word": "Leakey,",
+          "start_ms": 95160,
+          "end_ms": 95560
+        },
+        {
+          "word": "he",
+          "start_ms": 96220,
+          "end_ms": 96240
+        },
+        {
+          "word": "sent",
+          "start_ms": 96220,
+          "end_ms": 96440
+        },
+        {
+          "word": "back",
+          "start_ms": 96440,
+          "end_ms": 96680
+        },
+        {
+          "word": "a",
+          "start_ms": 96680,
+          "end_ms": 96820
+        },
+        {
+          "word": "famous",
+          "start_ms": 96820,
+          "end_ms": 97120
+        },
+        {
+          "word": "reply:",
+          "start_ms": 97120,
+          "end_ms": 97720
+        },
+        {
+          "word": "now",
+          "start_ms": 98520,
+          "end_ms": 98760
+        },
+        {
+          "word": "they",
+          "start_ms": 98760,
+          "end_ms": 99040
+        },
+        {
+          "word": "had",
+          "start_ms": 99040,
+          "end_ms": 99200
+        },
+        {
+          "word": "to",
+          "start_ms": 99200,
+          "end_ms": 99340
+        },
+        {
+          "word": "redefine",
+          "start_ms": 99340,
+          "end_ms": 99920
+        },
+        {
+          "word": "tool,",
+          "start_ms": 99920,
+          "end_ms": 100540
+        },
+        {
+          "word": "redefine",
+          "start_ms": 100880,
+          "end_ms": 101280
+        },
+        {
+          "word": "man,",
+          "start_ms": 101280,
+          "end_ms": 101820
+        },
+        {
+          "word": "or",
+          "start_ms": 102200,
+          "end_ms": 102300
+        },
+        {
+          "word": "accept",
+          "start_ms": 102300,
+          "end_ms": 102600
+        },
+        {
+          "word": "chimpanzees",
+          "start_ms": 102600,
+          "end_ms": 103040
+        },
+        {
+          "word": "as",
+          "start_ms": 103040,
+          "end_ms": 103740
+        },
+        {
+          "word": "humans.",
+          "start_ms": 103740,
+          "end_ms": 104280
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Goodall broke another scientific habit too: instead of numbering the animals, she gave each one a name and recorded their moods, friendships, and grief.",
+      "start_ms": 105320,
+      "end_ms": 114600,
+      "words": [
+        {
+          "word": "Goodall",
+          "start_ms": 105320,
+          "end_ms": 105560
+        },
+        {
+          "word": "broke",
+          "start_ms": 105560,
+          "end_ms": 105760
+        },
+        {
+          "word": "another",
+          "start_ms": 105760,
+          "end_ms": 106120
+        },
+        {
+          "word": "scientific",
+          "start_ms": 106120,
+          "end_ms": 106660
+        },
+        {
+          "word": "habit",
+          "start_ms": 106660,
+          "end_ms": 107020
+        },
+        {
+          "word": "too:",
+          "start_ms": 107020,
+          "end_ms": 107460
+        },
+        {
+          "word": "instead",
+          "start_ms": 108180,
+          "end_ms": 108400
+        },
+        {
+          "word": "of",
+          "start_ms": 108400,
+          "end_ms": 108580
+        },
+        {
+          "word": "numbering",
+          "start_ms": 108620,
+          "end_ms": 109000
+        },
+        {
+          "word": "the",
+          "start_ms": 109000,
+          "end_ms": 109300
+        },
+        {
+          "word": "animals,",
+          "start_ms": 109300,
+          "end_ms": 109920
+        },
+        {
+          "word": "she",
+          "start_ms": 110140,
+          "end_ms": 110240
+        },
+        {
+          "word": "gave",
+          "start_ms": 110240,
+          "end_ms": 110400
+        },
+        {
+          "word": "each",
+          "start_ms": 110400,
+          "end_ms": 110720
+        },
+        {
+          "word": "one",
+          "start_ms": 110720,
+          "end_ms": 110920
+        },
+        {
+          "word": "a",
+          "start_ms": 110920,
+          "end_ms": 111120
+        },
+        {
+          "word": "name",
+          "start_ms": 111120,
+          "end_ms": 111420
+        },
+        {
+          "word": "and",
+          "start_ms": 111420,
+          "end_ms": 112020
+        },
+        {
+          "word": "recorded",
+          "start_ms": 112020,
+          "end_ms": 112320
+        },
+        {
+          "word": "their",
+          "start_ms": 112320,
+          "end_ms": 112640
+        },
+        {
+          "word": "moods,",
+          "start_ms": 112640,
+          "end_ms": 113260
+        },
+        {
+          "word": "friendships,",
+          "start_ms": 113460,
+          "end_ms": 114300
+        },
+        {
+          "word": "and",
+          "start_ms": 114300,
+          "end_ms": 114320
+        },
+        {
+          "word": "grief.",
+          "start_ms": 114300,
+          "end_ms": 114600
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "What did she really watch at Gombe?",
+      "start_ms": 115700,
+      "end_ms": 117500,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 115700,
+          "end_ms": 115800
+        },
+        {
+          "word": "did",
+          "start_ms": 115800,
+          "end_ms": 115900
+        },
+        {
+          "word": "she",
+          "start_ms": 115900,
+          "end_ms": 116100
+        },
+        {
+          "word": "really",
+          "start_ms": 116100,
+          "end_ms": 116320
+        },
+        {
+          "word": "watch",
+          "start_ms": 116320,
+          "end_ms": 116720
+        },
+        {
+          "word": "at",
+          "start_ms": 116800,
+          "end_ms": 117000
+        },
+        {
+          "word": "Gombe?",
+          "start_ms": 117000,
+          "end_ms": 117500
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Not distant specimens behind glass, but neighbours with minds of their own.",
+      "start_ms": 118280,
+      "end_ms": 123140,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 118280,
+          "end_ms": 118440
+        },
+        {
+          "word": "distant",
+          "start_ms": 118440,
+          "end_ms": 118940
+        },
+        {
+          "word": "specimens",
+          "start_ms": 119220,
+          "end_ms": 119360
+        },
+        {
+          "word": "behind",
+          "start_ms": 119360,
+          "end_ms": 119940
+        },
+        {
+          "word": "glass,",
+          "start_ms": 119940,
+          "end_ms": 120340
+        },
+        {
+          "word": "but",
+          "start_ms": 120900,
+          "end_ms": 121060
+        },
+        {
+          "word": "neighbours",
+          "start_ms": 121180,
+          "end_ms": 121500
+        },
+        {
+          "word": "with",
+          "start_ms": 121500,
+          "end_ms": 122100
+        },
+        {
+          "word": "minds",
+          "start_ms": 122200,
+          "end_ms": 122360
+        },
+        {
+          "word": "of",
+          "start_ms": 122360,
+          "end_ms": 122640
+        },
+        {
+          "word": "their",
+          "start_ms": 122640,
+          "end_ms": 122780
+        },
+        {
+          "word": "own.",
+          "start_ms": 122780,
+          "end_ms": 123140
+        }
+      ]
+    }
+  ]
+}

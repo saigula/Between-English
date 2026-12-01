@@ -1,0 +1,1696 @@
+{
+  "article_id": "C03-06",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "9c94ba34c55da29b48919235eb84125cd91473ec09b01aa5de084fc1ebe35a9f",
+  "duration_ms": 104730,
+  "input_lufs": -17.1,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 20,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Do Some Things Float?",
+      "start_ms": 0,
+      "end_ms": 1350,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 0,
+          "end_ms": 160
+        },
+        {
+          "word": "Do",
+          "start_ms": 160,
+          "end_ms": 340
+        },
+        {
+          "word": "Some",
+          "start_ms": 340,
+          "end_ms": 560
+        },
+        {
+          "word": "Things",
+          "start_ms": 560,
+          "end_ms": 800
+        },
+        {
+          "word": "Float?",
+          "start_ms": 800,
+          "end_ms": 1350
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Drop a heavy block of dry pine wood into a basin of water, and it bobs right back up to the surface.",
+      "start_ms": 2380,
+      "end_ms": 8100,
+      "words": [
+        {
+          "word": "Drop",
+          "start_ms": 2380,
+          "end_ms": 2400
+        },
+        {
+          "word": "a",
+          "start_ms": 2380,
+          "end_ms": 2560
+        },
+        {
+          "word": "heavy",
+          "start_ms": 2560,
+          "end_ms": 2780
+        },
+        {
+          "word": "block",
+          "start_ms": 2780,
+          "end_ms": 3120
+        },
+        {
+          "word": "of",
+          "start_ms": 3120,
+          "end_ms": 3360
+        },
+        {
+          "word": "dry",
+          "start_ms": 3360,
+          "end_ms": 3720
+        },
+        {
+          "word": "pine",
+          "start_ms": 3720,
+          "end_ms": 4140
+        },
+        {
+          "word": "wood",
+          "start_ms": 4140,
+          "end_ms": 4560
+        },
+        {
+          "word": "into",
+          "start_ms": 4560,
+          "end_ms": 4920
+        },
+        {
+          "word": "a",
+          "start_ms": 4920,
+          "end_ms": 5080
+        },
+        {
+          "word": "basin",
+          "start_ms": 5080,
+          "end_ms": 5320
+        },
+        {
+          "word": "of",
+          "start_ms": 5320,
+          "end_ms": 5480
+        },
+        {
+          "word": "water,",
+          "start_ms": 5480,
+          "end_ms": 5760
+        },
+        {
+          "word": "and",
+          "start_ms": 6260,
+          "end_ms": 6280
+        },
+        {
+          "word": "it",
+          "start_ms": 6280,
+          "end_ms": 6380
+        },
+        {
+          "word": "bobs",
+          "start_ms": 6380,
+          "end_ms": 6780
+        },
+        {
+          "word": "right",
+          "start_ms": 6780,
+          "end_ms": 7200
+        },
+        {
+          "word": "back",
+          "start_ms": 7200,
+          "end_ms": 7500
+        },
+        {
+          "word": "up",
+          "start_ms": 7500,
+          "end_ms": 7660
+        },
+        {
+          "word": "to",
+          "start_ms": 7660,
+          "end_ms": 7800
+        },
+        {
+          "word": "the",
+          "start_ms": 7800,
+          "end_ms": 7880
+        },
+        {
+          "word": "surface.",
+          "start_ms": 7880,
+          "end_ms": 8100
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Now drop a tiny steel teaspoon beside it.",
+      "start_ms": 8860,
+      "end_ms": 11360,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 8860,
+          "end_ms": 8960
+        },
+        {
+          "word": "drop",
+          "start_ms": 8960,
+          "end_ms": 9320
+        },
+        {
+          "word": "a",
+          "start_ms": 9320,
+          "end_ms": 9560
+        },
+        {
+          "word": "tiny",
+          "start_ms": 9560,
+          "end_ms": 9840
+        },
+        {
+          "word": "steel",
+          "start_ms": 9840,
+          "end_ms": 10260
+        },
+        {
+          "word": "teaspoon",
+          "start_ms": 10260,
+          "end_ms": 10820
+        },
+        {
+          "word": "beside",
+          "start_ms": 11060,
+          "end_ms": 11160
+        },
+        {
+          "word": "it.",
+          "start_ms": 11160,
+          "end_ms": 11360
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Clink—straight to the bottom.",
+      "start_ms": 12900,
+      "end_ms": 14340,
+      "words": [
+        {
+          "word": "Clink—straight",
+          "start_ms": 12900,
+          "end_ms": 13000
+        },
+        {
+          "word": "to",
+          "start_ms": 13000,
+          "end_ms": 13360
+        },
+        {
+          "word": "the",
+          "start_ms": 13360,
+          "end_ms": 13440
+        },
+        {
+          "word": "bottom.",
+          "start_ms": 13440,
+          "end_ms": 14340
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "The wooden block clearly weighs more than the spoon, so why does the heavier object float while the lighter one sinks?",
+      "start_ms": 14600,
+      "end_ms": 20740,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 14600,
+          "end_ms": 14620
+        },
+        {
+          "word": "wooden",
+          "start_ms": 14620,
+          "end_ms": 14760
+        },
+        {
+          "word": "block",
+          "start_ms": 14760,
+          "end_ms": 15120
+        },
+        {
+          "word": "clearly",
+          "start_ms": 15120,
+          "end_ms": 15560
+        },
+        {
+          "word": "weighs",
+          "start_ms": 15560,
+          "end_ms": 15960
+        },
+        {
+          "word": "more",
+          "start_ms": 15960,
+          "end_ms": 16280
+        },
+        {
+          "word": "than",
+          "start_ms": 16280,
+          "end_ms": 16460
+        },
+        {
+          "word": "the",
+          "start_ms": 16460,
+          "end_ms": 16560
+        },
+        {
+          "word": "spoon,",
+          "start_ms": 16560,
+          "end_ms": 17060
+        },
+        {
+          "word": "so",
+          "start_ms": 17060,
+          "end_ms": 17140
+        },
+        {
+          "word": "why",
+          "start_ms": 17140,
+          "end_ms": 17480
+        },
+        {
+          "word": "does",
+          "start_ms": 17480,
+          "end_ms": 17640
+        },
+        {
+          "word": "the",
+          "start_ms": 17640,
+          "end_ms": 17780
+        },
+        {
+          "word": "heavier",
+          "start_ms": 17780,
+          "end_ms": 18140
+        },
+        {
+          "word": "object",
+          "start_ms": 18460,
+          "end_ms": 18560
+        },
+        {
+          "word": "float",
+          "start_ms": 18560,
+          "end_ms": 19040
+        },
+        {
+          "word": "while",
+          "start_ms": 19040,
+          "end_ms": 19760
+        },
+        {
+          "word": "the",
+          "start_ms": 19760,
+          "end_ms": 19880
+        },
+        {
+          "word": "lighter",
+          "start_ms": 19880,
+          "end_ms": 20100
+        },
+        {
+          "word": "one",
+          "start_ms": 20100,
+          "end_ms": 20380
+        },
+        {
+          "word": "sinks?",
+          "start_ms": 20380,
+          "end_ms": 20740
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "The secret is not total weight alone; it is density—how tightly packed the material is for its size.",
+      "start_ms": 21660,
+      "end_ms": 28220,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 21660,
+          "end_ms": 21760
+        },
+        {
+          "word": "secret",
+          "start_ms": 21760,
+          "end_ms": 22040
+        },
+        {
+          "word": "is",
+          "start_ms": 22060,
+          "end_ms": 22360
+        },
+        {
+          "word": "not",
+          "start_ms": 22360,
+          "end_ms": 22560
+        },
+        {
+          "word": "total",
+          "start_ms": 22560,
+          "end_ms": 23000
+        },
+        {
+          "word": "weight",
+          "start_ms": 23000,
+          "end_ms": 23380
+        },
+        {
+          "word": "alone;",
+          "start_ms": 23380,
+          "end_ms": 24160
+        },
+        {
+          "word": "it",
+          "start_ms": 24160,
+          "end_ms": 24240
+        },
+        {
+          "word": "is",
+          "start_ms": 24240,
+          "end_ms": 24440
+        },
+        {
+          "word": "density—how",
+          "start_ms": 24440,
+          "end_ms": 25190
+        },
+        {
+          "word": "tightly",
+          "start_ms": 25580,
+          "end_ms": 25920
+        },
+        {
+          "word": "packed",
+          "start_ms": 25920,
+          "end_ms": 26260
+        },
+        {
+          "word": "the",
+          "start_ms": 26260,
+          "end_ms": 26480
+        },
+        {
+          "word": "material",
+          "start_ms": 26480,
+          "end_ms": 26800
+        },
+        {
+          "word": "is",
+          "start_ms": 26800,
+          "end_ms": 27100
+        },
+        {
+          "word": "for",
+          "start_ms": 27100,
+          "end_ms": 27300
+        },
+        {
+          "word": "its",
+          "start_ms": 27300,
+          "end_ms": 27420
+        },
+        {
+          "word": "size.",
+          "start_ms": 27420,
+          "end_ms": 28220
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Steel packs a great deal of mass into a very small space, making it far denser than water.",
+      "start_ms": 28720,
+      "end_ms": 34000,
+      "words": [
+        {
+          "word": "Steel",
+          "start_ms": 28720,
+          "end_ms": 28740
+        },
+        {
+          "word": "packs",
+          "start_ms": 28720,
+          "end_ms": 28960
+        },
+        {
+          "word": "a",
+          "start_ms": 28960,
+          "end_ms": 29260
+        },
+        {
+          "word": "great",
+          "start_ms": 29320,
+          "end_ms": 29460
+        },
+        {
+          "word": "deal",
+          "start_ms": 29460,
+          "end_ms": 29740
+        },
+        {
+          "word": "of",
+          "start_ms": 29740,
+          "end_ms": 29880
+        },
+        {
+          "word": "mass",
+          "start_ms": 29880,
+          "end_ms": 30140
+        },
+        {
+          "word": "into",
+          "start_ms": 30180,
+          "end_ms": 30520
+        },
+        {
+          "word": "a",
+          "start_ms": 30520,
+          "end_ms": 30700
+        },
+        {
+          "word": "very",
+          "start_ms": 30700,
+          "end_ms": 30960
+        },
+        {
+          "word": "small",
+          "start_ms": 30960,
+          "end_ms": 31280
+        },
+        {
+          "word": "space,",
+          "start_ms": 31280,
+          "end_ms": 31460
+        },
+        {
+          "word": "making",
+          "start_ms": 32340,
+          "end_ms": 32380
+        },
+        {
+          "word": "it",
+          "start_ms": 32380,
+          "end_ms": 32580
+        },
+        {
+          "word": "far",
+          "start_ms": 32580,
+          "end_ms": 32780
+        },
+        {
+          "word": "denser",
+          "start_ms": 32780,
+          "end_ms": 33380
+        },
+        {
+          "word": "than",
+          "start_ms": 33380,
+          "end_ms": 33500
+        },
+        {
+          "word": "water.",
+          "start_ms": 33500,
+          "end_ms": 34000
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Pine wood is full of microscopic air pockets, so a piece of wood weighs less than the exact same volume of water.",
+      "start_ms": 34640,
+      "end_ms": 41180,
+      "words": [
+        {
+          "word": "Pine",
+          "start_ms": 34640,
+          "end_ms": 34660
+        },
+        {
+          "word": "wood",
+          "start_ms": 34640,
+          "end_ms": 34940
+        },
+        {
+          "word": "is",
+          "start_ms": 34940,
+          "end_ms": 35300
+        },
+        {
+          "word": "full",
+          "start_ms": 35300,
+          "end_ms": 35560
+        },
+        {
+          "word": "of",
+          "start_ms": 35560,
+          "end_ms": 35660
+        },
+        {
+          "word": "microscopic",
+          "start_ms": 35660,
+          "end_ms": 36120
+        },
+        {
+          "word": "air",
+          "start_ms": 36120,
+          "end_ms": 36540
+        },
+        {
+          "word": "pockets,",
+          "start_ms": 36540,
+          "end_ms": 36860
+        },
+        {
+          "word": "so",
+          "start_ms": 37580,
+          "end_ms": 37680
+        },
+        {
+          "word": "a",
+          "start_ms": 37680,
+          "end_ms": 37900
+        },
+        {
+          "word": "piece",
+          "start_ms": 37980,
+          "end_ms": 38080
+        },
+        {
+          "word": "of",
+          "start_ms": 38080,
+          "end_ms": 38240
+        },
+        {
+          "word": "wood",
+          "start_ms": 38240,
+          "end_ms": 38480
+        },
+        {
+          "word": "weighs",
+          "start_ms": 38480,
+          "end_ms": 38920
+        },
+        {
+          "word": "less",
+          "start_ms": 38920,
+          "end_ms": 39180
+        },
+        {
+          "word": "than",
+          "start_ms": 39180,
+          "end_ms": 39380
+        },
+        {
+          "word": "the",
+          "start_ms": 39380,
+          "end_ms": 39480
+        },
+        {
+          "word": "exact",
+          "start_ms": 39480,
+          "end_ms": 39720
+        },
+        {
+          "word": "same",
+          "start_ms": 39720,
+          "end_ms": 40060
+        },
+        {
+          "word": "volume",
+          "start_ms": 40060,
+          "end_ms": 40440
+        },
+        {
+          "word": "of",
+          "start_ms": 40440,
+          "end_ms": 40820
+        },
+        {
+          "word": "water.",
+          "start_ms": 40820,
+          "end_ms": 41180
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "You can feel the physics with your own fingertips.",
+      "start_ms": 42040,
+      "end_ms": 44180,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 42040,
+          "end_ms": 42080
+        },
+        {
+          "word": "can",
+          "start_ms": 42080,
+          "end_ms": 42240
+        },
+        {
+          "word": "feel",
+          "start_ms": 42240,
+          "end_ms": 42480
+        },
+        {
+          "word": "the",
+          "start_ms": 42480,
+          "end_ms": 42720
+        },
+        {
+          "word": "physics",
+          "start_ms": 42720,
+          "end_ms": 43020
+        },
+        {
+          "word": "with",
+          "start_ms": 43020,
+          "end_ms": 43440
+        },
+        {
+          "word": "your",
+          "start_ms": 43500,
+          "end_ms": 43600
+        },
+        {
+          "word": "own",
+          "start_ms": 43600,
+          "end_ms": 43760
+        },
+        {
+          "word": "fingertips.",
+          "start_ms": 43760,
+          "end_ms": 44180
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Press down gently on that floating wooden block, and the water pushes firmly back.",
+      "start_ms": 45020,
+      "end_ms": 49060,
+      "words": [
+        {
+          "word": "Press",
+          "start_ms": 45020,
+          "end_ms": 45040
+        },
+        {
+          "word": "down",
+          "start_ms": 45020,
+          "end_ms": 45320
+        },
+        {
+          "word": "gently",
+          "start_ms": 45320,
+          "end_ms": 45580
+        },
+        {
+          "word": "on",
+          "start_ms": 45580,
+          "end_ms": 45860
+        },
+        {
+          "word": "that",
+          "start_ms": 45860,
+          "end_ms": 46020
+        },
+        {
+          "word": "floating",
+          "start_ms": 46020,
+          "end_ms": 46260
+        },
+        {
+          "word": "wooden",
+          "start_ms": 46260,
+          "end_ms": 46620
+        },
+        {
+          "word": "block,",
+          "start_ms": 46620,
+          "end_ms": 47040
+        },
+        {
+          "word": "and",
+          "start_ms": 47240,
+          "end_ms": 47340
+        },
+        {
+          "word": "the",
+          "start_ms": 47340,
+          "end_ms": 47420
+        },
+        {
+          "word": "water",
+          "start_ms": 47420,
+          "end_ms": 47640
+        },
+        {
+          "word": "pushes",
+          "start_ms": 47640,
+          "end_ms": 48060
+        },
+        {
+          "word": "firmly",
+          "start_ms": 48100,
+          "end_ms": 48560
+        },
+        {
+          "word": "back.",
+          "start_ms": 48560,
+          "end_ms": 49060
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "That upward push is called buoyancy.",
+      "start_ms": 49620,
+      "end_ms": 51740,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 49620,
+          "end_ms": 49720
+        },
+        {
+          "word": "upward",
+          "start_ms": 49720,
+          "end_ms": 50020
+        },
+        {
+          "word": "push",
+          "start_ms": 50080,
+          "end_ms": 50460
+        },
+        {
+          "word": "is",
+          "start_ms": 50460,
+          "end_ms": 50840
+        },
+        {
+          "word": "called",
+          "start_ms": 50840,
+          "end_ms": 51040
+        },
+        {
+          "word": "buoyancy.",
+          "start_ms": 51040,
+          "end_ms": 51740
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Whenever an object sits in water, it shoves some water out of the way.",
+      "start_ms": 52700,
+      "end_ms": 56830,
+      "words": [
+        {
+          "word": "Whenever",
+          "start_ms": 52700,
+          "end_ms": 52840
+        },
+        {
+          "word": "an",
+          "start_ms": 52840,
+          "end_ms": 53100
+        },
+        {
+          "word": "object",
+          "start_ms": 53100,
+          "end_ms": 53380
+        },
+        {
+          "word": "sits",
+          "start_ms": 53380,
+          "end_ms": 53740
+        },
+        {
+          "word": "in",
+          "start_ms": 53740,
+          "end_ms": 53940
+        },
+        {
+          "word": "water,",
+          "start_ms": 53940,
+          "end_ms": 54240
+        },
+        {
+          "word": "it",
+          "start_ms": 54720,
+          "end_ms": 54740
+        },
+        {
+          "word": "shoves",
+          "start_ms": 54720,
+          "end_ms": 55080
+        },
+        {
+          "word": "some",
+          "start_ms": 55080,
+          "end_ms": 55400
+        },
+        {
+          "word": "water",
+          "start_ms": 55400,
+          "end_ms": 55700
+        },
+        {
+          "word": "out",
+          "start_ms": 55700,
+          "end_ms": 55900
+        },
+        {
+          "word": "of",
+          "start_ms": 55900,
+          "end_ms": 56000
+        },
+        {
+          "word": "the",
+          "start_ms": 56000,
+          "end_ms": 56080
+        },
+        {
+          "word": "way.",
+          "start_ms": 56080,
+          "end_ms": 56830
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "If the water pushed aside weighs as much as the object itself, the upward push holds it afloat.",
+      "start_ms": 57080,
+      "end_ms": 62970,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 57080,
+          "end_ms": 57100
+        },
+        {
+          "word": "the",
+          "start_ms": 57080,
+          "end_ms": 57220
+        },
+        {
+          "word": "water",
+          "start_ms": 57220,
+          "end_ms": 57460
+        },
+        {
+          "word": "pushed",
+          "start_ms": 57460,
+          "end_ms": 57780
+        },
+        {
+          "word": "aside",
+          "start_ms": 57780,
+          "end_ms": 58160
+        },
+        {
+          "word": "weighs",
+          "start_ms": 58160,
+          "end_ms": 58600
+        },
+        {
+          "word": "as",
+          "start_ms": 58600,
+          "end_ms": 58880
+        },
+        {
+          "word": "much",
+          "start_ms": 58880,
+          "end_ms": 59040
+        },
+        {
+          "word": "as",
+          "start_ms": 59040,
+          "end_ms": 59220
+        },
+        {
+          "word": "the",
+          "start_ms": 59220,
+          "end_ms": 59320
+        },
+        {
+          "word": "object",
+          "start_ms": 59320,
+          "end_ms": 59600
+        },
+        {
+          "word": "itself,",
+          "start_ms": 59600,
+          "end_ms": 60300
+        },
+        {
+          "word": "the",
+          "start_ms": 60660,
+          "end_ms": 60680
+        },
+        {
+          "word": "upward",
+          "start_ms": 60680,
+          "end_ms": 61020
+        },
+        {
+          "word": "push",
+          "start_ms": 61060,
+          "end_ms": 61540
+        },
+        {
+          "word": "holds",
+          "start_ms": 61540,
+          "end_ms": 61880
+        },
+        {
+          "word": "it",
+          "start_ms": 61880,
+          "end_ms": 62120
+        },
+        {
+          "word": "afloat.",
+          "start_ms": 62120,
+          "end_ms": 62970
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 3,
+      "text": "If the object is heavier than the water it displaces, down it goes.",
+      "start_ms": 63100,
+      "end_ms": 66380,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 63100,
+          "end_ms": 63140
+        },
+        {
+          "word": "the",
+          "start_ms": 63140,
+          "end_ms": 63260
+        },
+        {
+          "word": "object",
+          "start_ms": 63260,
+          "end_ms": 63520
+        },
+        {
+          "word": "is",
+          "start_ms": 63520,
+          "end_ms": 63720
+        },
+        {
+          "word": "heavier",
+          "start_ms": 63720,
+          "end_ms": 64000
+        },
+        {
+          "word": "than",
+          "start_ms": 64000,
+          "end_ms": 64260
+        },
+        {
+          "word": "the",
+          "start_ms": 64260,
+          "end_ms": 64320
+        },
+        {
+          "word": "water",
+          "start_ms": 64320,
+          "end_ms": 64520
+        },
+        {
+          "word": "it",
+          "start_ms": 64520,
+          "end_ms": 64680
+        },
+        {
+          "word": "displaces,",
+          "start_ms": 64680,
+          "end_ms": 64780
+        },
+        {
+          "word": "down",
+          "start_ms": 65880,
+          "end_ms": 65980
+        },
+        {
+          "word": "it",
+          "start_ms": 65980,
+          "end_ms": 66100
+        },
+        {
+          "word": "goes.",
+          "start_ms": 66100,
+          "end_ms": 66380
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Here is the trick that lets massive steel ships cross entire oceans.",
+      "start_ms": 67380,
+      "end_ms": 71000,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 67380,
+          "end_ms": 67480
+        },
+        {
+          "word": "is",
+          "start_ms": 67480,
+          "end_ms": 67620
+        },
+        {
+          "word": "the",
+          "start_ms": 67620,
+          "end_ms": 67740
+        },
+        {
+          "word": "trick",
+          "start_ms": 67740,
+          "end_ms": 67940
+        },
+        {
+          "word": "that",
+          "start_ms": 67940,
+          "end_ms": 68100
+        },
+        {
+          "word": "lets",
+          "start_ms": 68100,
+          "end_ms": 68280
+        },
+        {
+          "word": "massive",
+          "start_ms": 68280,
+          "end_ms": 68620
+        },
+        {
+          "word": "steel",
+          "start_ms": 68620,
+          "end_ms": 69220
+        },
+        {
+          "word": "ships",
+          "start_ms": 69220,
+          "end_ms": 69700
+        },
+        {
+          "word": "cross",
+          "start_ms": 69960,
+          "end_ms": 70060
+        },
+        {
+          "word": "entire",
+          "start_ms": 70060,
+          "end_ms": 70500
+        },
+        {
+          "word": "oceans.",
+          "start_ms": 70500,
+          "end_ms": 71000
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "Roll a lump of modelling clay into a solid ball and drop it in the basin—it sinks immediately.",
+      "start_ms": 71940,
+      "end_ms": 76810,
+      "words": [
+        {
+          "word": "Roll",
+          "start_ms": 71940,
+          "end_ms": 72020
+        },
+        {
+          "word": "a",
+          "start_ms": 72020,
+          "end_ms": 72200
+        },
+        {
+          "word": "lump",
+          "start_ms": 72200,
+          "end_ms": 72400
+        },
+        {
+          "word": "of",
+          "start_ms": 72400,
+          "end_ms": 72580
+        },
+        {
+          "word": "modelling",
+          "start_ms": 72580,
+          "end_ms": 72960
+        },
+        {
+          "word": "clay",
+          "start_ms": 72960,
+          "end_ms": 73300
+        },
+        {
+          "word": "into",
+          "start_ms": 73300,
+          "end_ms": 73640
+        },
+        {
+          "word": "a",
+          "start_ms": 73640,
+          "end_ms": 73760
+        },
+        {
+          "word": "solid",
+          "start_ms": 73760,
+          "end_ms": 73980
+        },
+        {
+          "word": "ball",
+          "start_ms": 73980,
+          "end_ms": 74240
+        },
+        {
+          "word": "and",
+          "start_ms": 74250,
+          "end_ms": 74700
+        },
+        {
+          "word": "drop",
+          "start_ms": 74700,
+          "end_ms": 74880
+        },
+        {
+          "word": "it",
+          "start_ms": 74880,
+          "end_ms": 75040
+        },
+        {
+          "word": "in",
+          "start_ms": 75040,
+          "end_ms": 75120
+        },
+        {
+          "word": "the",
+          "start_ms": 75120,
+          "end_ms": 75180
+        },
+        {
+          "word": "basin—it",
+          "start_ms": 75180,
+          "end_ms": 76180
+        },
+        {
+          "word": "sinks",
+          "start_ms": 76180,
+          "end_ms": 76360
+        },
+        {
+          "word": "immediately.",
+          "start_ms": 76360,
+          "end_ms": 76810
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "Now pull it out, flatten it, and pinch the edges up into a hollow bowl.",
+      "start_ms": 77660,
+      "end_ms": 81960,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 77660,
+          "end_ms": 77760
+        },
+        {
+          "word": "pull",
+          "start_ms": 77760,
+          "end_ms": 78000
+        },
+        {
+          "word": "it",
+          "start_ms": 78000,
+          "end_ms": 78120
+        },
+        {
+          "word": "out,",
+          "start_ms": 78120,
+          "end_ms": 78500
+        },
+        {
+          "word": "flatten",
+          "start_ms": 78980,
+          "end_ms": 79300
+        },
+        {
+          "word": "it,",
+          "start_ms": 79300,
+          "end_ms": 79500
+        },
+        {
+          "word": "and",
+          "start_ms": 79660,
+          "end_ms": 79680
+        },
+        {
+          "word": "pinch",
+          "start_ms": 79820,
+          "end_ms": 79920
+        },
+        {
+          "word": "the",
+          "start_ms": 79920,
+          "end_ms": 80200
+        },
+        {
+          "word": "edges",
+          "start_ms": 80200,
+          "end_ms": 80520
+        },
+        {
+          "word": "up",
+          "start_ms": 80520,
+          "end_ms": 80800
+        },
+        {
+          "word": "into",
+          "start_ms": 80800,
+          "end_ms": 81040
+        },
+        {
+          "word": "a",
+          "start_ms": 81040,
+          "end_ms": 81200
+        },
+        {
+          "word": "hollow",
+          "start_ms": 81200,
+          "end_ms": 81380
+        },
+        {
+          "word": "bowl.",
+          "start_ms": 81380,
+          "end_ms": 81960
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 4,
+      "text": "Set it gently on the water, and the very same clay floats.",
+      "start_ms": 82540,
+      "end_ms": 86160,
+      "words": [
+        {
+          "word": "Set",
+          "start_ms": 82540,
+          "end_ms": 82620
+        },
+        {
+          "word": "it",
+          "start_ms": 82620,
+          "end_ms": 82740
+        },
+        {
+          "word": "gently",
+          "start_ms": 82740,
+          "end_ms": 82900
+        },
+        {
+          "word": "on",
+          "start_ms": 82900,
+          "end_ms": 83180
+        },
+        {
+          "word": "the",
+          "start_ms": 83180,
+          "end_ms": 83280
+        },
+        {
+          "word": "water,",
+          "start_ms": 83280,
+          "end_ms": 83680
+        },
+        {
+          "word": "and",
+          "start_ms": 84040,
+          "end_ms": 84140
+        },
+        {
+          "word": "the",
+          "start_ms": 84140,
+          "end_ms": 84240
+        },
+        {
+          "word": "very",
+          "start_ms": 84240,
+          "end_ms": 84600
+        },
+        {
+          "word": "same",
+          "start_ms": 84600,
+          "end_ms": 84900
+        },
+        {
+          "word": "clay",
+          "start_ms": 84900,
+          "end_ms": 85260
+        },
+        {
+          "word": "floats.",
+          "start_ms": 85260,
+          "end_ms": 86160
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "Shaping the clay into a boat traps a pocket of light air inside, so the whole hull pushes aside far more water before sinking—lowering its overall density below that of water.",
+      "start_ms": 87080,
+      "end_ms": 97820,
+      "words": [
+        {
+          "word": "Shaping",
+          "start_ms": 87080,
+          "end_ms": 87320
+        },
+        {
+          "word": "the",
+          "start_ms": 87320,
+          "end_ms": 87500
+        },
+        {
+          "word": "clay",
+          "start_ms": 87500,
+          "end_ms": 87660
+        },
+        {
+          "word": "into",
+          "start_ms": 87660,
+          "end_ms": 87980
+        },
+        {
+          "word": "a",
+          "start_ms": 87980,
+          "end_ms": 88100
+        },
+        {
+          "word": "boat",
+          "start_ms": 88100,
+          "end_ms": 88340
+        },
+        {
+          "word": "traps",
+          "start_ms": 88340,
+          "end_ms": 88820
+        },
+        {
+          "word": "a",
+          "start_ms": 88820,
+          "end_ms": 89220
+        },
+        {
+          "word": "pocket",
+          "start_ms": 89220,
+          "end_ms": 89560
+        },
+        {
+          "word": "of",
+          "start_ms": 89560,
+          "end_ms": 89760
+        },
+        {
+          "word": "light",
+          "start_ms": 89760,
+          "end_ms": 90040
+        },
+        {
+          "word": "air",
+          "start_ms": 90040,
+          "end_ms": 90380
+        },
+        {
+          "word": "inside,",
+          "start_ms": 90380,
+          "end_ms": 90740
+        },
+        {
+          "word": "so",
+          "start_ms": 91360,
+          "end_ms": 91460
+        },
+        {
+          "word": "the",
+          "start_ms": 91460,
+          "end_ms": 91560
+        },
+        {
+          "word": "whole",
+          "start_ms": 91560,
+          "end_ms": 91740
+        },
+        {
+          "word": "hull",
+          "start_ms": 91740,
+          "end_ms": 92040
+        },
+        {
+          "word": "pushes",
+          "start_ms": 92040,
+          "end_ms": 92420
+        },
+        {
+          "word": "aside",
+          "start_ms": 92420,
+          "end_ms": 92880
+        },
+        {
+          "word": "far",
+          "start_ms": 92880,
+          "end_ms": 93220
+        },
+        {
+          "word": "more",
+          "start_ms": 93220,
+          "end_ms": 93460
+        },
+        {
+          "word": "water",
+          "start_ms": 93460,
+          "end_ms": 93760
+        },
+        {
+          "word": "before",
+          "start_ms": 93760,
+          "end_ms": 94140
+        },
+        {
+          "word": "sinking—lowering",
+          "start_ms": 95020,
+          "end_ms": 95820
+        },
+        {
+          "word": "its",
+          "start_ms": 95820,
+          "end_ms": 95920
+        },
+        {
+          "word": "overall",
+          "start_ms": 95920,
+          "end_ms": 96220
+        },
+        {
+          "word": "density",
+          "start_ms": 96220,
+          "end_ms": 96700
+        },
+        {
+          "word": "below",
+          "start_ms": 96700,
+          "end_ms": 97080
+        },
+        {
+          "word": "that",
+          "start_ms": 97080,
+          "end_ms": 97400
+        },
+        {
+          "word": "of",
+          "start_ms": 97400,
+          "end_ms": 97520
+        },
+        {
+          "word": "water.",
+          "start_ms": 97520,
+          "end_ms": 97820
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "Weight never told the full story; what matters on the water is how much space you share with the air.",
+      "start_ms": 98600,
+      "end_ms": 104300,
+      "words": [
+        {
+          "word": "Weight",
+          "start_ms": 98600,
+          "end_ms": 98740
+        },
+        {
+          "word": "never",
+          "start_ms": 98740,
+          "end_ms": 99180
+        },
+        {
+          "word": "told",
+          "start_ms": 99180,
+          "end_ms": 99480
+        },
+        {
+          "word": "the",
+          "start_ms": 99480,
+          "end_ms": 99620
+        },
+        {
+          "word": "full",
+          "start_ms": 99620,
+          "end_ms": 99760
+        },
+        {
+          "word": "story;",
+          "start_ms": 99760,
+          "end_ms": 100460
+        },
+        {
+          "word": "what",
+          "start_ms": 100540,
+          "end_ms": 100640
+        },
+        {
+          "word": "matters",
+          "start_ms": 100640,
+          "end_ms": 100980
+        },
+        {
+          "word": "on",
+          "start_ms": 100980,
+          "end_ms": 101160
+        },
+        {
+          "word": "the",
+          "start_ms": 101160,
+          "end_ms": 101260
+        },
+        {
+          "word": "water",
+          "start_ms": 101260,
+          "end_ms": 101500
+        },
+        {
+          "word": "is",
+          "start_ms": 102000,
+          "end_ms": 102100
+        },
+        {
+          "word": "how",
+          "start_ms": 102100,
+          "end_ms": 102320
+        },
+        {
+          "word": "much",
+          "start_ms": 102320,
+          "end_ms": 102500
+        },
+        {
+          "word": "space",
+          "start_ms": 102500,
+          "end_ms": 102960
+        },
+        {
+          "word": "you",
+          "start_ms": 102960,
+          "end_ms": 103420
+        },
+        {
+          "word": "share",
+          "start_ms": 103420,
+          "end_ms": 103660
+        },
+        {
+          "word": "with",
+          "start_ms": 103660,
+          "end_ms": 103840
+        },
+        {
+          "word": "the",
+          "start_ms": 103840,
+          "end_ms": 103980
+        },
+        {
+          "word": "air.",
+          "start_ms": 103980,
+          "end_ms": 104300
+        }
+      ]
+    }
+  ]
+}

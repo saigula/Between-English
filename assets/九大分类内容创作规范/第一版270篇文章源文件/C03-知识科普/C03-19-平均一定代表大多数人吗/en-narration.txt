@@ -1,21 +1,13 @@
 Does the Average Describe Most People?
 
-Five people reach the same service desk at different times. Each writes down how many minutes they waited to speak to someone. At the end of the day there are five slips of paper in a row. If you saw just one number for the day, could you guess what was on the slips?
+Five customers visit the same customer-service desk over the course of an afternoon, and each jots down how long they waited. Two waited ten minutes. Two waited fifteen. The fifth customer got stuck behind a complicated billing error and waited seventy minutes.
 
-Two people waited ten minutes. Two waited fifteen. The last person waited seventy. Suppose the desk was closed for part of that last person's wait. When it opened, she was still there. Her slip went down beside the others, with quite a different number on it.
+At closing time, the manager adds the five numbers up—one hundred and twenty minutes—and divides by five. The official daily report announces an average wait of twenty-four minutes. Pause and look at that figure. Not a single customer waited anything close to twenty-four minutes. Four out of five were helped in fifteen minutes or less, while one unlucky person waited nearly an hour and a quarter.
 
-You can add them up. The first four waits add to fifty minutes. With the seventy there are a hundred and twenty minutes in all. Imagine that time divided between five people in equal parts. Each part would be twenty-four minutes. That is the arithmetic mean. In everyday conversation people often call it the average.
+That little trap happens every day in news headlines, salary surveys, and delivery estimates. What most people casually call 'the average' is the arithmetic mean—the total divided by the count. The mean is wonderfully useful when all the numbers cluster close together, yet it has one glaring weakness: it is easily hijacked by a single extreme outlier.
 
-The mean is one way to put a whole set of numbers into one. Knowing it and the number of people lets you work out the total again. It would help somebody account for all the time people spent there. It does not give everybody's own number back.
+Imagine nine ordinary friends sitting in a café, each earning a modest salary, when a billionaire suddenly walks in to order an espresso. Overnight, the 'average income' in that room skyrockets into the hundreds of millions—even though not one of the nine friends can suddenly afford a yacht.
 
-If each of the five people had really waited twenty-four minutes, the mean would be exactly the same. You would still have a hundred and twenty minutes. Look at the slips again. Four are below that mean and one is above it. The equal share is a result of the calculation.
+Statisticians dodge this distortion by looking at a second number alongside the mean: the median. Line up all the values from smallest to largest and pick the one sitting dead in the middle. For our five service-desk customers—ten, ten, fifteen, fifteen, seventy—the median wait is fifteen minutes. That tells a newcomer far more honestly what to expect.
 
-For a different view, arrange the slips from shortest to longest. There are the two tens, then the two fifteens, then seventy. Put your finger on the slip in the middle. It is the first fifteen. Two slips come before it and two after it. That middle value is called the median.
-
-Notice how far the last slip is from the ones before it. If you change seventy to twenty-five, the mean changes. There are now seventy-five minutes in total. Divided among five people, that gives fifteen minutes each. But the middle slip is still the first fifteen. The fifth person had a very different wait, and the order in the middle stayed the same.
-
-Suppose someone asks what happened to most of the people. For these five slips you can tell them that four people waited fifteen minutes or less, and one waited much longer. That gives more of the shape than either of the two numbers on its own. You can still include the mean if they want to know about the total.
-
-Even the median leaves some of the story out. If you report only fifteen minutes, the person who had the long wait disappears from the description. A short account can still give the two ends of the range. Ten was the shortest wait. Seventy was the longest.
-
-The next day another person comes in and takes a seat. All the five slips belong to yesterday. They can tell her about five waits that happened already. She may have a shorter one or a longer one. The old numbers tell you who waited how long, right up to the one at the end of the row.
+Of course, the median is not perfect either; it quietly hides that one terrible seventy-minute wait, which the manager genuinely needs to investigate. Good data thinking rarely relies on a single headline number. The next time you hear an 'average' salary, wait time, or house price, ask two sharp follow-up questions: what is the median, and how wide is the spread?

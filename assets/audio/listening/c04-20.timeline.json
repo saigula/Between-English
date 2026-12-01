@@ -1,0 +1,1880 @@
+{
+  "article_id": "C04-20",
+  "voice_name": "Zephyr",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "c689e1ec1bf6e1604d108e42a0f6487e0e4c8db63e91c162bb4ae6929532fb41",
+  "duration_ms": 138660,
+  "input_lufs": -20.55,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Where Do Egypt's Pyramids Stand?",
+      "start_ms": 100,
+      "end_ms": 2220,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 100,
+          "end_ms": 160
+        },
+        {
+          "word": "Do",
+          "start_ms": 160,
+          "end_ms": 340
+        },
+        {
+          "word": "Egypt's",
+          "start_ms": 420,
+          "end_ms": 820
+        },
+        {
+          "word": "Pyramids",
+          "start_ms": 820,
+          "end_ms": 1220
+        },
+        {
+          "word": "Stand?",
+          "start_ms": 1220,
+          "end_ms": 2220
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Most postcards show Egypt's Great Pyramids rising alone out of an endless sea of empty golden sand, miles from any sign of modern life.",
+      "start_ms": 3040,
+      "end_ms": 11980,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 3040,
+          "end_ms": 3060
+        },
+        {
+          "word": "postcards",
+          "start_ms": 3040,
+          "end_ms": 3520
+        },
+        {
+          "word": "show",
+          "start_ms": 3520,
+          "end_ms": 3820
+        },
+        {
+          "word": "Egypt's",
+          "start_ms": 3820,
+          "end_ms": 4360
+        },
+        {
+          "word": "Great",
+          "start_ms": 4480,
+          "end_ms": 4580
+        },
+        {
+          "word": "Pyramids",
+          "start_ms": 4580,
+          "end_ms": 5080
+        },
+        {
+          "word": "rising",
+          "start_ms": 5080,
+          "end_ms": 5440
+        },
+        {
+          "word": "alone",
+          "start_ms": 5460,
+          "end_ms": 6100
+        },
+        {
+          "word": "out",
+          "start_ms": 6100,
+          "end_ms": 6520
+        },
+        {
+          "word": "of",
+          "start_ms": 6520,
+          "end_ms": 6660
+        },
+        {
+          "word": "an",
+          "start_ms": 6660,
+          "end_ms": 6760
+        },
+        {
+          "word": "endless",
+          "start_ms": 6760,
+          "end_ms": 7060
+        },
+        {
+          "word": "sea",
+          "start_ms": 7060,
+          "end_ms": 7600
+        },
+        {
+          "word": "of",
+          "start_ms": 7600,
+          "end_ms": 7800
+        },
+        {
+          "word": "empty",
+          "start_ms": 7800,
+          "end_ms": 8260
+        },
+        {
+          "word": "golden",
+          "start_ms": 8260,
+          "end_ms": 8560
+        },
+        {
+          "word": "sand,",
+          "start_ms": 8560,
+          "end_ms": 9060
+        },
+        {
+          "word": "miles",
+          "start_ms": 9960,
+          "end_ms": 10200
+        },
+        {
+          "word": "from",
+          "start_ms": 10200,
+          "end_ms": 10620
+        },
+        {
+          "word": "any",
+          "start_ms": 10620,
+          "end_ms": 10960
+        },
+        {
+          "word": "sign",
+          "start_ms": 10960,
+          "end_ms": 11280
+        },
+        {
+          "word": "of",
+          "start_ms": 11280,
+          "end_ms": 11440
+        },
+        {
+          "word": "modern",
+          "start_ms": 11440,
+          "end_ms": 11660
+        },
+        {
+          "word": "life.",
+          "start_ms": 11660,
+          "end_ms": 11980
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Turn the camera ninety degrees, though, and that illusion shatters in an instant: right behind the ancient stone tombs sprawl the apartment blocks, busy avenues, and rooftop satellite dishes of Greater Cairo.",
+      "start_ms": 13120,
+      "end_ms": 25360,
+      "words": [
+        {
+          "word": "Turn",
+          "start_ms": 13120,
+          "end_ms": 13220
+        },
+        {
+          "word": "the",
+          "start_ms": 13220,
+          "end_ms": 13360
+        },
+        {
+          "word": "camera",
+          "start_ms": 13360,
+          "end_ms": 13680
+        },
+        {
+          "word": "ninety",
+          "start_ms": 13680,
+          "end_ms": 14020
+        },
+        {
+          "word": "degrees,",
+          "start_ms": 14020,
+          "end_ms": 14660
+        },
+        {
+          "word": "though,",
+          "start_ms": 14780,
+          "end_ms": 15000
+        },
+        {
+          "word": "and",
+          "start_ms": 15400,
+          "end_ms": 15440
+        },
+        {
+          "word": "that",
+          "start_ms": 15440,
+          "end_ms": 15600
+        },
+        {
+          "word": "illusion",
+          "start_ms": 15600,
+          "end_ms": 15820
+        },
+        {
+          "word": "shatters",
+          "start_ms": 15820,
+          "end_ms": 16400
+        },
+        {
+          "word": "in",
+          "start_ms": 16400,
+          "end_ms": 16640
+        },
+        {
+          "word": "an",
+          "start_ms": 16640,
+          "end_ms": 16760
+        },
+        {
+          "word": "instant:",
+          "start_ms": 16760,
+          "end_ms": 18140
+        },
+        {
+          "word": "right",
+          "start_ms": 18180,
+          "end_ms": 18240
+        },
+        {
+          "word": "behind",
+          "start_ms": 18240,
+          "end_ms": 18520
+        },
+        {
+          "word": "the",
+          "start_ms": 18520,
+          "end_ms": 18680
+        },
+        {
+          "word": "ancient",
+          "start_ms": 18680,
+          "end_ms": 18880
+        },
+        {
+          "word": "stone",
+          "start_ms": 18880,
+          "end_ms": 19320
+        },
+        {
+          "word": "tombs",
+          "start_ms": 19320,
+          "end_ms": 19920
+        },
+        {
+          "word": "sprawl",
+          "start_ms": 20260,
+          "end_ms": 20380
+        },
+        {
+          "word": "the",
+          "start_ms": 20380,
+          "end_ms": 20540
+        },
+        {
+          "word": "apartment",
+          "start_ms": 20540,
+          "end_ms": 20860
+        },
+        {
+          "word": "blocks,",
+          "start_ms": 20860,
+          "end_ms": 21560
+        },
+        {
+          "word": "busy",
+          "start_ms": 21780,
+          "end_ms": 21960
+        },
+        {
+          "word": "avenues,",
+          "start_ms": 21960,
+          "end_ms": 22760
+        },
+        {
+          "word": "and",
+          "start_ms": 22760,
+          "end_ms": 22800
+        },
+        {
+          "word": "rooftop",
+          "start_ms": 22800,
+          "end_ms": 23100
+        },
+        {
+          "word": "satellite",
+          "start_ms": 23100,
+          "end_ms": 23760
+        },
+        {
+          "word": "dishes",
+          "start_ms": 23760,
+          "end_ms": 24120
+        },
+        {
+          "word": "of",
+          "start_ms": 24120,
+          "end_ms": 24460
+        },
+        {
+          "word": "Greater",
+          "start_ms": 24460,
+          "end_ms": 24700
+        },
+        {
+          "word": "Cairo.",
+          "start_ms": 24700,
+          "end_ms": 25360
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "To understand why the pyramids sit on this exact boundary between bustling city and bare desert, look at Cairo from above.",
+      "start_ms": 26180,
+      "end_ms": 32960,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 26180,
+          "end_ms": 26280
+        },
+        {
+          "word": "understand",
+          "start_ms": 26280,
+          "end_ms": 26500
+        },
+        {
+          "word": "why",
+          "start_ms": 26500,
+          "end_ms": 26880
+        },
+        {
+          "word": "the",
+          "start_ms": 26880,
+          "end_ms": 27040
+        },
+        {
+          "word": "pyramids",
+          "start_ms": 27040,
+          "end_ms": 27340
+        },
+        {
+          "word": "sit",
+          "start_ms": 27340,
+          "end_ms": 27640
+        },
+        {
+          "word": "on",
+          "start_ms": 27640,
+          "end_ms": 27820
+        },
+        {
+          "word": "this",
+          "start_ms": 27820,
+          "end_ms": 27980
+        },
+        {
+          "word": "exact",
+          "start_ms": 27980,
+          "end_ms": 28160
+        },
+        {
+          "word": "boundary",
+          "start_ms": 28340,
+          "end_ms": 28840
+        },
+        {
+          "word": "between",
+          "start_ms": 28840,
+          "end_ms": 29260
+        },
+        {
+          "word": "bustling",
+          "start_ms": 29260,
+          "end_ms": 29840
+        },
+        {
+          "word": "city",
+          "start_ms": 29840,
+          "end_ms": 30060
+        },
+        {
+          "word": "and",
+          "start_ms": 30060,
+          "end_ms": 30580
+        },
+        {
+          "word": "bare",
+          "start_ms": 30580,
+          "end_ms": 30840
+        },
+        {
+          "word": "desert,",
+          "start_ms": 30840,
+          "end_ms": 31380
+        },
+        {
+          "word": "look",
+          "start_ms": 31900,
+          "end_ms": 31920
+        },
+        {
+          "word": "at",
+          "start_ms": 31920,
+          "end_ms": 32040
+        },
+        {
+          "word": "Cairo",
+          "start_ms": 32040,
+          "end_ms": 32260
+        },
+        {
+          "word": "from",
+          "start_ms": 32260,
+          "end_ms": 32580
+        },
+        {
+          "word": "above.",
+          "start_ms": 32580,
+          "end_ms": 32960
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "The River Nile cuts north through Egypt like a green ribbon, feeding strips of fertile farmland on both banks.",
+      "start_ms": 33860,
+      "end_ms": 40160,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 33860,
+          "end_ms": 33880
+        },
+        {
+          "word": "River",
+          "start_ms": 33860,
+          "end_ms": 34020
+        },
+        {
+          "word": "Nile",
+          "start_ms": 34020,
+          "end_ms": 34380
+        },
+        {
+          "word": "cuts",
+          "start_ms": 34380,
+          "end_ms": 34800
+        },
+        {
+          "word": "north",
+          "start_ms": 34800,
+          "end_ms": 35220
+        },
+        {
+          "word": "through",
+          "start_ms": 35220,
+          "end_ms": 35700
+        },
+        {
+          "word": "Egypt",
+          "start_ms": 35700,
+          "end_ms": 35980
+        },
+        {
+          "word": "like",
+          "start_ms": 35980,
+          "end_ms": 36280
+        },
+        {
+          "word": "a",
+          "start_ms": 36280,
+          "end_ms": 36420
+        },
+        {
+          "word": "green",
+          "start_ms": 36540,
+          "end_ms": 36700
+        },
+        {
+          "word": "ribbon,",
+          "start_ms": 36700,
+          "end_ms": 37300
+        },
+        {
+          "word": "feeding",
+          "start_ms": 37760,
+          "end_ms": 37920
+        },
+        {
+          "word": "strips",
+          "start_ms": 37920,
+          "end_ms": 38160
+        },
+        {
+          "word": "of",
+          "start_ms": 38160,
+          "end_ms": 38380
+        },
+        {
+          "word": "fertile",
+          "start_ms": 38380,
+          "end_ms": 38740
+        },
+        {
+          "word": "farmland",
+          "start_ms": 38740,
+          "end_ms": 39180
+        },
+        {
+          "word": "on",
+          "start_ms": 39180,
+          "end_ms": 39580
+        },
+        {
+          "word": "both",
+          "start_ms": 39580,
+          "end_ms": 39780
+        },
+        {
+          "word": "banks.",
+          "start_ms": 39780,
+          "end_ms": 40160
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Step just a few kilometres away from that narrow green band, and the earth turns abruptly pale, dry, and rocky.",
+      "start_ms": 40980,
+      "end_ms": 48060,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 40980,
+          "end_ms": 41160
+        },
+        {
+          "word": "just",
+          "start_ms": 41280,
+          "end_ms": 41380
+        },
+        {
+          "word": "a",
+          "start_ms": 41380,
+          "end_ms": 41520
+        },
+        {
+          "word": "few",
+          "start_ms": 41520,
+          "end_ms": 41780
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 41780,
+          "end_ms": 42100
+        },
+        {
+          "word": "away",
+          "start_ms": 42100,
+          "end_ms": 42620
+        },
+        {
+          "word": "from",
+          "start_ms": 42620,
+          "end_ms": 42860
+        },
+        {
+          "word": "that",
+          "start_ms": 42860,
+          "end_ms": 42980
+        },
+        {
+          "word": "narrow",
+          "start_ms": 42980,
+          "end_ms": 43340
+        },
+        {
+          "word": "green",
+          "start_ms": 43340,
+          "end_ms": 43760
+        },
+        {
+          "word": "band,",
+          "start_ms": 43760,
+          "end_ms": 44300
+        },
+        {
+          "word": "and",
+          "start_ms": 44700,
+          "end_ms": 44800
+        },
+        {
+          "word": "the",
+          "start_ms": 44800,
+          "end_ms": 44920
+        },
+        {
+          "word": "earth",
+          "start_ms": 44920,
+          "end_ms": 45180
+        },
+        {
+          "word": "turns",
+          "start_ms": 45180,
+          "end_ms": 45520
+        },
+        {
+          "word": "abruptly",
+          "start_ms": 45520,
+          "end_ms": 45740
+        },
+        {
+          "word": "pale,",
+          "start_ms": 45740,
+          "end_ms": 46390
+        },
+        {
+          "word": "dry,",
+          "start_ms": 47180,
+          "end_ms": 47560
+        },
+        {
+          "word": "and",
+          "start_ms": 47660,
+          "end_ms": 47700
+        },
+        {
+          "word": "rocky.",
+          "start_ms": 47700,
+          "end_ms": 48060
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "The three famous pyramids of Giza—built more than four and a half thousand years ago during Egypt's Old Kingdom—stand on the Giza Plateau, a raised shelf of solid limestone overlooking the western edge of the Nile Valley.",
+      "start_ms": 49580,
+      "end_ms": 62440,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 49580,
+          "end_ms": 49620
+        },
+        {
+          "word": "three",
+          "start_ms": 49620,
+          "end_ms": 49860
+        },
+        {
+          "word": "famous",
+          "start_ms": 49860,
+          "end_ms": 50220
+        },
+        {
+          "word": "pyramids",
+          "start_ms": 50220,
+          "end_ms": 50580
+        },
+        {
+          "word": "of",
+          "start_ms": 50580,
+          "end_ms": 50740
+        },
+        {
+          "word": "Giza—built",
+          "start_ms": 50740,
+          "end_ms": 51400
+        },
+        {
+          "word": "more",
+          "start_ms": 51400,
+          "end_ms": 51840
+        },
+        {
+          "word": "than",
+          "start_ms": 51840,
+          "end_ms": 52120
+        },
+        {
+          "word": "four",
+          "start_ms": 52120,
+          "end_ms": 52500
+        },
+        {
+          "word": "and",
+          "start_ms": 52500,
+          "end_ms": 52680
+        },
+        {
+          "word": "a",
+          "start_ms": 52680,
+          "end_ms": 52740
+        },
+        {
+          "word": "half",
+          "start_ms": 52740,
+          "end_ms": 52880
+        },
+        {
+          "word": "thousand",
+          "start_ms": 52880,
+          "end_ms": 53360
+        },
+        {
+          "word": "years",
+          "start_ms": 53360,
+          "end_ms": 53540
+        },
+        {
+          "word": "ago",
+          "start_ms": 53540,
+          "end_ms": 53800
+        },
+        {
+          "word": "during",
+          "start_ms": 53800,
+          "end_ms": 54080
+        },
+        {
+          "word": "Egypt's",
+          "start_ms": 54080,
+          "end_ms": 54560
+        },
+        {
+          "word": "Old",
+          "start_ms": 54660,
+          "end_ms": 54780
+        },
+        {
+          "word": "Kingdom—stand",
+          "start_ms": 54780,
+          "end_ms": 56040
+        },
+        {
+          "word": "on",
+          "start_ms": 56040,
+          "end_ms": 56340
+        },
+        {
+          "word": "the",
+          "start_ms": 56340,
+          "end_ms": 56440
+        },
+        {
+          "word": "Giza",
+          "start_ms": 56440,
+          "end_ms": 56720
+        },
+        {
+          "word": "Plateau,",
+          "start_ms": 56720,
+          "end_ms": 57280
+        },
+        {
+          "word": "a",
+          "start_ms": 57880,
+          "end_ms": 57980
+        },
+        {
+          "word": "raised",
+          "start_ms": 57980,
+          "end_ms": 58200
+        },
+        {
+          "word": "shelf",
+          "start_ms": 58200,
+          "end_ms": 58560
+        },
+        {
+          "word": "of",
+          "start_ms": 58560,
+          "end_ms": 58800
+        },
+        {
+          "word": "solid",
+          "start_ms": 58920,
+          "end_ms": 59100
+        },
+        {
+          "word": "limestone",
+          "start_ms": 59100,
+          "end_ms": 59580
+        },
+        {
+          "word": "overlooking",
+          "start_ms": 59580,
+          "end_ms": 60180
+        },
+        {
+          "word": "the",
+          "start_ms": 60260,
+          "end_ms": 60580
+        },
+        {
+          "word": "western",
+          "start_ms": 60580,
+          "end_ms": 60820
+        },
+        {
+          "word": "edge",
+          "start_ms": 60860,
+          "end_ms": 61300
+        },
+        {
+          "word": "of",
+          "start_ms": 61580,
+          "end_ms": 61680
+        },
+        {
+          "word": "the",
+          "start_ms": 61680,
+          "end_ms": 61780
+        },
+        {
+          "word": "Nile",
+          "start_ms": 61780,
+          "end_ms": 61920
+        },
+        {
+          "word": "Valley.",
+          "start_ms": 61920,
+          "end_ms": 62440
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Ancient builders did not pick that shelf at random.",
+      "start_ms": 63320,
+      "end_ms": 65830,
+      "words": [
+        {
+          "word": "Ancient",
+          "start_ms": 63320,
+          "end_ms": 63420
+        },
+        {
+          "word": "builders",
+          "start_ms": 63420,
+          "end_ms": 63780
+        },
+        {
+          "word": "did",
+          "start_ms": 63780,
+          "end_ms": 64060
+        },
+        {
+          "word": "not",
+          "start_ms": 64060,
+          "end_ms": 64360
+        },
+        {
+          "word": "pick",
+          "start_ms": 64360,
+          "end_ms": 64620
+        },
+        {
+          "word": "that",
+          "start_ms": 64620,
+          "end_ms": 64800
+        },
+        {
+          "word": "shelf",
+          "start_ms": 64800,
+          "end_ms": 65020
+        },
+        {
+          "word": "at",
+          "start_ms": 65020,
+          "end_ms": 65180
+        },
+        {
+          "word": "random.",
+          "start_ms": 65180,
+          "end_ms": 65830
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "It solved three massive practical problems at once.",
+      "start_ms": 66180,
+      "end_ms": 69810,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 66180,
+          "end_ms": 66220
+        },
+        {
+          "word": "solved",
+          "start_ms": 66220,
+          "end_ms": 66420
+        },
+        {
+          "word": "three",
+          "start_ms": 66420,
+          "end_ms": 66880
+        },
+        {
+          "word": "massive",
+          "start_ms": 66880,
+          "end_ms": 67340
+        },
+        {
+          "word": "practical",
+          "start_ms": 67340,
+          "end_ms": 67820
+        },
+        {
+          "word": "problems",
+          "start_ms": 67820,
+          "end_ms": 68480
+        },
+        {
+          "word": "at",
+          "start_ms": 68560,
+          "end_ms": 68660
+        },
+        {
+          "word": "once.",
+          "start_ms": 68660,
+          "end_ms": 69810
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "First, strength: millions of heavy stone blocks would have sunk into soft river mud, whereas solid bedrock could carry the immense weight without shifting.",
+      "start_ms": 70220,
+      "end_ms": 79770,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 70220,
+          "end_ms": 70380
+        },
+        {
+          "word": "strength:",
+          "start_ms": 70600,
+          "end_ms": 70820
+        },
+        {
+          "word": "millions",
+          "start_ms": 71680,
+          "end_ms": 71880
+        },
+        {
+          "word": "of",
+          "start_ms": 71880,
+          "end_ms": 72100
+        },
+        {
+          "word": "heavy",
+          "start_ms": 72100,
+          "end_ms": 72260
+        },
+        {
+          "word": "stone",
+          "start_ms": 72260,
+          "end_ms": 72600
+        },
+        {
+          "word": "blocks",
+          "start_ms": 72600,
+          "end_ms": 72900
+        },
+        {
+          "word": "would",
+          "start_ms": 72900,
+          "end_ms": 73200
+        },
+        {
+          "word": "have",
+          "start_ms": 73200,
+          "end_ms": 73360
+        },
+        {
+          "word": "sunk",
+          "start_ms": 73360,
+          "end_ms": 73640
+        },
+        {
+          "word": "into",
+          "start_ms": 73640,
+          "end_ms": 73980
+        },
+        {
+          "word": "soft",
+          "start_ms": 73980,
+          "end_ms": 74320
+        },
+        {
+          "word": "river",
+          "start_ms": 74320,
+          "end_ms": 74680
+        },
+        {
+          "word": "mud,",
+          "start_ms": 74680,
+          "end_ms": 75020
+        },
+        {
+          "word": "whereas",
+          "start_ms": 75640,
+          "end_ms": 75800
+        },
+        {
+          "word": "solid",
+          "start_ms": 75800,
+          "end_ms": 76280
+        },
+        {
+          "word": "bedrock",
+          "start_ms": 76280,
+          "end_ms": 76620
+        },
+        {
+          "word": "could",
+          "start_ms": 76620,
+          "end_ms": 77060
+        },
+        {
+          "word": "carry",
+          "start_ms": 77260,
+          "end_ms": 77400
+        },
+        {
+          "word": "the",
+          "start_ms": 77400,
+          "end_ms": 77520
+        },
+        {
+          "word": "immense",
+          "start_ms": 77520,
+          "end_ms": 77880
+        },
+        {
+          "word": "weight",
+          "start_ms": 77880,
+          "end_ms": 78260
+        },
+        {
+          "word": "without",
+          "start_ms": 78260,
+          "end_ms": 78820
+        },
+        {
+          "word": "shifting.",
+          "start_ms": 78820,
+          "end_ms": 79770
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Second, stone: much of the core limestone was quarried right on the plateau itself, while finer white casing stone and granite arrived by boat along the Nile and seasonal flood channels.",
+      "start_ms": 80660,
+      "end_ms": 92290,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 80660,
+          "end_ms": 81280
+        },
+        {
+          "word": "stone:",
+          "start_ms": 81280,
+          "end_ms": 81420
+        },
+        {
+          "word": "much",
+          "start_ms": 82300,
+          "end_ms": 82360
+        },
+        {
+          "word": "of",
+          "start_ms": 82360,
+          "end_ms": 82500
+        },
+        {
+          "word": "the",
+          "start_ms": 82500,
+          "end_ms": 82600
+        },
+        {
+          "word": "core",
+          "start_ms": 82600,
+          "end_ms": 82860
+        },
+        {
+          "word": "limestone",
+          "start_ms": 82860,
+          "end_ms": 83280
+        },
+        {
+          "word": "was",
+          "start_ms": 83280,
+          "end_ms": 83700
+        },
+        {
+          "word": "quarried",
+          "start_ms": 83700,
+          "end_ms": 84160
+        },
+        {
+          "word": "right",
+          "start_ms": 84160,
+          "end_ms": 84600
+        },
+        {
+          "word": "on",
+          "start_ms": 84600,
+          "end_ms": 84820
+        },
+        {
+          "word": "the",
+          "start_ms": 84820,
+          "end_ms": 84920
+        },
+        {
+          "word": "plateau",
+          "start_ms": 84920,
+          "end_ms": 85080
+        },
+        {
+          "word": "itself,",
+          "start_ms": 85080,
+          "end_ms": 85420
+        },
+        {
+          "word": "while",
+          "start_ms": 86240,
+          "end_ms": 86360
+        },
+        {
+          "word": "finer",
+          "start_ms": 86360,
+          "end_ms": 86600
+        },
+        {
+          "word": "white",
+          "start_ms": 86600,
+          "end_ms": 87060
+        },
+        {
+          "word": "casing",
+          "start_ms": 87060,
+          "end_ms": 87440
+        },
+        {
+          "word": "stone",
+          "start_ms": 87440,
+          "end_ms": 87820
+        },
+        {
+          "word": "and",
+          "start_ms": 87820,
+          "end_ms": 88040
+        },
+        {
+          "word": "granite",
+          "start_ms": 88220,
+          "end_ms": 88380
+        },
+        {
+          "word": "arrived",
+          "start_ms": 88380,
+          "end_ms": 89000
+        },
+        {
+          "word": "by",
+          "start_ms": 89000,
+          "end_ms": 89420
+        },
+        {
+          "word": "boat",
+          "start_ms": 89420,
+          "end_ms": 89700
+        },
+        {
+          "word": "along",
+          "start_ms": 89700,
+          "end_ms": 90200
+        },
+        {
+          "word": "the",
+          "start_ms": 90200,
+          "end_ms": 90340
+        },
+        {
+          "word": "Nile",
+          "start_ms": 90340,
+          "end_ms": 90640
+        },
+        {
+          "word": "and",
+          "start_ms": 90640,
+          "end_ms": 90880
+        },
+        {
+          "word": "seasonal",
+          "start_ms": 90880,
+          "end_ms": 91180
+        },
+        {
+          "word": "flood",
+          "start_ms": 91180,
+          "end_ms": 91540
+        },
+        {
+          "word": "channels.",
+          "start_ms": 91540,
+          "end_ms": 92290
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Third, safety: sitting high above the valley kept the royal tombs dry during the Nile's annual floods, without wasting precious fertile soil needed to grow grain.",
+      "start_ms": 93040,
+      "end_ms": 103060,
+      "words": [
+        {
+          "word": "Third,",
+          "start_ms": 93040,
+          "end_ms": 93320
+        },
+        {
+          "word": "safety:",
+          "start_ms": 94470,
+          "end_ms": 95120
+        },
+        {
+          "word": "sitting",
+          "start_ms": 95120,
+          "end_ms": 95140
+        },
+        {
+          "word": "high",
+          "start_ms": 95120,
+          "end_ms": 95480
+        },
+        {
+          "word": "above",
+          "start_ms": 95480,
+          "end_ms": 95740
+        },
+        {
+          "word": "the",
+          "start_ms": 95740,
+          "end_ms": 95900
+        },
+        {
+          "word": "valley",
+          "start_ms": 95900,
+          "end_ms": 96160
+        },
+        {
+          "word": "kept",
+          "start_ms": 96160,
+          "end_ms": 96480
+        },
+        {
+          "word": "the",
+          "start_ms": 96600,
+          "end_ms": 96700
+        },
+        {
+          "word": "royal",
+          "start_ms": 96700,
+          "end_ms": 96880
+        },
+        {
+          "word": "tombs",
+          "start_ms": 96880,
+          "end_ms": 97360
+        },
+        {
+          "word": "dry",
+          "start_ms": 97360,
+          "end_ms": 97680
+        },
+        {
+          "word": "during",
+          "start_ms": 97680,
+          "end_ms": 98320
+        },
+        {
+          "word": "the",
+          "start_ms": 98320,
+          "end_ms": 98460
+        },
+        {
+          "word": "Nile's",
+          "start_ms": 98460,
+          "end_ms": 98840
+        },
+        {
+          "word": "annual",
+          "start_ms": 98840,
+          "end_ms": 99100
+        },
+        {
+          "word": "floods,",
+          "start_ms": 99100,
+          "end_ms": 99540
+        },
+        {
+          "word": "without",
+          "start_ms": 100120,
+          "end_ms": 100180
+        },
+        {
+          "word": "wasting",
+          "start_ms": 100180,
+          "end_ms": 100700
+        },
+        {
+          "word": "precious",
+          "start_ms": 100700,
+          "end_ms": 101060
+        },
+        {
+          "word": "fertile",
+          "start_ms": 101060,
+          "end_ms": 101480
+        },
+        {
+          "word": "soil",
+          "start_ms": 101480,
+          "end_ms": 102000
+        },
+        {
+          "word": "needed",
+          "start_ms": 102000,
+          "end_ms": 102240
+        },
+        {
+          "word": "to",
+          "start_ms": 102240,
+          "end_ms": 102460
+        },
+        {
+          "word": "grow",
+          "start_ms": 102540,
+          "end_ms": 102640
+        },
+        {
+          "word": "grain.",
+          "start_ms": 102640,
+          "end_ms": 103060
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "There was a symbolic layer too.",
+      "start_ms": 103860,
+      "end_ms": 105450,
+      "words": [
+        {
+          "word": "There",
+          "start_ms": 103860,
+          "end_ms": 103880
+        },
+        {
+          "word": "was",
+          "start_ms": 103860,
+          "end_ms": 104000
+        },
+        {
+          "word": "a",
+          "start_ms": 104000,
+          "end_ms": 104140
+        },
+        {
+          "word": "symbolic",
+          "start_ms": 104140,
+          "end_ms": 104360
+        },
+        {
+          "word": "layer",
+          "start_ms": 104360,
+          "end_ms": 104900
+        },
+        {
+          "word": "too.",
+          "start_ms": 104900,
+          "end_ms": 105450
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "In ancient Egyptian belief, the western bank—where the sun sank each evening—belonged to the dead, while the eastern bank belonged to the living.",
+      "start_ms": 105920,
+      "end_ms": 114160,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 105920,
+          "end_ms": 105940
+        },
+        {
+          "word": "ancient",
+          "start_ms": 105920,
+          "end_ms": 106200
+        },
+        {
+          "word": "Egyptian",
+          "start_ms": 106200,
+          "end_ms": 106640
+        },
+        {
+          "word": "belief,",
+          "start_ms": 106640,
+          "end_ms": 107460
+        },
+        {
+          "word": "the",
+          "start_ms": 107480,
+          "end_ms": 107500
+        },
+        {
+          "word": "western",
+          "start_ms": 107480,
+          "end_ms": 107760
+        },
+        {
+          "word": "bank—where",
+          "start_ms": 107760,
+          "end_ms": 108660
+        },
+        {
+          "word": "the",
+          "start_ms": 108660,
+          "end_ms": 108780
+        },
+        {
+          "word": "sun",
+          "start_ms": 108780,
+          "end_ms": 109040
+        },
+        {
+          "word": "sank",
+          "start_ms": 109040,
+          "end_ms": 109380
+        },
+        {
+          "word": "each",
+          "start_ms": 109380,
+          "end_ms": 109720
+        },
+        {
+          "word": "evening—belonged",
+          "start_ms": 109720,
+          "end_ms": 111080
+        },
+        {
+          "word": "to",
+          "start_ms": 111140,
+          "end_ms": 111240
+        },
+        {
+          "word": "the",
+          "start_ms": 111240,
+          "end_ms": 111340
+        },
+        {
+          "word": "dead,",
+          "start_ms": 111340,
+          "end_ms": 111580
+        },
+        {
+          "word": "while",
+          "start_ms": 112180,
+          "end_ms": 112280
+        },
+        {
+          "word": "the",
+          "start_ms": 112280,
+          "end_ms": 112400
+        },
+        {
+          "word": "eastern",
+          "start_ms": 112400,
+          "end_ms": 112720
+        },
+        {
+          "word": "bank",
+          "start_ms": 112760,
+          "end_ms": 113060
+        },
+        {
+          "word": "belonged",
+          "start_ms": 113060,
+          "end_ms": 113460
+        },
+        {
+          "word": "to",
+          "start_ms": 113460,
+          "end_ms": 113840
+        },
+        {
+          "word": "the",
+          "start_ms": 113840,
+          "end_ms": 113940
+        },
+        {
+          "word": "living.",
+          "start_ms": 113940,
+          "end_ms": 114160
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Placing the tombs on the high western rim tied engineering and belief neatly together.",
+      "start_ms": 115000,
+      "end_ms": 120430,
+      "words": [
+        {
+          "word": "Placing",
+          "start_ms": 115000,
+          "end_ms": 115180
+        },
+        {
+          "word": "the",
+          "start_ms": 115180,
+          "end_ms": 115340
+        },
+        {
+          "word": "tombs",
+          "start_ms": 115340,
+          "end_ms": 115720
+        },
+        {
+          "word": "on",
+          "start_ms": 115720,
+          "end_ms": 115840
+        },
+        {
+          "word": "the",
+          "start_ms": 115840,
+          "end_ms": 115940
+        },
+        {
+          "word": "high",
+          "start_ms": 116160,
+          "end_ms": 116280
+        },
+        {
+          "word": "western",
+          "start_ms": 116280,
+          "end_ms": 116720
+        },
+        {
+          "word": "rim",
+          "start_ms": 116760,
+          "end_ms": 117020
+        },
+        {
+          "word": "tied",
+          "start_ms": 117020,
+          "end_ms": 117700
+        },
+        {
+          "word": "engineering",
+          "start_ms": 117700,
+          "end_ms": 118160
+        },
+        {
+          "word": "and",
+          "start_ms": 118160,
+          "end_ms": 118560
+        },
+        {
+          "word": "belief",
+          "start_ms": 118560,
+          "end_ms": 118880
+        },
+        {
+          "word": "neatly",
+          "start_ms": 118880,
+          "end_ms": 119280
+        },
+        {
+          "word": "together.",
+          "start_ms": 119280,
+          "end_ms": 120430
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Stand on the Giza Plateau today, and one step faces four millennia of desert stone while the other faces one of Africa's largest cities—a vivid reminder that ancient Egypt was never lost in empty sand, but built right along the living edge of the Nile.",
+      "start_ms": 120900,
+      "end_ms": 138320,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 120900,
+          "end_ms": 121000
+        },
+        {
+          "word": "on",
+          "start_ms": 121000,
+          "end_ms": 121240
+        },
+        {
+          "word": "the",
+          "start_ms": 121240,
+          "end_ms": 121360
+        },
+        {
+          "word": "Giza",
+          "start_ms": 121360,
+          "end_ms": 121680
+        },
+        {
+          "word": "Plateau",
+          "start_ms": 121680,
+          "end_ms": 122220
+        },
+        {
+          "word": "today,",
+          "start_ms": 122220,
+          "end_ms": 123020
+        },
+        {
+          "word": "and",
+          "start_ms": 123220,
+          "end_ms": 123280
+        },
+        {
+          "word": "one",
+          "start_ms": 123280,
+          "end_ms": 123580
+        },
+        {
+          "word": "step",
+          "start_ms": 123580,
+          "end_ms": 124000
+        },
+        {
+          "word": "faces",
+          "start_ms": 124000,
+          "end_ms": 124480
+        },
+        {
+          "word": "four",
+          "start_ms": 124480,
+          "end_ms": 124920
+        },
+        {
+          "word": "millennia",
+          "start_ms": 124920,
+          "end_ms": 125340
+        },
+        {
+          "word": "of",
+          "start_ms": 125340,
+          "end_ms": 125720
+        },
+        {
+          "word": "desert",
+          "start_ms": 125720,
+          "end_ms": 125940
+        },
+        {
+          "word": "stone",
+          "start_ms": 125940,
+          "end_ms": 126340
+        },
+        {
+          "word": "while",
+          "start_ms": 126940,
+          "end_ms": 127040
+        },
+        {
+          "word": "the",
+          "start_ms": 127040,
+          "end_ms": 127200
+        },
+        {
+          "word": "other",
+          "start_ms": 127200,
+          "end_ms": 127500
+        },
+        {
+          "word": "faces",
+          "start_ms": 127500,
+          "end_ms": 128240
+        },
+        {
+          "word": "one",
+          "start_ms": 128240,
+          "end_ms": 128560
+        },
+        {
+          "word": "of",
+          "start_ms": 128560,
+          "end_ms": 128680
+        },
+        {
+          "word": "Africa's",
+          "start_ms": 128840,
+          "end_ms": 129360
+        },
+        {
+          "word": "largest",
+          "start_ms": 129360,
+          "end_ms": 129780
+        },
+        {
+          "word": "cities—a",
+          "start_ms": 129780,
+          "end_ms": 131420
+        },
+        {
+          "word": "vivid",
+          "start_ms": 131420,
+          "end_ms": 131580
+        },
+        {
+          "word": "reminder",
+          "start_ms": 131580,
+          "end_ms": 131980
+        },
+        {
+          "word": "that",
+          "start_ms": 131980,
+          "end_ms": 132320
+        },
+        {
+          "word": "ancient",
+          "start_ms": 132320,
+          "end_ms": 132640
+        },
+        {
+          "word": "Egypt",
+          "start_ms": 132640,
+          "end_ms": 133180
+        },
+        {
+          "word": "was",
+          "start_ms": 133180,
+          "end_ms": 133440
+        },
+        {
+          "word": "never",
+          "start_ms": 133440,
+          "end_ms": 133700
+        },
+        {
+          "word": "lost",
+          "start_ms": 133700,
+          "end_ms": 134060
+        },
+        {
+          "word": "in",
+          "start_ms": 134060,
+          "end_ms": 134260
+        },
+        {
+          "word": "empty",
+          "start_ms": 134260,
+          "end_ms": 134480
+        },
+        {
+          "word": "sand,",
+          "start_ms": 134480,
+          "end_ms": 135020
+        },
+        {
+          "word": "but",
+          "start_ms": 135420,
+          "end_ms": 135520
+        },
+        {
+          "word": "built",
+          "start_ms": 135520,
+          "end_ms": 135720
+        },
+        {
+          "word": "right",
+          "start_ms": 135720,
+          "end_ms": 136180
+        },
+        {
+          "word": "along",
+          "start_ms": 136180,
+          "end_ms": 136520
+        },
+        {
+          "word": "the",
+          "start_ms": 136520,
+          "end_ms": 136900
+        },
+        {
+          "word": "living",
+          "start_ms": 136900,
+          "end_ms": 137280
+        },
+        {
+          "word": "edge",
+          "start_ms": 137280,
+          "end_ms": 137620
+        },
+        {
+          "word": "of",
+          "start_ms": 137620,
+          "end_ms": 137760
+        },
+        {
+          "word": "the",
+          "start_ms": 137760,
+          "end_ms": 137860
+        },
+        {
+          "word": "Nile.",
+          "start_ms": 137860,
+          "end_ms": 138320
+        }
+      ]
+    }
+  ]
+}

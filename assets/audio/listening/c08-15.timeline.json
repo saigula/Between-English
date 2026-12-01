@@ -1,0 +1,3547 @@
+{
+  "article_id": "C08-15",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "519414deba2ca2fd6e579e26821a371bd17daeca8cc68a1323d2c0c41a54afad",
+  "duration_ms": 314250,
+  "input_lufs": -21.52,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Can an Old Cardboard Box Become?",
+      "start_ms": 0,
+      "end_ms": 2500,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 0,
+          "end_ms": 160
+        },
+        {
+          "word": "Can",
+          "start_ms": 160,
+          "end_ms": 440
+        },
+        {
+          "word": "an",
+          "start_ms": 440,
+          "end_ms": 600
+        },
+        {
+          "word": "Old",
+          "start_ms": 600,
+          "end_ms": 820
+        },
+        {
+          "word": "Cardboard",
+          "start_ms": 820,
+          "end_ms": 1460
+        },
+        {
+          "word": "Box",
+          "start_ms": 1460,
+          "end_ms": 1800
+        },
+        {
+          "word": "Become?",
+          "start_ms": 1800,
+          "end_ms": 2500
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Every time an online parcel arrives at your front door, the shiny item inside gets five minutes of applause—while the brown corrugated cardboard box holding it is usually kicked straight toward the hallway recycling corner.",
+      "start_ms": 3980,
+      "end_ms": 18200,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 3980,
+          "end_ms": 4000
+        },
+        {
+          "word": "time",
+          "start_ms": 3980,
+          "end_ms": 4420
+        },
+        {
+          "word": "an",
+          "start_ms": 4420,
+          "end_ms": 4620
+        },
+        {
+          "word": "online",
+          "start_ms": 4620,
+          "end_ms": 4880
+        },
+        {
+          "word": "parcel",
+          "start_ms": 4880,
+          "end_ms": 5500
+        },
+        {
+          "word": "arrives",
+          "start_ms": 5500,
+          "end_ms": 6040
+        },
+        {
+          "word": "at",
+          "start_ms": 6040,
+          "end_ms": 6380
+        },
+        {
+          "word": "your",
+          "start_ms": 6380,
+          "end_ms": 6480
+        },
+        {
+          "word": "front",
+          "start_ms": 6600,
+          "end_ms": 6700
+        },
+        {
+          "word": "door,",
+          "start_ms": 6700,
+          "end_ms": 7200
+        },
+        {
+          "word": "the",
+          "start_ms": 7740,
+          "end_ms": 7840
+        },
+        {
+          "word": "shiny",
+          "start_ms": 7840,
+          "end_ms": 8080
+        },
+        {
+          "word": "item",
+          "start_ms": 8080,
+          "end_ms": 8660
+        },
+        {
+          "word": "inside",
+          "start_ms": 8660,
+          "end_ms": 9220
+        },
+        {
+          "word": "gets",
+          "start_ms": 9220,
+          "end_ms": 9600
+        },
+        {
+          "word": "five",
+          "start_ms": 9600,
+          "end_ms": 10140
+        },
+        {
+          "word": "minutes",
+          "start_ms": 10140,
+          "end_ms": 10420
+        },
+        {
+          "word": "of",
+          "start_ms": 10420,
+          "end_ms": 10620
+        },
+        {
+          "word": "applause—while",
+          "start_ms": 10620,
+          "end_ms": 11570
+        },
+        {
+          "word": "the",
+          "start_ms": 11960,
+          "end_ms": 12140
+        },
+        {
+          "word": "brown",
+          "start_ms": 12140,
+          "end_ms": 12340
+        },
+        {
+          "word": "corrugated",
+          "start_ms": 12340,
+          "end_ms": 13140
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 13140,
+          "end_ms": 13420
+        },
+        {
+          "word": "box",
+          "start_ms": 13420,
+          "end_ms": 14020
+        },
+        {
+          "word": "holding",
+          "start_ms": 14020,
+          "end_ms": 14460
+        },
+        {
+          "word": "it",
+          "start_ms": 14460,
+          "end_ms": 14640
+        },
+        {
+          "word": "is",
+          "start_ms": 15280,
+          "end_ms": 15380
+        },
+        {
+          "word": "usually",
+          "start_ms": 15380,
+          "end_ms": 15640
+        },
+        {
+          "word": "kicked",
+          "start_ms": 15640,
+          "end_ms": 15920
+        },
+        {
+          "word": "straight",
+          "start_ms": 16040,
+          "end_ms": 16340
+        },
+        {
+          "word": "toward",
+          "start_ms": 16340,
+          "end_ms": 16680
+        },
+        {
+          "word": "the",
+          "start_ms": 16680,
+          "end_ms": 16840
+        },
+        {
+          "word": "hallway",
+          "start_ms": 16840,
+          "end_ms": 17100
+        },
+        {
+          "word": "recycling",
+          "start_ms": 17100,
+          "end_ms": 17660
+        },
+        {
+          "word": "corner.",
+          "start_ms": 17660,
+          "end_ms": 18200
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Yet ask a six-year-old child, a house cat, or an industrial designer what sits in that hallway, and none of them sees rubbish.",
+      "start_ms": 19420,
+      "end_ms": 29010,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 19420,
+          "end_ms": 19520
+        },
+        {
+          "word": "ask",
+          "start_ms": 19520,
+          "end_ms": 20300
+        },
+        {
+          "word": "a",
+          "start_ms": 20300,
+          "end_ms": 20440
+        },
+        {
+          "word": "six-year-old",
+          "start_ms": 20440,
+          "end_ms": 21040
+        },
+        {
+          "word": "child,",
+          "start_ms": 21040,
+          "end_ms": 21560
+        },
+        {
+          "word": "a",
+          "start_ms": 22120,
+          "end_ms": 22220
+        },
+        {
+          "word": "house",
+          "start_ms": 22220,
+          "end_ms": 22420
+        },
+        {
+          "word": "cat,",
+          "start_ms": 22420,
+          "end_ms": 22840
+        },
+        {
+          "word": "or",
+          "start_ms": 23500,
+          "end_ms": 23700
+        },
+        {
+          "word": "an",
+          "start_ms": 23700,
+          "end_ms": 23820
+        },
+        {
+          "word": "industrial",
+          "start_ms": 23820,
+          "end_ms": 24160
+        },
+        {
+          "word": "designer",
+          "start_ms": 24160,
+          "end_ms": 24800
+        },
+        {
+          "word": "what",
+          "start_ms": 24800,
+          "end_ms": 25340
+        },
+        {
+          "word": "sits",
+          "start_ms": 25420,
+          "end_ms": 25600
+        },
+        {
+          "word": "in",
+          "start_ms": 25600,
+          "end_ms": 25820
+        },
+        {
+          "word": "that",
+          "start_ms": 25820,
+          "end_ms": 25960
+        },
+        {
+          "word": "hallway,",
+          "start_ms": 25960,
+          "end_ms": 26500
+        },
+        {
+          "word": "and",
+          "start_ms": 27320,
+          "end_ms": 27420
+        },
+        {
+          "word": "none",
+          "start_ms": 27420,
+          "end_ms": 27640
+        },
+        {
+          "word": "of",
+          "start_ms": 27640,
+          "end_ms": 27780
+        },
+        {
+          "word": "them",
+          "start_ms": 27780,
+          "end_ms": 28000
+        },
+        {
+          "word": "sees",
+          "start_ms": 28340,
+          "end_ms": 28460
+        },
+        {
+          "word": "rubbish.",
+          "start_ms": 28460,
+          "end_ms": 29010
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "They see raw magic waiting for a pair of scissors.",
+      "start_ms": 30120,
+      "end_ms": 36440,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 30120,
+          "end_ms": 30220
+        },
+        {
+          "word": "see",
+          "start_ms": 30220,
+          "end_ms": 30440
+        },
+        {
+          "word": "raw",
+          "start_ms": 30440,
+          "end_ms": 30820
+        },
+        {
+          "word": "magic",
+          "start_ms": 30820,
+          "end_ms": 31440
+        },
+        {
+          "word": "waiting",
+          "start_ms": 31900,
+          "end_ms": 32080
+        },
+        {
+          "word": "for",
+          "start_ms": 32080,
+          "end_ms": 32480
+        },
+        {
+          "word": "a",
+          "start_ms": 32480,
+          "end_ms": 32540
+        },
+        {
+          "word": "pair",
+          "start_ms": 32540,
+          "end_ms": 32860
+        },
+        {
+          "word": "of",
+          "start_ms": 36320,
+          "end_ms": 36420
+        },
+        {
+          "word": "scissors.",
+          "start_ms": 36420,
+          "end_ms": 36440
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Before you ever slice into an old shipping box, pause for one second to admire why cardboard is secretly one of the cleverest materials in everyday life.",
+      "start_ms": 36420,
+      "end_ms": 46520,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 36420,
+          "end_ms": 36580
+        },
+        {
+          "word": "you",
+          "start_ms": 36580,
+          "end_ms": 36900
+        },
+        {
+          "word": "ever",
+          "start_ms": 36900,
+          "end_ms": 37140
+        },
+        {
+          "word": "slice",
+          "start_ms": 37140,
+          "end_ms": 37500
+        },
+        {
+          "word": "into",
+          "start_ms": 37500,
+          "end_ms": 37980
+        },
+        {
+          "word": "an",
+          "start_ms": 37980,
+          "end_ms": 38120
+        },
+        {
+          "word": "old",
+          "start_ms": 38120,
+          "end_ms": 38360
+        },
+        {
+          "word": "shipping",
+          "start_ms": 38360,
+          "end_ms": 38720
+        },
+        {
+          "word": "box,",
+          "start_ms": 38720,
+          "end_ms": 39320
+        },
+        {
+          "word": "pause",
+          "start_ms": 39840,
+          "end_ms": 39980
+        },
+        {
+          "word": "for",
+          "start_ms": 39980,
+          "end_ms": 40260
+        },
+        {
+          "word": "one",
+          "start_ms": 40260,
+          "end_ms": 40560
+        },
+        {
+          "word": "second",
+          "start_ms": 40560,
+          "end_ms": 41020
+        },
+        {
+          "word": "to",
+          "start_ms": 41320,
+          "end_ms": 41420
+        },
+        {
+          "word": "admire",
+          "start_ms": 41420,
+          "end_ms": 41700
+        },
+        {
+          "word": "why",
+          "start_ms": 41700,
+          "end_ms": 42200
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 42200,
+          "end_ms": 42720
+        },
+        {
+          "word": "is",
+          "start_ms": 42720,
+          "end_ms": 43120
+        },
+        {
+          "word": "secretly",
+          "start_ms": 43120,
+          "end_ms": 43360
+        },
+        {
+          "word": "one",
+          "start_ms": 43360,
+          "end_ms": 44140
+        },
+        {
+          "word": "of",
+          "start_ms": 44140,
+          "end_ms": 44240
+        },
+        {
+          "word": "the",
+          "start_ms": 44240,
+          "end_ms": 44320
+        },
+        {
+          "word": "cleverest",
+          "start_ms": 44320,
+          "end_ms": 44940
+        },
+        {
+          "word": "materials",
+          "start_ms": 44940,
+          "end_ms": 45340
+        },
+        {
+          "word": "in",
+          "start_ms": 45340,
+          "end_ms": 45820
+        },
+        {
+          "word": "everyday",
+          "start_ms": 45820,
+          "end_ms": 46040
+        },
+        {
+          "word": "life.",
+          "start_ms": 46040,
+          "end_ms": 46520
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Look sideways at a torn edge: it is not one thick slab of heavy paper, but a three-layer sandwich—two flat outer liners glued around a wavy, ruffled middle sheet called fluting.",
+      "start_ms": 47860,
+      "end_ms": 61280,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 47860,
+          "end_ms": 47960
+        },
+        {
+          "word": "sideways",
+          "start_ms": 47960,
+          "end_ms": 48380
+        },
+        {
+          "word": "at",
+          "start_ms": 48380,
+          "end_ms": 48880
+        },
+        {
+          "word": "a",
+          "start_ms": 48880,
+          "end_ms": 48940
+        },
+        {
+          "word": "torn",
+          "start_ms": 48940,
+          "end_ms": 49180
+        },
+        {
+          "word": "edge:",
+          "start_ms": 49180,
+          "end_ms": 49820
+        },
+        {
+          "word": "it",
+          "start_ms": 50580,
+          "end_ms": 50640
+        },
+        {
+          "word": "is",
+          "start_ms": 50640,
+          "end_ms": 50720
+        },
+        {
+          "word": "not",
+          "start_ms": 50720,
+          "end_ms": 50920
+        },
+        {
+          "word": "one",
+          "start_ms": 50920,
+          "end_ms": 51180
+        },
+        {
+          "word": "thick",
+          "start_ms": 51180,
+          "end_ms": 51540
+        },
+        {
+          "word": "slab",
+          "start_ms": 51680,
+          "end_ms": 52020
+        },
+        {
+          "word": "of",
+          "start_ms": 52020,
+          "end_ms": 52260
+        },
+        {
+          "word": "heavy",
+          "start_ms": 52260,
+          "end_ms": 52440
+        },
+        {
+          "word": "paper,",
+          "start_ms": 52440,
+          "end_ms": 53000
+        },
+        {
+          "word": "but",
+          "start_ms": 53460,
+          "end_ms": 53560
+        },
+        {
+          "word": "a",
+          "start_ms": 53560,
+          "end_ms": 53660
+        },
+        {
+          "word": "three-layer",
+          "start_ms": 53660,
+          "end_ms": 53910
+        },
+        {
+          "word": "sandwich—two",
+          "start_ms": 55880,
+          "end_ms": 55980
+        },
+        {
+          "word": "flat",
+          "start_ms": 55980,
+          "end_ms": 56260
+        },
+        {
+          "word": "outer",
+          "start_ms": 56260,
+          "end_ms": 56660
+        },
+        {
+          "word": "liners",
+          "start_ms": 56660,
+          "end_ms": 57280
+        },
+        {
+          "word": "glued",
+          "start_ms": 57280,
+          "end_ms": 57820
+        },
+        {
+          "word": "around",
+          "start_ms": 57820,
+          "end_ms": 58280
+        },
+        {
+          "word": "a",
+          "start_ms": 58280,
+          "end_ms": 58520
+        },
+        {
+          "word": "wavy,",
+          "start_ms": 58520,
+          "end_ms": 59380
+        },
+        {
+          "word": "ruffled",
+          "start_ms": 59400,
+          "end_ms": 59620
+        },
+        {
+          "word": "middle",
+          "start_ms": 59620,
+          "end_ms": 59880
+        },
+        {
+          "word": "sheet",
+          "start_ms": 59880,
+          "end_ms": 60240
+        },
+        {
+          "word": "called",
+          "start_ms": 60240,
+          "end_ms": 60580
+        },
+        {
+          "word": "fluting.",
+          "start_ms": 60580,
+          "end_ms": 61280
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "That wavy middle layer is actually a row of miniature Roman arches!",
+      "start_ms": 62560,
+      "end_ms": 67320,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 62560,
+          "end_ms": 62660
+        },
+        {
+          "word": "wavy",
+          "start_ms": 62660,
+          "end_ms": 63100
+        },
+        {
+          "word": "middle",
+          "start_ms": 63100,
+          "end_ms": 63440
+        },
+        {
+          "word": "layer",
+          "start_ms": 63440,
+          "end_ms": 63800
+        },
+        {
+          "word": "is",
+          "start_ms": 63800,
+          "end_ms": 64520
+        },
+        {
+          "word": "actually",
+          "start_ms": 64520,
+          "end_ms": 64940
+        },
+        {
+          "word": "a",
+          "start_ms": 64940,
+          "end_ms": 65120
+        },
+        {
+          "word": "row",
+          "start_ms": 65120,
+          "end_ms": 65360
+        },
+        {
+          "word": "of",
+          "start_ms": 65500,
+          "end_ms": 65600
+        },
+        {
+          "word": "miniature",
+          "start_ms": 65600,
+          "end_ms": 65980
+        },
+        {
+          "word": "Roman",
+          "start_ms": 65980,
+          "end_ms": 66520
+        },
+        {
+          "word": "arches!",
+          "start_ms": 66520,
+          "end_ms": 67320
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Just like stone bridges spanning wide rivers, each tiny paper arch distributes downward pressure smoothly along its curves—making corrugated cardboard astonishingly strong and rigid along the flutes while remaining feather-light, cheap, and easy to cut with an ordinary craft knife.",
+      "start_ms": 68260,
+      "end_ms": 86360,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 68260,
+          "end_ms": 68400
+        },
+        {
+          "word": "like",
+          "start_ms": 68400,
+          "end_ms": 68580
+        },
+        {
+          "word": "stone",
+          "start_ms": 68580,
+          "end_ms": 68960
+        },
+        {
+          "word": "bridges",
+          "start_ms": 68960,
+          "end_ms": 69320
+        },
+        {
+          "word": "spanning",
+          "start_ms": 69320,
+          "end_ms": 69800
+        },
+        {
+          "word": "wide",
+          "start_ms": 69800,
+          "end_ms": 70320
+        },
+        {
+          "word": "rivers,",
+          "start_ms": 70320,
+          "end_ms": 71020
+        },
+        {
+          "word": "each",
+          "start_ms": 71480,
+          "end_ms": 71600
+        },
+        {
+          "word": "tiny",
+          "start_ms": 71600,
+          "end_ms": 72060
+        },
+        {
+          "word": "paper",
+          "start_ms": 72060,
+          "end_ms": 72480
+        },
+        {
+          "word": "arch",
+          "start_ms": 72480,
+          "end_ms": 72900
+        },
+        {
+          "word": "distributes",
+          "start_ms": 72900,
+          "end_ms": 73600
+        },
+        {
+          "word": "downward",
+          "start_ms": 73600,
+          "end_ms": 74100
+        },
+        {
+          "word": "pressure",
+          "start_ms": 74100,
+          "end_ms": 74580
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 74580,
+          "end_ms": 75080
+        },
+        {
+          "word": "along",
+          "start_ms": 75080,
+          "end_ms": 75660
+        },
+        {
+          "word": "its",
+          "start_ms": 75660,
+          "end_ms": 75860
+        },
+        {
+          "word": "curves—making",
+          "start_ms": 75860,
+          "end_ms": 77220
+        },
+        {
+          "word": "corrugated",
+          "start_ms": 77220,
+          "end_ms": 77920
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 77920,
+          "end_ms": 78340
+        },
+        {
+          "word": "astonishingly",
+          "start_ms": 78690,
+          "end_ms": 79540
+        },
+        {
+          "word": "strong",
+          "start_ms": 79540,
+          "end_ms": 79800
+        },
+        {
+          "word": "and",
+          "start_ms": 79800,
+          "end_ms": 80160
+        },
+        {
+          "word": "rigid",
+          "start_ms": 80160,
+          "end_ms": 80440
+        },
+        {
+          "word": "along",
+          "start_ms": 80440,
+          "end_ms": 80820
+        },
+        {
+          "word": "the",
+          "start_ms": 80820,
+          "end_ms": 81040
+        },
+        {
+          "word": "flutes",
+          "start_ms": 81040,
+          "end_ms": 81380
+        },
+        {
+          "word": "while",
+          "start_ms": 81980,
+          "end_ms": 82080
+        },
+        {
+          "word": "remaining",
+          "start_ms": 82080,
+          "end_ms": 82340
+        },
+        {
+          "word": "feather-light,",
+          "start_ms": 82340,
+          "end_ms": 82990
+        },
+        {
+          "word": "cheap,",
+          "start_ms": 83720,
+          "end_ms": 83940
+        },
+        {
+          "word": "and",
+          "start_ms": 84400,
+          "end_ms": 84440
+        },
+        {
+          "word": "easy",
+          "start_ms": 84540,
+          "end_ms": 84700
+        },
+        {
+          "word": "to",
+          "start_ms": 84700,
+          "end_ms": 84880
+        },
+        {
+          "word": "cut",
+          "start_ms": 84880,
+          "end_ms": 85100
+        },
+        {
+          "word": "with",
+          "start_ms": 85100,
+          "end_ms": 85320
+        },
+        {
+          "word": "an",
+          "start_ms": 85320,
+          "end_ms": 85440
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 85440,
+          "end_ms": 85720
+        },
+        {
+          "word": "craft",
+          "start_ms": 85720,
+          "end_ms": 86240
+        },
+        {
+          "word": "knife.",
+          "start_ms": 86240,
+          "end_ms": 86360
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Start with the simplest everyday upgrade at home: custom desk and drawer organisation.",
+      "start_ms": 89180,
+      "end_ms": 94640,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 89180,
+          "end_ms": 89340
+        },
+        {
+          "word": "with",
+          "start_ms": 89340,
+          "end_ms": 89580
+        },
+        {
+          "word": "the",
+          "start_ms": 89580,
+          "end_ms": 89700
+        },
+        {
+          "word": "simplest",
+          "start_ms": 89980,
+          "end_ms": 90080
+        },
+        {
+          "word": "everyday",
+          "start_ms": 90080,
+          "end_ms": 90600
+        },
+        {
+          "word": "upgrade",
+          "start_ms": 90600,
+          "end_ms": 91160
+        },
+        {
+          "word": "at",
+          "start_ms": 91200,
+          "end_ms": 91520
+        },
+        {
+          "word": "home:",
+          "start_ms": 91820,
+          "end_ms": 92820
+        },
+        {
+          "word": "custom",
+          "start_ms": 92820,
+          "end_ms": 92840
+        },
+        {
+          "word": "desk",
+          "start_ms": 92820,
+          "end_ms": 93100
+        },
+        {
+          "word": "and",
+          "start_ms": 93100,
+          "end_ms": 93500
+        },
+        {
+          "word": "drawer",
+          "start_ms": 93500,
+          "end_ms": 93740
+        },
+        {
+          "word": "organisation.",
+          "start_ms": 93740,
+          "end_ms": 94640
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Standard plastic trays never quite fit an awkward kitchen drawer or a narrow bookshelf.",
+      "start_ms": 95920,
+      "end_ms": 101340,
+      "words": [
+        {
+          "word": "Standard",
+          "start_ms": 95920,
+          "end_ms": 96280
+        },
+        {
+          "word": "plastic",
+          "start_ms": 96280,
+          "end_ms": 96560
+        },
+        {
+          "word": "trays",
+          "start_ms": 96560,
+          "end_ms": 97100
+        },
+        {
+          "word": "never",
+          "start_ms": 97100,
+          "end_ms": 97360
+        },
+        {
+          "word": "quite",
+          "start_ms": 97360,
+          "end_ms": 97820
+        },
+        {
+          "word": "fit",
+          "start_ms": 97820,
+          "end_ms": 98180
+        },
+        {
+          "word": "an",
+          "start_ms": 98180,
+          "end_ms": 98360
+        },
+        {
+          "word": "awkward",
+          "start_ms": 98360,
+          "end_ms": 98700
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 98700,
+          "end_ms": 99200
+        },
+        {
+          "word": "drawer",
+          "start_ms": 99200,
+          "end_ms": 99540
+        },
+        {
+          "word": "or",
+          "start_ms": 99540,
+          "end_ms": 99960
+        },
+        {
+          "word": "a",
+          "start_ms": 100320,
+          "end_ms": 100420
+        },
+        {
+          "word": "narrow",
+          "start_ms": 100420,
+          "end_ms": 100660
+        },
+        {
+          "word": "bookshelf.",
+          "start_ms": 100660,
+          "end_ms": 101340
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Measure your exact drawer width, slice clean strips of sturdy double-walled cardboard, cut matching halfway slots, and lock them together like a neat wooden grid—instantly sorting tangled charging cables, socks, or spice jars for zero cost.",
+      "start_ms": 102520,
+      "end_ms": 118500,
+      "words": [
+        {
+          "word": "Measure",
+          "start_ms": 102520,
+          "end_ms": 102680
+        },
+        {
+          "word": "your",
+          "start_ms": 102680,
+          "end_ms": 102900
+        },
+        {
+          "word": "exact",
+          "start_ms": 102900,
+          "end_ms": 103140
+        },
+        {
+          "word": "drawer",
+          "start_ms": 103140,
+          "end_ms": 103640
+        },
+        {
+          "word": "width,",
+          "start_ms": 103640,
+          "end_ms": 103800
+        },
+        {
+          "word": "slice",
+          "start_ms": 104760,
+          "end_ms": 104840
+        },
+        {
+          "word": "clean",
+          "start_ms": 104840,
+          "end_ms": 105260
+        },
+        {
+          "word": "strips",
+          "start_ms": 105260,
+          "end_ms": 105700
+        },
+        {
+          "word": "of",
+          "start_ms": 105880,
+          "end_ms": 105980
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 105980,
+          "end_ms": 106220
+        },
+        {
+          "word": "double-walled",
+          "start_ms": 106220,
+          "end_ms": 107000
+        },
+        {
+          "word": "cardboard,",
+          "start_ms": 107000,
+          "end_ms": 107660
+        },
+        {
+          "word": "cut",
+          "start_ms": 108180,
+          "end_ms": 108280
+        },
+        {
+          "word": "matching",
+          "start_ms": 108280,
+          "end_ms": 108520
+        },
+        {
+          "word": "halfway",
+          "start_ms": 108520,
+          "end_ms": 109080
+        },
+        {
+          "word": "slots,",
+          "start_ms": 109080,
+          "end_ms": 109680
+        },
+        {
+          "word": "and",
+          "start_ms": 110220,
+          "end_ms": 110320
+        },
+        {
+          "word": "lock",
+          "start_ms": 110320,
+          "end_ms": 110540
+        },
+        {
+          "word": "them",
+          "start_ms": 110540,
+          "end_ms": 110760
+        },
+        {
+          "word": "together",
+          "start_ms": 110760,
+          "end_ms": 111040
+        },
+        {
+          "word": "like",
+          "start_ms": 111040,
+          "end_ms": 111380
+        },
+        {
+          "word": "a",
+          "start_ms": 111380,
+          "end_ms": 111480
+        },
+        {
+          "word": "neat",
+          "start_ms": 111480,
+          "end_ms": 111720
+        },
+        {
+          "word": "wooden",
+          "start_ms": 111720,
+          "end_ms": 112080
+        },
+        {
+          "word": "grid—instantly",
+          "start_ms": 112740,
+          "end_ms": 113940
+        },
+        {
+          "word": "sorting",
+          "start_ms": 113940,
+          "end_ms": 114280
+        },
+        {
+          "word": "tangled",
+          "start_ms": 114280,
+          "end_ms": 114700
+        },
+        {
+          "word": "charging",
+          "start_ms": 114700,
+          "end_ms": 115180
+        },
+        {
+          "word": "cables,",
+          "start_ms": 115180,
+          "end_ms": 116140
+        },
+        {
+          "word": "socks,",
+          "start_ms": 116160,
+          "end_ms": 116620
+        },
+        {
+          "word": "or",
+          "start_ms": 116620,
+          "end_ms": 116640
+        },
+        {
+          "word": "spice",
+          "start_ms": 116640,
+          "end_ms": 116960
+        },
+        {
+          "word": "jars",
+          "start_ms": 116960,
+          "end_ms": 117300
+        },
+        {
+          "word": "for",
+          "start_ms": 117300,
+          "end_ms": 117600
+        },
+        {
+          "word": "zero",
+          "start_ms": 117600,
+          "end_ms": 117860
+        },
+        {
+          "word": "cost.",
+          "start_ms": 117860,
+          "end_ms": 118500
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Wrap the outside of a sturdy shoe box in leftover linen fabric or kraft paper, and you have a handsome magazine holder or bedside tidy that looks straight out of a minimalist design shop.",
+      "start_ms": 119980,
+      "end_ms": 130580,
+      "words": [
+        {
+          "word": "Wrap",
+          "start_ms": 119980,
+          "end_ms": 120100
+        },
+        {
+          "word": "the",
+          "start_ms": 120100,
+          "end_ms": 120320
+        },
+        {
+          "word": "outside",
+          "start_ms": 120320,
+          "end_ms": 120600
+        },
+        {
+          "word": "of",
+          "start_ms": 120600,
+          "end_ms": 120940
+        },
+        {
+          "word": "a",
+          "start_ms": 120940,
+          "end_ms": 121020
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 121020,
+          "end_ms": 121240
+        },
+        {
+          "word": "shoe",
+          "start_ms": 121240,
+          "end_ms": 121620
+        },
+        {
+          "word": "box",
+          "start_ms": 121620,
+          "end_ms": 121840
+        },
+        {
+          "word": "in",
+          "start_ms": 121840,
+          "end_ms": 122160
+        },
+        {
+          "word": "leftover",
+          "start_ms": 122160,
+          "end_ms": 122480
+        },
+        {
+          "word": "linen",
+          "start_ms": 122480,
+          "end_ms": 122960
+        },
+        {
+          "word": "fabric",
+          "start_ms": 122960,
+          "end_ms": 123340
+        },
+        {
+          "word": "or",
+          "start_ms": 123340,
+          "end_ms": 123780
+        },
+        {
+          "word": "kraft",
+          "start_ms": 123780,
+          "end_ms": 124080
+        },
+        {
+          "word": "paper,",
+          "start_ms": 124080,
+          "end_ms": 124580
+        },
+        {
+          "word": "and",
+          "start_ms": 125080,
+          "end_ms": 125140
+        },
+        {
+          "word": "you",
+          "start_ms": 125140,
+          "end_ms": 125200
+        },
+        {
+          "word": "have",
+          "start_ms": 125200,
+          "end_ms": 125400
+        },
+        {
+          "word": "a",
+          "start_ms": 125400,
+          "end_ms": 125480
+        },
+        {
+          "word": "handsome",
+          "start_ms": 125480,
+          "end_ms": 125800
+        },
+        {
+          "word": "magazine",
+          "start_ms": 125800,
+          "end_ms": 126260
+        },
+        {
+          "word": "holder",
+          "start_ms": 126260,
+          "end_ms": 126740
+        },
+        {
+          "word": "or",
+          "start_ms": 126740,
+          "end_ms": 127100
+        },
+        {
+          "word": "bedside",
+          "start_ms": 127100,
+          "end_ms": 127600
+        },
+        {
+          "word": "tidy",
+          "start_ms": 127600,
+          "end_ms": 127880
+        },
+        {
+          "word": "that",
+          "start_ms": 127880,
+          "end_ms": 128480
+        },
+        {
+          "word": "looks",
+          "start_ms": 128480,
+          "end_ms": 128600
+        },
+        {
+          "word": "straight",
+          "start_ms": 128600,
+          "end_ms": 128880
+        },
+        {
+          "word": "out",
+          "start_ms": 128880,
+          "end_ms": 129140
+        },
+        {
+          "word": "of",
+          "start_ms": 129140,
+          "end_ms": 129260
+        },
+        {
+          "word": "a",
+          "start_ms": 129260,
+          "end_ms": 129340
+        },
+        {
+          "word": "minimalist",
+          "start_ms": 129340,
+          "end_ms": 129660
+        },
+        {
+          "word": "design",
+          "start_ms": 129660,
+          "end_ms": 130060
+        },
+        {
+          "word": "shop.",
+          "start_ms": 130060,
+          "end_ms": 130580
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "For families with young children—or playful pets—an oversized appliance box is pure theatrical gold.",
+      "start_ms": 132800,
+      "end_ms": 140160,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 132800,
+          "end_ms": 133040
+        },
+        {
+          "word": "families",
+          "start_ms": 133200,
+          "end_ms": 133460
+        },
+        {
+          "word": "with",
+          "start_ms": 133460,
+          "end_ms": 133820
+        },
+        {
+          "word": "young",
+          "start_ms": 133820,
+          "end_ms": 134040
+        },
+        {
+          "word": "children—or",
+          "start_ms": 134040,
+          "end_ms": 135220
+        },
+        {
+          "word": "playful",
+          "start_ms": 135220,
+          "end_ms": 135520
+        },
+        {
+          "word": "pets—an",
+          "start_ms": 135520,
+          "end_ms": 136270
+        },
+        {
+          "word": "oversized",
+          "start_ms": 136720,
+          "end_ms": 137180
+        },
+        {
+          "word": "appliance",
+          "start_ms": 137180,
+          "end_ms": 137640
+        },
+        {
+          "word": "box",
+          "start_ms": 137640,
+          "end_ms": 138160
+        },
+        {
+          "word": "is",
+          "start_ms": 138160,
+          "end_ms": 138480
+        },
+        {
+          "word": "pure",
+          "start_ms": 138480,
+          "end_ms": 138880
+        },
+        {
+          "word": "theatrical",
+          "start_ms": 138880,
+          "end_ms": 139520
+        },
+        {
+          "word": "gold.",
+          "start_ms": 139520,
+          "end_ms": 140160
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Within twenty minutes, a fridge carton becomes a painted rocket ship with bottle-cap control dials, a cosy reading fort lit by battery fairy lights, a cardboard puppet theatre with a cut-out stage curtain, or a multi-level cat castle complete with arched doorways and peek-a-boo windows.",
+      "start_ms": 141360,
+      "end_ms": 162360,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 141360,
+          "end_ms": 141500
+        },
+        {
+          "word": "twenty",
+          "start_ms": 141500,
+          "end_ms": 141840
+        },
+        {
+          "word": "minutes,",
+          "start_ms": 141840,
+          "end_ms": 142580
+        },
+        {
+          "word": "a",
+          "start_ms": 142800,
+          "end_ms": 142880
+        },
+        {
+          "word": "fridge",
+          "start_ms": 142880,
+          "end_ms": 143160
+        },
+        {
+          "word": "carton",
+          "start_ms": 143160,
+          "end_ms": 143680
+        },
+        {
+          "word": "becomes",
+          "start_ms": 143680,
+          "end_ms": 144060
+        },
+        {
+          "word": "a",
+          "start_ms": 144060,
+          "end_ms": 144320
+        },
+        {
+          "word": "painted",
+          "start_ms": 144600,
+          "end_ms": 144800
+        },
+        {
+          "word": "rocket",
+          "start_ms": 144800,
+          "end_ms": 145160
+        },
+        {
+          "word": "ship",
+          "start_ms": 145160,
+          "end_ms": 145640
+        },
+        {
+          "word": "with",
+          "start_ms": 146080,
+          "end_ms": 146180
+        },
+        {
+          "word": "bottle-cap",
+          "start_ms": 146180,
+          "end_ms": 147000
+        },
+        {
+          "word": "control",
+          "start_ms": 147000,
+          "end_ms": 147400
+        },
+        {
+          "word": "dials,",
+          "start_ms": 147400,
+          "end_ms": 148060
+        },
+        {
+          "word": "a",
+          "start_ms": 148340,
+          "end_ms": 148600
+        },
+        {
+          "word": "cosy",
+          "start_ms": 148680,
+          "end_ms": 149020
+        },
+        {
+          "word": "reading",
+          "start_ms": 149020,
+          "end_ms": 149360
+        },
+        {
+          "word": "fort",
+          "start_ms": 149360,
+          "end_ms": 149680
+        },
+        {
+          "word": "lit",
+          "start_ms": 149680,
+          "end_ms": 150200
+        },
+        {
+          "word": "by",
+          "start_ms": 150200,
+          "end_ms": 150500
+        },
+        {
+          "word": "battery",
+          "start_ms": 150500,
+          "end_ms": 150980
+        },
+        {
+          "word": "fairy",
+          "start_ms": 150980,
+          "end_ms": 151340
+        },
+        {
+          "word": "lights,",
+          "start_ms": 151340,
+          "end_ms": 151680
+        },
+        {
+          "word": "a",
+          "start_ms": 152030,
+          "end_ms": 152780
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 152840,
+          "end_ms": 153140
+        },
+        {
+          "word": "puppet",
+          "start_ms": 153140,
+          "end_ms": 153580
+        },
+        {
+          "word": "theatre",
+          "start_ms": 153640,
+          "end_ms": 153900
+        },
+        {
+          "word": "with",
+          "start_ms": 153900,
+          "end_ms": 154480
+        },
+        {
+          "word": "a",
+          "start_ms": 154480,
+          "end_ms": 154600
+        },
+        {
+          "word": "cut-out",
+          "start_ms": 154780,
+          "end_ms": 155060
+        },
+        {
+          "word": "stage",
+          "start_ms": 155060,
+          "end_ms": 155320
+        },
+        {
+          "word": "curtain,",
+          "start_ms": 155320,
+          "end_ms": 156070
+        },
+        {
+          "word": "or",
+          "start_ms": 156640,
+          "end_ms": 156800
+        },
+        {
+          "word": "a",
+          "start_ms": 156800,
+          "end_ms": 157120
+        },
+        {
+          "word": "multi-level",
+          "start_ms": 157120,
+          "end_ms": 157860
+        },
+        {
+          "word": "cat",
+          "start_ms": 157860,
+          "end_ms": 158240
+        },
+        {
+          "word": "castle",
+          "start_ms": 158240,
+          "end_ms": 158700
+        },
+        {
+          "word": "complete",
+          "start_ms": 158700,
+          "end_ms": 159560
+        },
+        {
+          "word": "with",
+          "start_ms": 159560,
+          "end_ms": 159780
+        },
+        {
+          "word": "arched",
+          "start_ms": 159780,
+          "end_ms": 160300
+        },
+        {
+          "word": "doorways",
+          "start_ms": 160300,
+          "end_ms": 160820
+        },
+        {
+          "word": "and",
+          "start_ms": 160820,
+          "end_ms": 161140
+        },
+        {
+          "word": "peek-a-boo",
+          "start_ms": 161140,
+          "end_ms": 161840
+        },
+        {
+          "word": "windows.",
+          "start_ms": 161840,
+          "end_ms": 162360
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Psychologists who study childhood play love plain cardboard boxes precisely because they have no fixed 'correct' button to press: a blank brown box hands one hundred percent of the imagination back to the child.",
+      "start_ms": 163500,
+      "end_ms": 178320,
+      "words": [
+        {
+          "word": "Psychologists",
+          "start_ms": 163500,
+          "end_ms": 164000
+        },
+        {
+          "word": "who",
+          "start_ms": 164000,
+          "end_ms": 164420
+        },
+        {
+          "word": "study",
+          "start_ms": 164420,
+          "end_ms": 164780
+        },
+        {
+          "word": "childhood",
+          "start_ms": 164780,
+          "end_ms": 165200
+        },
+        {
+          "word": "play",
+          "start_ms": 165200,
+          "end_ms": 165580
+        },
+        {
+          "word": "love",
+          "start_ms": 165580,
+          "end_ms": 166500
+        },
+        {
+          "word": "plain",
+          "start_ms": 166500,
+          "end_ms": 166860
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 166860,
+          "end_ms": 167360
+        },
+        {
+          "word": "boxes",
+          "start_ms": 167360,
+          "end_ms": 168060
+        },
+        {
+          "word": "precisely",
+          "start_ms": 168060,
+          "end_ms": 168860
+        },
+        {
+          "word": "because",
+          "start_ms": 168860,
+          "end_ms": 169440
+        },
+        {
+          "word": "they",
+          "start_ms": 169440,
+          "end_ms": 169760
+        },
+        {
+          "word": "have",
+          "start_ms": 169760,
+          "end_ms": 170020
+        },
+        {
+          "word": "no",
+          "start_ms": 170020,
+          "end_ms": 170260
+        },
+        {
+          "word": "fixed",
+          "start_ms": 170260,
+          "end_ms": 170600
+        },
+        {
+          "word": "'correct'",
+          "start_ms": 170730,
+          "end_ms": 171680
+        },
+        {
+          "word": "button",
+          "start_ms": 171740,
+          "end_ms": 171860
+        },
+        {
+          "word": "to",
+          "start_ms": 171860,
+          "end_ms": 172120
+        },
+        {
+          "word": "press:",
+          "start_ms": 172120,
+          "end_ms": 173300
+        },
+        {
+          "word": "a",
+          "start_ms": 173300,
+          "end_ms": 173320
+        },
+        {
+          "word": "blank",
+          "start_ms": 173300,
+          "end_ms": 173500
+        },
+        {
+          "word": "brown",
+          "start_ms": 173500,
+          "end_ms": 174020
+        },
+        {
+          "word": "box",
+          "start_ms": 174020,
+          "end_ms": 174400
+        },
+        {
+          "word": "hands",
+          "start_ms": 174400,
+          "end_ms": 175180
+        },
+        {
+          "word": "one",
+          "start_ms": 175180,
+          "end_ms": 175440
+        },
+        {
+          "word": "hundred",
+          "start_ms": 175440,
+          "end_ms": 175880
+        },
+        {
+          "word": "percent",
+          "start_ms": 175880,
+          "end_ms": 176300
+        },
+        {
+          "word": "of",
+          "start_ms": 176300,
+          "end_ms": 176460
+        },
+        {
+          "word": "the",
+          "start_ms": 176460,
+          "end_ms": 176560
+        },
+        {
+          "word": "imagination",
+          "start_ms": 176560,
+          "end_ms": 176980
+        },
+        {
+          "word": "back",
+          "start_ms": 176980,
+          "end_ms": 177620
+        },
+        {
+          "word": "to",
+          "start_ms": 177620,
+          "end_ms": 177840
+        },
+        {
+          "word": "the",
+          "start_ms": 177840,
+          "end_ms": 177940
+        },
+        {
+          "word": "child.",
+          "start_ms": 177940,
+          "end_ms": 178320
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Even professional architects, product engineers, and film prop makers worship humble cardboard for a crucial workflow called 'rapid prototyping.'",
+      "start_ms": 180060,
+      "end_ms": 188720,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 180060,
+          "end_ms": 180200
+        },
+        {
+          "word": "professional",
+          "start_ms": 180200,
+          "end_ms": 180660
+        },
+        {
+          "word": "architects,",
+          "start_ms": 180660,
+          "end_ms": 181480
+        },
+        {
+          "word": "product",
+          "start_ms": 182040,
+          "end_ms": 182200
+        },
+        {
+          "word": "engineers,",
+          "start_ms": 182200,
+          "end_ms": 183080
+        },
+        {
+          "word": "and",
+          "start_ms": 183080,
+          "end_ms": 183120
+        },
+        {
+          "word": "film",
+          "start_ms": 183120,
+          "end_ms": 183360
+        },
+        {
+          "word": "prop",
+          "start_ms": 183360,
+          "end_ms": 183660
+        },
+        {
+          "word": "makers",
+          "start_ms": 183660,
+          "end_ms": 184020
+        },
+        {
+          "word": "worship",
+          "start_ms": 184540,
+          "end_ms": 184780
+        },
+        {
+          "word": "humble",
+          "start_ms": 184860,
+          "end_ms": 184960
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 184960,
+          "end_ms": 185440
+        },
+        {
+          "word": "for",
+          "start_ms": 185440,
+          "end_ms": 185920
+        },
+        {
+          "word": "a",
+          "start_ms": 185920,
+          "end_ms": 186040
+        },
+        {
+          "word": "crucial",
+          "start_ms": 186040,
+          "end_ms": 186380
+        },
+        {
+          "word": "workflow",
+          "start_ms": 186780,
+          "end_ms": 186880
+        },
+        {
+          "word": "called",
+          "start_ms": 186880,
+          "end_ms": 187340
+        },
+        {
+          "word": "'rapid",
+          "start_ms": 187340,
+          "end_ms": 188080
+        },
+        {
+          "word": "prototyping.'",
+          "start_ms": 188080,
+          "end_ms": 188720
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Before spending fifty thousand dollars carving a steel mould for a new coffee grinder, bicycle rack, or theatre set, designers build full-size mock-ups out of recycled boxes and masking tape in a single afternoon.",
+      "start_ms": 189780,
+      "end_ms": 202360,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 189780,
+          "end_ms": 189840
+        },
+        {
+          "word": "spending",
+          "start_ms": 189840,
+          "end_ms": 190420
+        },
+        {
+          "word": "fifty",
+          "start_ms": 190420,
+          "end_ms": 190680
+        },
+        {
+          "word": "thousand",
+          "start_ms": 190680,
+          "end_ms": 191180
+        },
+        {
+          "word": "dollars",
+          "start_ms": 191180,
+          "end_ms": 191640
+        },
+        {
+          "word": "carving",
+          "start_ms": 191640,
+          "end_ms": 191900
+        },
+        {
+          "word": "a",
+          "start_ms": 191900,
+          "end_ms": 192180
+        },
+        {
+          "word": "steel",
+          "start_ms": 192180,
+          "end_ms": 192400
+        },
+        {
+          "word": "mould",
+          "start_ms": 192400,
+          "end_ms": 192720
+        },
+        {
+          "word": "for",
+          "start_ms": 192720,
+          "end_ms": 193040
+        },
+        {
+          "word": "a",
+          "start_ms": 193040,
+          "end_ms": 193120
+        },
+        {
+          "word": "new",
+          "start_ms": 193120,
+          "end_ms": 193240
+        },
+        {
+          "word": "coffee",
+          "start_ms": 193240,
+          "end_ms": 193480
+        },
+        {
+          "word": "grinder,",
+          "start_ms": 193480,
+          "end_ms": 194180
+        },
+        {
+          "word": "bicycle",
+          "start_ms": 194800,
+          "end_ms": 194900
+        },
+        {
+          "word": "rack,",
+          "start_ms": 194900,
+          "end_ms": 195180
+        },
+        {
+          "word": "or",
+          "start_ms": 195180,
+          "end_ms": 195500
+        },
+        {
+          "word": "theatre",
+          "start_ms": 195640,
+          "end_ms": 195740
+        },
+        {
+          "word": "set,",
+          "start_ms": 195740,
+          "end_ms": 196260
+        },
+        {
+          "word": "designers",
+          "start_ms": 196900,
+          "end_ms": 197260
+        },
+        {
+          "word": "build",
+          "start_ms": 197260,
+          "end_ms": 197540
+        },
+        {
+          "word": "full-size",
+          "start_ms": 197540,
+          "end_ms": 198300
+        },
+        {
+          "word": "mock-ups",
+          "start_ms": 198300,
+          "end_ms": 198920
+        },
+        {
+          "word": "out",
+          "start_ms": 198940,
+          "end_ms": 199120
+        },
+        {
+          "word": "of",
+          "start_ms": 199120,
+          "end_ms": 199240
+        },
+        {
+          "word": "recycled",
+          "start_ms": 199240,
+          "end_ms": 199740
+        },
+        {
+          "word": "boxes",
+          "start_ms": 199740,
+          "end_ms": 200120
+        },
+        {
+          "word": "and",
+          "start_ms": 200120,
+          "end_ms": 200500
+        },
+        {
+          "word": "masking",
+          "start_ms": 200500,
+          "end_ms": 200960
+        },
+        {
+          "word": "tape",
+          "start_ms": 200960,
+          "end_ms": 201140
+        },
+        {
+          "word": "in",
+          "start_ms": 201140,
+          "end_ms": 201380
+        },
+        {
+          "word": "a",
+          "start_ms": 201380,
+          "end_ms": 201460
+        },
+        {
+          "word": "single",
+          "start_ms": 201460,
+          "end_ms": 201660
+        },
+        {
+          "word": "afternoon.",
+          "start_ms": 201660,
+          "end_ms": 202360
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Holding a real three-dimensional cardboard prototype immediately reveals whether a handle sits too high or a doorway feels too cramped—lessons a flat computer screen often hides.",
+      "start_ms": 203300,
+      "end_ms": 213980,
+      "words": [
+        {
+          "word": "Holding",
+          "start_ms": 203300,
+          "end_ms": 203460
+        },
+        {
+          "word": "a",
+          "start_ms": 203460,
+          "end_ms": 203580
+        },
+        {
+          "word": "real",
+          "start_ms": 203580,
+          "end_ms": 203820
+        },
+        {
+          "word": "three-dimensional",
+          "start_ms": 203820,
+          "end_ms": 204740
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 204740,
+          "end_ms": 205180
+        },
+        {
+          "word": "prototype",
+          "start_ms": 205180,
+          "end_ms": 205940
+        },
+        {
+          "word": "immediately",
+          "start_ms": 205940,
+          "end_ms": 206800
+        },
+        {
+          "word": "reveals",
+          "start_ms": 206800,
+          "end_ms": 207420
+        },
+        {
+          "word": "whether",
+          "start_ms": 207420,
+          "end_ms": 207820
+        },
+        {
+          "word": "a",
+          "start_ms": 207820,
+          "end_ms": 207980
+        },
+        {
+          "word": "handle",
+          "start_ms": 207980,
+          "end_ms": 208300
+        },
+        {
+          "word": "sits",
+          "start_ms": 208300,
+          "end_ms": 208540
+        },
+        {
+          "word": "too",
+          "start_ms": 208540,
+          "end_ms": 208800
+        },
+        {
+          "word": "high",
+          "start_ms": 208800,
+          "end_ms": 209160
+        },
+        {
+          "word": "or",
+          "start_ms": 209160,
+          "end_ms": 209820
+        },
+        {
+          "word": "a",
+          "start_ms": 209820,
+          "end_ms": 209920
+        },
+        {
+          "word": "doorway",
+          "start_ms": 209920,
+          "end_ms": 210200
+        },
+        {
+          "word": "feels",
+          "start_ms": 210200,
+          "end_ms": 210700
+        },
+        {
+          "word": "too",
+          "start_ms": 210700,
+          "end_ms": 210860
+        },
+        {
+          "word": "cramped—lessons",
+          "start_ms": 210860,
+          "end_ms": 212160
+        },
+        {
+          "word": "a",
+          "start_ms": 212160,
+          "end_ms": 212320
+        },
+        {
+          "word": "flat",
+          "start_ms": 212320,
+          "end_ms": 212560
+        },
+        {
+          "word": "computer",
+          "start_ms": 212560,
+          "end_ms": 212880
+        },
+        {
+          "word": "screen",
+          "start_ms": 212960,
+          "end_ms": 213360
+        },
+        {
+          "word": "often",
+          "start_ms": 213360,
+          "end_ms": 213600
+        },
+        {
+          "word": "hides.",
+          "start_ms": 213600,
+          "end_ms": 213980
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Push that engineering instinct even further, and you enter the astonishing world of structural paper design.",
+      "start_ms": 215860,
+      "end_ms": 221840,
+      "words": [
+        {
+          "word": "Push",
+          "start_ms": 215860,
+          "end_ms": 215940
+        },
+        {
+          "word": "that",
+          "start_ms": 215940,
+          "end_ms": 216160
+        },
+        {
+          "word": "engineering",
+          "start_ms": 216160,
+          "end_ms": 216420
+        },
+        {
+          "word": "instinct",
+          "start_ms": 216420,
+          "end_ms": 217060
+        },
+        {
+          "word": "even",
+          "start_ms": 217060,
+          "end_ms": 217420
+        },
+        {
+          "word": "further,",
+          "start_ms": 217420,
+          "end_ms": 218320
+        },
+        {
+          "word": "and",
+          "start_ms": 218480,
+          "end_ms": 218500
+        },
+        {
+          "word": "you",
+          "start_ms": 218500,
+          "end_ms": 218580
+        },
+        {
+          "word": "enter",
+          "start_ms": 218580,
+          "end_ms": 218820
+        },
+        {
+          "word": "the",
+          "start_ms": 218820,
+          "end_ms": 219020
+        },
+        {
+          "word": "astonishing",
+          "start_ms": 219020,
+          "end_ms": 219540
+        },
+        {
+          "word": "world",
+          "start_ms": 219540,
+          "end_ms": 220040
+        },
+        {
+          "word": "of",
+          "start_ms": 220040,
+          "end_ms": 220280
+        },
+        {
+          "word": "structural",
+          "start_ms": 220300,
+          "end_ms": 220660
+        },
+        {
+          "word": "paper",
+          "start_ms": 220660,
+          "end_ms": 221220
+        },
+        {
+          "word": "design.",
+          "start_ms": 221220,
+          "end_ms": 221840
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Japanese architect Shigeru Ban famously built emergency disaster shelters, elegant pavilions, and even an entire temporary cathedral in Christchurch, New Zealand, largely out of heavy-duty cardboard tubes—proving that ordinary paper fibres, arranged with mathematical respect, can shelter whole communities.",
+      "start_ms": 222640,
+      "end_ms": 242800,
+      "words": [
+        {
+          "word": "Japanese",
+          "start_ms": 222640,
+          "end_ms": 222940
+        },
+        {
+          "word": "architect",
+          "start_ms": 222940,
+          "end_ms": 223360
+        },
+        {
+          "word": "Shigeru",
+          "start_ms": 223360,
+          "end_ms": 224020
+        },
+        {
+          "word": "Ban",
+          "start_ms": 224020,
+          "end_ms": 224200
+        },
+        {
+          "word": "famously",
+          "start_ms": 224200,
+          "end_ms": 224960
+        },
+        {
+          "word": "built",
+          "start_ms": 224960,
+          "end_ms": 225340
+        },
+        {
+          "word": "emergency",
+          "start_ms": 225340,
+          "end_ms": 225620
+        },
+        {
+          "word": "disaster",
+          "start_ms": 225620,
+          "end_ms": 226260
+        },
+        {
+          "word": "shelters,",
+          "start_ms": 226260,
+          "end_ms": 227140
+        },
+        {
+          "word": "elegant",
+          "start_ms": 227520,
+          "end_ms": 227740
+        },
+        {
+          "word": "pavilions,",
+          "start_ms": 227740,
+          "end_ms": 227840
+        },
+        {
+          "word": "and",
+          "start_ms": 228920,
+          "end_ms": 229020
+        },
+        {
+          "word": "even",
+          "start_ms": 229020,
+          "end_ms": 229480
+        },
+        {
+          "word": "an",
+          "start_ms": 229480,
+          "end_ms": 229660
+        },
+        {
+          "word": "entire",
+          "start_ms": 229660,
+          "end_ms": 230000
+        },
+        {
+          "word": "temporary",
+          "start_ms": 230000,
+          "end_ms": 230700
+        },
+        {
+          "word": "cathedral",
+          "start_ms": 230700,
+          "end_ms": 231160
+        },
+        {
+          "word": "in",
+          "start_ms": 231200,
+          "end_ms": 231740
+        },
+        {
+          "word": "Christchurch,",
+          "start_ms": 231740,
+          "end_ms": 232540
+        },
+        {
+          "word": "New",
+          "start_ms": 232540,
+          "end_ms": 232560
+        },
+        {
+          "word": "Zealand,",
+          "start_ms": 232540,
+          "end_ms": 233040
+        },
+        {
+          "word": "largely",
+          "start_ms": 233520,
+          "end_ms": 233780
+        },
+        {
+          "word": "out",
+          "start_ms": 233780,
+          "end_ms": 234020
+        },
+        {
+          "word": "of",
+          "start_ms": 234020,
+          "end_ms": 234140
+        },
+        {
+          "word": "heavy-duty",
+          "start_ms": 234140,
+          "end_ms": 234740
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 234740,
+          "end_ms": 235100
+        },
+        {
+          "word": "tubes—proving",
+          "start_ms": 235680,
+          "end_ms": 236880
+        },
+        {
+          "word": "that",
+          "start_ms": 236880,
+          "end_ms": 237060
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 237060,
+          "end_ms": 237340
+        },
+        {
+          "word": "paper",
+          "start_ms": 237340,
+          "end_ms": 237820
+        },
+        {
+          "word": "fibres,",
+          "start_ms": 237820,
+          "end_ms": 238500
+        },
+        {
+          "word": "arranged",
+          "start_ms": 238860,
+          "end_ms": 239080
+        },
+        {
+          "word": "with",
+          "start_ms": 239080,
+          "end_ms": 239460
+        },
+        {
+          "word": "mathematical",
+          "start_ms": 239460,
+          "end_ms": 239940
+        },
+        {
+          "word": "respect,",
+          "start_ms": 239940,
+          "end_ms": 240720
+        },
+        {
+          "word": "can",
+          "start_ms": 241120,
+          "end_ms": 241220
+        },
+        {
+          "word": "shelter",
+          "start_ms": 241220,
+          "end_ms": 241520
+        },
+        {
+          "word": "whole",
+          "start_ms": 241520,
+          "end_ms": 241960
+        },
+        {
+          "word": "communities.",
+          "start_ms": 241960,
+          "end_ms": 242800
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Even out in the garden, flat brown shipping boxes (with plastic tape peeled off) earn a quiet second life as biodegradable 'sheet mulch'—laid directly over stubborn weeds beneath a layer of compost to block sunlight naturally while earthworms slowly digest the paper into rich dark topsoil.",
+      "start_ms": 244100,
+      "end_ms": 262800,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 244100,
+          "end_ms": 244260
+        },
+        {
+          "word": "out",
+          "start_ms": 244260,
+          "end_ms": 244560
+        },
+        {
+          "word": "in",
+          "start_ms": 244560,
+          "end_ms": 244720
+        },
+        {
+          "word": "the",
+          "start_ms": 244720,
+          "end_ms": 244740
+        },
+        {
+          "word": "garden,",
+          "start_ms": 244740,
+          "end_ms": 245140
+        },
+        {
+          "word": "flat",
+          "start_ms": 245680,
+          "end_ms": 245780
+        },
+        {
+          "word": "brown",
+          "start_ms": 245780,
+          "end_ms": 246100
+        },
+        {
+          "word": "shipping",
+          "start_ms": 246100,
+          "end_ms": 246440
+        },
+        {
+          "word": "boxes",
+          "start_ms": 246440,
+          "end_ms": 246800
+        },
+        {
+          "word": "(with",
+          "start_ms": 246800,
+          "end_ms": 247440
+        },
+        {
+          "word": "plastic",
+          "start_ms": 247700,
+          "end_ms": 247820
+        },
+        {
+          "word": "tape",
+          "start_ms": 247820,
+          "end_ms": 248140
+        },
+        {
+          "word": "peeled",
+          "start_ms": 248140,
+          "end_ms": 248480
+        },
+        {
+          "word": "off)",
+          "start_ms": 248480,
+          "end_ms": 248800
+        },
+        {
+          "word": "earn",
+          "start_ms": 249320,
+          "end_ms": 249440
+        },
+        {
+          "word": "a",
+          "start_ms": 249440,
+          "end_ms": 249600
+        },
+        {
+          "word": "quiet",
+          "start_ms": 249780,
+          "end_ms": 249960
+        },
+        {
+          "word": "second",
+          "start_ms": 249960,
+          "end_ms": 250340
+        },
+        {
+          "word": "life",
+          "start_ms": 250340,
+          "end_ms": 250740
+        },
+        {
+          "word": "as",
+          "start_ms": 250740,
+          "end_ms": 251020
+        },
+        {
+          "word": "biodegradable",
+          "start_ms": 251020,
+          "end_ms": 251880
+        },
+        {
+          "word": "'sheet",
+          "start_ms": 251880,
+          "end_ms": 252160
+        },
+        {
+          "word": "mulch'—laid",
+          "start_ms": 252160,
+          "end_ms": 253540
+        },
+        {
+          "word": "directly",
+          "start_ms": 253540,
+          "end_ms": 253860
+        },
+        {
+          "word": "over",
+          "start_ms": 253860,
+          "end_ms": 254280
+        },
+        {
+          "word": "stubborn",
+          "start_ms": 254280,
+          "end_ms": 254620
+        },
+        {
+          "word": "weeds",
+          "start_ms": 254620,
+          "end_ms": 254980
+        },
+        {
+          "word": "beneath",
+          "start_ms": 254980,
+          "end_ms": 255680
+        },
+        {
+          "word": "a",
+          "start_ms": 255680,
+          "end_ms": 255700
+        },
+        {
+          "word": "layer",
+          "start_ms": 255680,
+          "end_ms": 256160
+        },
+        {
+          "word": "of",
+          "start_ms": 256160,
+          "end_ms": 256260
+        },
+        {
+          "word": "compost",
+          "start_ms": 256260,
+          "end_ms": 256560
+        },
+        {
+          "word": "to",
+          "start_ms": 256560,
+          "end_ms": 257160
+        },
+        {
+          "word": "block",
+          "start_ms": 257160,
+          "end_ms": 257360
+        },
+        {
+          "word": "sunlight",
+          "start_ms": 257360,
+          "end_ms": 257760
+        },
+        {
+          "word": "naturally",
+          "start_ms": 257760,
+          "end_ms": 258300
+        },
+        {
+          "word": "while",
+          "start_ms": 258300,
+          "end_ms": 258960
+        },
+        {
+          "word": "earthworms",
+          "start_ms": 258960,
+          "end_ms": 259360
+        },
+        {
+          "word": "slowly",
+          "start_ms": 259360,
+          "end_ms": 259920
+        },
+        {
+          "word": "digest",
+          "start_ms": 259920,
+          "end_ms": 260360
+        },
+        {
+          "word": "the",
+          "start_ms": 260360,
+          "end_ms": 260660
+        },
+        {
+          "word": "paper",
+          "start_ms": 260720,
+          "end_ms": 260880
+        },
+        {
+          "word": "into",
+          "start_ms": 260880,
+          "end_ms": 261200
+        },
+        {
+          "word": "rich",
+          "start_ms": 261200,
+          "end_ms": 261600
+        },
+        {
+          "word": "dark",
+          "start_ms": 261600,
+          "end_ms": 262060
+        },
+        {
+          "word": "topsoil.",
+          "start_ms": 262060,
+          "end_ms": 262800
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Keep one simple safety rule while crafting: always cut on a sturdy self-healing mat or thick scrap board, draw your blade gently in two light passes rather than forcing one heavy slash, and use clean metal rulers so edges stay crisp and fingers stay safe.",
+      "start_ms": 263300,
+      "end_ms": 284900,
+      "words": [
+        {
+          "word": "Keep",
+          "start_ms": 263300,
+          "end_ms": 263480
+        },
+        {
+          "word": "one",
+          "start_ms": 263480,
+          "end_ms": 263760
+        },
+        {
+          "word": "simple",
+          "start_ms": 263760,
+          "end_ms": 264200
+        },
+        {
+          "word": "safety",
+          "start_ms": 264200,
+          "end_ms": 264800
+        },
+        {
+          "word": "rule",
+          "start_ms": 264800,
+          "end_ms": 265200
+        },
+        {
+          "word": "while",
+          "start_ms": 265200,
+          "end_ms": 265580
+        },
+        {
+          "word": "crafting:",
+          "start_ms": 265580,
+          "end_ms": 265940
+        },
+        {
+          "word": "always",
+          "start_ms": 266920,
+          "end_ms": 267180
+        },
+        {
+          "word": "cut",
+          "start_ms": 267180,
+          "end_ms": 267540
+        },
+        {
+          "word": "on",
+          "start_ms": 267540,
+          "end_ms": 267920
+        },
+        {
+          "word": "a",
+          "start_ms": 267920,
+          "end_ms": 268040
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 268040,
+          "end_ms": 268460
+        },
+        {
+          "word": "self-healing",
+          "start_ms": 268460,
+          "end_ms": 269720
+        },
+        {
+          "word": "mat",
+          "start_ms": 269720,
+          "end_ms": 269980
+        },
+        {
+          "word": "or",
+          "start_ms": 269980,
+          "end_ms": 270380
+        },
+        {
+          "word": "thick",
+          "start_ms": 270880,
+          "end_ms": 270980
+        },
+        {
+          "word": "scrap",
+          "start_ms": 270980,
+          "end_ms": 271360
+        },
+        {
+          "word": "board,",
+          "start_ms": 271360,
+          "end_ms": 271900
+        },
+        {
+          "word": "draw",
+          "start_ms": 272740,
+          "end_ms": 272860
+        },
+        {
+          "word": "your",
+          "start_ms": 272860,
+          "end_ms": 273020
+        },
+        {
+          "word": "blade",
+          "start_ms": 273020,
+          "end_ms": 273280
+        },
+        {
+          "word": "gently",
+          "start_ms": 273280,
+          "end_ms": 273800
+        },
+        {
+          "word": "in",
+          "start_ms": 273800,
+          "end_ms": 274640
+        },
+        {
+          "word": "two",
+          "start_ms": 274640,
+          "end_ms": 274880
+        },
+        {
+          "word": "light",
+          "start_ms": 274880,
+          "end_ms": 275460
+        },
+        {
+          "word": "passes",
+          "start_ms": 275460,
+          "end_ms": 275960
+        },
+        {
+          "word": "rather",
+          "start_ms": 275960,
+          "end_ms": 276580
+        },
+        {
+          "word": "than",
+          "start_ms": 276580,
+          "end_ms": 276840
+        },
+        {
+          "word": "forcing",
+          "start_ms": 276840,
+          "end_ms": 277160
+        },
+        {
+          "word": "one",
+          "start_ms": 277160,
+          "end_ms": 277540
+        },
+        {
+          "word": "heavy",
+          "start_ms": 277540,
+          "end_ms": 278000
+        },
+        {
+          "word": "slash,",
+          "start_ms": 278000,
+          "end_ms": 278680
+        },
+        {
+          "word": "and",
+          "start_ms": 279620,
+          "end_ms": 279720
+        },
+        {
+          "word": "use",
+          "start_ms": 279720,
+          "end_ms": 279940
+        },
+        {
+          "word": "clean",
+          "start_ms": 279940,
+          "end_ms": 280200
+        },
+        {
+          "word": "metal",
+          "start_ms": 280200,
+          "end_ms": 280880
+        },
+        {
+          "word": "rulers",
+          "start_ms": 280880,
+          "end_ms": 281180
+        },
+        {
+          "word": "so",
+          "start_ms": 281180,
+          "end_ms": 282040
+        },
+        {
+          "word": "edges",
+          "start_ms": 282040,
+          "end_ms": 282260
+        },
+        {
+          "word": "stay",
+          "start_ms": 282260,
+          "end_ms": 282580
+        },
+        {
+          "word": "crisp",
+          "start_ms": 282580,
+          "end_ms": 282900
+        },
+        {
+          "word": "and",
+          "start_ms": 282900,
+          "end_ms": 283540
+        },
+        {
+          "word": "fingers",
+          "start_ms": 283700,
+          "end_ms": 283840
+        },
+        {
+          "word": "stay",
+          "start_ms": 283840,
+          "end_ms": 284500
+        },
+        {
+          "word": "safe.",
+          "start_ms": 284500,
+          "end_ms": 284900
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 10,
+      "text": "So before you flatten that next delivery box and carry it straight to the bin, pause for five curious seconds.",
+      "start_ms": 286860,
+      "end_ms": 294740,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 286860,
+          "end_ms": 287000
+        },
+        {
+          "word": "before",
+          "start_ms": 287000,
+          "end_ms": 287540
+        },
+        {
+          "word": "you",
+          "start_ms": 287660,
+          "end_ms": 287920
+        },
+        {
+          "word": "flatten",
+          "start_ms": 287920,
+          "end_ms": 288440
+        },
+        {
+          "word": "that",
+          "start_ms": 288440,
+          "end_ms": 288660
+        },
+        {
+          "word": "next",
+          "start_ms": 288660,
+          "end_ms": 288920
+        },
+        {
+          "word": "delivery",
+          "start_ms": 288920,
+          "end_ms": 289320
+        },
+        {
+          "word": "box",
+          "start_ms": 289320,
+          "end_ms": 289800
+        },
+        {
+          "word": "and",
+          "start_ms": 289800,
+          "end_ms": 290120
+        },
+        {
+          "word": "carry",
+          "start_ms": 290120,
+          "end_ms": 290540
+        },
+        {
+          "word": "it",
+          "start_ms": 290540,
+          "end_ms": 290740
+        },
+        {
+          "word": "straight",
+          "start_ms": 290740,
+          "end_ms": 290960
+        },
+        {
+          "word": "to",
+          "start_ms": 290960,
+          "end_ms": 291160
+        },
+        {
+          "word": "the",
+          "start_ms": 291160,
+          "end_ms": 291240
+        },
+        {
+          "word": "bin,",
+          "start_ms": 291240,
+          "end_ms": 291620
+        },
+        {
+          "word": "pause",
+          "start_ms": 292300,
+          "end_ms": 292540
+        },
+        {
+          "word": "for",
+          "start_ms": 292540,
+          "end_ms": 292980
+        },
+        {
+          "word": "five",
+          "start_ms": 292980,
+          "end_ms": 293500
+        },
+        {
+          "word": "curious",
+          "start_ms": 293500,
+          "end_ms": 294080
+        },
+        {
+          "word": "seconds.",
+          "start_ms": 294080,
+          "end_ms": 294740
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "With a ruler, a sharp blade, and a pinch of playfulness, a plain brown rectangle can become a tidy drawer grid, a rocket ship, a design model, or the quiet start of a brand-new habit of seeing potential where everyone else sees leftovers.",
+      "start_ms": 295920,
+      "end_ms": 313820,
+      "words": [
+        {
+          "word": "With",
+          "start_ms": 295920,
+          "end_ms": 296020
+        },
+        {
+          "word": "a",
+          "start_ms": 296020,
+          "end_ms": 296080
+        },
+        {
+          "word": "ruler,",
+          "start_ms": 296080,
+          "end_ms": 296330
+        },
+        {
+          "word": "a",
+          "start_ms": 297020,
+          "end_ms": 297040
+        },
+        {
+          "word": "sharp",
+          "start_ms": 297040,
+          "end_ms": 297240
+        },
+        {
+          "word": "blade,",
+          "start_ms": 297240,
+          "end_ms": 297740
+        },
+        {
+          "word": "and",
+          "start_ms": 298340,
+          "end_ms": 298440
+        },
+        {
+          "word": "a",
+          "start_ms": 298440,
+          "end_ms": 298520
+        },
+        {
+          "word": "pinch",
+          "start_ms": 298520,
+          "end_ms": 298740
+        },
+        {
+          "word": "of",
+          "start_ms": 298740,
+          "end_ms": 298960
+        },
+        {
+          "word": "playfulness,",
+          "start_ms": 298960,
+          "end_ms": 299510
+        },
+        {
+          "word": "a",
+          "start_ms": 300180,
+          "end_ms": 300280
+        },
+        {
+          "word": "plain",
+          "start_ms": 300400,
+          "end_ms": 300500
+        },
+        {
+          "word": "brown",
+          "start_ms": 300500,
+          "end_ms": 300920
+        },
+        {
+          "word": "rectangle",
+          "start_ms": 301260,
+          "end_ms": 301360
+        },
+        {
+          "word": "can",
+          "start_ms": 301360,
+          "end_ms": 301960
+        },
+        {
+          "word": "become",
+          "start_ms": 302120,
+          "end_ms": 302220
+        },
+        {
+          "word": "a",
+          "start_ms": 302320,
+          "end_ms": 302820
+        },
+        {
+          "word": "tidy",
+          "start_ms": 302900,
+          "end_ms": 303080
+        },
+        {
+          "word": "drawer",
+          "start_ms": 303080,
+          "end_ms": 303460
+        },
+        {
+          "word": "grid,",
+          "start_ms": 303460,
+          "end_ms": 304040
+        },
+        {
+          "word": "a",
+          "start_ms": 304440,
+          "end_ms": 304460
+        },
+        {
+          "word": "rocket",
+          "start_ms": 304500,
+          "end_ms": 304680
+        },
+        {
+          "word": "ship,",
+          "start_ms": 304680,
+          "end_ms": 305130
+        },
+        {
+          "word": "a",
+          "start_ms": 305520,
+          "end_ms": 305560
+        },
+        {
+          "word": "design",
+          "start_ms": 305560,
+          "end_ms": 305820
+        },
+        {
+          "word": "model,",
+          "start_ms": 305820,
+          "end_ms": 306470
+        },
+        {
+          "word": "or",
+          "start_ms": 307060,
+          "end_ms": 307260
+        },
+        {
+          "word": "the",
+          "start_ms": 307260,
+          "end_ms": 307700
+        },
+        {
+          "word": "quiet",
+          "start_ms": 307900,
+          "end_ms": 308060
+        },
+        {
+          "word": "start",
+          "start_ms": 308060,
+          "end_ms": 308400
+        },
+        {
+          "word": "of",
+          "start_ms": 308400,
+          "end_ms": 308860
+        },
+        {
+          "word": "a",
+          "start_ms": 308860,
+          "end_ms": 308920
+        },
+        {
+          "word": "brand-new",
+          "start_ms": 309060,
+          "end_ms": 309520
+        },
+        {
+          "word": "habit",
+          "start_ms": 309520,
+          "end_ms": 309940
+        },
+        {
+          "word": "of",
+          "start_ms": 309940,
+          "end_ms": 310420
+        },
+        {
+          "word": "seeing",
+          "start_ms": 310460,
+          "end_ms": 310620
+        },
+        {
+          "word": "potential",
+          "start_ms": 310620,
+          "end_ms": 310960
+        },
+        {
+          "word": "where",
+          "start_ms": 311820,
+          "end_ms": 311920
+        },
+        {
+          "word": "everyone",
+          "start_ms": 311920,
+          "end_ms": 312260
+        },
+        {
+          "word": "else",
+          "start_ms": 312260,
+          "end_ms": 312500
+        },
+        {
+          "word": "sees",
+          "start_ms": 312500,
+          "end_ms": 313040
+        },
+        {
+          "word": "leftovers.",
+          "start_ms": 313040,
+          "end_ms": 313820
+        }
+      ]
+    }
+  ]
+}

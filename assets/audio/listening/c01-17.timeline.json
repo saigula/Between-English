@@ -1,0 +1,1894 @@
+{
+  "article_id": "C01-17",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "2140b26318bc3ed35639a436b62392b0867ac4ac86f2f9732e3ecff68589b1f4",
+  "duration_ms": 129130,
+  "input_lufs": -18.03,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Beethoven as His Hearing Changed",
+      "start_ms": 0,
+      "end_ms": 1920,
+      "words": [
+        {
+          "word": "Beethoven",
+          "start_ms": 0,
+          "end_ms": 380
+        },
+        {
+          "word": "as",
+          "start_ms": 380,
+          "end_ms": 940
+        },
+        {
+          "word": "His",
+          "start_ms": 940,
+          "end_ms": 1160
+        },
+        {
+          "word": "Hearing",
+          "start_ms": 1160,
+          "end_ms": 1540
+        },
+        {
+          "word": "Changed",
+          "start_ms": 1540,
+          "end_ms": 1920
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "For most musicians, losing their hearing sounds like the end of everything.",
+      "start_ms": 3140,
+      "end_ms": 6930,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 3140,
+          "end_ms": 3240
+        },
+        {
+          "word": "most",
+          "start_ms": 3240,
+          "end_ms": 3420
+        },
+        {
+          "word": "musicians,",
+          "start_ms": 3420,
+          "end_ms": 3870
+        },
+        {
+          "word": "losing",
+          "start_ms": 4460,
+          "end_ms": 4520
+        },
+        {
+          "word": "their",
+          "start_ms": 4520,
+          "end_ms": 4720
+        },
+        {
+          "word": "hearing",
+          "start_ms": 4720,
+          "end_ms": 4980
+        },
+        {
+          "word": "sounds",
+          "start_ms": 4980,
+          "end_ms": 5300
+        },
+        {
+          "word": "like",
+          "start_ms": 5300,
+          "end_ms": 5600
+        },
+        {
+          "word": "the",
+          "start_ms": 5600,
+          "end_ms": 5780
+        },
+        {
+          "word": "end",
+          "start_ms": 5780,
+          "end_ms": 6080
+        },
+        {
+          "word": "of",
+          "start_ms": 6080,
+          "end_ms": 6280
+        },
+        {
+          "word": "everything.",
+          "start_ms": 6280,
+          "end_ms": 6930
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "For Ludwig van Beethoven, it began quietly in his late twenties—a stubborn ringing in his ears, high flute notes fading out, and voices in crowded Vienna salons blurring into a frustrating mumble.",
+      "start_ms": 7780,
+      "end_ms": 19520,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 7780,
+          "end_ms": 7800
+        },
+        {
+          "word": "Ludwig",
+          "start_ms": 7780,
+          "end_ms": 7980
+        },
+        {
+          "word": "van",
+          "start_ms": 7980,
+          "end_ms": 8360
+        },
+        {
+          "word": "Beethoven,",
+          "start_ms": 8360,
+          "end_ms": 9040
+        },
+        {
+          "word": "it",
+          "start_ms": 9340,
+          "end_ms": 9440
+        },
+        {
+          "word": "began",
+          "start_ms": 9440,
+          "end_ms": 9640
+        },
+        {
+          "word": "quietly",
+          "start_ms": 9640,
+          "end_ms": 9940
+        },
+        {
+          "word": "in",
+          "start_ms": 9940,
+          "end_ms": 10340
+        },
+        {
+          "word": "his",
+          "start_ms": 10340,
+          "end_ms": 10420
+        },
+        {
+          "word": "late",
+          "start_ms": 10420,
+          "end_ms": 10560
+        },
+        {
+          "word": "twenties—a",
+          "start_ms": 10560,
+          "end_ms": 11580
+        },
+        {
+          "word": "stubborn",
+          "start_ms": 11580,
+          "end_ms": 11860
+        },
+        {
+          "word": "ringing",
+          "start_ms": 11860,
+          "end_ms": 12240
+        },
+        {
+          "word": "in",
+          "start_ms": 12240,
+          "end_ms": 12480
+        },
+        {
+          "word": "his",
+          "start_ms": 12480,
+          "end_ms": 12600
+        },
+        {
+          "word": "ears,",
+          "start_ms": 12600,
+          "end_ms": 13300
+        },
+        {
+          "word": "high",
+          "start_ms": 13560,
+          "end_ms": 13680
+        },
+        {
+          "word": "flute",
+          "start_ms": 13680,
+          "end_ms": 14080
+        },
+        {
+          "word": "notes",
+          "start_ms": 14080,
+          "end_ms": 14260
+        },
+        {
+          "word": "fading",
+          "start_ms": 14540,
+          "end_ms": 14640
+        },
+        {
+          "word": "out,",
+          "start_ms": 14640,
+          "end_ms": 15090
+        },
+        {
+          "word": "and",
+          "start_ms": 15520,
+          "end_ms": 15620
+        },
+        {
+          "word": "voices",
+          "start_ms": 15620,
+          "end_ms": 15920
+        },
+        {
+          "word": "in",
+          "start_ms": 15920,
+          "end_ms": 16200
+        },
+        {
+          "word": "crowded",
+          "start_ms": 16200,
+          "end_ms": 16440
+        },
+        {
+          "word": "Vienna",
+          "start_ms": 16440,
+          "end_ms": 16820
+        },
+        {
+          "word": "salons",
+          "start_ms": 16820,
+          "end_ms": 17400
+        },
+        {
+          "word": "blurring",
+          "start_ms": 17400,
+          "end_ms": 17880
+        },
+        {
+          "word": "into",
+          "start_ms": 17880,
+          "end_ms": 18180
+        },
+        {
+          "word": "a",
+          "start_ms": 18180,
+          "end_ms": 18320
+        },
+        {
+          "word": "frustrating",
+          "start_ms": 18600,
+          "end_ms": 18820
+        },
+        {
+          "word": "mumble.",
+          "start_ms": 18820,
+          "end_ms": 19520
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "At first, Beethoven hid the secret fiercely.",
+      "start_ms": 20540,
+      "end_ms": 22960,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 20540,
+          "end_ms": 20580
+        },
+        {
+          "word": "first,",
+          "start_ms": 20580,
+          "end_ms": 20900
+        },
+        {
+          "word": "Beethoven",
+          "start_ms": 21440,
+          "end_ms": 21800
+        },
+        {
+          "word": "hid",
+          "start_ms": 21800,
+          "end_ms": 22000
+        },
+        {
+          "word": "the",
+          "start_ms": 22000,
+          "end_ms": 22120
+        },
+        {
+          "word": "secret",
+          "start_ms": 22120,
+          "end_ms": 22360
+        },
+        {
+          "word": "fiercely.",
+          "start_ms": 22360,
+          "end_ms": 22960
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "How could a celebrated pianist confess that the very sense he needed most was failing him?",
+      "start_ms": 23680,
+      "end_ms": 27960,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 23680,
+          "end_ms": 23780
+        },
+        {
+          "word": "could",
+          "start_ms": 23780,
+          "end_ms": 23920
+        },
+        {
+          "word": "a",
+          "start_ms": 23920,
+          "end_ms": 24000
+        },
+        {
+          "word": "celebrated",
+          "start_ms": 24000,
+          "end_ms": 24420
+        },
+        {
+          "word": "pianist",
+          "start_ms": 24420,
+          "end_ms": 24940
+        },
+        {
+          "word": "confess",
+          "start_ms": 24940,
+          "end_ms": 25280
+        },
+        {
+          "word": "that",
+          "start_ms": 25280,
+          "end_ms": 25500
+        },
+        {
+          "word": "the",
+          "start_ms": 25500,
+          "end_ms": 25620
+        },
+        {
+          "word": "very",
+          "start_ms": 25620,
+          "end_ms": 25840
+        },
+        {
+          "word": "sense",
+          "start_ms": 25840,
+          "end_ms": 26160
+        },
+        {
+          "word": "he",
+          "start_ms": 26160,
+          "end_ms": 26460
+        },
+        {
+          "word": "needed",
+          "start_ms": 26460,
+          "end_ms": 26640
+        },
+        {
+          "word": "most",
+          "start_ms": 26640,
+          "end_ms": 26920
+        },
+        {
+          "word": "was",
+          "start_ms": 26920,
+          "end_ms": 27220
+        },
+        {
+          "word": "failing",
+          "start_ms": 27220,
+          "end_ms": 27560
+        },
+        {
+          "word": "him?",
+          "start_ms": 27560,
+          "end_ms": 27960
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "He dodged invitations, snapped at friends who thought he was merely rude, and in 1802 wrote an agonised letter—never sent—in the quiet village of Heiligenstadt, admitting he had come close to despair.",
+      "start_ms": 28780,
+      "end_ms": 40640,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 28780,
+          "end_ms": 28800
+        },
+        {
+          "word": "dodged",
+          "start_ms": 28780,
+          "end_ms": 28980
+        },
+        {
+          "word": "invitations,",
+          "start_ms": 28980,
+          "end_ms": 29480
+        },
+        {
+          "word": "snapped",
+          "start_ms": 30380,
+          "end_ms": 30440
+        },
+        {
+          "word": "at",
+          "start_ms": 30440,
+          "end_ms": 30640
+        },
+        {
+          "word": "friends",
+          "start_ms": 30640,
+          "end_ms": 30940
+        },
+        {
+          "word": "who",
+          "start_ms": 30940,
+          "end_ms": 31240
+        },
+        {
+          "word": "thought",
+          "start_ms": 31240,
+          "end_ms": 31420
+        },
+        {
+          "word": "he",
+          "start_ms": 31420,
+          "end_ms": 31520
+        },
+        {
+          "word": "was",
+          "start_ms": 31520,
+          "end_ms": 31620
+        },
+        {
+          "word": "merely",
+          "start_ms": 31620,
+          "end_ms": 31840
+        },
+        {
+          "word": "rude,",
+          "start_ms": 31840,
+          "end_ms": 32340
+        },
+        {
+          "word": "and",
+          "start_ms": 32960,
+          "end_ms": 33020
+        },
+        {
+          "word": "in",
+          "start_ms": 33020,
+          "end_ms": 33320
+        },
+        {
+          "word": "1802",
+          "start_ms": 33320,
+          "end_ms": 33980
+        },
+        {
+          "word": "wrote",
+          "start_ms": 33980,
+          "end_ms": 34560
+        },
+        {
+          "word": "an",
+          "start_ms": 34560,
+          "end_ms": 34740
+        },
+        {
+          "word": "agonised",
+          "start_ms": 34740,
+          "end_ms": 35280
+        },
+        {
+          "word": "letter—never",
+          "start_ms": 35280,
+          "end_ms": 36100
+        },
+        {
+          "word": "sent—in",
+          "start_ms": 36190,
+          "end_ms": 36940
+        },
+        {
+          "word": "the",
+          "start_ms": 36940,
+          "end_ms": 37040
+        },
+        {
+          "word": "quiet",
+          "start_ms": 37040,
+          "end_ms": 37220
+        },
+        {
+          "word": "village",
+          "start_ms": 37220,
+          "end_ms": 37520
+        },
+        {
+          "word": "of",
+          "start_ms": 37520,
+          "end_ms": 37780
+        },
+        {
+          "word": "Heiligenstadt,",
+          "start_ms": 37780,
+          "end_ms": 38530
+        },
+        {
+          "word": "admitting",
+          "start_ms": 38900,
+          "end_ms": 39020
+        },
+        {
+          "word": "he",
+          "start_ms": 39020,
+          "end_ms": 39300
+        },
+        {
+          "word": "had",
+          "start_ms": 39300,
+          "end_ms": 39380
+        },
+        {
+          "word": "come",
+          "start_ms": 39460,
+          "end_ms": 39560
+        },
+        {
+          "word": "close",
+          "start_ms": 39560,
+          "end_ms": 39880
+        },
+        {
+          "word": "to",
+          "start_ms": 39880,
+          "end_ms": 40140
+        },
+        {
+          "word": "despair.",
+          "start_ms": 40140,
+          "end_ms": 40640
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Yet in that same letter, he wrote that art alone held him back—he felt he could not leave the world until he had brought out everything inside him.",
+      "start_ms": 41460,
+      "end_ms": 49060,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 41460,
+          "end_ms": 41560
+        },
+        {
+          "word": "in",
+          "start_ms": 41560,
+          "end_ms": 41800
+        },
+        {
+          "word": "that",
+          "start_ms": 41800,
+          "end_ms": 41940
+        },
+        {
+          "word": "same",
+          "start_ms": 41940,
+          "end_ms": 42200
+        },
+        {
+          "word": "letter,",
+          "start_ms": 42200,
+          "end_ms": 42700
+        },
+        {
+          "word": "he",
+          "start_ms": 43120,
+          "end_ms": 43140
+        },
+        {
+          "word": "wrote",
+          "start_ms": 43140,
+          "end_ms": 43280
+        },
+        {
+          "word": "that",
+          "start_ms": 43280,
+          "end_ms": 43460
+        },
+        {
+          "word": "art",
+          "start_ms": 43460,
+          "end_ms": 43760
+        },
+        {
+          "word": "alone",
+          "start_ms": 43760,
+          "end_ms": 43980
+        },
+        {
+          "word": "held",
+          "start_ms": 43980,
+          "end_ms": 44360
+        },
+        {
+          "word": "him",
+          "start_ms": 44360,
+          "end_ms": 44540
+        },
+        {
+          "word": "back—he",
+          "start_ms": 45520,
+          "end_ms": 45620
+        },
+        {
+          "word": "felt",
+          "start_ms": 45620,
+          "end_ms": 45780
+        },
+        {
+          "word": "he",
+          "start_ms": 45780,
+          "end_ms": 45900
+        },
+        {
+          "word": "could",
+          "start_ms": 45900,
+          "end_ms": 46020
+        },
+        {
+          "word": "not",
+          "start_ms": 46020,
+          "end_ms": 46160
+        },
+        {
+          "word": "leave",
+          "start_ms": 46160,
+          "end_ms": 46400
+        },
+        {
+          "word": "the",
+          "start_ms": 46400,
+          "end_ms": 46560
+        },
+        {
+          "word": "world",
+          "start_ms": 46560,
+          "end_ms": 46800
+        },
+        {
+          "word": "until",
+          "start_ms": 46800,
+          "end_ms": 47120
+        },
+        {
+          "word": "he",
+          "start_ms": 47120,
+          "end_ms": 47280
+        },
+        {
+          "word": "had",
+          "start_ms": 47280,
+          "end_ms": 47340
+        },
+        {
+          "word": "brought",
+          "start_ms": 47340,
+          "end_ms": 47500
+        },
+        {
+          "word": "out",
+          "start_ms": 47500,
+          "end_ms": 47700
+        },
+        {
+          "word": "everything",
+          "start_ms": 47700,
+          "end_ms": 48160
+        },
+        {
+          "word": "inside",
+          "start_ms": 48160,
+          "end_ms": 48700
+        },
+        {
+          "word": "him.",
+          "start_ms": 48700,
+          "end_ms": 49060
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Slowly, he stopped fighting to perform at the piano and poured his energy into composing.",
+      "start_ms": 49840,
+      "end_ms": 54040,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 49840,
+          "end_ms": 50380
+        },
+        {
+          "word": "he",
+          "start_ms": 50720,
+          "end_ms": 50740
+        },
+        {
+          "word": "stopped",
+          "start_ms": 50760,
+          "end_ms": 50860
+        },
+        {
+          "word": "fighting",
+          "start_ms": 50860,
+          "end_ms": 51160
+        },
+        {
+          "word": "to",
+          "start_ms": 51160,
+          "end_ms": 51360
+        },
+        {
+          "word": "perform",
+          "start_ms": 51420,
+          "end_ms": 51620
+        },
+        {
+          "word": "at",
+          "start_ms": 51620,
+          "end_ms": 51840
+        },
+        {
+          "word": "the",
+          "start_ms": 51840,
+          "end_ms": 51900
+        },
+        {
+          "word": "piano",
+          "start_ms": 51900,
+          "end_ms": 52140
+        },
+        {
+          "word": "and",
+          "start_ms": 52140,
+          "end_ms": 52360
+        },
+        {
+          "word": "poured",
+          "start_ms": 52360,
+          "end_ms": 52600
+        },
+        {
+          "word": "his",
+          "start_ms": 52600,
+          "end_ms": 52820
+        },
+        {
+          "word": "energy",
+          "start_ms": 52980,
+          "end_ms": 53200
+        },
+        {
+          "word": "into",
+          "start_ms": 53200,
+          "end_ms": 53440
+        },
+        {
+          "word": "composing.",
+          "start_ms": 53440,
+          "end_ms": 54040
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "How do you write symphonies when the room around you grows silent?",
+      "start_ms": 55240,
+      "end_ms": 57700,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 55240,
+          "end_ms": 55260
+        },
+        {
+          "word": "do",
+          "start_ms": 55240,
+          "end_ms": 55380
+        },
+        {
+          "word": "you",
+          "start_ms": 55380,
+          "end_ms": 55540
+        },
+        {
+          "word": "write",
+          "start_ms": 55540,
+          "end_ms": 55700
+        },
+        {
+          "word": "symphonies",
+          "start_ms": 55700,
+          "end_ms": 56260
+        },
+        {
+          "word": "when",
+          "start_ms": 56260,
+          "end_ms": 56400
+        },
+        {
+          "word": "the",
+          "start_ms": 56400,
+          "end_ms": 56500
+        },
+        {
+          "word": "room",
+          "start_ms": 56500,
+          "end_ms": 56660
+        },
+        {
+          "word": "around",
+          "start_ms": 56660,
+          "end_ms": 56960
+        },
+        {
+          "word": "you",
+          "start_ms": 56960,
+          "end_ms": 57140
+        },
+        {
+          "word": "grows",
+          "start_ms": 57140,
+          "end_ms": 57300
+        },
+        {
+          "word": "silent?",
+          "start_ms": 57300,
+          "end_ms": 57700
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Beethoven already carried decades of harmony, timbre, and rhythm inside his head.",
+      "start_ms": 58820,
+      "end_ms": 62860,
+      "words": [
+        {
+          "word": "Beethoven",
+          "start_ms": 58820,
+          "end_ms": 59080
+        },
+        {
+          "word": "already",
+          "start_ms": 59080,
+          "end_ms": 59360
+        },
+        {
+          "word": "carried",
+          "start_ms": 59360,
+          "end_ms": 59680
+        },
+        {
+          "word": "decades",
+          "start_ms": 59680,
+          "end_ms": 60080
+        },
+        {
+          "word": "of",
+          "start_ms": 60100,
+          "end_ms": 60440
+        },
+        {
+          "word": "harmony,",
+          "start_ms": 60440,
+          "end_ms": 61120
+        },
+        {
+          "word": "timbre,",
+          "start_ms": 61220,
+          "end_ms": 61660
+        },
+        {
+          "word": "and",
+          "start_ms": 61700,
+          "end_ms": 61720
+        },
+        {
+          "word": "rhythm",
+          "start_ms": 61700,
+          "end_ms": 61900
+        },
+        {
+          "word": "inside",
+          "start_ms": 61900,
+          "end_ms": 62260
+        },
+        {
+          "word": "his",
+          "start_ms": 62380,
+          "end_ms": 62480
+        },
+        {
+          "word": "head.",
+          "start_ms": 62480,
+          "end_ms": 62860
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "He leaned close to his piano to feel the wooden frame vibrate, sketched motifs in pocket notebooks during brisk country walks, and relied on small 'conversation books' where visitors wrote down their questions while he answered aloud.",
+      "start_ms": 63440,
+      "end_ms": 75300,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 63440,
+          "end_ms": 63460
+        },
+        {
+          "word": "leaned",
+          "start_ms": 63440,
+          "end_ms": 63620
+        },
+        {
+          "word": "close",
+          "start_ms": 63620,
+          "end_ms": 63920
+        },
+        {
+          "word": "to",
+          "start_ms": 64140,
+          "end_ms": 64240
+        },
+        {
+          "word": "his",
+          "start_ms": 64240,
+          "end_ms": 64380
+        },
+        {
+          "word": "piano",
+          "start_ms": 64380,
+          "end_ms": 64640
+        },
+        {
+          "word": "to",
+          "start_ms": 64640,
+          "end_ms": 64900
+        },
+        {
+          "word": "feel",
+          "start_ms": 64980,
+          "end_ms": 65080
+        },
+        {
+          "word": "the",
+          "start_ms": 65080,
+          "end_ms": 65240
+        },
+        {
+          "word": "wooden",
+          "start_ms": 65240,
+          "end_ms": 65400
+        },
+        {
+          "word": "frame",
+          "start_ms": 65400,
+          "end_ms": 65760
+        },
+        {
+          "word": "vibrate,",
+          "start_ms": 65760,
+          "end_ms": 66210
+        },
+        {
+          "word": "sketched",
+          "start_ms": 66840,
+          "end_ms": 67140
+        },
+        {
+          "word": "motifs",
+          "start_ms": 67160,
+          "end_ms": 67720
+        },
+        {
+          "word": "in",
+          "start_ms": 67720,
+          "end_ms": 67820
+        },
+        {
+          "word": "pocket",
+          "start_ms": 67820,
+          "end_ms": 68100
+        },
+        {
+          "word": "notebooks",
+          "start_ms": 68100,
+          "end_ms": 68400
+        },
+        {
+          "word": "during",
+          "start_ms": 68400,
+          "end_ms": 68860
+        },
+        {
+          "word": "brisk",
+          "start_ms": 68860,
+          "end_ms": 69140
+        },
+        {
+          "word": "country",
+          "start_ms": 69140,
+          "end_ms": 69520
+        },
+        {
+          "word": "walks,",
+          "start_ms": 69520,
+          "end_ms": 69900
+        },
+        {
+          "word": "and",
+          "start_ms": 70360,
+          "end_ms": 70460
+        },
+        {
+          "word": "relied",
+          "start_ms": 70460,
+          "end_ms": 70620
+        },
+        {
+          "word": "on",
+          "start_ms": 70620,
+          "end_ms": 70860
+        },
+        {
+          "word": "small",
+          "start_ms": 70860,
+          "end_ms": 71100
+        },
+        {
+          "word": "'conversation",
+          "start_ms": 71100,
+          "end_ms": 71940
+        },
+        {
+          "word": "books'",
+          "start_ms": 71940,
+          "end_ms": 72320
+        },
+        {
+          "word": "where",
+          "start_ms": 72720,
+          "end_ms": 72760
+        },
+        {
+          "word": "visitors",
+          "start_ms": 72760,
+          "end_ms": 73020
+        },
+        {
+          "word": "wrote",
+          "start_ms": 73020,
+          "end_ms": 73360
+        },
+        {
+          "word": "down",
+          "start_ms": 73360,
+          "end_ms": 73580
+        },
+        {
+          "word": "their",
+          "start_ms": 73580,
+          "end_ms": 73720
+        },
+        {
+          "word": "questions",
+          "start_ms": 73720,
+          "end_ms": 74000
+        },
+        {
+          "word": "while",
+          "start_ms": 74000,
+          "end_ms": 74440
+        },
+        {
+          "word": "he",
+          "start_ms": 74440,
+          "end_ms": 74640
+        },
+        {
+          "word": "answered",
+          "start_ms": 74660,
+          "end_ms": 74880
+        },
+        {
+          "word": "aloud.",
+          "start_ms": 74880,
+          "end_ms": 75300
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Friends also remembered him experimenting with brass ear trumpets and even sawing the legs off a piano so its soundboard rested directly on the floorboards, sending bass chords straight up through his heels.",
+      "start_ms": 76080,
+      "end_ms": 86200,
+      "words": [
+        {
+          "word": "Friends",
+          "start_ms": 76080,
+          "end_ms": 76180
+        },
+        {
+          "word": "also",
+          "start_ms": 76180,
+          "end_ms": 76340
+        },
+        {
+          "word": "remembered",
+          "start_ms": 76340,
+          "end_ms": 76720
+        },
+        {
+          "word": "him",
+          "start_ms": 76720,
+          "end_ms": 76920
+        },
+        {
+          "word": "experimenting",
+          "start_ms": 76920,
+          "end_ms": 77380
+        },
+        {
+          "word": "with",
+          "start_ms": 77380,
+          "end_ms": 77820
+        },
+        {
+          "word": "brass",
+          "start_ms": 77820,
+          "end_ms": 78060
+        },
+        {
+          "word": "ear",
+          "start_ms": 78060,
+          "end_ms": 78460
+        },
+        {
+          "word": "trumpets",
+          "start_ms": 78460,
+          "end_ms": 78940
+        },
+        {
+          "word": "and",
+          "start_ms": 79280,
+          "end_ms": 79380
+        },
+        {
+          "word": "even",
+          "start_ms": 79380,
+          "end_ms": 79560
+        },
+        {
+          "word": "sawing",
+          "start_ms": 79560,
+          "end_ms": 79960
+        },
+        {
+          "word": "the",
+          "start_ms": 79960,
+          "end_ms": 80060
+        },
+        {
+          "word": "legs",
+          "start_ms": 80060,
+          "end_ms": 80280
+        },
+        {
+          "word": "off",
+          "start_ms": 80280,
+          "end_ms": 80460
+        },
+        {
+          "word": "a",
+          "start_ms": 80460,
+          "end_ms": 80580
+        },
+        {
+          "word": "piano",
+          "start_ms": 80700,
+          "end_ms": 80840
+        },
+        {
+          "word": "so",
+          "start_ms": 80840,
+          "end_ms": 81160
+        },
+        {
+          "word": "its",
+          "start_ms": 81160,
+          "end_ms": 81300
+        },
+        {
+          "word": "soundboard",
+          "start_ms": 81360,
+          "end_ms": 81820
+        },
+        {
+          "word": "rested",
+          "start_ms": 81820,
+          "end_ms": 82120
+        },
+        {
+          "word": "directly",
+          "start_ms": 82120,
+          "end_ms": 82600
+        },
+        {
+          "word": "on",
+          "start_ms": 82600,
+          "end_ms": 83000
+        },
+        {
+          "word": "the",
+          "start_ms": 83000,
+          "end_ms": 83080
+        },
+        {
+          "word": "floorboards,",
+          "start_ms": 83080,
+          "end_ms": 83840
+        },
+        {
+          "word": "sending",
+          "start_ms": 84260,
+          "end_ms": 84300
+        },
+        {
+          "word": "bass",
+          "start_ms": 84300,
+          "end_ms": 84480
+        },
+        {
+          "word": "chords",
+          "start_ms": 84480,
+          "end_ms": 84800
+        },
+        {
+          "word": "straight",
+          "start_ms": 84800,
+          "end_ms": 85260
+        },
+        {
+          "word": "up",
+          "start_ms": 85280,
+          "end_ms": 85540
+        },
+        {
+          "word": "through",
+          "start_ms": 85540,
+          "end_ms": 85720
+        },
+        {
+          "word": "his",
+          "start_ms": 85720,
+          "end_ms": 85840
+        },
+        {
+          "word": "heels.",
+          "start_ms": 85840,
+          "end_ms": 86200
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Whenever ordinary channels closed, he invented another bridge between silence and sound.",
+      "start_ms": 87000,
+      "end_ms": 91940,
+      "words": [
+        {
+          "word": "Whenever",
+          "start_ms": 87000,
+          "end_ms": 87020
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 87020,
+          "end_ms": 87440
+        },
+        {
+          "word": "channels",
+          "start_ms": 87440,
+          "end_ms": 87900
+        },
+        {
+          "word": "closed,",
+          "start_ms": 87900,
+          "end_ms": 88440
+        },
+        {
+          "word": "he",
+          "start_ms": 88860,
+          "end_ms": 88880
+        },
+        {
+          "word": "invented",
+          "start_ms": 88880,
+          "end_ms": 89120
+        },
+        {
+          "word": "another",
+          "start_ms": 89120,
+          "end_ms": 89480
+        },
+        {
+          "word": "bridge",
+          "start_ms": 89480,
+          "end_ms": 90040
+        },
+        {
+          "word": "between",
+          "start_ms": 90040,
+          "end_ms": 90400
+        },
+        {
+          "word": "silence",
+          "start_ms": 90400,
+          "end_ms": 90820
+        },
+        {
+          "word": "and",
+          "start_ms": 91400,
+          "end_ms": 91500
+        },
+        {
+          "word": "sound.",
+          "start_ms": 91500,
+          "end_ms": 91940
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Remarkably, his boldest music arrived after his ears gave out—including the storming Fifth Symphony and the towering Ninth.",
+      "start_ms": 92680,
+      "end_ms": 99540,
+      "words": [
+        {
+          "word": "Remarkably,",
+          "start_ms": 92680,
+          "end_ms": 93180
+        },
+        {
+          "word": "his",
+          "start_ms": 93460,
+          "end_ms": 93560
+        },
+        {
+          "word": "boldest",
+          "start_ms": 93560,
+          "end_ms": 93920
+        },
+        {
+          "word": "music",
+          "start_ms": 93920,
+          "end_ms": 94220
+        },
+        {
+          "word": "arrived",
+          "start_ms": 94220,
+          "end_ms": 94460
+        },
+        {
+          "word": "after",
+          "start_ms": 94460,
+          "end_ms": 95020
+        },
+        {
+          "word": "his",
+          "start_ms": 95020,
+          "end_ms": 95300
+        },
+        {
+          "word": "ears",
+          "start_ms": 95300,
+          "end_ms": 95480
+        },
+        {
+          "word": "gave",
+          "start_ms": 95480,
+          "end_ms": 95700
+        },
+        {
+          "word": "out—including",
+          "start_ms": 95700,
+          "end_ms": 96400
+        },
+        {
+          "word": "the",
+          "start_ms": 96560,
+          "end_ms": 96820
+        },
+        {
+          "word": "storming",
+          "start_ms": 96820,
+          "end_ms": 97300
+        },
+        {
+          "word": "Fifth",
+          "start_ms": 97300,
+          "end_ms": 97500
+        },
+        {
+          "word": "Symphony",
+          "start_ms": 97500,
+          "end_ms": 97980
+        },
+        {
+          "word": "and",
+          "start_ms": 98380,
+          "end_ms": 98480
+        },
+        {
+          "word": "the",
+          "start_ms": 98480,
+          "end_ms": 98580
+        },
+        {
+          "word": "towering",
+          "start_ms": 98580,
+          "end_ms": 99040
+        },
+        {
+          "word": "Ninth.",
+          "start_ms": 99040,
+          "end_ms": 99540
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "At the Ninth's premiere in Vienna in 1824, Beethoven stood near the podium beating time.",
+      "start_ms": 100300,
+      "end_ms": 105320,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 100300,
+          "end_ms": 100400
+        },
+        {
+          "word": "the",
+          "start_ms": 100400,
+          "end_ms": 100480
+        },
+        {
+          "word": "Ninth's",
+          "start_ms": 100480,
+          "end_ms": 100780
+        },
+        {
+          "word": "premiere",
+          "start_ms": 100860,
+          "end_ms": 101000
+        },
+        {
+          "word": "in",
+          "start_ms": 101000,
+          "end_ms": 101200
+        },
+        {
+          "word": "Vienna",
+          "start_ms": 101200,
+          "end_ms": 101380
+        },
+        {
+          "word": "in",
+          "start_ms": 101380,
+          "end_ms": 101700
+        },
+        {
+          "word": "1824,",
+          "start_ms": 101700,
+          "end_ms": 102200
+        },
+        {
+          "word": "Beethoven",
+          "start_ms": 103120,
+          "end_ms": 103380
+        },
+        {
+          "word": "stood",
+          "start_ms": 103380,
+          "end_ms": 103680
+        },
+        {
+          "word": "near",
+          "start_ms": 103680,
+          "end_ms": 103980
+        },
+        {
+          "word": "the",
+          "start_ms": 103980,
+          "end_ms": 104100
+        },
+        {
+          "word": "podium",
+          "start_ms": 104100,
+          "end_ms": 104260
+        },
+        {
+          "word": "beating",
+          "start_ms": 104260,
+          "end_ms": 104780
+        },
+        {
+          "word": "time.",
+          "start_ms": 104780,
+          "end_ms": 105320
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "When the final chorus ended, he did not hear the thunderous applause behind him until a young singer gently turned him around to face the cheering hall.",
+      "start_ms": 105980,
+      "end_ms": 113460,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 105980,
+          "end_ms": 106080
+        },
+        {
+          "word": "the",
+          "start_ms": 106080,
+          "end_ms": 106180
+        },
+        {
+          "word": "final",
+          "start_ms": 106180,
+          "end_ms": 106380
+        },
+        {
+          "word": "chorus",
+          "start_ms": 106380,
+          "end_ms": 106580
+        },
+        {
+          "word": "ended,",
+          "start_ms": 106580,
+          "end_ms": 107060
+        },
+        {
+          "word": "he",
+          "start_ms": 107520,
+          "end_ms": 107540
+        },
+        {
+          "word": "did",
+          "start_ms": 107520,
+          "end_ms": 107620
+        },
+        {
+          "word": "not",
+          "start_ms": 107620,
+          "end_ms": 107780
+        },
+        {
+          "word": "hear",
+          "start_ms": 107780,
+          "end_ms": 108000
+        },
+        {
+          "word": "the",
+          "start_ms": 108000,
+          "end_ms": 108140
+        },
+        {
+          "word": "thunderous",
+          "start_ms": 108140,
+          "end_ms": 108740
+        },
+        {
+          "word": "applause",
+          "start_ms": 108740,
+          "end_ms": 109000
+        },
+        {
+          "word": "behind",
+          "start_ms": 109000,
+          "end_ms": 109340
+        },
+        {
+          "word": "him",
+          "start_ms": 109340,
+          "end_ms": 109600
+        },
+        {
+          "word": "until",
+          "start_ms": 109600,
+          "end_ms": 110060
+        },
+        {
+          "word": "a",
+          "start_ms": 110060,
+          "end_ms": 110200
+        },
+        {
+          "word": "young",
+          "start_ms": 110200,
+          "end_ms": 110400
+        },
+        {
+          "word": "singer",
+          "start_ms": 110400,
+          "end_ms": 110700
+        },
+        {
+          "word": "gently",
+          "start_ms": 110700,
+          "end_ms": 111140
+        },
+        {
+          "word": "turned",
+          "start_ms": 111140,
+          "end_ms": 111560
+        },
+        {
+          "word": "him",
+          "start_ms": 111560,
+          "end_ms": 111700
+        },
+        {
+          "word": "around",
+          "start_ms": 111700,
+          "end_ms": 111940
+        },
+        {
+          "word": "to",
+          "start_ms": 111940,
+          "end_ms": 112220
+        },
+        {
+          "word": "face",
+          "start_ms": 112220,
+          "end_ms": 112420
+        },
+        {
+          "word": "the",
+          "start_ms": 112420,
+          "end_ms": 112660
+        },
+        {
+          "word": "cheering",
+          "start_ms": 112760,
+          "end_ms": 112860
+        },
+        {
+          "word": "hall.",
+          "start_ms": 112860,
+          "end_ms": 113460
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Beethoven's changing hearing did not silence him; it stripped away distraction, sharpened his extraordinary inner ear, and pushed his music deeper inward, turning private loss into sound the whole world still hears.",
+      "start_ms": 114360,
+      "end_ms": 128840,
+      "words": [
+        {
+          "word": "Beethoven's",
+          "start_ms": 114360,
+          "end_ms": 114880
+        },
+        {
+          "word": "changing",
+          "start_ms": 114880,
+          "end_ms": 115060
+        },
+        {
+          "word": "hearing",
+          "start_ms": 115060,
+          "end_ms": 115460
+        },
+        {
+          "word": "did",
+          "start_ms": 115460,
+          "end_ms": 115720
+        },
+        {
+          "word": "not",
+          "start_ms": 115720,
+          "end_ms": 115920
+        },
+        {
+          "word": "silence",
+          "start_ms": 115920,
+          "end_ms": 116400
+        },
+        {
+          "word": "him;",
+          "start_ms": 116400,
+          "end_ms": 117300
+        },
+        {
+          "word": "it",
+          "start_ms": 117300,
+          "end_ms": 117440
+        },
+        {
+          "word": "stripped",
+          "start_ms": 117480,
+          "end_ms": 117700
+        },
+        {
+          "word": "away",
+          "start_ms": 117700,
+          "end_ms": 118080
+        },
+        {
+          "word": "distraction,",
+          "start_ms": 118080,
+          "end_ms": 118920
+        },
+        {
+          "word": "sharpened",
+          "start_ms": 119440,
+          "end_ms": 119800
+        },
+        {
+          "word": "his",
+          "start_ms": 119800,
+          "end_ms": 120020
+        },
+        {
+          "word": "extraordinary",
+          "start_ms": 120020,
+          "end_ms": 120820
+        },
+        {
+          "word": "inner",
+          "start_ms": 120820,
+          "end_ms": 121440
+        },
+        {
+          "word": "ear,",
+          "start_ms": 121440,
+          "end_ms": 121840
+        },
+        {
+          "word": "and",
+          "start_ms": 122400,
+          "end_ms": 122500
+        },
+        {
+          "word": "pushed",
+          "start_ms": 122500,
+          "end_ms": 122720
+        },
+        {
+          "word": "his",
+          "start_ms": 122720,
+          "end_ms": 122980
+        },
+        {
+          "word": "music",
+          "start_ms": 122980,
+          "end_ms": 123400
+        },
+        {
+          "word": "deeper",
+          "start_ms": 123400,
+          "end_ms": 123940
+        },
+        {
+          "word": "inward,",
+          "start_ms": 123940,
+          "end_ms": 124400
+        },
+        {
+          "word": "turning",
+          "start_ms": 125200,
+          "end_ms": 125220
+        },
+        {
+          "word": "private",
+          "start_ms": 125200,
+          "end_ms": 125600
+        },
+        {
+          "word": "loss",
+          "start_ms": 125600,
+          "end_ms": 125920
+        },
+        {
+          "word": "into",
+          "start_ms": 125920,
+          "end_ms": 126580
+        },
+        {
+          "word": "sound",
+          "start_ms": 126580,
+          "end_ms": 127000
+        },
+        {
+          "word": "the",
+          "start_ms": 127000,
+          "end_ms": 127240
+        },
+        {
+          "word": "whole",
+          "start_ms": 127240,
+          "end_ms": 127440
+        },
+        {
+          "word": "world",
+          "start_ms": 127460,
+          "end_ms": 127900
+        },
+        {
+          "word": "still",
+          "start_ms": 127900,
+          "end_ms": 128280
+        },
+        {
+          "word": "hears.",
+          "start_ms": 128280,
+          "end_ms": 128840
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1907 @@
+{
+  "article_id": "C03-18",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "71fa4bddc99586e2878862e802c9ac3d2ef76bd7951b9d49a0a0180e1fc2eb66",
+  "duration_ms": 119000,
+  "input_lufs": -17.13,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Where Does Salt Go in Water?",
+      "start_ms": 100,
+      "end_ms": 1700,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 100,
+          "end_ms": 160
+        },
+        {
+          "word": "Does",
+          "start_ms": 160,
+          "end_ms": 320
+        },
+        {
+          "word": "Salt",
+          "start_ms": 320,
+          "end_ms": 600
+        },
+        {
+          "word": "Go",
+          "start_ms": 600,
+          "end_ms": 920
+        },
+        {
+          "word": "in",
+          "start_ms": 920,
+          "end_ms": 1180
+        },
+        {
+          "word": "Water?",
+          "start_ms": 1180,
+          "end_ms": 1700
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Drop a spoonful of white table salt into a glass of clear water and give it a brisk stir.",
+      "start_ms": 2720,
+      "end_ms": 7400,
+      "words": [
+        {
+          "word": "Drop",
+          "start_ms": 2720,
+          "end_ms": 2740
+        },
+        {
+          "word": "a",
+          "start_ms": 2740,
+          "end_ms": 2940
+        },
+        {
+          "word": "spoonful",
+          "start_ms": 2940,
+          "end_ms": 3420
+        },
+        {
+          "word": "of",
+          "start_ms": 3420,
+          "end_ms": 3600
+        },
+        {
+          "word": "white",
+          "start_ms": 3600,
+          "end_ms": 3800
+        },
+        {
+          "word": "table",
+          "start_ms": 3800,
+          "end_ms": 4140
+        },
+        {
+          "word": "salt",
+          "start_ms": 4140,
+          "end_ms": 4380
+        },
+        {
+          "word": "into",
+          "start_ms": 4380,
+          "end_ms": 4620
+        },
+        {
+          "word": "a",
+          "start_ms": 4620,
+          "end_ms": 4800
+        },
+        {
+          "word": "glass",
+          "start_ms": 4800,
+          "end_ms": 5000
+        },
+        {
+          "word": "of",
+          "start_ms": 5000,
+          "end_ms": 5220
+        },
+        {
+          "word": "clear",
+          "start_ms": 5280,
+          "end_ms": 5380
+        },
+        {
+          "word": "water",
+          "start_ms": 5380,
+          "end_ms": 5760
+        },
+        {
+          "word": "and",
+          "start_ms": 5760,
+          "end_ms": 6040
+        },
+        {
+          "word": "give",
+          "start_ms": 6040,
+          "end_ms": 6360
+        },
+        {
+          "word": "it",
+          "start_ms": 6360,
+          "end_ms": 6500
+        },
+        {
+          "word": "a",
+          "start_ms": 6500,
+          "end_ms": 6560
+        },
+        {
+          "word": "brisk",
+          "start_ms": 6560,
+          "end_ms": 6800
+        },
+        {
+          "word": "stir.",
+          "start_ms": 6800,
+          "end_ms": 7400
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Ten seconds later, every single crystal has vanished.",
+      "start_ms": 8040,
+      "end_ms": 10740,
+      "words": [
+        {
+          "word": "Ten",
+          "start_ms": 8040,
+          "end_ms": 8100
+        },
+        {
+          "word": "seconds",
+          "start_ms": 8100,
+          "end_ms": 8320
+        },
+        {
+          "word": "later,",
+          "start_ms": 8320,
+          "end_ms": 8870
+        },
+        {
+          "word": "every",
+          "start_ms": 9280,
+          "end_ms": 9360
+        },
+        {
+          "word": "single",
+          "start_ms": 9360,
+          "end_ms": 9740
+        },
+        {
+          "word": "crystal",
+          "start_ms": 9740,
+          "end_ms": 10040
+        },
+        {
+          "word": "has",
+          "start_ms": 10040,
+          "end_ms": 10380
+        },
+        {
+          "word": "vanished.",
+          "start_ms": 10380,
+          "end_ms": 10740
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Set that glass beside a glass of plain tap water, and from across the table they look identical—until you take one tiny sip.",
+      "start_ms": 11500,
+      "end_ms": 18200,
+      "words": [
+        {
+          "word": "Set",
+          "start_ms": 11500,
+          "end_ms": 11580
+        },
+        {
+          "word": "that",
+          "start_ms": 11580,
+          "end_ms": 11720
+        },
+        {
+          "word": "glass",
+          "start_ms": 11720,
+          "end_ms": 11940
+        },
+        {
+          "word": "beside",
+          "start_ms": 11940,
+          "end_ms": 12220
+        },
+        {
+          "word": "a",
+          "start_ms": 12220,
+          "end_ms": 12240
+        },
+        {
+          "word": "glass",
+          "start_ms": 12220,
+          "end_ms": 12720
+        },
+        {
+          "word": "of",
+          "start_ms": 12720,
+          "end_ms": 12920
+        },
+        {
+          "word": "plain",
+          "start_ms": 13040,
+          "end_ms": 13140
+        },
+        {
+          "word": "tap",
+          "start_ms": 13140,
+          "end_ms": 13440
+        },
+        {
+          "word": "water,",
+          "start_ms": 13440,
+          "end_ms": 13990
+        },
+        {
+          "word": "and",
+          "start_ms": 14020,
+          "end_ms": 14100
+        },
+        {
+          "word": "from",
+          "start_ms": 14160,
+          "end_ms": 14260
+        },
+        {
+          "word": "across",
+          "start_ms": 14260,
+          "end_ms": 14500
+        },
+        {
+          "word": "the",
+          "start_ms": 14500,
+          "end_ms": 14720
+        },
+        {
+          "word": "table",
+          "start_ms": 14720,
+          "end_ms": 14960
+        },
+        {
+          "word": "they",
+          "start_ms": 14960,
+          "end_ms": 15320
+        },
+        {
+          "word": "look",
+          "start_ms": 15320,
+          "end_ms": 15520
+        },
+        {
+          "word": "identical—until",
+          "start_ms": 16040,
+          "end_ms": 16840
+        },
+        {
+          "word": "you",
+          "start_ms": 16840,
+          "end_ms": 17160
+        },
+        {
+          "word": "take",
+          "start_ms": 17160,
+          "end_ms": 17340
+        },
+        {
+          "word": "one",
+          "start_ms": 17340,
+          "end_ms": 17700
+        },
+        {
+          "word": "tiny",
+          "start_ms": 17700,
+          "end_ms": 18020
+        },
+        {
+          "word": "sip.",
+          "start_ms": 18020,
+          "end_ms": 18200
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "The salt did not melt, and it certainly did not disappear from the universe.",
+      "start_ms": 19260,
+      "end_ms": 23170,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 19260,
+          "end_ms": 19280
+        },
+        {
+          "word": "salt",
+          "start_ms": 19280,
+          "end_ms": 19440
+        },
+        {
+          "word": "did",
+          "start_ms": 19440,
+          "end_ms": 19620
+        },
+        {
+          "word": "not",
+          "start_ms": 19620,
+          "end_ms": 19780
+        },
+        {
+          "word": "melt,",
+          "start_ms": 19780,
+          "end_ms": 20180
+        },
+        {
+          "word": "and",
+          "start_ms": 20840,
+          "end_ms": 20940
+        },
+        {
+          "word": "it",
+          "start_ms": 20940,
+          "end_ms": 21000
+        },
+        {
+          "word": "certainly",
+          "start_ms": 21000,
+          "end_ms": 21220
+        },
+        {
+          "word": "did",
+          "start_ms": 21220,
+          "end_ms": 21480
+        },
+        {
+          "word": "not",
+          "start_ms": 21480,
+          "end_ms": 21640
+        },
+        {
+          "word": "disappear",
+          "start_ms": 21640,
+          "end_ms": 22120
+        },
+        {
+          "word": "from",
+          "start_ms": 22120,
+          "end_ms": 22520
+        },
+        {
+          "word": "the",
+          "start_ms": 22520,
+          "end_ms": 22620
+        },
+        {
+          "word": "universe.",
+          "start_ms": 22620,
+          "end_ms": 23170
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "It dissolved.",
+      "start_ms": 23580,
+      "end_ms": 24140,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 23580,
+          "end_ms": 23680
+        },
+        {
+          "word": "dissolved.",
+          "start_ms": 23680,
+          "end_ms": 24140
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "To see what actually happened inside the glass, we have to zoom way down to the microscopic scale.",
+      "start_ms": 24840,
+      "end_ms": 29350,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 24840,
+          "end_ms": 24900
+        },
+        {
+          "word": "see",
+          "start_ms": 24900,
+          "end_ms": 25020
+        },
+        {
+          "word": "what",
+          "start_ms": 25020,
+          "end_ms": 25120
+        },
+        {
+          "word": "actually",
+          "start_ms": 25120,
+          "end_ms": 25420
+        },
+        {
+          "word": "happened",
+          "start_ms": 25700,
+          "end_ms": 25800
+        },
+        {
+          "word": "inside",
+          "start_ms": 25800,
+          "end_ms": 26120
+        },
+        {
+          "word": "the",
+          "start_ms": 26120,
+          "end_ms": 26300
+        },
+        {
+          "word": "glass,",
+          "start_ms": 26300,
+          "end_ms": 26660
+        },
+        {
+          "word": "we",
+          "start_ms": 26740,
+          "end_ms": 26760
+        },
+        {
+          "word": "have",
+          "start_ms": 26760,
+          "end_ms": 26900
+        },
+        {
+          "word": "to",
+          "start_ms": 26900,
+          "end_ms": 27040
+        },
+        {
+          "word": "zoom",
+          "start_ms": 27040,
+          "end_ms": 27300
+        },
+        {
+          "word": "way",
+          "start_ms": 27300,
+          "end_ms": 27700
+        },
+        {
+          "word": "down",
+          "start_ms": 27700,
+          "end_ms": 28120
+        },
+        {
+          "word": "to",
+          "start_ms": 28120,
+          "end_ms": 28280
+        },
+        {
+          "word": "the",
+          "start_ms": 28280,
+          "end_ms": 28380
+        },
+        {
+          "word": "microscopic",
+          "start_ms": 28380,
+          "end_ms": 28700
+        },
+        {
+          "word": "scale.",
+          "start_ms": 28700,
+          "end_ms": 29350
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Taste the water and the salt is obviously still right there—just broken down far beyond the reach of human eyesight.",
+      "start_ms": 30160,
+      "end_ms": 36600,
+      "words": [
+        {
+          "word": "Taste",
+          "start_ms": 30160,
+          "end_ms": 30220
+        },
+        {
+          "word": "the",
+          "start_ms": 30220,
+          "end_ms": 30380
+        },
+        {
+          "word": "water",
+          "start_ms": 30380,
+          "end_ms": 30600
+        },
+        {
+          "word": "and",
+          "start_ms": 30600,
+          "end_ms": 30900
+        },
+        {
+          "word": "the",
+          "start_ms": 30900,
+          "end_ms": 31040
+        },
+        {
+          "word": "salt",
+          "start_ms": 31040,
+          "end_ms": 31220
+        },
+        {
+          "word": "is",
+          "start_ms": 31220,
+          "end_ms": 31420
+        },
+        {
+          "word": "obviously",
+          "start_ms": 31420,
+          "end_ms": 31760
+        },
+        {
+          "word": "still",
+          "start_ms": 31760,
+          "end_ms": 32180
+        },
+        {
+          "word": "right",
+          "start_ms": 32180,
+          "end_ms": 32340
+        },
+        {
+          "word": "there—just",
+          "start_ms": 32340,
+          "end_ms": 33220
+        },
+        {
+          "word": "broken",
+          "start_ms": 33220,
+          "end_ms": 33540
+        },
+        {
+          "word": "down",
+          "start_ms": 33540,
+          "end_ms": 33900
+        },
+        {
+          "word": "far",
+          "start_ms": 33900,
+          "end_ms": 34400
+        },
+        {
+          "word": "beyond",
+          "start_ms": 34400,
+          "end_ms": 34840
+        },
+        {
+          "word": "the",
+          "start_ms": 34840,
+          "end_ms": 34960
+        },
+        {
+          "word": "reach",
+          "start_ms": 34960,
+          "end_ms": 35160
+        },
+        {
+          "word": "of",
+          "start_ms": 35160,
+          "end_ms": 35400
+        },
+        {
+          "word": "human",
+          "start_ms": 35400,
+          "end_ms": 35700
+        },
+        {
+          "word": "eyesight.",
+          "start_ms": 35700,
+          "end_ms": 36600
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Each visible grain of table salt is a tightly packed crystal built from billions of tiny charged particles called ions—positively charged sodium ions locked together with negatively charged chloride ions.",
+      "start_ms": 36800,
+      "end_ms": 48860,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 36800,
+          "end_ms": 37020
+        },
+        {
+          "word": "visible",
+          "start_ms": 37020,
+          "end_ms": 37360
+        },
+        {
+          "word": "grain",
+          "start_ms": 37360,
+          "end_ms": 37840
+        },
+        {
+          "word": "of",
+          "start_ms": 37840,
+          "end_ms": 38080
+        },
+        {
+          "word": "table",
+          "start_ms": 38080,
+          "end_ms": 38220
+        },
+        {
+          "word": "salt",
+          "start_ms": 38220,
+          "end_ms": 38560
+        },
+        {
+          "word": "is",
+          "start_ms": 38560,
+          "end_ms": 38880
+        },
+        {
+          "word": "a",
+          "start_ms": 38880,
+          "end_ms": 39100
+        },
+        {
+          "word": "tightly",
+          "start_ms": 39100,
+          "end_ms": 39420
+        },
+        {
+          "word": "packed",
+          "start_ms": 39420,
+          "end_ms": 39820
+        },
+        {
+          "word": "crystal",
+          "start_ms": 39820,
+          "end_ms": 40100
+        },
+        {
+          "word": "built",
+          "start_ms": 40100,
+          "end_ms": 40520
+        },
+        {
+          "word": "from",
+          "start_ms": 40520,
+          "end_ms": 40760
+        },
+        {
+          "word": "billions",
+          "start_ms": 40780,
+          "end_ms": 41140
+        },
+        {
+          "word": "of",
+          "start_ms": 41140,
+          "end_ms": 41700
+        },
+        {
+          "word": "tiny",
+          "start_ms": 41700,
+          "end_ms": 42000
+        },
+        {
+          "word": "charged",
+          "start_ms": 42000,
+          "end_ms": 42420
+        },
+        {
+          "word": "particles",
+          "start_ms": 42420,
+          "end_ms": 42880
+        },
+        {
+          "word": "called",
+          "start_ms": 42880,
+          "end_ms": 43260
+        },
+        {
+          "word": "ions—positively",
+          "start_ms": 43260,
+          "end_ms": 44880
+        },
+        {
+          "word": "charged",
+          "start_ms": 44880,
+          "end_ms": 45080
+        },
+        {
+          "word": "sodium",
+          "start_ms": 45080,
+          "end_ms": 45460
+        },
+        {
+          "word": "ions",
+          "start_ms": 45460,
+          "end_ms": 45920
+        },
+        {
+          "word": "locked",
+          "start_ms": 45920,
+          "end_ms": 46340
+        },
+        {
+          "word": "together",
+          "start_ms": 46340,
+          "end_ms": 46680
+        },
+        {
+          "word": "with",
+          "start_ms": 46680,
+          "end_ms": 46980
+        },
+        {
+          "word": "negatively",
+          "start_ms": 46980,
+          "end_ms": 47400
+        },
+        {
+          "word": "charged",
+          "start_ms": 47400,
+          "end_ms": 47900
+        },
+        {
+          "word": "chloride",
+          "start_ms": 47900,
+          "end_ms": 48320
+        },
+        {
+          "word": "ions.",
+          "start_ms": 48320,
+          "end_ms": 48860
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Water molecules, meanwhile, act a bit like tiny magnets with a slight positive charge on one side and a slight negative charge on the other.",
+      "start_ms": 49700,
+      "end_ms": 57430,
+      "words": [
+        {
+          "word": "Water",
+          "start_ms": 49700,
+          "end_ms": 49880
+        },
+        {
+          "word": "molecules,",
+          "start_ms": 49880,
+          "end_ms": 50380
+        },
+        {
+          "word": "meanwhile,",
+          "start_ms": 50660,
+          "end_ms": 51000
+        },
+        {
+          "word": "act",
+          "start_ms": 51140,
+          "end_ms": 51260
+        },
+        {
+          "word": "a",
+          "start_ms": 51260,
+          "end_ms": 51380
+        },
+        {
+          "word": "bit",
+          "start_ms": 51380,
+          "end_ms": 51520
+        },
+        {
+          "word": "like",
+          "start_ms": 51520,
+          "end_ms": 51740
+        },
+        {
+          "word": "tiny",
+          "start_ms": 51740,
+          "end_ms": 51960
+        },
+        {
+          "word": "magnets",
+          "start_ms": 51960,
+          "end_ms": 52360
+        },
+        {
+          "word": "with",
+          "start_ms": 52360,
+          "end_ms": 52880
+        },
+        {
+          "word": "a",
+          "start_ms": 52880,
+          "end_ms": 53040
+        },
+        {
+          "word": "slight",
+          "start_ms": 53040,
+          "end_ms": 53260
+        },
+        {
+          "word": "positive",
+          "start_ms": 53520,
+          "end_ms": 53760
+        },
+        {
+          "word": "charge",
+          "start_ms": 53760,
+          "end_ms": 54020
+        },
+        {
+          "word": "on",
+          "start_ms": 54020,
+          "end_ms": 54340
+        },
+        {
+          "word": "one",
+          "start_ms": 54340,
+          "end_ms": 54500
+        },
+        {
+          "word": "side",
+          "start_ms": 54500,
+          "end_ms": 54860
+        },
+        {
+          "word": "and",
+          "start_ms": 54860,
+          "end_ms": 55120
+        },
+        {
+          "word": "a",
+          "start_ms": 55120,
+          "end_ms": 55300
+        },
+        {
+          "word": "slight",
+          "start_ms": 55300,
+          "end_ms": 55500
+        },
+        {
+          "word": "negative",
+          "start_ms": 55500,
+          "end_ms": 55860
+        },
+        {
+          "word": "charge",
+          "start_ms": 55860,
+          "end_ms": 56240
+        },
+        {
+          "word": "on",
+          "start_ms": 56240,
+          "end_ms": 56540
+        },
+        {
+          "word": "the",
+          "start_ms": 56540,
+          "end_ms": 56680
+        },
+        {
+          "word": "other.",
+          "start_ms": 56680,
+          "end_ms": 57430
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "The moment salt hits water, restless water molecules swarm the outside of each crystal.",
+      "start_ms": 57600,
+      "end_ms": 61860,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 57600,
+          "end_ms": 57620
+        },
+        {
+          "word": "moment",
+          "start_ms": 57600,
+          "end_ms": 57880
+        },
+        {
+          "word": "salt",
+          "start_ms": 57880,
+          "end_ms": 58140
+        },
+        {
+          "word": "hits",
+          "start_ms": 58140,
+          "end_ms": 58400
+        },
+        {
+          "word": "water,",
+          "start_ms": 58400,
+          "end_ms": 58940
+        },
+        {
+          "word": "restless",
+          "start_ms": 59240,
+          "end_ms": 59360
+        },
+        {
+          "word": "water",
+          "start_ms": 59360,
+          "end_ms": 59640
+        },
+        {
+          "word": "molecules",
+          "start_ms": 59640,
+          "end_ms": 60100
+        },
+        {
+          "word": "swarm",
+          "start_ms": 60100,
+          "end_ms": 60660
+        },
+        {
+          "word": "the",
+          "start_ms": 60660,
+          "end_ms": 60960
+        },
+        {
+          "word": "outside",
+          "start_ms": 60960,
+          "end_ms": 61160
+        },
+        {
+          "word": "of",
+          "start_ms": 61160,
+          "end_ms": 61480
+        },
+        {
+          "word": "each",
+          "start_ms": 61480,
+          "end_ms": 61580
+        },
+        {
+          "word": "crystal.",
+          "start_ms": 61580,
+          "end_ms": 61860
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Their negative sides tug on the positive sodium ions, while their positive sides pull away the negative chloride ions.",
+      "start_ms": 62540,
+      "end_ms": 68360,
+      "words": [
+        {
+          "word": "Their",
+          "start_ms": 62540,
+          "end_ms": 62600
+        },
+        {
+          "word": "negative",
+          "start_ms": 62600,
+          "end_ms": 62940
+        },
+        {
+          "word": "sides",
+          "start_ms": 62940,
+          "end_ms": 63280
+        },
+        {
+          "word": "tug",
+          "start_ms": 63280,
+          "end_ms": 63640
+        },
+        {
+          "word": "on",
+          "start_ms": 63640,
+          "end_ms": 63920
+        },
+        {
+          "word": "the",
+          "start_ms": 63920,
+          "end_ms": 64040
+        },
+        {
+          "word": "positive",
+          "start_ms": 64040,
+          "end_ms": 64400
+        },
+        {
+          "word": "sodium",
+          "start_ms": 64400,
+          "end_ms": 64820
+        },
+        {
+          "word": "ions,",
+          "start_ms": 64820,
+          "end_ms": 65560
+        },
+        {
+          "word": "while",
+          "start_ms": 65620,
+          "end_ms": 65720
+        },
+        {
+          "word": "their",
+          "start_ms": 65720,
+          "end_ms": 65900
+        },
+        {
+          "word": "positive",
+          "start_ms": 65900,
+          "end_ms": 66120
+        },
+        {
+          "word": "sides",
+          "start_ms": 66120,
+          "end_ms": 66680
+        },
+        {
+          "word": "pull",
+          "start_ms": 66680,
+          "end_ms": 66900
+        },
+        {
+          "word": "away",
+          "start_ms": 66900,
+          "end_ms": 67140
+        },
+        {
+          "word": "the",
+          "start_ms": 67140,
+          "end_ms": 67280
+        },
+        {
+          "word": "negative",
+          "start_ms": 67280,
+          "end_ms": 67600
+        },
+        {
+          "word": "chloride",
+          "start_ms": 67600,
+          "end_ms": 67900
+        },
+        {
+          "word": "ions.",
+          "start_ms": 67900,
+          "end_ms": 68360
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "One by one, the crystal is dismantled and each freed ion drifts off wrapped in its own tiny escort of water molecules.",
+      "start_ms": 69060,
+      "end_ms": 75880,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 69060,
+          "end_ms": 69160
+        },
+        {
+          "word": "by",
+          "start_ms": 69160,
+          "end_ms": 69300
+        },
+        {
+          "word": "one,",
+          "start_ms": 69300,
+          "end_ms": 69650
+        },
+        {
+          "word": "the",
+          "start_ms": 69880,
+          "end_ms": 69920
+        },
+        {
+          "word": "crystal",
+          "start_ms": 70020,
+          "end_ms": 70120
+        },
+        {
+          "word": "is",
+          "start_ms": 70120,
+          "end_ms": 70460
+        },
+        {
+          "word": "dismantled",
+          "start_ms": 70460,
+          "end_ms": 70800
+        },
+        {
+          "word": "and",
+          "start_ms": 70800,
+          "end_ms": 71280
+        },
+        {
+          "word": "each",
+          "start_ms": 71280,
+          "end_ms": 71560
+        },
+        {
+          "word": "freed",
+          "start_ms": 71560,
+          "end_ms": 71860
+        },
+        {
+          "word": "ion",
+          "start_ms": 71860,
+          "end_ms": 72240
+        },
+        {
+          "word": "drifts",
+          "start_ms": 72240,
+          "end_ms": 72680
+        },
+        {
+          "word": "off",
+          "start_ms": 72780,
+          "end_ms": 72920
+        },
+        {
+          "word": "wrapped",
+          "start_ms": 72920,
+          "end_ms": 73240
+        },
+        {
+          "word": "in",
+          "start_ms": 73240,
+          "end_ms": 73560
+        },
+        {
+          "word": "its",
+          "start_ms": 73560,
+          "end_ms": 73700
+        },
+        {
+          "word": "own",
+          "start_ms": 73860,
+          "end_ms": 73960
+        },
+        {
+          "word": "tiny",
+          "start_ms": 73960,
+          "end_ms": 74440
+        },
+        {
+          "word": "escort",
+          "start_ms": 74440,
+          "end_ms": 74920
+        },
+        {
+          "word": "of",
+          "start_ms": 74920,
+          "end_ms": 75280
+        },
+        {
+          "word": "water",
+          "start_ms": 75280,
+          "end_ms": 75500
+        },
+        {
+          "word": "molecules.",
+          "start_ms": 75500,
+          "end_ms": 75880
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Because individual ions are far too small to block or scatter visible light, your eyes see pure, clear liquid.",
+      "start_ms": 76880,
+      "end_ms": 83080,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 76880,
+          "end_ms": 77140
+        },
+        {
+          "word": "individual",
+          "start_ms": 77140,
+          "end_ms": 77460
+        },
+        {
+          "word": "ions",
+          "start_ms": 77460,
+          "end_ms": 77920
+        },
+        {
+          "word": "are",
+          "start_ms": 77920,
+          "end_ms": 78180
+        },
+        {
+          "word": "far",
+          "start_ms": 78180,
+          "end_ms": 78400
+        },
+        {
+          "word": "too",
+          "start_ms": 78400,
+          "end_ms": 78640
+        },
+        {
+          "word": "small",
+          "start_ms": 78640,
+          "end_ms": 78860
+        },
+        {
+          "word": "to",
+          "start_ms": 78860,
+          "end_ms": 79100
+        },
+        {
+          "word": "block",
+          "start_ms": 79100,
+          "end_ms": 79360
+        },
+        {
+          "word": "or",
+          "start_ms": 79360,
+          "end_ms": 79740
+        },
+        {
+          "word": "scatter",
+          "start_ms": 79740,
+          "end_ms": 80040
+        },
+        {
+          "word": "visible",
+          "start_ms": 80040,
+          "end_ms": 80380
+        },
+        {
+          "word": "light,",
+          "start_ms": 80380,
+          "end_ms": 80880
+        },
+        {
+          "word": "your",
+          "start_ms": 81300,
+          "end_ms": 81400
+        },
+        {
+          "word": "eyes",
+          "start_ms": 81400,
+          "end_ms": 81580
+        },
+        {
+          "word": "see",
+          "start_ms": 81580,
+          "end_ms": 81820
+        },
+        {
+          "word": "pure,",
+          "start_ms": 81820,
+          "end_ms": 82360
+        },
+        {
+          "word": "clear",
+          "start_ms": 82540,
+          "end_ms": 82640
+        },
+        {
+          "word": "liquid.",
+          "start_ms": 82640,
+          "end_ms": 83080
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Better yet, every scoop of soup tastes evenly salty because those wandering ions spread evenly throughout the pot rather than sinking to the bottom.",
+      "start_ms": 83780,
+      "end_ms": 91860,
+      "words": [
+        {
+          "word": "Better",
+          "start_ms": 83780,
+          "end_ms": 83920
+        },
+        {
+          "word": "yet,",
+          "start_ms": 83920,
+          "end_ms": 84220
+        },
+        {
+          "word": "every",
+          "start_ms": 84600,
+          "end_ms": 84620
+        },
+        {
+          "word": "scoop",
+          "start_ms": 84600,
+          "end_ms": 84880
+        },
+        {
+          "word": "of",
+          "start_ms": 84880,
+          "end_ms": 85040
+        },
+        {
+          "word": "soup",
+          "start_ms": 85040,
+          "end_ms": 85240
+        },
+        {
+          "word": "tastes",
+          "start_ms": 85240,
+          "end_ms": 85620
+        },
+        {
+          "word": "evenly",
+          "start_ms": 85620,
+          "end_ms": 86160
+        },
+        {
+          "word": "salty",
+          "start_ms": 86160,
+          "end_ms": 86540
+        },
+        {
+          "word": "because",
+          "start_ms": 86540,
+          "end_ms": 87000
+        },
+        {
+          "word": "those",
+          "start_ms": 87000,
+          "end_ms": 87220
+        },
+        {
+          "word": "wandering",
+          "start_ms": 87220,
+          "end_ms": 87760
+        },
+        {
+          "word": "ions",
+          "start_ms": 87760,
+          "end_ms": 88100
+        },
+        {
+          "word": "spread",
+          "start_ms": 88780,
+          "end_ms": 88880
+        },
+        {
+          "word": "evenly",
+          "start_ms": 88880,
+          "end_ms": 89360
+        },
+        {
+          "word": "throughout",
+          "start_ms": 89360,
+          "end_ms": 89720
+        },
+        {
+          "word": "the",
+          "start_ms": 89720,
+          "end_ms": 89940
+        },
+        {
+          "word": "pot",
+          "start_ms": 90040,
+          "end_ms": 90220
+        },
+        {
+          "word": "rather",
+          "start_ms": 90220,
+          "end_ms": 90680
+        },
+        {
+          "word": "than",
+          "start_ms": 90680,
+          "end_ms": 91020
+        },
+        {
+          "word": "sinking",
+          "start_ms": 91020,
+          "end_ms": 91200
+        },
+        {
+          "word": "to",
+          "start_ms": 91200,
+          "end_ms": 91480
+        },
+        {
+          "word": "the",
+          "start_ms": 91480,
+          "end_ms": 91540
+        },
+        {
+          "word": "bottom.",
+          "start_ms": 91540,
+          "end_ms": 91860
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Still, there is a limit: keep pouring salt in, and eventually the water runs out of free molecules to carry any more, leaving extra crystals piled stubbornly on the glass floor.",
+      "start_ms": 92520,
+      "end_ms": 101480,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 92520,
+          "end_ms": 92900
+        },
+        {
+          "word": "there",
+          "start_ms": 92940,
+          "end_ms": 92960
+        },
+        {
+          "word": "is",
+          "start_ms": 92960,
+          "end_ms": 93100
+        },
+        {
+          "word": "a",
+          "start_ms": 93100,
+          "end_ms": 93180
+        },
+        {
+          "word": "limit:",
+          "start_ms": 93180,
+          "end_ms": 93420
+        },
+        {
+          "word": "keep",
+          "start_ms": 93860,
+          "end_ms": 93880
+        },
+        {
+          "word": "pouring",
+          "start_ms": 93880,
+          "end_ms": 94080
+        },
+        {
+          "word": "salt",
+          "start_ms": 94080,
+          "end_ms": 94300
+        },
+        {
+          "word": "in,",
+          "start_ms": 94300,
+          "end_ms": 94700
+        },
+        {
+          "word": "and",
+          "start_ms": 94700,
+          "end_ms": 94760
+        },
+        {
+          "word": "eventually",
+          "start_ms": 94760,
+          "end_ms": 95060
+        },
+        {
+          "word": "the",
+          "start_ms": 95060,
+          "end_ms": 95320
+        },
+        {
+          "word": "water",
+          "start_ms": 95320,
+          "end_ms": 95540
+        },
+        {
+          "word": "runs",
+          "start_ms": 95540,
+          "end_ms": 95940
+        },
+        {
+          "word": "out",
+          "start_ms": 95940,
+          "end_ms": 96160
+        },
+        {
+          "word": "of",
+          "start_ms": 96160,
+          "end_ms": 96240
+        },
+        {
+          "word": "free",
+          "start_ms": 96240,
+          "end_ms": 96480
+        },
+        {
+          "word": "molecules",
+          "start_ms": 96480,
+          "end_ms": 96920
+        },
+        {
+          "word": "to",
+          "start_ms": 96920,
+          "end_ms": 97240
+        },
+        {
+          "word": "carry",
+          "start_ms": 97400,
+          "end_ms": 97500
+        },
+        {
+          "word": "any",
+          "start_ms": 97500,
+          "end_ms": 97760
+        },
+        {
+          "word": "more,",
+          "start_ms": 97760,
+          "end_ms": 98140
+        },
+        {
+          "word": "leaving",
+          "start_ms": 98560,
+          "end_ms": 98720
+        },
+        {
+          "word": "extra",
+          "start_ms": 98720,
+          "end_ms": 98920
+        },
+        {
+          "word": "crystals",
+          "start_ms": 98920,
+          "end_ms": 99440
+        },
+        {
+          "word": "piled",
+          "start_ms": 99440,
+          "end_ms": 99760
+        },
+        {
+          "word": "stubbornly",
+          "start_ms": 99780,
+          "end_ms": 100540
+        },
+        {
+          "word": "on",
+          "start_ms": 100540,
+          "end_ms": 100720
+        },
+        {
+          "word": "the",
+          "start_ms": 100720,
+          "end_ms": 100820
+        },
+        {
+          "word": "glass",
+          "start_ms": 100820,
+          "end_ms": 100980
+        },
+        {
+          "word": "floor.",
+          "start_ms": 100980,
+          "end_ms": 101480
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Want proof the salt never truly left?",
+      "start_ms": 102040,
+      "end_ms": 103820,
+      "words": [
+        {
+          "word": "Want",
+          "start_ms": 102040,
+          "end_ms": 102140
+        },
+        {
+          "word": "proof",
+          "start_ms": 102140,
+          "end_ms": 102340
+        },
+        {
+          "word": "the",
+          "start_ms": 102340,
+          "end_ms": 102540
+        },
+        {
+          "word": "salt",
+          "start_ms": 102540,
+          "end_ms": 102680
+        },
+        {
+          "word": "never",
+          "start_ms": 102680,
+          "end_ms": 102980
+        },
+        {
+          "word": "truly",
+          "start_ms": 102980,
+          "end_ms": 103360
+        },
+        {
+          "word": "left?",
+          "start_ms": 103360,
+          "end_ms": 103820
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Pour a thin layer of salty water onto a dark saucer and leave it on a sunny windowsill.",
+      "start_ms": 104280,
+      "end_ms": 108760,
+      "words": [
+        {
+          "word": "Pour",
+          "start_ms": 104280,
+          "end_ms": 104340
+        },
+        {
+          "word": "a",
+          "start_ms": 104340,
+          "end_ms": 104460
+        },
+        {
+          "word": "thin",
+          "start_ms": 104460,
+          "end_ms": 104640
+        },
+        {
+          "word": "layer",
+          "start_ms": 104640,
+          "end_ms": 104920
+        },
+        {
+          "word": "of",
+          "start_ms": 104920,
+          "end_ms": 105100
+        },
+        {
+          "word": "salty",
+          "start_ms": 105100,
+          "end_ms": 105420
+        },
+        {
+          "word": "water",
+          "start_ms": 105420,
+          "end_ms": 105880
+        },
+        {
+          "word": "onto",
+          "start_ms": 105880,
+          "end_ms": 106240
+        },
+        {
+          "word": "a",
+          "start_ms": 106240,
+          "end_ms": 106400
+        },
+        {
+          "word": "dark",
+          "start_ms": 106400,
+          "end_ms": 106580
+        },
+        {
+          "word": "saucer",
+          "start_ms": 106580,
+          "end_ms": 107040
+        },
+        {
+          "word": "and",
+          "start_ms": 107040,
+          "end_ms": 107560
+        },
+        {
+          "word": "leave",
+          "start_ms": 107560,
+          "end_ms": 107760
+        },
+        {
+          "word": "it",
+          "start_ms": 107760,
+          "end_ms": 107880
+        },
+        {
+          "word": "on",
+          "start_ms": 107880,
+          "end_ms": 107980
+        },
+        {
+          "word": "a",
+          "start_ms": 107980,
+          "end_ms": 108060
+        },
+        {
+          "word": "sunny",
+          "start_ms": 108060,
+          "end_ms": 108260
+        },
+        {
+          "word": "windowsill.",
+          "start_ms": 108260,
+          "end_ms": 108760
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "As the water evaporates into the air, the abandoned ions lock right back together—leaving a crisp ring of white salt crystals gleaming in the sun.",
+      "start_ms": 109560,
+      "end_ms": 118460,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 109560,
+          "end_ms": 109660
+        },
+        {
+          "word": "the",
+          "start_ms": 109660,
+          "end_ms": 109760
+        },
+        {
+          "word": "water",
+          "start_ms": 109760,
+          "end_ms": 110000
+        },
+        {
+          "word": "evaporates",
+          "start_ms": 110000,
+          "end_ms": 110780
+        },
+        {
+          "word": "into",
+          "start_ms": 110780,
+          "end_ms": 110980
+        },
+        {
+          "word": "the",
+          "start_ms": 110980,
+          "end_ms": 111100
+        },
+        {
+          "word": "air,",
+          "start_ms": 111100,
+          "end_ms": 111600
+        },
+        {
+          "word": "the",
+          "start_ms": 111820,
+          "end_ms": 111840
+        },
+        {
+          "word": "abandoned",
+          "start_ms": 111840,
+          "end_ms": 112220
+        },
+        {
+          "word": "ions",
+          "start_ms": 112220,
+          "end_ms": 112560
+        },
+        {
+          "word": "lock",
+          "start_ms": 112560,
+          "end_ms": 113180
+        },
+        {
+          "word": "right",
+          "start_ms": 113180,
+          "end_ms": 113680
+        },
+        {
+          "word": "back",
+          "start_ms": 113680,
+          "end_ms": 113920
+        },
+        {
+          "word": "together—leaving",
+          "start_ms": 113920,
+          "end_ms": 115040
+        },
+        {
+          "word": "a",
+          "start_ms": 115040,
+          "end_ms": 115260
+        },
+        {
+          "word": "crisp",
+          "start_ms": 115260,
+          "end_ms": 115640
+        },
+        {
+          "word": "ring",
+          "start_ms": 115640,
+          "end_ms": 116100
+        },
+        {
+          "word": "of",
+          "start_ms": 116100,
+          "end_ms": 116440
+        },
+        {
+          "word": "white",
+          "start_ms": 116440,
+          "end_ms": 116680
+        },
+        {
+          "word": "salt",
+          "start_ms": 116680,
+          "end_ms": 117000
+        },
+        {
+          "word": "crystals",
+          "start_ms": 117000,
+          "end_ms": 117320
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 117320,
+          "end_ms": 118120
+        },
+        {
+          "word": "in",
+          "start_ms": 118120,
+          "end_ms": 118280
+        },
+        {
+          "word": "the",
+          "start_ms": 118280,
+          "end_ms": 118360
+        },
+        {
+          "word": "sun.",
+          "start_ms": 118360,
+          "end_ms": 118460
+        }
+      ]
+    }
+  ]
+}

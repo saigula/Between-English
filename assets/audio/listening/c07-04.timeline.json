@@ -1,0 +1,1543 @@
+{
+  "article_id": "C07-04",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "61e199693df45d95eb38399ea483b0724942593b9d10c067dcc2d486a8ad6fc0",
+  "duration_ms": 104510,
+  "input_lufs": -16.87,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 13,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Can a QR Code Do?",
+      "start_ms": 40,
+      "end_ms": 1910,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 40,
+          "end_ms": 180
+        },
+        {
+          "word": "Can",
+          "start_ms": 180,
+          "end_ms": 440
+        },
+        {
+          "word": "a",
+          "start_ms": 440,
+          "end_ms": 540
+        },
+        {
+          "word": "QR",
+          "start_ms": 540,
+          "end_ms": 780
+        },
+        {
+          "word": "Code",
+          "start_ms": 780,
+          "end_ms": 1260
+        },
+        {
+          "word": "Do?",
+          "start_ms": 1260,
+          "end_ms": 1910
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Sit down at a neighbourhood noodle shop, and instead of a glossy paper menu, a tiny plastic stand greets you with a scrambled black-and-white square.",
+      "start_ms": 2840,
+      "end_ms": 11420,
+      "words": [
+        {
+          "word": "Sit",
+          "start_ms": 2840,
+          "end_ms": 2860
+        },
+        {
+          "word": "down",
+          "start_ms": 2860,
+          "end_ms": 3140
+        },
+        {
+          "word": "at",
+          "start_ms": 3140,
+          "end_ms": 3380
+        },
+        {
+          "word": "a",
+          "start_ms": 3380,
+          "end_ms": 3500
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 3500,
+          "end_ms": 3760
+        },
+        {
+          "word": "noodle",
+          "start_ms": 3760,
+          "end_ms": 4340
+        },
+        {
+          "word": "shop,",
+          "start_ms": 4340,
+          "end_ms": 4620
+        },
+        {
+          "word": "and",
+          "start_ms": 4980,
+          "end_ms": 5000
+        },
+        {
+          "word": "instead",
+          "start_ms": 4980,
+          "end_ms": 5360
+        },
+        {
+          "word": "of",
+          "start_ms": 5360,
+          "end_ms": 5640
+        },
+        {
+          "word": "a",
+          "start_ms": 5640,
+          "end_ms": 5700
+        },
+        {
+          "word": "glossy",
+          "start_ms": 5700,
+          "end_ms": 6000
+        },
+        {
+          "word": "paper",
+          "start_ms": 6000,
+          "end_ms": 6380
+        },
+        {
+          "word": "menu,",
+          "start_ms": 6380,
+          "end_ms": 7040
+        },
+        {
+          "word": "a",
+          "start_ms": 7260,
+          "end_ms": 7360
+        },
+        {
+          "word": "tiny",
+          "start_ms": 7360,
+          "end_ms": 7660
+        },
+        {
+          "word": "plastic",
+          "start_ms": 7660,
+          "end_ms": 8100
+        },
+        {
+          "word": "stand",
+          "start_ms": 8100,
+          "end_ms": 8660
+        },
+        {
+          "word": "greets",
+          "start_ms": 8660,
+          "end_ms": 8960
+        },
+        {
+          "word": "you",
+          "start_ms": 8960,
+          "end_ms": 9280
+        },
+        {
+          "word": "with",
+          "start_ms": 9280,
+          "end_ms": 9500
+        },
+        {
+          "word": "a",
+          "start_ms": 9500,
+          "end_ms": 9620
+        },
+        {
+          "word": "scrambled",
+          "start_ms": 9620,
+          "end_ms": 10080
+        },
+        {
+          "word": "black-and-white",
+          "start_ms": 10080,
+          "end_ms": 10900
+        },
+        {
+          "word": "square.",
+          "start_ms": 10900,
+          "end_ms": 11420
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Point your phone camera at it for one second, tap the little link that pops up, and the entire lunch menu opens on your screen.",
+      "start_ms": 12140,
+      "end_ms": 18900,
+      "words": [
+        {
+          "word": "Point",
+          "start_ms": 12140,
+          "end_ms": 12240
+        },
+        {
+          "word": "your",
+          "start_ms": 12240,
+          "end_ms": 12380
+        },
+        {
+          "word": "phone",
+          "start_ms": 12380,
+          "end_ms": 12580
+        },
+        {
+          "word": "camera",
+          "start_ms": 12580,
+          "end_ms": 12840
+        },
+        {
+          "word": "at",
+          "start_ms": 12840,
+          "end_ms": 13160
+        },
+        {
+          "word": "it",
+          "start_ms": 13160,
+          "end_ms": 13240
+        },
+        {
+          "word": "for",
+          "start_ms": 13240,
+          "end_ms": 13420
+        },
+        {
+          "word": "one",
+          "start_ms": 13420,
+          "end_ms": 13620
+        },
+        {
+          "word": "second,",
+          "start_ms": 13620,
+          "end_ms": 14120
+        },
+        {
+          "word": "tap",
+          "start_ms": 14560,
+          "end_ms": 14660
+        },
+        {
+          "word": "the",
+          "start_ms": 14660,
+          "end_ms": 14880
+        },
+        {
+          "word": "little",
+          "start_ms": 14880,
+          "end_ms": 15080
+        },
+        {
+          "word": "link",
+          "start_ms": 15080,
+          "end_ms": 15360
+        },
+        {
+          "word": "that",
+          "start_ms": 15360,
+          "end_ms": 15580
+        },
+        {
+          "word": "pops",
+          "start_ms": 15580,
+          "end_ms": 15780
+        },
+        {
+          "word": "up,",
+          "start_ms": 15780,
+          "end_ms": 16220
+        },
+        {
+          "word": "and",
+          "start_ms": 16580,
+          "end_ms": 16680
+        },
+        {
+          "word": "the",
+          "start_ms": 16680,
+          "end_ms": 16800
+        },
+        {
+          "word": "entire",
+          "start_ms": 16800,
+          "end_ms": 17080
+        },
+        {
+          "word": "lunch",
+          "start_ms": 17080,
+          "end_ms": 17580
+        },
+        {
+          "word": "menu",
+          "start_ms": 17580,
+          "end_ms": 17880
+        },
+        {
+          "word": "opens",
+          "start_ms": 17880,
+          "end_ms": 18260
+        },
+        {
+          "word": "on",
+          "start_ms": 18260,
+          "end_ms": 18460
+        },
+        {
+          "word": "your",
+          "start_ms": 18460,
+          "end_ms": 18580
+        },
+        {
+          "word": "screen.",
+          "start_ms": 18580,
+          "end_ms": 18900
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "No typing, no searching, no spelling mistakes.",
+      "start_ms": 19480,
+      "end_ms": 22280,
+      "words": [
+        {
+          "word": "No",
+          "start_ms": 19480,
+          "end_ms": 19580
+        },
+        {
+          "word": "typing,",
+          "start_ms": 19580,
+          "end_ms": 20220
+        },
+        {
+          "word": "no",
+          "start_ms": 20340,
+          "end_ms": 20420
+        },
+        {
+          "word": "searching,",
+          "start_ms": 20420,
+          "end_ms": 21060
+        },
+        {
+          "word": "no",
+          "start_ms": 21240,
+          "end_ms": 21460
+        },
+        {
+          "word": "spelling",
+          "start_ms": 21460,
+          "end_ms": 21800
+        },
+        {
+          "word": "mistakes.",
+          "start_ms": 21800,
+          "end_ms": 22280
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "That little speckled square is a QR code—short for 'Quick Response' code, first invented in Japan in 1994 to track car parts rushing down factory assembly lines.",
+      "start_ms": 23340,
+      "end_ms": 33720,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 23340,
+          "end_ms": 23400
+        },
+        {
+          "word": "little",
+          "start_ms": 23400,
+          "end_ms": 23620
+        },
+        {
+          "word": "speckled",
+          "start_ms": 23620,
+          "end_ms": 24160
+        },
+        {
+          "word": "square",
+          "start_ms": 24160,
+          "end_ms": 24440
+        },
+        {
+          "word": "is",
+          "start_ms": 24440,
+          "end_ms": 24820
+        },
+        {
+          "word": "a",
+          "start_ms": 24820,
+          "end_ms": 25020
+        },
+        {
+          "word": "QR",
+          "start_ms": 25020,
+          "end_ms": 25260
+        },
+        {
+          "word": "code—short",
+          "start_ms": 25260,
+          "end_ms": 26440
+        },
+        {
+          "word": "for",
+          "start_ms": 26440,
+          "end_ms": 26500
+        },
+        {
+          "word": "'Quick",
+          "start_ms": 26500,
+          "end_ms": 26960
+        },
+        {
+          "word": "Response'",
+          "start_ms": 26960,
+          "end_ms": 27760
+        },
+        {
+          "word": "code,",
+          "start_ms": 27760,
+          "end_ms": 28420
+        },
+        {
+          "word": "first",
+          "start_ms": 28420,
+          "end_ms": 28480
+        },
+        {
+          "word": "invented",
+          "start_ms": 28480,
+          "end_ms": 28800
+        },
+        {
+          "word": "in",
+          "start_ms": 28800,
+          "end_ms": 29100
+        },
+        {
+          "word": "Japan",
+          "start_ms": 29240,
+          "end_ms": 29340
+        },
+        {
+          "word": "in",
+          "start_ms": 29340,
+          "end_ms": 29740
+        },
+        {
+          "word": "1994",
+          "start_ms": 29740,
+          "end_ms": 30560
+        },
+        {
+          "word": "to",
+          "start_ms": 30560,
+          "end_ms": 30960
+        },
+        {
+          "word": "track",
+          "start_ms": 30960,
+          "end_ms": 31180
+        },
+        {
+          "word": "car",
+          "start_ms": 31180,
+          "end_ms": 31440
+        },
+        {
+          "word": "parts",
+          "start_ms": 31440,
+          "end_ms": 31720
+        },
+        {
+          "word": "rushing",
+          "start_ms": 31720,
+          "end_ms": 32220
+        },
+        {
+          "word": "down",
+          "start_ms": 32220,
+          "end_ms": 32540
+        },
+        {
+          "word": "factory",
+          "start_ms": 32540,
+          "end_ms": 32860
+        },
+        {
+          "word": "assembly",
+          "start_ms": 32860,
+          "end_ms": 33420
+        },
+        {
+          "word": "lines.",
+          "start_ms": 33420,
+          "end_ms": 33720
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "An ordinary supermarket barcode only stores numbers along one horizontal line of black stripes.",
+      "start_ms": 34700,
+      "end_ms": 39900,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 34700,
+          "end_ms": 34720
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 34700,
+          "end_ms": 35120
+        },
+        {
+          "word": "supermarket",
+          "start_ms": 35120,
+          "end_ms": 35580
+        },
+        {
+          "word": "barcode",
+          "start_ms": 35580,
+          "end_ms": 36400
+        },
+        {
+          "word": "only",
+          "start_ms": 36400,
+          "end_ms": 36660
+        },
+        {
+          "word": "stores",
+          "start_ms": 36660,
+          "end_ms": 36960
+        },
+        {
+          "word": "numbers",
+          "start_ms": 36960,
+          "end_ms": 37340
+        },
+        {
+          "word": "along",
+          "start_ms": 37340,
+          "end_ms": 37680
+        },
+        {
+          "word": "one",
+          "start_ms": 37680,
+          "end_ms": 38060
+        },
+        {
+          "word": "horizontal",
+          "start_ms": 38060,
+          "end_ms": 38560
+        },
+        {
+          "word": "line",
+          "start_ms": 38560,
+          "end_ms": 39140
+        },
+        {
+          "word": "of",
+          "start_ms": 39140,
+          "end_ms": 39280
+        },
+        {
+          "word": "black",
+          "start_ms": 39280,
+          "end_ms": 39460
+        },
+        {
+          "word": "stripes.",
+          "start_ms": 39460,
+          "end_ms": 39900
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "A QR code packs information in two directions—both across and up-and-down—allowing one postage-stamp-sized square to hold web addresses, Wi-Fi passwords, train tickets, or payment links.",
+      "start_ms": 40660,
+      "end_ms": 53540,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 40660,
+          "end_ms": 40740
+        },
+        {
+          "word": "QR",
+          "start_ms": 40740,
+          "end_ms": 40980
+        },
+        {
+          "word": "code",
+          "start_ms": 40980,
+          "end_ms": 41580
+        },
+        {
+          "word": "packs",
+          "start_ms": 41580,
+          "end_ms": 41800
+        },
+        {
+          "word": "information",
+          "start_ms": 41800,
+          "end_ms": 42180
+        },
+        {
+          "word": "in",
+          "start_ms": 42180,
+          "end_ms": 42760
+        },
+        {
+          "word": "two",
+          "start_ms": 42900,
+          "end_ms": 43000
+        },
+        {
+          "word": "directions—both",
+          "start_ms": 43000,
+          "end_ms": 44560
+        },
+        {
+          "word": "across",
+          "start_ms": 44820,
+          "end_ms": 44920
+        },
+        {
+          "word": "and",
+          "start_ms": 44920,
+          "end_ms": 45520
+        },
+        {
+          "word": "up-and-down—allowing",
+          "start_ms": 45960,
+          "end_ms": 46860
+        },
+        {
+          "word": "one",
+          "start_ms": 46860,
+          "end_ms": 47200
+        },
+        {
+          "word": "postage-stamp-sized",
+          "start_ms": 47200,
+          "end_ms": 48340
+        },
+        {
+          "word": "square",
+          "start_ms": 48340,
+          "end_ms": 48620
+        },
+        {
+          "word": "to",
+          "start_ms": 48620,
+          "end_ms": 48980
+        },
+        {
+          "word": "hold",
+          "start_ms": 48980,
+          "end_ms": 49220
+        },
+        {
+          "word": "web",
+          "start_ms": 49460,
+          "end_ms": 49560
+        },
+        {
+          "word": "addresses,",
+          "start_ms": 49560,
+          "end_ms": 50320
+        },
+        {
+          "word": "Wi-Fi",
+          "start_ms": 50640,
+          "end_ms": 50900
+        },
+        {
+          "word": "passwords,",
+          "start_ms": 50900,
+          "end_ms": 51920
+        },
+        {
+          "word": "train",
+          "start_ms": 51920,
+          "end_ms": 51980
+        },
+        {
+          "word": "tickets,",
+          "start_ms": 51980,
+          "end_ms": 52780
+        },
+        {
+          "word": "or",
+          "start_ms": 52820,
+          "end_ms": 52840
+        },
+        {
+          "word": "payment",
+          "start_ms": 52840,
+          "end_ms": 53040
+        },
+        {
+          "word": "links.",
+          "start_ms": 53040,
+          "end_ms": 53540
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Look closely at the corners of any QR code, and you will always spot three bold nested squares.",
+      "start_ms": 54440,
+      "end_ms": 60380,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 54440,
+          "end_ms": 54580
+        },
+        {
+          "word": "closely",
+          "start_ms": 54580,
+          "end_ms": 54860
+        },
+        {
+          "word": "at",
+          "start_ms": 54860,
+          "end_ms": 55200
+        },
+        {
+          "word": "the",
+          "start_ms": 55200,
+          "end_ms": 55300
+        },
+        {
+          "word": "corners",
+          "start_ms": 55300,
+          "end_ms": 55540
+        },
+        {
+          "word": "of",
+          "start_ms": 55540,
+          "end_ms": 55860
+        },
+        {
+          "word": "any",
+          "start_ms": 55860,
+          "end_ms": 56260
+        },
+        {
+          "word": "QR",
+          "start_ms": 56340,
+          "end_ms": 56600
+        },
+        {
+          "word": "code,",
+          "start_ms": 56600,
+          "end_ms": 57120
+        },
+        {
+          "word": "and",
+          "start_ms": 57600,
+          "end_ms": 57620
+        },
+        {
+          "word": "you",
+          "start_ms": 57600,
+          "end_ms": 57640
+        },
+        {
+          "word": "will",
+          "start_ms": 57640,
+          "end_ms": 57760
+        },
+        {
+          "word": "always",
+          "start_ms": 57760,
+          "end_ms": 58080
+        },
+        {
+          "word": "spot",
+          "start_ms": 58080,
+          "end_ms": 58320
+        },
+        {
+          "word": "three",
+          "start_ms": 58320,
+          "end_ms": 58820
+        },
+        {
+          "word": "bold",
+          "start_ms": 58820,
+          "end_ms": 59200
+        },
+        {
+          "word": "nested",
+          "start_ms": 59200,
+          "end_ms": 59680
+        },
+        {
+          "word": "squares.",
+          "start_ms": 59680,
+          "end_ms": 60380
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Those three targets tell your phone's camera which way is up, how tilted the card is, and how far away you are holding it—which is why a QR code still scans cleanly even upside down or slightly crumpled on a coffee cup.",
+      "start_ms": 61120,
+      "end_ms": 73400,
+      "words": [
+        {
+          "word": "Those",
+          "start_ms": 61120,
+          "end_ms": 61180
+        },
+        {
+          "word": "three",
+          "start_ms": 61180,
+          "end_ms": 61400
+        },
+        {
+          "word": "targets",
+          "start_ms": 61400,
+          "end_ms": 61780
+        },
+        {
+          "word": "tell",
+          "start_ms": 61780,
+          "end_ms": 62080
+        },
+        {
+          "word": "your",
+          "start_ms": 62080,
+          "end_ms": 62240
+        },
+        {
+          "word": "phone's",
+          "start_ms": 62240,
+          "end_ms": 62600
+        },
+        {
+          "word": "camera",
+          "start_ms": 62600,
+          "end_ms": 62880
+        },
+        {
+          "word": "which",
+          "start_ms": 62880,
+          "end_ms": 63240
+        },
+        {
+          "word": "way",
+          "start_ms": 63240,
+          "end_ms": 63480
+        },
+        {
+          "word": "is",
+          "start_ms": 63480,
+          "end_ms": 63660
+        },
+        {
+          "word": "up,",
+          "start_ms": 63660,
+          "end_ms": 63880
+        },
+        {
+          "word": "how",
+          "start_ms": 64280,
+          "end_ms": 64320
+        },
+        {
+          "word": "tilted",
+          "start_ms": 64320,
+          "end_ms": 64660
+        },
+        {
+          "word": "the",
+          "start_ms": 64660,
+          "end_ms": 64960
+        },
+        {
+          "word": "card",
+          "start_ms": 64960,
+          "end_ms": 65200
+        },
+        {
+          "word": "is,",
+          "start_ms": 65200,
+          "end_ms": 65480
+        },
+        {
+          "word": "and",
+          "start_ms": 65480,
+          "end_ms": 65740
+        },
+        {
+          "word": "how",
+          "start_ms": 65740,
+          "end_ms": 65920
+        },
+        {
+          "word": "far",
+          "start_ms": 65920,
+          "end_ms": 66180
+        },
+        {
+          "word": "away",
+          "start_ms": 66180,
+          "end_ms": 66520
+        },
+        {
+          "word": "you",
+          "start_ms": 66520,
+          "end_ms": 66720
+        },
+        {
+          "word": "are",
+          "start_ms": 66720,
+          "end_ms": 66820
+        },
+        {
+          "word": "holding",
+          "start_ms": 66820,
+          "end_ms": 67120
+        },
+        {
+          "word": "it—which",
+          "start_ms": 67180,
+          "end_ms": 67920
+        },
+        {
+          "word": "is",
+          "start_ms": 67920,
+          "end_ms": 68040
+        },
+        {
+          "word": "why",
+          "start_ms": 68040,
+          "end_ms": 68200
+        },
+        {
+          "word": "a",
+          "start_ms": 68200,
+          "end_ms": 68340
+        },
+        {
+          "word": "QR",
+          "start_ms": 68340,
+          "end_ms": 68560
+        },
+        {
+          "word": "code",
+          "start_ms": 68580,
+          "end_ms": 69100
+        },
+        {
+          "word": "still",
+          "start_ms": 69100,
+          "end_ms": 69340
+        },
+        {
+          "word": "scans",
+          "start_ms": 69340,
+          "end_ms": 69720
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 69720,
+          "end_ms": 70240
+        },
+        {
+          "word": "even",
+          "start_ms": 70240,
+          "end_ms": 70620
+        },
+        {
+          "word": "upside",
+          "start_ms": 70620,
+          "end_ms": 70900
+        },
+        {
+          "word": "down",
+          "start_ms": 70900,
+          "end_ms": 71520
+        },
+        {
+          "word": "or",
+          "start_ms": 71520,
+          "end_ms": 71820
+        },
+        {
+          "word": "slightly",
+          "start_ms": 71820,
+          "end_ms": 72100
+        },
+        {
+          "word": "crumpled",
+          "start_ms": 72100,
+          "end_ms": 72660
+        },
+        {
+          "word": "on",
+          "start_ms": 72660,
+          "end_ms": 72820
+        },
+        {
+          "word": "a",
+          "start_ms": 72820,
+          "end_ms": 72900
+        },
+        {
+          "word": "coffee",
+          "start_ms": 72900,
+          "end_ms": 73100
+        },
+        {
+          "word": "cup.",
+          "start_ms": 73100,
+          "end_ms": 73400
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Even better, QR codes have built-in error correction: the same data is cleverly repeated in backup patterns, so a tiny splash of soup or a company logo dropped right in the centre will not break the scan.",
+      "start_ms": 74000,
+      "end_ms": 86300,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 74000,
+          "end_ms": 74160
+        },
+        {
+          "word": "better,",
+          "start_ms": 74160,
+          "end_ms": 74800
+        },
+        {
+          "word": "QR",
+          "start_ms": 74820,
+          "end_ms": 74880
+        },
+        {
+          "word": "codes",
+          "start_ms": 74880,
+          "end_ms": 75320
+        },
+        {
+          "word": "have",
+          "start_ms": 75320,
+          "end_ms": 75480
+        },
+        {
+          "word": "built-in",
+          "start_ms": 75480,
+          "end_ms": 76040
+        },
+        {
+          "word": "error",
+          "start_ms": 76040,
+          "end_ms": 76340
+        },
+        {
+          "word": "correction:",
+          "start_ms": 76340,
+          "end_ms": 77220
+        },
+        {
+          "word": "the",
+          "start_ms": 77440,
+          "end_ms": 77560
+        },
+        {
+          "word": "same",
+          "start_ms": 77680,
+          "end_ms": 77860
+        },
+        {
+          "word": "data",
+          "start_ms": 77860,
+          "end_ms": 78120
+        },
+        {
+          "word": "is",
+          "start_ms": 78120,
+          "end_ms": 78440
+        },
+        {
+          "word": "cleverly",
+          "start_ms": 78440,
+          "end_ms": 79080
+        },
+        {
+          "word": "repeated",
+          "start_ms": 79240,
+          "end_ms": 79340
+        },
+        {
+          "word": "in",
+          "start_ms": 79340,
+          "end_ms": 79700
+        },
+        {
+          "word": "backup",
+          "start_ms": 79700,
+          "end_ms": 79920
+        },
+        {
+          "word": "patterns,",
+          "start_ms": 79920,
+          "end_ms": 80480
+        },
+        {
+          "word": "so",
+          "start_ms": 81000,
+          "end_ms": 81100
+        },
+        {
+          "word": "a",
+          "start_ms": 81100,
+          "end_ms": 81280
+        },
+        {
+          "word": "tiny",
+          "start_ms": 81280,
+          "end_ms": 81540
+        },
+        {
+          "word": "splash",
+          "start_ms": 81540,
+          "end_ms": 81920
+        },
+        {
+          "word": "of",
+          "start_ms": 81920,
+          "end_ms": 82180
+        },
+        {
+          "word": "soup",
+          "start_ms": 82180,
+          "end_ms": 82380
+        },
+        {
+          "word": "or",
+          "start_ms": 82380,
+          "end_ms": 82800
+        },
+        {
+          "word": "a",
+          "start_ms": 82820,
+          "end_ms": 82920
+        },
+        {
+          "word": "company",
+          "start_ms": 83120,
+          "end_ms": 83220
+        },
+        {
+          "word": "logo",
+          "start_ms": 83220,
+          "end_ms": 83540
+        },
+        {
+          "word": "dropped",
+          "start_ms": 83540,
+          "end_ms": 83880
+        },
+        {
+          "word": "right",
+          "start_ms": 83880,
+          "end_ms": 84320
+        },
+        {
+          "word": "in",
+          "start_ms": 84320,
+          "end_ms": 84500
+        },
+        {
+          "word": "the",
+          "start_ms": 84500,
+          "end_ms": 84540
+        },
+        {
+          "word": "centre",
+          "start_ms": 84540,
+          "end_ms": 84860
+        },
+        {
+          "word": "will",
+          "start_ms": 84860,
+          "end_ms": 85180
+        },
+        {
+          "word": "not",
+          "start_ms": 85180,
+          "end_ms": 85460
+        },
+        {
+          "word": "break",
+          "start_ms": 85460,
+          "end_ms": 85880
+        },
+        {
+          "word": "the",
+          "start_ms": 85940,
+          "end_ms": 86040
+        },
+        {
+          "word": "scan.",
+          "start_ms": 86040,
+          "end_ms": 86300
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Still, one smart habit is worth keeping.",
+      "start_ms": 87200,
+      "end_ms": 89190,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 87200,
+          "end_ms": 87480
+        },
+        {
+          "word": "one",
+          "start_ms": 87660,
+          "end_ms": 87680
+        },
+        {
+          "word": "smart",
+          "start_ms": 87680,
+          "end_ms": 87900
+        },
+        {
+          "word": "habit",
+          "start_ms": 87900,
+          "end_ms": 88260
+        },
+        {
+          "word": "is",
+          "start_ms": 88260,
+          "end_ms": 88480
+        },
+        {
+          "word": "worth",
+          "start_ms": 88480,
+          "end_ms": 88640
+        },
+        {
+          "word": "keeping.",
+          "start_ms": 88640,
+          "end_ms": 89190
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "A QR code is simply a shortcut—it cannot tell you by sight where it leads.",
+      "start_ms": 89660,
+      "end_ms": 93920,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 89660,
+          "end_ms": 89680
+        },
+        {
+          "word": "QR",
+          "start_ms": 89660,
+          "end_ms": 89800
+        },
+        {
+          "word": "code",
+          "start_ms": 89800,
+          "end_ms": 90220
+        },
+        {
+          "word": "is",
+          "start_ms": 90220,
+          "end_ms": 90400
+        },
+        {
+          "word": "simply",
+          "start_ms": 90400,
+          "end_ms": 90700
+        },
+        {
+          "word": "a",
+          "start_ms": 90700,
+          "end_ms": 90920
+        },
+        {
+          "word": "shortcut—it",
+          "start_ms": 90920,
+          "end_ms": 91470
+        },
+        {
+          "word": "cannot",
+          "start_ms": 91880,
+          "end_ms": 92100
+        },
+        {
+          "word": "tell",
+          "start_ms": 92100,
+          "end_ms": 92420
+        },
+        {
+          "word": "you",
+          "start_ms": 92420,
+          "end_ms": 92580
+        },
+        {
+          "word": "by",
+          "start_ms": 92580,
+          "end_ms": 92740
+        },
+        {
+          "word": "sight",
+          "start_ms": 92740,
+          "end_ms": 93120
+        },
+        {
+          "word": "where",
+          "start_ms": 93120,
+          "end_ms": 93500
+        },
+        {
+          "word": "it",
+          "start_ms": 93500,
+          "end_ms": 93620
+        },
+        {
+          "word": "leads.",
+          "start_ms": 93620,
+          "end_ms": 93920
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Before tapping a link on a street poster or a public sign, glance at the web address preview on your screen, just to be sure the shortcut is taking you somewhere you actually trust.",
+      "start_ms": 94640,
+      "end_ms": 103820,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 94640,
+          "end_ms": 94840
+        },
+        {
+          "word": "tapping",
+          "start_ms": 94840,
+          "end_ms": 95220
+        },
+        {
+          "word": "a",
+          "start_ms": 95220,
+          "end_ms": 95420
+        },
+        {
+          "word": "link",
+          "start_ms": 95420,
+          "end_ms": 95600
+        },
+        {
+          "word": "on",
+          "start_ms": 95600,
+          "end_ms": 95820
+        },
+        {
+          "word": "a",
+          "start_ms": 95820,
+          "end_ms": 95920
+        },
+        {
+          "word": "street",
+          "start_ms": 95920,
+          "end_ms": 96120
+        },
+        {
+          "word": "poster",
+          "start_ms": 96120,
+          "end_ms": 96520
+        },
+        {
+          "word": "or",
+          "start_ms": 96520,
+          "end_ms": 96900
+        },
+        {
+          "word": "a",
+          "start_ms": 96900,
+          "end_ms": 97000
+        },
+        {
+          "word": "public",
+          "start_ms": 97000,
+          "end_ms": 97200
+        },
+        {
+          "word": "sign,",
+          "start_ms": 97200,
+          "end_ms": 97700
+        },
+        {
+          "word": "glance",
+          "start_ms": 98140,
+          "end_ms": 98220
+        },
+        {
+          "word": "at",
+          "start_ms": 98220,
+          "end_ms": 98580
+        },
+        {
+          "word": "the",
+          "start_ms": 98580,
+          "end_ms": 98680
+        },
+        {
+          "word": "web",
+          "start_ms": 98680,
+          "end_ms": 98860
+        },
+        {
+          "word": "address",
+          "start_ms": 98860,
+          "end_ms": 99160
+        },
+        {
+          "word": "preview",
+          "start_ms": 99160,
+          "end_ms": 99500
+        },
+        {
+          "word": "on",
+          "start_ms": 99500,
+          "end_ms": 99940
+        },
+        {
+          "word": "your",
+          "start_ms": 99940,
+          "end_ms": 100080
+        },
+        {
+          "word": "screen,",
+          "start_ms": 100080,
+          "end_ms": 100540
+        },
+        {
+          "word": "just",
+          "start_ms": 100940,
+          "end_ms": 101040
+        },
+        {
+          "word": "to",
+          "start_ms": 101040,
+          "end_ms": 101220
+        },
+        {
+          "word": "be",
+          "start_ms": 101220,
+          "end_ms": 101320
+        },
+        {
+          "word": "sure",
+          "start_ms": 101320,
+          "end_ms": 101520
+        },
+        {
+          "word": "the",
+          "start_ms": 101520,
+          "end_ms": 101660
+        },
+        {
+          "word": "shortcut",
+          "start_ms": 101660,
+          "end_ms": 101940
+        },
+        {
+          "word": "is",
+          "start_ms": 101940,
+          "end_ms": 102240
+        },
+        {
+          "word": "taking",
+          "start_ms": 102240,
+          "end_ms": 102500
+        },
+        {
+          "word": "you",
+          "start_ms": 102540,
+          "end_ms": 102680
+        },
+        {
+          "word": "somewhere",
+          "start_ms": 102680,
+          "end_ms": 102900
+        },
+        {
+          "word": "you",
+          "start_ms": 102900,
+          "end_ms": 103300
+        },
+        {
+          "word": "actually",
+          "start_ms": 103300,
+          "end_ms": 103620
+        },
+        {
+          "word": "trust.",
+          "start_ms": 103620,
+          "end_ms": 103820
+        }
+      ]
+    }
+  ]
+}

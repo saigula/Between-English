@@ -1,0 +1,3660 @@
+{
+  "article_id": "C09-14",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "3b0afa43f4fcae3de6333f7fb9a9c79d31c0735cb0db5eac77e79c4272932c74",
+  "duration_ms": 285520,
+  "input_lufs": -19.3,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 31,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Slipper Cinderella Left Behind",
+      "start_ms": 40,
+      "end_ms": 2220,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40,
+          "end_ms": 60
+        },
+        {
+          "word": "Slipper",
+          "start_ms": 60,
+          "end_ms": 420
+        },
+        {
+          "word": "Cinderella",
+          "start_ms": 420,
+          "end_ms": 1380
+        },
+        {
+          "word": "Left",
+          "start_ms": 1380,
+          "end_ms": 1820
+        },
+        {
+          "word": "Behind",
+          "start_ms": 1820,
+          "end_ms": 2220
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Almost every child on Earth knows the sparkle of Cinderella: a pumpkin swelling into a golden coach, mice transformed into prancing white horses, and a ragged kitchen girl dancing in a shimmering gown until the midnight clock booms twelve.",
+      "start_ms": 3560,
+      "end_ms": 20220,
+      "words": [
+        {
+          "word": "Almost",
+          "start_ms": 3560,
+          "end_ms": 3660
+        },
+        {
+          "word": "every",
+          "start_ms": 3660,
+          "end_ms": 4180
+        },
+        {
+          "word": "child",
+          "start_ms": 4180,
+          "end_ms": 4800
+        },
+        {
+          "word": "on",
+          "start_ms": 4800,
+          "end_ms": 5020
+        },
+        {
+          "word": "Earth",
+          "start_ms": 5020,
+          "end_ms": 5280
+        },
+        {
+          "word": "knows",
+          "start_ms": 5280,
+          "end_ms": 5800
+        },
+        {
+          "word": "the",
+          "start_ms": 5800,
+          "end_ms": 6120
+        },
+        {
+          "word": "sparkle",
+          "start_ms": 6120,
+          "end_ms": 6780
+        },
+        {
+          "word": "of",
+          "start_ms": 6780,
+          "end_ms": 6980
+        },
+        {
+          "word": "Cinderella:",
+          "start_ms": 6980,
+          "end_ms": 7700
+        },
+        {
+          "word": "a",
+          "start_ms": 8260,
+          "end_ms": 8360
+        },
+        {
+          "word": "pumpkin",
+          "start_ms": 8360,
+          "end_ms": 8620
+        },
+        {
+          "word": "swelling",
+          "start_ms": 8620,
+          "end_ms": 9220
+        },
+        {
+          "word": "into",
+          "start_ms": 9220,
+          "end_ms": 9800
+        },
+        {
+          "word": "a",
+          "start_ms": 9800,
+          "end_ms": 9940
+        },
+        {
+          "word": "golden",
+          "start_ms": 9940,
+          "end_ms": 10160
+        },
+        {
+          "word": "coach,",
+          "start_ms": 10160,
+          "end_ms": 10810
+        },
+        {
+          "word": "mice",
+          "start_ms": 11260,
+          "end_ms": 11500
+        },
+        {
+          "word": "transformed",
+          "start_ms": 11500,
+          "end_ms": 11940
+        },
+        {
+          "word": "into",
+          "start_ms": 11940,
+          "end_ms": 12620
+        },
+        {
+          "word": "prancing",
+          "start_ms": 12620,
+          "end_ms": 13140
+        },
+        {
+          "word": "white",
+          "start_ms": 13140,
+          "end_ms": 13500
+        },
+        {
+          "word": "horses,",
+          "start_ms": 13500,
+          "end_ms": 14220
+        },
+        {
+          "word": "and",
+          "start_ms": 14680,
+          "end_ms": 14780
+        },
+        {
+          "word": "a",
+          "start_ms": 14780,
+          "end_ms": 14920
+        },
+        {
+          "word": "ragged",
+          "start_ms": 14920,
+          "end_ms": 15300
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 15300,
+          "end_ms": 15580
+        },
+        {
+          "word": "girl",
+          "start_ms": 15580,
+          "end_ms": 15960
+        },
+        {
+          "word": "dancing",
+          "start_ms": 15960,
+          "end_ms": 16500
+        },
+        {
+          "word": "in",
+          "start_ms": 16500,
+          "end_ms": 16960
+        },
+        {
+          "word": "a",
+          "start_ms": 16960,
+          "end_ms": 17040
+        },
+        {
+          "word": "shimmering",
+          "start_ms": 17040,
+          "end_ms": 17560
+        },
+        {
+          "word": "gown",
+          "start_ms": 17560,
+          "end_ms": 17780
+        },
+        {
+          "word": "until",
+          "start_ms": 17780,
+          "end_ms": 18280
+        },
+        {
+          "word": "the",
+          "start_ms": 18280,
+          "end_ms": 18440
+        },
+        {
+          "word": "midnight",
+          "start_ms": 18440,
+          "end_ms": 18700
+        },
+        {
+          "word": "clock",
+          "start_ms": 18700,
+          "end_ms": 19240
+        },
+        {
+          "word": "booms",
+          "start_ms": 19240,
+          "end_ms": 19860
+        },
+        {
+          "word": "twelve.",
+          "start_ms": 19860,
+          "end_ms": 20220
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Yet strip away the glittering magic for a moment, and notice the single tiny object that actually holds the whole story together: one left-behind slipper sitting quietly on a stone palace stair.",
+      "start_ms": 21280,
+      "end_ms": 34660,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 21280,
+          "end_ms": 21380
+        },
+        {
+          "word": "strip",
+          "start_ms": 21380,
+          "end_ms": 21800
+        },
+        {
+          "word": "away",
+          "start_ms": 21800,
+          "end_ms": 22180
+        },
+        {
+          "word": "the",
+          "start_ms": 22180,
+          "end_ms": 22320
+        },
+        {
+          "word": "glittering",
+          "start_ms": 22320,
+          "end_ms": 22720
+        },
+        {
+          "word": "magic",
+          "start_ms": 22720,
+          "end_ms": 22900
+        },
+        {
+          "word": "for",
+          "start_ms": 22900,
+          "end_ms": 23220
+        },
+        {
+          "word": "a",
+          "start_ms": 23220,
+          "end_ms": 23300
+        },
+        {
+          "word": "moment,",
+          "start_ms": 23300,
+          "end_ms": 23660
+        },
+        {
+          "word": "and",
+          "start_ms": 24160,
+          "end_ms": 24260
+        },
+        {
+          "word": "notice",
+          "start_ms": 24260,
+          "end_ms": 24500
+        },
+        {
+          "word": "the",
+          "start_ms": 24500,
+          "end_ms": 24960
+        },
+        {
+          "word": "single",
+          "start_ms": 24960,
+          "end_ms": 25300
+        },
+        {
+          "word": "tiny",
+          "start_ms": 25300,
+          "end_ms": 25840
+        },
+        {
+          "word": "object",
+          "start_ms": 25840,
+          "end_ms": 26320
+        },
+        {
+          "word": "that",
+          "start_ms": 26320,
+          "end_ms": 26840
+        },
+        {
+          "word": "actually",
+          "start_ms": 26980,
+          "end_ms": 27240
+        },
+        {
+          "word": "holds",
+          "start_ms": 27240,
+          "end_ms": 27640
+        },
+        {
+          "word": "the",
+          "start_ms": 27640,
+          "end_ms": 27900
+        },
+        {
+          "word": "whole",
+          "start_ms": 27900,
+          "end_ms": 28120
+        },
+        {
+          "word": "story",
+          "start_ms": 28120,
+          "end_ms": 28480
+        },
+        {
+          "word": "together:",
+          "start_ms": 28480,
+          "end_ms": 29060
+        },
+        {
+          "word": "one",
+          "start_ms": 30180,
+          "end_ms": 30240
+        },
+        {
+          "word": "left-behind",
+          "start_ms": 30240,
+          "end_ms": 31180
+        },
+        {
+          "word": "slipper",
+          "start_ms": 31180,
+          "end_ms": 31600
+        },
+        {
+          "word": "sitting",
+          "start_ms": 31600,
+          "end_ms": 32280
+        },
+        {
+          "word": "quietly",
+          "start_ms": 32280,
+          "end_ms": 32740
+        },
+        {
+          "word": "on",
+          "start_ms": 32740,
+          "end_ms": 33280
+        },
+        {
+          "word": "a",
+          "start_ms": 33280,
+          "end_ms": 33400
+        },
+        {
+          "word": "stone",
+          "start_ms": 33400,
+          "end_ms": 33660
+        },
+        {
+          "word": "palace",
+          "start_ms": 33660,
+          "end_ms": 34000
+        },
+        {
+          "word": "stair.",
+          "start_ms": 34000,
+          "end_ms": 34660
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Wait—why a shoe, of all things?",
+      "start_ms": 36100,
+      "end_ms": 38140,
+      "words": [
+        {
+          "word": "Wait—why",
+          "start_ms": 36100,
+          "end_ms": 36800
+        },
+        {
+          "word": "a",
+          "start_ms": 36800,
+          "end_ms": 37020
+        },
+        {
+          "word": "shoe,",
+          "start_ms": 37020,
+          "end_ms": 37580
+        },
+        {
+          "word": "of",
+          "start_ms": 37700,
+          "end_ms": 37720
+        },
+        {
+          "word": "all",
+          "start_ms": 37720,
+          "end_ms": 37860
+        },
+        {
+          "word": "things?",
+          "start_ms": 37860,
+          "end_ms": 38140
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Why didn't Cinderella drop a diamond bracelet, a silk handkerchief, or a signed silver comb?",
+      "start_ms": 38780,
+      "end_ms": 44300,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 38780,
+          "end_ms": 38940
+        },
+        {
+          "word": "didn't",
+          "start_ms": 38940,
+          "end_ms": 39180
+        },
+        {
+          "word": "Cinderella",
+          "start_ms": 39180,
+          "end_ms": 39420
+        },
+        {
+          "word": "drop",
+          "start_ms": 39420,
+          "end_ms": 39920
+        },
+        {
+          "word": "a",
+          "start_ms": 39920,
+          "end_ms": 40140
+        },
+        {
+          "word": "diamond",
+          "start_ms": 40140,
+          "end_ms": 40340
+        },
+        {
+          "word": "bracelet,",
+          "start_ms": 40340,
+          "end_ms": 40940
+        },
+        {
+          "word": "a",
+          "start_ms": 41380,
+          "end_ms": 41460
+        },
+        {
+          "word": "silk",
+          "start_ms": 41460,
+          "end_ms": 41640
+        },
+        {
+          "word": "handkerchief,",
+          "start_ms": 41640,
+          "end_ms": 42090
+        },
+        {
+          "word": "or",
+          "start_ms": 42800,
+          "end_ms": 42960
+        },
+        {
+          "word": "a",
+          "start_ms": 42960,
+          "end_ms": 43180
+        },
+        {
+          "word": "signed",
+          "start_ms": 43180,
+          "end_ms": 43540
+        },
+        {
+          "word": "silver",
+          "start_ms": 43540,
+          "end_ms": 43860
+        },
+        {
+          "word": "comb?",
+          "start_ms": 43860,
+          "end_ms": 44300
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Look closer, and that solitary slipper turns out to be one of storytelling's cleverest inventions.",
+      "start_ms": 45180,
+      "end_ms": 51340,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 45180,
+          "end_ms": 45320
+        },
+        {
+          "word": "closer,",
+          "start_ms": 45320,
+          "end_ms": 45940
+        },
+        {
+          "word": "and",
+          "start_ms": 46280,
+          "end_ms": 46380
+        },
+        {
+          "word": "that",
+          "start_ms": 46380,
+          "end_ms": 46500
+        },
+        {
+          "word": "solitary",
+          "start_ms": 46500,
+          "end_ms": 46840
+        },
+        {
+          "word": "slipper",
+          "start_ms": 46840,
+          "end_ms": 47480
+        },
+        {
+          "word": "turns",
+          "start_ms": 47480,
+          "end_ms": 47820
+        },
+        {
+          "word": "out",
+          "start_ms": 47820,
+          "end_ms": 48060
+        },
+        {
+          "word": "to",
+          "start_ms": 48060,
+          "end_ms": 48260
+        },
+        {
+          "word": "be",
+          "start_ms": 48260,
+          "end_ms": 48420
+        },
+        {
+          "word": "one",
+          "start_ms": 48420,
+          "end_ms": 48800
+        },
+        {
+          "word": "of",
+          "start_ms": 48800,
+          "end_ms": 48900
+        },
+        {
+          "word": "storytelling's",
+          "start_ms": 48900,
+          "end_ms": 49820
+        },
+        {
+          "word": "cleverest",
+          "start_ms": 49820,
+          "end_ms": 50500
+        },
+        {
+          "word": "inventions.",
+          "start_ms": 50500,
+          "end_ms": 51340
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Start with where the tale came from.",
+      "start_ms": 52360,
+      "end_ms": 53960,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 52360,
+          "end_ms": 52580
+        },
+        {
+          "word": "with",
+          "start_ms": 52580,
+          "end_ms": 52880
+        },
+        {
+          "word": "where",
+          "start_ms": 52880,
+          "end_ms": 53180
+        },
+        {
+          "word": "the",
+          "start_ms": 53180,
+          "end_ms": 53340
+        },
+        {
+          "word": "tale",
+          "start_ms": 53340,
+          "end_ms": 53520
+        },
+        {
+          "word": "came",
+          "start_ms": 53640,
+          "end_ms": 53740
+        },
+        {
+          "word": "from.",
+          "start_ms": 53740,
+          "end_ms": 53960
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Most people picture Walt Disney's famous 1950 blue gown and clear glass slipper—adapted from French writer Charles Perrault's 1697 version, Cendrillon.",
+      "start_ms": 54880,
+      "end_ms": 64820,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 54880,
+          "end_ms": 55080
+        },
+        {
+          "word": "people",
+          "start_ms": 55080,
+          "end_ms": 55240
+        },
+        {
+          "word": "picture",
+          "start_ms": 55240,
+          "end_ms": 55760
+        },
+        {
+          "word": "Walt",
+          "start_ms": 55760,
+          "end_ms": 56020
+        },
+        {
+          "word": "Disney's",
+          "start_ms": 56020,
+          "end_ms": 56600
+        },
+        {
+          "word": "famous",
+          "start_ms": 56600,
+          "end_ms": 56820
+        },
+        {
+          "word": "1950",
+          "start_ms": 56820,
+          "end_ms": 57520
+        },
+        {
+          "word": "blue",
+          "start_ms": 57520,
+          "end_ms": 58200
+        },
+        {
+          "word": "gown",
+          "start_ms": 58200,
+          "end_ms": 58560
+        },
+        {
+          "word": "and",
+          "start_ms": 58560,
+          "end_ms": 58840
+        },
+        {
+          "word": "clear",
+          "start_ms": 58840,
+          "end_ms": 59100
+        },
+        {
+          "word": "glass",
+          "start_ms": 59220,
+          "end_ms": 59420
+        },
+        {
+          "word": "slipper—adapted",
+          "start_ms": 59420,
+          "end_ms": 60780
+        },
+        {
+          "word": "from",
+          "start_ms": 60780,
+          "end_ms": 60940
+        },
+        {
+          "word": "French",
+          "start_ms": 60940,
+          "end_ms": 61120
+        },
+        {
+          "word": "writer",
+          "start_ms": 61120,
+          "end_ms": 61440
+        },
+        {
+          "word": "Charles",
+          "start_ms": 61440,
+          "end_ms": 61960
+        },
+        {
+          "word": "Perrault's",
+          "start_ms": 61960,
+          "end_ms": 62540
+        },
+        {
+          "word": "1697",
+          "start_ms": 62540,
+          "end_ms": 63280
+        },
+        {
+          "word": "version,",
+          "start_ms": 63280,
+          "end_ms": 64340
+        },
+        {
+          "word": "Cendrillon.",
+          "start_ms": 64340,
+          "end_ms": 64820
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Yet scholars of folklore have traced hundreds of Cinderella variants stretching across nearly every continent and back more than a thousand years: from the ancient Greco-Egyptian story of Rhodopis (whose gilded sandal was carried by an eagle straight into a pharaoh's lap) to the ninth-century Chinese Tang dynasty tale of Ye Xian, whose delicate golden shoe woven with kingfisher feathers fit no other foot in the entire kingdom.",
+      "start_ms": 65540,
+      "end_ms": 91380,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 65540,
+          "end_ms": 65560
+        },
+        {
+          "word": "scholars",
+          "start_ms": 65560,
+          "end_ms": 66120
+        },
+        {
+          "word": "of",
+          "start_ms": 66120,
+          "end_ms": 66520
+        },
+        {
+          "word": "folklore",
+          "start_ms": 66520,
+          "end_ms": 66740
+        },
+        {
+          "word": "have",
+          "start_ms": 66740,
+          "end_ms": 67080
+        },
+        {
+          "word": "traced",
+          "start_ms": 67080,
+          "end_ms": 67320
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 67320,
+          "end_ms": 67940
+        },
+        {
+          "word": "of",
+          "start_ms": 67940,
+          "end_ms": 68200
+        },
+        {
+          "word": "Cinderella",
+          "start_ms": 68200,
+          "end_ms": 68460
+        },
+        {
+          "word": "variants",
+          "start_ms": 68460,
+          "end_ms": 68900
+        },
+        {
+          "word": "stretching",
+          "start_ms": 68900,
+          "end_ms": 69460
+        },
+        {
+          "word": "across",
+          "start_ms": 69460,
+          "end_ms": 69960
+        },
+        {
+          "word": "nearly",
+          "start_ms": 69960,
+          "end_ms": 70320
+        },
+        {
+          "word": "every",
+          "start_ms": 70320,
+          "end_ms": 70760
+        },
+        {
+          "word": "continent",
+          "start_ms": 70760,
+          "end_ms": 71180
+        },
+        {
+          "word": "and",
+          "start_ms": 71760,
+          "end_ms": 71860
+        },
+        {
+          "word": "back",
+          "start_ms": 71860,
+          "end_ms": 72060
+        },
+        {
+          "word": "more",
+          "start_ms": 72060,
+          "end_ms": 72400
+        },
+        {
+          "word": "than",
+          "start_ms": 72400,
+          "end_ms": 72560
+        },
+        {
+          "word": "a",
+          "start_ms": 72560,
+          "end_ms": 72700
+        },
+        {
+          "word": "thousand",
+          "start_ms": 72700,
+          "end_ms": 73060
+        },
+        {
+          "word": "years:",
+          "start_ms": 73060,
+          "end_ms": 73660
+        },
+        {
+          "word": "from",
+          "start_ms": 74100,
+          "end_ms": 74160
+        },
+        {
+          "word": "the",
+          "start_ms": 74160,
+          "end_ms": 74340
+        },
+        {
+          "word": "ancient",
+          "start_ms": 74340,
+          "end_ms": 74680
+        },
+        {
+          "word": "Greco-Egyptian",
+          "start_ms": 74680,
+          "end_ms": 75780
+        },
+        {
+          "word": "story",
+          "start_ms": 75780,
+          "end_ms": 76000
+        },
+        {
+          "word": "of",
+          "start_ms": 76000,
+          "end_ms": 76260
+        },
+        {
+          "word": "Rhodopis",
+          "start_ms": 76260,
+          "end_ms": 76820
+        },
+        {
+          "word": "(whose",
+          "start_ms": 76820,
+          "end_ms": 77300
+        },
+        {
+          "word": "gilded",
+          "start_ms": 77300,
+          "end_ms": 77700
+        },
+        {
+          "word": "sandal",
+          "start_ms": 77700,
+          "end_ms": 78160
+        },
+        {
+          "word": "was",
+          "start_ms": 78160,
+          "end_ms": 78280
+        },
+        {
+          "word": "carried",
+          "start_ms": 78280,
+          "end_ms": 78540
+        },
+        {
+          "word": "by",
+          "start_ms": 78540,
+          "end_ms": 78840
+        },
+        {
+          "word": "an",
+          "start_ms": 78840,
+          "end_ms": 78960
+        },
+        {
+          "word": "eagle",
+          "start_ms": 78960,
+          "end_ms": 79200
+        },
+        {
+          "word": "straight",
+          "start_ms": 79200,
+          "end_ms": 79600
+        },
+        {
+          "word": "into",
+          "start_ms": 79600,
+          "end_ms": 80060
+        },
+        {
+          "word": "a",
+          "start_ms": 80060,
+          "end_ms": 80160
+        },
+        {
+          "word": "pharaoh's",
+          "start_ms": 80160,
+          "end_ms": 80560
+        },
+        {
+          "word": "lap)",
+          "start_ms": 80560,
+          "end_ms": 80840
+        },
+        {
+          "word": "to",
+          "start_ms": 81440,
+          "end_ms": 81540
+        },
+        {
+          "word": "the",
+          "start_ms": 81540,
+          "end_ms": 81760
+        },
+        {
+          "word": "ninth-century",
+          "start_ms": 81760,
+          "end_ms": 82400
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 82400,
+          "end_ms": 82920
+        },
+        {
+          "word": "Tang",
+          "start_ms": 82920,
+          "end_ms": 83120
+        },
+        {
+          "word": "dynasty",
+          "start_ms": 83120,
+          "end_ms": 83520
+        },
+        {
+          "word": "tale",
+          "start_ms": 83520,
+          "end_ms": 83900
+        },
+        {
+          "word": "of",
+          "start_ms": 83900,
+          "end_ms": 84180
+        },
+        {
+          "word": "Ye",
+          "start_ms": 84180,
+          "end_ms": 84300
+        },
+        {
+          "word": "Xian,",
+          "start_ms": 84300,
+          "end_ms": 84900
+        },
+        {
+          "word": "whose",
+          "start_ms": 85280,
+          "end_ms": 85400
+        },
+        {
+          "word": "delicate",
+          "start_ms": 85400,
+          "end_ms": 85660
+        },
+        {
+          "word": "golden",
+          "start_ms": 85820,
+          "end_ms": 86220
+        },
+        {
+          "word": "shoe",
+          "start_ms": 86220,
+          "end_ms": 86520
+        },
+        {
+          "word": "woven",
+          "start_ms": 86520,
+          "end_ms": 87080
+        },
+        {
+          "word": "with",
+          "start_ms": 87080,
+          "end_ms": 87480
+        },
+        {
+          "word": "kingfisher",
+          "start_ms": 87480,
+          "end_ms": 88020
+        },
+        {
+          "word": "feathers",
+          "start_ms": 88020,
+          "end_ms": 88340
+        },
+        {
+          "word": "fit",
+          "start_ms": 88880,
+          "end_ms": 88980
+        },
+        {
+          "word": "no",
+          "start_ms": 88980,
+          "end_ms": 89340
+        },
+        {
+          "word": "other",
+          "start_ms": 89340,
+          "end_ms": 89720
+        },
+        {
+          "word": "foot",
+          "start_ms": 89720,
+          "end_ms": 90040
+        },
+        {
+          "word": "in",
+          "start_ms": 90040,
+          "end_ms": 90260
+        },
+        {
+          "word": "the",
+          "start_ms": 90260,
+          "end_ms": 90340
+        },
+        {
+          "word": "entire",
+          "start_ms": 90340,
+          "end_ms": 90580
+        },
+        {
+          "word": "kingdom.",
+          "start_ms": 90580,
+          "end_ms": 91380
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Now picture the frantic midnight moment at the palace ball.",
+      "start_ms": 92080,
+      "end_ms": 95000,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 92080,
+          "end_ms": 92160
+        },
+        {
+          "word": "picture",
+          "start_ms": 92160,
+          "end_ms": 92500
+        },
+        {
+          "word": "the",
+          "start_ms": 92500,
+          "end_ms": 92740
+        },
+        {
+          "word": "frantic",
+          "start_ms": 92740,
+          "end_ms": 93040
+        },
+        {
+          "word": "midnight",
+          "start_ms": 93040,
+          "end_ms": 93320
+        },
+        {
+          "word": "moment",
+          "start_ms": 93320,
+          "end_ms": 93780
+        },
+        {
+          "word": "at",
+          "start_ms": 93780,
+          "end_ms": 94000
+        },
+        {
+          "word": "the",
+          "start_ms": 94000,
+          "end_ms": 94080
+        },
+        {
+          "word": "palace",
+          "start_ms": 94080,
+          "end_ms": 94300
+        },
+        {
+          "word": "ball.",
+          "start_ms": 94300,
+          "end_ms": 95000
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "All evening, Cinderella—treated as a silent hearth-sweeper by her cruel stepmother and stepsisters—has been seen for who she truly is: warm, quick-witted, graceful, and completely unbothered by court gossip.",
+      "start_ms": 95420,
+      "end_ms": 109320,
+      "words": [
+        {
+          "word": "All",
+          "start_ms": 95420,
+          "end_ms": 95500
+        },
+        {
+          "word": "evening,",
+          "start_ms": 95500,
+          "end_ms": 95940
+        },
+        {
+          "word": "Cinderella—treated",
+          "start_ms": 96220,
+          "end_ms": 97060
+        },
+        {
+          "word": "as",
+          "start_ms": 97060,
+          "end_ms": 97420
+        },
+        {
+          "word": "a",
+          "start_ms": 97420,
+          "end_ms": 97540
+        },
+        {
+          "word": "silent",
+          "start_ms": 97540,
+          "end_ms": 97880
+        },
+        {
+          "word": "hearth-sweeper",
+          "start_ms": 97880,
+          "end_ms": 98660
+        },
+        {
+          "word": "by",
+          "start_ms": 98660,
+          "end_ms": 98900
+        },
+        {
+          "word": "her",
+          "start_ms": 98900,
+          "end_ms": 99040
+        },
+        {
+          "word": "cruel",
+          "start_ms": 99040,
+          "end_ms": 99320
+        },
+        {
+          "word": "stepmother",
+          "start_ms": 99320,
+          "end_ms": 99880
+        },
+        {
+          "word": "and",
+          "start_ms": 99880,
+          "end_ms": 100080
+        },
+        {
+          "word": "stepsisters—has",
+          "start_ms": 100080,
+          "end_ms": 101420
+        },
+        {
+          "word": "been",
+          "start_ms": 101420,
+          "end_ms": 101580
+        },
+        {
+          "word": "seen",
+          "start_ms": 101580,
+          "end_ms": 101860
+        },
+        {
+          "word": "for",
+          "start_ms": 101860,
+          "end_ms": 102180
+        },
+        {
+          "word": "who",
+          "start_ms": 102180,
+          "end_ms": 102380
+        },
+        {
+          "word": "she",
+          "start_ms": 102380,
+          "end_ms": 102600
+        },
+        {
+          "word": "truly",
+          "start_ms": 102600,
+          "end_ms": 102940
+        },
+        {
+          "word": "is:",
+          "start_ms": 102940,
+          "end_ms": 103400
+        },
+        {
+          "word": "warm,",
+          "start_ms": 104160,
+          "end_ms": 104540
+        },
+        {
+          "word": "quick-witted,",
+          "start_ms": 104800,
+          "end_ms": 105420
+        },
+        {
+          "word": "graceful,",
+          "start_ms": 105720,
+          "end_ms": 106240
+        },
+        {
+          "word": "and",
+          "start_ms": 106580,
+          "end_ms": 106680
+        },
+        {
+          "word": "completely",
+          "start_ms": 106680,
+          "end_ms": 107120
+        },
+        {
+          "word": "unbothered",
+          "start_ms": 107120,
+          "end_ms": 107840
+        },
+        {
+          "word": "by",
+          "start_ms": 107840,
+          "end_ms": 108020
+        },
+        {
+          "word": "court",
+          "start_ms": 108020,
+          "end_ms": 108220
+        },
+        {
+          "word": "gossip.",
+          "start_ms": 108220,
+          "end_ms": 109320
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Yet as the first deep stroke of midnight echoes across the ballroom, the spell begins to unravel.",
+      "start_ms": 109520,
+      "end_ms": 115330,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 109520,
+          "end_ms": 109600
+        },
+        {
+          "word": "as",
+          "start_ms": 109600,
+          "end_ms": 110080
+        },
+        {
+          "word": "the",
+          "start_ms": 110080,
+          "end_ms": 110220
+        },
+        {
+          "word": "first",
+          "start_ms": 110220,
+          "end_ms": 110500
+        },
+        {
+          "word": "deep",
+          "start_ms": 110500,
+          "end_ms": 110920
+        },
+        {
+          "word": "stroke",
+          "start_ms": 110920,
+          "end_ms": 111280
+        },
+        {
+          "word": "of",
+          "start_ms": 111280,
+          "end_ms": 111500
+        },
+        {
+          "word": "midnight",
+          "start_ms": 111500,
+          "end_ms": 111680
+        },
+        {
+          "word": "echoes",
+          "start_ms": 111680,
+          "end_ms": 112220
+        },
+        {
+          "word": "across",
+          "start_ms": 112220,
+          "end_ms": 112580
+        },
+        {
+          "word": "the",
+          "start_ms": 112580,
+          "end_ms": 112820
+        },
+        {
+          "word": "ballroom,",
+          "start_ms": 112820,
+          "end_ms": 113340
+        },
+        {
+          "word": "the",
+          "start_ms": 113800,
+          "end_ms": 113820
+        },
+        {
+          "word": "spell",
+          "start_ms": 114040,
+          "end_ms": 114140
+        },
+        {
+          "word": "begins",
+          "start_ms": 114140,
+          "end_ms": 114560
+        },
+        {
+          "word": "to",
+          "start_ms": 114560,
+          "end_ms": 114780
+        },
+        {
+          "word": "unravel.",
+          "start_ms": 114780,
+          "end_ms": 115330
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Running breathlessly down the grand marble steps before her silk gown dissolves back into ashes and rags, she loses her footing for half a second—and one gleaming glass slipper slips cleanly off her heel.",
+      "start_ms": 116060,
+      "end_ms": 127280,
+      "words": [
+        {
+          "word": "Running",
+          "start_ms": 116060,
+          "end_ms": 116220
+        },
+        {
+          "word": "breathlessly",
+          "start_ms": 116220,
+          "end_ms": 116780
+        },
+        {
+          "word": "down",
+          "start_ms": 116780,
+          "end_ms": 117080
+        },
+        {
+          "word": "the",
+          "start_ms": 117080,
+          "end_ms": 117220
+        },
+        {
+          "word": "grand",
+          "start_ms": 117220,
+          "end_ms": 117440
+        },
+        {
+          "word": "marble",
+          "start_ms": 117440,
+          "end_ms": 117700
+        },
+        {
+          "word": "steps",
+          "start_ms": 117700,
+          "end_ms": 118080
+        },
+        {
+          "word": "before",
+          "start_ms": 118080,
+          "end_ms": 118520
+        },
+        {
+          "word": "her",
+          "start_ms": 118520,
+          "end_ms": 118960
+        },
+        {
+          "word": "silk",
+          "start_ms": 118960,
+          "end_ms": 119240
+        },
+        {
+          "word": "gown",
+          "start_ms": 119240,
+          "end_ms": 119500
+        },
+        {
+          "word": "dissolves",
+          "start_ms": 119500,
+          "end_ms": 119840
+        },
+        {
+          "word": "back",
+          "start_ms": 119840,
+          "end_ms": 120200
+        },
+        {
+          "word": "into",
+          "start_ms": 120200,
+          "end_ms": 120540
+        },
+        {
+          "word": "ashes",
+          "start_ms": 120540,
+          "end_ms": 120880
+        },
+        {
+          "word": "and",
+          "start_ms": 120880,
+          "end_ms": 121140
+        },
+        {
+          "word": "rags,",
+          "start_ms": 121140,
+          "end_ms": 121520
+        },
+        {
+          "word": "she",
+          "start_ms": 121900,
+          "end_ms": 122020
+        },
+        {
+          "word": "loses",
+          "start_ms": 122020,
+          "end_ms": 122220
+        },
+        {
+          "word": "her",
+          "start_ms": 122220,
+          "end_ms": 122500
+        },
+        {
+          "word": "footing",
+          "start_ms": 122500,
+          "end_ms": 122780
+        },
+        {
+          "word": "for",
+          "start_ms": 122780,
+          "end_ms": 123040
+        },
+        {
+          "word": "half",
+          "start_ms": 123040,
+          "end_ms": 123260
+        },
+        {
+          "word": "a",
+          "start_ms": 123260,
+          "end_ms": 123460
+        },
+        {
+          "word": "second—and",
+          "start_ms": 123460,
+          "end_ms": 124320
+        },
+        {
+          "word": "one",
+          "start_ms": 124320,
+          "end_ms": 124560
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 124560,
+          "end_ms": 125040
+        },
+        {
+          "word": "glass",
+          "start_ms": 125040,
+          "end_ms": 125320
+        },
+        {
+          "word": "slipper",
+          "start_ms": 125320,
+          "end_ms": 125700
+        },
+        {
+          "word": "slips",
+          "start_ms": 125700,
+          "end_ms": 126020
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 126020,
+          "end_ms": 126640
+        },
+        {
+          "word": "off",
+          "start_ms": 126640,
+          "end_ms": 126840
+        },
+        {
+          "word": "her",
+          "start_ms": 126840,
+          "end_ms": 126980
+        },
+        {
+          "word": "heel.",
+          "start_ms": 126980,
+          "end_ms": 127280
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "She has no time to turn back.",
+      "start_ms": 128060,
+      "end_ms": 129520,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 128060,
+          "end_ms": 128160
+        },
+        {
+          "word": "has",
+          "start_ms": 128160,
+          "end_ms": 128280
+        },
+        {
+          "word": "no",
+          "start_ms": 128280,
+          "end_ms": 128540
+        },
+        {
+          "word": "time",
+          "start_ms": 128540,
+          "end_ms": 128800
+        },
+        {
+          "word": "to",
+          "start_ms": 128800,
+          "end_ms": 128960
+        },
+        {
+          "word": "turn",
+          "start_ms": 128960,
+          "end_ms": 129120
+        },
+        {
+          "word": "back.",
+          "start_ms": 129120,
+          "end_ms": 129520
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Seconds later, she melts into the dark cobbled street as an ordinary girl again, carrying the matching second slipper tucked safely inside her apron pocket.",
+      "start_ms": 130240,
+      "end_ms": 140160,
+      "words": [
+        {
+          "word": "Seconds",
+          "start_ms": 130240,
+          "end_ms": 130460
+        },
+        {
+          "word": "later,",
+          "start_ms": 130460,
+          "end_ms": 131300
+        },
+        {
+          "word": "she",
+          "start_ms": 131360,
+          "end_ms": 131380
+        },
+        {
+          "word": "melts",
+          "start_ms": 131380,
+          "end_ms": 131700
+        },
+        {
+          "word": "into",
+          "start_ms": 131700,
+          "end_ms": 132060
+        },
+        {
+          "word": "the",
+          "start_ms": 132060,
+          "end_ms": 132260
+        },
+        {
+          "word": "dark",
+          "start_ms": 132260,
+          "end_ms": 132660
+        },
+        {
+          "word": "cobbled",
+          "start_ms": 132660,
+          "end_ms": 133200
+        },
+        {
+          "word": "street",
+          "start_ms": 133200,
+          "end_ms": 133460
+        },
+        {
+          "word": "as",
+          "start_ms": 133460,
+          "end_ms": 134000
+        },
+        {
+          "word": "an",
+          "start_ms": 134040,
+          "end_ms": 134140
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 134140,
+          "end_ms": 134380
+        },
+        {
+          "word": "girl",
+          "start_ms": 134380,
+          "end_ms": 134920
+        },
+        {
+          "word": "again,",
+          "start_ms": 134920,
+          "end_ms": 135320
+        },
+        {
+          "word": "carrying",
+          "start_ms": 136060,
+          "end_ms": 136260
+        },
+        {
+          "word": "the",
+          "start_ms": 136260,
+          "end_ms": 136500
+        },
+        {
+          "word": "matching",
+          "start_ms": 136500,
+          "end_ms": 136800
+        },
+        {
+          "word": "second",
+          "start_ms": 136800,
+          "end_ms": 137180
+        },
+        {
+          "word": "slipper",
+          "start_ms": 137180,
+          "end_ms": 137640
+        },
+        {
+          "word": "tucked",
+          "start_ms": 137640,
+          "end_ms": 138100
+        },
+        {
+          "word": "safely",
+          "start_ms": 138100,
+          "end_ms": 138520
+        },
+        {
+          "word": "inside",
+          "start_ms": 138520,
+          "end_ms": 138940
+        },
+        {
+          "word": "her",
+          "start_ms": 138940,
+          "end_ms": 139360
+        },
+        {
+          "word": "apron",
+          "start_ms": 139360,
+          "end_ms": 139640
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 139640,
+          "end_ms": 140160
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Pause right there, because this is why a slipper beats a bracelet or necklace every single time.",
+      "start_ms": 141400,
+      "end_ms": 148030,
+      "words": [
+        {
+          "word": "Pause",
+          "start_ms": 141400,
+          "end_ms": 141600
+        },
+        {
+          "word": "right",
+          "start_ms": 141600,
+          "end_ms": 142040
+        },
+        {
+          "word": "there,",
+          "start_ms": 142040,
+          "end_ms": 142480
+        },
+        {
+          "word": "because",
+          "start_ms": 143060,
+          "end_ms": 143140
+        },
+        {
+          "word": "this",
+          "start_ms": 143140,
+          "end_ms": 143460
+        },
+        {
+          "word": "is",
+          "start_ms": 143460,
+          "end_ms": 143600
+        },
+        {
+          "word": "why",
+          "start_ms": 143600,
+          "end_ms": 143780
+        },
+        {
+          "word": "a",
+          "start_ms": 143780,
+          "end_ms": 143940
+        },
+        {
+          "word": "slipper",
+          "start_ms": 143940,
+          "end_ms": 144260
+        },
+        {
+          "word": "beats",
+          "start_ms": 144260,
+          "end_ms": 144620
+        },
+        {
+          "word": "a",
+          "start_ms": 144620,
+          "end_ms": 144900
+        },
+        {
+          "word": "bracelet",
+          "start_ms": 145020,
+          "end_ms": 145260
+        },
+        {
+          "word": "or",
+          "start_ms": 145260,
+          "end_ms": 145560
+        },
+        {
+          "word": "necklace",
+          "start_ms": 145560,
+          "end_ms": 145880
+        },
+        {
+          "word": "every",
+          "start_ms": 145880,
+          "end_ms": 146560
+        },
+        {
+          "word": "single",
+          "start_ms": 146560,
+          "end_ms": 146980
+        },
+        {
+          "word": "time.",
+          "start_ms": 146980,
+          "end_ms": 148030
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Anyone at court can clasp a dropped pearl necklace around her neck or slip a lost ring onto one of ten fingers.",
+      "start_ms": 148400,
+      "end_ms": 153980,
+      "words": [
+        {
+          "word": "Anyone",
+          "start_ms": 148400,
+          "end_ms": 148420
+        },
+        {
+          "word": "at",
+          "start_ms": 148400,
+          "end_ms": 148680
+        },
+        {
+          "word": "court",
+          "start_ms": 148680,
+          "end_ms": 148940
+        },
+        {
+          "word": "can",
+          "start_ms": 148940,
+          "end_ms": 149220
+        },
+        {
+          "word": "clasp",
+          "start_ms": 149220,
+          "end_ms": 149600
+        },
+        {
+          "word": "a",
+          "start_ms": 149600,
+          "end_ms": 149860
+        },
+        {
+          "word": "dropped",
+          "start_ms": 149860,
+          "end_ms": 150040
+        },
+        {
+          "word": "pearl",
+          "start_ms": 150040,
+          "end_ms": 150380
+        },
+        {
+          "word": "necklace",
+          "start_ms": 150380,
+          "end_ms": 150660
+        },
+        {
+          "word": "around",
+          "start_ms": 150660,
+          "end_ms": 151080
+        },
+        {
+          "word": "her",
+          "start_ms": 151080,
+          "end_ms": 151280
+        },
+        {
+          "word": "neck",
+          "start_ms": 151280,
+          "end_ms": 151480
+        },
+        {
+          "word": "or",
+          "start_ms": 151480,
+          "end_ms": 151780
+        },
+        {
+          "word": "slip",
+          "start_ms": 151780,
+          "end_ms": 152140
+        },
+        {
+          "word": "a",
+          "start_ms": 152140,
+          "end_ms": 152320
+        },
+        {
+          "word": "lost",
+          "start_ms": 152320,
+          "end_ms": 152480
+        },
+        {
+          "word": "ring",
+          "start_ms": 152480,
+          "end_ms": 152780
+        },
+        {
+          "word": "onto",
+          "start_ms": 152780,
+          "end_ms": 152960
+        },
+        {
+          "word": "one",
+          "start_ms": 152960,
+          "end_ms": 153200
+        },
+        {
+          "word": "of",
+          "start_ms": 153200,
+          "end_ms": 153300
+        },
+        {
+          "word": "ten",
+          "start_ms": 153300,
+          "end_ms": 153480
+        },
+        {
+          "word": "fingers.",
+          "start_ms": 153480,
+          "end_ms": 153980
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "A shoe, however, is stubbornly personal—moulded to the exact arch, length, and curve of one unique human foot.",
+      "start_ms": 154600,
+      "end_ms": 161900,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 154600,
+          "end_ms": 154700
+        },
+        {
+          "word": "shoe,",
+          "start_ms": 154700,
+          "end_ms": 155100
+        },
+        {
+          "word": "however,",
+          "start_ms": 155320,
+          "end_ms": 155600
+        },
+        {
+          "word": "is",
+          "start_ms": 155720,
+          "end_ms": 155740
+        },
+        {
+          "word": "stubbornly",
+          "start_ms": 155720,
+          "end_ms": 156440
+        },
+        {
+          "word": "personal—moulded",
+          "start_ms": 156440,
+          "end_ms": 157860
+        },
+        {
+          "word": "to",
+          "start_ms": 157860,
+          "end_ms": 157980
+        },
+        {
+          "word": "the",
+          "start_ms": 157980,
+          "end_ms": 158080
+        },
+        {
+          "word": "exact",
+          "start_ms": 158080,
+          "end_ms": 158280
+        },
+        {
+          "word": "arch,",
+          "start_ms": 158280,
+          "end_ms": 158780
+        },
+        {
+          "word": "length,",
+          "start_ms": 159320,
+          "end_ms": 159700
+        },
+        {
+          "word": "and",
+          "start_ms": 159700,
+          "end_ms": 159720
+        },
+        {
+          "word": "curve",
+          "start_ms": 159700,
+          "end_ms": 159980
+        },
+        {
+          "word": "of",
+          "start_ms": 159980,
+          "end_ms": 160320
+        },
+        {
+          "word": "one",
+          "start_ms": 160320,
+          "end_ms": 160680
+        },
+        {
+          "word": "unique",
+          "start_ms": 160680,
+          "end_ms": 161240
+        },
+        {
+          "word": "human",
+          "start_ms": 161240,
+          "end_ms": 161600
+        },
+        {
+          "word": "foot.",
+          "start_ms": 161600,
+          "end_ms": 161900
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "In an age without photographs, passports, or fingerprints, a tiny bespoke slipper acted as the fairy-tale world's very first biometric ID!",
+      "start_ms": 162720,
+      "end_ms": 171500,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 162720,
+          "end_ms": 162740
+        },
+        {
+          "word": "an",
+          "start_ms": 162740,
+          "end_ms": 162840
+        },
+        {
+          "word": "age",
+          "start_ms": 162840,
+          "end_ms": 163080
+        },
+        {
+          "word": "without",
+          "start_ms": 163080,
+          "end_ms": 163320
+        },
+        {
+          "word": "photographs,",
+          "start_ms": 163320,
+          "end_ms": 163920
+        },
+        {
+          "word": "passports,",
+          "start_ms": 164340,
+          "end_ms": 164900
+        },
+        {
+          "word": "or",
+          "start_ms": 164900,
+          "end_ms": 164980
+        },
+        {
+          "word": "fingerprints,",
+          "start_ms": 164980,
+          "end_ms": 165640
+        },
+        {
+          "word": "a",
+          "start_ms": 166100,
+          "end_ms": 166200
+        },
+        {
+          "word": "tiny",
+          "start_ms": 166200,
+          "end_ms": 166480
+        },
+        {
+          "word": "bespoke",
+          "start_ms": 166480,
+          "end_ms": 167060
+        },
+        {
+          "word": "slipper",
+          "start_ms": 167060,
+          "end_ms": 167500
+        },
+        {
+          "word": "acted",
+          "start_ms": 167720,
+          "end_ms": 167940
+        },
+        {
+          "word": "as",
+          "start_ms": 167960,
+          "end_ms": 168220
+        },
+        {
+          "word": "the",
+          "start_ms": 168220,
+          "end_ms": 168360
+        },
+        {
+          "word": "fairy-tale",
+          "start_ms": 168360,
+          "end_ms": 169080
+        },
+        {
+          "word": "world's",
+          "start_ms": 169080,
+          "end_ms": 169560
+        },
+        {
+          "word": "very",
+          "start_ms": 169740,
+          "end_ms": 169900
+        },
+        {
+          "word": "first",
+          "start_ms": 169900,
+          "end_ms": 170340
+        },
+        {
+          "word": "biometric",
+          "start_ms": 170340,
+          "end_ms": 171040
+        },
+        {
+          "word": "ID!",
+          "start_ms": 171040,
+          "end_ms": 171500
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Even better, glass adds a delightful physical joke.",
+      "start_ms": 172660,
+      "end_ms": 176140,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 172660,
+          "end_ms": 172680
+        },
+        {
+          "word": "better,",
+          "start_ms": 172660,
+          "end_ms": 173580
+        },
+        {
+          "word": "glass",
+          "start_ms": 173580,
+          "end_ms": 173660
+        },
+        {
+          "word": "adds",
+          "start_ms": 173660,
+          "end_ms": 174100
+        },
+        {
+          "word": "a",
+          "start_ms": 174100,
+          "end_ms": 174260
+        },
+        {
+          "word": "delightful",
+          "start_ms": 174260,
+          "end_ms": 174540
+        },
+        {
+          "word": "physical",
+          "start_ms": 174540,
+          "end_ms": 175040
+        },
+        {
+          "word": "joke.",
+          "start_ms": 175040,
+          "end_ms": 176140
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Leather stretches; silk yields; glass refuses to bend by a single millimetre!",
+      "start_ms": 176240,
+      "end_ms": 182060,
+      "words": [
+        {
+          "word": "Leather",
+          "start_ms": 176240,
+          "end_ms": 176260
+        },
+        {
+          "word": "stretches;",
+          "start_ms": 176240,
+          "end_ms": 177360
+        },
+        {
+          "word": "silk",
+          "start_ms": 177360,
+          "end_ms": 177380
+        },
+        {
+          "word": "yields;",
+          "start_ms": 177360,
+          "end_ms": 178140
+        },
+        {
+          "word": "glass",
+          "start_ms": 178320,
+          "end_ms": 178540
+        },
+        {
+          "word": "refuses",
+          "start_ms": 178540,
+          "end_ms": 178980
+        },
+        {
+          "word": "to",
+          "start_ms": 179000,
+          "end_ms": 179380
+        },
+        {
+          "word": "bend",
+          "start_ms": 179380,
+          "end_ms": 179560
+        },
+        {
+          "word": "by",
+          "start_ms": 179560,
+          "end_ms": 179840
+        },
+        {
+          "word": "a",
+          "start_ms": 179840,
+          "end_ms": 180020
+        },
+        {
+          "word": "single",
+          "start_ms": 180020,
+          "end_ms": 180340
+        },
+        {
+          "word": "millimetre!",
+          "start_ms": 180340,
+          "end_ms": 182060
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "When royal heralds carry that shimmering slipper from cottage to manor across the kingdom, the greedy stepsisters twist, squeeze, and shove their heels with comic desperation—yet the crystal shoe cannot be flattered, bribed, or bullied into fitting someone it does not belong to.",
+      "start_ms": 182080,
+      "end_ms": 198760,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 182080,
+          "end_ms": 182100
+        },
+        {
+          "word": "royal",
+          "start_ms": 182080,
+          "end_ms": 182300
+        },
+        {
+          "word": "heralds",
+          "start_ms": 182300,
+          "end_ms": 182980
+        },
+        {
+          "word": "carry",
+          "start_ms": 183080,
+          "end_ms": 183180
+        },
+        {
+          "word": "that",
+          "start_ms": 183180,
+          "end_ms": 183560
+        },
+        {
+          "word": "shimmering",
+          "start_ms": 183560,
+          "end_ms": 184120
+        },
+        {
+          "word": "slipper",
+          "start_ms": 184120,
+          "end_ms": 184460
+        },
+        {
+          "word": "from",
+          "start_ms": 184460,
+          "end_ms": 184760
+        },
+        {
+          "word": "cottage",
+          "start_ms": 184760,
+          "end_ms": 185100
+        },
+        {
+          "word": "to",
+          "start_ms": 185100,
+          "end_ms": 185540
+        },
+        {
+          "word": "manor",
+          "start_ms": 185560,
+          "end_ms": 185920
+        },
+        {
+          "word": "across",
+          "start_ms": 185920,
+          "end_ms": 186160
+        },
+        {
+          "word": "the",
+          "start_ms": 186200,
+          "end_ms": 186460
+        },
+        {
+          "word": "kingdom,",
+          "start_ms": 186460,
+          "end_ms": 186920
+        },
+        {
+          "word": "the",
+          "start_ms": 187280,
+          "end_ms": 187380
+        },
+        {
+          "word": "greedy",
+          "start_ms": 187380,
+          "end_ms": 187620
+        },
+        {
+          "word": "stepsisters",
+          "start_ms": 187620,
+          "end_ms": 188360
+        },
+        {
+          "word": "twist,",
+          "start_ms": 188360,
+          "end_ms": 189120
+        },
+        {
+          "word": "squeeze,",
+          "start_ms": 189400,
+          "end_ms": 190020
+        },
+        {
+          "word": "and",
+          "start_ms": 190020,
+          "end_ms": 190060
+        },
+        {
+          "word": "shove",
+          "start_ms": 190060,
+          "end_ms": 190380
+        },
+        {
+          "word": "their",
+          "start_ms": 190380,
+          "end_ms": 190640
+        },
+        {
+          "word": "heels",
+          "start_ms": 190640,
+          "end_ms": 190900
+        },
+        {
+          "word": "with",
+          "start_ms": 190900,
+          "end_ms": 191240
+        },
+        {
+          "word": "comic",
+          "start_ms": 191460,
+          "end_ms": 191560
+        },
+        {
+          "word": "desperation—yet",
+          "start_ms": 191560,
+          "end_ms": 192210
+        },
+        {
+          "word": "the",
+          "start_ms": 193220,
+          "end_ms": 193360
+        },
+        {
+          "word": "crystal",
+          "start_ms": 193360,
+          "end_ms": 193540
+        },
+        {
+          "word": "shoe",
+          "start_ms": 193540,
+          "end_ms": 193900
+        },
+        {
+          "word": "cannot",
+          "start_ms": 193900,
+          "end_ms": 194360
+        },
+        {
+          "word": "be",
+          "start_ms": 194360,
+          "end_ms": 194660
+        },
+        {
+          "word": "flattered,",
+          "start_ms": 194660,
+          "end_ms": 195180
+        },
+        {
+          "word": "bribed,",
+          "start_ms": 195360,
+          "end_ms": 195960
+        },
+        {
+          "word": "or",
+          "start_ms": 195960,
+          "end_ms": 196000
+        },
+        {
+          "word": "bullied",
+          "start_ms": 196000,
+          "end_ms": 196200
+        },
+        {
+          "word": "into",
+          "start_ms": 196200,
+          "end_ms": 196500
+        },
+        {
+          "word": "fitting",
+          "start_ms": 196500,
+          "end_ms": 196740
+        },
+        {
+          "word": "someone",
+          "start_ms": 196740,
+          "end_ms": 197220
+        },
+        {
+          "word": "it",
+          "start_ms": 197220,
+          "end_ms": 197500
+        },
+        {
+          "word": "does",
+          "start_ms": 197500,
+          "end_ms": 197620
+        },
+        {
+          "word": "not",
+          "start_ms": 197620,
+          "end_ms": 197780
+        },
+        {
+          "word": "belong",
+          "start_ms": 197780,
+          "end_ms": 198060
+        },
+        {
+          "word": "to.",
+          "start_ms": 198060,
+          "end_ms": 198760
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Then comes the quietest, most triumphant beat in the whole story—the detail casual summaries sometimes rush past.",
+      "start_ms": 199420,
+      "end_ms": 207050,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 199420,
+          "end_ms": 199520
+        },
+        {
+          "word": "comes",
+          "start_ms": 199520,
+          "end_ms": 199760
+        },
+        {
+          "word": "the",
+          "start_ms": 199760,
+          "end_ms": 199980
+        },
+        {
+          "word": "quietest,",
+          "start_ms": 199980,
+          "end_ms": 200540
+        },
+        {
+          "word": "most",
+          "start_ms": 200840,
+          "end_ms": 200860
+        },
+        {
+          "word": "triumphant",
+          "start_ms": 200840,
+          "end_ms": 201380
+        },
+        {
+          "word": "beat",
+          "start_ms": 201380,
+          "end_ms": 201900
+        },
+        {
+          "word": "in",
+          "start_ms": 201900,
+          "end_ms": 202100
+        },
+        {
+          "word": "the",
+          "start_ms": 202100,
+          "end_ms": 202200
+        },
+        {
+          "word": "whole",
+          "start_ms": 202200,
+          "end_ms": 202400
+        },
+        {
+          "word": "story—the",
+          "start_ms": 202400,
+          "end_ms": 202900
+        },
+        {
+          "word": "detail",
+          "start_ms": 203560,
+          "end_ms": 203880
+        },
+        {
+          "word": "casual",
+          "start_ms": 203880,
+          "end_ms": 204300
+        },
+        {
+          "word": "summaries",
+          "start_ms": 204300,
+          "end_ms": 205000
+        },
+        {
+          "word": "sometimes",
+          "start_ms": 205000,
+          "end_ms": 205500
+        },
+        {
+          "word": "rush",
+          "start_ms": 205500,
+          "end_ms": 205800
+        },
+        {
+          "word": "past.",
+          "start_ms": 205800,
+          "end_ms": 207050
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "When the tired heralds finally let the soot-smudged kitchen girl try the slipper, it glides effortlessly onto her foot as if poured from warm water.",
+      "start_ms": 207260,
+      "end_ms": 215760,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 207260,
+          "end_ms": 207300
+        },
+        {
+          "word": "the",
+          "start_ms": 207300,
+          "end_ms": 207400
+        },
+        {
+          "word": "tired",
+          "start_ms": 207400,
+          "end_ms": 207680
+        },
+        {
+          "word": "heralds",
+          "start_ms": 207680,
+          "end_ms": 208360
+        },
+        {
+          "word": "finally",
+          "start_ms": 208360,
+          "end_ms": 208640
+        },
+        {
+          "word": "let",
+          "start_ms": 208640,
+          "end_ms": 209040
+        },
+        {
+          "word": "the",
+          "start_ms": 209040,
+          "end_ms": 209160
+        },
+        {
+          "word": "soot-smudged",
+          "start_ms": 209160,
+          "end_ms": 209900
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 209960,
+          "end_ms": 210060
+        },
+        {
+          "word": "girl",
+          "start_ms": 210060,
+          "end_ms": 210420
+        },
+        {
+          "word": "try",
+          "start_ms": 210420,
+          "end_ms": 210660
+        },
+        {
+          "word": "the",
+          "start_ms": 210660,
+          "end_ms": 210860
+        },
+        {
+          "word": "slipper,",
+          "start_ms": 210860,
+          "end_ms": 211380
+        },
+        {
+          "word": "it",
+          "start_ms": 211880,
+          "end_ms": 211980
+        },
+        {
+          "word": "glides",
+          "start_ms": 211980,
+          "end_ms": 212480
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 212480,
+          "end_ms": 213020
+        },
+        {
+          "word": "onto",
+          "start_ms": 213020,
+          "end_ms": 213520
+        },
+        {
+          "word": "her",
+          "start_ms": 213520,
+          "end_ms": 213740
+        },
+        {
+          "word": "foot",
+          "start_ms": 213740,
+          "end_ms": 213980
+        },
+        {
+          "word": "as",
+          "start_ms": 213980,
+          "end_ms": 214440
+        },
+        {
+          "word": "if",
+          "start_ms": 214440,
+          "end_ms": 214580
+        },
+        {
+          "word": "poured",
+          "start_ms": 214580,
+          "end_ms": 214860
+        },
+        {
+          "word": "from",
+          "start_ms": 214860,
+          "end_ms": 215180
+        },
+        {
+          "word": "warm",
+          "start_ms": 215180,
+          "end_ms": 215380
+        },
+        {
+          "word": "water.",
+          "start_ms": 215380,
+          "end_ms": 215760
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 8,
+      "text": "Before anyone can whisper 'Pure coincidence!', Cinderella reaches calmly into her plain apron pocket and pulls out its identical gleaming twin.",
+      "start_ms": 216620,
+      "end_ms": 225440,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 216620,
+          "end_ms": 216780
+        },
+        {
+          "word": "anyone",
+          "start_ms": 216780,
+          "end_ms": 217120
+        },
+        {
+          "word": "can",
+          "start_ms": 217120,
+          "end_ms": 217380
+        },
+        {
+          "word": "whisper",
+          "start_ms": 217380,
+          "end_ms": 217620
+        },
+        {
+          "word": "'Pure",
+          "start_ms": 217620,
+          "end_ms": 218420
+        },
+        {
+          "word": "coincidence!',",
+          "start_ms": 218420,
+          "end_ms": 219140
+        },
+        {
+          "word": "Cinderella",
+          "start_ms": 219940,
+          "end_ms": 219960
+        },
+        {
+          "word": "reaches",
+          "start_ms": 219940,
+          "end_ms": 220420
+        },
+        {
+          "word": "calmly",
+          "start_ms": 220420,
+          "end_ms": 220680
+        },
+        {
+          "word": "into",
+          "start_ms": 220680,
+          "end_ms": 221300
+        },
+        {
+          "word": "her",
+          "start_ms": 221300,
+          "end_ms": 221420
+        },
+        {
+          "word": "plain",
+          "start_ms": 221420,
+          "end_ms": 221660
+        },
+        {
+          "word": "apron",
+          "start_ms": 221660,
+          "end_ms": 222140
+        },
+        {
+          "word": "pocket",
+          "start_ms": 222140,
+          "end_ms": 222460
+        },
+        {
+          "word": "and",
+          "start_ms": 222460,
+          "end_ms": 223160
+        },
+        {
+          "word": "pulls",
+          "start_ms": 223160,
+          "end_ms": 223400
+        },
+        {
+          "word": "out",
+          "start_ms": 223400,
+          "end_ms": 223640
+        },
+        {
+          "word": "its",
+          "start_ms": 223640,
+          "end_ms": 223800
+        },
+        {
+          "word": "identical",
+          "start_ms": 223800,
+          "end_ms": 224260
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 224260,
+          "end_ms": 225020
+        },
+        {
+          "word": "twin.",
+          "start_ms": 225020,
+          "end_ms": 225440
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "Think about what that second slipper says.",
+      "start_ms": 226360,
+      "end_ms": 228100,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 226360,
+          "end_ms": 226380
+        },
+        {
+          "word": "about",
+          "start_ms": 226360,
+          "end_ms": 226600
+        },
+        {
+          "word": "what",
+          "start_ms": 226600,
+          "end_ms": 226800
+        },
+        {
+          "word": "that",
+          "start_ms": 226800,
+          "end_ms": 226920
+        },
+        {
+          "word": "second",
+          "start_ms": 226920,
+          "end_ms": 227240
+        },
+        {
+          "word": "slipper",
+          "start_ms": 227240,
+          "end_ms": 227500
+        },
+        {
+          "word": "says.",
+          "start_ms": 227500,
+          "end_ms": 228100
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 9,
+      "text": "Cinderella was not merely waiting passively to be rescued by a prince's search party; she kept half the proof in her own pocket all along, claiming her own identity with quiet dignity.",
+      "start_ms": 229180,
+      "end_ms": 239700,
+      "words": [
+        {
+          "word": "Cinderella",
+          "start_ms": 229180,
+          "end_ms": 229200
+        },
+        {
+          "word": "was",
+          "start_ms": 229180,
+          "end_ms": 229420
+        },
+        {
+          "word": "not",
+          "start_ms": 229420,
+          "end_ms": 229600
+        },
+        {
+          "word": "merely",
+          "start_ms": 229600,
+          "end_ms": 229860
+        },
+        {
+          "word": "waiting",
+          "start_ms": 229860,
+          "end_ms": 230400
+        },
+        {
+          "word": "passively",
+          "start_ms": 230400,
+          "end_ms": 230860
+        },
+        {
+          "word": "to",
+          "start_ms": 230860,
+          "end_ms": 231160
+        },
+        {
+          "word": "be",
+          "start_ms": 231160,
+          "end_ms": 231260
+        },
+        {
+          "word": "rescued",
+          "start_ms": 231260,
+          "end_ms": 231520
+        },
+        {
+          "word": "by",
+          "start_ms": 231520,
+          "end_ms": 231920
+        },
+        {
+          "word": "a",
+          "start_ms": 231920,
+          "end_ms": 232020
+        },
+        {
+          "word": "prince's",
+          "start_ms": 232020,
+          "end_ms": 232460
+        },
+        {
+          "word": "search",
+          "start_ms": 232460,
+          "end_ms": 232640
+        },
+        {
+          "word": "party;",
+          "start_ms": 232640,
+          "end_ms": 233500
+        },
+        {
+          "word": "she",
+          "start_ms": 233660,
+          "end_ms": 233760
+        },
+        {
+          "word": "kept",
+          "start_ms": 233760,
+          "end_ms": 233940
+        },
+        {
+          "word": "half",
+          "start_ms": 233940,
+          "end_ms": 234280
+        },
+        {
+          "word": "the",
+          "start_ms": 234280,
+          "end_ms": 234500
+        },
+        {
+          "word": "proof",
+          "start_ms": 234660,
+          "end_ms": 234760
+        },
+        {
+          "word": "in",
+          "start_ms": 234760,
+          "end_ms": 234960
+        },
+        {
+          "word": "her",
+          "start_ms": 234960,
+          "end_ms": 235080
+        },
+        {
+          "word": "own",
+          "start_ms": 235080,
+          "end_ms": 235300
+        },
+        {
+          "word": "pocket",
+          "start_ms": 235300,
+          "end_ms": 235680
+        },
+        {
+          "word": "all",
+          "start_ms": 235680,
+          "end_ms": 236080
+        },
+        {
+          "word": "along,",
+          "start_ms": 236080,
+          "end_ms": 236630
+        },
+        {
+          "word": "claiming",
+          "start_ms": 237320,
+          "end_ms": 237340
+        },
+        {
+          "word": "her",
+          "start_ms": 237340,
+          "end_ms": 237640
+        },
+        {
+          "word": "own",
+          "start_ms": 237640,
+          "end_ms": 237920
+        },
+        {
+          "word": "identity",
+          "start_ms": 237920,
+          "end_ms": 238200
+        },
+        {
+          "word": "with",
+          "start_ms": 238200,
+          "end_ms": 238640
+        },
+        {
+          "word": "quiet",
+          "start_ms": 238640,
+          "end_ms": 238960
+        },
+        {
+          "word": "dignity.",
+          "start_ms": 238960,
+          "end_ms": 239700
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Even the tiny detail of how Perrault chose clear glass—verre in French—still sparks charming debates among literary historians, yet whether glass, gold, or kingfisher silk, the slipper's magic stays identical: truth fits effortlessly, while pretence always pinches.",
+      "start_ms": 240620,
+      "end_ms": 257890,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 240620,
+          "end_ms": 240740
+        },
+        {
+          "word": "the",
+          "start_ms": 240740,
+          "end_ms": 240900
+        },
+        {
+          "word": "tiny",
+          "start_ms": 240900,
+          "end_ms": 241180
+        },
+        {
+          "word": "detail",
+          "start_ms": 241580,
+          "end_ms": 241680
+        },
+        {
+          "word": "of",
+          "start_ms": 241680,
+          "end_ms": 241920
+        },
+        {
+          "word": "how",
+          "start_ms": 241920,
+          "end_ms": 242080
+        },
+        {
+          "word": "Perrault",
+          "start_ms": 242080,
+          "end_ms": 242660
+        },
+        {
+          "word": "chose",
+          "start_ms": 242660,
+          "end_ms": 242940
+        },
+        {
+          "word": "clear",
+          "start_ms": 242940,
+          "end_ms": 243140
+        },
+        {
+          "word": "glass—verre",
+          "start_ms": 243140,
+          "end_ms": 244440
+        },
+        {
+          "word": "in",
+          "start_ms": 244440,
+          "end_ms": 244580
+        },
+        {
+          "word": "French—still",
+          "start_ms": 244580,
+          "end_ms": 245480
+        },
+        {
+          "word": "sparks",
+          "start_ms": 245480,
+          "end_ms": 245760
+        },
+        {
+          "word": "charming",
+          "start_ms": 245760,
+          "end_ms": 246160
+        },
+        {
+          "word": "debates",
+          "start_ms": 246160,
+          "end_ms": 246500
+        },
+        {
+          "word": "among",
+          "start_ms": 246500,
+          "end_ms": 246860
+        },
+        {
+          "word": "literary",
+          "start_ms": 246860,
+          "end_ms": 247100
+        },
+        {
+          "word": "historians,",
+          "start_ms": 247100,
+          "end_ms": 248000
+        },
+        {
+          "word": "yet",
+          "start_ms": 248600,
+          "end_ms": 248740
+        },
+        {
+          "word": "whether",
+          "start_ms": 248740,
+          "end_ms": 249060
+        },
+        {
+          "word": "glass,",
+          "start_ms": 249060,
+          "end_ms": 249700
+        },
+        {
+          "word": "gold,",
+          "start_ms": 249840,
+          "end_ms": 250200
+        },
+        {
+          "word": "or",
+          "start_ms": 250200,
+          "end_ms": 250220
+        },
+        {
+          "word": "kingfisher",
+          "start_ms": 250220,
+          "end_ms": 250720
+        },
+        {
+          "word": "silk,",
+          "start_ms": 250720,
+          "end_ms": 251120
+        },
+        {
+          "word": "the",
+          "start_ms": 251500,
+          "end_ms": 251560
+        },
+        {
+          "word": "slipper's",
+          "start_ms": 251560,
+          "end_ms": 251980
+        },
+        {
+          "word": "magic",
+          "start_ms": 251980,
+          "end_ms": 252180
+        },
+        {
+          "word": "stays",
+          "start_ms": 252180,
+          "end_ms": 252580
+        },
+        {
+          "word": "identical:",
+          "start_ms": 252580,
+          "end_ms": 253360
+        },
+        {
+          "word": "truth",
+          "start_ms": 254000,
+          "end_ms": 254140
+        },
+        {
+          "word": "fits",
+          "start_ms": 254440,
+          "end_ms": 254540
+        },
+        {
+          "word": "effortlessly,",
+          "start_ms": 254540,
+          "end_ms": 254890
+        },
+        {
+          "word": "while",
+          "start_ms": 255740,
+          "end_ms": 255760
+        },
+        {
+          "word": "pretence",
+          "start_ms": 255740,
+          "end_ms": 256240
+        },
+        {
+          "word": "always",
+          "start_ms": 256240,
+          "end_ms": 256640
+        },
+        {
+          "word": "pinches.",
+          "start_ms": 256640,
+          "end_ms": 257890
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "That is why a single left-behind slipper has travelled across a thousand years and dozens of languages without losing its shine.",
+      "start_ms": 258080,
+      "end_ms": 266600,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 258080,
+          "end_ms": 258100
+        },
+        {
+          "word": "is",
+          "start_ms": 258100,
+          "end_ms": 258260
+        },
+        {
+          "word": "why",
+          "start_ms": 258260,
+          "end_ms": 258500
+        },
+        {
+          "word": "a",
+          "start_ms": 258500,
+          "end_ms": 258860
+        },
+        {
+          "word": "single",
+          "start_ms": 258860,
+          "end_ms": 259320
+        },
+        {
+          "word": "left-behind",
+          "start_ms": 259320,
+          "end_ms": 260260
+        },
+        {
+          "word": "slipper",
+          "start_ms": 260720,
+          "end_ms": 260820
+        },
+        {
+          "word": "has",
+          "start_ms": 260820,
+          "end_ms": 261320
+        },
+        {
+          "word": "travelled",
+          "start_ms": 261320,
+          "end_ms": 261680
+        },
+        {
+          "word": "across",
+          "start_ms": 261680,
+          "end_ms": 262000
+        },
+        {
+          "word": "a",
+          "start_ms": 262000,
+          "end_ms": 262340
+        },
+        {
+          "word": "thousand",
+          "start_ms": 262340,
+          "end_ms": 262700
+        },
+        {
+          "word": "years",
+          "start_ms": 262700,
+          "end_ms": 263180
+        },
+        {
+          "word": "and",
+          "start_ms": 263180,
+          "end_ms": 263900
+        },
+        {
+          "word": "dozens",
+          "start_ms": 263900,
+          "end_ms": 264140
+        },
+        {
+          "word": "of",
+          "start_ms": 264140,
+          "end_ms": 264460
+        },
+        {
+          "word": "languages",
+          "start_ms": 264460,
+          "end_ms": 264820
+        },
+        {
+          "word": "without",
+          "start_ms": 264820,
+          "end_ms": 265460
+        },
+        {
+          "word": "losing",
+          "start_ms": 265460,
+          "end_ms": 265940
+        },
+        {
+          "word": "its",
+          "start_ms": 265940,
+          "end_ms": 266100
+        },
+        {
+          "word": "shine.",
+          "start_ms": 266100,
+          "end_ms": 266600
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 11,
+      "text": "It reminds every listener that you never have to squeeze, bend, or disguise yourself to fit a life built for someone else—what truly belongs to you will slip on cleanly, without hurting a single step.",
+      "start_ms": 267520,
+      "end_ms": 281760,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 267520,
+          "end_ms": 267540
+        },
+        {
+          "word": "reminds",
+          "start_ms": 267520,
+          "end_ms": 267820
+        },
+        {
+          "word": "every",
+          "start_ms": 267820,
+          "end_ms": 268340
+        },
+        {
+          "word": "listener",
+          "start_ms": 268340,
+          "end_ms": 268800
+        },
+        {
+          "word": "that",
+          "start_ms": 268800,
+          "end_ms": 269640
+        },
+        {
+          "word": "you",
+          "start_ms": 269640,
+          "end_ms": 269820
+        },
+        {
+          "word": "never",
+          "start_ms": 269820,
+          "end_ms": 270100
+        },
+        {
+          "word": "have",
+          "start_ms": 270100,
+          "end_ms": 270480
+        },
+        {
+          "word": "to",
+          "start_ms": 270480,
+          "end_ms": 270680
+        },
+        {
+          "word": "squeeze,",
+          "start_ms": 270680,
+          "end_ms": 271540
+        },
+        {
+          "word": "bend,",
+          "start_ms": 272000,
+          "end_ms": 272480
+        },
+        {
+          "word": "or",
+          "start_ms": 272540,
+          "end_ms": 272560
+        },
+        {
+          "word": "disguise",
+          "start_ms": 272560,
+          "end_ms": 272880
+        },
+        {
+          "word": "yourself",
+          "start_ms": 272880,
+          "end_ms": 273500
+        },
+        {
+          "word": "to",
+          "start_ms": 273880,
+          "end_ms": 273980
+        },
+        {
+          "word": "fit",
+          "start_ms": 273980,
+          "end_ms": 274180
+        },
+        {
+          "word": "a",
+          "start_ms": 274180,
+          "end_ms": 274280
+        },
+        {
+          "word": "life",
+          "start_ms": 274280,
+          "end_ms": 274480
+        },
+        {
+          "word": "built",
+          "start_ms": 274480,
+          "end_ms": 274800
+        },
+        {
+          "word": "for",
+          "start_ms": 274920,
+          "end_ms": 275020
+        },
+        {
+          "word": "someone",
+          "start_ms": 275020,
+          "end_ms": 275280
+        },
+        {
+          "word": "else—what",
+          "start_ms": 275860,
+          "end_ms": 276660
+        },
+        {
+          "word": "truly",
+          "start_ms": 276660,
+          "end_ms": 277060
+        },
+        {
+          "word": "belongs",
+          "start_ms": 277060,
+          "end_ms": 277560
+        },
+        {
+          "word": "to",
+          "start_ms": 277780,
+          "end_ms": 277880
+        },
+        {
+          "word": "you",
+          "start_ms": 277880,
+          "end_ms": 278060
+        },
+        {
+          "word": "will",
+          "start_ms": 278420,
+          "end_ms": 278520
+        },
+        {
+          "word": "slip",
+          "start_ms": 278520,
+          "end_ms": 278840
+        },
+        {
+          "word": "on",
+          "start_ms": 278840,
+          "end_ms": 279020
+        },
+        {
+          "word": "cleanly,",
+          "start_ms": 279020,
+          "end_ms": 279540
+        },
+        {
+          "word": "without",
+          "start_ms": 280200,
+          "end_ms": 280340
+        },
+        {
+          "word": "hurting",
+          "start_ms": 280340,
+          "end_ms": 280700
+        },
+        {
+          "word": "a",
+          "start_ms": 280700,
+          "end_ms": 281040
+        },
+        {
+          "word": "single",
+          "start_ms": 281040,
+          "end_ms": 281300
+        },
+        {
+          "word": "step.",
+          "start_ms": 281300,
+          "end_ms": 281760
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 11,
+      "text": "True belonging never asks you to shrink.",
+      "start_ms": 282840,
+      "end_ms": 285540,
+      "words": [
+        {
+          "word": "True",
+          "start_ms": 282840,
+          "end_ms": 282940
+        },
+        {
+          "word": "belonging",
+          "start_ms": 282940,
+          "end_ms": 283260
+        },
+        {
+          "word": "never",
+          "start_ms": 283260,
+          "end_ms": 284060
+        },
+        {
+          "word": "asks",
+          "start_ms": 285520,
+          "end_ms": 285540
+        },
+        {
+          "word": "you",
+          "start_ms": 285520,
+          "end_ms": 285540
+        },
+        {
+          "word": "to",
+          "start_ms": 285520,
+          "end_ms": 285540
+        },
+        {
+          "word": "shrink.",
+          "start_ms": 285520,
+          "end_ms": 285540
+        }
+      ]
+    }
+  ]
+}

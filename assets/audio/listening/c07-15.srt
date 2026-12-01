@@ -1,444 +1,119 @@
 1
-00:00:00,100 --> 00:00:03,286
+00:00:00,060 --> 00:00:02,060
 Using Self-Service Machines at a Library
 
 2
-00:00:03,236 --> 00:00:06,302
-There were two books on the table at the library.
+00:00:02,060 --> 00:00:08,380
+On the counter of my neighbourhood library sit two books I want to take home for the weekend: an illustrated guide to city trees and a detective novel.
 
 3
-00:00:06,302 --> 00:00:08,750
-One was about trees in a city.
+00:00:09,220 --> 00:00:11,870
+Beside them lies my plastic library card.
 
 4
-00:00:08,750 --> 00:00:12,710
-The other was a story I wanted to finish before the weekend.
+00:00:12,340 --> 00:00:23,860
+Instead of queuing at the help desk, I step up to a sleek self-service kiosk, set both books flat on the glowing grey pad—and watch both titles pop cleanly onto the screen within a single second.
 
 5
-00:00:12,710 --> 00:00:15,578
-I had put my library card beside them.
+00:00:24,520 --> 00:00:30,080
+No scanner beep, no waiting in a slow queue—just two books registered in one smooth motion.
 
 6
-00:00:15,578 --> 00:00:19,671
-On the screen in front of me, there was one title on the list.
+00:00:31,480 --> 00:00:34,000
+Wait—I never even flipped the covers open to scan a barcode.
 
 7
-00:00:19,671 --> 00:00:23,934
-The objects on the table and the words on the screen did not match.
+00:00:34,660 --> 00:00:38,220
+How on earth did the machine know which two books were stacked inside that pile?
 
 8
-00:00:23,934 --> 00:00:26,802
-I had grown up taking books to a desk.
+00:00:39,120 --> 00:00:49,070
+The secret is hiding right inside the back cover: a wafer-thin sticker no bigger than a postage stamp called an RFID tag, short for Radio Frequency Identification.
 
 9
-00:00:26,802 --> 00:00:31,552
-Somebody there looked at the card and the books and told me when to bring them back.
+00:00:50,480 --> 00:00:59,380
+Inside that paper-thin label sits a tiny microchip holding the book's unique catalogue number, coiled inside a spiral of metallic ink that works as an antenna.
 
 10
-00:00:31,552 --> 00:00:35,671
-Here there was a screen and a place to hold a code beneath a light.
+00:01:00,340 --> 00:01:08,120
+Unlike a supermarket barcode, which needs a clear line of sight under a laser beam, an RFID tag speaks by short-range radio waves.
 
 11
-00:00:35,671 --> 00:00:38,736
-A sign said I could check out books on my own.
+00:01:09,200 --> 00:01:13,980
+The moment I lay the books on the kiosk pad, the pad sends out a tiny pulse of radio energy.
 
 12
-00:00:38,736 --> 00:00:43,815
-So far, the machine had told me less than the person at the desk usually did.
+00:01:14,720 --> 00:01:23,000
+That pulse wakes up each hidden tag—no batteries needed inside the books—and each tag broadcasts its ID number straight back to the kiosk.
 
 13
-00:00:43,815 --> 00:00:45,986
-I had started with the card.
+00:01:23,540 --> 00:01:28,630
+Even when five novels are stacked in a neat tower, the machine reads all five almost simultaneously.
 
 14
-00:00:45,986 --> 00:00:50,276
-The first thing the machine wanted to know was who was borrowing the books.
+00:01:30,240 --> 00:01:35,620
+Privacy is another question visitors understandably ask when they hear about tiny chips inside library books.
 
 15
-00:00:50,276 --> 00:00:54,368
-It read a barcode, a set of lines that stands for a number.
+00:01:36,460 --> 00:01:45,320
+Unlike a phone tracker, an ordinary library RFID tag carries no personal information about you—no name, no home address, not even the book's title.
 
 16
-00:00:54,368 --> 00:00:58,355
-In this case the number was linked to my record at the library.
+00:01:45,920 --> 00:01:55,640
+It stores only a plain identification number that means nothing outside the library's own protected database, and its tiny antenna can only be read from a few dozen centimetres away.
 
 17
-00:00:58,355 --> 00:01:03,934
-The card itself was too small to carry a written list of everywhere my reading had taken me.
+00:01:56,700 --> 00:02:01,200
+Just as cleverly, the exact same tag doubles as the library's anti-theft guard.
 
 18
-00:01:03,934 --> 00:01:06,407
-Now it wanted to know which books.
+00:02:01,840 --> 00:02:06,880
+While a book sits on the shelf, a tiny digital flag inside its chip is switched 'on'.
 
 19
-00:01:06,407 --> 00:01:09,697
-There was a copy of the tree book beside the machine.
+00:02:07,520 --> 00:02:15,360
+If someone accidentally walks through the tall security gates at the front door without checking it out, the gates detect that active flag and chirp a polite alarm.
 
 20
-00:01:09,697 --> 00:01:13,592
-Back on the shelf there could be another one that looked just the same.
+00:02:16,220 --> 00:02:25,480
+The instant I tap 'Finish' on the self-service screen, the kiosk links the books to my account, prints or emails my due date, and flips both security flags cleanly to 'off'.
 
 21
-00:01:13,592 --> 00:01:15,605
-The titles might match.
+00:02:26,740 --> 00:02:30,860
+Of course, self-service kiosks are not magic, and small hiccups happen every week.
 
 22
-00:01:15,605 --> 00:01:21,171
-One copy could stay in the library while the other spent two weeks beside somebody's bed.
+00:02:31,580 --> 00:02:39,540
+Once, I placed two books on the pad and only one title appeared on screen—because a metallic foil bookmark tucked inside the second book was shielding the radio signal.
 
 23
-00:01:21,171 --> 00:01:24,789
-Each had a separate place in the library's records.
+00:02:40,600 --> 00:02:46,240
+Other times, a shiny foil-wrapped audiobook case or a stack piled too high confuses the antenna.
 
 24
-00:01:24,789 --> 00:01:29,960
-The sticker on a library book can tell a machine which copy it has in front of it.
+00:02:47,140 --> 00:02:53,040
+Watching the screen count—'2 items checked out'—takes two seconds and prevents an awkward beep at the exit.
 
 25
-00:01:29,960 --> 00:01:34,776
-The barcode printed by the publisher on the cover has a different purpose.
+00:02:54,020 --> 00:02:55,230
+Returning books is even smoother.
 
 26
-00:01:34,776 --> 00:01:38,590
-Copies of the same edition can share that printed code.
+00:02:55,820 --> 00:03:13,460
+Slide your finished novel through the automated return slot in the wall, and the tag wakes up one last time: the system instantly clears the book off your account, flips the security flag back to 'on', and—in larger modern libraries—routes the book along a humming conveyor belt straight into the correct sorting bin for fiction, history, or children's shelves.
 
 27
-00:01:38,590 --> 00:01:41,631
-The library needs to tell its copies apart.
+00:03:14,880 --> 00:03:18,000
+Some readers worry that self-service machines are replacing librarians.
 
 28
-00:01:41,631 --> 00:01:45,486
-That is why the small sticker inside the tree book mattered.
+00:03:18,880 --> 00:03:21,460
+Spend twenty minutes in a busy branch, though, and you see the opposite.
 
 29
-00:01:45,486 --> 00:01:51,592
-If you put two copies of the same book beside each other, there may be very little to tell them apart.
+00:03:22,240 --> 00:03:35,940
+By taking over thousands of repetitive scans and return stamps every day, kiosks free librarians up for the work machines still cannot touch: helping a child find a story that hooks them, guiding a researcher through local archives, or troubleshooting a tricky account.
 
 30
-00:01:51,592 --> 00:01:53,828
-One might have a folded corner.
-
-31
-00:01:53,828 --> 00:01:56,250
-The other could have a different sticker.
-
-32
-00:01:56,250 --> 00:01:59,881
-If you are looking for a story to read, either can do.
-
-33
-00:01:59,881 --> 00:02:06,026
-If you are keeping track of what has gone out and come back, the sticker is more useful than the folded corner.
-
-34
-00:02:06,026 --> 00:02:09,381
-The screen had found that book and made a line for it.
-
-35
-00:02:09,381 --> 00:02:11,986
-I could see its title and a date.
-
-36
-00:02:11,986 --> 00:02:14,197
-There was no line for the story.
-
-37
-00:02:14,197 --> 00:02:17,473
-I remembered moving both books past the light.
-
-38
-00:02:17,473 --> 00:02:21,986
-On the second one I had shown the machine the printed code on the back.
-
-39
-00:02:21,986 --> 00:02:25,605
-The library's sticker was still shut inside the cover.
-
-40
-00:02:25,605 --> 00:02:28,697
-A person who worked at the library came over.
-
-41
-00:02:28,697 --> 00:02:32,394
-I told her that the screen had only one title on it.
-
-42
-00:02:32,394 --> 00:02:37,289
-She turned the story over, opened its cover and showed me the small sticker.
-
-43
-00:02:37,289 --> 00:02:39,815
-I held that number under the light.
-
-44
-00:02:39,815 --> 00:02:41,815
-The machine made a sound.
-
-45
-00:02:41,815 --> 00:02:45,723
-The name of the story appeared below the name of the tree book.
-
-46
-00:02:45,723 --> 00:02:49,157
-I had first been listening for a sound from the machine.
-
-47
-00:02:49,157 --> 00:02:52,696
-People were moving books at the table next to me too.
-
-48
-00:02:52,696 --> 00:02:57,013
-A small sound from that direction was easy to mistake for mine.
-
-49
-00:02:57,013 --> 00:03:00,223
-I could look at my screen and read the title there.
-
-50
-00:03:00,223 --> 00:03:04,789
-It gave me something to check when I was carrying more than one thing at a time.
-
-51
-00:03:04,789 --> 00:03:07,302
-The difference was right there to see.
-
-52
-00:03:07,302 --> 00:03:11,655
-Before the second scan, the story had been a book I was holding.
-
-53
-00:03:11,655 --> 00:03:14,723
-Now I could see that it was a book I had borrowed.
-
-54
-00:03:14,723 --> 00:03:20,065
-That change could stay in the library's records after I put the two books in my bag.
-
-55
-00:03:20,065 --> 00:03:25,539
-The same book I had taken from the shelf was going to spend the next few days somewhere else.
-
-56
-00:03:25,539 --> 00:03:29,118
-The date on each line showed when the book was due back.
-
-57
-00:03:29,118 --> 00:03:32,973
-I had been thinking about how long it might take me to read them.
-
-58
-00:03:32,973 --> 00:03:36,407
-The dates gave me something more definite to work with.
-
-59
-00:03:36,407 --> 00:03:40,657
-I read the titles one at a time and looked at the dates beside them.
-
-60
-00:03:40,657 --> 00:03:44,394
-This was the part the person at the desk used to say aloud.
-
-61
-00:03:44,394 --> 00:03:47,013
-I could ask for a receipt at the end.
-
-62
-00:03:47,013 --> 00:03:51,802
-There was a short list I could keep, with the book names and their dates together.
-
-63
-00:03:51,802 --> 00:03:56,842
-The worker waited until I had closed my session and put the library card away.
-
-64
-00:03:56,842 --> 00:04:01,605
-The next reader could come up to the same screen and begin with a different card.
-
-65
-00:04:01,605 --> 00:04:05,671
-The books on that screen would belong to somebody else's visit.
-
-66
-00:04:05,908 --> 00:04:10,305
-I left with both books and put the tree book beside a window at home.
-
-67
-00:04:10,255 --> 00:04:13,110
-After a few days I had read the story.
-
-68
-00:04:13,110 --> 00:04:18,347
-I brought it back on a Tuesday, with the tree book still in the same place by the window.
-
-69
-00:04:18,347 --> 00:04:23,768
-I wanted to see how the library would know that one book was back and the other was still with me.
-
-70
-00:04:23,768 --> 00:04:27,689
-At home I had used the list as a bookmark in the tree book.
-
-71
-00:04:27,689 --> 00:04:30,294
-The story had been quicker to read.
-
-72
-00:04:30,294 --> 00:04:33,965
-It took only a rainy evening to reach its last page.
-
-73
-00:04:33,965 --> 00:04:38,005
-I put the slip in my coat pocket before leaving for the library.
-
-74
-00:04:38,005 --> 00:04:43,229
-I knew I was bringing the story back early, and could keep the tree book a little longer.
-
-75
-00:04:43,229 --> 00:04:46,308
-There were two places to put a book near the door.
-
-76
-00:04:46,308 --> 00:04:48,729
-One was a plain return box.
-
-77
-00:04:48,729 --> 00:04:50,808
-There was a slot and a sign.
-
-78
-00:04:50,808 --> 00:04:56,979
-If you posted a book through the slot, a member of staff could take it out later and record its return.
-
-79
-00:04:56,979 --> 00:05:00,097
-There was also a self-service return machine.
-
-80
-00:05:00,097 --> 00:05:04,347
-The machine had a screen, much like the one at the checkout table.
-
-81
-00:05:04,347 --> 00:05:08,755
-One reader in front of me put a book in the plain box and went away.
-
-82
-00:05:08,755 --> 00:05:12,886
-A sign explained that the books in it would be dealt with by staff.
-
-83
-00:05:12,886 --> 00:05:16,768
-I wanted to see the return go through on the screen that day.
-
-84
-00:05:16,768 --> 00:05:22,110
-I carried the story over to the other machine and waited for the reader at it to finish.
-
-85
-00:05:22,110 --> 00:05:27,821
-At this library I could put the story on a shelf in front of the machine and wait for a message.
-
-86
-00:05:27,821 --> 00:05:31,623
-This time I watched the screen before letting go of the book.
-
-87
-00:05:31,623 --> 00:05:35,229
-Its name came up after the machine read the book's label.
-
-88
-00:05:35,229 --> 00:05:38,492
-The machine could update the record for that copy.
-
-89
-00:05:38,492 --> 00:05:41,808
-It did not need to know what had happened in the story.
-
-90
-00:05:41,808 --> 00:05:45,071
-I saw a short line saying it had been returned.
-
-91
-00:05:45,071 --> 00:05:49,860
-The return was enough to take it off the list of things I needed to bring back.
-
-92
-00:05:49,860 --> 00:05:52,400
-The tree book was still on that list.
-
-93
-00:05:52,400 --> 00:05:57,886
-From the machine's point of view, there had been two separate borrowed copies before I came in.
-
-94
-00:05:57,886 --> 00:06:00,689
-One now had a new place in the record.
-
-95
-00:06:00,689 --> 00:06:03,058
-The other was still by the window.
-
-96
-00:06:03,058 --> 00:06:06,571
-A worker put the story on a cart with other books.
-
-97
-00:06:06,571 --> 00:06:08,781
-It had come back to the library.
-
-98
-00:06:08,781 --> 00:06:13,150
-That did not put it immediately on the shelf where someone could find it.
-
-99
-00:06:13,150 --> 00:06:16,886
-Someone still had to look at where it belonged and take it there.
-
-100
-00:06:16,886 --> 00:06:22,321
-The small screen could be finished with a book before the people in the building were finished with it.
-
-101
-00:06:22,321 --> 00:06:27,452
-A different library might use a different reader or send its receipt in another way.
-
-102
-00:06:27,452 --> 00:06:30,939
-There may be a desk you can use during opening hours.
-
-103
-00:06:30,939 --> 00:06:36,426
-The useful thing I could carry to another visit was to look for a response for every item.
-
-104
-00:06:36,426 --> 00:06:40,294
-After borrowing two things, I could look for two lines.
-
-105
-00:06:40,294 --> 00:06:44,952
-After giving one back, I could check that the returned one was the right one.
-
-106
-00:06:44,952 --> 00:06:49,556
-Before I went out again, I passed the place where I had found the story.
-
-107
-00:06:49,556 --> 00:06:52,229
-The space on the shelf was still empty.
-
-108
-00:06:52,229 --> 00:06:55,623
-There was a copy of another book face out beside it.
-
-109
-00:06:55,623 --> 00:06:59,505
-I looked at the quiet space for a moment, then went home.
-
-110
-00:06:59,505 --> 00:07:02,176
-There was still a book beside my window.
-
-111
-00:07:02,176 --> 00:07:04,465
-I had its date in my pocket.
-
+00:03:37,340 --> 00:03:51,980
+Next time you drop a stack of books onto a glowing library pad and walk cleanly past the security gates, spare a quick smile for those silent postage-stamp stickers hidden inside the covers—doing the quiet heavy lifting so you can spend more time reading and less time waiting in line.

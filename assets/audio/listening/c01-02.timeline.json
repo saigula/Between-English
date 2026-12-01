@@ -1,0 +1,1694 @@
+{
+  "article_id": "C01-02",
+  "voice_name": "Sulafat",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "750a6fc0d8e7a21213cd636a5de081d1763e747d5fff5146ec1bb3e1271c2d82",
+  "duration_ms": 113730,
+  "input_lufs": -17.9,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Races Did Usain Bolt Run?",
+      "start_ms": 160,
+      "end_ms": 3340,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 160,
+          "end_ms": 420
+        },
+        {
+          "word": "Races",
+          "start_ms": 420,
+          "end_ms": 780
+        },
+        {
+          "word": "Did",
+          "start_ms": 780,
+          "end_ms": 1300
+        },
+        {
+          "word": "Usain",
+          "start_ms": 1300,
+          "end_ms": 1840
+        },
+        {
+          "word": "Bolt",
+          "start_ms": 1840,
+          "end_ms": 2040
+        },
+        {
+          "word": "Run?",
+          "start_ms": 2040,
+          "end_ms": 3340
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Nine point five eight seconds.",
+      "start_ms": 4000,
+      "end_ms": 6540,
+      "words": [
+        {
+          "word": "Nine",
+          "start_ms": 4000,
+          "end_ms": 4100
+        },
+        {
+          "word": "point",
+          "start_ms": 4100,
+          "end_ms": 4580
+        },
+        {
+          "word": "five",
+          "start_ms": 4580,
+          "end_ms": 5100
+        },
+        {
+          "word": "eight",
+          "start_ms": 5100,
+          "end_ms": 5340
+        },
+        {
+          "word": "seconds.",
+          "start_ms": 5340,
+          "end_ms": 6540
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "That is barely enough time to tie your shoelaces, yet at the 2009 World Championships in Berlin, it was all Usain Bolt needed to sprint one hundred metres and shatter the world record.",
+      "start_ms": 6740,
+      "end_ms": 17760,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 6740,
+          "end_ms": 6820
+        },
+        {
+          "word": "is",
+          "start_ms": 6820,
+          "end_ms": 6980
+        },
+        {
+          "word": "barely",
+          "start_ms": 6980,
+          "end_ms": 7280
+        },
+        {
+          "word": "enough",
+          "start_ms": 7280,
+          "end_ms": 7660
+        },
+        {
+          "word": "time",
+          "start_ms": 7660,
+          "end_ms": 7960
+        },
+        {
+          "word": "to",
+          "start_ms": 7960,
+          "end_ms": 8140
+        },
+        {
+          "word": "tie",
+          "start_ms": 8140,
+          "end_ms": 8380
+        },
+        {
+          "word": "your",
+          "start_ms": 8380,
+          "end_ms": 8520
+        },
+        {
+          "word": "shoelaces,",
+          "start_ms": 8520,
+          "end_ms": 9120
+        },
+        {
+          "word": "yet",
+          "start_ms": 9840,
+          "end_ms": 9860
+        },
+        {
+          "word": "at",
+          "start_ms": 9840,
+          "end_ms": 10080
+        },
+        {
+          "word": "the",
+          "start_ms": 10100,
+          "end_ms": 10200
+        },
+        {
+          "word": "2009",
+          "start_ms": 10200,
+          "end_ms": 10800
+        },
+        {
+          "word": "World",
+          "start_ms": 10800,
+          "end_ms": 11200
+        },
+        {
+          "word": "Championships",
+          "start_ms": 11200,
+          "end_ms": 11600
+        },
+        {
+          "word": "in",
+          "start_ms": 11600,
+          "end_ms": 12100
+        },
+        {
+          "word": "Berlin,",
+          "start_ms": 12100,
+          "end_ms": 12660
+        },
+        {
+          "word": "it",
+          "start_ms": 13060,
+          "end_ms": 13140
+        },
+        {
+          "word": "was",
+          "start_ms": 13140,
+          "end_ms": 13240
+        },
+        {
+          "word": "all",
+          "start_ms": 13240,
+          "end_ms": 13600
+        },
+        {
+          "word": "Usain",
+          "start_ms": 13600,
+          "end_ms": 14000
+        },
+        {
+          "word": "Bolt",
+          "start_ms": 14000,
+          "end_ms": 14240
+        },
+        {
+          "word": "needed",
+          "start_ms": 14240,
+          "end_ms": 14420
+        },
+        {
+          "word": "to",
+          "start_ms": 14420,
+          "end_ms": 14720
+        },
+        {
+          "word": "sprint",
+          "start_ms": 14720,
+          "end_ms": 14960
+        },
+        {
+          "word": "one",
+          "start_ms": 14960,
+          "end_ms": 15400
+        },
+        {
+          "word": "hundred",
+          "start_ms": 15400,
+          "end_ms": 15780
+        },
+        {
+          "word": "metres",
+          "start_ms": 15780,
+          "end_ms": 16020
+        },
+        {
+          "word": "and",
+          "start_ms": 16020,
+          "end_ms": 16420
+        },
+        {
+          "word": "shatter",
+          "start_ms": 16420,
+          "end_ms": 16780
+        },
+        {
+          "word": "the",
+          "start_ms": 16780,
+          "end_ms": 17080
+        },
+        {
+          "word": "world",
+          "start_ms": 17080,
+          "end_ms": 17260
+        },
+        {
+          "word": "record.",
+          "start_ms": 17260,
+          "end_ms": 17760
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Bolt, a sprinter from Jamaica, specialised in the shortest, most explosive races on the track: the 100 metres, the 200 metres, and the 4-by-100-metre relay.",
+      "start_ms": 18820,
+      "end_ms": 29140,
+      "words": [
+        {
+          "word": "Bolt,",
+          "start_ms": 18820,
+          "end_ms": 19340
+        },
+        {
+          "word": "a",
+          "start_ms": 19380,
+          "end_ms": 19400
+        },
+        {
+          "word": "sprinter",
+          "start_ms": 19380,
+          "end_ms": 19700
+        },
+        {
+          "word": "from",
+          "start_ms": 19700,
+          "end_ms": 19920
+        },
+        {
+          "word": "Jamaica,",
+          "start_ms": 19920,
+          "end_ms": 20460
+        },
+        {
+          "word": "specialised",
+          "start_ms": 20700,
+          "end_ms": 21140
+        },
+        {
+          "word": "in",
+          "start_ms": 21140,
+          "end_ms": 21260
+        },
+        {
+          "word": "the",
+          "start_ms": 21260,
+          "end_ms": 21340
+        },
+        {
+          "word": "shortest,",
+          "start_ms": 21340,
+          "end_ms": 21640
+        },
+        {
+          "word": "most",
+          "start_ms": 21640,
+          "end_ms": 22220
+        },
+        {
+          "word": "explosive",
+          "start_ms": 22220,
+          "end_ms": 22740
+        },
+        {
+          "word": "races",
+          "start_ms": 22740,
+          "end_ms": 23140
+        },
+        {
+          "word": "on",
+          "start_ms": 23140,
+          "end_ms": 23460
+        },
+        {
+          "word": "the",
+          "start_ms": 23460,
+          "end_ms": 23560
+        },
+        {
+          "word": "track:",
+          "start_ms": 23560,
+          "end_ms": 23880
+        },
+        {
+          "word": "the",
+          "start_ms": 24540,
+          "end_ms": 24640
+        },
+        {
+          "word": "100",
+          "start_ms": 24640,
+          "end_ms": 24880
+        },
+        {
+          "word": "metres,",
+          "start_ms": 24880,
+          "end_ms": 25480
+        },
+        {
+          "word": "the",
+          "start_ms": 25820,
+          "end_ms": 25860
+        },
+        {
+          "word": "200",
+          "start_ms": 26020,
+          "end_ms": 26120
+        },
+        {
+          "word": "metres,",
+          "start_ms": 26120,
+          "end_ms": 26370
+        },
+        {
+          "word": "and",
+          "start_ms": 27160,
+          "end_ms": 27260
+        },
+        {
+          "word": "the",
+          "start_ms": 27260,
+          "end_ms": 27360
+        },
+        {
+          "word": "4-by-100-metre",
+          "start_ms": 27520,
+          "end_ms": 28660
+        },
+        {
+          "word": "relay.",
+          "start_ms": 28660,
+          "end_ms": 29140
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "At the start of a sprint, runners crouch low with their feet braced against starting blocks—angled pedals bolted to the track that help them launch forward when the gun fires.",
+      "start_ms": 30140,
+      "end_ms": 39380,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 30140,
+          "end_ms": 30160
+        },
+        {
+          "word": "the",
+          "start_ms": 30160,
+          "end_ms": 30260
+        },
+        {
+          "word": "start",
+          "start_ms": 30260,
+          "end_ms": 30480
+        },
+        {
+          "word": "of",
+          "start_ms": 30480,
+          "end_ms": 30640
+        },
+        {
+          "word": "a",
+          "start_ms": 30640,
+          "end_ms": 30700
+        },
+        {
+          "word": "sprint,",
+          "start_ms": 30700,
+          "end_ms": 31100
+        },
+        {
+          "word": "runners",
+          "start_ms": 31300,
+          "end_ms": 31500
+        },
+        {
+          "word": "crouch",
+          "start_ms": 31500,
+          "end_ms": 32020
+        },
+        {
+          "word": "low",
+          "start_ms": 32020,
+          "end_ms": 32280
+        },
+        {
+          "word": "with",
+          "start_ms": 32280,
+          "end_ms": 32580
+        },
+        {
+          "word": "their",
+          "start_ms": 32580,
+          "end_ms": 32740
+        },
+        {
+          "word": "feet",
+          "start_ms": 32740,
+          "end_ms": 33020
+        },
+        {
+          "word": "braced",
+          "start_ms": 33020,
+          "end_ms": 33460
+        },
+        {
+          "word": "against",
+          "start_ms": 33460,
+          "end_ms": 33720
+        },
+        {
+          "word": "starting",
+          "start_ms": 33720,
+          "end_ms": 34040
+        },
+        {
+          "word": "blocks—angled",
+          "start_ms": 34040,
+          "end_ms": 35340
+        },
+        {
+          "word": "pedals",
+          "start_ms": 35340,
+          "end_ms": 35640
+        },
+        {
+          "word": "bolted",
+          "start_ms": 35640,
+          "end_ms": 36140
+        },
+        {
+          "word": "to",
+          "start_ms": 36140,
+          "end_ms": 36440
+        },
+        {
+          "word": "the",
+          "start_ms": 36440,
+          "end_ms": 36540
+        },
+        {
+          "word": "track",
+          "start_ms": 36540,
+          "end_ms": 36760
+        },
+        {
+          "word": "that",
+          "start_ms": 36760,
+          "end_ms": 37060
+        },
+        {
+          "word": "help",
+          "start_ms": 37060,
+          "end_ms": 37240
+        },
+        {
+          "word": "them",
+          "start_ms": 37240,
+          "end_ms": 37420
+        },
+        {
+          "word": "launch",
+          "start_ms": 37420,
+          "end_ms": 37720
+        },
+        {
+          "word": "forward",
+          "start_ms": 37720,
+          "end_ms": 38080
+        },
+        {
+          "word": "when",
+          "start_ms": 38080,
+          "end_ms": 38480
+        },
+        {
+          "word": "the",
+          "start_ms": 38480,
+          "end_ms": 38560
+        },
+        {
+          "word": "gun",
+          "start_ms": 38560,
+          "end_ms": 38720
+        },
+        {
+          "word": "fires.",
+          "start_ms": 38720,
+          "end_ms": 39380
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "The 100 metres is a pure straight line from start to finish.",
+      "start_ms": 40280,
+      "end_ms": 43940,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40280,
+          "end_ms": 40380
+        },
+        {
+          "word": "100",
+          "start_ms": 40380,
+          "end_ms": 40540
+        },
+        {
+          "word": "metres",
+          "start_ms": 40540,
+          "end_ms": 40980
+        },
+        {
+          "word": "is",
+          "start_ms": 40980,
+          "end_ms": 41340
+        },
+        {
+          "word": "a",
+          "start_ms": 41340,
+          "end_ms": 41420
+        },
+        {
+          "word": "pure",
+          "start_ms": 41420,
+          "end_ms": 41740
+        },
+        {
+          "word": "straight",
+          "start_ms": 41740,
+          "end_ms": 42140
+        },
+        {
+          "word": "line",
+          "start_ms": 42140,
+          "end_ms": 42460
+        },
+        {
+          "word": "from",
+          "start_ms": 42460,
+          "end_ms": 42740
+        },
+        {
+          "word": "start",
+          "start_ms": 42740,
+          "end_ms": 42960
+        },
+        {
+          "word": "to",
+          "start_ms": 42960,
+          "end_ms": 43140
+        },
+        {
+          "word": "finish.",
+          "start_ms": 43140,
+          "end_ms": 43940
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Most tall sprinters struggle to get out of the blocks quickly, and Bolt stood nearly two metres tall.",
+      "start_ms": 44520,
+      "end_ms": 49720,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 44520,
+          "end_ms": 44540
+        },
+        {
+          "word": "tall",
+          "start_ms": 44520,
+          "end_ms": 44800
+        },
+        {
+          "word": "sprinters",
+          "start_ms": 44800,
+          "end_ms": 45340
+        },
+        {
+          "word": "struggle",
+          "start_ms": 45340,
+          "end_ms": 45660
+        },
+        {
+          "word": "to",
+          "start_ms": 45660,
+          "end_ms": 45960
+        },
+        {
+          "word": "get",
+          "start_ms": 45960,
+          "end_ms": 46080
+        },
+        {
+          "word": "out",
+          "start_ms": 46080,
+          "end_ms": 46240
+        },
+        {
+          "word": "of",
+          "start_ms": 46240,
+          "end_ms": 46320
+        },
+        {
+          "word": "the",
+          "start_ms": 46320,
+          "end_ms": 46400
+        },
+        {
+          "word": "blocks",
+          "start_ms": 46480,
+          "end_ms": 46580
+        },
+        {
+          "word": "quickly,",
+          "start_ms": 46580,
+          "end_ms": 46980
+        },
+        {
+          "word": "and",
+          "start_ms": 47620,
+          "end_ms": 47720
+        },
+        {
+          "word": "Bolt",
+          "start_ms": 47720,
+          "end_ms": 47900
+        },
+        {
+          "word": "stood",
+          "start_ms": 48160,
+          "end_ms": 48260
+        },
+        {
+          "word": "nearly",
+          "start_ms": 48260,
+          "end_ms": 48560
+        },
+        {
+          "word": "two",
+          "start_ms": 48560,
+          "end_ms": 48980
+        },
+        {
+          "word": "metres",
+          "start_ms": 48980,
+          "end_ms": 49260
+        },
+        {
+          "word": "tall.",
+          "start_ms": 49260,
+          "end_ms": 49720
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Still, once he hit full stride halfway down the track, his long legs covered ground faster than anyone else in the field.",
+      "start_ms": 50420,
+      "end_ms": 57500,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 50420,
+          "end_ms": 51060
+        },
+        {
+          "word": "once",
+          "start_ms": 51080,
+          "end_ms": 51220
+        },
+        {
+          "word": "he",
+          "start_ms": 51220,
+          "end_ms": 51320
+        },
+        {
+          "word": "hit",
+          "start_ms": 51320,
+          "end_ms": 51480
+        },
+        {
+          "word": "full",
+          "start_ms": 51480,
+          "end_ms": 51700
+        },
+        {
+          "word": "stride",
+          "start_ms": 51700,
+          "end_ms": 52000
+        },
+        {
+          "word": "halfway",
+          "start_ms": 52000,
+          "end_ms": 52440
+        },
+        {
+          "word": "down",
+          "start_ms": 52440,
+          "end_ms": 52820
+        },
+        {
+          "word": "the",
+          "start_ms": 52820,
+          "end_ms": 52920
+        },
+        {
+          "word": "track,",
+          "start_ms": 52920,
+          "end_ms": 53280
+        },
+        {
+          "word": "his",
+          "start_ms": 53720,
+          "end_ms": 53820
+        },
+        {
+          "word": "long",
+          "start_ms": 53820,
+          "end_ms": 54040
+        },
+        {
+          "word": "legs",
+          "start_ms": 54040,
+          "end_ms": 54400
+        },
+        {
+          "word": "covered",
+          "start_ms": 54400,
+          "end_ms": 54780
+        },
+        {
+          "word": "ground",
+          "start_ms": 54780,
+          "end_ms": 55040
+        },
+        {
+          "word": "faster",
+          "start_ms": 55040,
+          "end_ms": 55360
+        },
+        {
+          "word": "than",
+          "start_ms": 55360,
+          "end_ms": 55760
+        },
+        {
+          "word": "anyone",
+          "start_ms": 55760,
+          "end_ms": 56180
+        },
+        {
+          "word": "else",
+          "start_ms": 56180,
+          "end_ms": 56480
+        },
+        {
+          "word": "in",
+          "start_ms": 56480,
+          "end_ms": 56640
+        },
+        {
+          "word": "the",
+          "start_ms": 56640,
+          "end_ms": 56700
+        },
+        {
+          "word": "field.",
+          "start_ms": 56700,
+          "end_ms": 57500
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Four days later in Berlin, Bolt lined up for a different kind of test: the 200 metres.",
+      "start_ms": 58200,
+      "end_ms": 63160,
+      "words": [
+        {
+          "word": "Four",
+          "start_ms": 58200,
+          "end_ms": 58240
+        },
+        {
+          "word": "days",
+          "start_ms": 58240,
+          "end_ms": 58480
+        },
+        {
+          "word": "later",
+          "start_ms": 58480,
+          "end_ms": 58760
+        },
+        {
+          "word": "in",
+          "start_ms": 58760,
+          "end_ms": 58980
+        },
+        {
+          "word": "Berlin,",
+          "start_ms": 58980,
+          "end_ms": 59480
+        },
+        {
+          "word": "Bolt",
+          "start_ms": 59900,
+          "end_ms": 59960
+        },
+        {
+          "word": "lined",
+          "start_ms": 59960,
+          "end_ms": 60240
+        },
+        {
+          "word": "up",
+          "start_ms": 60240,
+          "end_ms": 60440
+        },
+        {
+          "word": "for",
+          "start_ms": 60440,
+          "end_ms": 60620
+        },
+        {
+          "word": "a",
+          "start_ms": 60620,
+          "end_ms": 60700
+        },
+        {
+          "word": "different",
+          "start_ms": 60700,
+          "end_ms": 60900
+        },
+        {
+          "word": "kind",
+          "start_ms": 60900,
+          "end_ms": 61240
+        },
+        {
+          "word": "of",
+          "start_ms": 61240,
+          "end_ms": 61360
+        },
+        {
+          "word": "test:",
+          "start_ms": 61360,
+          "end_ms": 61460
+        },
+        {
+          "word": "the",
+          "start_ms": 62160,
+          "end_ms": 62220
+        },
+        {
+          "word": "200",
+          "start_ms": 62320,
+          "end_ms": 62560
+        },
+        {
+          "word": "metres.",
+          "start_ms": 62560,
+          "end_ms": 63160
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Half of that race curves around a bend before opening onto the final straight.",
+      "start_ms": 63960,
+      "end_ms": 67500,
+      "words": [
+        {
+          "word": "Half",
+          "start_ms": 63960,
+          "end_ms": 64060
+        },
+        {
+          "word": "of",
+          "start_ms": 64060,
+          "end_ms": 64200
+        },
+        {
+          "word": "that",
+          "start_ms": 64200,
+          "end_ms": 64340
+        },
+        {
+          "word": "race",
+          "start_ms": 64340,
+          "end_ms": 64520
+        },
+        {
+          "word": "curves",
+          "start_ms": 64520,
+          "end_ms": 64820
+        },
+        {
+          "word": "around",
+          "start_ms": 64820,
+          "end_ms": 65160
+        },
+        {
+          "word": "a",
+          "start_ms": 65160,
+          "end_ms": 65280
+        },
+        {
+          "word": "bend",
+          "start_ms": 65280,
+          "end_ms": 65540
+        },
+        {
+          "word": "before",
+          "start_ms": 65540,
+          "end_ms": 66020
+        },
+        {
+          "word": "opening",
+          "start_ms": 66020,
+          "end_ms": 66500
+        },
+        {
+          "word": "onto",
+          "start_ms": 66500,
+          "end_ms": 66700
+        },
+        {
+          "word": "the",
+          "start_ms": 66700,
+          "end_ms": 66900
+        },
+        {
+          "word": "final",
+          "start_ms": 66900,
+          "end_ms": 67100
+        },
+        {
+          "word": "straight.",
+          "start_ms": 67100,
+          "end_ms": 67500
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Runners have to lean into the turn without losing balance, then burst out of the curve at top speed.",
+      "start_ms": 68280,
+      "end_ms": 74080,
+      "words": [
+        {
+          "word": "Runners",
+          "start_ms": 68280,
+          "end_ms": 68480
+        },
+        {
+          "word": "have",
+          "start_ms": 68480,
+          "end_ms": 68660
+        },
+        {
+          "word": "to",
+          "start_ms": 68700,
+          "end_ms": 68800
+        },
+        {
+          "word": "lean",
+          "start_ms": 68800,
+          "end_ms": 69040
+        },
+        {
+          "word": "into",
+          "start_ms": 69040,
+          "end_ms": 69320
+        },
+        {
+          "word": "the",
+          "start_ms": 69320,
+          "end_ms": 69500
+        },
+        {
+          "word": "turn",
+          "start_ms": 69500,
+          "end_ms": 69780
+        },
+        {
+          "word": "without",
+          "start_ms": 69780,
+          "end_ms": 70340
+        },
+        {
+          "word": "losing",
+          "start_ms": 70340,
+          "end_ms": 70840
+        },
+        {
+          "word": "balance,",
+          "start_ms": 70840,
+          "end_ms": 71320
+        },
+        {
+          "word": "then",
+          "start_ms": 71760,
+          "end_ms": 71860
+        },
+        {
+          "word": "burst",
+          "start_ms": 71860,
+          "end_ms": 72160
+        },
+        {
+          "word": "out",
+          "start_ms": 72160,
+          "end_ms": 72540
+        },
+        {
+          "word": "of",
+          "start_ms": 72540,
+          "end_ms": 72660
+        },
+        {
+          "word": "the",
+          "start_ms": 72660,
+          "end_ms": 72740
+        },
+        {
+          "word": "curve",
+          "start_ms": 72740,
+          "end_ms": 72980
+        },
+        {
+          "word": "at",
+          "start_ms": 72980,
+          "end_ms": 73260
+        },
+        {
+          "word": "top",
+          "start_ms": 73260,
+          "end_ms": 73480
+        },
+        {
+          "word": "speed.",
+          "start_ms": 73480,
+          "end_ms": 74080
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Bolt crossed the line in nineteen point one nine seconds—another world record that still stands.",
+      "start_ms": 74700,
+      "end_ms": 79560,
+      "words": [
+        {
+          "word": "Bolt",
+          "start_ms": 74700,
+          "end_ms": 74820
+        },
+        {
+          "word": "crossed",
+          "start_ms": 74820,
+          "end_ms": 75000
+        },
+        {
+          "word": "the",
+          "start_ms": 75000,
+          "end_ms": 75260
+        },
+        {
+          "word": "line",
+          "start_ms": 75260,
+          "end_ms": 75460
+        },
+        {
+          "word": "in",
+          "start_ms": 75460,
+          "end_ms": 75640
+        },
+        {
+          "word": "nineteen",
+          "start_ms": 75640,
+          "end_ms": 75920
+        },
+        {
+          "word": "point",
+          "start_ms": 75920,
+          "end_ms": 76440
+        },
+        {
+          "word": "one",
+          "start_ms": 76440,
+          "end_ms": 76680
+        },
+        {
+          "word": "nine",
+          "start_ms": 76680,
+          "end_ms": 76900
+        },
+        {
+          "word": "seconds—another",
+          "start_ms": 77180,
+          "end_ms": 78080
+        },
+        {
+          "word": "world",
+          "start_ms": 78080,
+          "end_ms": 78440
+        },
+        {
+          "word": "record",
+          "start_ms": 78440,
+          "end_ms": 78700
+        },
+        {
+          "word": "that",
+          "start_ms": 78720,
+          "end_ms": 78920
+        },
+        {
+          "word": "still",
+          "start_ms": 78920,
+          "end_ms": 79180
+        },
+        {
+          "word": "stands.",
+          "start_ms": 79180,
+          "end_ms": 79560
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "His third event was the 4-by-100-metre relay, where four Jamaican teammates passed a light metal baton around the whole 400-metre track.",
+      "start_ms": 80520,
+      "end_ms": 88930,
+      "words": [
+        {
+          "word": "His",
+          "start_ms": 80520,
+          "end_ms": 80640
+        },
+        {
+          "word": "third",
+          "start_ms": 80640,
+          "end_ms": 80800
+        },
+        {
+          "word": "event",
+          "start_ms": 80800,
+          "end_ms": 81140
+        },
+        {
+          "word": "was",
+          "start_ms": 81140,
+          "end_ms": 81400
+        },
+        {
+          "word": "the",
+          "start_ms": 81400,
+          "end_ms": 81420
+        },
+        {
+          "word": "4-by-100-metre",
+          "start_ms": 81400,
+          "end_ms": 82760
+        },
+        {
+          "word": "relay,",
+          "start_ms": 82760,
+          "end_ms": 83220
+        },
+        {
+          "word": "where",
+          "start_ms": 83740,
+          "end_ms": 83760
+        },
+        {
+          "word": "four",
+          "start_ms": 83740,
+          "end_ms": 84020
+        },
+        {
+          "word": "Jamaican",
+          "start_ms": 84020,
+          "end_ms": 84620
+        },
+        {
+          "word": "teammates",
+          "start_ms": 84620,
+          "end_ms": 84860
+        },
+        {
+          "word": "passed",
+          "start_ms": 84860,
+          "end_ms": 85320
+        },
+        {
+          "word": "a",
+          "start_ms": 85320,
+          "end_ms": 85580
+        },
+        {
+          "word": "light",
+          "start_ms": 85580,
+          "end_ms": 85840
+        },
+        {
+          "word": "metal",
+          "start_ms": 85840,
+          "end_ms": 86140
+        },
+        {
+          "word": "baton",
+          "start_ms": 86140,
+          "end_ms": 86540
+        },
+        {
+          "word": "around",
+          "start_ms": 86540,
+          "end_ms": 86820
+        },
+        {
+          "word": "the",
+          "start_ms": 86820,
+          "end_ms": 87040
+        },
+        {
+          "word": "whole",
+          "start_ms": 87040,
+          "end_ms": 87280
+        },
+        {
+          "word": "400-metre",
+          "start_ms": 87280,
+          "end_ms": 88180
+        },
+        {
+          "word": "track.",
+          "start_ms": 88180,
+          "end_ms": 88930
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "One clumsy handover can end a team's race on the spot.",
+      "start_ms": 89360,
+      "end_ms": 92320,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 89360,
+          "end_ms": 89400
+        },
+        {
+          "word": "clumsy",
+          "start_ms": 89400,
+          "end_ms": 89740
+        },
+        {
+          "word": "handover",
+          "start_ms": 89740,
+          "end_ms": 90340
+        },
+        {
+          "word": "can",
+          "start_ms": 90340,
+          "end_ms": 90560
+        },
+        {
+          "word": "end",
+          "start_ms": 90560,
+          "end_ms": 90820
+        },
+        {
+          "word": "a",
+          "start_ms": 90820,
+          "end_ms": 90940
+        },
+        {
+          "word": "team's",
+          "start_ms": 90940,
+          "end_ms": 91240
+        },
+        {
+          "word": "race",
+          "start_ms": 91240,
+          "end_ms": 91380
+        },
+        {
+          "word": "on",
+          "start_ms": 91380,
+          "end_ms": 91620
+        },
+        {
+          "word": "the",
+          "start_ms": 91620,
+          "end_ms": 91720
+        },
+        {
+          "word": "spot.",
+          "start_ms": 91720,
+          "end_ms": 92320
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Bolt often ran the final leg—the anchor—carrying the baton home in front of roaring crowds.",
+      "start_ms": 92960,
+      "end_ms": 97710,
+      "words": [
+        {
+          "word": "Bolt",
+          "start_ms": 92960,
+          "end_ms": 92980
+        },
+        {
+          "word": "often",
+          "start_ms": 92960,
+          "end_ms": 93320
+        },
+        {
+          "word": "ran",
+          "start_ms": 93320,
+          "end_ms": 93480
+        },
+        {
+          "word": "the",
+          "start_ms": 93480,
+          "end_ms": 93640
+        },
+        {
+          "word": "final",
+          "start_ms": 93640,
+          "end_ms": 93880
+        },
+        {
+          "word": "leg—the",
+          "start_ms": 93880,
+          "end_ms": 94600
+        },
+        {
+          "word": "anchor—carrying",
+          "start_ms": 94600,
+          "end_ms": 95200
+        },
+        {
+          "word": "the",
+          "start_ms": 95660,
+          "end_ms": 95760
+        },
+        {
+          "word": "baton",
+          "start_ms": 95760,
+          "end_ms": 96080
+        },
+        {
+          "word": "home",
+          "start_ms": 96080,
+          "end_ms": 96340
+        },
+        {
+          "word": "in",
+          "start_ms": 96340,
+          "end_ms": 96500
+        },
+        {
+          "word": "front",
+          "start_ms": 96500,
+          "end_ms": 96620
+        },
+        {
+          "word": "of",
+          "start_ms": 96620,
+          "end_ms": 96720
+        },
+        {
+          "word": "roaring",
+          "start_ms": 96720,
+          "end_ms": 97060
+        },
+        {
+          "word": "crowds.",
+          "start_ms": 97060,
+          "end_ms": 97710
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Different races, different demands: a straight dash, a tight bend, and a team handover.",
+      "start_ms": 98840,
+      "end_ms": 104180,
+      "words": [
+        {
+          "word": "Different",
+          "start_ms": 98840,
+          "end_ms": 98860
+        },
+        {
+          "word": "races,",
+          "start_ms": 98840,
+          "end_ms": 99500
+        },
+        {
+          "word": "different",
+          "start_ms": 99840,
+          "end_ms": 99980
+        },
+        {
+          "word": "demands:",
+          "start_ms": 99980,
+          "end_ms": 100620
+        },
+        {
+          "word": "a",
+          "start_ms": 101060,
+          "end_ms": 101080
+        },
+        {
+          "word": "straight",
+          "start_ms": 101060,
+          "end_ms": 101300
+        },
+        {
+          "word": "dash,",
+          "start_ms": 101300,
+          "end_ms": 101900
+        },
+        {
+          "word": "a",
+          "start_ms": 102060,
+          "end_ms": 102140
+        },
+        {
+          "word": "tight",
+          "start_ms": 102260,
+          "end_ms": 102360
+        },
+        {
+          "word": "bend,",
+          "start_ms": 102360,
+          "end_ms": 102610
+        },
+        {
+          "word": "and",
+          "start_ms": 103160,
+          "end_ms": 103260
+        },
+        {
+          "word": "a",
+          "start_ms": 103260,
+          "end_ms": 103340
+        },
+        {
+          "word": "team",
+          "start_ms": 103340,
+          "end_ms": 103580
+        },
+        {
+          "word": "handover.",
+          "start_ms": 103580,
+          "end_ms": 104180
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Yet every time Bolt stepped onto the track, fans leaned forward for the same brief magic—a blur of yellow and green leaving the rest of the field behind.",
+      "start_ms": 104860,
+      "end_ms": 113280,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 104860,
+          "end_ms": 104960
+        },
+        {
+          "word": "every",
+          "start_ms": 104960,
+          "end_ms": 105300
+        },
+        {
+          "word": "time",
+          "start_ms": 105300,
+          "end_ms": 105600
+        },
+        {
+          "word": "Bolt",
+          "start_ms": 105600,
+          "end_ms": 105780
+        },
+        {
+          "word": "stepped",
+          "start_ms": 105780,
+          "end_ms": 106040
+        },
+        {
+          "word": "onto",
+          "start_ms": 106040,
+          "end_ms": 106260
+        },
+        {
+          "word": "the",
+          "start_ms": 106260,
+          "end_ms": 106440
+        },
+        {
+          "word": "track,",
+          "start_ms": 106440,
+          "end_ms": 106800
+        },
+        {
+          "word": "fans",
+          "start_ms": 107380,
+          "end_ms": 107480
+        },
+        {
+          "word": "leaned",
+          "start_ms": 107480,
+          "end_ms": 107660
+        },
+        {
+          "word": "forward",
+          "start_ms": 107660,
+          "end_ms": 108060
+        },
+        {
+          "word": "for",
+          "start_ms": 108060,
+          "end_ms": 108320
+        },
+        {
+          "word": "the",
+          "start_ms": 108320,
+          "end_ms": 108420
+        },
+        {
+          "word": "same",
+          "start_ms": 108420,
+          "end_ms": 108720
+        },
+        {
+          "word": "brief",
+          "start_ms": 108720,
+          "end_ms": 109020
+        },
+        {
+          "word": "magic—a",
+          "start_ms": 109020,
+          "end_ms": 110240
+        },
+        {
+          "word": "blur",
+          "start_ms": 110240,
+          "end_ms": 110500
+        },
+        {
+          "word": "of",
+          "start_ms": 110500,
+          "end_ms": 110760
+        },
+        {
+          "word": "yellow",
+          "start_ms": 110760,
+          "end_ms": 111040
+        },
+        {
+          "word": "and",
+          "start_ms": 111040,
+          "end_ms": 111320
+        },
+        {
+          "word": "green",
+          "start_ms": 111320,
+          "end_ms": 111520
+        },
+        {
+          "word": "leaving",
+          "start_ms": 111520,
+          "end_ms": 112000
+        },
+        {
+          "word": "the",
+          "start_ms": 112000,
+          "end_ms": 112220
+        },
+        {
+          "word": "rest",
+          "start_ms": 112220,
+          "end_ms": 112380
+        },
+        {
+          "word": "of",
+          "start_ms": 112380,
+          "end_ms": 112620
+        },
+        {
+          "word": "the",
+          "start_ms": 112620,
+          "end_ms": 112700
+        },
+        {
+          "word": "field",
+          "start_ms": 112780,
+          "end_ms": 112900
+        },
+        {
+          "word": "behind.",
+          "start_ms": 112900,
+          "end_ms": 113280
+        }
+      ]
+    }
+  ]
+}

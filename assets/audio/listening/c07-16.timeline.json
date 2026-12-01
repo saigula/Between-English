@@ -1,0 +1,1921 @@
+{
+  "article_id": "C07-16",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "300be2e2eed82e99e7ac6662508e96dcc112699d24b0bf70e0d039fe45f74ee0",
+  "duration_ms": 125500,
+  "input_lufs": -16.67,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 20,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Does a Phone Need Updates?",
+      "start_ms": 100,
+      "end_ms": 1800,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 100,
+          "end_ms": 240
+        },
+        {
+          "word": "Does",
+          "start_ms": 240,
+          "end_ms": 380
+        },
+        {
+          "word": "a",
+          "start_ms": 380,
+          "end_ms": 520
+        },
+        {
+          "word": "Phone",
+          "start_ms": 520,
+          "end_ms": 800
+        },
+        {
+          "word": "Need",
+          "start_ms": 800,
+          "end_ms": 1100
+        },
+        {
+          "word": "Updates?",
+          "start_ms": 1100,
+          "end_ms": 1800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Your phone has run smoothly for months without a single hiccup.",
+      "start_ms": 2320,
+      "end_ms": 4980,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 2320,
+          "end_ms": 2360
+        },
+        {
+          "word": "phone",
+          "start_ms": 2360,
+          "end_ms": 2600
+        },
+        {
+          "word": "has",
+          "start_ms": 2600,
+          "end_ms": 2740
+        },
+        {
+          "word": "run",
+          "start_ms": 2740,
+          "end_ms": 2900
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 2900,
+          "end_ms": 3220
+        },
+        {
+          "word": "for",
+          "start_ms": 3220,
+          "end_ms": 3680
+        },
+        {
+          "word": "months",
+          "start_ms": 3680,
+          "end_ms": 3920
+        },
+        {
+          "word": "without",
+          "start_ms": 3920,
+          "end_ms": 4300
+        },
+        {
+          "word": "a",
+          "start_ms": 4300,
+          "end_ms": 4500
+        },
+        {
+          "word": "single",
+          "start_ms": 4500,
+          "end_ms": 4680
+        },
+        {
+          "word": "hiccup.",
+          "start_ms": 4680,
+          "end_ms": 4980
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Then one Tuesday morning you tap the camera to snap a quick photo—and the screen flashes black and kicks you straight back to the home screen.",
+      "start_ms": 5740,
+      "end_ms": 12500,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 5740,
+          "end_ms": 5780
+        },
+        {
+          "word": "one",
+          "start_ms": 5780,
+          "end_ms": 6000
+        },
+        {
+          "word": "Tuesday",
+          "start_ms": 6000,
+          "end_ms": 6380
+        },
+        {
+          "word": "morning",
+          "start_ms": 6380,
+          "end_ms": 6840
+        },
+        {
+          "word": "you",
+          "start_ms": 6840,
+          "end_ms": 7140
+        },
+        {
+          "word": "tap",
+          "start_ms": 7140,
+          "end_ms": 7340
+        },
+        {
+          "word": "the",
+          "start_ms": 7340,
+          "end_ms": 7500
+        },
+        {
+          "word": "camera",
+          "start_ms": 7620,
+          "end_ms": 7820
+        },
+        {
+          "word": "to",
+          "start_ms": 7820,
+          "end_ms": 8080
+        },
+        {
+          "word": "snap",
+          "start_ms": 8080,
+          "end_ms": 8260
+        },
+        {
+          "word": "a",
+          "start_ms": 8260,
+          "end_ms": 8420
+        },
+        {
+          "word": "quick",
+          "start_ms": 8460,
+          "end_ms": 8560
+        },
+        {
+          "word": "photo—and",
+          "start_ms": 8560,
+          "end_ms": 9540
+        },
+        {
+          "word": "the",
+          "start_ms": 9540,
+          "end_ms": 9660
+        },
+        {
+          "word": "screen",
+          "start_ms": 9660,
+          "end_ms": 9920
+        },
+        {
+          "word": "flashes",
+          "start_ms": 9920,
+          "end_ms": 10240
+        },
+        {
+          "word": "black",
+          "start_ms": 10240,
+          "end_ms": 10760
+        },
+        {
+          "word": "and",
+          "start_ms": 10760,
+          "end_ms": 11100
+        },
+        {
+          "word": "kicks",
+          "start_ms": 11100,
+          "end_ms": 11280
+        },
+        {
+          "word": "you",
+          "start_ms": 11280,
+          "end_ms": 11480
+        },
+        {
+          "word": "straight",
+          "start_ms": 11480,
+          "end_ms": 11700
+        },
+        {
+          "word": "back",
+          "start_ms": 11700,
+          "end_ms": 11900
+        },
+        {
+          "word": "to",
+          "start_ms": 11900,
+          "end_ms": 12060
+        },
+        {
+          "word": "the",
+          "start_ms": 12060,
+          "end_ms": 12120
+        },
+        {
+          "word": "home",
+          "start_ms": 12120,
+          "end_ms": 12240
+        },
+        {
+          "word": "screen.",
+          "start_ms": 12240,
+          "end_ms": 12500
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Later that afternoon, a small notification pops up: 'Software Update Available.'",
+      "start_ms": 13480,
+      "end_ms": 17880,
+      "words": [
+        {
+          "word": "Later",
+          "start_ms": 13480,
+          "end_ms": 13680
+        },
+        {
+          "word": "that",
+          "start_ms": 13680,
+          "end_ms": 13860
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 13860,
+          "end_ms": 14360
+        },
+        {
+          "word": "a",
+          "start_ms": 14480,
+          "end_ms": 14500
+        },
+        {
+          "word": "small",
+          "start_ms": 14480,
+          "end_ms": 14680
+        },
+        {
+          "word": "notification",
+          "start_ms": 14680,
+          "end_ms": 15080
+        },
+        {
+          "word": "pops",
+          "start_ms": 15080,
+          "end_ms": 15700
+        },
+        {
+          "word": "up:",
+          "start_ms": 15700,
+          "end_ms": 16780
+        },
+        {
+          "word": "'Software",
+          "start_ms": 16800,
+          "end_ms": 16820
+        },
+        {
+          "word": "Update",
+          "start_ms": 17100,
+          "end_ms": 17200
+        },
+        {
+          "word": "Available.'",
+          "start_ms": 17200,
+          "end_ms": 17880
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "The release notes mention a camera fix, along with a vague line about 'security improvements.'",
+      "start_ms": 18400,
+      "end_ms": 22780,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 18400,
+          "end_ms": 18440
+        },
+        {
+          "word": "release",
+          "start_ms": 18440,
+          "end_ms": 18660
+        },
+        {
+          "word": "notes",
+          "start_ms": 18660,
+          "end_ms": 18920
+        },
+        {
+          "word": "mention",
+          "start_ms": 18920,
+          "end_ms": 19280
+        },
+        {
+          "word": "a",
+          "start_ms": 19280,
+          "end_ms": 19500
+        },
+        {
+          "word": "camera",
+          "start_ms": 19500,
+          "end_ms": 19780
+        },
+        {
+          "word": "fix,",
+          "start_ms": 19780,
+          "end_ms": 20340
+        },
+        {
+          "word": "along",
+          "start_ms": 20480,
+          "end_ms": 20500
+        },
+        {
+          "word": "with",
+          "start_ms": 20480,
+          "end_ms": 20720
+        },
+        {
+          "word": "a",
+          "start_ms": 20720,
+          "end_ms": 20900
+        },
+        {
+          "word": "vague",
+          "start_ms": 20900,
+          "end_ms": 21080
+        },
+        {
+          "word": "line",
+          "start_ms": 21080,
+          "end_ms": 21440
+        },
+        {
+          "word": "about",
+          "start_ms": 21440,
+          "end_ms": 21660
+        },
+        {
+          "word": "'security",
+          "start_ms": 21660,
+          "end_ms": 22180
+        },
+        {
+          "word": "improvements.'",
+          "start_ms": 22180,
+          "end_ms": 22780
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Most of us groan and tap 'Remind Me Tomorrow'—and then tap it again every evening for three weeks.",
+      "start_ms": 23900,
+      "end_ms": 28740,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 23900,
+          "end_ms": 24140
+        },
+        {
+          "word": "of",
+          "start_ms": 24140,
+          "end_ms": 24260
+        },
+        {
+          "word": "us",
+          "start_ms": 24260,
+          "end_ms": 24380
+        },
+        {
+          "word": "groan",
+          "start_ms": 24380,
+          "end_ms": 24920
+        },
+        {
+          "word": "and",
+          "start_ms": 24920,
+          "end_ms": 25060
+        },
+        {
+          "word": "tap",
+          "start_ms": 25060,
+          "end_ms": 25240
+        },
+        {
+          "word": "'Remind",
+          "start_ms": 25240,
+          "end_ms": 25800
+        },
+        {
+          "word": "Me",
+          "start_ms": 25800,
+          "end_ms": 26020
+        },
+        {
+          "word": "Tomorrow'—and",
+          "start_ms": 26020,
+          "end_ms": 26570
+        },
+        {
+          "word": "then",
+          "start_ms": 26980,
+          "end_ms": 27060
+        },
+        {
+          "word": "tap",
+          "start_ms": 27060,
+          "end_ms": 27260
+        },
+        {
+          "word": "it",
+          "start_ms": 27260,
+          "end_ms": 27380
+        },
+        {
+          "word": "again",
+          "start_ms": 27380,
+          "end_ms": 27540
+        },
+        {
+          "word": "every",
+          "start_ms": 27540,
+          "end_ms": 27740
+        },
+        {
+          "word": "evening",
+          "start_ms": 27740,
+          "end_ms": 28040
+        },
+        {
+          "word": "for",
+          "start_ms": 28040,
+          "end_ms": 28280
+        },
+        {
+          "word": "three",
+          "start_ms": 28280,
+          "end_ms": 28440
+        },
+        {
+          "word": "weeks.",
+          "start_ms": 28440,
+          "end_ms": 28740
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Why can't a phone simply work cleanly out of the box and stay finished, the way a toaster or a wristwatch does?",
+      "start_ms": 29600,
+      "end_ms": 35480,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 29600,
+          "end_ms": 29620
+        },
+        {
+          "word": "can't",
+          "start_ms": 29620,
+          "end_ms": 29960
+        },
+        {
+          "word": "a",
+          "start_ms": 29960,
+          "end_ms": 30020
+        },
+        {
+          "word": "phone",
+          "start_ms": 30020,
+          "end_ms": 30260
+        },
+        {
+          "word": "simply",
+          "start_ms": 30260,
+          "end_ms": 30680
+        },
+        {
+          "word": "work",
+          "start_ms": 30680,
+          "end_ms": 30980
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 30980,
+          "end_ms": 31560
+        },
+        {
+          "word": "out",
+          "start_ms": 31560,
+          "end_ms": 31800
+        },
+        {
+          "word": "of",
+          "start_ms": 31800,
+          "end_ms": 31860
+        },
+        {
+          "word": "the",
+          "start_ms": 31860,
+          "end_ms": 31940
+        },
+        {
+          "word": "box",
+          "start_ms": 31940,
+          "end_ms": 32200
+        },
+        {
+          "word": "and",
+          "start_ms": 32200,
+          "end_ms": 32540
+        },
+        {
+          "word": "stay",
+          "start_ms": 32540,
+          "end_ms": 32780
+        },
+        {
+          "word": "finished,",
+          "start_ms": 32780,
+          "end_ms": 33260
+        },
+        {
+          "word": "the",
+          "start_ms": 33620,
+          "end_ms": 33700
+        },
+        {
+          "word": "way",
+          "start_ms": 33700,
+          "end_ms": 33800
+        },
+        {
+          "word": "a",
+          "start_ms": 33800,
+          "end_ms": 33880
+        },
+        {
+          "word": "toaster",
+          "start_ms": 33880,
+          "end_ms": 34360
+        },
+        {
+          "word": "or",
+          "start_ms": 34360,
+          "end_ms": 34700
+        },
+        {
+          "word": "a",
+          "start_ms": 34700,
+          "end_ms": 34820
+        },
+        {
+          "word": "wristwatch",
+          "start_ms": 34820,
+          "end_ms": 35300
+        },
+        {
+          "word": "does?",
+          "start_ms": 35300,
+          "end_ms": 35480
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "After all, you already paid for the device once—so watching a spinning progress bar before breakfast can feel deeply irritating.",
+      "start_ms": 36380,
+      "end_ms": 43060,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 36380,
+          "end_ms": 36480
+        },
+        {
+          "word": "all,",
+          "start_ms": 36480,
+          "end_ms": 36740
+        },
+        {
+          "word": "you",
+          "start_ms": 36860,
+          "end_ms": 36880
+        },
+        {
+          "word": "already",
+          "start_ms": 36880,
+          "end_ms": 37120
+        },
+        {
+          "word": "paid",
+          "start_ms": 37120,
+          "end_ms": 37440
+        },
+        {
+          "word": "for",
+          "start_ms": 37440,
+          "end_ms": 37620
+        },
+        {
+          "word": "the",
+          "start_ms": 37620,
+          "end_ms": 37700
+        },
+        {
+          "word": "device",
+          "start_ms": 37700,
+          "end_ms": 37920
+        },
+        {
+          "word": "once—so",
+          "start_ms": 37920,
+          "end_ms": 38820
+        },
+        {
+          "word": "watching",
+          "start_ms": 38820,
+          "end_ms": 39140
+        },
+        {
+          "word": "a",
+          "start_ms": 39140,
+          "end_ms": 39360
+        },
+        {
+          "word": "spinning",
+          "start_ms": 39360,
+          "end_ms": 39640
+        },
+        {
+          "word": "progress",
+          "start_ms": 39640,
+          "end_ms": 40000
+        },
+        {
+          "word": "bar",
+          "start_ms": 40000,
+          "end_ms": 40440
+        },
+        {
+          "word": "before",
+          "start_ms": 40600,
+          "end_ms": 40700
+        },
+        {
+          "word": "breakfast",
+          "start_ms": 40700,
+          "end_ms": 41080
+        },
+        {
+          "word": "can",
+          "start_ms": 41140,
+          "end_ms": 41760
+        },
+        {
+          "word": "feel",
+          "start_ms": 41760,
+          "end_ms": 41940
+        },
+        {
+          "word": "deeply",
+          "start_ms": 41940,
+          "end_ms": 42180
+        },
+        {
+          "word": "irritating.",
+          "start_ms": 42180,
+          "end_ms": 43060
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Because a modern smartphone is not a fixed piece of hardware; it is a pocket computer running millions of lines of living software that talks nonstop to thousands of outside apps, mobile networks, and web services.",
+      "start_ms": 43900,
+      "end_ms": 55450,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 43900,
+          "end_ms": 44180
+        },
+        {
+          "word": "a",
+          "start_ms": 44180,
+          "end_ms": 44520
+        },
+        {
+          "word": "modern",
+          "start_ms": 44520,
+          "end_ms": 44780
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 44780,
+          "end_ms": 45300
+        },
+        {
+          "word": "is",
+          "start_ms": 45300,
+          "end_ms": 45660
+        },
+        {
+          "word": "not",
+          "start_ms": 45660,
+          "end_ms": 45860
+        },
+        {
+          "word": "a",
+          "start_ms": 45860,
+          "end_ms": 45940
+        },
+        {
+          "word": "fixed",
+          "start_ms": 45940,
+          "end_ms": 46180
+        },
+        {
+          "word": "piece",
+          "start_ms": 46180,
+          "end_ms": 46480
+        },
+        {
+          "word": "of",
+          "start_ms": 46480,
+          "end_ms": 46620
+        },
+        {
+          "word": "hardware;",
+          "start_ms": 47280,
+          "end_ms": 47380
+        },
+        {
+          "word": "it",
+          "start_ms": 47380,
+          "end_ms": 47520
+        },
+        {
+          "word": "is",
+          "start_ms": 47520,
+          "end_ms": 47680
+        },
+        {
+          "word": "a",
+          "start_ms": 47680,
+          "end_ms": 47840
+        },
+        {
+          "word": "pocket",
+          "start_ms": 47840,
+          "end_ms": 48160
+        },
+        {
+          "word": "computer",
+          "start_ms": 48480,
+          "end_ms": 48580
+        },
+        {
+          "word": "running",
+          "start_ms": 48580,
+          "end_ms": 48900
+        },
+        {
+          "word": "millions",
+          "start_ms": 48900,
+          "end_ms": 49400
+        },
+        {
+          "word": "of",
+          "start_ms": 49400,
+          "end_ms": 49700
+        },
+        {
+          "word": "lines",
+          "start_ms": 49700,
+          "end_ms": 49900
+        },
+        {
+          "word": "of",
+          "start_ms": 49900,
+          "end_ms": 50080
+        },
+        {
+          "word": "living",
+          "start_ms": 50080,
+          "end_ms": 50280
+        },
+        {
+          "word": "software",
+          "start_ms": 50280,
+          "end_ms": 50640
+        },
+        {
+          "word": "that",
+          "start_ms": 50640,
+          "end_ms": 51300
+        },
+        {
+          "word": "talks",
+          "start_ms": 51300,
+          "end_ms": 51480
+        },
+        {
+          "word": "nonstop",
+          "start_ms": 51480,
+          "end_ms": 52220
+        },
+        {
+          "word": "to",
+          "start_ms": 52220,
+          "end_ms": 52440
+        },
+        {
+          "word": "thousands",
+          "start_ms": 52440,
+          "end_ms": 52760
+        },
+        {
+          "word": "of",
+          "start_ms": 52760,
+          "end_ms": 53060
+        },
+        {
+          "word": "outside",
+          "start_ms": 53060,
+          "end_ms": 53180
+        },
+        {
+          "word": "apps,",
+          "start_ms": 53180,
+          "end_ms": 53720
+        },
+        {
+          "word": "mobile",
+          "start_ms": 54240,
+          "end_ms": 54340
+        },
+        {
+          "word": "networks,",
+          "start_ms": 54340,
+          "end_ms": 54960
+        },
+        {
+          "word": "and",
+          "start_ms": 54960,
+          "end_ms": 54980
+        },
+        {
+          "word": "web",
+          "start_ms": 54960,
+          "end_ms": 55100
+        },
+        {
+          "word": "services.",
+          "start_ms": 55100,
+          "end_ms": 55450
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Three main forces keep updates rolling out.",
+      "start_ms": 56500,
+      "end_ms": 58460,
+      "words": [
+        {
+          "word": "Three",
+          "start_ms": 56500,
+          "end_ms": 56580
+        },
+        {
+          "word": "main",
+          "start_ms": 56580,
+          "end_ms": 56820
+        },
+        {
+          "word": "forces",
+          "start_ms": 56820,
+          "end_ms": 57120
+        },
+        {
+          "word": "keep",
+          "start_ms": 57120,
+          "end_ms": 57540
+        },
+        {
+          "word": "updates",
+          "start_ms": 57540,
+          "end_ms": 57840
+        },
+        {
+          "word": "rolling",
+          "start_ms": 57840,
+          "end_ms": 58200
+        },
+        {
+          "word": "out.",
+          "start_ms": 58200,
+          "end_ms": 58460
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "First come bug fixes.",
+      "start_ms": 59160,
+      "end_ms": 60340,
+      "words": [
+        {
+          "word": "First",
+          "start_ms": 59160,
+          "end_ms": 59180
+        },
+        {
+          "word": "come",
+          "start_ms": 59180,
+          "end_ms": 59460
+        },
+        {
+          "word": "bug",
+          "start_ms": 59460,
+          "end_ms": 59640
+        },
+        {
+          "word": "fixes.",
+          "start_ms": 59640,
+          "end_ms": 60340
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "No engineering team on Earth can test every possible combination of apps, languages, and lighting conditions before launch.",
+      "start_ms": 60840,
+      "end_ms": 66790,
+      "words": [
+        {
+          "word": "No",
+          "start_ms": 60840,
+          "end_ms": 60900
+        },
+        {
+          "word": "engineering",
+          "start_ms": 60900,
+          "end_ms": 61200
+        },
+        {
+          "word": "team",
+          "start_ms": 61200,
+          "end_ms": 61620
+        },
+        {
+          "word": "on",
+          "start_ms": 61620,
+          "end_ms": 61760
+        },
+        {
+          "word": "Earth",
+          "start_ms": 61760,
+          "end_ms": 61960
+        },
+        {
+          "word": "can",
+          "start_ms": 61960,
+          "end_ms": 62180
+        },
+        {
+          "word": "test",
+          "start_ms": 62180,
+          "end_ms": 62360
+        },
+        {
+          "word": "every",
+          "start_ms": 62360,
+          "end_ms": 62780
+        },
+        {
+          "word": "possible",
+          "start_ms": 62780,
+          "end_ms": 63100
+        },
+        {
+          "word": "combination",
+          "start_ms": 63100,
+          "end_ms": 63540
+        },
+        {
+          "word": "of",
+          "start_ms": 63540,
+          "end_ms": 64000
+        },
+        {
+          "word": "apps,",
+          "start_ms": 64000,
+          "end_ms": 64300
+        },
+        {
+          "word": "languages,",
+          "start_ms": 64780,
+          "end_ms": 65300
+        },
+        {
+          "word": "and",
+          "start_ms": 65300,
+          "end_ms": 65340
+        },
+        {
+          "word": "lighting",
+          "start_ms": 65340,
+          "end_ms": 65520
+        },
+        {
+          "word": "conditions",
+          "start_ms": 65520,
+          "end_ms": 65920
+        },
+        {
+          "word": "before",
+          "start_ms": 66240,
+          "end_ms": 66340
+        },
+        {
+          "word": "launch.",
+          "start_ms": 66340,
+          "end_ms": 66790
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Once millions of real people use a phone every day, quirky glitches—like a camera crashing after a certain shortcut—inevitably surface, and updates patch those flaws cleanly.",
+      "start_ms": 67640,
+      "end_ms": 77180,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 67640,
+          "end_ms": 67660
+        },
+        {
+          "word": "millions",
+          "start_ms": 67660,
+          "end_ms": 68000
+        },
+        {
+          "word": "of",
+          "start_ms": 68000,
+          "end_ms": 68280
+        },
+        {
+          "word": "real",
+          "start_ms": 68280,
+          "end_ms": 68380
+        },
+        {
+          "word": "people",
+          "start_ms": 68380,
+          "end_ms": 68700
+        },
+        {
+          "word": "use",
+          "start_ms": 68700,
+          "end_ms": 68960
+        },
+        {
+          "word": "a",
+          "start_ms": 68960,
+          "end_ms": 69080
+        },
+        {
+          "word": "phone",
+          "start_ms": 69080,
+          "end_ms": 69260
+        },
+        {
+          "word": "every",
+          "start_ms": 69260,
+          "end_ms": 69480
+        },
+        {
+          "word": "day,",
+          "start_ms": 69480,
+          "end_ms": 69980
+        },
+        {
+          "word": "quirky",
+          "start_ms": 70400,
+          "end_ms": 70640
+        },
+        {
+          "word": "glitches—like",
+          "start_ms": 70640,
+          "end_ms": 71320
+        },
+        {
+          "word": "a",
+          "start_ms": 71320,
+          "end_ms": 71520
+        },
+        {
+          "word": "camera",
+          "start_ms": 71520,
+          "end_ms": 71880
+        },
+        {
+          "word": "crashing",
+          "start_ms": 71880,
+          "end_ms": 72160
+        },
+        {
+          "word": "after",
+          "start_ms": 72160,
+          "end_ms": 72680
+        },
+        {
+          "word": "a",
+          "start_ms": 72680,
+          "end_ms": 72860
+        },
+        {
+          "word": "certain",
+          "start_ms": 72860,
+          "end_ms": 73080
+        },
+        {
+          "word": "shortcut—inevitably",
+          "start_ms": 73080,
+          "end_ms": 74480
+        },
+        {
+          "word": "surface,",
+          "start_ms": 74480,
+          "end_ms": 75080
+        },
+        {
+          "word": "and",
+          "start_ms": 75320,
+          "end_ms": 75400
+        },
+        {
+          "word": "updates",
+          "start_ms": 75460,
+          "end_ms": 75700
+        },
+        {
+          "word": "patch",
+          "start_ms": 75700,
+          "end_ms": 76040
+        },
+        {
+          "word": "those",
+          "start_ms": 76040,
+          "end_ms": 76340
+        },
+        {
+          "word": "flaws",
+          "start_ms": 76340,
+          "end_ms": 76540
+        },
+        {
+          "word": "cleanly.",
+          "start_ms": 76540,
+          "end_ms": 77180
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Second—and far more urgent—is security.",
+      "start_ms": 78220,
+      "end_ms": 81200,
+      "words": [
+        {
+          "word": "Second—and",
+          "start_ms": 78220,
+          "end_ms": 78820
+        },
+        {
+          "word": "far",
+          "start_ms": 78820,
+          "end_ms": 79080
+        },
+        {
+          "word": "more",
+          "start_ms": 79080,
+          "end_ms": 79300
+        },
+        {
+          "word": "urgent—is",
+          "start_ms": 79300,
+          "end_ms": 80020
+        },
+        {
+          "word": "security.",
+          "start_ms": 80020,
+          "end_ms": 81200
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Attackers constantly probe phones and browsers hunting for tiny unlocked back doors to steal passwords, banking details, or private photos.",
+      "start_ms": 81200,
+      "end_ms": 88490,
+      "words": [
+        {
+          "word": "Attackers",
+          "start_ms": 81200,
+          "end_ms": 81440
+        },
+        {
+          "word": "constantly",
+          "start_ms": 81440,
+          "end_ms": 81940
+        },
+        {
+          "word": "probe",
+          "start_ms": 81940,
+          "end_ms": 82240
+        },
+        {
+          "word": "phones",
+          "start_ms": 82240,
+          "end_ms": 82580
+        },
+        {
+          "word": "and",
+          "start_ms": 82580,
+          "end_ms": 82740
+        },
+        {
+          "word": "browsers",
+          "start_ms": 82740,
+          "end_ms": 83000
+        },
+        {
+          "word": "hunting",
+          "start_ms": 83000,
+          "end_ms": 83460
+        },
+        {
+          "word": "for",
+          "start_ms": 83460,
+          "end_ms": 83760
+        },
+        {
+          "word": "tiny",
+          "start_ms": 83760,
+          "end_ms": 84040
+        },
+        {
+          "word": "unlocked",
+          "start_ms": 84040,
+          "end_ms": 84460
+        },
+        {
+          "word": "back",
+          "start_ms": 84460,
+          "end_ms": 84840
+        },
+        {
+          "word": "doors",
+          "start_ms": 84840,
+          "end_ms": 85120
+        },
+        {
+          "word": "to",
+          "start_ms": 85580,
+          "end_ms": 85680
+        },
+        {
+          "word": "steal",
+          "start_ms": 85680,
+          "end_ms": 85840
+        },
+        {
+          "word": "passwords,",
+          "start_ms": 85840,
+          "end_ms": 86590
+        },
+        {
+          "word": "banking",
+          "start_ms": 86800,
+          "end_ms": 86900
+        },
+        {
+          "word": "details,",
+          "start_ms": 86900,
+          "end_ms": 87680
+        },
+        {
+          "word": "or",
+          "start_ms": 87680,
+          "end_ms": 87720
+        },
+        {
+          "word": "private",
+          "start_ms": 87720,
+          "end_ms": 87940
+        },
+        {
+          "word": "photos.",
+          "start_ms": 87940,
+          "end_ms": 88490
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "When researchers discover a weakness, phone makers rush out security patches to bolt that door shut.",
+      "start_ms": 89220,
+      "end_ms": 94020,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 89220,
+          "end_ms": 89240
+        },
+        {
+          "word": "researchers",
+          "start_ms": 89220,
+          "end_ms": 89560
+        },
+        {
+          "word": "discover",
+          "start_ms": 89560,
+          "end_ms": 90060
+        },
+        {
+          "word": "a",
+          "start_ms": 90060,
+          "end_ms": 90260
+        },
+        {
+          "word": "weakness,",
+          "start_ms": 90260,
+          "end_ms": 91020
+        },
+        {
+          "word": "phone",
+          "start_ms": 91020,
+          "end_ms": 91040
+        },
+        {
+          "word": "makers",
+          "start_ms": 91040,
+          "end_ms": 91320
+        },
+        {
+          "word": "rush",
+          "start_ms": 91320,
+          "end_ms": 91720
+        },
+        {
+          "word": "out",
+          "start_ms": 91720,
+          "end_ms": 91940
+        },
+        {
+          "word": "security",
+          "start_ms": 91940,
+          "end_ms": 92220
+        },
+        {
+          "word": "patches",
+          "start_ms": 92220,
+          "end_ms": 92600
+        },
+        {
+          "word": "to",
+          "start_ms": 92600,
+          "end_ms": 93020
+        },
+        {
+          "word": "bolt",
+          "start_ms": 93020,
+          "end_ms": 93260
+        },
+        {
+          "word": "that",
+          "start_ms": 93260,
+          "end_ms": 93500
+        },
+        {
+          "word": "door",
+          "start_ms": 93500,
+          "end_ms": 93700
+        },
+        {
+          "word": "shut.",
+          "start_ms": 93700,
+          "end_ms": 94020
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Skipping updates for months is a bit like knowing your front lock is broken and leaving the spare key taped to the mailbox.",
+      "start_ms": 94800,
+      "end_ms": 100160,
+      "words": [
+        {
+          "word": "Skipping",
+          "start_ms": 94800,
+          "end_ms": 94900
+        },
+        {
+          "word": "updates",
+          "start_ms": 94900,
+          "end_ms": 95100
+        },
+        {
+          "word": "for",
+          "start_ms": 95100,
+          "end_ms": 95460
+        },
+        {
+          "word": "months",
+          "start_ms": 95460,
+          "end_ms": 95660
+        },
+        {
+          "word": "is",
+          "start_ms": 95660,
+          "end_ms": 95900
+        },
+        {
+          "word": "a",
+          "start_ms": 95900,
+          "end_ms": 96040
+        },
+        {
+          "word": "bit",
+          "start_ms": 96040,
+          "end_ms": 96240
+        },
+        {
+          "word": "like",
+          "start_ms": 96240,
+          "end_ms": 96460
+        },
+        {
+          "word": "knowing",
+          "start_ms": 96460,
+          "end_ms": 96720
+        },
+        {
+          "word": "your",
+          "start_ms": 96720,
+          "end_ms": 96960
+        },
+        {
+          "word": "front",
+          "start_ms": 96960,
+          "end_ms": 97200
+        },
+        {
+          "word": "lock",
+          "start_ms": 97200,
+          "end_ms": 97500
+        },
+        {
+          "word": "is",
+          "start_ms": 97500,
+          "end_ms": 97720
+        },
+        {
+          "word": "broken",
+          "start_ms": 97720,
+          "end_ms": 97920
+        },
+        {
+          "word": "and",
+          "start_ms": 97920,
+          "end_ms": 98480
+        },
+        {
+          "word": "leaving",
+          "start_ms": 98480,
+          "end_ms": 98660
+        },
+        {
+          "word": "the",
+          "start_ms": 98660,
+          "end_ms": 98880
+        },
+        {
+          "word": "spare",
+          "start_ms": 98880,
+          "end_ms": 99100
+        },
+        {
+          "word": "key",
+          "start_ms": 99200,
+          "end_ms": 99300
+        },
+        {
+          "word": "taped",
+          "start_ms": 99300,
+          "end_ms": 99480
+        },
+        {
+          "word": "to",
+          "start_ms": 99640,
+          "end_ms": 99740
+        },
+        {
+          "word": "the",
+          "start_ms": 99740,
+          "end_ms": 99800
+        },
+        {
+          "word": "mailbox.",
+          "start_ms": 99800,
+          "end_ms": 100160
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Third is compatibility and polish: keeping your phone speaking the same language as newer apps, fresh emoji, banking standards, and energy-saving battery tweaks.",
+      "start_ms": 101280,
+      "end_ms": 110940,
+      "words": [
+        {
+          "word": "Third",
+          "start_ms": 101280,
+          "end_ms": 101440
+        },
+        {
+          "word": "is",
+          "start_ms": 101440,
+          "end_ms": 101780
+        },
+        {
+          "word": "compatibility",
+          "start_ms": 101780,
+          "end_ms": 102260
+        },
+        {
+          "word": "and",
+          "start_ms": 102260,
+          "end_ms": 102720
+        },
+        {
+          "word": "polish:",
+          "start_ms": 102720,
+          "end_ms": 103040
+        },
+        {
+          "word": "keeping",
+          "start_ms": 103640,
+          "end_ms": 103740
+        },
+        {
+          "word": "your",
+          "start_ms": 103740,
+          "end_ms": 103940
+        },
+        {
+          "word": "phone",
+          "start_ms": 103940,
+          "end_ms": 104120
+        },
+        {
+          "word": "speaking",
+          "start_ms": 104120,
+          "end_ms": 104420
+        },
+        {
+          "word": "the",
+          "start_ms": 104540,
+          "end_ms": 104760
+        },
+        {
+          "word": "same",
+          "start_ms": 104760,
+          "end_ms": 104960
+        },
+        {
+          "word": "language",
+          "start_ms": 104960,
+          "end_ms": 105320
+        },
+        {
+          "word": "as",
+          "start_ms": 105320,
+          "end_ms": 105600
+        },
+        {
+          "word": "newer",
+          "start_ms": 105600,
+          "end_ms": 105860
+        },
+        {
+          "word": "apps,",
+          "start_ms": 105860,
+          "end_ms": 106510
+        },
+        {
+          "word": "fresh",
+          "start_ms": 106920,
+          "end_ms": 106940
+        },
+        {
+          "word": "emoji,",
+          "start_ms": 106940,
+          "end_ms": 107720
+        },
+        {
+          "word": "banking",
+          "start_ms": 107740,
+          "end_ms": 108000
+        },
+        {
+          "word": "standards,",
+          "start_ms": 108000,
+          "end_ms": 108740
+        },
+        {
+          "word": "and",
+          "start_ms": 108740,
+          "end_ms": 108780
+        },
+        {
+          "word": "energy-saving",
+          "start_ms": 108780,
+          "end_ms": 109460
+        },
+        {
+          "word": "battery",
+          "start_ms": 109460,
+          "end_ms": 109760
+        },
+        {
+          "word": "tweaks.",
+          "start_ms": 109760,
+          "end_ms": 110940
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Updating takes five quiet minutes over Wi-Fi while you brush your teeth—a tiny price to keep your pocket computer fast, stable, and safely locked.",
+      "start_ms": 110940,
+      "end_ms": 120050,
+      "words": [
+        {
+          "word": "Updating",
+          "start_ms": 110940,
+          "end_ms": 111160
+        },
+        {
+          "word": "takes",
+          "start_ms": 111160,
+          "end_ms": 111580
+        },
+        {
+          "word": "five",
+          "start_ms": 111580,
+          "end_ms": 112100
+        },
+        {
+          "word": "quiet",
+          "start_ms": 112100,
+          "end_ms": 112360
+        },
+        {
+          "word": "minutes",
+          "start_ms": 112360,
+          "end_ms": 112680
+        },
+        {
+          "word": "over",
+          "start_ms": 112680,
+          "end_ms": 112940
+        },
+        {
+          "word": "Wi-Fi",
+          "start_ms": 112940,
+          "end_ms": 113420
+        },
+        {
+          "word": "while",
+          "start_ms": 113420,
+          "end_ms": 113860
+        },
+        {
+          "word": "you",
+          "start_ms": 113860,
+          "end_ms": 113980
+        },
+        {
+          "word": "brush",
+          "start_ms": 113980,
+          "end_ms": 114120
+        },
+        {
+          "word": "your",
+          "start_ms": 114120,
+          "end_ms": 114300
+        },
+        {
+          "word": "teeth—a",
+          "start_ms": 115100,
+          "end_ms": 115200
+        },
+        {
+          "word": "tiny",
+          "start_ms": 115200,
+          "end_ms": 115520
+        },
+        {
+          "word": "price",
+          "start_ms": 115520,
+          "end_ms": 115920
+        },
+        {
+          "word": "to",
+          "start_ms": 115920,
+          "end_ms": 116260
+        },
+        {
+          "word": "keep",
+          "start_ms": 116300,
+          "end_ms": 116400
+        },
+        {
+          "word": "your",
+          "start_ms": 116400,
+          "end_ms": 116560
+        },
+        {
+          "word": "pocket",
+          "start_ms": 116560,
+          "end_ms": 116860
+        },
+        {
+          "word": "computer",
+          "start_ms": 116860,
+          "end_ms": 117240
+        },
+        {
+          "word": "fast,",
+          "start_ms": 117240,
+          "end_ms": 118020
+        },
+        {
+          "word": "stable,",
+          "start_ms": 118400,
+          "end_ms": 118900
+        },
+        {
+          "word": "and",
+          "start_ms": 118960,
+          "end_ms": 119000
+        },
+        {
+          "word": "safely",
+          "start_ms": 119000,
+          "end_ms": 119300
+        },
+        {
+          "word": "locked.",
+          "start_ms": 119300,
+          "end_ms": 120050
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "Tap install tonight while your phone charges, and save yourself a surprise crash tomorrow.",
+      "start_ms": 120600,
+      "end_ms": 125080,
+      "words": [
+        {
+          "word": "Tap",
+          "start_ms": 120600,
+          "end_ms": 120620
+        },
+        {
+          "word": "install",
+          "start_ms": 120600,
+          "end_ms": 121040
+        },
+        {
+          "word": "tonight",
+          "start_ms": 121040,
+          "end_ms": 121480
+        },
+        {
+          "word": "while",
+          "start_ms": 121480,
+          "end_ms": 121820
+        },
+        {
+          "word": "your",
+          "start_ms": 121820,
+          "end_ms": 121960
+        },
+        {
+          "word": "phone",
+          "start_ms": 121960,
+          "end_ms": 122160
+        },
+        {
+          "word": "charges,",
+          "start_ms": 122160,
+          "end_ms": 122760
+        },
+        {
+          "word": "and",
+          "start_ms": 123100,
+          "end_ms": 123160
+        },
+        {
+          "word": "save",
+          "start_ms": 123160,
+          "end_ms": 123360
+        },
+        {
+          "word": "yourself",
+          "start_ms": 123360,
+          "end_ms": 123600
+        },
+        {
+          "word": "a",
+          "start_ms": 123600,
+          "end_ms": 123880
+        },
+        {
+          "word": "surprise",
+          "start_ms": 123880,
+          "end_ms": 124220
+        },
+        {
+          "word": "crash",
+          "start_ms": 124380,
+          "end_ms": 124480
+        },
+        {
+          "word": "tomorrow.",
+          "start_ms": 124480,
+          "end_ms": 125080
+        }
+      ]
+    }
+  ]
+}

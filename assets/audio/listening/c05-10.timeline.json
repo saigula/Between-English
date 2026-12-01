@@ -1,0 +1,1612 @@
+{
+  "article_id": "C05-10",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "0697805dab58e21d6d2d6b0c15ce8e019bdd63c8cb561ba0ca425ea123716478",
+  "duration_ms": 100980,
+  "input_lufs": -22.15,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C05",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "One Mistake Is Not Everything",
+      "start_ms": 100,
+      "end_ms": 1720,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 100,
+          "end_ms": 120
+        },
+        {
+          "word": "Mistake",
+          "start_ms": 120,
+          "end_ms": 740
+        },
+        {
+          "word": "Is",
+          "start_ms": 740,
+          "end_ms": 980
+        },
+        {
+          "word": "Not",
+          "start_ms": 980,
+          "end_ms": 1200
+        },
+        {
+          "word": "Everything",
+          "start_ms": 1200,
+          "end_ms": 1720
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Amy stood by her front door with her sheet music tucked under her arm, ready to leave for choir practice.",
+      "start_ms": 1720,
+      "end_ms": 8380,
+      "words": [
+        {
+          "word": "Amy",
+          "start_ms": 1720,
+          "end_ms": 3300
+        },
+        {
+          "word": "stood",
+          "start_ms": 3300,
+          "end_ms": 3640
+        },
+        {
+          "word": "by",
+          "start_ms": 3640,
+          "end_ms": 3880
+        },
+        {
+          "word": "her",
+          "start_ms": 3880,
+          "end_ms": 4040
+        },
+        {
+          "word": "front",
+          "start_ms": 4040,
+          "end_ms": 4260
+        },
+        {
+          "word": "door",
+          "start_ms": 4260,
+          "end_ms": 4480
+        },
+        {
+          "word": "with",
+          "start_ms": 4480,
+          "end_ms": 4820
+        },
+        {
+          "word": "her",
+          "start_ms": 4820,
+          "end_ms": 4980
+        },
+        {
+          "word": "sheet",
+          "start_ms": 4980,
+          "end_ms": 5140
+        },
+        {
+          "word": "music",
+          "start_ms": 5140,
+          "end_ms": 5400
+        },
+        {
+          "word": "tucked",
+          "start_ms": 5400,
+          "end_ms": 5700
+        },
+        {
+          "word": "under",
+          "start_ms": 5700,
+          "end_ms": 5960
+        },
+        {
+          "word": "her",
+          "start_ms": 5960,
+          "end_ms": 6220
+        },
+        {
+          "word": "arm,",
+          "start_ms": 6220,
+          "end_ms": 6560
+        },
+        {
+          "word": "ready",
+          "start_ms": 7100,
+          "end_ms": 7160
+        },
+        {
+          "word": "to",
+          "start_ms": 7160,
+          "end_ms": 7380
+        },
+        {
+          "word": "leave",
+          "start_ms": 7380,
+          "end_ms": 7580
+        },
+        {
+          "word": "for",
+          "start_ms": 7580,
+          "end_ms": 7840
+        },
+        {
+          "word": "choir",
+          "start_ms": 7920,
+          "end_ms": 8020
+        },
+        {
+          "word": "practice.",
+          "start_ms": 8020,
+          "end_ms": 8380
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Her phone chimed.",
+      "start_ms": 9480,
+      "end_ms": 10320,
+      "words": [
+        {
+          "word": "Her",
+          "start_ms": 9480,
+          "end_ms": 9500
+        },
+        {
+          "word": "phone",
+          "start_ms": 9480,
+          "end_ms": 9720
+        },
+        {
+          "word": "chimed.",
+          "start_ms": 9720,
+          "end_ms": 10320
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Someone in the group chat had replied: 'See you at seven!'",
+      "start_ms": 10640,
+      "end_ms": 13080,
+      "words": [
+        {
+          "word": "Someone",
+          "start_ms": 10640,
+          "end_ms": 10740
+        },
+        {
+          "word": "in",
+          "start_ms": 10740,
+          "end_ms": 10900
+        },
+        {
+          "word": "the",
+          "start_ms": 10900,
+          "end_ms": 10960
+        },
+        {
+          "word": "group",
+          "start_ms": 10960,
+          "end_ms": 11120
+        },
+        {
+          "word": "chat",
+          "start_ms": 11120,
+          "end_ms": 11320
+        },
+        {
+          "word": "had",
+          "start_ms": 11320,
+          "end_ms": 11560
+        },
+        {
+          "word": "replied:",
+          "start_ms": 11560,
+          "end_ms": 12460
+        },
+        {
+          "word": "'See",
+          "start_ms": 12460,
+          "end_ms": 12500
+        },
+        {
+          "word": "you",
+          "start_ms": 12500,
+          "end_ms": 12700
+        },
+        {
+          "word": "at",
+          "start_ms": 12700,
+          "end_ms": 12780
+        },
+        {
+          "word": "seven!'",
+          "start_ms": 12780,
+          "end_ms": 13080
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Amy glanced up at the reminder she had sent earlier—and her stomach dropped.",
+      "start_ms": 13720,
+      "end_ms": 17800,
+      "words": [
+        {
+          "word": "Amy",
+          "start_ms": 13720,
+          "end_ms": 13920
+        },
+        {
+          "word": "glanced",
+          "start_ms": 13920,
+          "end_ms": 14140
+        },
+        {
+          "word": "up",
+          "start_ms": 14140,
+          "end_ms": 14480
+        },
+        {
+          "word": "at",
+          "start_ms": 14560,
+          "end_ms": 14660
+        },
+        {
+          "word": "the",
+          "start_ms": 14660,
+          "end_ms": 14720
+        },
+        {
+          "word": "reminder",
+          "start_ms": 14720,
+          "end_ms": 15060
+        },
+        {
+          "word": "she",
+          "start_ms": 15060,
+          "end_ms": 15400
+        },
+        {
+          "word": "had",
+          "start_ms": 15400,
+          "end_ms": 15500
+        },
+        {
+          "word": "sent",
+          "start_ms": 15500,
+          "end_ms": 15720
+        },
+        {
+          "word": "earlier—and",
+          "start_ms": 15720,
+          "end_ms": 16880
+        },
+        {
+          "word": "her",
+          "start_ms": 16880,
+          "end_ms": 17120
+        },
+        {
+          "word": "stomach",
+          "start_ms": 17120,
+          "end_ms": 17340
+        },
+        {
+          "word": "dropped.",
+          "start_ms": 17340,
+          "end_ms": 17800
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "She had typed 'Main Hall' instead of 'the school across the road', where they were actually meeting this week.",
+      "start_ms": 18660,
+      "end_ms": 23620,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 18660,
+          "end_ms": 18680
+        },
+        {
+          "word": "had",
+          "start_ms": 18660,
+          "end_ms": 18760
+        },
+        {
+          "word": "typed",
+          "start_ms": 18760,
+          "end_ms": 18960
+        },
+        {
+          "word": "'Main",
+          "start_ms": 18960,
+          "end_ms": 19400
+        },
+        {
+          "word": "Hall'",
+          "start_ms": 19400,
+          "end_ms": 19880
+        },
+        {
+          "word": "instead",
+          "start_ms": 20140,
+          "end_ms": 20320
+        },
+        {
+          "word": "of",
+          "start_ms": 20320,
+          "end_ms": 20500
+        },
+        {
+          "word": "'the",
+          "start_ms": 20840,
+          "end_ms": 20940
+        },
+        {
+          "word": "school",
+          "start_ms": 20940,
+          "end_ms": 21140
+        },
+        {
+          "word": "across",
+          "start_ms": 21140,
+          "end_ms": 21440
+        },
+        {
+          "word": "the",
+          "start_ms": 21440,
+          "end_ms": 21700
+        },
+        {
+          "word": "road',",
+          "start_ms": 21700,
+          "end_ms": 21940
+        },
+        {
+          "word": "where",
+          "start_ms": 21940,
+          "end_ms": 22240
+        },
+        {
+          "word": "they",
+          "start_ms": 22240,
+          "end_ms": 22380
+        },
+        {
+          "word": "were",
+          "start_ms": 22380,
+          "end_ms": 22500
+        },
+        {
+          "word": "actually",
+          "start_ms": 22500,
+          "end_ms": 22820
+        },
+        {
+          "word": "meeting",
+          "start_ms": 22820,
+          "end_ms": 23120
+        },
+        {
+          "word": "this",
+          "start_ms": 23120,
+          "end_ms": 23380
+        },
+        {
+          "word": "week.",
+          "start_ms": 23380,
+          "end_ms": 23620
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Within two minutes she posted a clear correction, texted the two older members who rarely checked the chat, and made sure nobody ended up locked outside the wrong building.",
+      "start_ms": 24620,
+      "end_ms": 33130,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 24620,
+          "end_ms": 24780
+        },
+        {
+          "word": "two",
+          "start_ms": 24780,
+          "end_ms": 25040
+        },
+        {
+          "word": "minutes",
+          "start_ms": 25040,
+          "end_ms": 25300
+        },
+        {
+          "word": "she",
+          "start_ms": 25300,
+          "end_ms": 25680
+        },
+        {
+          "word": "posted",
+          "start_ms": 25680,
+          "end_ms": 26000
+        },
+        {
+          "word": "a",
+          "start_ms": 26000,
+          "end_ms": 26120
+        },
+        {
+          "word": "clear",
+          "start_ms": 26120,
+          "end_ms": 26340
+        },
+        {
+          "word": "correction,",
+          "start_ms": 26340,
+          "end_ms": 26990
+        },
+        {
+          "word": "texted",
+          "start_ms": 27600,
+          "end_ms": 27640
+        },
+        {
+          "word": "the",
+          "start_ms": 27660,
+          "end_ms": 27860
+        },
+        {
+          "word": "two",
+          "start_ms": 27860,
+          "end_ms": 28000
+        },
+        {
+          "word": "older",
+          "start_ms": 28000,
+          "end_ms": 28240
+        },
+        {
+          "word": "members",
+          "start_ms": 28240,
+          "end_ms": 28700
+        },
+        {
+          "word": "who",
+          "start_ms": 28700,
+          "end_ms": 28920
+        },
+        {
+          "word": "rarely",
+          "start_ms": 28920,
+          "end_ms": 29120
+        },
+        {
+          "word": "checked",
+          "start_ms": 29120,
+          "end_ms": 29460
+        },
+        {
+          "word": "the",
+          "start_ms": 29460,
+          "end_ms": 29660
+        },
+        {
+          "word": "chat,",
+          "start_ms": 29660,
+          "end_ms": 29980
+        },
+        {
+          "word": "and",
+          "start_ms": 30340,
+          "end_ms": 30380
+        },
+        {
+          "word": "made",
+          "start_ms": 30380,
+          "end_ms": 30560
+        },
+        {
+          "word": "sure",
+          "start_ms": 30560,
+          "end_ms": 30760
+        },
+        {
+          "word": "nobody",
+          "start_ms": 30760,
+          "end_ms": 31080
+        },
+        {
+          "word": "ended",
+          "start_ms": 31080,
+          "end_ms": 31360
+        },
+        {
+          "word": "up",
+          "start_ms": 31360,
+          "end_ms": 31580
+        },
+        {
+          "word": "locked",
+          "start_ms": 31580,
+          "end_ms": 31800
+        },
+        {
+          "word": "outside",
+          "start_ms": 31800,
+          "end_ms": 32200
+        },
+        {
+          "word": "the",
+          "start_ms": 32240,
+          "end_ms": 32460
+        },
+        {
+          "word": "wrong",
+          "start_ms": 32460,
+          "end_ms": 32580
+        },
+        {
+          "word": "building.",
+          "start_ms": 32580,
+          "end_ms": 33130
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Problem solved.",
+      "start_ms": 33660,
+      "end_ms": 35300,
+      "words": [
+        {
+          "word": "Problem",
+          "start_ms": 33660,
+          "end_ms": 33940
+        },
+        {
+          "word": "solved.",
+          "start_ms": 33940,
+          "end_ms": 35300
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Yet all the way down the street, a harsh inner voice kept replaying the slip: 'How could you mess up something so simple?",
+      "start_ms": 35300,
+      "end_ms": 41490,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 35300,
+          "end_ms": 35360
+        },
+        {
+          "word": "all",
+          "start_ms": 35360,
+          "end_ms": 35660
+        },
+        {
+          "word": "the",
+          "start_ms": 35660,
+          "end_ms": 35820
+        },
+        {
+          "word": "way",
+          "start_ms": 35820,
+          "end_ms": 35920
+        },
+        {
+          "word": "down",
+          "start_ms": 35920,
+          "end_ms": 36120
+        },
+        {
+          "word": "the",
+          "start_ms": 36120,
+          "end_ms": 36240
+        },
+        {
+          "word": "street,",
+          "start_ms": 36240,
+          "end_ms": 36560
+        },
+        {
+          "word": "a",
+          "start_ms": 36860,
+          "end_ms": 36960
+        },
+        {
+          "word": "harsh",
+          "start_ms": 36960,
+          "end_ms": 37180
+        },
+        {
+          "word": "inner",
+          "start_ms": 37180,
+          "end_ms": 37540
+        },
+        {
+          "word": "voice",
+          "start_ms": 37540,
+          "end_ms": 37860
+        },
+        {
+          "word": "kept",
+          "start_ms": 37860,
+          "end_ms": 38140
+        },
+        {
+          "word": "replaying",
+          "start_ms": 38140,
+          "end_ms": 38640
+        },
+        {
+          "word": "the",
+          "start_ms": 38640,
+          "end_ms": 38800
+        },
+        {
+          "word": "slip:",
+          "start_ms": 38800,
+          "end_ms": 39100
+        },
+        {
+          "word": "'How",
+          "start_ms": 39720,
+          "end_ms": 39840
+        },
+        {
+          "word": "could",
+          "start_ms": 39840,
+          "end_ms": 39980
+        },
+        {
+          "word": "you",
+          "start_ms": 39980,
+          "end_ms": 40120
+        },
+        {
+          "word": "mess",
+          "start_ms": 40120,
+          "end_ms": 40300
+        },
+        {
+          "word": "up",
+          "start_ms": 40300,
+          "end_ms": 40480
+        },
+        {
+          "word": "something",
+          "start_ms": 40480,
+          "end_ms": 40720
+        },
+        {
+          "word": "so",
+          "start_ms": 40720,
+          "end_ms": 41040
+        },
+        {
+          "word": "simple?",
+          "start_ms": 41040,
+          "end_ms": 41490
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "You're hopeless at organising anything.'",
+      "start_ms": 42100,
+      "end_ms": 43450,
+      "words": [
+        {
+          "word": "You're",
+          "start_ms": 42100,
+          "end_ms": 42200
+        },
+        {
+          "word": "hopeless",
+          "start_ms": 42200,
+          "end_ms": 42420
+        },
+        {
+          "word": "at",
+          "start_ms": 42440,
+          "end_ms": 42680
+        },
+        {
+          "word": "organising",
+          "start_ms": 42680,
+          "end_ms": 42900
+        },
+        {
+          "word": "anything.'",
+          "start_ms": 42900,
+          "end_ms": 43450
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Notice how fast a tiny, specific error balloons into a sweeping verdict about your entire character.",
+      "start_ms": 44760,
+      "end_ms": 50720,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 44760,
+          "end_ms": 45020
+        },
+        {
+          "word": "how",
+          "start_ms": 45020,
+          "end_ms": 45360
+        },
+        {
+          "word": "fast",
+          "start_ms": 45360,
+          "end_ms": 45720
+        },
+        {
+          "word": "a",
+          "start_ms": 45720,
+          "end_ms": 45980
+        },
+        {
+          "word": "tiny,",
+          "start_ms": 45980,
+          "end_ms": 46640
+        },
+        {
+          "word": "specific",
+          "start_ms": 46800,
+          "end_ms": 47060
+        },
+        {
+          "word": "error",
+          "start_ms": 47060,
+          "end_ms": 47460
+        },
+        {
+          "word": "balloons",
+          "start_ms": 47460,
+          "end_ms": 47820
+        },
+        {
+          "word": "into",
+          "start_ms": 47820,
+          "end_ms": 48260
+        },
+        {
+          "word": "a",
+          "start_ms": 48260,
+          "end_ms": 48420
+        },
+        {
+          "word": "sweeping",
+          "start_ms": 48420,
+          "end_ms": 48740
+        },
+        {
+          "word": "verdict",
+          "start_ms": 48740,
+          "end_ms": 49180
+        },
+        {
+          "word": "about",
+          "start_ms": 49180,
+          "end_ms": 49580
+        },
+        {
+          "word": "your",
+          "start_ms": 49580,
+          "end_ms": 49860
+        },
+        {
+          "word": "entire",
+          "start_ms": 49860,
+          "end_ms": 50160
+        },
+        {
+          "word": "character.",
+          "start_ms": 50160,
+          "end_ms": 50720
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Psychologists call this overgeneralisation—taking one stumble and treating it as proof that you are clumsy at everything.",
+      "start_ms": 51600,
+      "end_ms": 58160,
+      "words": [
+        {
+          "word": "Psychologists",
+          "start_ms": 51600,
+          "end_ms": 51960
+        },
+        {
+          "word": "call",
+          "start_ms": 51960,
+          "end_ms": 52260
+        },
+        {
+          "word": "this",
+          "start_ms": 52260,
+          "end_ms": 52460
+        },
+        {
+          "word": "overgeneralisation—taking",
+          "start_ms": 52460,
+          "end_ms": 54400
+        },
+        {
+          "word": "one",
+          "start_ms": 54400,
+          "end_ms": 54640
+        },
+        {
+          "word": "stumble",
+          "start_ms": 54640,
+          "end_ms": 54900
+        },
+        {
+          "word": "and",
+          "start_ms": 54900,
+          "end_ms": 55420
+        },
+        {
+          "word": "treating",
+          "start_ms": 55420,
+          "end_ms": 55660
+        },
+        {
+          "word": "it",
+          "start_ms": 55700,
+          "end_ms": 55920
+        },
+        {
+          "word": "as",
+          "start_ms": 55920,
+          "end_ms": 56060
+        },
+        {
+          "word": "proof",
+          "start_ms": 56060,
+          "end_ms": 56260
+        },
+        {
+          "word": "that",
+          "start_ms": 56260,
+          "end_ms": 56560
+        },
+        {
+          "word": "you",
+          "start_ms": 56560,
+          "end_ms": 56700
+        },
+        {
+          "word": "are",
+          "start_ms": 56700,
+          "end_ms": 56880
+        },
+        {
+          "word": "clumsy",
+          "start_ms": 56880,
+          "end_ms": 57180
+        },
+        {
+          "word": "at",
+          "start_ms": 57180,
+          "end_ms": 57560
+        },
+        {
+          "word": "everything.",
+          "start_ms": 57560,
+          "end_ms": 58160
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "Amy had organised twelve smooth rehearsals in a row without a single hitch, yet one mistyped room name instantly erased all twelve from her memory.",
+      "start_ms": 59000,
+      "end_ms": 66840,
+      "words": [
+        {
+          "word": "Amy",
+          "start_ms": 59000,
+          "end_ms": 59120
+        },
+        {
+          "word": "had",
+          "start_ms": 59120,
+          "end_ms": 59380
+        },
+        {
+          "word": "organised",
+          "start_ms": 59380,
+          "end_ms": 59620
+        },
+        {
+          "word": "twelve",
+          "start_ms": 59620,
+          "end_ms": 60260
+        },
+        {
+          "word": "smooth",
+          "start_ms": 60260,
+          "end_ms": 60680
+        },
+        {
+          "word": "rehearsals",
+          "start_ms": 60680,
+          "end_ms": 61200
+        },
+        {
+          "word": "in",
+          "start_ms": 61200,
+          "end_ms": 61320
+        },
+        {
+          "word": "a",
+          "start_ms": 61320,
+          "end_ms": 61380
+        },
+        {
+          "word": "row",
+          "start_ms": 61380,
+          "end_ms": 61560
+        },
+        {
+          "word": "without",
+          "start_ms": 61560,
+          "end_ms": 61820
+        },
+        {
+          "word": "a",
+          "start_ms": 61820,
+          "end_ms": 62080
+        },
+        {
+          "word": "single",
+          "start_ms": 62080,
+          "end_ms": 62260
+        },
+        {
+          "word": "hitch,",
+          "start_ms": 62260,
+          "end_ms": 62660
+        },
+        {
+          "word": "yet",
+          "start_ms": 63280,
+          "end_ms": 63300
+        },
+        {
+          "word": "one",
+          "start_ms": 63300,
+          "end_ms": 63560
+        },
+        {
+          "word": "mistyped",
+          "start_ms": 63560,
+          "end_ms": 64140
+        },
+        {
+          "word": "room",
+          "start_ms": 64160,
+          "end_ms": 64260
+        },
+        {
+          "word": "name",
+          "start_ms": 64260,
+          "end_ms": 64500
+        },
+        {
+          "word": "instantly",
+          "start_ms": 64500,
+          "end_ms": 65020
+        },
+        {
+          "word": "erased",
+          "start_ms": 65020,
+          "end_ms": 65420
+        },
+        {
+          "word": "all",
+          "start_ms": 65420,
+          "end_ms": 65880
+        },
+        {
+          "word": "twelve",
+          "start_ms": 65880,
+          "end_ms": 66120
+        },
+        {
+          "word": "from",
+          "start_ms": 66120,
+          "end_ms": 66380
+        },
+        {
+          "word": "her",
+          "start_ms": 66420,
+          "end_ms": 66520
+        },
+        {
+          "word": "memory.",
+          "start_ms": 66520,
+          "end_ms": 66840
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "A far more honest habit is drawing a neat fence around the mistake.",
+      "start_ms": 67860,
+      "end_ms": 71140,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 67860,
+          "end_ms": 67960
+        },
+        {
+          "word": "far",
+          "start_ms": 67960,
+          "end_ms": 68180
+        },
+        {
+          "word": "more",
+          "start_ms": 68180,
+          "end_ms": 68420
+        },
+        {
+          "word": "honest",
+          "start_ms": 68420,
+          "end_ms": 68720
+        },
+        {
+          "word": "habit",
+          "start_ms": 68720,
+          "end_ms": 69180
+        },
+        {
+          "word": "is",
+          "start_ms": 69180,
+          "end_ms": 69440
+        },
+        {
+          "word": "drawing",
+          "start_ms": 69440,
+          "end_ms": 69660
+        },
+        {
+          "word": "a",
+          "start_ms": 69660,
+          "end_ms": 69880
+        },
+        {
+          "word": "neat",
+          "start_ms": 69880,
+          "end_ms": 70040
+        },
+        {
+          "word": "fence",
+          "start_ms": 70040,
+          "end_ms": 70340
+        },
+        {
+          "word": "around",
+          "start_ms": 70340,
+          "end_ms": 70720
+        },
+        {
+          "word": "the",
+          "start_ms": 70720,
+          "end_ms": 70900
+        },
+        {
+          "word": "mistake.",
+          "start_ms": 70900,
+          "end_ms": 71140
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Ask yourself two calm questions: What actually went wrong?",
+      "start_ms": 71920,
+      "end_ms": 75980,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 71920,
+          "end_ms": 72060
+        },
+        {
+          "word": "yourself",
+          "start_ms": 72060,
+          "end_ms": 72400
+        },
+        {
+          "word": "two",
+          "start_ms": 72400,
+          "end_ms": 72720
+        },
+        {
+          "word": "calm",
+          "start_ms": 72720,
+          "end_ms": 73160
+        },
+        {
+          "word": "questions:",
+          "start_ms": 73160,
+          "end_ms": 73940
+        },
+        {
+          "word": "What",
+          "start_ms": 74640,
+          "end_ms": 74720
+        },
+        {
+          "word": "actually",
+          "start_ms": 74720,
+          "end_ms": 75140
+        },
+        {
+          "word": "went",
+          "start_ms": 75140,
+          "end_ms": 75420
+        },
+        {
+          "word": "wrong?",
+          "start_ms": 75420,
+          "end_ms": 75980
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "And what did I still handle well?",
+      "start_ms": 76300,
+      "end_ms": 78250,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 76300,
+          "end_ms": 76460
+        },
+        {
+          "word": "what",
+          "start_ms": 76460,
+          "end_ms": 77040
+        },
+        {
+          "word": "did",
+          "start_ms": 77040,
+          "end_ms": 77220
+        },
+        {
+          "word": "I",
+          "start_ms": 77220,
+          "end_ms": 77340
+        },
+        {
+          "word": "still",
+          "start_ms": 77340,
+          "end_ms": 77500
+        },
+        {
+          "word": "handle",
+          "start_ms": 77500,
+          "end_ms": 77800
+        },
+        {
+          "word": "well?",
+          "start_ms": 77800,
+          "end_ms": 78250
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "Here, Amy typed the wrong venue—and then caught it early, fixed it cleanly, and got everyone to the right room on time.",
+      "start_ms": 78960,
+      "end_ms": 86030,
+      "words": [
+        {
+          "word": "Here,",
+          "start_ms": 78960,
+          "end_ms": 79460
+        },
+        {
+          "word": "Amy",
+          "start_ms": 79620,
+          "end_ms": 79800
+        },
+        {
+          "word": "typed",
+          "start_ms": 79800,
+          "end_ms": 80020
+        },
+        {
+          "word": "the",
+          "start_ms": 80020,
+          "end_ms": 80260
+        },
+        {
+          "word": "wrong",
+          "start_ms": 80260,
+          "end_ms": 80380
+        },
+        {
+          "word": "venue—and",
+          "start_ms": 81260,
+          "end_ms": 81360
+        },
+        {
+          "word": "then",
+          "start_ms": 81360,
+          "end_ms": 81520
+        },
+        {
+          "word": "caught",
+          "start_ms": 81520,
+          "end_ms": 81880
+        },
+        {
+          "word": "it",
+          "start_ms": 81880,
+          "end_ms": 81980
+        },
+        {
+          "word": "early,",
+          "start_ms": 81980,
+          "end_ms": 82380
+        },
+        {
+          "word": "fixed",
+          "start_ms": 82840,
+          "end_ms": 82880
+        },
+        {
+          "word": "it",
+          "start_ms": 82920,
+          "end_ms": 83020
+        },
+        {
+          "word": "cleanly,",
+          "start_ms": 83020,
+          "end_ms": 83270
+        },
+        {
+          "word": "and",
+          "start_ms": 83880,
+          "end_ms": 83980
+        },
+        {
+          "word": "got",
+          "start_ms": 83980,
+          "end_ms": 84120
+        },
+        {
+          "word": "everyone",
+          "start_ms": 84120,
+          "end_ms": 84460
+        },
+        {
+          "word": "to",
+          "start_ms": 84460,
+          "end_ms": 84760
+        },
+        {
+          "word": "the",
+          "start_ms": 84760,
+          "end_ms": 84840
+        },
+        {
+          "word": "right",
+          "start_ms": 84840,
+          "end_ms": 85000
+        },
+        {
+          "word": "room",
+          "start_ms": 85000,
+          "end_ms": 85260
+        },
+        {
+          "word": "on",
+          "start_ms": 85260,
+          "end_ms": 85480
+        },
+        {
+          "word": "time.",
+          "start_ms": 85480,
+          "end_ms": 86030
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "When Amy walked into the school hall that night, nobody was angry; a friend even joked that her quick correction saved him from walking to the old hall out of habit.",
+      "start_ms": 86880,
+      "end_ms": 94440,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 86880,
+          "end_ms": 86900
+        },
+        {
+          "word": "Amy",
+          "start_ms": 86900,
+          "end_ms": 87100
+        },
+        {
+          "word": "walked",
+          "start_ms": 87100,
+          "end_ms": 87400
+        },
+        {
+          "word": "into",
+          "start_ms": 87400,
+          "end_ms": 87620
+        },
+        {
+          "word": "the",
+          "start_ms": 87620,
+          "end_ms": 87760
+        },
+        {
+          "word": "school",
+          "start_ms": 87760,
+          "end_ms": 87940
+        },
+        {
+          "word": "hall",
+          "start_ms": 87940,
+          "end_ms": 88180
+        },
+        {
+          "word": "that",
+          "start_ms": 88180,
+          "end_ms": 88340
+        },
+        {
+          "word": "night,",
+          "start_ms": 88340,
+          "end_ms": 88700
+        },
+        {
+          "word": "nobody",
+          "start_ms": 89000,
+          "end_ms": 89260
+        },
+        {
+          "word": "was",
+          "start_ms": 89260,
+          "end_ms": 89460
+        },
+        {
+          "word": "angry;",
+          "start_ms": 89460,
+          "end_ms": 90280
+        },
+        {
+          "word": "a",
+          "start_ms": 90320,
+          "end_ms": 90420
+        },
+        {
+          "word": "friend",
+          "start_ms": 90420,
+          "end_ms": 90600
+        },
+        {
+          "word": "even",
+          "start_ms": 90600,
+          "end_ms": 90760
+        },
+        {
+          "word": "joked",
+          "start_ms": 90760,
+          "end_ms": 91060
+        },
+        {
+          "word": "that",
+          "start_ms": 91060,
+          "end_ms": 91300
+        },
+        {
+          "word": "her",
+          "start_ms": 91300,
+          "end_ms": 91420
+        },
+        {
+          "word": "quick",
+          "start_ms": 91420,
+          "end_ms": 91640
+        },
+        {
+          "word": "correction",
+          "start_ms": 91640,
+          "end_ms": 91920
+        },
+        {
+          "word": "saved",
+          "start_ms": 91920,
+          "end_ms": 92420
+        },
+        {
+          "word": "him",
+          "start_ms": 92420,
+          "end_ms": 92600
+        },
+        {
+          "word": "from",
+          "start_ms": 92600,
+          "end_ms": 92720
+        },
+        {
+          "word": "walking",
+          "start_ms": 92720,
+          "end_ms": 92960
+        },
+        {
+          "word": "to",
+          "start_ms": 92960,
+          "end_ms": 93200
+        },
+        {
+          "word": "the",
+          "start_ms": 93200,
+          "end_ms": 93300
+        },
+        {
+          "word": "old",
+          "start_ms": 93300,
+          "end_ms": 93480
+        },
+        {
+          "word": "hall",
+          "start_ms": 93480,
+          "end_ms": 93720
+        },
+        {
+          "word": "out",
+          "start_ms": 93720,
+          "end_ms": 93920
+        },
+        {
+          "word": "of",
+          "start_ms": 93920,
+          "end_ms": 94020
+        },
+        {
+          "word": "habit.",
+          "start_ms": 94020,
+          "end_ms": 94440
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "One mistake is useful feedback about a single step—never a verdict on who you are.",
+      "start_ms": 95280,
+      "end_ms": 100640,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 95280,
+          "end_ms": 95420
+        },
+        {
+          "word": "mistake",
+          "start_ms": 95420,
+          "end_ms": 95820
+        },
+        {
+          "word": "is",
+          "start_ms": 95820,
+          "end_ms": 96160
+        },
+        {
+          "word": "useful",
+          "start_ms": 96160,
+          "end_ms": 96380
+        },
+        {
+          "word": "feedback",
+          "start_ms": 96380,
+          "end_ms": 96840
+        },
+        {
+          "word": "about",
+          "start_ms": 96840,
+          "end_ms": 97340
+        },
+        {
+          "word": "a",
+          "start_ms": 97340,
+          "end_ms": 97480
+        },
+        {
+          "word": "single",
+          "start_ms": 97480,
+          "end_ms": 97680
+        },
+        {
+          "word": "step—never",
+          "start_ms": 97680,
+          "end_ms": 98900
+        },
+        {
+          "word": "a",
+          "start_ms": 98900,
+          "end_ms": 99240
+        },
+        {
+          "word": "verdict",
+          "start_ms": 99240,
+          "end_ms": 99460
+        },
+        {
+          "word": "on",
+          "start_ms": 99460,
+          "end_ms": 99920
+        },
+        {
+          "word": "who",
+          "start_ms": 99920,
+          "end_ms": 100120
+        },
+        {
+          "word": "you",
+          "start_ms": 100120,
+          "end_ms": 100280
+        },
+        {
+          "word": "are.",
+          "start_ms": 100280,
+          "end_ms": 100640
+        }
+      ]
+    }
+  ]
+}

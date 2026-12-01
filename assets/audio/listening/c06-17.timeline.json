@@ -1,0 +1,1989 @@
+{
+  "article_id": "C06-17",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "d33ee3b4983ff0e240e22dbe56d77ac7d5d51883cfef75cf23f1eb0ebf2e2e90",
+  "duration_ms": 150080,
+  "input_lufs": -20.78,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Do Whales Come to the Surface?",
+      "start_ms": 0,
+      "end_ms": 2340,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 0,
+          "end_ms": 140
+        },
+        {
+          "word": "Do",
+          "start_ms": 140,
+          "end_ms": 400
+        },
+        {
+          "word": "Whales",
+          "start_ms": 400,
+          "end_ms": 900
+        },
+        {
+          "word": "Come",
+          "start_ms": 900,
+          "end_ms": 1260
+        },
+        {
+          "word": "to",
+          "start_ms": 1260,
+          "end_ms": 1540
+        },
+        {
+          "word": "the",
+          "start_ms": 1540,
+          "end_ms": 1640
+        },
+        {
+          "word": "Surface?",
+          "start_ms": 1640,
+          "end_ms": 2340
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Look out across a calm, windless stretch of ocean, and suddenly a tall, pale plume bursts straight out of the blue water like a brief puff of steam.",
+      "start_ms": 3220,
+      "end_ms": 13460,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 3220,
+          "end_ms": 3300
+        },
+        {
+          "word": "out",
+          "start_ms": 3300,
+          "end_ms": 3480
+        },
+        {
+          "word": "across",
+          "start_ms": 3480,
+          "end_ms": 3780
+        },
+        {
+          "word": "a",
+          "start_ms": 3780,
+          "end_ms": 4020
+        },
+        {
+          "word": "calm,",
+          "start_ms": 4020,
+          "end_ms": 4620
+        },
+        {
+          "word": "windless",
+          "start_ms": 4880,
+          "end_ms": 5140
+        },
+        {
+          "word": "stretch",
+          "start_ms": 5140,
+          "end_ms": 5460
+        },
+        {
+          "word": "of",
+          "start_ms": 5460,
+          "end_ms": 5680
+        },
+        {
+          "word": "ocean,",
+          "start_ms": 5680,
+          "end_ms": 6060
+        },
+        {
+          "word": "and",
+          "start_ms": 6580,
+          "end_ms": 6660
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 6660,
+          "end_ms": 7000
+        },
+        {
+          "word": "a",
+          "start_ms": 7000,
+          "end_ms": 7620
+        },
+        {
+          "word": "tall,",
+          "start_ms": 7620,
+          "end_ms": 8420
+        },
+        {
+          "word": "pale",
+          "start_ms": 8420,
+          "end_ms": 8640
+        },
+        {
+          "word": "plume",
+          "start_ms": 8640,
+          "end_ms": 9240
+        },
+        {
+          "word": "bursts",
+          "start_ms": 9240,
+          "end_ms": 9580
+        },
+        {
+          "word": "straight",
+          "start_ms": 9580,
+          "end_ms": 10280
+        },
+        {
+          "word": "out",
+          "start_ms": 10280,
+          "end_ms": 10520
+        },
+        {
+          "word": "of",
+          "start_ms": 10520,
+          "end_ms": 10620
+        },
+        {
+          "word": "the",
+          "start_ms": 10620,
+          "end_ms": 10720
+        },
+        {
+          "word": "blue",
+          "start_ms": 10720,
+          "end_ms": 10900
+        },
+        {
+          "word": "water",
+          "start_ms": 10900,
+          "end_ms": 11200
+        },
+        {
+          "word": "like",
+          "start_ms": 11200,
+          "end_ms": 11760
+        },
+        {
+          "word": "a",
+          "start_ms": 11760,
+          "end_ms": 12000
+        },
+        {
+          "word": "brief",
+          "start_ms": 12000,
+          "end_ms": 12380
+        },
+        {
+          "word": "puff",
+          "start_ms": 12380,
+          "end_ms": 12800
+        },
+        {
+          "word": "of",
+          "start_ms": 12800,
+          "end_ms": 12980
+        },
+        {
+          "word": "steam.",
+          "start_ms": 12980,
+          "end_ms": 13460
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "A heartbeat later, a broad dark back rolls gently through the waves.",
+      "start_ms": 14740,
+      "end_ms": 19800,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 14740,
+          "end_ms": 14840
+        },
+        {
+          "word": "heartbeat",
+          "start_ms": 14840,
+          "end_ms": 15020
+        },
+        {
+          "word": "later,",
+          "start_ms": 15020,
+          "end_ms": 15470
+        },
+        {
+          "word": "a",
+          "start_ms": 16000,
+          "end_ms": 16020
+        },
+        {
+          "word": "broad",
+          "start_ms": 16020,
+          "end_ms": 16280
+        },
+        {
+          "word": "dark",
+          "start_ms": 16280,
+          "end_ms": 16920
+        },
+        {
+          "word": "back",
+          "start_ms": 16920,
+          "end_ms": 17260
+        },
+        {
+          "word": "rolls",
+          "start_ms": 17260,
+          "end_ms": 17760
+        },
+        {
+          "word": "gently",
+          "start_ms": 17760,
+          "end_ms": 18300
+        },
+        {
+          "word": "through",
+          "start_ms": 18300,
+          "end_ms": 18700
+        },
+        {
+          "word": "the",
+          "start_ms": 18700,
+          "end_ms": 18800
+        },
+        {
+          "word": "waves.",
+          "start_ms": 18800,
+          "end_ms": 19800
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "A humpback whale has risen to the surface—and that misty column is the sound of a deep breath.",
+      "start_ms": 20220,
+      "end_ms": 26310,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 20220,
+          "end_ms": 20240
+        },
+        {
+          "word": "humpback",
+          "start_ms": 20220,
+          "end_ms": 20520
+        },
+        {
+          "word": "whale",
+          "start_ms": 20520,
+          "end_ms": 20840
+        },
+        {
+          "word": "has",
+          "start_ms": 20840,
+          "end_ms": 21120
+        },
+        {
+          "word": "risen",
+          "start_ms": 21120,
+          "end_ms": 21260
+        },
+        {
+          "word": "to",
+          "start_ms": 21260,
+          "end_ms": 21500
+        },
+        {
+          "word": "the",
+          "start_ms": 21500,
+          "end_ms": 21580
+        },
+        {
+          "word": "surface—and",
+          "start_ms": 21580,
+          "end_ms": 22280
+        },
+        {
+          "word": "that",
+          "start_ms": 23240,
+          "end_ms": 23380
+        },
+        {
+          "word": "misty",
+          "start_ms": 23380,
+          "end_ms": 23820
+        },
+        {
+          "word": "column",
+          "start_ms": 23820,
+          "end_ms": 24020
+        },
+        {
+          "word": "is",
+          "start_ms": 24020,
+          "end_ms": 24640
+        },
+        {
+          "word": "the",
+          "start_ms": 24640,
+          "end_ms": 24760
+        },
+        {
+          "word": "sound",
+          "start_ms": 24760,
+          "end_ms": 25100
+        },
+        {
+          "word": "of",
+          "start_ms": 25220,
+          "end_ms": 25320
+        },
+        {
+          "word": "a",
+          "start_ms": 25320,
+          "end_ms": 25400
+        },
+        {
+          "word": "deep",
+          "start_ms": 25400,
+          "end_ms": 25660
+        },
+        {
+          "word": "breath.",
+          "start_ms": 25660,
+          "end_ms": 26310
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Although whales spend their entire lives in the sea and look streamlined like giant fish, they are not fish at all.",
+      "start_ms": 28160,
+      "end_ms": 34980,
+      "words": [
+        {
+          "word": "Although",
+          "start_ms": 28160,
+          "end_ms": 28320
+        },
+        {
+          "word": "whales",
+          "start_ms": 28320,
+          "end_ms": 28640
+        },
+        {
+          "word": "spend",
+          "start_ms": 28640,
+          "end_ms": 29040
+        },
+        {
+          "word": "their",
+          "start_ms": 29040,
+          "end_ms": 29280
+        },
+        {
+          "word": "entire",
+          "start_ms": 29280,
+          "end_ms": 29560
+        },
+        {
+          "word": "lives",
+          "start_ms": 29560,
+          "end_ms": 29920
+        },
+        {
+          "word": "in",
+          "start_ms": 29980,
+          "end_ms": 30340
+        },
+        {
+          "word": "the",
+          "start_ms": 30340,
+          "end_ms": 30420
+        },
+        {
+          "word": "sea",
+          "start_ms": 30420,
+          "end_ms": 30720
+        },
+        {
+          "word": "and",
+          "start_ms": 30720,
+          "end_ms": 31220
+        },
+        {
+          "word": "look",
+          "start_ms": 31220,
+          "end_ms": 31360
+        },
+        {
+          "word": "streamlined",
+          "start_ms": 31360,
+          "end_ms": 31800
+        },
+        {
+          "word": "like",
+          "start_ms": 31800,
+          "end_ms": 32480
+        },
+        {
+          "word": "giant",
+          "start_ms": 32660,
+          "end_ms": 32760
+        },
+        {
+          "word": "fish,",
+          "start_ms": 32760,
+          "end_ms": 33460
+        },
+        {
+          "word": "they",
+          "start_ms": 33960,
+          "end_ms": 33980
+        },
+        {
+          "word": "are",
+          "start_ms": 33960,
+          "end_ms": 34020
+        },
+        {
+          "word": "not",
+          "start_ms": 34020,
+          "end_ms": 34180
+        },
+        {
+          "word": "fish",
+          "start_ms": 34180,
+          "end_ms": 34480
+        },
+        {
+          "word": "at",
+          "start_ms": 34480,
+          "end_ms": 34700
+        },
+        {
+          "word": "all.",
+          "start_ms": 34700,
+          "end_ms": 34980
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Whales are warm-blooded mammals—distant evolutionary cousins of land animals that returned to the oceans tens of millions of years ago.",
+      "start_ms": 36060,
+      "end_ms": 43700,
+      "words": [
+        {
+          "word": "Whales",
+          "start_ms": 36060,
+          "end_ms": 36260
+        },
+        {
+          "word": "are",
+          "start_ms": 36260,
+          "end_ms": 36480
+        },
+        {
+          "word": "warm-blooded",
+          "start_ms": 36480,
+          "end_ms": 37280
+        },
+        {
+          "word": "mammals—distant",
+          "start_ms": 37280,
+          "end_ms": 38640
+        },
+        {
+          "word": "evolutionary",
+          "start_ms": 38640,
+          "end_ms": 38940
+        },
+        {
+          "word": "cousins",
+          "start_ms": 38940,
+          "end_ms": 39620
+        },
+        {
+          "word": "of",
+          "start_ms": 39620,
+          "end_ms": 39920
+        },
+        {
+          "word": "land",
+          "start_ms": 39920,
+          "end_ms": 40140
+        },
+        {
+          "word": "animals",
+          "start_ms": 40140,
+          "end_ms": 40560
+        },
+        {
+          "word": "that",
+          "start_ms": 40560,
+          "end_ms": 40920
+        },
+        {
+          "word": "returned",
+          "start_ms": 40920,
+          "end_ms": 41140
+        },
+        {
+          "word": "to",
+          "start_ms": 41160,
+          "end_ms": 41520
+        },
+        {
+          "word": "the",
+          "start_ms": 41520,
+          "end_ms": 41600
+        },
+        {
+          "word": "oceans",
+          "start_ms": 41600,
+          "end_ms": 41840
+        },
+        {
+          "word": "tens",
+          "start_ms": 41840,
+          "end_ms": 42360
+        },
+        {
+          "word": "of",
+          "start_ms": 42360,
+          "end_ms": 42760
+        },
+        {
+          "word": "millions",
+          "start_ms": 42760,
+          "end_ms": 42960
+        },
+        {
+          "word": "of",
+          "start_ms": 42960,
+          "end_ms": 43280
+        },
+        {
+          "word": "years",
+          "start_ms": 43280,
+          "end_ms": 43460
+        },
+        {
+          "word": "ago.",
+          "start_ms": 43460,
+          "end_ms": 43700
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Unlike sharks or tuna, which pull dissolved oxygen straight out of water through gills, whales breathe air with lungs just like we do.",
+      "start_ms": 45420,
+      "end_ms": 53400,
+      "words": [
+        {
+          "word": "Unlike",
+          "start_ms": 45420,
+          "end_ms": 45440
+        },
+        {
+          "word": "sharks",
+          "start_ms": 45420,
+          "end_ms": 45740
+        },
+        {
+          "word": "or",
+          "start_ms": 45740,
+          "end_ms": 46240
+        },
+        {
+          "word": "tuna,",
+          "start_ms": 46240,
+          "end_ms": 46700
+        },
+        {
+          "word": "which",
+          "start_ms": 46920,
+          "end_ms": 47020
+        },
+        {
+          "word": "pull",
+          "start_ms": 47020,
+          "end_ms": 47180
+        },
+        {
+          "word": "dissolved",
+          "start_ms": 47180,
+          "end_ms": 47660
+        },
+        {
+          "word": "oxygen",
+          "start_ms": 47660,
+          "end_ms": 48320
+        },
+        {
+          "word": "straight",
+          "start_ms": 48320,
+          "end_ms": 48660
+        },
+        {
+          "word": "out",
+          "start_ms": 48660,
+          "end_ms": 48960
+        },
+        {
+          "word": "of",
+          "start_ms": 48960,
+          "end_ms": 49060
+        },
+        {
+          "word": "water",
+          "start_ms": 49060,
+          "end_ms": 49340
+        },
+        {
+          "word": "through",
+          "start_ms": 49340,
+          "end_ms": 49700
+        },
+        {
+          "word": "gills,",
+          "start_ms": 49700,
+          "end_ms": 50260
+        },
+        {
+          "word": "whales",
+          "start_ms": 50760,
+          "end_ms": 51060
+        },
+        {
+          "word": "breathe",
+          "start_ms": 51060,
+          "end_ms": 51360
+        },
+        {
+          "word": "air",
+          "start_ms": 51360,
+          "end_ms": 51660
+        },
+        {
+          "word": "with",
+          "start_ms": 51660,
+          "end_ms": 51860
+        },
+        {
+          "word": "lungs",
+          "start_ms": 51860,
+          "end_ms": 52100
+        },
+        {
+          "word": "just",
+          "start_ms": 52100,
+          "end_ms": 52860
+        },
+        {
+          "word": "like",
+          "start_ms": 52860,
+          "end_ms": 53040
+        },
+        {
+          "word": "we",
+          "start_ms": 53040,
+          "end_ms": 53200
+        },
+        {
+          "word": "do.",
+          "start_ms": 53200,
+          "end_ms": 53400
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Instead of a nose on the front of its face, a humpback whale breathes through two paired blowholes perched right on top of its head.",
+      "start_ms": 55000,
+      "end_ms": 61980,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 55000,
+          "end_ms": 55100
+        },
+        {
+          "word": "of",
+          "start_ms": 55100,
+          "end_ms": 55300
+        },
+        {
+          "word": "a",
+          "start_ms": 55300,
+          "end_ms": 55360
+        },
+        {
+          "word": "nose",
+          "start_ms": 55360,
+          "end_ms": 55660
+        },
+        {
+          "word": "on",
+          "start_ms": 55660,
+          "end_ms": 55940
+        },
+        {
+          "word": "the",
+          "start_ms": 55940,
+          "end_ms": 56020
+        },
+        {
+          "word": "front",
+          "start_ms": 56020,
+          "end_ms": 56180
+        },
+        {
+          "word": "of",
+          "start_ms": 56180,
+          "end_ms": 56300
+        },
+        {
+          "word": "its",
+          "start_ms": 56300,
+          "end_ms": 56400
+        },
+        {
+          "word": "face,",
+          "start_ms": 56400,
+          "end_ms": 56500
+        },
+        {
+          "word": "a",
+          "start_ms": 57140,
+          "end_ms": 57240
+        },
+        {
+          "word": "humpback",
+          "start_ms": 57240,
+          "end_ms": 57540
+        },
+        {
+          "word": "whale",
+          "start_ms": 57540,
+          "end_ms": 57820
+        },
+        {
+          "word": "breathes",
+          "start_ms": 57820,
+          "end_ms": 58440
+        },
+        {
+          "word": "through",
+          "start_ms": 58440,
+          "end_ms": 58600
+        },
+        {
+          "word": "two",
+          "start_ms": 58600,
+          "end_ms": 58860
+        },
+        {
+          "word": "paired",
+          "start_ms": 58860,
+          "end_ms": 59420
+        },
+        {
+          "word": "blowholes",
+          "start_ms": 59480,
+          "end_ms": 60060
+        },
+        {
+          "word": "perched",
+          "start_ms": 60400,
+          "end_ms": 60500
+        },
+        {
+          "word": "right",
+          "start_ms": 60500,
+          "end_ms": 61040
+        },
+        {
+          "word": "on",
+          "start_ms": 61040,
+          "end_ms": 61280
+        },
+        {
+          "word": "top",
+          "start_ms": 61280,
+          "end_ms": 61480
+        },
+        {
+          "word": "of",
+          "start_ms": 61480,
+          "end_ms": 61620
+        },
+        {
+          "word": "its",
+          "start_ms": 61620,
+          "end_ms": 61740
+        },
+        {
+          "word": "head.",
+          "start_ms": 61740,
+          "end_ms": 61980
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "That clever placement lets the whale clear its lungs and inhale fresh air without ever lifting its whole head out of the water.",
+      "start_ms": 63220,
+      "end_ms": 69640,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 63220,
+          "end_ms": 63240
+        },
+        {
+          "word": "clever",
+          "start_ms": 63240,
+          "end_ms": 63660
+        },
+        {
+          "word": "placement",
+          "start_ms": 63660,
+          "end_ms": 64240
+        },
+        {
+          "word": "lets",
+          "start_ms": 64440,
+          "end_ms": 64540
+        },
+        {
+          "word": "the",
+          "start_ms": 64540,
+          "end_ms": 64760
+        },
+        {
+          "word": "whale",
+          "start_ms": 64760,
+          "end_ms": 64900
+        },
+        {
+          "word": "clear",
+          "start_ms": 64900,
+          "end_ms": 65320
+        },
+        {
+          "word": "its",
+          "start_ms": 65320,
+          "end_ms": 65500
+        },
+        {
+          "word": "lungs",
+          "start_ms": 65500,
+          "end_ms": 65760
+        },
+        {
+          "word": "and",
+          "start_ms": 65760,
+          "end_ms": 66220
+        },
+        {
+          "word": "inhale",
+          "start_ms": 66220,
+          "end_ms": 66540
+        },
+        {
+          "word": "fresh",
+          "start_ms": 66540,
+          "end_ms": 66800
+        },
+        {
+          "word": "air",
+          "start_ms": 66800,
+          "end_ms": 67140
+        },
+        {
+          "word": "without",
+          "start_ms": 67140,
+          "end_ms": 67440
+        },
+        {
+          "word": "ever",
+          "start_ms": 67440,
+          "end_ms": 67940
+        },
+        {
+          "word": "lifting",
+          "start_ms": 67940,
+          "end_ms": 68180
+        },
+        {
+          "word": "its",
+          "start_ms": 68200,
+          "end_ms": 68420
+        },
+        {
+          "word": "whole",
+          "start_ms": 68420,
+          "end_ms": 68620
+        },
+        {
+          "word": "head",
+          "start_ms": 68620,
+          "end_ms": 68980
+        },
+        {
+          "word": "out",
+          "start_ms": 68980,
+          "end_ms": 69160
+        },
+        {
+          "word": "of",
+          "start_ms": 69160,
+          "end_ms": 69260
+        },
+        {
+          "word": "the",
+          "start_ms": 69260,
+          "end_ms": 69340
+        },
+        {
+          "word": "water.",
+          "start_ms": 69340,
+          "end_ms": 69640
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "When it dives again, powerful muscles clamp the blowholes shut tight, sealing out seawater even under crushing deep-ocean pressure.",
+      "start_ms": 70940,
+      "end_ms": 78990,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 70940,
+          "end_ms": 71040
+        },
+        {
+          "word": "it",
+          "start_ms": 71040,
+          "end_ms": 71140
+        },
+        {
+          "word": "dives",
+          "start_ms": 71140,
+          "end_ms": 71320
+        },
+        {
+          "word": "again,",
+          "start_ms": 71320,
+          "end_ms": 71770
+        },
+        {
+          "word": "powerful",
+          "start_ms": 72220,
+          "end_ms": 72400
+        },
+        {
+          "word": "muscles",
+          "start_ms": 72400,
+          "end_ms": 72780
+        },
+        {
+          "word": "clamp",
+          "start_ms": 72780,
+          "end_ms": 73240
+        },
+        {
+          "word": "the",
+          "start_ms": 73240,
+          "end_ms": 73540
+        },
+        {
+          "word": "blowholes",
+          "start_ms": 73540,
+          "end_ms": 73980
+        },
+        {
+          "word": "shut",
+          "start_ms": 73980,
+          "end_ms": 74300
+        },
+        {
+          "word": "tight,",
+          "start_ms": 74300,
+          "end_ms": 74740
+        },
+        {
+          "word": "sealing",
+          "start_ms": 75220,
+          "end_ms": 75480
+        },
+        {
+          "word": "out",
+          "start_ms": 75480,
+          "end_ms": 75720
+        },
+        {
+          "word": "seawater",
+          "start_ms": 75720,
+          "end_ms": 76260
+        },
+        {
+          "word": "even",
+          "start_ms": 76260,
+          "end_ms": 76580
+        },
+        {
+          "word": "under",
+          "start_ms": 76580,
+          "end_ms": 76900
+        },
+        {
+          "word": "crushing",
+          "start_ms": 76900,
+          "end_ms": 77240
+        },
+        {
+          "word": "deep-ocean",
+          "start_ms": 77240,
+          "end_ms": 78140
+        },
+        {
+          "word": "pressure.",
+          "start_ms": 78140,
+          "end_ms": 78990
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Watch that famous 'spout' closely, and you might assume the whale is spraying seawater out of its lungs like a fountain.",
+      "start_ms": 80400,
+      "end_ms": 86400,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 80400,
+          "end_ms": 80540
+        },
+        {
+          "word": "that",
+          "start_ms": 80540,
+          "end_ms": 80760
+        },
+        {
+          "word": "famous",
+          "start_ms": 80760,
+          "end_ms": 81000
+        },
+        {
+          "word": "'spout'",
+          "start_ms": 81000,
+          "end_ms": 81720
+        },
+        {
+          "word": "closely,",
+          "start_ms": 81780,
+          "end_ms": 82200
+        },
+        {
+          "word": "and",
+          "start_ms": 82820,
+          "end_ms": 82860
+        },
+        {
+          "word": "you",
+          "start_ms": 82860,
+          "end_ms": 82940
+        },
+        {
+          "word": "might",
+          "start_ms": 82940,
+          "end_ms": 83060
+        },
+        {
+          "word": "assume",
+          "start_ms": 83060,
+          "end_ms": 83340
+        },
+        {
+          "word": "the",
+          "start_ms": 83340,
+          "end_ms": 83560
+        },
+        {
+          "word": "whale",
+          "start_ms": 83560,
+          "end_ms": 83800
+        },
+        {
+          "word": "is",
+          "start_ms": 83800,
+          "end_ms": 83980
+        },
+        {
+          "word": "spraying",
+          "start_ms": 83980,
+          "end_ms": 84360
+        },
+        {
+          "word": "seawater",
+          "start_ms": 84820,
+          "end_ms": 85220
+        },
+        {
+          "word": "out",
+          "start_ms": 85220,
+          "end_ms": 85380
+        },
+        {
+          "word": "of",
+          "start_ms": 85380,
+          "end_ms": 85480
+        },
+        {
+          "word": "its",
+          "start_ms": 85480,
+          "end_ms": 85580
+        },
+        {
+          "word": "lungs",
+          "start_ms": 85600,
+          "end_ms": 85840
+        },
+        {
+          "word": "like",
+          "start_ms": 85840,
+          "end_ms": 86220
+        },
+        {
+          "word": "a",
+          "start_ms": 86220,
+          "end_ms": 86300
+        },
+        {
+          "word": "fountain.",
+          "start_ms": 86300,
+          "end_ms": 86400
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Not true!",
+      "start_ms": 87680,
+      "end_ms": 88060,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 87680,
+          "end_ms": 87700
+        },
+        {
+          "word": "true!",
+          "start_ms": 87700,
+          "end_ms": 88060
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "If seawater flooded a whale's lungs, it would drown just like a human.",
+      "start_ms": 89140,
+      "end_ms": 92580,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 89140,
+          "end_ms": 89160
+        },
+        {
+          "word": "seawater",
+          "start_ms": 89140,
+          "end_ms": 89640
+        },
+        {
+          "word": "flooded",
+          "start_ms": 89640,
+          "end_ms": 90000
+        },
+        {
+          "word": "a",
+          "start_ms": 90000,
+          "end_ms": 90180
+        },
+        {
+          "word": "whale's",
+          "start_ms": 90180,
+          "end_ms": 90540
+        },
+        {
+          "word": "lungs,",
+          "start_ms": 90540,
+          "end_ms": 91060
+        },
+        {
+          "word": "it",
+          "start_ms": 91260,
+          "end_ms": 91340
+        },
+        {
+          "word": "would",
+          "start_ms": 91340,
+          "end_ms": 91400
+        },
+        {
+          "word": "drown",
+          "start_ms": 91400,
+          "end_ms": 91680
+        },
+        {
+          "word": "just",
+          "start_ms": 91680,
+          "end_ms": 92000
+        },
+        {
+          "word": "like",
+          "start_ms": 92000,
+          "end_ms": 92160
+        },
+        {
+          "word": "a",
+          "start_ms": 92160,
+          "end_ms": 92280
+        },
+        {
+          "word": "human.",
+          "start_ms": 92280,
+          "end_ms": 92580
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "What you actually see is a mix of warm, moisture-rich exhaled air hitting cooler ocean air and instantly condensing into mist, along with a thin film of seawater resting around the blowholes that gets blown skyward.",
+      "start_ms": 93480,
+      "end_ms": 106980,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 93480,
+          "end_ms": 93560
+        },
+        {
+          "word": "you",
+          "start_ms": 93560,
+          "end_ms": 93700
+        },
+        {
+          "word": "actually",
+          "start_ms": 93700,
+          "end_ms": 93960
+        },
+        {
+          "word": "see",
+          "start_ms": 93960,
+          "end_ms": 94480
+        },
+        {
+          "word": "is",
+          "start_ms": 94480,
+          "end_ms": 94680
+        },
+        {
+          "word": "a",
+          "start_ms": 94680,
+          "end_ms": 94760
+        },
+        {
+          "word": "mix",
+          "start_ms": 94760,
+          "end_ms": 94980
+        },
+        {
+          "word": "of",
+          "start_ms": 94980,
+          "end_ms": 95200
+        },
+        {
+          "word": "warm,",
+          "start_ms": 95200,
+          "end_ms": 95750
+        },
+        {
+          "word": "moisture-rich",
+          "start_ms": 96060,
+          "end_ms": 96700
+        },
+        {
+          "word": "exhaled",
+          "start_ms": 96700,
+          "end_ms": 97360
+        },
+        {
+          "word": "air",
+          "start_ms": 97360,
+          "end_ms": 97680
+        },
+        {
+          "word": "hitting",
+          "start_ms": 97680,
+          "end_ms": 98160
+        },
+        {
+          "word": "cooler",
+          "start_ms": 98160,
+          "end_ms": 98620
+        },
+        {
+          "word": "ocean",
+          "start_ms": 98620,
+          "end_ms": 99000
+        },
+        {
+          "word": "air",
+          "start_ms": 99000,
+          "end_ms": 99460
+        },
+        {
+          "word": "and",
+          "start_ms": 99460,
+          "end_ms": 99800
+        },
+        {
+          "word": "instantly",
+          "start_ms": 99920,
+          "end_ms": 100040
+        },
+        {
+          "word": "condensing",
+          "start_ms": 100040,
+          "end_ms": 100880
+        },
+        {
+          "word": "into",
+          "start_ms": 100880,
+          "end_ms": 101140
+        },
+        {
+          "word": "mist,",
+          "start_ms": 101140,
+          "end_ms": 101680
+        },
+        {
+          "word": "along",
+          "start_ms": 102420,
+          "end_ms": 102560
+        },
+        {
+          "word": "with",
+          "start_ms": 102560,
+          "end_ms": 102780
+        },
+        {
+          "word": "a",
+          "start_ms": 102780,
+          "end_ms": 102880
+        },
+        {
+          "word": "thin",
+          "start_ms": 102880,
+          "end_ms": 103200
+        },
+        {
+          "word": "film",
+          "start_ms": 103200,
+          "end_ms": 103740
+        },
+        {
+          "word": "of",
+          "start_ms": 103740,
+          "end_ms": 103880
+        },
+        {
+          "word": "seawater",
+          "start_ms": 103880,
+          "end_ms": 104400
+        },
+        {
+          "word": "resting",
+          "start_ms": 104400,
+          "end_ms": 104680
+        },
+        {
+          "word": "around",
+          "start_ms": 104680,
+          "end_ms": 105060
+        },
+        {
+          "word": "the",
+          "start_ms": 105060,
+          "end_ms": 105160
+        },
+        {
+          "word": "blowholes",
+          "start_ms": 105160,
+          "end_ms": 105660
+        },
+        {
+          "word": "that",
+          "start_ms": 105660,
+          "end_ms": 105860
+        },
+        {
+          "word": "gets",
+          "start_ms": 105920,
+          "end_ms": 106020
+        },
+        {
+          "word": "blown",
+          "start_ms": 106020,
+          "end_ms": 106380
+        },
+        {
+          "word": "skyward.",
+          "start_ms": 106380,
+          "end_ms": 106980
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Whales are astonishingly efficient breathers.",
+      "start_ms": 108860,
+      "end_ms": 111000,
+      "words": [
+        {
+          "word": "Whales",
+          "start_ms": 108860,
+          "end_ms": 109120
+        },
+        {
+          "word": "are",
+          "start_ms": 109120,
+          "end_ms": 109280
+        },
+        {
+          "word": "astonishingly",
+          "start_ms": 109280,
+          "end_ms": 110360
+        },
+        {
+          "word": "efficient",
+          "start_ms": 110360,
+          "end_ms": 110520
+        },
+        {
+          "word": "breathers.",
+          "start_ms": 110520,
+          "end_ms": 111000
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "While a human replaces only about fifteen percent of the air in our lungs with each calm breath, a surfacing whale swaps out up to eighty or ninety percent in a single explosive exhale and inhale—loading its blood and muscles with enough oxygen to dive beneath the waves for ten, twenty, or even forty-five minutes at a time.",
+      "start_ms": 112040,
+      "end_ms": 131930,
+      "words": [
+        {
+          "word": "While",
+          "start_ms": 112040,
+          "end_ms": 112140
+        },
+        {
+          "word": "a",
+          "start_ms": 112140,
+          "end_ms": 112240
+        },
+        {
+          "word": "human",
+          "start_ms": 112240,
+          "end_ms": 112500
+        },
+        {
+          "word": "replaces",
+          "start_ms": 112500,
+          "end_ms": 112860
+        },
+        {
+          "word": "only",
+          "start_ms": 112860,
+          "end_ms": 113220
+        },
+        {
+          "word": "about",
+          "start_ms": 113220,
+          "end_ms": 113460
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 113460,
+          "end_ms": 113920
+        },
+        {
+          "word": "percent",
+          "start_ms": 113920,
+          "end_ms": 114620
+        },
+        {
+          "word": "of",
+          "start_ms": 114620,
+          "end_ms": 114880
+        },
+        {
+          "word": "the",
+          "start_ms": 114880,
+          "end_ms": 114940
+        },
+        {
+          "word": "air",
+          "start_ms": 114940,
+          "end_ms": 115140
+        },
+        {
+          "word": "in",
+          "start_ms": 115140,
+          "end_ms": 115260
+        },
+        {
+          "word": "our",
+          "start_ms": 115260,
+          "end_ms": 115320
+        },
+        {
+          "word": "lungs",
+          "start_ms": 115320,
+          "end_ms": 115560
+        },
+        {
+          "word": "with",
+          "start_ms": 115560,
+          "end_ms": 115840
+        },
+        {
+          "word": "each",
+          "start_ms": 115900,
+          "end_ms": 116060
+        },
+        {
+          "word": "calm",
+          "start_ms": 116060,
+          "end_ms": 116280
+        },
+        {
+          "word": "breath,",
+          "start_ms": 116280,
+          "end_ms": 116740
+        },
+        {
+          "word": "a",
+          "start_ms": 117480,
+          "end_ms": 117500
+        },
+        {
+          "word": "surfacing",
+          "start_ms": 117480,
+          "end_ms": 117860
+        },
+        {
+          "word": "whale",
+          "start_ms": 117860,
+          "end_ms": 118100
+        },
+        {
+          "word": "swaps",
+          "start_ms": 118100,
+          "end_ms": 118520
+        },
+        {
+          "word": "out",
+          "start_ms": 118520,
+          "end_ms": 118960
+        },
+        {
+          "word": "up",
+          "start_ms": 118960,
+          "end_ms": 119140
+        },
+        {
+          "word": "to",
+          "start_ms": 119140,
+          "end_ms": 119280
+        },
+        {
+          "word": "eighty",
+          "start_ms": 119280,
+          "end_ms": 119580
+        },
+        {
+          "word": "or",
+          "start_ms": 119580,
+          "end_ms": 119880
+        },
+        {
+          "word": "ninety",
+          "start_ms": 119880,
+          "end_ms": 120220
+        },
+        {
+          "word": "percent",
+          "start_ms": 120220,
+          "end_ms": 120780
+        },
+        {
+          "word": "in",
+          "start_ms": 120780,
+          "end_ms": 121140
+        },
+        {
+          "word": "a",
+          "start_ms": 121140,
+          "end_ms": 121220
+        },
+        {
+          "word": "single",
+          "start_ms": 121220,
+          "end_ms": 121560
+        },
+        {
+          "word": "explosive",
+          "start_ms": 121560,
+          "end_ms": 122340
+        },
+        {
+          "word": "exhale",
+          "start_ms": 122340,
+          "end_ms": 122940
+        },
+        {
+          "word": "and",
+          "start_ms": 122940,
+          "end_ms": 123080
+        },
+        {
+          "word": "inhale—loading",
+          "start_ms": 123080,
+          "end_ms": 124460
+        },
+        {
+          "word": "its",
+          "start_ms": 124460,
+          "end_ms": 124740
+        },
+        {
+          "word": "blood",
+          "start_ms": 124740,
+          "end_ms": 125060
+        },
+        {
+          "word": "and",
+          "start_ms": 125060,
+          "end_ms": 125220
+        },
+        {
+          "word": "muscles",
+          "start_ms": 125220,
+          "end_ms": 125500
+        },
+        {
+          "word": "with",
+          "start_ms": 125500,
+          "end_ms": 126040
+        },
+        {
+          "word": "enough",
+          "start_ms": 126040,
+          "end_ms": 126180
+        },
+        {
+          "word": "oxygen",
+          "start_ms": 126180,
+          "end_ms": 126660
+        },
+        {
+          "word": "to",
+          "start_ms": 126660,
+          "end_ms": 126960
+        },
+        {
+          "word": "dive",
+          "start_ms": 126960,
+          "end_ms": 127320
+        },
+        {
+          "word": "beneath",
+          "start_ms": 127320,
+          "end_ms": 127660
+        },
+        {
+          "word": "the",
+          "start_ms": 127660,
+          "end_ms": 127820
+        },
+        {
+          "word": "waves",
+          "start_ms": 127820,
+          "end_ms": 128020
+        },
+        {
+          "word": "for",
+          "start_ms": 128020,
+          "end_ms": 128500
+        },
+        {
+          "word": "ten,",
+          "start_ms": 128500,
+          "end_ms": 129040
+        },
+        {
+          "word": "twenty,",
+          "start_ms": 129320,
+          "end_ms": 129680
+        },
+        {
+          "word": "or",
+          "start_ms": 130140,
+          "end_ms": 130280
+        },
+        {
+          "word": "even",
+          "start_ms": 130280,
+          "end_ms": 130300
+        },
+        {
+          "word": "forty-five",
+          "start_ms": 130280,
+          "end_ms": 131020
+        },
+        {
+          "word": "minutes",
+          "start_ms": 131020,
+          "end_ms": 131240
+        },
+        {
+          "word": "at",
+          "start_ms": 131240,
+          "end_ms": 131420
+        },
+        {
+          "word": "a",
+          "start_ms": 131420,
+          "end_ms": 131480
+        },
+        {
+          "word": "time.",
+          "start_ms": 131480,
+          "end_ms": 131930
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Yet no matter how deep a humpback dives to feed or sing, one ancient bond never breaks: sooner or later, every whale must roll back toward the sunlit surface to meet the sky.",
+      "start_ms": 132680,
+      "end_ms": 149520,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 132680,
+          "end_ms": 132820
+        },
+        {
+          "word": "no",
+          "start_ms": 132820,
+          "end_ms": 133560
+        },
+        {
+          "word": "matter",
+          "start_ms": 133560,
+          "end_ms": 133840
+        },
+        {
+          "word": "how",
+          "start_ms": 133840,
+          "end_ms": 134280
+        },
+        {
+          "word": "deep",
+          "start_ms": 134280,
+          "end_ms": 134780
+        },
+        {
+          "word": "a",
+          "start_ms": 134780,
+          "end_ms": 135020
+        },
+        {
+          "word": "humpback",
+          "start_ms": 135060,
+          "end_ms": 135480
+        },
+        {
+          "word": "dives",
+          "start_ms": 135480,
+          "end_ms": 135800
+        },
+        {
+          "word": "to",
+          "start_ms": 135800,
+          "end_ms": 136400
+        },
+        {
+          "word": "feed",
+          "start_ms": 136600,
+          "end_ms": 136800
+        },
+        {
+          "word": "or",
+          "start_ms": 136800,
+          "end_ms": 137340
+        },
+        {
+          "word": "sing,",
+          "start_ms": 137340,
+          "end_ms": 138440
+        },
+        {
+          "word": "one",
+          "start_ms": 139000,
+          "end_ms": 139020
+        },
+        {
+          "word": "ancient",
+          "start_ms": 139000,
+          "end_ms": 139480
+        },
+        {
+          "word": "bond",
+          "start_ms": 139480,
+          "end_ms": 139940
+        },
+        {
+          "word": "never",
+          "start_ms": 139940,
+          "end_ms": 140780
+        },
+        {
+          "word": "breaks:",
+          "start_ms": 140780,
+          "end_ms": 141420
+        },
+        {
+          "word": "sooner",
+          "start_ms": 142640,
+          "end_ms": 142780
+        },
+        {
+          "word": "or",
+          "start_ms": 142780,
+          "end_ms": 143020
+        },
+        {
+          "word": "later,",
+          "start_ms": 143020,
+          "end_ms": 143420
+        },
+        {
+          "word": "every",
+          "start_ms": 144100,
+          "end_ms": 144340
+        },
+        {
+          "word": "whale",
+          "start_ms": 144340,
+          "end_ms": 144640
+        },
+        {
+          "word": "must",
+          "start_ms": 144640,
+          "end_ms": 145060
+        },
+        {
+          "word": "roll",
+          "start_ms": 145060,
+          "end_ms": 145340
+        },
+        {
+          "word": "back",
+          "start_ms": 145340,
+          "end_ms": 145760
+        },
+        {
+          "word": "toward",
+          "start_ms": 146040,
+          "end_ms": 146180
+        },
+        {
+          "word": "the",
+          "start_ms": 146180,
+          "end_ms": 146440
+        },
+        {
+          "word": "sunlit",
+          "start_ms": 146440,
+          "end_ms": 146880
+        },
+        {
+          "word": "surface",
+          "start_ms": 146880,
+          "end_ms": 147300
+        },
+        {
+          "word": "to",
+          "start_ms": 148360,
+          "end_ms": 148460
+        },
+        {
+          "word": "meet",
+          "start_ms": 148460,
+          "end_ms": 148660
+        },
+        {
+          "word": "the",
+          "start_ms": 148660,
+          "end_ms": 149040
+        },
+        {
+          "word": "sky.",
+          "start_ms": 149040,
+          "end_ms": 149520
+        }
+      ]
+    }
+  ]
+}

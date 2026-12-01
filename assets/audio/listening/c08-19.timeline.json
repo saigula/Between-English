@@ -1,0 +1,2205 @@
+{
+  "article_id": "C08-19",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "18b12ca3a01f821e93ce3df470dfac495d24e4fb001ff648df263db93edec007",
+  "duration_ms": 192440,
+  "input_lufs": -21.08,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 21,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Does Sad Music Have to Be Slow?",
+      "start_ms": 0,
+      "end_ms": 2340,
+      "words": [
+        {
+          "word": "Does",
+          "start_ms": 0,
+          "end_ms": 140
+        },
+        {
+          "word": "Sad",
+          "start_ms": 140,
+          "end_ms": 460
+        },
+        {
+          "word": "Music",
+          "start_ms": 460,
+          "end_ms": 700
+        },
+        {
+          "word": "Have",
+          "start_ms": 700,
+          "end_ms": 1480
+        },
+        {
+          "word": "to",
+          "start_ms": 1480,
+          "end_ms": 1740
+        },
+        {
+          "word": "Be",
+          "start_ms": 1740,
+          "end_ms": 1860
+        },
+        {
+          "word": "Slow?",
+          "start_ms": 1860,
+          "end_ms": 2340
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Ask someone to hum a sad tune, and almost immediately they slow their breathing, drop into a soft minor key, and drag out long, sighing notes like rain sliding down a windowpane.",
+      "start_ms": 3680,
+      "end_ms": 17860,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 3680,
+          "end_ms": 3820
+        },
+        {
+          "word": "someone",
+          "start_ms": 3820,
+          "end_ms": 4160
+        },
+        {
+          "word": "to",
+          "start_ms": 4160,
+          "end_ms": 4340
+        },
+        {
+          "word": "hum",
+          "start_ms": 4340,
+          "end_ms": 4560
+        },
+        {
+          "word": "a",
+          "start_ms": 4560,
+          "end_ms": 4800
+        },
+        {
+          "word": "sad",
+          "start_ms": 4800,
+          "end_ms": 5120
+        },
+        {
+          "word": "tune,",
+          "start_ms": 5120,
+          "end_ms": 5720
+        },
+        {
+          "word": "and",
+          "start_ms": 6400,
+          "end_ms": 6500
+        },
+        {
+          "word": "almost",
+          "start_ms": 6500,
+          "end_ms": 7140
+        },
+        {
+          "word": "immediately",
+          "start_ms": 7140,
+          "end_ms": 7660
+        },
+        {
+          "word": "they",
+          "start_ms": 7660,
+          "end_ms": 8300
+        },
+        {
+          "word": "slow",
+          "start_ms": 8300,
+          "end_ms": 8620
+        },
+        {
+          "word": "their",
+          "start_ms": 8620,
+          "end_ms": 8900
+        },
+        {
+          "word": "breathing,",
+          "start_ms": 8900,
+          "end_ms": 9560
+        },
+        {
+          "word": "drop",
+          "start_ms": 9840,
+          "end_ms": 10000
+        },
+        {
+          "word": "into",
+          "start_ms": 10000,
+          "end_ms": 10380
+        },
+        {
+          "word": "a",
+          "start_ms": 10420,
+          "end_ms": 10560
+        },
+        {
+          "word": "soft",
+          "start_ms": 10560,
+          "end_ms": 10920
+        },
+        {
+          "word": "minor",
+          "start_ms": 10920,
+          "end_ms": 11340
+        },
+        {
+          "word": "key,",
+          "start_ms": 11340,
+          "end_ms": 12140
+        },
+        {
+          "word": "and",
+          "start_ms": 12640,
+          "end_ms": 12740
+        },
+        {
+          "word": "drag",
+          "start_ms": 12740,
+          "end_ms": 13020
+        },
+        {
+          "word": "out",
+          "start_ms": 13020,
+          "end_ms": 13300
+        },
+        {
+          "word": "long,",
+          "start_ms": 13300,
+          "end_ms": 14000
+        },
+        {
+          "word": "sighing",
+          "start_ms": 14500,
+          "end_ms": 14880
+        },
+        {
+          "word": "notes",
+          "start_ms": 14880,
+          "end_ms": 15100
+        },
+        {
+          "word": "like",
+          "start_ms": 15100,
+          "end_ms": 15720
+        },
+        {
+          "word": "rain",
+          "start_ms": 15720,
+          "end_ms": 16160
+        },
+        {
+          "word": "sliding",
+          "start_ms": 16160,
+          "end_ms": 16780
+        },
+        {
+          "word": "down",
+          "start_ms": 16780,
+          "end_ms": 17160
+        },
+        {
+          "word": "a",
+          "start_ms": 17160,
+          "end_ms": 17280
+        },
+        {
+          "word": "windowpane.",
+          "start_ms": 17280,
+          "end_ms": 17860
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "From funeral marches to weeping film cello solos, we learn early in life that slow equals sorrow while fast equals celebration.",
+      "start_ms": 19200,
+      "end_ms": 29060,
+      "words": [
+        {
+          "word": "From",
+          "start_ms": 19200,
+          "end_ms": 19300
+        },
+        {
+          "word": "funeral",
+          "start_ms": 19300,
+          "end_ms": 19540
+        },
+        {
+          "word": "marches",
+          "start_ms": 20020,
+          "end_ms": 20120
+        },
+        {
+          "word": "to",
+          "start_ms": 20120,
+          "end_ms": 20600
+        },
+        {
+          "word": "weeping",
+          "start_ms": 20600,
+          "end_ms": 20920
+        },
+        {
+          "word": "film",
+          "start_ms": 20920,
+          "end_ms": 21500
+        },
+        {
+          "word": "cello",
+          "start_ms": 21500,
+          "end_ms": 22120
+        },
+        {
+          "word": "solos,",
+          "start_ms": 22120,
+          "end_ms": 22760
+        },
+        {
+          "word": "we",
+          "start_ms": 23220,
+          "end_ms": 23320
+        },
+        {
+          "word": "learn",
+          "start_ms": 23320,
+          "end_ms": 23560
+        },
+        {
+          "word": "early",
+          "start_ms": 23560,
+          "end_ms": 23880
+        },
+        {
+          "word": "in",
+          "start_ms": 23880,
+          "end_ms": 24200
+        },
+        {
+          "word": "life",
+          "start_ms": 24200,
+          "end_ms": 24400
+        },
+        {
+          "word": "that",
+          "start_ms": 24400,
+          "end_ms": 24680
+        },
+        {
+          "word": "slow",
+          "start_ms": 24680,
+          "end_ms": 25100
+        },
+        {
+          "word": "equals",
+          "start_ms": 25100,
+          "end_ms": 25740
+        },
+        {
+          "word": "sorrow",
+          "start_ms": 25740,
+          "end_ms": 26380
+        },
+        {
+          "word": "while",
+          "start_ms": 26380,
+          "end_ms": 27140
+        },
+        {
+          "word": "fast",
+          "start_ms": 27140,
+          "end_ms": 27440
+        },
+        {
+          "word": "equals",
+          "start_ms": 27440,
+          "end_ms": 28240
+        },
+        {
+          "word": "celebration.",
+          "start_ms": 28240,
+          "end_ms": 29060
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Yet scan your own favourite playlists for ten seconds, and that tidy rule breaks right in half.",
+      "start_ms": 30400,
+      "end_ms": 36220,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 30400,
+          "end_ms": 30520
+        },
+        {
+          "word": "scan",
+          "start_ms": 30520,
+          "end_ms": 30760
+        },
+        {
+          "word": "your",
+          "start_ms": 30760,
+          "end_ms": 31040
+        },
+        {
+          "word": "own",
+          "start_ms": 31040,
+          "end_ms": 31260
+        },
+        {
+          "word": "favourite",
+          "start_ms": 31260,
+          "end_ms": 31560
+        },
+        {
+          "word": "playlists",
+          "start_ms": 31560,
+          "end_ms": 32240
+        },
+        {
+          "word": "for",
+          "start_ms": 32240,
+          "end_ms": 32480
+        },
+        {
+          "word": "ten",
+          "start_ms": 32480,
+          "end_ms": 32900
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 32900,
+          "end_ms": 33600
+        },
+        {
+          "word": "and",
+          "start_ms": 33760,
+          "end_ms": 33780
+        },
+        {
+          "word": "that",
+          "start_ms": 33780,
+          "end_ms": 33940
+        },
+        {
+          "word": "tidy",
+          "start_ms": 33940,
+          "end_ms": 34260
+        },
+        {
+          "word": "rule",
+          "start_ms": 34260,
+          "end_ms": 34640
+        },
+        {
+          "word": "breaks",
+          "start_ms": 34640,
+          "end_ms": 35220
+        },
+        {
+          "word": "right",
+          "start_ms": 35220,
+          "end_ms": 35680
+        },
+        {
+          "word": "in",
+          "start_ms": 35680,
+          "end_ms": 35880
+        },
+        {
+          "word": "half.",
+          "start_ms": 35880,
+          "end_ms": 36220
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Some of the most heartbreaking pieces of music ever written—from classical symphonies to chart-topping pop songs—race forward at a brisk, foot-tapping tempo.",
+      "start_ms": 37360,
+      "end_ms": 47120,
+      "words": [
+        {
+          "word": "Some",
+          "start_ms": 37360,
+          "end_ms": 37480
+        },
+        {
+          "word": "of",
+          "start_ms": 37480,
+          "end_ms": 37580
+        },
+        {
+          "word": "the",
+          "start_ms": 37580,
+          "end_ms": 37680
+        },
+        {
+          "word": "most",
+          "start_ms": 37680,
+          "end_ms": 37840
+        },
+        {
+          "word": "heartbreaking",
+          "start_ms": 37840,
+          "end_ms": 38460
+        },
+        {
+          "word": "pieces",
+          "start_ms": 38460,
+          "end_ms": 39040
+        },
+        {
+          "word": "of",
+          "start_ms": 39040,
+          "end_ms": 39260
+        },
+        {
+          "word": "music",
+          "start_ms": 39260,
+          "end_ms": 39580
+        },
+        {
+          "word": "ever",
+          "start_ms": 39580,
+          "end_ms": 39920
+        },
+        {
+          "word": "written—from",
+          "start_ms": 39920,
+          "end_ms": 40720
+        },
+        {
+          "word": "classical",
+          "start_ms": 40860,
+          "end_ms": 41360
+        },
+        {
+          "word": "symphonies",
+          "start_ms": 41360,
+          "end_ms": 42080
+        },
+        {
+          "word": "to",
+          "start_ms": 42080,
+          "end_ms": 42340
+        },
+        {
+          "word": "chart-topping",
+          "start_ms": 42420,
+          "end_ms": 43020
+        },
+        {
+          "word": "pop",
+          "start_ms": 43020,
+          "end_ms": 43220
+        },
+        {
+          "word": "songs—race",
+          "start_ms": 43220,
+          "end_ms": 44380
+        },
+        {
+          "word": "forward",
+          "start_ms": 44380,
+          "end_ms": 44860
+        },
+        {
+          "word": "at",
+          "start_ms": 44860,
+          "end_ms": 45300
+        },
+        {
+          "word": "a",
+          "start_ms": 45300,
+          "end_ms": 45380
+        },
+        {
+          "word": "brisk,",
+          "start_ms": 45380,
+          "end_ms": 45900
+        },
+        {
+          "word": "foot-tapping",
+          "start_ms": 46180,
+          "end_ms": 46580
+        },
+        {
+          "word": "tempo.",
+          "start_ms": 46580,
+          "end_ms": 47120
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Listen first to Wolfgang Amadeus Mozart's famous Symphony No.",
+      "start_ms": 48620,
+      "end_ms": 52740,
+      "words": [
+        {
+          "word": "Listen",
+          "start_ms": 48620,
+          "end_ms": 48660
+        },
+        {
+          "word": "first",
+          "start_ms": 48660,
+          "end_ms": 49080
+        },
+        {
+          "word": "to",
+          "start_ms": 49080,
+          "end_ms": 49460
+        },
+        {
+          "word": "Wolfgang",
+          "start_ms": 49460,
+          "end_ms": 49840
+        },
+        {
+          "word": "Amadeus",
+          "start_ms": 49840,
+          "end_ms": 50700
+        },
+        {
+          "word": "Mozart's",
+          "start_ms": 50700,
+          "end_ms": 51340
+        },
+        {
+          "word": "famous",
+          "start_ms": 51340,
+          "end_ms": 51560
+        },
+        {
+          "word": "Symphony",
+          "start_ms": 51560,
+          "end_ms": 52300
+        },
+        {
+          "word": "No.",
+          "start_ms": 52300,
+          "end_ms": 52740
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "40 in G minor.",
+      "start_ms": 53060,
+      "end_ms": 54450,
+      "words": [
+        {
+          "word": "40",
+          "start_ms": 53060,
+          "end_ms": 53160
+        },
+        {
+          "word": "in",
+          "start_ms": 53160,
+          "end_ms": 53460
+        },
+        {
+          "word": "G",
+          "start_ms": 53460,
+          "end_ms": 53700
+        },
+        {
+          "word": "minor.",
+          "start_ms": 53700,
+          "end_ms": 54450
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Its opening movement is marked Molto allegro—very fast—driven by an urgent, breathless pulse in the strings.",
+      "start_ms": 55240,
+      "end_ms": 62760,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 55240,
+          "end_ms": 55380
+        },
+        {
+          "word": "opening",
+          "start_ms": 55380,
+          "end_ms": 55680
+        },
+        {
+          "word": "movement",
+          "start_ms": 55680,
+          "end_ms": 56000
+        },
+        {
+          "word": "is",
+          "start_ms": 56000,
+          "end_ms": 56300
+        },
+        {
+          "word": "marked",
+          "start_ms": 56300,
+          "end_ms": 56540
+        },
+        {
+          "word": "Molto",
+          "start_ms": 56540,
+          "end_ms": 57290
+        },
+        {
+          "word": "allegro—very",
+          "start_ms": 57730,
+          "end_ms": 58580
+        },
+        {
+          "word": "fast—driven",
+          "start_ms": 58640,
+          "end_ms": 59920
+        },
+        {
+          "word": "by",
+          "start_ms": 59920,
+          "end_ms": 60260
+        },
+        {
+          "word": "an",
+          "start_ms": 60260,
+          "end_ms": 60380
+        },
+        {
+          "word": "urgent,",
+          "start_ms": 60380,
+          "end_ms": 60660
+        },
+        {
+          "word": "breathless",
+          "start_ms": 61200,
+          "end_ms": 61500
+        },
+        {
+          "word": "pulse",
+          "start_ms": 61500,
+          "end_ms": 61820
+        },
+        {
+          "word": "in",
+          "start_ms": 61820,
+          "end_ms": 62140
+        },
+        {
+          "word": "the",
+          "start_ms": 62140,
+          "end_ms": 62220
+        },
+        {
+          "word": "strings.",
+          "start_ms": 62220,
+          "end_ms": 62760
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Nobody listening closely would mistake it for a sunny picnic tune.",
+      "start_ms": 63800,
+      "end_ms": 67840,
+      "words": [
+        {
+          "word": "Nobody",
+          "start_ms": 63800,
+          "end_ms": 64040
+        },
+        {
+          "word": "listening",
+          "start_ms": 64040,
+          "end_ms": 64700
+        },
+        {
+          "word": "closely",
+          "start_ms": 64700,
+          "end_ms": 65040
+        },
+        {
+          "word": "would",
+          "start_ms": 65040,
+          "end_ms": 65400
+        },
+        {
+          "word": "mistake",
+          "start_ms": 65400,
+          "end_ms": 65760
+        },
+        {
+          "word": "it",
+          "start_ms": 65760,
+          "end_ms": 65960
+        },
+        {
+          "word": "for",
+          "start_ms": 65960,
+          "end_ms": 66200
+        },
+        {
+          "word": "a",
+          "start_ms": 66200,
+          "end_ms": 66460
+        },
+        {
+          "word": "sunny",
+          "start_ms": 66460,
+          "end_ms": 66800
+        },
+        {
+          "word": "picnic",
+          "start_ms": 66800,
+          "end_ms": 67380
+        },
+        {
+          "word": "tune.",
+          "start_ms": 67380,
+          "end_ms": 67840
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Instead of quiet weeping, the fast tempo turns sorrow into restless anxiety, racing thoughts, and a feeling of being swept along by storm clouds you cannot stop.",
+      "start_ms": 68840,
+      "end_ms": 80100,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 68840,
+          "end_ms": 69000
+        },
+        {
+          "word": "of",
+          "start_ms": 69000,
+          "end_ms": 69220
+        },
+        {
+          "word": "quiet",
+          "start_ms": 69220,
+          "end_ms": 69520
+        },
+        {
+          "word": "weeping,",
+          "start_ms": 69520,
+          "end_ms": 70270
+        },
+        {
+          "word": "the",
+          "start_ms": 70560,
+          "end_ms": 70600
+        },
+        {
+          "word": "fast",
+          "start_ms": 70760,
+          "end_ms": 70880
+        },
+        {
+          "word": "tempo",
+          "start_ms": 70880,
+          "end_ms": 71240
+        },
+        {
+          "word": "turns",
+          "start_ms": 71240,
+          "end_ms": 71740
+        },
+        {
+          "word": "sorrow",
+          "start_ms": 71740,
+          "end_ms": 72100
+        },
+        {
+          "word": "into",
+          "start_ms": 72100,
+          "end_ms": 72580
+        },
+        {
+          "word": "restless",
+          "start_ms": 72580,
+          "end_ms": 73380
+        },
+        {
+          "word": "anxiety,",
+          "start_ms": 73380,
+          "end_ms": 74300
+        },
+        {
+          "word": "racing",
+          "start_ms": 74820,
+          "end_ms": 75080
+        },
+        {
+          "word": "thoughts,",
+          "start_ms": 75080,
+          "end_ms": 76120
+        },
+        {
+          "word": "and",
+          "start_ms": 76120,
+          "end_ms": 76180
+        },
+        {
+          "word": "a",
+          "start_ms": 76180,
+          "end_ms": 76220
+        },
+        {
+          "word": "feeling",
+          "start_ms": 76220,
+          "end_ms": 76500
+        },
+        {
+          "word": "of",
+          "start_ms": 76500,
+          "end_ms": 76700
+        },
+        {
+          "word": "being",
+          "start_ms": 76700,
+          "end_ms": 76960
+        },
+        {
+          "word": "swept",
+          "start_ms": 76960,
+          "end_ms": 77560
+        },
+        {
+          "word": "along",
+          "start_ms": 77580,
+          "end_ms": 77940
+        },
+        {
+          "word": "by",
+          "start_ms": 77940,
+          "end_ms": 78320
+        },
+        {
+          "word": "storm",
+          "start_ms": 78320,
+          "end_ms": 78620
+        },
+        {
+          "word": "clouds",
+          "start_ms": 78620,
+          "end_ms": 78960
+        },
+        {
+          "word": "you",
+          "start_ms": 78960,
+          "end_ms": 79440
+        },
+        {
+          "word": "cannot",
+          "start_ms": 79440,
+          "end_ms": 79760
+        },
+        {
+          "word": "stop.",
+          "start_ms": 79760,
+          "end_ms": 80100
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Pop and folk music play an even subtler trick: pairing upbeat, danceable rhythms with devastating lyrics—what songwriters call 'sad bangers.'",
+      "start_ms": 81720,
+      "end_ms": 91380,
+      "words": [
+        {
+          "word": "Pop",
+          "start_ms": 81720,
+          "end_ms": 81820
+        },
+        {
+          "word": "and",
+          "start_ms": 81820,
+          "end_ms": 82020
+        },
+        {
+          "word": "folk",
+          "start_ms": 82020,
+          "end_ms": 82240
+        },
+        {
+          "word": "music",
+          "start_ms": 82240,
+          "end_ms": 82680
+        },
+        {
+          "word": "play",
+          "start_ms": 82680,
+          "end_ms": 82940
+        },
+        {
+          "word": "an",
+          "start_ms": 82940,
+          "end_ms": 83260
+        },
+        {
+          "word": "even",
+          "start_ms": 83260,
+          "end_ms": 83440
+        },
+        {
+          "word": "subtler",
+          "start_ms": 83440,
+          "end_ms": 83920
+        },
+        {
+          "word": "trick:",
+          "start_ms": 83920,
+          "end_ms": 84140
+        },
+        {
+          "word": "pairing",
+          "start_ms": 84860,
+          "end_ms": 85040
+        },
+        {
+          "word": "upbeat,",
+          "start_ms": 85040,
+          "end_ms": 85400
+        },
+        {
+          "word": "danceable",
+          "start_ms": 86080,
+          "end_ms": 86460
+        },
+        {
+          "word": "rhythms",
+          "start_ms": 86460,
+          "end_ms": 86720
+        },
+        {
+          "word": "with",
+          "start_ms": 86720,
+          "end_ms": 87100
+        },
+        {
+          "word": "devastating",
+          "start_ms": 87480,
+          "end_ms": 87760
+        },
+        {
+          "word": "lyrics—what",
+          "start_ms": 88060,
+          "end_ms": 89180
+        },
+        {
+          "word": "songwriters",
+          "start_ms": 89180,
+          "end_ms": 89720
+        },
+        {
+          "word": "call",
+          "start_ms": 89720,
+          "end_ms": 90080
+        },
+        {
+          "word": "'sad",
+          "start_ms": 90080,
+          "end_ms": 90700
+        },
+        {
+          "word": "bangers.'",
+          "start_ms": 90700,
+          "end_ms": 91380
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Think of classic songs where bright acoustic guitars, snappy handclaps, and bouncy basslines carry stories of heartbreak, loneliness, or trying to hold a failing relationship together.",
+      "start_ms": 92420,
+      "end_ms": 104440,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 92420,
+          "end_ms": 92480
+        },
+        {
+          "word": "of",
+          "start_ms": 92480,
+          "end_ms": 92640
+        },
+        {
+          "word": "classic",
+          "start_ms": 92640,
+          "end_ms": 92960
+        },
+        {
+          "word": "songs",
+          "start_ms": 92960,
+          "end_ms": 93460
+        },
+        {
+          "word": "where",
+          "start_ms": 93460,
+          "end_ms": 93820
+        },
+        {
+          "word": "bright",
+          "start_ms": 93820,
+          "end_ms": 94480
+        },
+        {
+          "word": "acoustic",
+          "start_ms": 94480,
+          "end_ms": 94740
+        },
+        {
+          "word": "guitars,",
+          "start_ms": 94740,
+          "end_ms": 95640
+        },
+        {
+          "word": "snappy",
+          "start_ms": 96080,
+          "end_ms": 96220
+        },
+        {
+          "word": "handclaps,",
+          "start_ms": 96220,
+          "end_ms": 97180
+        },
+        {
+          "word": "and",
+          "start_ms": 97340,
+          "end_ms": 97440
+        },
+        {
+          "word": "bouncy",
+          "start_ms": 97440,
+          "end_ms": 97900
+        },
+        {
+          "word": "basslines",
+          "start_ms": 97900,
+          "end_ms": 98440
+        },
+        {
+          "word": "carry",
+          "start_ms": 98440,
+          "end_ms": 98860
+        },
+        {
+          "word": "stories",
+          "start_ms": 98860,
+          "end_ms": 99300
+        },
+        {
+          "word": "of",
+          "start_ms": 99300,
+          "end_ms": 99560
+        },
+        {
+          "word": "heartbreak,",
+          "start_ms": 99560,
+          "end_ms": 100660
+        },
+        {
+          "word": "loneliness,",
+          "start_ms": 101020,
+          "end_ms": 101420
+        },
+        {
+          "word": "or",
+          "start_ms": 101820,
+          "end_ms": 101900
+        },
+        {
+          "word": "trying",
+          "start_ms": 101900,
+          "end_ms": 102260
+        },
+        {
+          "word": "to",
+          "start_ms": 102260,
+          "end_ms": 102460
+        },
+        {
+          "word": "hold",
+          "start_ms": 102460,
+          "end_ms": 102680
+        },
+        {
+          "word": "a",
+          "start_ms": 102680,
+          "end_ms": 102820
+        },
+        {
+          "word": "failing",
+          "start_ms": 103060,
+          "end_ms": 103160
+        },
+        {
+          "word": "relationship",
+          "start_ms": 103160,
+          "end_ms": 103900
+        },
+        {
+          "word": "together.",
+          "start_ms": 103900,
+          "end_ms": 104440
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "On a crowded dance floor, people sing along smiling—until one quiet night they actually listen to the words and realise the whole song is a quiet cry for help.",
+      "start_ms": 105420,
+      "end_ms": 116100,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 105420,
+          "end_ms": 105520
+        },
+        {
+          "word": "a",
+          "start_ms": 105520,
+          "end_ms": 105600
+        },
+        {
+          "word": "crowded",
+          "start_ms": 105600,
+          "end_ms": 105820
+        },
+        {
+          "word": "dance",
+          "start_ms": 105820,
+          "end_ms": 106120
+        },
+        {
+          "word": "floor,",
+          "start_ms": 106120,
+          "end_ms": 106620
+        },
+        {
+          "word": "people",
+          "start_ms": 106920,
+          "end_ms": 107020
+        },
+        {
+          "word": "sing",
+          "start_ms": 107020,
+          "end_ms": 107260
+        },
+        {
+          "word": "along",
+          "start_ms": 107260,
+          "end_ms": 107500
+        },
+        {
+          "word": "smiling—until",
+          "start_ms": 107500,
+          "end_ms": 109260
+        },
+        {
+          "word": "one",
+          "start_ms": 109260,
+          "end_ms": 109600
+        },
+        {
+          "word": "quiet",
+          "start_ms": 109600,
+          "end_ms": 109920
+        },
+        {
+          "word": "night",
+          "start_ms": 109920,
+          "end_ms": 110300
+        },
+        {
+          "word": "they",
+          "start_ms": 110300,
+          "end_ms": 110600
+        },
+        {
+          "word": "actually",
+          "start_ms": 110600,
+          "end_ms": 110960
+        },
+        {
+          "word": "listen",
+          "start_ms": 110960,
+          "end_ms": 111440
+        },
+        {
+          "word": "to",
+          "start_ms": 111440,
+          "end_ms": 111660
+        },
+        {
+          "word": "the",
+          "start_ms": 111660,
+          "end_ms": 111740
+        },
+        {
+          "word": "words",
+          "start_ms": 111880,
+          "end_ms": 111980
+        },
+        {
+          "word": "and",
+          "start_ms": 111980,
+          "end_ms": 112520
+        },
+        {
+          "word": "realise",
+          "start_ms": 112520,
+          "end_ms": 112740
+        },
+        {
+          "word": "the",
+          "start_ms": 112740,
+          "end_ms": 113300
+        },
+        {
+          "word": "whole",
+          "start_ms": 113300,
+          "end_ms": 113480
+        },
+        {
+          "word": "song",
+          "start_ms": 113480,
+          "end_ms": 113800
+        },
+        {
+          "word": "is",
+          "start_ms": 114020,
+          "end_ms": 114120
+        },
+        {
+          "word": "a",
+          "start_ms": 114120,
+          "end_ms": 114240
+        },
+        {
+          "word": "quiet",
+          "start_ms": 114240,
+          "end_ms": 114900
+        },
+        {
+          "word": "cry",
+          "start_ms": 114900,
+          "end_ms": 115520
+        },
+        {
+          "word": "for",
+          "start_ms": 115740,
+          "end_ms": 115840
+        },
+        {
+          "word": "help.",
+          "start_ms": 115840,
+          "end_ms": 116100
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Why does fast sad music sometimes hit even deeper than a slow ballad?",
+      "start_ms": 117940,
+      "end_ms": 122180,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 117940,
+          "end_ms": 118000
+        },
+        {
+          "word": "does",
+          "start_ms": 118000,
+          "end_ms": 118140
+        },
+        {
+          "word": "fast",
+          "start_ms": 118140,
+          "end_ms": 118440
+        },
+        {
+          "word": "sad",
+          "start_ms": 118440,
+          "end_ms": 119060
+        },
+        {
+          "word": "music",
+          "start_ms": 119060,
+          "end_ms": 119340
+        },
+        {
+          "word": "sometimes",
+          "start_ms": 119340,
+          "end_ms": 119880
+        },
+        {
+          "word": "hit",
+          "start_ms": 119880,
+          "end_ms": 120400
+        },
+        {
+          "word": "even",
+          "start_ms": 120400,
+          "end_ms": 120720
+        },
+        {
+          "word": "deeper",
+          "start_ms": 120720,
+          "end_ms": 121060
+        },
+        {
+          "word": "than",
+          "start_ms": 121360,
+          "end_ms": 121460
+        },
+        {
+          "word": "a",
+          "start_ms": 121460,
+          "end_ms": 121540
+        },
+        {
+          "word": "slow",
+          "start_ms": 121540,
+          "end_ms": 121760
+        },
+        {
+          "word": "ballad?",
+          "start_ms": 121760,
+          "end_ms": 122180
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Partly because real human grief is not always quiet and heavy.",
+      "start_ms": 123340,
+      "end_ms": 127470,
+      "words": [
+        {
+          "word": "Partly",
+          "start_ms": 123340,
+          "end_ms": 123540
+        },
+        {
+          "word": "because",
+          "start_ms": 123540,
+          "end_ms": 123800
+        },
+        {
+          "word": "real",
+          "start_ms": 123800,
+          "end_ms": 124180
+        },
+        {
+          "word": "human",
+          "start_ms": 124180,
+          "end_ms": 124640
+        },
+        {
+          "word": "grief",
+          "start_ms": 124640,
+          "end_ms": 124920
+        },
+        {
+          "word": "is",
+          "start_ms": 124920,
+          "end_ms": 125200
+        },
+        {
+          "word": "not",
+          "start_ms": 125200,
+          "end_ms": 125440
+        },
+        {
+          "word": "always",
+          "start_ms": 125440,
+          "end_ms": 125740
+        },
+        {
+          "word": "quiet",
+          "start_ms": 125740,
+          "end_ms": 126340
+        },
+        {
+          "word": "and",
+          "start_ms": 126340,
+          "end_ms": 126720
+        },
+        {
+          "word": "heavy.",
+          "start_ms": 126720,
+          "end_ms": 127470
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Sometimes sorrow feels frantic, nervous, or manic—pacing a bedroom floor at two in the morning unable to sit still.",
+      "start_ms": 128140,
+      "end_ms": 135580,
+      "words": [
+        {
+          "word": "Sometimes",
+          "start_ms": 128140,
+          "end_ms": 128160
+        },
+        {
+          "word": "sorrow",
+          "start_ms": 128140,
+          "end_ms": 128580
+        },
+        {
+          "word": "feels",
+          "start_ms": 128580,
+          "end_ms": 128960
+        },
+        {
+          "word": "frantic,",
+          "start_ms": 128960,
+          "end_ms": 129640
+        },
+        {
+          "word": "nervous,",
+          "start_ms": 130200,
+          "end_ms": 130820
+        },
+        {
+          "word": "or",
+          "start_ms": 130820,
+          "end_ms": 130840
+        },
+        {
+          "word": "manic—pacing",
+          "start_ms": 130840,
+          "end_ms": 132200
+        },
+        {
+          "word": "a",
+          "start_ms": 132200,
+          "end_ms": 132400
+        },
+        {
+          "word": "bedroom",
+          "start_ms": 132400,
+          "end_ms": 132680
+        },
+        {
+          "word": "floor",
+          "start_ms": 132680,
+          "end_ms": 133020
+        },
+        {
+          "word": "at",
+          "start_ms": 133020,
+          "end_ms": 133280
+        },
+        {
+          "word": "two",
+          "start_ms": 133280,
+          "end_ms": 133460
+        },
+        {
+          "word": "in",
+          "start_ms": 133460,
+          "end_ms": 133600
+        },
+        {
+          "word": "the",
+          "start_ms": 133600,
+          "end_ms": 133660
+        },
+        {
+          "word": "morning",
+          "start_ms": 133660,
+          "end_ms": 133940
+        },
+        {
+          "word": "unable",
+          "start_ms": 133940,
+          "end_ms": 134680
+        },
+        {
+          "word": "to",
+          "start_ms": 134680,
+          "end_ms": 134960
+        },
+        {
+          "word": "sit",
+          "start_ms": 135000,
+          "end_ms": 135160
+        },
+        {
+          "word": "still.",
+          "start_ms": 135160,
+          "end_ms": 135580
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Other times, a cheerful tempo mirrors something painfully familiar in real life: putting on a brave, smiling face at a party while feeling hollow underneath.",
+      "start_ms": 137420,
+      "end_ms": 148380,
+      "words": [
+        {
+          "word": "Other",
+          "start_ms": 137420,
+          "end_ms": 137520
+        },
+        {
+          "word": "times,",
+          "start_ms": 137520,
+          "end_ms": 138020
+        },
+        {
+          "word": "a",
+          "start_ms": 138320,
+          "end_ms": 138340
+        },
+        {
+          "word": "cheerful",
+          "start_ms": 138340,
+          "end_ms": 138560
+        },
+        {
+          "word": "tempo",
+          "start_ms": 138560,
+          "end_ms": 138900
+        },
+        {
+          "word": "mirrors",
+          "start_ms": 138900,
+          "end_ms": 139340
+        },
+        {
+          "word": "something",
+          "start_ms": 139340,
+          "end_ms": 139860
+        },
+        {
+          "word": "painfully",
+          "start_ms": 139860,
+          "end_ms": 140340
+        },
+        {
+          "word": "familiar",
+          "start_ms": 140340,
+          "end_ms": 141160
+        },
+        {
+          "word": "in",
+          "start_ms": 141160,
+          "end_ms": 141400
+        },
+        {
+          "word": "real",
+          "start_ms": 141400,
+          "end_ms": 141600
+        },
+        {
+          "word": "life:",
+          "start_ms": 141600,
+          "end_ms": 141920
+        },
+        {
+          "word": "putting",
+          "start_ms": 142740,
+          "end_ms": 142840
+        },
+        {
+          "word": "on",
+          "start_ms": 142840,
+          "end_ms": 143040
+        },
+        {
+          "word": "a",
+          "start_ms": 143040,
+          "end_ms": 143120
+        },
+        {
+          "word": "brave,",
+          "start_ms": 143120,
+          "end_ms": 143620
+        },
+        {
+          "word": "smiling",
+          "start_ms": 144000,
+          "end_ms": 144360
+        },
+        {
+          "word": "face",
+          "start_ms": 144360,
+          "end_ms": 144620
+        },
+        {
+          "word": "at",
+          "start_ms": 144620,
+          "end_ms": 144860
+        },
+        {
+          "word": "a",
+          "start_ms": 144860,
+          "end_ms": 144920
+        },
+        {
+          "word": "party",
+          "start_ms": 144920,
+          "end_ms": 145180
+        },
+        {
+          "word": "while",
+          "start_ms": 145620,
+          "end_ms": 145720
+        },
+        {
+          "word": "feeling",
+          "start_ms": 145720,
+          "end_ms": 146080
+        },
+        {
+          "word": "hollow",
+          "start_ms": 146700,
+          "end_ms": 146800
+        },
+        {
+          "word": "underneath.",
+          "start_ms": 146800,
+          "end_ms": 148380
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Music psychologists have also found that melody shape, harmony, and vocal tone carry huge emotional weight independent of speed.",
+      "start_ms": 148380,
+      "end_ms": 157980,
+      "words": [
+        {
+          "word": "Music",
+          "start_ms": 148380,
+          "end_ms": 148400
+        },
+        {
+          "word": "psychologists",
+          "start_ms": 148380,
+          "end_ms": 148900
+        },
+        {
+          "word": "have",
+          "start_ms": 148900,
+          "end_ms": 149620
+        },
+        {
+          "word": "also",
+          "start_ms": 149620,
+          "end_ms": 149820
+        },
+        {
+          "word": "found",
+          "start_ms": 149820,
+          "end_ms": 150400
+        },
+        {
+          "word": "that",
+          "start_ms": 150400,
+          "end_ms": 150660
+        },
+        {
+          "word": "melody",
+          "start_ms": 150660,
+          "end_ms": 151080
+        },
+        {
+          "word": "shape,",
+          "start_ms": 151080,
+          "end_ms": 152280
+        },
+        {
+          "word": "harmony,",
+          "start_ms": 152540,
+          "end_ms": 152740
+        },
+        {
+          "word": "and",
+          "start_ms": 153320,
+          "end_ms": 153340
+        },
+        {
+          "word": "vocal",
+          "start_ms": 153320,
+          "end_ms": 153660
+        },
+        {
+          "word": "tone",
+          "start_ms": 153660,
+          "end_ms": 154180
+        },
+        {
+          "word": "carry",
+          "start_ms": 154180,
+          "end_ms": 154740
+        },
+        {
+          "word": "huge",
+          "start_ms": 154740,
+          "end_ms": 155280
+        },
+        {
+          "word": "emotional",
+          "start_ms": 155280,
+          "end_ms": 155760
+        },
+        {
+          "word": "weight",
+          "start_ms": 155760,
+          "end_ms": 156300
+        },
+        {
+          "word": "independent",
+          "start_ms": 156300,
+          "end_ms": 156900
+        },
+        {
+          "word": "of",
+          "start_ms": 156900,
+          "end_ms": 157560
+        },
+        {
+          "word": "speed.",
+          "start_ms": 157560,
+          "end_ms": 157980
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Unresolved minor chords, a slightly cracked or trembling voice, or a sudden drop in accompaniment can pierce your heart at one hundred and thirty beats per minute just as cleanly as at sixty.",
+      "start_ms": 159160,
+      "end_ms": 172880,
+      "words": [
+        {
+          "word": "Unresolved",
+          "start_ms": 159160,
+          "end_ms": 159560
+        },
+        {
+          "word": "minor",
+          "start_ms": 159560,
+          "end_ms": 159880
+        },
+        {
+          "word": "chords,",
+          "start_ms": 159880,
+          "end_ms": 160780
+        },
+        {
+          "word": "a",
+          "start_ms": 161260,
+          "end_ms": 161340
+        },
+        {
+          "word": "slightly",
+          "start_ms": 161340,
+          "end_ms": 161660
+        },
+        {
+          "word": "cracked",
+          "start_ms": 161660,
+          "end_ms": 162440
+        },
+        {
+          "word": "or",
+          "start_ms": 162840,
+          "end_ms": 162940
+        },
+        {
+          "word": "trembling",
+          "start_ms": 162940,
+          "end_ms": 163420
+        },
+        {
+          "word": "voice,",
+          "start_ms": 163420,
+          "end_ms": 164300
+        },
+        {
+          "word": "or",
+          "start_ms": 165020,
+          "end_ms": 165120
+        },
+        {
+          "word": "a",
+          "start_ms": 165120,
+          "end_ms": 165280
+        },
+        {
+          "word": "sudden",
+          "start_ms": 165280,
+          "end_ms": 165560
+        },
+        {
+          "word": "drop",
+          "start_ms": 165560,
+          "end_ms": 165900
+        },
+        {
+          "word": "in",
+          "start_ms": 165900,
+          "end_ms": 166080
+        },
+        {
+          "word": "accompaniment",
+          "start_ms": 166080,
+          "end_ms": 166780
+        },
+        {
+          "word": "can",
+          "start_ms": 166940,
+          "end_ms": 167040
+        },
+        {
+          "word": "pierce",
+          "start_ms": 167040,
+          "end_ms": 167600
+        },
+        {
+          "word": "your",
+          "start_ms": 167600,
+          "end_ms": 167780
+        },
+        {
+          "word": "heart",
+          "start_ms": 167780,
+          "end_ms": 168080
+        },
+        {
+          "word": "at",
+          "start_ms": 168080,
+          "end_ms": 168440
+        },
+        {
+          "word": "one",
+          "start_ms": 168440,
+          "end_ms": 168700
+        },
+        {
+          "word": "hundred",
+          "start_ms": 168700,
+          "end_ms": 169080
+        },
+        {
+          "word": "and",
+          "start_ms": 169080,
+          "end_ms": 169280
+        },
+        {
+          "word": "thirty",
+          "start_ms": 169280,
+          "end_ms": 169620
+        },
+        {
+          "word": "beats",
+          "start_ms": 169620,
+          "end_ms": 169960
+        },
+        {
+          "word": "per",
+          "start_ms": 169960,
+          "end_ms": 170180
+        },
+        {
+          "word": "minute",
+          "start_ms": 170180,
+          "end_ms": 170400
+        },
+        {
+          "word": "just",
+          "start_ms": 170400,
+          "end_ms": 171140
+        },
+        {
+          "word": "as",
+          "start_ms": 171140,
+          "end_ms": 171360
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 171360,
+          "end_ms": 171880
+        },
+        {
+          "word": "as",
+          "start_ms": 171880,
+          "end_ms": 172260
+        },
+        {
+          "word": "at",
+          "start_ms": 172260,
+          "end_ms": 172420
+        },
+        {
+          "word": "sixty.",
+          "start_ms": 172420,
+          "end_ms": 172880
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "So no—sad music never has to crawl.",
+      "start_ms": 174100,
+      "end_ms": 178130,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 174100,
+          "end_ms": 174240
+        },
+        {
+          "word": "no—sad",
+          "start_ms": 174240,
+          "end_ms": 175920
+        },
+        {
+          "word": "music",
+          "start_ms": 175920,
+          "end_ms": 176280
+        },
+        {
+          "word": "never",
+          "start_ms": 176440,
+          "end_ms": 176740
+        },
+        {
+          "word": "has",
+          "start_ms": 176740,
+          "end_ms": 177080
+        },
+        {
+          "word": "to",
+          "start_ms": 177080,
+          "end_ms": 177280
+        },
+        {
+          "word": "crawl.",
+          "start_ms": 177280,
+          "end_ms": 178130
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Slow music lets you sit gently beside sorrow; fast sad music lets you dance right through it, feeling the bittersweet ache and the pulse of staying alive at the very same moment.",
+      "start_ms": 178920,
+      "end_ms": 191840,
+      "words": [
+        {
+          "word": "Slow",
+          "start_ms": 178920,
+          "end_ms": 178940
+        },
+        {
+          "word": "music",
+          "start_ms": 178920,
+          "end_ms": 179380
+        },
+        {
+          "word": "lets",
+          "start_ms": 179380,
+          "end_ms": 179760
+        },
+        {
+          "word": "you",
+          "start_ms": 179760,
+          "end_ms": 180000
+        },
+        {
+          "word": "sit",
+          "start_ms": 180000,
+          "end_ms": 180400
+        },
+        {
+          "word": "gently",
+          "start_ms": 180400,
+          "end_ms": 181040
+        },
+        {
+          "word": "beside",
+          "start_ms": 181040,
+          "end_ms": 181720
+        },
+        {
+          "word": "sorrow;",
+          "start_ms": 181720,
+          "end_ms": 182870
+        },
+        {
+          "word": "fast",
+          "start_ms": 183180,
+          "end_ms": 183480
+        },
+        {
+          "word": "sad",
+          "start_ms": 183480,
+          "end_ms": 183840
+        },
+        {
+          "word": "music",
+          "start_ms": 183840,
+          "end_ms": 184180
+        },
+        {
+          "word": "lets",
+          "start_ms": 184180,
+          "end_ms": 185060
+        },
+        {
+          "word": "you",
+          "start_ms": 185080,
+          "end_ms": 185240
+        },
+        {
+          "word": "dance",
+          "start_ms": 185240,
+          "end_ms": 185460
+        },
+        {
+          "word": "right",
+          "start_ms": 185460,
+          "end_ms": 185860
+        },
+        {
+          "word": "through",
+          "start_ms": 185860,
+          "end_ms": 186160
+        },
+        {
+          "word": "it,",
+          "start_ms": 186160,
+          "end_ms": 186260
+        },
+        {
+          "word": "feeling",
+          "start_ms": 186900,
+          "end_ms": 187080
+        },
+        {
+          "word": "the",
+          "start_ms": 187080,
+          "end_ms": 187360
+        },
+        {
+          "word": "bittersweet",
+          "start_ms": 187360,
+          "end_ms": 187920
+        },
+        {
+          "word": "ache",
+          "start_ms": 187920,
+          "end_ms": 188520
+        },
+        {
+          "word": "and",
+          "start_ms": 188800,
+          "end_ms": 188900
+        },
+        {
+          "word": "the",
+          "start_ms": 188900,
+          "end_ms": 189000
+        },
+        {
+          "word": "pulse",
+          "start_ms": 189000,
+          "end_ms": 189280
+        },
+        {
+          "word": "of",
+          "start_ms": 189280,
+          "end_ms": 189580
+        },
+        {
+          "word": "staying",
+          "start_ms": 189580,
+          "end_ms": 189880
+        },
+        {
+          "word": "alive",
+          "start_ms": 189880,
+          "end_ms": 190300
+        },
+        {
+          "word": "at",
+          "start_ms": 190300,
+          "end_ms": 190760
+        },
+        {
+          "word": "the",
+          "start_ms": 190760,
+          "end_ms": 190860
+        },
+        {
+          "word": "very",
+          "start_ms": 190860,
+          "end_ms": 191160
+        },
+        {
+          "word": "same",
+          "start_ms": 191160,
+          "end_ms": 191520
+        },
+        {
+          "word": "moment.",
+          "start_ms": 191520,
+          "end_ms": 191840
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3622 @@
+{
+  "article_id": "C06-13",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "410098bfb5570490ca0648801f1cec49585f83545630baed6699e65ab0d013b0",
+  "duration_ms": 313700,
+  "input_lufs": -19.7,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "A Day on a Farm",
+      "start_ms": 0,
+      "end_ms": 1440,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 0,
+          "end_ms": 80
+        },
+        {
+          "word": "Day",
+          "start_ms": 80,
+          "end_ms": 340
+        },
+        {
+          "word": "on",
+          "start_ms": 340,
+          "end_ms": 980
+        },
+        {
+          "word": "a",
+          "start_ms": 980,
+          "end_ms": 1140
+        },
+        {
+          "word": "Farm",
+          "start_ms": 1140,
+          "end_ms": 1440
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "City days usually begin with an alarm clock and a glowing phone screen.",
+      "start_ms": 3620,
+      "end_ms": 8940,
+      "words": [
+        {
+          "word": "City",
+          "start_ms": 3620,
+          "end_ms": 3860
+        },
+        {
+          "word": "days",
+          "start_ms": 3860,
+          "end_ms": 4280
+        },
+        {
+          "word": "usually",
+          "start_ms": 4280,
+          "end_ms": 5000
+        },
+        {
+          "word": "begin",
+          "start_ms": 5000,
+          "end_ms": 5480
+        },
+        {
+          "word": "with",
+          "start_ms": 5480,
+          "end_ms": 5880
+        },
+        {
+          "word": "an",
+          "start_ms": 5880,
+          "end_ms": 6200
+        },
+        {
+          "word": "alarm",
+          "start_ms": 6200,
+          "end_ms": 6480
+        },
+        {
+          "word": "clock",
+          "start_ms": 6480,
+          "end_ms": 6920
+        },
+        {
+          "word": "and",
+          "start_ms": 6920,
+          "end_ms": 7420
+        },
+        {
+          "word": "a",
+          "start_ms": 7420,
+          "end_ms": 7500
+        },
+        {
+          "word": "glowing",
+          "start_ms": 7500,
+          "end_ms": 7820
+        },
+        {
+          "word": "phone",
+          "start_ms": 7820,
+          "end_ms": 8380
+        },
+        {
+          "word": "screen.",
+          "start_ms": 8380,
+          "end_ms": 8940
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "On a working family farm, the day begins whenever the eastern sky turns pale grey—long before six o'clock—announced by roosters crowing across damp grass and the steady clank of metal latches in the barn.",
+      "start_ms": 10320,
+      "end_ms": 25580,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 10320,
+          "end_ms": 10340
+        },
+        {
+          "word": "a",
+          "start_ms": 10320,
+          "end_ms": 10420
+        },
+        {
+          "word": "working",
+          "start_ms": 10420,
+          "end_ms": 10640
+        },
+        {
+          "word": "family",
+          "start_ms": 10680,
+          "end_ms": 11000
+        },
+        {
+          "word": "farm,",
+          "start_ms": 11000,
+          "end_ms": 11260
+        },
+        {
+          "word": "the",
+          "start_ms": 12320,
+          "end_ms": 12340
+        },
+        {
+          "word": "day",
+          "start_ms": 12320,
+          "end_ms": 12500
+        },
+        {
+          "word": "begins",
+          "start_ms": 12500,
+          "end_ms": 12820
+        },
+        {
+          "word": "whenever",
+          "start_ms": 12820,
+          "end_ms": 13220
+        },
+        {
+          "word": "the",
+          "start_ms": 13220,
+          "end_ms": 13540
+        },
+        {
+          "word": "eastern",
+          "start_ms": 13540,
+          "end_ms": 13920
+        },
+        {
+          "word": "sky",
+          "start_ms": 13920,
+          "end_ms": 14400
+        },
+        {
+          "word": "turns",
+          "start_ms": 14400,
+          "end_ms": 15100
+        },
+        {
+          "word": "pale",
+          "start_ms": 15300,
+          "end_ms": 15400
+        },
+        {
+          "word": "grey—long",
+          "start_ms": 15400,
+          "end_ms": 16350
+        },
+        {
+          "word": "before",
+          "start_ms": 17160,
+          "end_ms": 17420
+        },
+        {
+          "word": "six",
+          "start_ms": 17420,
+          "end_ms": 17780
+        },
+        {
+          "word": "o'clock—announced",
+          "start_ms": 17780,
+          "end_ms": 19360
+        },
+        {
+          "word": "by",
+          "start_ms": 19360,
+          "end_ms": 19760
+        },
+        {
+          "word": "roosters",
+          "start_ms": 19760,
+          "end_ms": 20280
+        },
+        {
+          "word": "crowing",
+          "start_ms": 20280,
+          "end_ms": 20780
+        },
+        {
+          "word": "across",
+          "start_ms": 21060,
+          "end_ms": 21160
+        },
+        {
+          "word": "damp",
+          "start_ms": 21160,
+          "end_ms": 21660
+        },
+        {
+          "word": "grass",
+          "start_ms": 21660,
+          "end_ms": 22100
+        },
+        {
+          "word": "and",
+          "start_ms": 22780,
+          "end_ms": 22880
+        },
+        {
+          "word": "the",
+          "start_ms": 22880,
+          "end_ms": 22980
+        },
+        {
+          "word": "steady",
+          "start_ms": 22980,
+          "end_ms": 23240
+        },
+        {
+          "word": "clank",
+          "start_ms": 23240,
+          "end_ms": 23760
+        },
+        {
+          "word": "of",
+          "start_ms": 23760,
+          "end_ms": 23960
+        },
+        {
+          "word": "metal",
+          "start_ms": 23960,
+          "end_ms": 24300
+        },
+        {
+          "word": "latches",
+          "start_ms": 24300,
+          "end_ms": 24880
+        },
+        {
+          "word": "in",
+          "start_ms": 24880,
+          "end_ms": 25140
+        },
+        {
+          "word": "the",
+          "start_ms": 25140,
+          "end_ms": 25260
+        },
+        {
+          "word": "barn.",
+          "start_ms": 25260,
+          "end_ms": 25580
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Pull on muddy rubber boots and step outside into crisp morning air smelling faintly of sweet hay, wet soil, and dew.",
+      "start_ms": 27340,
+      "end_ms": 38740,
+      "words": [
+        {
+          "word": "Pull",
+          "start_ms": 27340,
+          "end_ms": 27440
+        },
+        {
+          "word": "on",
+          "start_ms": 27440,
+          "end_ms": 27720
+        },
+        {
+          "word": "muddy",
+          "start_ms": 27720,
+          "end_ms": 28080
+        },
+        {
+          "word": "rubber",
+          "start_ms": 28080,
+          "end_ms": 28340
+        },
+        {
+          "word": "boots",
+          "start_ms": 28340,
+          "end_ms": 28680
+        },
+        {
+          "word": "and",
+          "start_ms": 28680,
+          "end_ms": 29480
+        },
+        {
+          "word": "step",
+          "start_ms": 29500,
+          "end_ms": 29820
+        },
+        {
+          "word": "outside",
+          "start_ms": 29980,
+          "end_ms": 30460
+        },
+        {
+          "word": "into",
+          "start_ms": 30460,
+          "end_ms": 30740
+        },
+        {
+          "word": "crisp",
+          "start_ms": 30960,
+          "end_ms": 31060
+        },
+        {
+          "word": "morning",
+          "start_ms": 31060,
+          "end_ms": 31500
+        },
+        {
+          "word": "air",
+          "start_ms": 31500,
+          "end_ms": 32020
+        },
+        {
+          "word": "smelling",
+          "start_ms": 32020,
+          "end_ms": 32960
+        },
+        {
+          "word": "faintly",
+          "start_ms": 32960,
+          "end_ms": 33380
+        },
+        {
+          "word": "of",
+          "start_ms": 33380,
+          "end_ms": 33800
+        },
+        {
+          "word": "sweet",
+          "start_ms": 33800,
+          "end_ms": 34160
+        },
+        {
+          "word": "hay,",
+          "start_ms": 34160,
+          "end_ms": 34680
+        },
+        {
+          "word": "wet",
+          "start_ms": 35260,
+          "end_ms": 35320
+        },
+        {
+          "word": "soil,",
+          "start_ms": 35320,
+          "end_ms": 36000
+        },
+        {
+          "word": "and",
+          "start_ms": 36580,
+          "end_ms": 36660
+        },
+        {
+          "word": "dew.",
+          "start_ms": 36660,
+          "end_ms": 38740
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Before the farmer even pours a mug of coffee, the animals eat first—because cows, chickens, and sheep do not take Sundays off, and they certainly do not read bank-holiday calendars.",
+      "start_ms": 38740,
+      "end_ms": 51010,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 38740,
+          "end_ms": 38760
+        },
+        {
+          "word": "the",
+          "start_ms": 38740,
+          "end_ms": 38900
+        },
+        {
+          "word": "farmer",
+          "start_ms": 38900,
+          "end_ms": 39200
+        },
+        {
+          "word": "even",
+          "start_ms": 39200,
+          "end_ms": 39540
+        },
+        {
+          "word": "pours",
+          "start_ms": 39540,
+          "end_ms": 39960
+        },
+        {
+          "word": "a",
+          "start_ms": 39960,
+          "end_ms": 40080
+        },
+        {
+          "word": "mug",
+          "start_ms": 40080,
+          "end_ms": 40220
+        },
+        {
+          "word": "of",
+          "start_ms": 40220,
+          "end_ms": 40340
+        },
+        {
+          "word": "coffee,",
+          "start_ms": 40340,
+          "end_ms": 40740
+        },
+        {
+          "word": "the",
+          "start_ms": 41520,
+          "end_ms": 41620
+        },
+        {
+          "word": "animals",
+          "start_ms": 41620,
+          "end_ms": 41940
+        },
+        {
+          "word": "eat",
+          "start_ms": 41940,
+          "end_ms": 42200
+        },
+        {
+          "word": "first—because",
+          "start_ms": 42200,
+          "end_ms": 43660
+        },
+        {
+          "word": "cows,",
+          "start_ms": 43660,
+          "end_ms": 44440
+        },
+        {
+          "word": "chickens,",
+          "start_ms": 44660,
+          "end_ms": 45360
+        },
+        {
+          "word": "and",
+          "start_ms": 45760,
+          "end_ms": 45840
+        },
+        {
+          "word": "sheep",
+          "start_ms": 45840,
+          "end_ms": 46060
+        },
+        {
+          "word": "do",
+          "start_ms": 46060,
+          "end_ms": 46360
+        },
+        {
+          "word": "not",
+          "start_ms": 46360,
+          "end_ms": 46500
+        },
+        {
+          "word": "take",
+          "start_ms": 46500,
+          "end_ms": 46760
+        },
+        {
+          "word": "Sundays",
+          "start_ms": 46760,
+          "end_ms": 47000
+        },
+        {
+          "word": "off,",
+          "start_ms": 47000,
+          "end_ms": 47540
+        },
+        {
+          "word": "and",
+          "start_ms": 48260,
+          "end_ms": 48360
+        },
+        {
+          "word": "they",
+          "start_ms": 48360,
+          "end_ms": 48460
+        },
+        {
+          "word": "certainly",
+          "start_ms": 48460,
+          "end_ms": 48760
+        },
+        {
+          "word": "do",
+          "start_ms": 48760,
+          "end_ms": 49060
+        },
+        {
+          "word": "not",
+          "start_ms": 49060,
+          "end_ms": 49200
+        },
+        {
+          "word": "read",
+          "start_ms": 49200,
+          "end_ms": 49460
+        },
+        {
+          "word": "bank-holiday",
+          "start_ms": 49460,
+          "end_ms": 50260
+        },
+        {
+          "word": "calendars.",
+          "start_ms": 50260,
+          "end_ms": 51010
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Inside the warm timber hen house, wooden nest boxes hold dozens of still-warm speckled eggs waiting to be gathered carefully into wire baskets before the hens flutter out into the orchard to scratch for beetles and clover.",
+      "start_ms": 52840,
+      "end_ms": 68180,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 52840,
+          "end_ms": 52860
+        },
+        {
+          "word": "the",
+          "start_ms": 52840,
+          "end_ms": 53220
+        },
+        {
+          "word": "warm",
+          "start_ms": 53220,
+          "end_ms": 53500
+        },
+        {
+          "word": "timber",
+          "start_ms": 53500,
+          "end_ms": 53880
+        },
+        {
+          "word": "hen",
+          "start_ms": 53880,
+          "end_ms": 54360
+        },
+        {
+          "word": "house,",
+          "start_ms": 54360,
+          "end_ms": 54920
+        },
+        {
+          "word": "wooden",
+          "start_ms": 55560,
+          "end_ms": 55740
+        },
+        {
+          "word": "nest",
+          "start_ms": 55740,
+          "end_ms": 56000
+        },
+        {
+          "word": "boxes",
+          "start_ms": 56000,
+          "end_ms": 56320
+        },
+        {
+          "word": "hold",
+          "start_ms": 56320,
+          "end_ms": 56780
+        },
+        {
+          "word": "dozens",
+          "start_ms": 56780,
+          "end_ms": 57220
+        },
+        {
+          "word": "of",
+          "start_ms": 57220,
+          "end_ms": 57540
+        },
+        {
+          "word": "still-warm",
+          "start_ms": 57540,
+          "end_ms": 58380
+        },
+        {
+          "word": "speckled",
+          "start_ms": 58380,
+          "end_ms": 59120
+        },
+        {
+          "word": "eggs",
+          "start_ms": 59120,
+          "end_ms": 59360
+        },
+        {
+          "word": "waiting",
+          "start_ms": 59560,
+          "end_ms": 60220
+        },
+        {
+          "word": "to",
+          "start_ms": 60220,
+          "end_ms": 60480
+        },
+        {
+          "word": "be",
+          "start_ms": 60480,
+          "end_ms": 60600
+        },
+        {
+          "word": "gathered",
+          "start_ms": 60600,
+          "end_ms": 60940
+        },
+        {
+          "word": "carefully",
+          "start_ms": 60940,
+          "end_ms": 61380
+        },
+        {
+          "word": "into",
+          "start_ms": 61380,
+          "end_ms": 61900
+        },
+        {
+          "word": "wire",
+          "start_ms": 61900,
+          "end_ms": 62220
+        },
+        {
+          "word": "baskets",
+          "start_ms": 62220,
+          "end_ms": 62640
+        },
+        {
+          "word": "before",
+          "start_ms": 62640,
+          "end_ms": 63680
+        },
+        {
+          "word": "the",
+          "start_ms": 63680,
+          "end_ms": 63920
+        },
+        {
+          "word": "hens",
+          "start_ms": 63920,
+          "end_ms": 64320
+        },
+        {
+          "word": "flutter",
+          "start_ms": 64320,
+          "end_ms": 64720
+        },
+        {
+          "word": "out",
+          "start_ms": 64720,
+          "end_ms": 64960
+        },
+        {
+          "word": "into",
+          "start_ms": 64960,
+          "end_ms": 65180
+        },
+        {
+          "word": "the",
+          "start_ms": 65180,
+          "end_ms": 65280
+        },
+        {
+          "word": "orchard",
+          "start_ms": 65280,
+          "end_ms": 65660
+        },
+        {
+          "word": "to",
+          "start_ms": 66220,
+          "end_ms": 66320
+        },
+        {
+          "word": "scratch",
+          "start_ms": 66320,
+          "end_ms": 66600
+        },
+        {
+          "word": "for",
+          "start_ms": 66600,
+          "end_ms": 67020
+        },
+        {
+          "word": "beetles",
+          "start_ms": 67020,
+          "end_ms": 67300
+        },
+        {
+          "word": "and",
+          "start_ms": 67300,
+          "end_ms": 67680
+        },
+        {
+          "word": "clover.",
+          "start_ms": 67680,
+          "end_ms": 68180
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Across the yard, dairy cows stroll calmly into the milking parlour along a routine they know by heart, munching crushed grain while gentle rhythmic milking pumps draw fresh warm milk into chilled stainless-steel tanks.",
+      "start_ms": 69680,
+      "end_ms": 85020,
+      "words": [
+        {
+          "word": "Across",
+          "start_ms": 69680,
+          "end_ms": 69780
+        },
+        {
+          "word": "the",
+          "start_ms": 69780,
+          "end_ms": 70100
+        },
+        {
+          "word": "yard,",
+          "start_ms": 70100,
+          "end_ms": 70480
+        },
+        {
+          "word": "dairy",
+          "start_ms": 71080,
+          "end_ms": 71220
+        },
+        {
+          "word": "cows",
+          "start_ms": 71220,
+          "end_ms": 71520
+        },
+        {
+          "word": "stroll",
+          "start_ms": 71520,
+          "end_ms": 72000
+        },
+        {
+          "word": "calmly",
+          "start_ms": 72000,
+          "end_ms": 72460
+        },
+        {
+          "word": "into",
+          "start_ms": 72460,
+          "end_ms": 72920
+        },
+        {
+          "word": "the",
+          "start_ms": 72920,
+          "end_ms": 73040
+        },
+        {
+          "word": "milking",
+          "start_ms": 73040,
+          "end_ms": 73340
+        },
+        {
+          "word": "parlour",
+          "start_ms": 73340,
+          "end_ms": 73840
+        },
+        {
+          "word": "along",
+          "start_ms": 73840,
+          "end_ms": 74100
+        },
+        {
+          "word": "a",
+          "start_ms": 74100,
+          "end_ms": 74260
+        },
+        {
+          "word": "routine",
+          "start_ms": 74260,
+          "end_ms": 74500
+        },
+        {
+          "word": "they",
+          "start_ms": 74500,
+          "end_ms": 74900
+        },
+        {
+          "word": "know",
+          "start_ms": 74900,
+          "end_ms": 75080
+        },
+        {
+          "word": "by",
+          "start_ms": 75080,
+          "end_ms": 75320
+        },
+        {
+          "word": "heart,",
+          "start_ms": 75320,
+          "end_ms": 75700
+        },
+        {
+          "word": "munching",
+          "start_ms": 76640,
+          "end_ms": 76980
+        },
+        {
+          "word": "crushed",
+          "start_ms": 76980,
+          "end_ms": 77280
+        },
+        {
+          "word": "grain",
+          "start_ms": 77280,
+          "end_ms": 77740
+        },
+        {
+          "word": "while",
+          "start_ms": 77740,
+          "end_ms": 78640
+        },
+        {
+          "word": "gentle",
+          "start_ms": 78640,
+          "end_ms": 78920
+        },
+        {
+          "word": "rhythmic",
+          "start_ms": 78920,
+          "end_ms": 79720
+        },
+        {
+          "word": "milking",
+          "start_ms": 79720,
+          "end_ms": 80120
+        },
+        {
+          "word": "pumps",
+          "start_ms": 80120,
+          "end_ms": 80320
+        },
+        {
+          "word": "draw",
+          "start_ms": 80320,
+          "end_ms": 80760
+        },
+        {
+          "word": "fresh",
+          "start_ms": 80760,
+          "end_ms": 81280
+        },
+        {
+          "word": "warm",
+          "start_ms": 81280,
+          "end_ms": 81700
+        },
+        {
+          "word": "milk",
+          "start_ms": 81700,
+          "end_ms": 82100
+        },
+        {
+          "word": "into",
+          "start_ms": 82660,
+          "end_ms": 82760
+        },
+        {
+          "word": "chilled",
+          "start_ms": 82760,
+          "end_ms": 83120
+        },
+        {
+          "word": "stainless-steel",
+          "start_ms": 83120,
+          "end_ms": 84200
+        },
+        {
+          "word": "tanks.",
+          "start_ms": 84200,
+          "end_ms": 85020
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Only around seven-thirty does the farmhouse kitchen fill with the sizzle of eggs and toast—alongside the day's most important briefing: checking the hourly weather forecast.",
+      "start_ms": 86560,
+      "end_ms": 97060,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 86560,
+          "end_ms": 86800
+        },
+        {
+          "word": "around",
+          "start_ms": 86800,
+          "end_ms": 87000
+        },
+        {
+          "word": "seven-thirty",
+          "start_ms": 87000,
+          "end_ms": 87600
+        },
+        {
+          "word": "does",
+          "start_ms": 88560,
+          "end_ms": 88660
+        },
+        {
+          "word": "the",
+          "start_ms": 88660,
+          "end_ms": 88780
+        },
+        {
+          "word": "farmhouse",
+          "start_ms": 88780,
+          "end_ms": 89240
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 89440,
+          "end_ms": 89540
+        },
+        {
+          "word": "fill",
+          "start_ms": 89540,
+          "end_ms": 89960
+        },
+        {
+          "word": "with",
+          "start_ms": 89960,
+          "end_ms": 90300
+        },
+        {
+          "word": "the",
+          "start_ms": 90300,
+          "end_ms": 90400
+        },
+        {
+          "word": "sizzle",
+          "start_ms": 90400,
+          "end_ms": 90820
+        },
+        {
+          "word": "of",
+          "start_ms": 90820,
+          "end_ms": 91000
+        },
+        {
+          "word": "eggs",
+          "start_ms": 91000,
+          "end_ms": 91200
+        },
+        {
+          "word": "and",
+          "start_ms": 91200,
+          "end_ms": 91480
+        },
+        {
+          "word": "toast—alongside",
+          "start_ms": 91480,
+          "end_ms": 93320
+        },
+        {
+          "word": "the",
+          "start_ms": 93320,
+          "end_ms": 93500
+        },
+        {
+          "word": "day's",
+          "start_ms": 93500,
+          "end_ms": 93780
+        },
+        {
+          "word": "most",
+          "start_ms": 93780,
+          "end_ms": 93940
+        },
+        {
+          "word": "important",
+          "start_ms": 93940,
+          "end_ms": 94400
+        },
+        {
+          "word": "briefing:",
+          "start_ms": 94960,
+          "end_ms": 95760
+        },
+        {
+          "word": "checking",
+          "start_ms": 95760,
+          "end_ms": 95860
+        },
+        {
+          "word": "the",
+          "start_ms": 95860,
+          "end_ms": 96140
+        },
+        {
+          "word": "hourly",
+          "start_ms": 96140,
+          "end_ms": 96460
+        },
+        {
+          "word": "weather",
+          "start_ms": 96460,
+          "end_ms": 96960
+        },
+        {
+          "word": "forecast.",
+          "start_ms": 96960,
+          "end_ms": 97060
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "On a farm, the sky is the real boss.",
+      "start_ms": 98940,
+      "end_ms": 102060,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 98940,
+          "end_ms": 99040
+        },
+        {
+          "word": "a",
+          "start_ms": 99040,
+          "end_ms": 99120
+        },
+        {
+          "word": "farm,",
+          "start_ms": 99120,
+          "end_ms": 99370
+        },
+        {
+          "word": "the",
+          "start_ms": 100180,
+          "end_ms": 100280
+        },
+        {
+          "word": "sky",
+          "start_ms": 100280,
+          "end_ms": 100540
+        },
+        {
+          "word": "is",
+          "start_ms": 100540,
+          "end_ms": 101140
+        },
+        {
+          "word": "the",
+          "start_ms": 101140,
+          "end_ms": 101240
+        },
+        {
+          "word": "real",
+          "start_ms": 101240,
+          "end_ms": 101420
+        },
+        {
+          "word": "boss.",
+          "start_ms": 101420,
+          "end_ms": 102060
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "A surprise afternoon thunderstorm decides whether hay must be baled immediately at nine, or whether outdoor seeding waits until Thursday while everyone shifts into the workshop to repair a stubborn tractor belt.",
+      "start_ms": 103160,
+      "end_ms": 115180,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 103160,
+          "end_ms": 103260
+        },
+        {
+          "word": "surprise",
+          "start_ms": 103260,
+          "end_ms": 103560
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 103560,
+          "end_ms": 104260
+        },
+        {
+          "word": "thunderstorm",
+          "start_ms": 104260,
+          "end_ms": 104900
+        },
+        {
+          "word": "decides",
+          "start_ms": 104900,
+          "end_ms": 105180
+        },
+        {
+          "word": "whether",
+          "start_ms": 105180,
+          "end_ms": 105720
+        },
+        {
+          "word": "hay",
+          "start_ms": 105720,
+          "end_ms": 106000
+        },
+        {
+          "word": "must",
+          "start_ms": 106000,
+          "end_ms": 106260
+        },
+        {
+          "word": "be",
+          "start_ms": 106260,
+          "end_ms": 106440
+        },
+        {
+          "word": "baled",
+          "start_ms": 106440,
+          "end_ms": 106740
+        },
+        {
+          "word": "immediately",
+          "start_ms": 106740,
+          "end_ms": 107040
+        },
+        {
+          "word": "at",
+          "start_ms": 107040,
+          "end_ms": 107460
+        },
+        {
+          "word": "nine,",
+          "start_ms": 107460,
+          "end_ms": 107900
+        },
+        {
+          "word": "or",
+          "start_ms": 108560,
+          "end_ms": 108680
+        },
+        {
+          "word": "whether",
+          "start_ms": 108680,
+          "end_ms": 108860
+        },
+        {
+          "word": "outdoor",
+          "start_ms": 108860,
+          "end_ms": 109140
+        },
+        {
+          "word": "seeding",
+          "start_ms": 109140,
+          "end_ms": 109860
+        },
+        {
+          "word": "waits",
+          "start_ms": 109860,
+          "end_ms": 110080
+        },
+        {
+          "word": "until",
+          "start_ms": 110080,
+          "end_ms": 110340
+        },
+        {
+          "word": "Thursday",
+          "start_ms": 110340,
+          "end_ms": 110760
+        },
+        {
+          "word": "while",
+          "start_ms": 110760,
+          "end_ms": 111680
+        },
+        {
+          "word": "everyone",
+          "start_ms": 111680,
+          "end_ms": 111960
+        },
+        {
+          "word": "shifts",
+          "start_ms": 111960,
+          "end_ms": 112300
+        },
+        {
+          "word": "into",
+          "start_ms": 112300,
+          "end_ms": 112660
+        },
+        {
+          "word": "the",
+          "start_ms": 112660,
+          "end_ms": 112800
+        },
+        {
+          "word": "workshop",
+          "start_ms": 112800,
+          "end_ms": 113120
+        },
+        {
+          "word": "to",
+          "start_ms": 113120,
+          "end_ms": 113760
+        },
+        {
+          "word": "repair",
+          "start_ms": 113780,
+          "end_ms": 113980
+        },
+        {
+          "word": "a",
+          "start_ms": 113980,
+          "end_ms": 114180
+        },
+        {
+          "word": "stubborn",
+          "start_ms": 114180,
+          "end_ms": 114480
+        },
+        {
+          "word": "tractor",
+          "start_ms": 114480,
+          "end_ms": 114880
+        },
+        {
+          "word": "belt.",
+          "start_ms": 114880,
+          "end_ms": 115180
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "By nine o'clock, morning work fans out across the fields.",
+      "start_ms": 116760,
+      "end_ms": 120730,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 116760,
+          "end_ms": 116860
+        },
+        {
+          "word": "nine",
+          "start_ms": 116860,
+          "end_ms": 117060
+        },
+        {
+          "word": "o'clock,",
+          "start_ms": 117060,
+          "end_ms": 117260
+        },
+        {
+          "word": "morning",
+          "start_ms": 118340,
+          "end_ms": 118540
+        },
+        {
+          "word": "work",
+          "start_ms": 118540,
+          "end_ms": 118800
+        },
+        {
+          "word": "fans",
+          "start_ms": 119160,
+          "end_ms": 119240
+        },
+        {
+          "word": "out",
+          "start_ms": 119240,
+          "end_ms": 119560
+        },
+        {
+          "word": "across",
+          "start_ms": 119560,
+          "end_ms": 119800
+        },
+        {
+          "word": "the",
+          "start_ms": 119800,
+          "end_ms": 120080
+        },
+        {
+          "word": "fields.",
+          "start_ms": 120080,
+          "end_ms": 120730
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "In the vegetable rows, cool early hours are golden for harvesting crisp lettuce, plump tomatoes, and snap peas while leaves still hold overnight moisture—pick leafy greens under blazing two-o'clock sun and they wilt within minutes.",
+      "start_ms": 121780,
+      "end_ms": 137760,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 121780,
+          "end_ms": 121800
+        },
+        {
+          "word": "the",
+          "start_ms": 121780,
+          "end_ms": 121880
+        },
+        {
+          "word": "vegetable",
+          "start_ms": 121880,
+          "end_ms": 122120
+        },
+        {
+          "word": "rows,",
+          "start_ms": 122120,
+          "end_ms": 122600
+        },
+        {
+          "word": "cool",
+          "start_ms": 123460,
+          "end_ms": 123520
+        },
+        {
+          "word": "early",
+          "start_ms": 123520,
+          "end_ms": 123960
+        },
+        {
+          "word": "hours",
+          "start_ms": 123960,
+          "end_ms": 124580
+        },
+        {
+          "word": "are",
+          "start_ms": 124580,
+          "end_ms": 124880
+        },
+        {
+          "word": "golden",
+          "start_ms": 124880,
+          "end_ms": 125260
+        },
+        {
+          "word": "for",
+          "start_ms": 125260,
+          "end_ms": 125680
+        },
+        {
+          "word": "harvesting",
+          "start_ms": 125680,
+          "end_ms": 126020
+        },
+        {
+          "word": "crisp",
+          "start_ms": 126020,
+          "end_ms": 126520
+        },
+        {
+          "word": "lettuce,",
+          "start_ms": 126520,
+          "end_ms": 127200
+        },
+        {
+          "word": "plump",
+          "start_ms": 127640,
+          "end_ms": 127800
+        },
+        {
+          "word": "tomatoes,",
+          "start_ms": 127800,
+          "end_ms": 128520
+        },
+        {
+          "word": "and",
+          "start_ms": 128960,
+          "end_ms": 129060
+        },
+        {
+          "word": "snap",
+          "start_ms": 129060,
+          "end_ms": 129380
+        },
+        {
+          "word": "peas",
+          "start_ms": 129380,
+          "end_ms": 129700
+        },
+        {
+          "word": "while",
+          "start_ms": 129700,
+          "end_ms": 130000
+        },
+        {
+          "word": "leaves",
+          "start_ms": 130000,
+          "end_ms": 130260
+        },
+        {
+          "word": "still",
+          "start_ms": 130260,
+          "end_ms": 130700
+        },
+        {
+          "word": "hold",
+          "start_ms": 130700,
+          "end_ms": 131100
+        },
+        {
+          "word": "overnight",
+          "start_ms": 131100,
+          "end_ms": 131460
+        },
+        {
+          "word": "moisture—pick",
+          "start_ms": 132750,
+          "end_ms": 133600
+        },
+        {
+          "word": "leafy",
+          "start_ms": 133600,
+          "end_ms": 133980
+        },
+        {
+          "word": "greens",
+          "start_ms": 133980,
+          "end_ms": 134160
+        },
+        {
+          "word": "under",
+          "start_ms": 134160,
+          "end_ms": 134480
+        },
+        {
+          "word": "blazing",
+          "start_ms": 134480,
+          "end_ms": 134820
+        },
+        {
+          "word": "two-o'clock",
+          "start_ms": 134820,
+          "end_ms": 135600
+        },
+        {
+          "word": "sun",
+          "start_ms": 135600,
+          "end_ms": 135900
+        },
+        {
+          "word": "and",
+          "start_ms": 136580,
+          "end_ms": 136680
+        },
+        {
+          "word": "they",
+          "start_ms": 136680,
+          "end_ms": 136780
+        },
+        {
+          "word": "wilt",
+          "start_ms": 136780,
+          "end_ms": 137060
+        },
+        {
+          "word": "within",
+          "start_ms": 137060,
+          "end_ms": 137260
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 137260,
+          "end_ms": 137760
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Hands move swiftly, sorting bruised fruit into a separate crate for jam or pig feed so nothing goes to waste.",
+      "start_ms": 139080,
+      "end_ms": 146000,
+      "words": [
+        {
+          "word": "Hands",
+          "start_ms": 139080,
+          "end_ms": 139200
+        },
+        {
+          "word": "move",
+          "start_ms": 139200,
+          "end_ms": 139480
+        },
+        {
+          "word": "swiftly,",
+          "start_ms": 139480,
+          "end_ms": 140180
+        },
+        {
+          "word": "sorting",
+          "start_ms": 140880,
+          "end_ms": 140960
+        },
+        {
+          "word": "bruised",
+          "start_ms": 140960,
+          "end_ms": 141200
+        },
+        {
+          "word": "fruit",
+          "start_ms": 141200,
+          "end_ms": 141620
+        },
+        {
+          "word": "into",
+          "start_ms": 141620,
+          "end_ms": 141860
+        },
+        {
+          "word": "a",
+          "start_ms": 141860,
+          "end_ms": 142020
+        },
+        {
+          "word": "separate",
+          "start_ms": 142240,
+          "end_ms": 142340
+        },
+        {
+          "word": "crate",
+          "start_ms": 142340,
+          "end_ms": 142600
+        },
+        {
+          "word": "for",
+          "start_ms": 142600,
+          "end_ms": 142860
+        },
+        {
+          "word": "jam",
+          "start_ms": 142860,
+          "end_ms": 143060
+        },
+        {
+          "word": "or",
+          "start_ms": 143060,
+          "end_ms": 143580
+        },
+        {
+          "word": "pig",
+          "start_ms": 143580,
+          "end_ms": 143760
+        },
+        {
+          "word": "feed",
+          "start_ms": 143760,
+          "end_ms": 144020
+        },
+        {
+          "word": "so",
+          "start_ms": 144020,
+          "end_ms": 144380
+        },
+        {
+          "word": "nothing",
+          "start_ms": 144380,
+          "end_ms": 144660
+        },
+        {
+          "word": "goes",
+          "start_ms": 144660,
+          "end_ms": 145020
+        },
+        {
+          "word": "to",
+          "start_ms": 145020,
+          "end_ms": 145300
+        },
+        {
+          "word": "waste.",
+          "start_ms": 145300,
+          "end_ms": 146000
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Further down the lane, the farmer walks the perimeter of the wheat field and pastures, reading tiny clues invisible to casual visitors: pale yellow streaks on corn leaves hinting at low nitrogen, fresh hoofprints near a sagging wire fence that needs tightening before curious calves wander into the lane, or clusters of ladybirds proving natural predators are keeping aphids in check without chemical sprays.",
+      "start_ms": 146860,
+      "end_ms": 175410,
+      "words": [
+        {
+          "word": "Further",
+          "start_ms": 146860,
+          "end_ms": 146880
+        },
+        {
+          "word": "down",
+          "start_ms": 146860,
+          "end_ms": 147180
+        },
+        {
+          "word": "the",
+          "start_ms": 147180,
+          "end_ms": 147440
+        },
+        {
+          "word": "lane,",
+          "start_ms": 147440,
+          "end_ms": 147740
+        },
+        {
+          "word": "the",
+          "start_ms": 148260,
+          "end_ms": 148360
+        },
+        {
+          "word": "farmer",
+          "start_ms": 148360,
+          "end_ms": 148560
+        },
+        {
+          "word": "walks",
+          "start_ms": 148560,
+          "end_ms": 149020
+        },
+        {
+          "word": "the",
+          "start_ms": 149200,
+          "end_ms": 149380
+        },
+        {
+          "word": "perimeter",
+          "start_ms": 149500,
+          "end_ms": 149640
+        },
+        {
+          "word": "of",
+          "start_ms": 149640,
+          "end_ms": 150100
+        },
+        {
+          "word": "the",
+          "start_ms": 150120,
+          "end_ms": 150220
+        },
+        {
+          "word": "wheat",
+          "start_ms": 150220,
+          "end_ms": 150380
+        },
+        {
+          "word": "field",
+          "start_ms": 150380,
+          "end_ms": 150800
+        },
+        {
+          "word": "and",
+          "start_ms": 150800,
+          "end_ms": 151080
+        },
+        {
+          "word": "pastures,",
+          "start_ms": 151080,
+          "end_ms": 151580
+        },
+        {
+          "word": "reading",
+          "start_ms": 152440,
+          "end_ms": 152580
+        },
+        {
+          "word": "tiny",
+          "start_ms": 152580,
+          "end_ms": 153100
+        },
+        {
+          "word": "clues",
+          "start_ms": 153100,
+          "end_ms": 153680
+        },
+        {
+          "word": "invisible",
+          "start_ms": 153680,
+          "end_ms": 154300
+        },
+        {
+          "word": "to",
+          "start_ms": 154300,
+          "end_ms": 154740
+        },
+        {
+          "word": "casual",
+          "start_ms": 154880,
+          "end_ms": 154980
+        },
+        {
+          "word": "visitors:",
+          "start_ms": 154980,
+          "end_ms": 155540
+        },
+        {
+          "word": "pale",
+          "start_ms": 156800,
+          "end_ms": 156820
+        },
+        {
+          "word": "yellow",
+          "start_ms": 156800,
+          "end_ms": 157160
+        },
+        {
+          "word": "streaks",
+          "start_ms": 157160,
+          "end_ms": 157540
+        },
+        {
+          "word": "on",
+          "start_ms": 157540,
+          "end_ms": 157940
+        },
+        {
+          "word": "corn",
+          "start_ms": 157940,
+          "end_ms": 158260
+        },
+        {
+          "word": "leaves",
+          "start_ms": 158260,
+          "end_ms": 158660
+        },
+        {
+          "word": "hinting",
+          "start_ms": 158660,
+          "end_ms": 159240
+        },
+        {
+          "word": "at",
+          "start_ms": 159240,
+          "end_ms": 159320
+        },
+        {
+          "word": "low",
+          "start_ms": 159320,
+          "end_ms": 159500
+        },
+        {
+          "word": "nitrogen,",
+          "start_ms": 159500,
+          "end_ms": 160260
+        },
+        {
+          "word": "fresh",
+          "start_ms": 161240,
+          "end_ms": 161260
+        },
+        {
+          "word": "hoofprints",
+          "start_ms": 161240,
+          "end_ms": 161780
+        },
+        {
+          "word": "near",
+          "start_ms": 161780,
+          "end_ms": 162240
+        },
+        {
+          "word": "a",
+          "start_ms": 162240,
+          "end_ms": 162380
+        },
+        {
+          "word": "sagging",
+          "start_ms": 162380,
+          "end_ms": 162800
+        },
+        {
+          "word": "wire",
+          "start_ms": 162800,
+          "end_ms": 163120
+        },
+        {
+          "word": "fence",
+          "start_ms": 163120,
+          "end_ms": 163600
+        },
+        {
+          "word": "that",
+          "start_ms": 163600,
+          "end_ms": 163960
+        },
+        {
+          "word": "needs",
+          "start_ms": 163960,
+          "end_ms": 164120
+        },
+        {
+          "word": "tightening",
+          "start_ms": 164120,
+          "end_ms": 164480
+        },
+        {
+          "word": "before",
+          "start_ms": 164480,
+          "end_ms": 165280
+        },
+        {
+          "word": "curious",
+          "start_ms": 165280,
+          "end_ms": 165800
+        },
+        {
+          "word": "calves",
+          "start_ms": 165800,
+          "end_ms": 166180
+        },
+        {
+          "word": "wander",
+          "start_ms": 166180,
+          "end_ms": 166580
+        },
+        {
+          "word": "into",
+          "start_ms": 166580,
+          "end_ms": 166940
+        },
+        {
+          "word": "the",
+          "start_ms": 166940,
+          "end_ms": 167060
+        },
+        {
+          "word": "lane,",
+          "start_ms": 167060,
+          "end_ms": 167440
+        },
+        {
+          "word": "or",
+          "start_ms": 168460,
+          "end_ms": 168560
+        },
+        {
+          "word": "clusters",
+          "start_ms": 168560,
+          "end_ms": 168840
+        },
+        {
+          "word": "of",
+          "start_ms": 168840,
+          "end_ms": 169220
+        },
+        {
+          "word": "ladybirds",
+          "start_ms": 169220,
+          "end_ms": 169700
+        },
+        {
+          "word": "proving",
+          "start_ms": 169700,
+          "end_ms": 170620
+        },
+        {
+          "word": "natural",
+          "start_ms": 170620,
+          "end_ms": 171040
+        },
+        {
+          "word": "predators",
+          "start_ms": 171040,
+          "end_ms": 171480
+        },
+        {
+          "word": "are",
+          "start_ms": 171480,
+          "end_ms": 171940
+        },
+        {
+          "word": "keeping",
+          "start_ms": 171940,
+          "end_ms": 172140
+        },
+        {
+          "word": "aphids",
+          "start_ms": 172140,
+          "end_ms": 172820
+        },
+        {
+          "word": "in",
+          "start_ms": 172820,
+          "end_ms": 172940
+        },
+        {
+          "word": "check",
+          "start_ms": 172940,
+          "end_ms": 173160
+        },
+        {
+          "word": "without",
+          "start_ms": 173160,
+          "end_ms": 173820
+        },
+        {
+          "word": "chemical",
+          "start_ms": 173820,
+          "end_ms": 174260
+        },
+        {
+          "word": "sprays.",
+          "start_ms": 174260,
+          "end_ms": 175410
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 7,
+      "text": "Midday brings a hearty, unhurried lunch at the long wooden table—often followed by twenty minutes of quiet rest while the sun sits highest and even the sheepdog stretches out asleep beneath the shady oak tree.",
+      "start_ms": 176500,
+      "end_ms": 190320,
+      "words": [
+        {
+          "word": "Midday",
+          "start_ms": 176500,
+          "end_ms": 176800
+        },
+        {
+          "word": "brings",
+          "start_ms": 176800,
+          "end_ms": 177260
+        },
+        {
+          "word": "a",
+          "start_ms": 177260,
+          "end_ms": 177500
+        },
+        {
+          "word": "hearty,",
+          "start_ms": 177500,
+          "end_ms": 178160
+        },
+        {
+          "word": "unhurried",
+          "start_ms": 178200,
+          "end_ms": 178700
+        },
+        {
+          "word": "lunch",
+          "start_ms": 178700,
+          "end_ms": 178940
+        },
+        {
+          "word": "at",
+          "start_ms": 179120,
+          "end_ms": 179300
+        },
+        {
+          "word": "the",
+          "start_ms": 179300,
+          "end_ms": 179400
+        },
+        {
+          "word": "long",
+          "start_ms": 179400,
+          "end_ms": 179640
+        },
+        {
+          "word": "wooden",
+          "start_ms": 179640,
+          "end_ms": 179980
+        },
+        {
+          "word": "table—often",
+          "start_ms": 179980,
+          "end_ms": 180580
+        },
+        {
+          "word": "followed",
+          "start_ms": 181480,
+          "end_ms": 181900
+        },
+        {
+          "word": "by",
+          "start_ms": 181900,
+          "end_ms": 182200
+        },
+        {
+          "word": "twenty",
+          "start_ms": 182200,
+          "end_ms": 182620
+        },
+        {
+          "word": "minutes",
+          "start_ms": 182620,
+          "end_ms": 183000
+        },
+        {
+          "word": "of",
+          "start_ms": 183000,
+          "end_ms": 183260
+        },
+        {
+          "word": "quiet",
+          "start_ms": 183260,
+          "end_ms": 183580
+        },
+        {
+          "word": "rest",
+          "start_ms": 183580,
+          "end_ms": 184000
+        },
+        {
+          "word": "while",
+          "start_ms": 184700,
+          "end_ms": 184800
+        },
+        {
+          "word": "the",
+          "start_ms": 184800,
+          "end_ms": 184920
+        },
+        {
+          "word": "sun",
+          "start_ms": 184920,
+          "end_ms": 185120
+        },
+        {
+          "word": "sits",
+          "start_ms": 185120,
+          "end_ms": 185500
+        },
+        {
+          "word": "highest",
+          "start_ms": 185500,
+          "end_ms": 185860
+        },
+        {
+          "word": "and",
+          "start_ms": 185860,
+          "end_ms": 186640
+        },
+        {
+          "word": "even",
+          "start_ms": 186640,
+          "end_ms": 186880
+        },
+        {
+          "word": "the",
+          "start_ms": 186880,
+          "end_ms": 187060
+        },
+        {
+          "word": "sheepdog",
+          "start_ms": 187060,
+          "end_ms": 187620
+        },
+        {
+          "word": "stretches",
+          "start_ms": 187620,
+          "end_ms": 188000
+        },
+        {
+          "word": "out",
+          "start_ms": 188000,
+          "end_ms": 188380
+        },
+        {
+          "word": "asleep",
+          "start_ms": 188380,
+          "end_ms": 188680
+        },
+        {
+          "word": "beneath",
+          "start_ms": 188680,
+          "end_ms": 189200
+        },
+        {
+          "word": "the",
+          "start_ms": 189200,
+          "end_ms": 189480
+        },
+        {
+          "word": "shady",
+          "start_ms": 189480,
+          "end_ms": 189720
+        },
+        {
+          "word": "oak",
+          "start_ms": 189720,
+          "end_ms": 190020
+        },
+        {
+          "word": "tree.",
+          "start_ms": 190020,
+          "end_ms": 190320
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 8,
+      "text": "Afternoon shifts into steady maintenance and planning.",
+      "start_ms": 191980,
+      "end_ms": 194780,
+      "words": [
+        {
+          "word": "Afternoon",
+          "start_ms": 191980,
+          "end_ms": 192400
+        },
+        {
+          "word": "shifts",
+          "start_ms": 192400,
+          "end_ms": 192860
+        },
+        {
+          "word": "into",
+          "start_ms": 192860,
+          "end_ms": 193200
+        },
+        {
+          "word": "steady",
+          "start_ms": 193200,
+          "end_ms": 193460
+        },
+        {
+          "word": "maintenance",
+          "start_ms": 193460,
+          "end_ms": 193900
+        },
+        {
+          "word": "and",
+          "start_ms": 193900,
+          "end_ms": 194300
+        },
+        {
+          "word": "planning.",
+          "start_ms": 194300,
+          "end_ms": 194780
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 8,
+      "text": "Crates of fresh produce are weighed and loaded for tomorrow's local market; drip-irrigation lines in the greenhouse get flushed clean; compost heaps are turned with a tractor fork so warm microbes keep turning straw and manure into dark, crumbly black gold for next spring's soil.",
+      "start_ms": 195820,
+      "end_ms": 213020,
+      "words": [
+        {
+          "word": "Crates",
+          "start_ms": 195820,
+          "end_ms": 195920
+        },
+        {
+          "word": "of",
+          "start_ms": 195920,
+          "end_ms": 196120
+        },
+        {
+          "word": "fresh",
+          "start_ms": 196120,
+          "end_ms": 196340
+        },
+        {
+          "word": "produce",
+          "start_ms": 196340,
+          "end_ms": 196800
+        },
+        {
+          "word": "are",
+          "start_ms": 196800,
+          "end_ms": 197100
+        },
+        {
+          "word": "weighed",
+          "start_ms": 197100,
+          "end_ms": 197340
+        },
+        {
+          "word": "and",
+          "start_ms": 197340,
+          "end_ms": 197640
+        },
+        {
+          "word": "loaded",
+          "start_ms": 197640,
+          "end_ms": 197840
+        },
+        {
+          "word": "for",
+          "start_ms": 197840,
+          "end_ms": 198140
+        },
+        {
+          "word": "tomorrow's",
+          "start_ms": 198240,
+          "end_ms": 198680
+        },
+        {
+          "word": "local",
+          "start_ms": 198680,
+          "end_ms": 198860
+        },
+        {
+          "word": "market;",
+          "start_ms": 198860,
+          "end_ms": 200120
+        },
+        {
+          "word": "drip-irrigation",
+          "start_ms": 200180,
+          "end_ms": 200760
+        },
+        {
+          "word": "lines",
+          "start_ms": 200760,
+          "end_ms": 201080
+        },
+        {
+          "word": "in",
+          "start_ms": 201080,
+          "end_ms": 201340
+        },
+        {
+          "word": "the",
+          "start_ms": 201340,
+          "end_ms": 201440
+        },
+        {
+          "word": "greenhouse",
+          "start_ms": 201440,
+          "end_ms": 201700
+        },
+        {
+          "word": "get",
+          "start_ms": 201700,
+          "end_ms": 202120
+        },
+        {
+          "word": "flushed",
+          "start_ms": 202120,
+          "end_ms": 202320
+        },
+        {
+          "word": "clean;",
+          "start_ms": 202320,
+          "end_ms": 204260
+        },
+        {
+          "word": "compost",
+          "start_ms": 204260,
+          "end_ms": 204280
+        },
+        {
+          "word": "heaps",
+          "start_ms": 204260,
+          "end_ms": 204680
+        },
+        {
+          "word": "are",
+          "start_ms": 204680,
+          "end_ms": 204800
+        },
+        {
+          "word": "turned",
+          "start_ms": 204800,
+          "end_ms": 205120
+        },
+        {
+          "word": "with",
+          "start_ms": 205120,
+          "end_ms": 205400
+        },
+        {
+          "word": "a",
+          "start_ms": 205400,
+          "end_ms": 205480
+        },
+        {
+          "word": "tractor",
+          "start_ms": 205480,
+          "end_ms": 205700
+        },
+        {
+          "word": "fork",
+          "start_ms": 205700,
+          "end_ms": 206020
+        },
+        {
+          "word": "so",
+          "start_ms": 206640,
+          "end_ms": 206740
+        },
+        {
+          "word": "warm",
+          "start_ms": 206740,
+          "end_ms": 207060
+        },
+        {
+          "word": "microbes",
+          "start_ms": 207060,
+          "end_ms": 207360
+        },
+        {
+          "word": "keep",
+          "start_ms": 207360,
+          "end_ms": 208000
+        },
+        {
+          "word": "turning",
+          "start_ms": 208000,
+          "end_ms": 208300
+        },
+        {
+          "word": "straw",
+          "start_ms": 208300,
+          "end_ms": 208760
+        },
+        {
+          "word": "and",
+          "start_ms": 208880,
+          "end_ms": 209140
+        },
+        {
+          "word": "manure",
+          "start_ms": 209140,
+          "end_ms": 209380
+        },
+        {
+          "word": "into",
+          "start_ms": 209380,
+          "end_ms": 209820
+        },
+        {
+          "word": "dark,",
+          "start_ms": 209820,
+          "end_ms": 210260
+        },
+        {
+          "word": "crumbly",
+          "start_ms": 210620,
+          "end_ms": 210900
+        },
+        {
+          "word": "black",
+          "start_ms": 210900,
+          "end_ms": 211280
+        },
+        {
+          "word": "gold",
+          "start_ms": 211460,
+          "end_ms": 211640
+        },
+        {
+          "word": "for",
+          "start_ms": 211640,
+          "end_ms": 212000
+        },
+        {
+          "word": "next",
+          "start_ms": 212000,
+          "end_ms": 212160
+        },
+        {
+          "word": "spring's",
+          "start_ms": 212160,
+          "end_ms": 212680
+        },
+        {
+          "word": "soil.",
+          "start_ms": 212680,
+          "end_ms": 213020
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 9,
+      "text": "Around five o'clock, the long golden shadows signal the evening loop: a second calm milking in the parlour, fresh water troughs checked across the pastures, and counting every single duck and hen back inside the coop before locking the latches tightly against midnight foxes.",
+      "start_ms": 214280,
+      "end_ms": 232540,
+      "words": [
+        {
+          "word": "Around",
+          "start_ms": 214280,
+          "end_ms": 214380
+        },
+        {
+          "word": "five",
+          "start_ms": 214380,
+          "end_ms": 214860
+        },
+        {
+          "word": "o'clock,",
+          "start_ms": 214860,
+          "end_ms": 216000
+        },
+        {
+          "word": "the",
+          "start_ms": 216000,
+          "end_ms": 216040
+        },
+        {
+          "word": "long",
+          "start_ms": 216040,
+          "end_ms": 216240
+        },
+        {
+          "word": "golden",
+          "start_ms": 216240,
+          "end_ms": 216720
+        },
+        {
+          "word": "shadows",
+          "start_ms": 216720,
+          "end_ms": 217060
+        },
+        {
+          "word": "signal",
+          "start_ms": 217060,
+          "end_ms": 217840
+        },
+        {
+          "word": "the",
+          "start_ms": 217840,
+          "end_ms": 218120
+        },
+        {
+          "word": "evening",
+          "start_ms": 218120,
+          "end_ms": 218400
+        },
+        {
+          "word": "loop:",
+          "start_ms": 218400,
+          "end_ms": 218820
+        },
+        {
+          "word": "a",
+          "start_ms": 219820,
+          "end_ms": 219920
+        },
+        {
+          "word": "second",
+          "start_ms": 219920,
+          "end_ms": 220200
+        },
+        {
+          "word": "calm",
+          "start_ms": 220200,
+          "end_ms": 220540
+        },
+        {
+          "word": "milking",
+          "start_ms": 220540,
+          "end_ms": 221000
+        },
+        {
+          "word": "in",
+          "start_ms": 221000,
+          "end_ms": 221160
+        },
+        {
+          "word": "the",
+          "start_ms": 221160,
+          "end_ms": 221240
+        },
+        {
+          "word": "parlour,",
+          "start_ms": 221240,
+          "end_ms": 221700
+        },
+        {
+          "word": "fresh",
+          "start_ms": 222480,
+          "end_ms": 222600
+        },
+        {
+          "word": "water",
+          "start_ms": 222600,
+          "end_ms": 222880
+        },
+        {
+          "word": "troughs",
+          "start_ms": 222880,
+          "end_ms": 223460
+        },
+        {
+          "word": "checked",
+          "start_ms": 223460,
+          "end_ms": 223640
+        },
+        {
+          "word": "across",
+          "start_ms": 223640,
+          "end_ms": 224000
+        },
+        {
+          "word": "the",
+          "start_ms": 224000,
+          "end_ms": 224280
+        },
+        {
+          "word": "pastures,",
+          "start_ms": 224280,
+          "end_ms": 224380
+        },
+        {
+          "word": "and",
+          "start_ms": 225380,
+          "end_ms": 225480
+        },
+        {
+          "word": "counting",
+          "start_ms": 225480,
+          "end_ms": 225680
+        },
+        {
+          "word": "every",
+          "start_ms": 225680,
+          "end_ms": 226200
+        },
+        {
+          "word": "single",
+          "start_ms": 226200,
+          "end_ms": 226660
+        },
+        {
+          "word": "duck",
+          "start_ms": 226660,
+          "end_ms": 227000
+        },
+        {
+          "word": "and",
+          "start_ms": 227000,
+          "end_ms": 227280
+        },
+        {
+          "word": "hen",
+          "start_ms": 227280,
+          "end_ms": 227480
+        },
+        {
+          "word": "back",
+          "start_ms": 227480,
+          "end_ms": 227860
+        },
+        {
+          "word": "inside",
+          "start_ms": 227860,
+          "end_ms": 228240
+        },
+        {
+          "word": "the",
+          "start_ms": 228240,
+          "end_ms": 228580
+        },
+        {
+          "word": "coop",
+          "start_ms": 228580,
+          "end_ms": 228880
+        },
+        {
+          "word": "before",
+          "start_ms": 229320,
+          "end_ms": 229460
+        },
+        {
+          "word": "locking",
+          "start_ms": 229460,
+          "end_ms": 229780
+        },
+        {
+          "word": "the",
+          "start_ms": 229780,
+          "end_ms": 230060
+        },
+        {
+          "word": "latches",
+          "start_ms": 230060,
+          "end_ms": 230420
+        },
+        {
+          "word": "tightly",
+          "start_ms": 230420,
+          "end_ms": 230780
+        },
+        {
+          "word": "against",
+          "start_ms": 230780,
+          "end_ms": 231360
+        },
+        {
+          "word": "midnight",
+          "start_ms": 231360,
+          "end_ms": 231700
+        },
+        {
+          "word": "foxes.",
+          "start_ms": 231700,
+          "end_ms": 232540
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 10,
+      "text": "Technology sits quietly alongside timeless mud and hay on modern farms too.",
+      "start_ms": 233660,
+      "end_ms": 238560,
+      "words": [
+        {
+          "word": "Technology",
+          "start_ms": 233660,
+          "end_ms": 233900
+        },
+        {
+          "word": "sits",
+          "start_ms": 233900,
+          "end_ms": 234400
+        },
+        {
+          "word": "quietly",
+          "start_ms": 234400,
+          "end_ms": 234840
+        },
+        {
+          "word": "alongside",
+          "start_ms": 234840,
+          "end_ms": 235440
+        },
+        {
+          "word": "timeless",
+          "start_ms": 235530,
+          "end_ms": 236280
+        },
+        {
+          "word": "mud",
+          "start_ms": 236280,
+          "end_ms": 236700
+        },
+        {
+          "word": "and",
+          "start_ms": 236700,
+          "end_ms": 236980
+        },
+        {
+          "word": "hay",
+          "start_ms": 236980,
+          "end_ms": 237200
+        },
+        {
+          "word": "on",
+          "start_ms": 237200,
+          "end_ms": 237460
+        },
+        {
+          "word": "modern",
+          "start_ms": 237460,
+          "end_ms": 237680
+        },
+        {
+          "word": "farms",
+          "start_ms": 237680,
+          "end_ms": 237980
+        },
+        {
+          "word": "too.",
+          "start_ms": 237980,
+          "end_ms": 238560
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 10,
+      "text": "Soil moisture probes tucked between tomato rows send alerts to the farmer's phone before roots dry out, solar panels gleaming on the barn roof power the milk chillers, and simple digital notebooks track which pasture yielded the sweetest grass last summer.",
+      "start_ms": 239500,
+      "end_ms": 254320,
+      "words": [
+        {
+          "word": "Soil",
+          "start_ms": 239500,
+          "end_ms": 239780
+        },
+        {
+          "word": "moisture",
+          "start_ms": 239780,
+          "end_ms": 239960
+        },
+        {
+          "word": "probes",
+          "start_ms": 239960,
+          "end_ms": 240480
+        },
+        {
+          "word": "tucked",
+          "start_ms": 240480,
+          "end_ms": 240780
+        },
+        {
+          "word": "between",
+          "start_ms": 240780,
+          "end_ms": 241200
+        },
+        {
+          "word": "tomato",
+          "start_ms": 241200,
+          "end_ms": 241440
+        },
+        {
+          "word": "rows",
+          "start_ms": 241440,
+          "end_ms": 241960
+        },
+        {
+          "word": "send",
+          "start_ms": 241960,
+          "end_ms": 242520
+        },
+        {
+          "word": "alerts",
+          "start_ms": 242520,
+          "end_ms": 242780
+        },
+        {
+          "word": "to",
+          "start_ms": 242780,
+          "end_ms": 243080
+        },
+        {
+          "word": "the",
+          "start_ms": 243080,
+          "end_ms": 243160
+        },
+        {
+          "word": "farmer's",
+          "start_ms": 243160,
+          "end_ms": 243520
+        },
+        {
+          "word": "phone",
+          "start_ms": 243520,
+          "end_ms": 243760
+        },
+        {
+          "word": "before",
+          "start_ms": 243980,
+          "end_ms": 244080
+        },
+        {
+          "word": "roots",
+          "start_ms": 244080,
+          "end_ms": 244400
+        },
+        {
+          "word": "dry",
+          "start_ms": 244400,
+          "end_ms": 244640
+        },
+        {
+          "word": "out,",
+          "start_ms": 244640,
+          "end_ms": 244940
+        },
+        {
+          "word": "solar",
+          "start_ms": 245820,
+          "end_ms": 246020
+        },
+        {
+          "word": "panels",
+          "start_ms": 246020,
+          "end_ms": 246340
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 246340,
+          "end_ms": 246900
+        },
+        {
+          "word": "on",
+          "start_ms": 246900,
+          "end_ms": 247040
+        },
+        {
+          "word": "the",
+          "start_ms": 247040,
+          "end_ms": 247140
+        },
+        {
+          "word": "barn",
+          "start_ms": 247140,
+          "end_ms": 247320
+        },
+        {
+          "word": "roof",
+          "start_ms": 247320,
+          "end_ms": 247620
+        },
+        {
+          "word": "power",
+          "start_ms": 247620,
+          "end_ms": 247980
+        },
+        {
+          "word": "the",
+          "start_ms": 247980,
+          "end_ms": 248280
+        },
+        {
+          "word": "milk",
+          "start_ms": 248280,
+          "end_ms": 248460
+        },
+        {
+          "word": "chillers,",
+          "start_ms": 248460,
+          "end_ms": 249040
+        },
+        {
+          "word": "and",
+          "start_ms": 249740,
+          "end_ms": 249840
+        },
+        {
+          "word": "simple",
+          "start_ms": 249840,
+          "end_ms": 250160
+        },
+        {
+          "word": "digital",
+          "start_ms": 250160,
+          "end_ms": 250440
+        },
+        {
+          "word": "notebooks",
+          "start_ms": 250440,
+          "end_ms": 250940
+        },
+        {
+          "word": "track",
+          "start_ms": 250940,
+          "end_ms": 251440
+        },
+        {
+          "word": "which",
+          "start_ms": 251440,
+          "end_ms": 251800
+        },
+        {
+          "word": "pasture",
+          "start_ms": 251800,
+          "end_ms": 252200
+        },
+        {
+          "word": "yielded",
+          "start_ms": 252200,
+          "end_ms": 252780
+        },
+        {
+          "word": "the",
+          "start_ms": 252780,
+          "end_ms": 253000
+        },
+        {
+          "word": "sweetest",
+          "start_ms": 253000,
+          "end_ms": 253400
+        },
+        {
+          "word": "grass",
+          "start_ms": 253400,
+          "end_ms": 253580
+        },
+        {
+          "word": "last",
+          "start_ms": 253580,
+          "end_ms": 253920
+        },
+        {
+          "word": "summer.",
+          "start_ms": 253920,
+          "end_ms": 254320
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 11,
+      "text": "When neighbours drop by the farm gate at four o'clock to pick up boxes of still-earthy carrots, warm eggs, and sweet strawberries, they rarely think about the five-thirty alarm, the mended wire fence, or the weather check at dawn—yet every crisp bite carries the quiet rhythm of that entire day.",
+      "start_ms": 255380,
+      "end_ms": 273960,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 255380,
+          "end_ms": 255480
+        },
+        {
+          "word": "neighbours",
+          "start_ms": 255480,
+          "end_ms": 255700
+        },
+        {
+          "word": "drop",
+          "start_ms": 255700,
+          "end_ms": 256100
+        },
+        {
+          "word": "by",
+          "start_ms": 256100,
+          "end_ms": 256360
+        },
+        {
+          "word": "the",
+          "start_ms": 256360,
+          "end_ms": 256480
+        },
+        {
+          "word": "farm",
+          "start_ms": 256580,
+          "end_ms": 256700
+        },
+        {
+          "word": "gate",
+          "start_ms": 256700,
+          "end_ms": 256900
+        },
+        {
+          "word": "at",
+          "start_ms": 256900,
+          "end_ms": 257080
+        },
+        {
+          "word": "four",
+          "start_ms": 257080,
+          "end_ms": 257300
+        },
+        {
+          "word": "o'clock",
+          "start_ms": 257300,
+          "end_ms": 257720
+        },
+        {
+          "word": "to",
+          "start_ms": 257720,
+          "end_ms": 257880
+        },
+        {
+          "word": "pick",
+          "start_ms": 257880,
+          "end_ms": 258020
+        },
+        {
+          "word": "up",
+          "start_ms": 258020,
+          "end_ms": 258180
+        },
+        {
+          "word": "boxes",
+          "start_ms": 258300,
+          "end_ms": 258540
+        },
+        {
+          "word": "of",
+          "start_ms": 258540,
+          "end_ms": 258800
+        },
+        {
+          "word": "still-earthy",
+          "start_ms": 258800,
+          "end_ms": 259640
+        },
+        {
+          "word": "carrots,",
+          "start_ms": 259640,
+          "end_ms": 260290
+        },
+        {
+          "word": "warm",
+          "start_ms": 260680,
+          "end_ms": 260760
+        },
+        {
+          "word": "eggs,",
+          "start_ms": 260760,
+          "end_ms": 261300
+        },
+        {
+          "word": "and",
+          "start_ms": 261340,
+          "end_ms": 261360
+        },
+        {
+          "word": "sweet",
+          "start_ms": 261340,
+          "end_ms": 261560
+        },
+        {
+          "word": "strawberries,",
+          "start_ms": 261560,
+          "end_ms": 262110
+        },
+        {
+          "word": "they",
+          "start_ms": 262880,
+          "end_ms": 262980
+        },
+        {
+          "word": "rarely",
+          "start_ms": 262980,
+          "end_ms": 263160
+        },
+        {
+          "word": "think",
+          "start_ms": 263160,
+          "end_ms": 263500
+        },
+        {
+          "word": "about",
+          "start_ms": 263500,
+          "end_ms": 263720
+        },
+        {
+          "word": "the",
+          "start_ms": 263720,
+          "end_ms": 263860
+        },
+        {
+          "word": "five-thirty",
+          "start_ms": 263860,
+          "end_ms": 264500
+        },
+        {
+          "word": "alarm,",
+          "start_ms": 264500,
+          "end_ms": 265050
+        },
+        {
+          "word": "the",
+          "start_ms": 265580,
+          "end_ms": 265680
+        },
+        {
+          "word": "mended",
+          "start_ms": 265680,
+          "end_ms": 265860
+        },
+        {
+          "word": "wire",
+          "start_ms": 265860,
+          "end_ms": 266160
+        },
+        {
+          "word": "fence,",
+          "start_ms": 266160,
+          "end_ms": 266910
+        },
+        {
+          "word": "or",
+          "start_ms": 267400,
+          "end_ms": 267420
+        },
+        {
+          "word": "the",
+          "start_ms": 267420,
+          "end_ms": 267520
+        },
+        {
+          "word": "weather",
+          "start_ms": 267520,
+          "end_ms": 267720
+        },
+        {
+          "word": "check",
+          "start_ms": 267720,
+          "end_ms": 267960
+        },
+        {
+          "word": "at",
+          "start_ms": 267960,
+          "end_ms": 268140
+        },
+        {
+          "word": "dawn—yet",
+          "start_ms": 269580,
+          "end_ms": 269680
+        },
+        {
+          "word": "every",
+          "start_ms": 269680,
+          "end_ms": 270100
+        },
+        {
+          "word": "crisp",
+          "start_ms": 270100,
+          "end_ms": 270420
+        },
+        {
+          "word": "bite",
+          "start_ms": 270420,
+          "end_ms": 270840
+        },
+        {
+          "word": "carries",
+          "start_ms": 270840,
+          "end_ms": 271640
+        },
+        {
+          "word": "the",
+          "start_ms": 271640,
+          "end_ms": 271840
+        },
+        {
+          "word": "quiet",
+          "start_ms": 271840,
+          "end_ms": 272160
+        },
+        {
+          "word": "rhythm",
+          "start_ms": 272160,
+          "end_ms": 272560
+        },
+        {
+          "word": "of",
+          "start_ms": 272560,
+          "end_ms": 273060
+        },
+        {
+          "word": "that",
+          "start_ms": 273060,
+          "end_ms": 273180
+        },
+        {
+          "word": "entire",
+          "start_ms": 273180,
+          "end_ms": 273520
+        },
+        {
+          "word": "day.",
+          "start_ms": 273520,
+          "end_ms": 273960
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 12,
+      "text": "By eight in the evening, boots come off beside the porch door and muscles carry an honest, deep tiredness.",
+      "start_ms": 275140,
+      "end_ms": 282040,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 275140,
+          "end_ms": 275240
+        },
+        {
+          "word": "eight",
+          "start_ms": 275240,
+          "end_ms": 275440
+        },
+        {
+          "word": "in",
+          "start_ms": 275440,
+          "end_ms": 275620
+        },
+        {
+          "word": "the",
+          "start_ms": 275620,
+          "end_ms": 275700
+        },
+        {
+          "word": "evening,",
+          "start_ms": 275700,
+          "end_ms": 276100
+        },
+        {
+          "word": "boots",
+          "start_ms": 276760,
+          "end_ms": 276860
+        },
+        {
+          "word": "come",
+          "start_ms": 276860,
+          "end_ms": 277160
+        },
+        {
+          "word": "off",
+          "start_ms": 277160,
+          "end_ms": 277380
+        },
+        {
+          "word": "beside",
+          "start_ms": 277380,
+          "end_ms": 277640
+        },
+        {
+          "word": "the",
+          "start_ms": 277640,
+          "end_ms": 277940
+        },
+        {
+          "word": "porch",
+          "start_ms": 277940,
+          "end_ms": 278120
+        },
+        {
+          "word": "door",
+          "start_ms": 278120,
+          "end_ms": 278440
+        },
+        {
+          "word": "and",
+          "start_ms": 279160,
+          "end_ms": 279260
+        },
+        {
+          "word": "muscles",
+          "start_ms": 279260,
+          "end_ms": 279520
+        },
+        {
+          "word": "carry",
+          "start_ms": 279520,
+          "end_ms": 279900
+        },
+        {
+          "word": "an",
+          "start_ms": 279900,
+          "end_ms": 280180
+        },
+        {
+          "word": "honest,",
+          "start_ms": 280180,
+          "end_ms": 280860
+        },
+        {
+          "word": "deep",
+          "start_ms": 281120,
+          "end_ms": 281340
+        },
+        {
+          "word": "tiredness.",
+          "start_ms": 281340,
+          "end_ms": 282040
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 12,
+      "text": "A farm day has no flashy applause and very few clean straight lines—yet standing on the back steps watching fireflies blink above quiet fields, you feel connected to rain, soil, animals, and seasons in a way no office calendar can ever imitate.",
+      "start_ms": 282740,
+      "end_ms": 305670,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 282740,
+          "end_ms": 282800
+        },
+        {
+          "word": "farm",
+          "start_ms": 282800,
+          "end_ms": 283060
+        },
+        {
+          "word": "day",
+          "start_ms": 283060,
+          "end_ms": 283460
+        },
+        {
+          "word": "has",
+          "start_ms": 283460,
+          "end_ms": 283860
+        },
+        {
+          "word": "no",
+          "start_ms": 283860,
+          "end_ms": 284180
+        },
+        {
+          "word": "flashy",
+          "start_ms": 284180,
+          "end_ms": 284640
+        },
+        {
+          "word": "applause",
+          "start_ms": 284640,
+          "end_ms": 285340
+        },
+        {
+          "word": "and",
+          "start_ms": 285340,
+          "end_ms": 286240
+        },
+        {
+          "word": "very",
+          "start_ms": 286240,
+          "end_ms": 286400
+        },
+        {
+          "word": "few",
+          "start_ms": 286400,
+          "end_ms": 286820
+        },
+        {
+          "word": "clean",
+          "start_ms": 286820,
+          "end_ms": 287240
+        },
+        {
+          "word": "straight",
+          "start_ms": 287240,
+          "end_ms": 287860
+        },
+        {
+          "word": "lines—yet",
+          "start_ms": 287860,
+          "end_ms": 289740
+        },
+        {
+          "word": "standing",
+          "start_ms": 289740,
+          "end_ms": 290480
+        },
+        {
+          "word": "on",
+          "start_ms": 290480,
+          "end_ms": 290920
+        },
+        {
+          "word": "the",
+          "start_ms": 290920,
+          "end_ms": 291020
+        },
+        {
+          "word": "back",
+          "start_ms": 291020,
+          "end_ms": 291200
+        },
+        {
+          "word": "steps",
+          "start_ms": 291200,
+          "end_ms": 291520
+        },
+        {
+          "word": "watching",
+          "start_ms": 292560,
+          "end_ms": 292660
+        },
+        {
+          "word": "fireflies",
+          "start_ms": 292660,
+          "end_ms": 293620
+        },
+        {
+          "word": "blink",
+          "start_ms": 293620,
+          "end_ms": 294120
+        },
+        {
+          "word": "above",
+          "start_ms": 294120,
+          "end_ms": 294620
+        },
+        {
+          "word": "quiet",
+          "start_ms": 294620,
+          "end_ms": 294980
+        },
+        {
+          "word": "fields,",
+          "start_ms": 295120,
+          "end_ms": 295860
+        },
+        {
+          "word": "you",
+          "start_ms": 296860,
+          "end_ms": 296880
+        },
+        {
+          "word": "feel",
+          "start_ms": 296880,
+          "end_ms": 297120
+        },
+        {
+          "word": "connected",
+          "start_ms": 297120,
+          "end_ms": 297600
+        },
+        {
+          "word": "to",
+          "start_ms": 297600,
+          "end_ms": 297960
+        },
+        {
+          "word": "rain,",
+          "start_ms": 297960,
+          "end_ms": 298520
+        },
+        {
+          "word": "soil,",
+          "start_ms": 299020,
+          "end_ms": 299540
+        },
+        {
+          "word": "animals,",
+          "start_ms": 300220,
+          "end_ms": 300980
+        },
+        {
+          "word": "and",
+          "start_ms": 301000,
+          "end_ms": 301020
+        },
+        {
+          "word": "seasons",
+          "start_ms": 301000,
+          "end_ms": 301460
+        },
+        {
+          "word": "in",
+          "start_ms": 301460,
+          "end_ms": 302300
+        },
+        {
+          "word": "a",
+          "start_ms": 302300,
+          "end_ms": 302380
+        },
+        {
+          "word": "way",
+          "start_ms": 302380,
+          "end_ms": 302560
+        },
+        {
+          "word": "no",
+          "start_ms": 302560,
+          "end_ms": 302920
+        },
+        {
+          "word": "office",
+          "start_ms": 302920,
+          "end_ms": 303420
+        },
+        {
+          "word": "calendar",
+          "start_ms": 303420,
+          "end_ms": 303840
+        },
+        {
+          "word": "can",
+          "start_ms": 303840,
+          "end_ms": 304260
+        },
+        {
+          "word": "ever",
+          "start_ms": 304260,
+          "end_ms": 304620
+        },
+        {
+          "word": "imitate.",
+          "start_ms": 304620,
+          "end_ms": 305670
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 12,
+      "text": "Tomorrow before six, the roosters will call, and the whole steady cycle begins anew.",
+      "start_ms": 307140,
+      "end_ms": 313180,
+      "words": [
+        {
+          "word": "Tomorrow",
+          "start_ms": 307140,
+          "end_ms": 307160
+        },
+        {
+          "word": "before",
+          "start_ms": 307140,
+          "end_ms": 307480
+        },
+        {
+          "word": "six,",
+          "start_ms": 307480,
+          "end_ms": 308240
+        },
+        {
+          "word": "the",
+          "start_ms": 308740,
+          "end_ms": 308840
+        },
+        {
+          "word": "roosters",
+          "start_ms": 308840,
+          "end_ms": 309260
+        },
+        {
+          "word": "will",
+          "start_ms": 309260,
+          "end_ms": 309480
+        },
+        {
+          "word": "call,",
+          "start_ms": 309480,
+          "end_ms": 309840
+        },
+        {
+          "word": "and",
+          "start_ms": 310780,
+          "end_ms": 310820
+        },
+        {
+          "word": "the",
+          "start_ms": 310820,
+          "end_ms": 310920
+        },
+        {
+          "word": "whole",
+          "start_ms": 310920,
+          "end_ms": 311100
+        },
+        {
+          "word": "steady",
+          "start_ms": 311100,
+          "end_ms": 311780
+        },
+        {
+          "word": "cycle",
+          "start_ms": 311780,
+          "end_ms": 312280
+        },
+        {
+          "word": "begins",
+          "start_ms": 312280,
+          "end_ms": 312740
+        },
+        {
+          "word": "anew.",
+          "start_ms": 312740,
+          "end_ms": 313180
+        }
+      ]
+    }
+  ]
+}

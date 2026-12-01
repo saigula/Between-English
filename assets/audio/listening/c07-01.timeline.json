@@ -1,0 +1,1911 @@
+{
+  "article_id": "C07-01",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "6dbdefb8c909bac02f5cd41d61c38b657ccf56615bfa9c82f56c396d7e3e76a0",
+  "duration_ms": 109490,
+  "input_lufs": -19.04,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 20,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Does a Phone Map Find Your Way?",
+      "start_ms": 0,
+      "end_ms": 1940,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 0,
+          "end_ms": 160
+        },
+        {
+          "word": "Does",
+          "start_ms": 160,
+          "end_ms": 300
+        },
+        {
+          "word": "a",
+          "start_ms": 300,
+          "end_ms": 420
+        },
+        {
+          "word": "Phone",
+          "start_ms": 420,
+          "end_ms": 720
+        },
+        {
+          "word": "Map",
+          "start_ms": 720,
+          "end_ms": 1020
+        },
+        {
+          "word": "Find",
+          "start_ms": 1020,
+          "end_ms": 1580
+        },
+        {
+          "word": "Your",
+          "start_ms": 1580,
+          "end_ms": 1820
+        },
+        {
+          "word": "Way?",
+          "start_ms": 1820,
+          "end_ms": 1940
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "It happens to almost everyone.",
+      "start_ms": 2960,
+      "end_ms": 3960,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 2960,
+          "end_ms": 2980
+        },
+        {
+          "word": "happens",
+          "start_ms": 3060,
+          "end_ms": 3160
+        },
+        {
+          "word": "to",
+          "start_ms": 3160,
+          "end_ms": 3400
+        },
+        {
+          "word": "almost",
+          "start_ms": 3400,
+          "end_ms": 3560
+        },
+        {
+          "word": "everyone.",
+          "start_ms": 3560,
+          "end_ms": 3960
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "You search for a library on your phone, follow the glowing blue dot, and stop when the screen says you have arrived.",
+      "start_ms": 4600,
+      "end_ms": 11340,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 4600,
+          "end_ms": 4620
+        },
+        {
+          "word": "search",
+          "start_ms": 4620,
+          "end_ms": 4800
+        },
+        {
+          "word": "for",
+          "start_ms": 4800,
+          "end_ms": 5080
+        },
+        {
+          "word": "a",
+          "start_ms": 5080,
+          "end_ms": 5200
+        },
+        {
+          "word": "library",
+          "start_ms": 5200,
+          "end_ms": 5540
+        },
+        {
+          "word": "on",
+          "start_ms": 5540,
+          "end_ms": 5920
+        },
+        {
+          "word": "your",
+          "start_ms": 5920,
+          "end_ms": 6020
+        },
+        {
+          "word": "phone,",
+          "start_ms": 6020,
+          "end_ms": 6520
+        },
+        {
+          "word": "follow",
+          "start_ms": 6780,
+          "end_ms": 6920
+        },
+        {
+          "word": "the",
+          "start_ms": 6920,
+          "end_ms": 7120
+        },
+        {
+          "word": "glowing",
+          "start_ms": 7120,
+          "end_ms": 7460
+        },
+        {
+          "word": "blue",
+          "start_ms": 7460,
+          "end_ms": 7760
+        },
+        {
+          "word": "dot,",
+          "start_ms": 7760,
+          "end_ms": 8300
+        },
+        {
+          "word": "and",
+          "start_ms": 8840,
+          "end_ms": 8940
+        },
+        {
+          "word": "stop",
+          "start_ms": 8940,
+          "end_ms": 9280
+        },
+        {
+          "word": "when",
+          "start_ms": 9280,
+          "end_ms": 9660
+        },
+        {
+          "word": "the",
+          "start_ms": 9660,
+          "end_ms": 9760
+        },
+        {
+          "word": "screen",
+          "start_ms": 9760,
+          "end_ms": 9960
+        },
+        {
+          "word": "says",
+          "start_ms": 9960,
+          "end_ms": 10280
+        },
+        {
+          "word": "you",
+          "start_ms": 10280,
+          "end_ms": 10720
+        },
+        {
+          "word": "have",
+          "start_ms": 10720,
+          "end_ms": 10880
+        },
+        {
+          "word": "arrived.",
+          "start_ms": 10880,
+          "end_ms": 11340
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Then you look up—and find yourself staring straight at a blank brick wall with no door in sight.",
+      "start_ms": 12080,
+      "end_ms": 16780,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 12080,
+          "end_ms": 12160
+        },
+        {
+          "word": "you",
+          "start_ms": 12160,
+          "end_ms": 12300
+        },
+        {
+          "word": "look",
+          "start_ms": 12300,
+          "end_ms": 12440
+        },
+        {
+          "word": "up—and",
+          "start_ms": 12440,
+          "end_ms": 13120
+        },
+        {
+          "word": "find",
+          "start_ms": 13120,
+          "end_ms": 13320
+        },
+        {
+          "word": "yourself",
+          "start_ms": 13320,
+          "end_ms": 13480
+        },
+        {
+          "word": "staring",
+          "start_ms": 13480,
+          "end_ms": 13820
+        },
+        {
+          "word": "straight",
+          "start_ms": 13820,
+          "end_ms": 14200
+        },
+        {
+          "word": "at",
+          "start_ms": 14200,
+          "end_ms": 14540
+        },
+        {
+          "word": "a",
+          "start_ms": 14540,
+          "end_ms": 14620
+        },
+        {
+          "word": "blank",
+          "start_ms": 14620,
+          "end_ms": 14880
+        },
+        {
+          "word": "brick",
+          "start_ms": 14880,
+          "end_ms": 15240
+        },
+        {
+          "word": "wall",
+          "start_ms": 15240,
+          "end_ms": 15640
+        },
+        {
+          "word": "with",
+          "start_ms": 15640,
+          "end_ms": 15920
+        },
+        {
+          "word": "no",
+          "start_ms": 15920,
+          "end_ms": 16140
+        },
+        {
+          "word": "door",
+          "start_ms": 16140,
+          "end_ms": 16360
+        },
+        {
+          "word": "in",
+          "start_ms": 16360,
+          "end_ms": 16520
+        },
+        {
+          "word": "sight.",
+          "start_ms": 16520,
+          "end_ms": 16780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "That moment is a great reminder of what a phone map does well, and where your own eyes still take over.",
+      "start_ms": 17640,
+      "end_ms": 23780,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 17640,
+          "end_ms": 17720
+        },
+        {
+          "word": "moment",
+          "start_ms": 17720,
+          "end_ms": 17960
+        },
+        {
+          "word": "is",
+          "start_ms": 18140,
+          "end_ms": 18240
+        },
+        {
+          "word": "a",
+          "start_ms": 18240,
+          "end_ms": 18360
+        },
+        {
+          "word": "great",
+          "start_ms": 18360,
+          "end_ms": 18620
+        },
+        {
+          "word": "reminder",
+          "start_ms": 18620,
+          "end_ms": 19040
+        },
+        {
+          "word": "of",
+          "start_ms": 19040,
+          "end_ms": 19660
+        },
+        {
+          "word": "what",
+          "start_ms": 19660,
+          "end_ms": 19780
+        },
+        {
+          "word": "a",
+          "start_ms": 19780,
+          "end_ms": 19820
+        },
+        {
+          "word": "phone",
+          "start_ms": 19820,
+          "end_ms": 20080
+        },
+        {
+          "word": "map",
+          "start_ms": 20080,
+          "end_ms": 20300
+        },
+        {
+          "word": "does",
+          "start_ms": 20300,
+          "end_ms": 20500
+        },
+        {
+          "word": "well,",
+          "start_ms": 20500,
+          "end_ms": 21050
+        },
+        {
+          "word": "and",
+          "start_ms": 21520,
+          "end_ms": 21660
+        },
+        {
+          "word": "where",
+          "start_ms": 21660,
+          "end_ms": 21900
+        },
+        {
+          "word": "your",
+          "start_ms": 21900,
+          "end_ms": 22040
+        },
+        {
+          "word": "own",
+          "start_ms": 22040,
+          "end_ms": 22300
+        },
+        {
+          "word": "eyes",
+          "start_ms": 22300,
+          "end_ms": 22780
+        },
+        {
+          "word": "still",
+          "start_ms": 22780,
+          "end_ms": 23140
+        },
+        {
+          "word": "take",
+          "start_ms": 23140,
+          "end_ms": 23380
+        },
+        {
+          "word": "over.",
+          "start_ms": 23380,
+          "end_ms": 23780
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Start with the name.",
+      "start_ms": 24640,
+      "end_ms": 25380,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 24640,
+          "end_ms": 24740
+        },
+        {
+          "word": "with",
+          "start_ms": 24740,
+          "end_ms": 24900
+        },
+        {
+          "word": "the",
+          "start_ms": 24900,
+          "end_ms": 24980
+        },
+        {
+          "word": "name.",
+          "start_ms": 24980,
+          "end_ms": 25380
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Many towns have more than one library, so checking the street name underneath helps you tell branches apart before you even take a step.",
+      "start_ms": 26420,
+      "end_ms": 32380,
+      "words": [
+        {
+          "word": "Many",
+          "start_ms": 26420,
+          "end_ms": 26440
+        },
+        {
+          "word": "towns",
+          "start_ms": 26420,
+          "end_ms": 26440
+        },
+        {
+          "word": "have",
+          "start_ms": 26420,
+          "end_ms": 26440
+        },
+        {
+          "word": "more",
+          "start_ms": 26420,
+          "end_ms": 26440
+        },
+        {
+          "word": "than",
+          "start_ms": 26420,
+          "end_ms": 26580
+        },
+        {
+          "word": "one",
+          "start_ms": 26580,
+          "end_ms": 26800
+        },
+        {
+          "word": "library,",
+          "start_ms": 26800,
+          "end_ms": 27460
+        },
+        {
+          "word": "so",
+          "start_ms": 27840,
+          "end_ms": 27900
+        },
+        {
+          "word": "checking",
+          "start_ms": 27900,
+          "end_ms": 28220
+        },
+        {
+          "word": "the",
+          "start_ms": 28220,
+          "end_ms": 28440
+        },
+        {
+          "word": "street",
+          "start_ms": 28440,
+          "end_ms": 28620
+        },
+        {
+          "word": "name",
+          "start_ms": 28620,
+          "end_ms": 28860
+        },
+        {
+          "word": "underneath",
+          "start_ms": 28860,
+          "end_ms": 29180
+        },
+        {
+          "word": "helps",
+          "start_ms": 29180,
+          "end_ms": 29780
+        },
+        {
+          "word": "you",
+          "start_ms": 29780,
+          "end_ms": 29940
+        },
+        {
+          "word": "tell",
+          "start_ms": 29940,
+          "end_ms": 30140
+        },
+        {
+          "word": "branches",
+          "start_ms": 30140,
+          "end_ms": 30460
+        },
+        {
+          "word": "apart",
+          "start_ms": 30460,
+          "end_ms": 30880
+        },
+        {
+          "word": "before",
+          "start_ms": 30900,
+          "end_ms": 31320
+        },
+        {
+          "word": "you",
+          "start_ms": 31320,
+          "end_ms": 31480
+        },
+        {
+          "word": "even",
+          "start_ms": 31480,
+          "end_ms": 31680
+        },
+        {
+          "word": "take",
+          "start_ms": 31680,
+          "end_ms": 31920
+        },
+        {
+          "word": "a",
+          "start_ms": 31920,
+          "end_ms": 32040
+        },
+        {
+          "word": "step.",
+          "start_ms": 32040,
+          "end_ms": 32380
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Once you zoom in with two fingers, the map opens up: street names appear, side paths show through, and tiny icons mark bus stops or crossings along the way.",
+      "start_ms": 33120,
+      "end_ms": 42480,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 33120,
+          "end_ms": 33220
+        },
+        {
+          "word": "you",
+          "start_ms": 33220,
+          "end_ms": 33360
+        },
+        {
+          "word": "zoom",
+          "start_ms": 33360,
+          "end_ms": 33520
+        },
+        {
+          "word": "in",
+          "start_ms": 33520,
+          "end_ms": 33800
+        },
+        {
+          "word": "with",
+          "start_ms": 33800,
+          "end_ms": 34000
+        },
+        {
+          "word": "two",
+          "start_ms": 34000,
+          "end_ms": 34180
+        },
+        {
+          "word": "fingers,",
+          "start_ms": 34180,
+          "end_ms": 34630
+        },
+        {
+          "word": "the",
+          "start_ms": 35000,
+          "end_ms": 35100
+        },
+        {
+          "word": "map",
+          "start_ms": 35100,
+          "end_ms": 35240
+        },
+        {
+          "word": "opens",
+          "start_ms": 35240,
+          "end_ms": 35500
+        },
+        {
+          "word": "up:",
+          "start_ms": 35500,
+          "end_ms": 35840
+        },
+        {
+          "word": "street",
+          "start_ms": 36280,
+          "end_ms": 36400
+        },
+        {
+          "word": "names",
+          "start_ms": 36400,
+          "end_ms": 36680
+        },
+        {
+          "word": "appear,",
+          "start_ms": 36680,
+          "end_ms": 37330
+        },
+        {
+          "word": "side",
+          "start_ms": 37620,
+          "end_ms": 37840
+        },
+        {
+          "word": "paths",
+          "start_ms": 37840,
+          "end_ms": 38140
+        },
+        {
+          "word": "show",
+          "start_ms": 38140,
+          "end_ms": 38640
+        },
+        {
+          "word": "through,",
+          "start_ms": 38640,
+          "end_ms": 39480
+        },
+        {
+          "word": "and",
+          "start_ms": 39480,
+          "end_ms": 39520
+        },
+        {
+          "word": "tiny",
+          "start_ms": 39520,
+          "end_ms": 39700
+        },
+        {
+          "word": "icons",
+          "start_ms": 39700,
+          "end_ms": 40260
+        },
+        {
+          "word": "mark",
+          "start_ms": 40260,
+          "end_ms": 40600
+        },
+        {
+          "word": "bus",
+          "start_ms": 40600,
+          "end_ms": 40840
+        },
+        {
+          "word": "stops",
+          "start_ms": 40840,
+          "end_ms": 41140
+        },
+        {
+          "word": "or",
+          "start_ms": 41140,
+          "end_ms": 41380
+        },
+        {
+          "word": "crossings",
+          "start_ms": 41380,
+          "end_ms": 41740
+        },
+        {
+          "word": "along",
+          "start_ms": 41760,
+          "end_ms": 42080
+        },
+        {
+          "word": "the",
+          "start_ms": 42100,
+          "end_ms": 42240
+        },
+        {
+          "word": "way.",
+          "start_ms": 42240,
+          "end_ms": 42480
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "That little blue dot is your phone's best guess at where you are standing.",
+      "start_ms": 43360,
+      "end_ms": 47020,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 43360,
+          "end_ms": 43460
+        },
+        {
+          "word": "little",
+          "start_ms": 43460,
+          "end_ms": 43700
+        },
+        {
+          "word": "blue",
+          "start_ms": 43700,
+          "end_ms": 43880
+        },
+        {
+          "word": "dot",
+          "start_ms": 43880,
+          "end_ms": 44160
+        },
+        {
+          "word": "is",
+          "start_ms": 44160,
+          "end_ms": 44520
+        },
+        {
+          "word": "your",
+          "start_ms": 44520,
+          "end_ms": 44660
+        },
+        {
+          "word": "phone's",
+          "start_ms": 44660,
+          "end_ms": 45000
+        },
+        {
+          "word": "best",
+          "start_ms": 45000,
+          "end_ms": 45280
+        },
+        {
+          "word": "guess",
+          "start_ms": 45280,
+          "end_ms": 45600
+        },
+        {
+          "word": "at",
+          "start_ms": 45600,
+          "end_ms": 46060
+        },
+        {
+          "word": "where",
+          "start_ms": 46060,
+          "end_ms": 46280
+        },
+        {
+          "word": "you",
+          "start_ms": 46280,
+          "end_ms": 46440
+        },
+        {
+          "word": "are",
+          "start_ms": 46440,
+          "end_ms": 46540
+        },
+        {
+          "word": "standing.",
+          "start_ms": 46540,
+          "end_ms": 47020
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "It combines signals from satellites high overhead with nearby wireless information to estimate your position—and shifts along the screen as you walk.",
+      "start_ms": 47640,
+      "end_ms": 55500,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 47640,
+          "end_ms": 47720
+        },
+        {
+          "word": "combines",
+          "start_ms": 47720,
+          "end_ms": 47900
+        },
+        {
+          "word": "signals",
+          "start_ms": 47900,
+          "end_ms": 48460
+        },
+        {
+          "word": "from",
+          "start_ms": 48460,
+          "end_ms": 48680
+        },
+        {
+          "word": "satellites",
+          "start_ms": 48680,
+          "end_ms": 48980
+        },
+        {
+          "word": "high",
+          "start_ms": 48980,
+          "end_ms": 49380
+        },
+        {
+          "word": "overhead",
+          "start_ms": 49380,
+          "end_ms": 49900
+        },
+        {
+          "word": "with",
+          "start_ms": 49900,
+          "end_ms": 50360
+        },
+        {
+          "word": "nearby",
+          "start_ms": 50360,
+          "end_ms": 50660
+        },
+        {
+          "word": "wireless",
+          "start_ms": 50660,
+          "end_ms": 51260
+        },
+        {
+          "word": "information",
+          "start_ms": 51260,
+          "end_ms": 51580
+        },
+        {
+          "word": "to",
+          "start_ms": 51580,
+          "end_ms": 52160
+        },
+        {
+          "word": "estimate",
+          "start_ms": 52160,
+          "end_ms": 52500
+        },
+        {
+          "word": "your",
+          "start_ms": 52640,
+          "end_ms": 52740
+        },
+        {
+          "word": "position—and",
+          "start_ms": 53340,
+          "end_ms": 53940
+        },
+        {
+          "word": "shifts",
+          "start_ms": 53940,
+          "end_ms": 54220
+        },
+        {
+          "word": "along",
+          "start_ms": 54220,
+          "end_ms": 54460
+        },
+        {
+          "word": "the",
+          "start_ms": 54460,
+          "end_ms": 54660
+        },
+        {
+          "word": "screen",
+          "start_ms": 54660,
+          "end_ms": 54900
+        },
+        {
+          "word": "as",
+          "start_ms": 54900,
+          "end_ms": 55140
+        },
+        {
+          "word": "you",
+          "start_ms": 55140,
+          "end_ms": 55220
+        },
+        {
+          "word": "walk.",
+          "start_ms": 55220,
+          "end_ms": 55500
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Still, you cannot walk through walls.",
+      "start_ms": 56360,
+      "end_ms": 58200,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 56360,
+          "end_ms": 56680
+        },
+        {
+          "word": "you",
+          "start_ms": 56980,
+          "end_ms": 57000
+        },
+        {
+          "word": "cannot",
+          "start_ms": 56980,
+          "end_ms": 57180
+        },
+        {
+          "word": "walk",
+          "start_ms": 57180,
+          "end_ms": 57480
+        },
+        {
+          "word": "through",
+          "start_ms": 57480,
+          "end_ms": 57700
+        },
+        {
+          "word": "walls.",
+          "start_ms": 57700,
+          "end_ms": 58200
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Even if the library is only twenty metres away in a straight line, a phone map has to trace real streets and footpaths.",
+      "start_ms": 58820,
+      "end_ms": 64320,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 58820,
+          "end_ms": 58840
+        },
+        {
+          "word": "if",
+          "start_ms": 58820,
+          "end_ms": 59000
+        },
+        {
+          "word": "the",
+          "start_ms": 59000,
+          "end_ms": 59080
+        },
+        {
+          "word": "library",
+          "start_ms": 59080,
+          "end_ms": 59300
+        },
+        {
+          "word": "is",
+          "start_ms": 59300,
+          "end_ms": 59660
+        },
+        {
+          "word": "only",
+          "start_ms": 59660,
+          "end_ms": 59740
+        },
+        {
+          "word": "twenty",
+          "start_ms": 59740,
+          "end_ms": 60060
+        },
+        {
+          "word": "metres",
+          "start_ms": 60060,
+          "end_ms": 60480
+        },
+        {
+          "word": "away",
+          "start_ms": 60480,
+          "end_ms": 60780
+        },
+        {
+          "word": "in",
+          "start_ms": 60780,
+          "end_ms": 60960
+        },
+        {
+          "word": "a",
+          "start_ms": 60960,
+          "end_ms": 61000
+        },
+        {
+          "word": "straight",
+          "start_ms": 61000,
+          "end_ms": 61160
+        },
+        {
+          "word": "line,",
+          "start_ms": 61160,
+          "end_ms": 61610
+        },
+        {
+          "word": "a",
+          "start_ms": 61920,
+          "end_ms": 62020
+        },
+        {
+          "word": "phone",
+          "start_ms": 62140,
+          "end_ms": 62240
+        },
+        {
+          "word": "map",
+          "start_ms": 62240,
+          "end_ms": 62500
+        },
+        {
+          "word": "has",
+          "start_ms": 62500,
+          "end_ms": 62740
+        },
+        {
+          "word": "to",
+          "start_ms": 62740,
+          "end_ms": 62900
+        },
+        {
+          "word": "trace",
+          "start_ms": 63020,
+          "end_ms": 63120
+        },
+        {
+          "word": "real",
+          "start_ms": 63120,
+          "end_ms": 63400
+        },
+        {
+          "word": "streets",
+          "start_ms": 63400,
+          "end_ms": 63900
+        },
+        {
+          "word": "and",
+          "start_ms": 63900,
+          "end_ms": 64080
+        },
+        {
+          "word": "footpaths.",
+          "start_ms": 64080,
+          "end_ms": 64320
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Switch to walking directions instead of driving, because cars and pedestrians rarely share the exact same shortcuts.",
+      "start_ms": 65460,
+      "end_ms": 71360,
+      "words": [
+        {
+          "word": "Switch",
+          "start_ms": 65460,
+          "end_ms": 65600
+        },
+        {
+          "word": "to",
+          "start_ms": 65600,
+          "end_ms": 65860
+        },
+        {
+          "word": "walking",
+          "start_ms": 65860,
+          "end_ms": 66160
+        },
+        {
+          "word": "directions",
+          "start_ms": 66160,
+          "end_ms": 66540
+        },
+        {
+          "word": "instead",
+          "start_ms": 66540,
+          "end_ms": 67020
+        },
+        {
+          "word": "of",
+          "start_ms": 67020,
+          "end_ms": 67120
+        },
+        {
+          "word": "driving,",
+          "start_ms": 67120,
+          "end_ms": 67540
+        },
+        {
+          "word": "because",
+          "start_ms": 67940,
+          "end_ms": 68060
+        },
+        {
+          "word": "cars",
+          "start_ms": 68060,
+          "end_ms": 68380
+        },
+        {
+          "word": "and",
+          "start_ms": 68380,
+          "end_ms": 68620
+        },
+        {
+          "word": "pedestrians",
+          "start_ms": 68620,
+          "end_ms": 68860
+        },
+        {
+          "word": "rarely",
+          "start_ms": 68860,
+          "end_ms": 69440
+        },
+        {
+          "word": "share",
+          "start_ms": 69440,
+          "end_ms": 69880
+        },
+        {
+          "word": "the",
+          "start_ms": 69880,
+          "end_ms": 70020
+        },
+        {
+          "word": "exact",
+          "start_ms": 70020,
+          "end_ms": 70180
+        },
+        {
+          "word": "same",
+          "start_ms": 70220,
+          "end_ms": 70560
+        },
+        {
+          "word": "shortcuts.",
+          "start_ms": 70560,
+          "end_ms": 71360
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Often the app even offers a backup route, just in case a narrow alley turns out to be closed.",
+      "start_ms": 72040,
+      "end_ms": 76300,
+      "words": [
+        {
+          "word": "Often",
+          "start_ms": 72040,
+          "end_ms": 72060
+        },
+        {
+          "word": "the",
+          "start_ms": 72040,
+          "end_ms": 72220
+        },
+        {
+          "word": "app",
+          "start_ms": 72220,
+          "end_ms": 72400
+        },
+        {
+          "word": "even",
+          "start_ms": 72400,
+          "end_ms": 72640
+        },
+        {
+          "word": "offers",
+          "start_ms": 72640,
+          "end_ms": 72940
+        },
+        {
+          "word": "a",
+          "start_ms": 72940,
+          "end_ms": 73080
+        },
+        {
+          "word": "backup",
+          "start_ms": 73080,
+          "end_ms": 73360
+        },
+        {
+          "word": "route,",
+          "start_ms": 73360,
+          "end_ms": 73840
+        },
+        {
+          "word": "just",
+          "start_ms": 74100,
+          "end_ms": 74200
+        },
+        {
+          "word": "in",
+          "start_ms": 74200,
+          "end_ms": 74360
+        },
+        {
+          "word": "case",
+          "start_ms": 74360,
+          "end_ms": 74520
+        },
+        {
+          "word": "a",
+          "start_ms": 74520,
+          "end_ms": 74700
+        },
+        {
+          "word": "narrow",
+          "start_ms": 74700,
+          "end_ms": 75020
+        },
+        {
+          "word": "alley",
+          "start_ms": 75020,
+          "end_ms": 75360
+        },
+        {
+          "word": "turns",
+          "start_ms": 75360,
+          "end_ms": 75660
+        },
+        {
+          "word": "out",
+          "start_ms": 75660,
+          "end_ms": 75800
+        },
+        {
+          "word": "to",
+          "start_ms": 75800,
+          "end_ms": 75920
+        },
+        {
+          "word": "be",
+          "start_ms": 75920,
+          "end_ms": 76000
+        },
+        {
+          "word": "closed.",
+          "start_ms": 76000,
+          "end_ms": 76300
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Here is the catch, though: maps are not perfect, especially downtown.",
+      "start_ms": 77400,
+      "end_ms": 81980,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 77400,
+          "end_ms": 77500
+        },
+        {
+          "word": "is",
+          "start_ms": 77500,
+          "end_ms": 77620
+        },
+        {
+          "word": "the",
+          "start_ms": 77620,
+          "end_ms": 77720
+        },
+        {
+          "word": "catch,",
+          "start_ms": 77720,
+          "end_ms": 78020
+        },
+        {
+          "word": "though:",
+          "start_ms": 78270,
+          "end_ms": 78920
+        },
+        {
+          "word": "maps",
+          "start_ms": 78920,
+          "end_ms": 78940
+        },
+        {
+          "word": "are",
+          "start_ms": 78920,
+          "end_ms": 79180
+        },
+        {
+          "word": "not",
+          "start_ms": 79180,
+          "end_ms": 79360
+        },
+        {
+          "word": "perfect,",
+          "start_ms": 79360,
+          "end_ms": 79660
+        },
+        {
+          "word": "especially",
+          "start_ms": 80120,
+          "end_ms": 80480
+        },
+        {
+          "word": "downtown.",
+          "start_ms": 80480,
+          "end_ms": 81980
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Among tall buildings, satellite signals can bounce off glass and concrete, making your blue dot jump across the road when you have barely moved.",
+      "start_ms": 81980,
+      "end_ms": 88360,
+      "words": [
+        {
+          "word": "Among",
+          "start_ms": 81980,
+          "end_ms": 82000
+        },
+        {
+          "word": "tall",
+          "start_ms": 81980,
+          "end_ms": 82180
+        },
+        {
+          "word": "buildings,",
+          "start_ms": 82180,
+          "end_ms": 82680
+        },
+        {
+          "word": "satellite",
+          "start_ms": 82800,
+          "end_ms": 83100
+        },
+        {
+          "word": "signals",
+          "start_ms": 83100,
+          "end_ms": 83440
+        },
+        {
+          "word": "can",
+          "start_ms": 83440,
+          "end_ms": 83640
+        },
+        {
+          "word": "bounce",
+          "start_ms": 83640,
+          "end_ms": 83920
+        },
+        {
+          "word": "off",
+          "start_ms": 83920,
+          "end_ms": 84160
+        },
+        {
+          "word": "glass",
+          "start_ms": 84160,
+          "end_ms": 84400
+        },
+        {
+          "word": "and",
+          "start_ms": 84400,
+          "end_ms": 84700
+        },
+        {
+          "word": "concrete,",
+          "start_ms": 84700,
+          "end_ms": 85300
+        },
+        {
+          "word": "making",
+          "start_ms": 85560,
+          "end_ms": 85720
+        },
+        {
+          "word": "your",
+          "start_ms": 85720,
+          "end_ms": 85880
+        },
+        {
+          "word": "blue",
+          "start_ms": 85880,
+          "end_ms": 86020
+        },
+        {
+          "word": "dot",
+          "start_ms": 86020,
+          "end_ms": 86240
+        },
+        {
+          "word": "jump",
+          "start_ms": 86240,
+          "end_ms": 86460
+        },
+        {
+          "word": "across",
+          "start_ms": 86460,
+          "end_ms": 86800
+        },
+        {
+          "word": "the",
+          "start_ms": 86800,
+          "end_ms": 87040
+        },
+        {
+          "word": "road",
+          "start_ms": 87040,
+          "end_ms": 87240
+        },
+        {
+          "word": "when",
+          "start_ms": 87240,
+          "end_ms": 87420
+        },
+        {
+          "word": "you",
+          "start_ms": 87420,
+          "end_ms": 87520
+        },
+        {
+          "word": "have",
+          "start_ms": 87520,
+          "end_ms": 87640
+        },
+        {
+          "word": "barely",
+          "start_ms": 87640,
+          "end_ms": 87880
+        },
+        {
+          "word": "moved.",
+          "start_ms": 87880,
+          "end_ms": 88360
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "On top of that, a map pin usually marks the centre of a building, not its front door.",
+      "start_ms": 89100,
+      "end_ms": 93520,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 89100,
+          "end_ms": 89200
+        },
+        {
+          "word": "top",
+          "start_ms": 89200,
+          "end_ms": 89340
+        },
+        {
+          "word": "of",
+          "start_ms": 89340,
+          "end_ms": 89480
+        },
+        {
+          "word": "that,",
+          "start_ms": 89480,
+          "end_ms": 89720
+        },
+        {
+          "word": "a",
+          "start_ms": 89960,
+          "end_ms": 90060
+        },
+        {
+          "word": "map",
+          "start_ms": 90060,
+          "end_ms": 90200
+        },
+        {
+          "word": "pin",
+          "start_ms": 90200,
+          "end_ms": 90460
+        },
+        {
+          "word": "usually",
+          "start_ms": 90460,
+          "end_ms": 90800
+        },
+        {
+          "word": "marks",
+          "start_ms": 90800,
+          "end_ms": 91160
+        },
+        {
+          "word": "the",
+          "start_ms": 91160,
+          "end_ms": 91400
+        },
+        {
+          "word": "centre",
+          "start_ms": 91400,
+          "end_ms": 91720
+        },
+        {
+          "word": "of",
+          "start_ms": 91720,
+          "end_ms": 91940
+        },
+        {
+          "word": "a",
+          "start_ms": 91940,
+          "end_ms": 91980
+        },
+        {
+          "word": "building,",
+          "start_ms": 91980,
+          "end_ms": 92380
+        },
+        {
+          "word": "not",
+          "start_ms": 92700,
+          "end_ms": 92840
+        },
+        {
+          "word": "its",
+          "start_ms": 92840,
+          "end_ms": 92940
+        },
+        {
+          "word": "front",
+          "start_ms": 92940,
+          "end_ms": 93120
+        },
+        {
+          "word": "door.",
+          "start_ms": 93120,
+          "end_ms": 93520
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "So when you reach the corner, look up from the screen.",
+      "start_ms": 94440,
+      "end_ms": 96420,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 94440,
+          "end_ms": 94500
+        },
+        {
+          "word": "when",
+          "start_ms": 94500,
+          "end_ms": 94600
+        },
+        {
+          "word": "you",
+          "start_ms": 94600,
+          "end_ms": 94700
+        },
+        {
+          "word": "reach",
+          "start_ms": 94700,
+          "end_ms": 94840
+        },
+        {
+          "word": "the",
+          "start_ms": 94840,
+          "end_ms": 95040
+        },
+        {
+          "word": "corner,",
+          "start_ms": 95040,
+          "end_ms": 95390
+        },
+        {
+          "word": "look",
+          "start_ms": 95680,
+          "end_ms": 95780
+        },
+        {
+          "word": "up",
+          "start_ms": 95780,
+          "end_ms": 95900
+        },
+        {
+          "word": "from",
+          "start_ms": 95900,
+          "end_ms": 96040
+        },
+        {
+          "word": "the",
+          "start_ms": 96040,
+          "end_ms": 96120
+        },
+        {
+          "word": "screen.",
+          "start_ms": 96120,
+          "end_ms": 96420
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Match the street sign overhead with the name on your map, watch for traffic at the crossing, and scan for a small sign with an arrow pointing down a side path.",
+      "start_ms": 97160,
+      "end_ms": 104420,
+      "words": [
+        {
+          "word": "Match",
+          "start_ms": 97160,
+          "end_ms": 97260
+        },
+        {
+          "word": "the",
+          "start_ms": 97260,
+          "end_ms": 97420
+        },
+        {
+          "word": "street",
+          "start_ms": 97420,
+          "end_ms": 97600
+        },
+        {
+          "word": "sign",
+          "start_ms": 97600,
+          "end_ms": 97860
+        },
+        {
+          "word": "overhead",
+          "start_ms": 97860,
+          "end_ms": 98160
+        },
+        {
+          "word": "with",
+          "start_ms": 98160,
+          "end_ms": 98520
+        },
+        {
+          "word": "the",
+          "start_ms": 98520,
+          "end_ms": 98600
+        },
+        {
+          "word": "name",
+          "start_ms": 98600,
+          "end_ms": 98800
+        },
+        {
+          "word": "on",
+          "start_ms": 98800,
+          "end_ms": 98960
+        },
+        {
+          "word": "your",
+          "start_ms": 98960,
+          "end_ms": 99080
+        },
+        {
+          "word": "map,",
+          "start_ms": 99080,
+          "end_ms": 99530
+        },
+        {
+          "word": "watch",
+          "start_ms": 99840,
+          "end_ms": 99900
+        },
+        {
+          "word": "for",
+          "start_ms": 99900,
+          "end_ms": 100040
+        },
+        {
+          "word": "traffic",
+          "start_ms": 100040,
+          "end_ms": 100320
+        },
+        {
+          "word": "at",
+          "start_ms": 100320,
+          "end_ms": 100520
+        },
+        {
+          "word": "the",
+          "start_ms": 100520,
+          "end_ms": 100580
+        },
+        {
+          "word": "crossing,",
+          "start_ms": 100580,
+          "end_ms": 101080
+        },
+        {
+          "word": "and",
+          "start_ms": 101440,
+          "end_ms": 101460
+        },
+        {
+          "word": "scan",
+          "start_ms": 101460,
+          "end_ms": 101700
+        },
+        {
+          "word": "for",
+          "start_ms": 101700,
+          "end_ms": 102000
+        },
+        {
+          "word": "a",
+          "start_ms": 102000,
+          "end_ms": 102100
+        },
+        {
+          "word": "small",
+          "start_ms": 102100,
+          "end_ms": 102360
+        },
+        {
+          "word": "sign",
+          "start_ms": 102360,
+          "end_ms": 102820
+        },
+        {
+          "word": "with",
+          "start_ms": 102820,
+          "end_ms": 102980
+        },
+        {
+          "word": "an",
+          "start_ms": 102980,
+          "end_ms": 103080
+        },
+        {
+          "word": "arrow",
+          "start_ms": 103080,
+          "end_ms": 103340
+        },
+        {
+          "word": "pointing",
+          "start_ms": 103340,
+          "end_ms": 103700
+        },
+        {
+          "word": "down",
+          "start_ms": 103700,
+          "end_ms": 103980
+        },
+        {
+          "word": "a",
+          "start_ms": 103980,
+          "end_ms": 104080
+        },
+        {
+          "word": "side",
+          "start_ms": 104080,
+          "end_ms": 104320
+        },
+        {
+          "word": "path.",
+          "start_ms": 104320,
+          "end_ms": 104420
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "A phone map gets you to the right block; your own eyes find the open door.",
+      "start_ms": 105320,
+      "end_ms": 109510,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 105320,
+          "end_ms": 105340
+        },
+        {
+          "word": "phone",
+          "start_ms": 105460,
+          "end_ms": 105560
+        },
+        {
+          "word": "map",
+          "start_ms": 105560,
+          "end_ms": 105800
+        },
+        {
+          "word": "gets",
+          "start_ms": 105800,
+          "end_ms": 106140
+        },
+        {
+          "word": "you",
+          "start_ms": 106140,
+          "end_ms": 106320
+        },
+        {
+          "word": "to",
+          "start_ms": 106320,
+          "end_ms": 106420
+        },
+        {
+          "word": "the",
+          "start_ms": 106420,
+          "end_ms": 106480
+        },
+        {
+          "word": "right",
+          "start_ms": 106480,
+          "end_ms": 106600
+        },
+        {
+          "word": "block;",
+          "start_ms": 106600,
+          "end_ms": 107520
+        },
+        {
+          "word": "your",
+          "start_ms": 107520,
+          "end_ms": 107560
+        },
+        {
+          "word": "own",
+          "start_ms": 109490,
+          "end_ms": 109510
+        },
+        {
+          "word": "eyes",
+          "start_ms": 109490,
+          "end_ms": 109510
+        },
+        {
+          "word": "find",
+          "start_ms": 109490,
+          "end_ms": 109510
+        },
+        {
+          "word": "the",
+          "start_ms": 109490,
+          "end_ms": 109510
+        },
+        {
+          "word": "open",
+          "start_ms": 109490,
+          "end_ms": 109510
+        },
+        {
+          "word": "door.",
+          "start_ms": 109490,
+          "end_ms": 109510
+        }
+      ]
+    }
+  ]
+}

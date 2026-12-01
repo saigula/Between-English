@@ -1,0 +1,1937 @@
+{
+  "article_id": "C04-17",
+  "voice_name": "Schedar",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "a40ab1c416cec9c8659d3a14732a3a5d010300e153d819db3a55e295c98f927b",
+  "duration_ms": 156560,
+  "input_lufs": -17.23,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 14,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Bangkok Has More Than One Kind of Market",
+      "start_ms": 140,
+      "end_ms": 2560,
+      "words": [
+        {
+          "word": "Bangkok",
+          "start_ms": 140,
+          "end_ms": 300
+        },
+        {
+          "word": "Has",
+          "start_ms": 300,
+          "end_ms": 820
+        },
+        {
+          "word": "More",
+          "start_ms": 820,
+          "end_ms": 1120
+        },
+        {
+          "word": "Than",
+          "start_ms": 1120,
+          "end_ms": 1360
+        },
+        {
+          "word": "One",
+          "start_ms": 1360,
+          "end_ms": 1740
+        },
+        {
+          "word": "Kind",
+          "start_ms": 1740,
+          "end_ms": 2120
+        },
+        {
+          "word": "of",
+          "start_ms": 2120,
+          "end_ms": 2300
+        },
+        {
+          "word": "Market",
+          "start_ms": 2300,
+          "end_ms": 2560
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Tell a friend you visited a market in Bangkok, and they will probably ask right away: 'Which one?'",
+      "start_ms": 2560,
+      "end_ms": 8940,
+      "words": [
+        {
+          "word": "Tell",
+          "start_ms": 2560,
+          "end_ms": 3000
+        },
+        {
+          "word": "a",
+          "start_ms": 3620,
+          "end_ms": 3800
+        },
+        {
+          "word": "friend",
+          "start_ms": 3800,
+          "end_ms": 4000
+        },
+        {
+          "word": "you",
+          "start_ms": 4000,
+          "end_ms": 4200
+        },
+        {
+          "word": "visited",
+          "start_ms": 4200,
+          "end_ms": 4500
+        },
+        {
+          "word": "a",
+          "start_ms": 4500,
+          "end_ms": 4720
+        },
+        {
+          "word": "market",
+          "start_ms": 4720,
+          "end_ms": 5020
+        },
+        {
+          "word": "in",
+          "start_ms": 5020,
+          "end_ms": 5160
+        },
+        {
+          "word": "Bangkok,",
+          "start_ms": 5160,
+          "end_ms": 5680
+        },
+        {
+          "word": "and",
+          "start_ms": 5900,
+          "end_ms": 5920
+        },
+        {
+          "word": "they",
+          "start_ms": 5920,
+          "end_ms": 6240
+        },
+        {
+          "word": "will",
+          "start_ms": 6240,
+          "end_ms": 6440
+        },
+        {
+          "word": "probably",
+          "start_ms": 6440,
+          "end_ms": 6840
+        },
+        {
+          "word": "ask",
+          "start_ms": 6840,
+          "end_ms": 7220
+        },
+        {
+          "word": "right",
+          "start_ms": 7220,
+          "end_ms": 7480
+        },
+        {
+          "word": "away:",
+          "start_ms": 7480,
+          "end_ms": 8080
+        },
+        {
+          "word": "'Which",
+          "start_ms": 8340,
+          "end_ms": 8540
+        },
+        {
+          "word": "one?'",
+          "start_ms": 8540,
+          "end_ms": 8940
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "In Thailand's bustling capital, a market is not a single type of place—it is an entire rhythm of daily life shifting from dawn to midnight, from riverbanks to railway sidings.",
+      "start_ms": 9980,
+      "end_ms": 21400,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 9980,
+          "end_ms": 10000
+        },
+        {
+          "word": "Thailand's",
+          "start_ms": 9980,
+          "end_ms": 10560
+        },
+        {
+          "word": "bustling",
+          "start_ms": 10560,
+          "end_ms": 10940
+        },
+        {
+          "word": "capital,",
+          "start_ms": 10940,
+          "end_ms": 11320
+        },
+        {
+          "word": "a",
+          "start_ms": 11320,
+          "end_ms": 11720
+        },
+        {
+          "word": "market",
+          "start_ms": 11740,
+          "end_ms": 12020
+        },
+        {
+          "word": "is",
+          "start_ms": 12020,
+          "end_ms": 12240
+        },
+        {
+          "word": "not",
+          "start_ms": 12240,
+          "end_ms": 12520
+        },
+        {
+          "word": "a",
+          "start_ms": 12520,
+          "end_ms": 12640
+        },
+        {
+          "word": "single",
+          "start_ms": 12640,
+          "end_ms": 12920
+        },
+        {
+          "word": "type",
+          "start_ms": 12920,
+          "end_ms": 13360
+        },
+        {
+          "word": "of",
+          "start_ms": 13360,
+          "end_ms": 13560
+        },
+        {
+          "word": "place—it",
+          "start_ms": 13760,
+          "end_ms": 14820
+        },
+        {
+          "word": "is",
+          "start_ms": 14820,
+          "end_ms": 14980
+        },
+        {
+          "word": "an",
+          "start_ms": 14980,
+          "end_ms": 15120
+        },
+        {
+          "word": "entire",
+          "start_ms": 15120,
+          "end_ms": 15420
+        },
+        {
+          "word": "rhythm",
+          "start_ms": 15420,
+          "end_ms": 15940
+        },
+        {
+          "word": "of",
+          "start_ms": 15940,
+          "end_ms": 16280
+        },
+        {
+          "word": "daily",
+          "start_ms": 16280,
+          "end_ms": 16480
+        },
+        {
+          "word": "life",
+          "start_ms": 16480,
+          "end_ms": 16900
+        },
+        {
+          "word": "shifting",
+          "start_ms": 16900,
+          "end_ms": 17660
+        },
+        {
+          "word": "from",
+          "start_ms": 17660,
+          "end_ms": 18000
+        },
+        {
+          "word": "dawn",
+          "start_ms": 18000,
+          "end_ms": 18260
+        },
+        {
+          "word": "to",
+          "start_ms": 18260,
+          "end_ms": 18640
+        },
+        {
+          "word": "midnight,",
+          "start_ms": 18640,
+          "end_ms": 19200
+        },
+        {
+          "word": "from",
+          "start_ms": 19420,
+          "end_ms": 19520
+        },
+        {
+          "word": "riverbanks",
+          "start_ms": 19520,
+          "end_ms": 20160
+        },
+        {
+          "word": "to",
+          "start_ms": 20160,
+          "end_ms": 20520
+        },
+        {
+          "word": "railway",
+          "start_ms": 20520,
+          "end_ms": 20760
+        },
+        {
+          "word": "sidings.",
+          "start_ms": 20760,
+          "end_ms": 21400
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Wake before sunrise and follow the scent of jasmine and wet marigolds to Pak Khlong Talat, Bangkok's historic wholesale flower market beside the Chao Phraya River.",
+      "start_ms": 22860,
+      "end_ms": 32780,
+      "words": [
+        {
+          "word": "Wake",
+          "start_ms": 22860,
+          "end_ms": 22920
+        },
+        {
+          "word": "before",
+          "start_ms": 22920,
+          "end_ms": 23220
+        },
+        {
+          "word": "sunrise",
+          "start_ms": 23220,
+          "end_ms": 23640
+        },
+        {
+          "word": "and",
+          "start_ms": 23640,
+          "end_ms": 24120
+        },
+        {
+          "word": "follow",
+          "start_ms": 24120,
+          "end_ms": 24600
+        },
+        {
+          "word": "the",
+          "start_ms": 24600,
+          "end_ms": 24860
+        },
+        {
+          "word": "scent",
+          "start_ms": 24860,
+          "end_ms": 25160
+        },
+        {
+          "word": "of",
+          "start_ms": 25160,
+          "end_ms": 25360
+        },
+        {
+          "word": "jasmine",
+          "start_ms": 25360,
+          "end_ms": 25920
+        },
+        {
+          "word": "and",
+          "start_ms": 25920,
+          "end_ms": 26200
+        },
+        {
+          "word": "wet",
+          "start_ms": 26200,
+          "end_ms": 26400
+        },
+        {
+          "word": "marigolds",
+          "start_ms": 26400,
+          "end_ms": 27020
+        },
+        {
+          "word": "to",
+          "start_ms": 27120,
+          "end_ms": 27340
+        },
+        {
+          "word": "Pak",
+          "start_ms": 27340,
+          "end_ms": 27540
+        },
+        {
+          "word": "Khlong",
+          "start_ms": 27540,
+          "end_ms": 27920
+        },
+        {
+          "word": "Talat,",
+          "start_ms": 27920,
+          "end_ms": 28360
+        },
+        {
+          "word": "Bangkok's",
+          "start_ms": 29100,
+          "end_ms": 29540
+        },
+        {
+          "word": "historic",
+          "start_ms": 29540,
+          "end_ms": 30020
+        },
+        {
+          "word": "wholesale",
+          "start_ms": 30020,
+          "end_ms": 30420
+        },
+        {
+          "word": "flower",
+          "start_ms": 30420,
+          "end_ms": 30880
+        },
+        {
+          "word": "market",
+          "start_ms": 30880,
+          "end_ms": 31320
+        },
+        {
+          "word": "beside",
+          "start_ms": 31320,
+          "end_ms": 31660
+        },
+        {
+          "word": "the",
+          "start_ms": 31660,
+          "end_ms": 31900
+        },
+        {
+          "word": "Chao",
+          "start_ms": 31900,
+          "end_ms": 32080
+        },
+        {
+          "word": "Phraya",
+          "start_ms": 32080,
+          "end_ms": 32500
+        },
+        {
+          "word": "River.",
+          "start_ms": 32500,
+          "end_ms": 32780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Under bare fluorescent bulbs, vendors sit cross-legged weaving intricate garlands for temple offerings while delivery trucks unload mountains of purple orchids and lotus buds long before office commuters even switch off their alarms.",
+      "start_ms": 33740,
+      "end_ms": 47560,
+      "words": [
+        {
+          "word": "Under",
+          "start_ms": 33740,
+          "end_ms": 33760
+        },
+        {
+          "word": "bare",
+          "start_ms": 33760,
+          "end_ms": 34060
+        },
+        {
+          "word": "fluorescent",
+          "start_ms": 34060,
+          "end_ms": 34580
+        },
+        {
+          "word": "bulbs,",
+          "start_ms": 34580,
+          "end_ms": 35280
+        },
+        {
+          "word": "vendors",
+          "start_ms": 35700,
+          "end_ms": 35860
+        },
+        {
+          "word": "sit",
+          "start_ms": 35860,
+          "end_ms": 36140
+        },
+        {
+          "word": "cross-legged",
+          "start_ms": 36140,
+          "end_ms": 36840
+        },
+        {
+          "word": "weaving",
+          "start_ms": 36840,
+          "end_ms": 37260
+        },
+        {
+          "word": "intricate",
+          "start_ms": 37260,
+          "end_ms": 37820
+        },
+        {
+          "word": "garlands",
+          "start_ms": 37820,
+          "end_ms": 38380
+        },
+        {
+          "word": "for",
+          "start_ms": 38380,
+          "end_ms": 38660
+        },
+        {
+          "word": "temple",
+          "start_ms": 38660,
+          "end_ms": 38880
+        },
+        {
+          "word": "offerings",
+          "start_ms": 38880,
+          "end_ms": 39280
+        },
+        {
+          "word": "while",
+          "start_ms": 39320,
+          "end_ms": 40060
+        },
+        {
+          "word": "delivery",
+          "start_ms": 40060,
+          "end_ms": 40400
+        },
+        {
+          "word": "trucks",
+          "start_ms": 40400,
+          "end_ms": 40800
+        },
+        {
+          "word": "unload",
+          "start_ms": 40800,
+          "end_ms": 41340
+        },
+        {
+          "word": "mountains",
+          "start_ms": 41340,
+          "end_ms": 41900
+        },
+        {
+          "word": "of",
+          "start_ms": 41900,
+          "end_ms": 42180
+        },
+        {
+          "word": "purple",
+          "start_ms": 42360,
+          "end_ms": 42460
+        },
+        {
+          "word": "orchids",
+          "start_ms": 42460,
+          "end_ms": 43160
+        },
+        {
+          "word": "and",
+          "start_ms": 43160,
+          "end_ms": 43360
+        },
+        {
+          "word": "lotus",
+          "start_ms": 43360,
+          "end_ms": 43720
+        },
+        {
+          "word": "buds",
+          "start_ms": 43720,
+          "end_ms": 43960
+        },
+        {
+          "word": "long",
+          "start_ms": 43960,
+          "end_ms": 44660
+        },
+        {
+          "word": "before",
+          "start_ms": 44660,
+          "end_ms": 45040
+        },
+        {
+          "word": "office",
+          "start_ms": 45100,
+          "end_ms": 45500
+        },
+        {
+          "word": "commuters",
+          "start_ms": 45500,
+          "end_ms": 45800
+        },
+        {
+          "word": "even",
+          "start_ms": 45800,
+          "end_ms": 46280
+        },
+        {
+          "word": "switch",
+          "start_ms": 46280,
+          "end_ms": 46560
+        },
+        {
+          "word": "off",
+          "start_ms": 46560,
+          "end_ms": 46820
+        },
+        {
+          "word": "their",
+          "start_ms": 46820,
+          "end_ms": 47000
+        },
+        {
+          "word": "alarms.",
+          "start_ms": 47000,
+          "end_ms": 47560
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Move out to the canals outside the city centre, and you encounter a very different heritage: floating markets such as Amphawa or Taling Chan.",
+      "start_ms": 48600,
+      "end_ms": 57180,
+      "words": [
+        {
+          "word": "Move",
+          "start_ms": 48600,
+          "end_ms": 48760
+        },
+        {
+          "word": "out",
+          "start_ms": 48760,
+          "end_ms": 48900
+        },
+        {
+          "word": "to",
+          "start_ms": 48900,
+          "end_ms": 49060
+        },
+        {
+          "word": "the",
+          "start_ms": 49060,
+          "end_ms": 49140
+        },
+        {
+          "word": "canals",
+          "start_ms": 49140,
+          "end_ms": 49560
+        },
+        {
+          "word": "outside",
+          "start_ms": 49560,
+          "end_ms": 49920
+        },
+        {
+          "word": "the",
+          "start_ms": 49940,
+          "end_ms": 50260
+        },
+        {
+          "word": "city",
+          "start_ms": 50260,
+          "end_ms": 50400
+        },
+        {
+          "word": "centre,",
+          "start_ms": 50400,
+          "end_ms": 50660
+        },
+        {
+          "word": "and",
+          "start_ms": 51120,
+          "end_ms": 51220
+        },
+        {
+          "word": "you",
+          "start_ms": 51220,
+          "end_ms": 51360
+        },
+        {
+          "word": "encounter",
+          "start_ms": 51360,
+          "end_ms": 51620
+        },
+        {
+          "word": "a",
+          "start_ms": 51620,
+          "end_ms": 51880
+        },
+        {
+          "word": "very",
+          "start_ms": 51880,
+          "end_ms": 52340
+        },
+        {
+          "word": "different",
+          "start_ms": 52340,
+          "end_ms": 52740
+        },
+        {
+          "word": "heritage:",
+          "start_ms": 52740,
+          "end_ms": 53390
+        },
+        {
+          "word": "floating",
+          "start_ms": 54100,
+          "end_ms": 54320
+        },
+        {
+          "word": "markets",
+          "start_ms": 54320,
+          "end_ms": 54600
+        },
+        {
+          "word": "such",
+          "start_ms": 54820,
+          "end_ms": 55240
+        },
+        {
+          "word": "as",
+          "start_ms": 55240,
+          "end_ms": 55480
+        },
+        {
+          "word": "Amphawa",
+          "start_ms": 55480,
+          "end_ms": 56060
+        },
+        {
+          "word": "or",
+          "start_ms": 56060,
+          "end_ms": 56500
+        },
+        {
+          "word": "Taling",
+          "start_ms": 56500,
+          "end_ms": 56800
+        },
+        {
+          "word": "Chan.",
+          "start_ms": 56800,
+          "end_ms": 57180
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Here, long wooden boats bob gently beside wooden walkways, acting as miniature floating kitchens.",
+      "start_ms": 58220,
+      "end_ms": 64440,
+      "words": [
+        {
+          "word": "Here,",
+          "start_ms": 58220,
+          "end_ms": 58840
+        },
+        {
+          "word": "long",
+          "start_ms": 58940,
+          "end_ms": 59120
+        },
+        {
+          "word": "wooden",
+          "start_ms": 59120,
+          "end_ms": 59400
+        },
+        {
+          "word": "boats",
+          "start_ms": 59520,
+          "end_ms": 59760
+        },
+        {
+          "word": "bob",
+          "start_ms": 59760,
+          "end_ms": 60260
+        },
+        {
+          "word": "gently",
+          "start_ms": 60260,
+          "end_ms": 60740
+        },
+        {
+          "word": "beside",
+          "start_ms": 60740,
+          "end_ms": 61240
+        },
+        {
+          "word": "wooden",
+          "start_ms": 61240,
+          "end_ms": 61500
+        },
+        {
+          "word": "walkways,",
+          "start_ms": 61500,
+          "end_ms": 62060
+        },
+        {
+          "word": "acting",
+          "start_ms": 62660,
+          "end_ms": 62800
+        },
+        {
+          "word": "as",
+          "start_ms": 62800,
+          "end_ms": 62980
+        },
+        {
+          "word": "miniature",
+          "start_ms": 62980,
+          "end_ms": 63400
+        },
+        {
+          "word": "floating",
+          "start_ms": 63400,
+          "end_ms": 63820
+        },
+        {
+          "word": "kitchens.",
+          "start_ms": 63820,
+          "end_ms": 64440
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Vendors in wide straw hats grill river prawns over tiny charcoal braziers or ladle steaming boat noodles straight from simmering pots onto your waiting plate.",
+      "start_ms": 65300,
+      "end_ms": 74260,
+      "words": [
+        {
+          "word": "Vendors",
+          "start_ms": 65300,
+          "end_ms": 65560
+        },
+        {
+          "word": "in",
+          "start_ms": 65560,
+          "end_ms": 65720
+        },
+        {
+          "word": "wide",
+          "start_ms": 65720,
+          "end_ms": 65980
+        },
+        {
+          "word": "straw",
+          "start_ms": 65980,
+          "end_ms": 66340
+        },
+        {
+          "word": "hats",
+          "start_ms": 66340,
+          "end_ms": 66820
+        },
+        {
+          "word": "grill",
+          "start_ms": 66860,
+          "end_ms": 67160
+        },
+        {
+          "word": "river",
+          "start_ms": 67160,
+          "end_ms": 67500
+        },
+        {
+          "word": "prawns",
+          "start_ms": 67500,
+          "end_ms": 68180
+        },
+        {
+          "word": "over",
+          "start_ms": 68180,
+          "end_ms": 68320
+        },
+        {
+          "word": "tiny",
+          "start_ms": 68320,
+          "end_ms": 68600
+        },
+        {
+          "word": "charcoal",
+          "start_ms": 68600,
+          "end_ms": 69000
+        },
+        {
+          "word": "braziers",
+          "start_ms": 69000,
+          "end_ms": 69620
+        },
+        {
+          "word": "or",
+          "start_ms": 70080,
+          "end_ms": 70180
+        },
+        {
+          "word": "ladle",
+          "start_ms": 70180,
+          "end_ms": 70720
+        },
+        {
+          "word": "steaming",
+          "start_ms": 70720,
+          "end_ms": 71180
+        },
+        {
+          "word": "boat",
+          "start_ms": 71180,
+          "end_ms": 71460
+        },
+        {
+          "word": "noodles",
+          "start_ms": 71460,
+          "end_ms": 71660
+        },
+        {
+          "word": "straight",
+          "start_ms": 71660,
+          "end_ms": 72120
+        },
+        {
+          "word": "from",
+          "start_ms": 72120,
+          "end_ms": 72420
+        },
+        {
+          "word": "simmering",
+          "start_ms": 72420,
+          "end_ms": 72880
+        },
+        {
+          "word": "pots",
+          "start_ms": 72880,
+          "end_ms": 73100
+        },
+        {
+          "word": "onto",
+          "start_ms": 73100,
+          "end_ms": 73440
+        },
+        {
+          "word": "your",
+          "start_ms": 73440,
+          "end_ms": 73680
+        },
+        {
+          "word": "waiting",
+          "start_ms": 73680,
+          "end_ms": 73860
+        },
+        {
+          "word": "plate.",
+          "start_ms": 73860,
+          "end_ms": 74260
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "On Saturdays and Sundays, the city's energy explodes at Chatuchak Weekend Market—one of the largest open-air markets on Earth, packing more than fifteen thousand stalls into a dizzying maze of narrow shaded lanes.",
+      "start_ms": 75660,
+      "end_ms": 88700,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 75660,
+          "end_ms": 75760
+        },
+        {
+          "word": "Saturdays",
+          "start_ms": 75760,
+          "end_ms": 75980
+        },
+        {
+          "word": "and",
+          "start_ms": 75980,
+          "end_ms": 76320
+        },
+        {
+          "word": "Sundays,",
+          "start_ms": 76320,
+          "end_ms": 76660
+        },
+        {
+          "word": "the",
+          "start_ms": 76660,
+          "end_ms": 77300
+        },
+        {
+          "word": "city's",
+          "start_ms": 77300,
+          "end_ms": 77600
+        },
+        {
+          "word": "energy",
+          "start_ms": 77600,
+          "end_ms": 77780
+        },
+        {
+          "word": "explodes",
+          "start_ms": 77780,
+          "end_ms": 78400
+        },
+        {
+          "word": "at",
+          "start_ms": 78400,
+          "end_ms": 78940
+        },
+        {
+          "word": "Chatuchak",
+          "start_ms": 79060,
+          "end_ms": 79520
+        },
+        {
+          "word": "Weekend",
+          "start_ms": 79520,
+          "end_ms": 79740
+        },
+        {
+          "word": "Market—one",
+          "start_ms": 80820,
+          "end_ms": 80920
+        },
+        {
+          "word": "of",
+          "start_ms": 80920,
+          "end_ms": 81040
+        },
+        {
+          "word": "the",
+          "start_ms": 81040,
+          "end_ms": 81100
+        },
+        {
+          "word": "largest",
+          "start_ms": 81100,
+          "end_ms": 81520
+        },
+        {
+          "word": "open-air",
+          "start_ms": 81520,
+          "end_ms": 82100
+        },
+        {
+          "word": "markets",
+          "start_ms": 82100,
+          "end_ms": 82420
+        },
+        {
+          "word": "on",
+          "start_ms": 82420,
+          "end_ms": 82680
+        },
+        {
+          "word": "Earth,",
+          "start_ms": 82680,
+          "end_ms": 83080
+        },
+        {
+          "word": "packing",
+          "start_ms": 83680,
+          "end_ms": 83820
+        },
+        {
+          "word": "more",
+          "start_ms": 83820,
+          "end_ms": 84060
+        },
+        {
+          "word": "than",
+          "start_ms": 84060,
+          "end_ms": 84200
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 84200,
+          "end_ms": 84460
+        },
+        {
+          "word": "thousand",
+          "start_ms": 84460,
+          "end_ms": 85060
+        },
+        {
+          "word": "stalls",
+          "start_ms": 85280,
+          "end_ms": 85640
+        },
+        {
+          "word": "into",
+          "start_ms": 85640,
+          "end_ms": 86080
+        },
+        {
+          "word": "a",
+          "start_ms": 86080,
+          "end_ms": 86240
+        },
+        {
+          "word": "dizzying",
+          "start_ms": 86240,
+          "end_ms": 86760
+        },
+        {
+          "word": "maze",
+          "start_ms": 86760,
+          "end_ms": 87000
+        },
+        {
+          "word": "of",
+          "start_ms": 87000,
+          "end_ms": 87420
+        },
+        {
+          "word": "narrow",
+          "start_ms": 87420,
+          "end_ms": 87700
+        },
+        {
+          "word": "shaded",
+          "start_ms": 88340,
+          "end_ms": 88400
+        },
+        {
+          "word": "lanes.",
+          "start_ms": 88400,
+          "end_ms": 88700
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "One alley sells hand-carved teak bowls and vintage vinyl records; turn a single corner and you stumble into vintage denim, bonsai trees, ceramic teacups, and chilled coconut ice cream served inside fresh shells.",
+      "start_ms": 89840,
+      "end_ms": 102680,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 89840,
+          "end_ms": 89900
+        },
+        {
+          "word": "alley",
+          "start_ms": 89900,
+          "end_ms": 90120
+        },
+        {
+          "word": "sells",
+          "start_ms": 90120,
+          "end_ms": 90460
+        },
+        {
+          "word": "hand-carved",
+          "start_ms": 90460,
+          "end_ms": 91420
+        },
+        {
+          "word": "teak",
+          "start_ms": 91560,
+          "end_ms": 91700
+        },
+        {
+          "word": "bowls",
+          "start_ms": 91700,
+          "end_ms": 92020
+        },
+        {
+          "word": "and",
+          "start_ms": 92020,
+          "end_ms": 92360
+        },
+        {
+          "word": "vintage",
+          "start_ms": 92360,
+          "end_ms": 92640
+        },
+        {
+          "word": "vinyl",
+          "start_ms": 92640,
+          "end_ms": 92960
+        },
+        {
+          "word": "records;",
+          "start_ms": 93170,
+          "end_ms": 93820
+        },
+        {
+          "word": "turn",
+          "start_ms": 94100,
+          "end_ms": 94200
+        },
+        {
+          "word": "a",
+          "start_ms": 94200,
+          "end_ms": 94360
+        },
+        {
+          "word": "single",
+          "start_ms": 94360,
+          "end_ms": 94540
+        },
+        {
+          "word": "corner",
+          "start_ms": 94540,
+          "end_ms": 94900
+        },
+        {
+          "word": "and",
+          "start_ms": 94900,
+          "end_ms": 95240
+        },
+        {
+          "word": "you",
+          "start_ms": 95240,
+          "end_ms": 95380
+        },
+        {
+          "word": "stumble",
+          "start_ms": 95380,
+          "end_ms": 95640
+        },
+        {
+          "word": "into",
+          "start_ms": 95640,
+          "end_ms": 96020
+        },
+        {
+          "word": "vintage",
+          "start_ms": 96020,
+          "end_ms": 96260
+        },
+        {
+          "word": "denim,",
+          "start_ms": 96260,
+          "end_ms": 96880
+        },
+        {
+          "word": "bonsai",
+          "start_ms": 97280,
+          "end_ms": 97600
+        },
+        {
+          "word": "trees,",
+          "start_ms": 97600,
+          "end_ms": 98480
+        },
+        {
+          "word": "ceramic",
+          "start_ms": 98480,
+          "end_ms": 98760
+        },
+        {
+          "word": "teacups,",
+          "start_ms": 98760,
+          "end_ms": 99440
+        },
+        {
+          "word": "and",
+          "start_ms": 99740,
+          "end_ms": 99840
+        },
+        {
+          "word": "chilled",
+          "start_ms": 99840,
+          "end_ms": 100060
+        },
+        {
+          "word": "coconut",
+          "start_ms": 100060,
+          "end_ms": 100520
+        },
+        {
+          "word": "ice",
+          "start_ms": 100520,
+          "end_ms": 100780
+        },
+        {
+          "word": "cream",
+          "start_ms": 100780,
+          "end_ms": 101060
+        },
+        {
+          "word": "served",
+          "start_ms": 101220,
+          "end_ms": 101400
+        },
+        {
+          "word": "inside",
+          "start_ms": 101400,
+          "end_ms": 101680
+        },
+        {
+          "word": "fresh",
+          "start_ms": 101680,
+          "end_ms": 102120
+        },
+        {
+          "word": "shells.",
+          "start_ms": 102120,
+          "end_ms": 102680
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Then, once tropical heat eases after sunset, Bangkok's night markets switch on strings of warm fairy lights across open plazas and riverside warehouses.",
+      "start_ms": 103820,
+      "end_ms": 113100,
+      "words": [
+        {
+          "word": "Then,",
+          "start_ms": 103820,
+          "end_ms": 104200
+        },
+        {
+          "word": "once",
+          "start_ms": 104420,
+          "end_ms": 104480
+        },
+        {
+          "word": "tropical",
+          "start_ms": 104480,
+          "end_ms": 104780
+        },
+        {
+          "word": "heat",
+          "start_ms": 104780,
+          "end_ms": 105200
+        },
+        {
+          "word": "eases",
+          "start_ms": 105200,
+          "end_ms": 105620
+        },
+        {
+          "word": "after",
+          "start_ms": 105620,
+          "end_ms": 105900
+        },
+        {
+          "word": "sunset,",
+          "start_ms": 105900,
+          "end_ms": 106950
+        },
+        {
+          "word": "Bangkok's",
+          "start_ms": 107300,
+          "end_ms": 107500
+        },
+        {
+          "word": "night",
+          "start_ms": 107500,
+          "end_ms": 107680
+        },
+        {
+          "word": "markets",
+          "start_ms": 107680,
+          "end_ms": 108060
+        },
+        {
+          "word": "switch",
+          "start_ms": 108060,
+          "end_ms": 108420
+        },
+        {
+          "word": "on",
+          "start_ms": 108420,
+          "end_ms": 108640
+        },
+        {
+          "word": "strings",
+          "start_ms": 108640,
+          "end_ms": 108960
+        },
+        {
+          "word": "of",
+          "start_ms": 108960,
+          "end_ms": 109360
+        },
+        {
+          "word": "warm",
+          "start_ms": 109360,
+          "end_ms": 109700
+        },
+        {
+          "word": "fairy",
+          "start_ms": 109700,
+          "end_ms": 110000
+        },
+        {
+          "word": "lights",
+          "start_ms": 110000,
+          "end_ms": 110380
+        },
+        {
+          "word": "across",
+          "start_ms": 110560,
+          "end_ms": 110780
+        },
+        {
+          "word": "open",
+          "start_ms": 110840,
+          "end_ms": 111220
+        },
+        {
+          "word": "plazas",
+          "start_ms": 111240,
+          "end_ms": 111840
+        },
+        {
+          "word": "and",
+          "start_ms": 111840,
+          "end_ms": 112100
+        },
+        {
+          "word": "riverside",
+          "start_ms": 112140,
+          "end_ms": 112520
+        },
+        {
+          "word": "warehouses.",
+          "start_ms": 112520,
+          "end_ms": 113100
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Office workers unwind over spicy papaya salad, mango sticky rice, live acoustic guitar bands, and indie clothing racks long past ten o'clock.",
+      "start_ms": 114060,
+      "end_ms": 123470,
+      "words": [
+        {
+          "word": "Office",
+          "start_ms": 114060,
+          "end_ms": 114220
+        },
+        {
+          "word": "workers",
+          "start_ms": 114220,
+          "end_ms": 114540
+        },
+        {
+          "word": "unwind",
+          "start_ms": 114540,
+          "end_ms": 115160
+        },
+        {
+          "word": "over",
+          "start_ms": 115160,
+          "end_ms": 115420
+        },
+        {
+          "word": "spicy",
+          "start_ms": 115420,
+          "end_ms": 115700
+        },
+        {
+          "word": "papaya",
+          "start_ms": 115700,
+          "end_ms": 116240
+        },
+        {
+          "word": "salad,",
+          "start_ms": 116240,
+          "end_ms": 116740
+        },
+        {
+          "word": "mango",
+          "start_ms": 117240,
+          "end_ms": 117480
+        },
+        {
+          "word": "sticky",
+          "start_ms": 117480,
+          "end_ms": 117720
+        },
+        {
+          "word": "rice,",
+          "start_ms": 117720,
+          "end_ms": 118320
+        },
+        {
+          "word": "live",
+          "start_ms": 118880,
+          "end_ms": 119060
+        },
+        {
+          "word": "acoustic",
+          "start_ms": 119060,
+          "end_ms": 119300
+        },
+        {
+          "word": "guitar",
+          "start_ms": 119300,
+          "end_ms": 119720
+        },
+        {
+          "word": "bands,",
+          "start_ms": 119720,
+          "end_ms": 120260
+        },
+        {
+          "word": "and",
+          "start_ms": 120480,
+          "end_ms": 120580
+        },
+        {
+          "word": "indie",
+          "start_ms": 120580,
+          "end_ms": 120920
+        },
+        {
+          "word": "clothing",
+          "start_ms": 120920,
+          "end_ms": 121340
+        },
+        {
+          "word": "racks",
+          "start_ms": 121340,
+          "end_ms": 121620
+        },
+        {
+          "word": "long",
+          "start_ms": 121880,
+          "end_ms": 122040
+        },
+        {
+          "word": "past",
+          "start_ms": 122040,
+          "end_ms": 122400
+        },
+        {
+          "word": "ten",
+          "start_ms": 122400,
+          "end_ms": 122620
+        },
+        {
+          "word": "o'clock.",
+          "start_ms": 122620,
+          "end_ms": 123470
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 6,
+      "text": "Yet perhaps the truest portrait of Bangkok lives in its unhurried neighbourhood morning wet markets—places tourists rarely photograph, where grandmothers inspect fresh lemongrass, glistening mackerel, and warm banana-leaf parcels of steamed curry before heading home to cook.",
+      "start_ms": 123540,
+      "end_ms": 141060,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 123540,
+          "end_ms": 123640
+        },
+        {
+          "word": "perhaps",
+          "start_ms": 123640,
+          "end_ms": 124080
+        },
+        {
+          "word": "the",
+          "start_ms": 124080,
+          "end_ms": 124440
+        },
+        {
+          "word": "truest",
+          "start_ms": 124440,
+          "end_ms": 125040
+        },
+        {
+          "word": "portrait",
+          "start_ms": 125040,
+          "end_ms": 125420
+        },
+        {
+          "word": "of",
+          "start_ms": 125420,
+          "end_ms": 125660
+        },
+        {
+          "word": "Bangkok",
+          "start_ms": 125660,
+          "end_ms": 125880
+        },
+        {
+          "word": "lives",
+          "start_ms": 125880,
+          "end_ms": 126440
+        },
+        {
+          "word": "in",
+          "start_ms": 126440,
+          "end_ms": 126920
+        },
+        {
+          "word": "its",
+          "start_ms": 126920,
+          "end_ms": 127080
+        },
+        {
+          "word": "unhurried",
+          "start_ms": 127080,
+          "end_ms": 127820
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 127820,
+          "end_ms": 128260
+        },
+        {
+          "word": "morning",
+          "start_ms": 128260,
+          "end_ms": 128920
+        },
+        {
+          "word": "wet",
+          "start_ms": 128920,
+          "end_ms": 129240
+        },
+        {
+          "word": "markets—places",
+          "start_ms": 129240,
+          "end_ms": 130580
+        },
+        {
+          "word": "tourists",
+          "start_ms": 130580,
+          "end_ms": 130960
+        },
+        {
+          "word": "rarely",
+          "start_ms": 130960,
+          "end_ms": 131620
+        },
+        {
+          "word": "photograph,",
+          "start_ms": 131620,
+          "end_ms": 132240
+        },
+        {
+          "word": "where",
+          "start_ms": 132960,
+          "end_ms": 133040
+        },
+        {
+          "word": "grandmothers",
+          "start_ms": 133040,
+          "end_ms": 133700
+        },
+        {
+          "word": "inspect",
+          "start_ms": 133700,
+          "end_ms": 133840
+        },
+        {
+          "word": "fresh",
+          "start_ms": 133840,
+          "end_ms": 134360
+        },
+        {
+          "word": "lemongrass,",
+          "start_ms": 134360,
+          "end_ms": 135360
+        },
+        {
+          "word": "glistening",
+          "start_ms": 135660,
+          "end_ms": 135900
+        },
+        {
+          "word": "mackerel,",
+          "start_ms": 135900,
+          "end_ms": 136560
+        },
+        {
+          "word": "and",
+          "start_ms": 136960,
+          "end_ms": 137060
+        },
+        {
+          "word": "warm",
+          "start_ms": 137060,
+          "end_ms": 137360
+        },
+        {
+          "word": "banana-leaf",
+          "start_ms": 137360,
+          "end_ms": 138120
+        },
+        {
+          "word": "parcels",
+          "start_ms": 138120,
+          "end_ms": 138560
+        },
+        {
+          "word": "of",
+          "start_ms": 138560,
+          "end_ms": 138900
+        },
+        {
+          "word": "steamed",
+          "start_ms": 138900,
+          "end_ms": 139300
+        },
+        {
+          "word": "curry",
+          "start_ms": 139300,
+          "end_ms": 139640
+        },
+        {
+          "word": "before",
+          "start_ms": 139640,
+          "end_ms": 140220
+        },
+        {
+          "word": "heading",
+          "start_ms": 140280,
+          "end_ms": 140480
+        },
+        {
+          "word": "home",
+          "start_ms": 140480,
+          "end_ms": 140680
+        },
+        {
+          "word": "to",
+          "start_ms": 140680,
+          "end_ms": 140840
+        },
+        {
+          "word": "cook.",
+          "start_ms": 140840,
+          "end_ms": 141060
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 7,
+      "text": "Step into just one Bangkok market and you catch a snapshot; wander across all four—flower dawn, canal afternoon, weekend maze, and neon night—and you begin to feel the heartbeat of the entire city.",
+      "start_ms": 142380,
+      "end_ms": 156040,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 142380,
+          "end_ms": 142540
+        },
+        {
+          "word": "into",
+          "start_ms": 142540,
+          "end_ms": 142700
+        },
+        {
+          "word": "just",
+          "start_ms": 142700,
+          "end_ms": 142940
+        },
+        {
+          "word": "one",
+          "start_ms": 142940,
+          "end_ms": 143260
+        },
+        {
+          "word": "Bangkok",
+          "start_ms": 143260,
+          "end_ms": 143680
+        },
+        {
+          "word": "market",
+          "start_ms": 143680,
+          "end_ms": 144240
+        },
+        {
+          "word": "and",
+          "start_ms": 144240,
+          "end_ms": 144660
+        },
+        {
+          "word": "you",
+          "start_ms": 144660,
+          "end_ms": 144760
+        },
+        {
+          "word": "catch",
+          "start_ms": 144760,
+          "end_ms": 144960
+        },
+        {
+          "word": "a",
+          "start_ms": 144960,
+          "end_ms": 145120
+        },
+        {
+          "word": "snapshot;",
+          "start_ms": 145120,
+          "end_ms": 146480
+        },
+        {
+          "word": "wander",
+          "start_ms": 146500,
+          "end_ms": 146660
+        },
+        {
+          "word": "across",
+          "start_ms": 146660,
+          "end_ms": 147100
+        },
+        {
+          "word": "all",
+          "start_ms": 147240,
+          "end_ms": 147360
+        },
+        {
+          "word": "four—flower",
+          "start_ms": 147360,
+          "end_ms": 148580
+        },
+        {
+          "word": "dawn,",
+          "start_ms": 148580,
+          "end_ms": 149640
+        },
+        {
+          "word": "canal",
+          "start_ms": 149640,
+          "end_ms": 149700
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 149700,
+          "end_ms": 151140
+        },
+        {
+          "word": "weekend",
+          "start_ms": 151140,
+          "end_ms": 151360
+        },
+        {
+          "word": "maze,",
+          "start_ms": 151360,
+          "end_ms": 152240
+        },
+        {
+          "word": "and",
+          "start_ms": 152240,
+          "end_ms": 152300
+        },
+        {
+          "word": "neon",
+          "start_ms": 152300,
+          "end_ms": 152560
+        },
+        {
+          "word": "night—and",
+          "start_ms": 153700,
+          "end_ms": 153800
+        },
+        {
+          "word": "you",
+          "start_ms": 153800,
+          "end_ms": 153920
+        },
+        {
+          "word": "begin",
+          "start_ms": 153920,
+          "end_ms": 154140
+        },
+        {
+          "word": "to",
+          "start_ms": 154140,
+          "end_ms": 154280
+        },
+        {
+          "word": "feel",
+          "start_ms": 154280,
+          "end_ms": 154460
+        },
+        {
+          "word": "the",
+          "start_ms": 154460,
+          "end_ms": 154620
+        },
+        {
+          "word": "heartbeat",
+          "start_ms": 154620,
+          "end_ms": 154920
+        },
+        {
+          "word": "of",
+          "start_ms": 155280,
+          "end_ms": 155380
+        },
+        {
+          "word": "the",
+          "start_ms": 155380,
+          "end_ms": 155480
+        },
+        {
+          "word": "entire",
+          "start_ms": 155480,
+          "end_ms": 155640
+        },
+        {
+          "word": "city.",
+          "start_ms": 155640,
+          "end_ms": 156040
+        }
+      ]
+    }
+  ]
+}

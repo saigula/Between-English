@@ -1,0 +1,1587 @@
+{
+  "article_id": "C05-07",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "e7107004a13c51c0c05837f430bac8bed523e69fd4002b6f028bcb8aac04d31a",
+  "duration_ms": 120080,
+  "input_lufs": -18.71,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C05",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Forgotten?",
+      "start_ms": 600,
+      "end_ms": 1300,
+      "words": [
+        {
+          "word": "Forgotten?",
+          "start_ms": 600,
+          "end_ms": 1300
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 0,
+      "text": "Try Again",
+      "start_ms": 1300,
+      "end_ms": 1760,
+      "words": [
+        {
+          "word": "Try",
+          "start_ms": 1300,
+          "end_ms": 1360
+        },
+        {
+          "word": "Again",
+          "start_ms": 1360,
+          "end_ms": 1760
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "You spent twenty careful minutes memorising ten new English phrases on Monday night, feeling sharp and proud.",
+      "start_ms": 3060,
+      "end_ms": 10660,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 3060,
+          "end_ms": 3160
+        },
+        {
+          "word": "spent",
+          "start_ms": 3160,
+          "end_ms": 3400
+        },
+        {
+          "word": "twenty",
+          "start_ms": 3400,
+          "end_ms": 3800
+        },
+        {
+          "word": "careful",
+          "start_ms": 3800,
+          "end_ms": 4460
+        },
+        {
+          "word": "minutes",
+          "start_ms": 4460,
+          "end_ms": 4900
+        },
+        {
+          "word": "memorising",
+          "start_ms": 4900,
+          "end_ms": 5800
+        },
+        {
+          "word": "ten",
+          "start_ms": 5800,
+          "end_ms": 6240
+        },
+        {
+          "word": "new",
+          "start_ms": 6240,
+          "end_ms": 6620
+        },
+        {
+          "word": "English",
+          "start_ms": 6620,
+          "end_ms": 7040
+        },
+        {
+          "word": "phrases",
+          "start_ms": 7040,
+          "end_ms": 7380
+        },
+        {
+          "word": "on",
+          "start_ms": 7380,
+          "end_ms": 7800
+        },
+        {
+          "word": "Monday",
+          "start_ms": 7800,
+          "end_ms": 7980
+        },
+        {
+          "word": "night,",
+          "start_ms": 7980,
+          "end_ms": 8440
+        },
+        {
+          "word": "feeling",
+          "start_ms": 9120,
+          "end_ms": 9240
+        },
+        {
+          "word": "sharp",
+          "start_ms": 9240,
+          "end_ms": 9640
+        },
+        {
+          "word": "and",
+          "start_ms": 9640,
+          "end_ms": 10140
+        },
+        {
+          "word": "proud.",
+          "start_ms": 10140,
+          "end_ms": 10660
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "By Thursday morning, you try to use one in an email—and your mind goes completely blank.",
+      "start_ms": 11600,
+      "end_ms": 17670,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 11600,
+          "end_ms": 11680
+        },
+        {
+          "word": "Thursday",
+          "start_ms": 11800,
+          "end_ms": 11900
+        },
+        {
+          "word": "morning,",
+          "start_ms": 11900,
+          "end_ms": 12540
+        },
+        {
+          "word": "you",
+          "start_ms": 13000,
+          "end_ms": 13020
+        },
+        {
+          "word": "try",
+          "start_ms": 13020,
+          "end_ms": 13200
+        },
+        {
+          "word": "to",
+          "start_ms": 13200,
+          "end_ms": 13320
+        },
+        {
+          "word": "use",
+          "start_ms": 13320,
+          "end_ms": 13560
+        },
+        {
+          "word": "one",
+          "start_ms": 13560,
+          "end_ms": 13820
+        },
+        {
+          "word": "in",
+          "start_ms": 13820,
+          "end_ms": 14060
+        },
+        {
+          "word": "an",
+          "start_ms": 14060,
+          "end_ms": 14160
+        },
+        {
+          "word": "email—and",
+          "start_ms": 15380,
+          "end_ms": 15480
+        },
+        {
+          "word": "your",
+          "start_ms": 15480,
+          "end_ms": 15600
+        },
+        {
+          "word": "mind",
+          "start_ms": 15600,
+          "end_ms": 15900
+        },
+        {
+          "word": "goes",
+          "start_ms": 15900,
+          "end_ms": 16200
+        },
+        {
+          "word": "completely",
+          "start_ms": 16200,
+          "end_ms": 16920
+        },
+        {
+          "word": "blank.",
+          "start_ms": 16920,
+          "end_ms": 17670
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Instantly, a discouraging voice whispers: 'I have a terrible memory.",
+      "start_ms": 18920,
+      "end_ms": 23120,
+      "words": [
+        {
+          "word": "Instantly,",
+          "start_ms": 18920,
+          "end_ms": 19420
+        },
+        {
+          "word": "a",
+          "start_ms": 19700,
+          "end_ms": 19800
+        },
+        {
+          "word": "discouraging",
+          "start_ms": 19800,
+          "end_ms": 20240
+        },
+        {
+          "word": "voice",
+          "start_ms": 20240,
+          "end_ms": 20640
+        },
+        {
+          "word": "whispers:",
+          "start_ms": 20640,
+          "end_ms": 21320
+        },
+        {
+          "word": "'I",
+          "start_ms": 21840,
+          "end_ms": 21940
+        },
+        {
+          "word": "have",
+          "start_ms": 21940,
+          "end_ms": 22140
+        },
+        {
+          "word": "a",
+          "start_ms": 22140,
+          "end_ms": 22220
+        },
+        {
+          "word": "terrible",
+          "start_ms": 22380,
+          "end_ms": 22620
+        },
+        {
+          "word": "memory.",
+          "start_ms": 22620,
+          "end_ms": 23120
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "Why do I even bother?'",
+      "start_ms": 23760,
+      "end_ms": 24500,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 23760,
+          "end_ms": 23860
+        },
+        {
+          "word": "do",
+          "start_ms": 23860,
+          "end_ms": 23960
+        },
+        {
+          "word": "I",
+          "start_ms": 23960,
+          "end_ms": 24080
+        },
+        {
+          "word": "even",
+          "start_ms": 24080,
+          "end_ms": 24200
+        },
+        {
+          "word": "bother?'",
+          "start_ms": 24200,
+          "end_ms": 24500
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Before you close your notebook in frustration, hear a surprising piece of good news from memory science: forgetting is not a sign that your brain is broken.",
+      "start_ms": 25820,
+      "end_ms": 35540,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 25820,
+          "end_ms": 26000
+        },
+        {
+          "word": "you",
+          "start_ms": 26000,
+          "end_ms": 26200
+        },
+        {
+          "word": "close",
+          "start_ms": 26200,
+          "end_ms": 26380
+        },
+        {
+          "word": "your",
+          "start_ms": 26380,
+          "end_ms": 26620
+        },
+        {
+          "word": "notebook",
+          "start_ms": 26620,
+          "end_ms": 26940
+        },
+        {
+          "word": "in",
+          "start_ms": 26940,
+          "end_ms": 27240
+        },
+        {
+          "word": "frustration,",
+          "start_ms": 27240,
+          "end_ms": 27840
+        },
+        {
+          "word": "hear",
+          "start_ms": 28580,
+          "end_ms": 28720
+        },
+        {
+          "word": "a",
+          "start_ms": 28720,
+          "end_ms": 28960
+        },
+        {
+          "word": "surprising",
+          "start_ms": 28960,
+          "end_ms": 29420
+        },
+        {
+          "word": "piece",
+          "start_ms": 29420,
+          "end_ms": 29900
+        },
+        {
+          "word": "of",
+          "start_ms": 29980,
+          "end_ms": 30140
+        },
+        {
+          "word": "good",
+          "start_ms": 30140,
+          "end_ms": 30320
+        },
+        {
+          "word": "news",
+          "start_ms": 30320,
+          "end_ms": 30600
+        },
+        {
+          "word": "from",
+          "start_ms": 30600,
+          "end_ms": 30960
+        },
+        {
+          "word": "memory",
+          "start_ms": 30960,
+          "end_ms": 31180
+        },
+        {
+          "word": "science:",
+          "start_ms": 31180,
+          "end_ms": 31860
+        },
+        {
+          "word": "forgetting",
+          "start_ms": 32720,
+          "end_ms": 32980
+        },
+        {
+          "word": "is",
+          "start_ms": 32980,
+          "end_ms": 33680
+        },
+        {
+          "word": "not",
+          "start_ms": 33680,
+          "end_ms": 33940
+        },
+        {
+          "word": "a",
+          "start_ms": 33940,
+          "end_ms": 34020
+        },
+        {
+          "word": "sign",
+          "start_ms": 34020,
+          "end_ms": 34360
+        },
+        {
+          "word": "that",
+          "start_ms": 34360,
+          "end_ms": 34540
+        },
+        {
+          "word": "your",
+          "start_ms": 34540,
+          "end_ms": 34640
+        },
+        {
+          "word": "brain",
+          "start_ms": 34640,
+          "end_ms": 34920
+        },
+        {
+          "word": "is",
+          "start_ms": 34920,
+          "end_ms": 35100
+        },
+        {
+          "word": "broken.",
+          "start_ms": 35100,
+          "end_ms": 35540
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "It is actually a built-in step in how durable learning works.",
+      "start_ms": 36220,
+      "end_ms": 40140,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 36220,
+          "end_ms": 36280
+        },
+        {
+          "word": "is",
+          "start_ms": 36280,
+          "end_ms": 36400
+        },
+        {
+          "word": "actually",
+          "start_ms": 36400,
+          "end_ms": 36840
+        },
+        {
+          "word": "a",
+          "start_ms": 36840,
+          "end_ms": 37120
+        },
+        {
+          "word": "built-in",
+          "start_ms": 37120,
+          "end_ms": 37720
+        },
+        {
+          "word": "step",
+          "start_ms": 37720,
+          "end_ms": 38100
+        },
+        {
+          "word": "in",
+          "start_ms": 38100,
+          "end_ms": 38600
+        },
+        {
+          "word": "how",
+          "start_ms": 38600,
+          "end_ms": 38780
+        },
+        {
+          "word": "durable",
+          "start_ms": 38780,
+          "end_ms": 39040
+        },
+        {
+          "word": "learning",
+          "start_ms": 39040,
+          "end_ms": 39560
+        },
+        {
+          "word": "works.",
+          "start_ms": 39560,
+          "end_ms": 40140
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Over a century ago, German psychologist Hermann Ebbinghaus mapped out how fast human memory fades when we learn something only once—dropping sharply within the first few days.",
+      "start_ms": 41160,
+      "end_ms": 52400,
+      "words": [
+        {
+          "word": "Over",
+          "start_ms": 41160,
+          "end_ms": 41320
+        },
+        {
+          "word": "a",
+          "start_ms": 41320,
+          "end_ms": 41400
+        },
+        {
+          "word": "century",
+          "start_ms": 41400,
+          "end_ms": 41740
+        },
+        {
+          "word": "ago,",
+          "start_ms": 41740,
+          "end_ms": 42200
+        },
+        {
+          "word": "German",
+          "start_ms": 42680,
+          "end_ms": 42840
+        },
+        {
+          "word": "psychologist",
+          "start_ms": 42840,
+          "end_ms": 43520
+        },
+        {
+          "word": "Hermann",
+          "start_ms": 43520,
+          "end_ms": 44180
+        },
+        {
+          "word": "Ebbinghaus",
+          "start_ms": 44180,
+          "end_ms": 44660
+        },
+        {
+          "word": "mapped",
+          "start_ms": 44660,
+          "end_ms": 45340
+        },
+        {
+          "word": "out",
+          "start_ms": 45340,
+          "end_ms": 45640
+        },
+        {
+          "word": "how",
+          "start_ms": 45640,
+          "end_ms": 45880
+        },
+        {
+          "word": "fast",
+          "start_ms": 45880,
+          "end_ms": 46280
+        },
+        {
+          "word": "human",
+          "start_ms": 46280,
+          "end_ms": 46640
+        },
+        {
+          "word": "memory",
+          "start_ms": 46640,
+          "end_ms": 47100
+        },
+        {
+          "word": "fades",
+          "start_ms": 47100,
+          "end_ms": 47500
+        },
+        {
+          "word": "when",
+          "start_ms": 47500,
+          "end_ms": 47960
+        },
+        {
+          "word": "we",
+          "start_ms": 47960,
+          "end_ms": 48080
+        },
+        {
+          "word": "learn",
+          "start_ms": 48080,
+          "end_ms": 48260
+        },
+        {
+          "word": "something",
+          "start_ms": 48260,
+          "end_ms": 48720
+        },
+        {
+          "word": "only",
+          "start_ms": 48720,
+          "end_ms": 49080
+        },
+        {
+          "word": "once—dropping",
+          "start_ms": 49080,
+          "end_ms": 50380
+        },
+        {
+          "word": "sharply",
+          "start_ms": 50380,
+          "end_ms": 50840
+        },
+        {
+          "word": "within",
+          "start_ms": 50840,
+          "end_ms": 51340
+        },
+        {
+          "word": "the",
+          "start_ms": 51340,
+          "end_ms": 51500
+        },
+        {
+          "word": "first",
+          "start_ms": 51500,
+          "end_ms": 51720
+        },
+        {
+          "word": "few",
+          "start_ms": 51720,
+          "end_ms": 51960
+        },
+        {
+          "word": "days.",
+          "start_ms": 51960,
+          "end_ms": 52400
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Because your brain receives thousands of sights and words daily, it wisely clears out anything you touch only a single time.",
+      "start_ms": 53260,
+      "end_ms": 60870,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 53260,
+          "end_ms": 53420
+        },
+        {
+          "word": "your",
+          "start_ms": 53420,
+          "end_ms": 53560
+        },
+        {
+          "word": "brain",
+          "start_ms": 53560,
+          "end_ms": 53880
+        },
+        {
+          "word": "receives",
+          "start_ms": 53880,
+          "end_ms": 54240
+        },
+        {
+          "word": "thousands",
+          "start_ms": 54240,
+          "end_ms": 54800
+        },
+        {
+          "word": "of",
+          "start_ms": 54800,
+          "end_ms": 55240
+        },
+        {
+          "word": "sights",
+          "start_ms": 55240,
+          "end_ms": 55520
+        },
+        {
+          "word": "and",
+          "start_ms": 55520,
+          "end_ms": 55980
+        },
+        {
+          "word": "words",
+          "start_ms": 55980,
+          "end_ms": 56280
+        },
+        {
+          "word": "daily,",
+          "start_ms": 56280,
+          "end_ms": 57000
+        },
+        {
+          "word": "it",
+          "start_ms": 57400,
+          "end_ms": 57500
+        },
+        {
+          "word": "wisely",
+          "start_ms": 57500,
+          "end_ms": 57800
+        },
+        {
+          "word": "clears",
+          "start_ms": 57800,
+          "end_ms": 58320
+        },
+        {
+          "word": "out",
+          "start_ms": 58320,
+          "end_ms": 58560
+        },
+        {
+          "word": "anything",
+          "start_ms": 58560,
+          "end_ms": 58860
+        },
+        {
+          "word": "you",
+          "start_ms": 58860,
+          "end_ms": 59200
+        },
+        {
+          "word": "touch",
+          "start_ms": 59200,
+          "end_ms": 59460
+        },
+        {
+          "word": "only",
+          "start_ms": 59760,
+          "end_ms": 59880
+        },
+        {
+          "word": "a",
+          "start_ms": 59880,
+          "end_ms": 59980
+        },
+        {
+          "word": "single",
+          "start_ms": 59980,
+          "end_ms": 60220
+        },
+        {
+          "word": "time.",
+          "start_ms": 60220,
+          "end_ms": 60870
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Here is the magic twist, though.",
+      "start_ms": 61960,
+      "end_ms": 63420,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 61960,
+          "end_ms": 62060
+        },
+        {
+          "word": "is",
+          "start_ms": 62060,
+          "end_ms": 62260
+        },
+        {
+          "word": "the",
+          "start_ms": 62260,
+          "end_ms": 62400
+        },
+        {
+          "word": "magic",
+          "start_ms": 62400,
+          "end_ms": 62680
+        },
+        {
+          "word": "twist,",
+          "start_ms": 62680,
+          "end_ms": 63260
+        },
+        {
+          "word": "though.",
+          "start_ms": 63320,
+          "end_ms": 63420
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "When you forget a word, struggle for three seconds to recall it, look it up again, and meet it a second or third time days later, you send your brain an unmistakable message: 'Wait—this one keeps coming back.",
+      "start_ms": 64300,
+      "end_ms": 78320,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 64300,
+          "end_ms": 64320
+        },
+        {
+          "word": "you",
+          "start_ms": 64300,
+          "end_ms": 64400
+        },
+        {
+          "word": "forget",
+          "start_ms": 64400,
+          "end_ms": 64720
+        },
+        {
+          "word": "a",
+          "start_ms": 64720,
+          "end_ms": 64900
+        },
+        {
+          "word": "word,",
+          "start_ms": 64900,
+          "end_ms": 65350
+        },
+        {
+          "word": "struggle",
+          "start_ms": 65840,
+          "end_ms": 66060
+        },
+        {
+          "word": "for",
+          "start_ms": 66060,
+          "end_ms": 66380
+        },
+        {
+          "word": "three",
+          "start_ms": 66380,
+          "end_ms": 66660
+        },
+        {
+          "word": "seconds",
+          "start_ms": 66660,
+          "end_ms": 67100
+        },
+        {
+          "word": "to",
+          "start_ms": 67100,
+          "end_ms": 67320
+        },
+        {
+          "word": "recall",
+          "start_ms": 67320,
+          "end_ms": 67500
+        },
+        {
+          "word": "it,",
+          "start_ms": 67500,
+          "end_ms": 67840
+        },
+        {
+          "word": "look",
+          "start_ms": 68420,
+          "end_ms": 68500
+        },
+        {
+          "word": "it",
+          "start_ms": 68500,
+          "end_ms": 68620
+        },
+        {
+          "word": "up",
+          "start_ms": 68620,
+          "end_ms": 68720
+        },
+        {
+          "word": "again,",
+          "start_ms": 68720,
+          "end_ms": 69020
+        },
+        {
+          "word": "and",
+          "start_ms": 69740,
+          "end_ms": 69780
+        },
+        {
+          "word": "meet",
+          "start_ms": 69780,
+          "end_ms": 70020
+        },
+        {
+          "word": "it",
+          "start_ms": 70020,
+          "end_ms": 70140
+        },
+        {
+          "word": "a",
+          "start_ms": 70140,
+          "end_ms": 70320
+        },
+        {
+          "word": "second",
+          "start_ms": 70320,
+          "end_ms": 70660
+        },
+        {
+          "word": "or",
+          "start_ms": 70660,
+          "end_ms": 70860
+        },
+        {
+          "word": "third",
+          "start_ms": 70860,
+          "end_ms": 71080
+        },
+        {
+          "word": "time",
+          "start_ms": 71080,
+          "end_ms": 71500
+        },
+        {
+          "word": "days",
+          "start_ms": 71500,
+          "end_ms": 71780
+        },
+        {
+          "word": "later,",
+          "start_ms": 71780,
+          "end_ms": 72340
+        },
+        {
+          "word": "you",
+          "start_ms": 72860,
+          "end_ms": 72940
+        },
+        {
+          "word": "send",
+          "start_ms": 72940,
+          "end_ms": 73160
+        },
+        {
+          "word": "your",
+          "start_ms": 73160,
+          "end_ms": 73400
+        },
+        {
+          "word": "brain",
+          "start_ms": 73400,
+          "end_ms": 73680
+        },
+        {
+          "word": "an",
+          "start_ms": 73680,
+          "end_ms": 73920
+        },
+        {
+          "word": "unmistakable",
+          "start_ms": 73920,
+          "end_ms": 74800
+        },
+        {
+          "word": "message:",
+          "start_ms": 74800,
+          "end_ms": 75400
+        },
+        {
+          "word": "'Wait—this",
+          "start_ms": 76430,
+          "end_ms": 77280
+        },
+        {
+          "word": "one",
+          "start_ms": 77280,
+          "end_ms": 77460
+        },
+        {
+          "word": "keeps",
+          "start_ms": 77460,
+          "end_ms": 77640
+        },
+        {
+          "word": "coming",
+          "start_ms": 77640,
+          "end_ms": 77980
+        },
+        {
+          "word": "back.",
+          "start_ms": 77980,
+          "end_ms": 78320
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Better store it somewhere permanent!'",
+      "start_ms": 79060,
+      "end_ms": 80430,
+      "words": [
+        {
+          "word": "Better",
+          "start_ms": 79060,
+          "end_ms": 79140
+        },
+        {
+          "word": "store",
+          "start_ms": 79140,
+          "end_ms": 79460
+        },
+        {
+          "word": "it",
+          "start_ms": 79460,
+          "end_ms": 79660
+        },
+        {
+          "word": "somewhere",
+          "start_ms": 79660,
+          "end_ms": 79880
+        },
+        {
+          "word": "permanent!'",
+          "start_ms": 79880,
+          "end_ms": 80430
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Researchers call this 'spaced retrieval.'",
+      "start_ms": 81760,
+      "end_ms": 84080,
+      "words": [
+        {
+          "word": "Researchers",
+          "start_ms": 81760,
+          "end_ms": 82080
+        },
+        {
+          "word": "call",
+          "start_ms": 82080,
+          "end_ms": 82480
+        },
+        {
+          "word": "this",
+          "start_ms": 82480,
+          "end_ms": 82700
+        },
+        {
+          "word": "'spaced",
+          "start_ms": 82700,
+          "end_ms": 83340
+        },
+        {
+          "word": "retrieval.'",
+          "start_ms": 83340,
+          "end_ms": 84080
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Each time you rebuild a slightly faded memory, the neural pathway grows noticeably thicker—much like walking across a grassy meadow again and again until a clear footpath appears.",
+      "start_ms": 84880,
+      "end_ms": 95660,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 84880,
+          "end_ms": 85020
+        },
+        {
+          "word": "time",
+          "start_ms": 85020,
+          "end_ms": 85240
+        },
+        {
+          "word": "you",
+          "start_ms": 85240,
+          "end_ms": 85420
+        },
+        {
+          "word": "rebuild",
+          "start_ms": 85420,
+          "end_ms": 85800
+        },
+        {
+          "word": "a",
+          "start_ms": 85800,
+          "end_ms": 86080
+        },
+        {
+          "word": "slightly",
+          "start_ms": 86080,
+          "end_ms": 86420
+        },
+        {
+          "word": "faded",
+          "start_ms": 86420,
+          "end_ms": 86920
+        },
+        {
+          "word": "memory,",
+          "start_ms": 86920,
+          "end_ms": 87460
+        },
+        {
+          "word": "the",
+          "start_ms": 87700,
+          "end_ms": 87800
+        },
+        {
+          "word": "neural",
+          "start_ms": 87800,
+          "end_ms": 88000
+        },
+        {
+          "word": "pathway",
+          "start_ms": 88000,
+          "end_ms": 88400
+        },
+        {
+          "word": "grows",
+          "start_ms": 88400,
+          "end_ms": 88880
+        },
+        {
+          "word": "noticeably",
+          "start_ms": 88880,
+          "end_ms": 89480
+        },
+        {
+          "word": "thicker—much",
+          "start_ms": 90740,
+          "end_ms": 90840
+        },
+        {
+          "word": "like",
+          "start_ms": 90840,
+          "end_ms": 91020
+        },
+        {
+          "word": "walking",
+          "start_ms": 91020,
+          "end_ms": 91340
+        },
+        {
+          "word": "across",
+          "start_ms": 91340,
+          "end_ms": 91780
+        },
+        {
+          "word": "a",
+          "start_ms": 91780,
+          "end_ms": 91920
+        },
+        {
+          "word": "grassy",
+          "start_ms": 91920,
+          "end_ms": 92380
+        },
+        {
+          "word": "meadow",
+          "start_ms": 92380,
+          "end_ms": 92740
+        },
+        {
+          "word": "again",
+          "start_ms": 92740,
+          "end_ms": 93160
+        },
+        {
+          "word": "and",
+          "start_ms": 93160,
+          "end_ms": 93460
+        },
+        {
+          "word": "again",
+          "start_ms": 93460,
+          "end_ms": 93840
+        },
+        {
+          "word": "until",
+          "start_ms": 93840,
+          "end_ms": 94160
+        },
+        {
+          "word": "a",
+          "start_ms": 94160,
+          "end_ms": 94240
+        },
+        {
+          "word": "clear",
+          "start_ms": 94400,
+          "end_ms": 94500
+        },
+        {
+          "word": "footpath",
+          "start_ms": 94500,
+          "end_ms": 95080
+        },
+        {
+          "word": "appears.",
+          "start_ms": 95080,
+          "end_ms": 95660
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Re-learning something you forgot actually sticks far better than rereading a page five times in a single sitting.",
+      "start_ms": 96500,
+      "end_ms": 102840,
+      "words": [
+        {
+          "word": "Re-learning",
+          "start_ms": 96500,
+          "end_ms": 97060
+        },
+        {
+          "word": "something",
+          "start_ms": 97060,
+          "end_ms": 97460
+        },
+        {
+          "word": "you",
+          "start_ms": 97460,
+          "end_ms": 97720
+        },
+        {
+          "word": "forgot",
+          "start_ms": 97720,
+          "end_ms": 97880
+        },
+        {
+          "word": "actually",
+          "start_ms": 97880,
+          "end_ms": 98880
+        },
+        {
+          "word": "sticks",
+          "start_ms": 98880,
+          "end_ms": 99280
+        },
+        {
+          "word": "far",
+          "start_ms": 99280,
+          "end_ms": 99720
+        },
+        {
+          "word": "better",
+          "start_ms": 99720,
+          "end_ms": 100040
+        },
+        {
+          "word": "than",
+          "start_ms": 100040,
+          "end_ms": 100480
+        },
+        {
+          "word": "rereading",
+          "start_ms": 100480,
+          "end_ms": 101000
+        },
+        {
+          "word": "a",
+          "start_ms": 101000,
+          "end_ms": 101120
+        },
+        {
+          "word": "page",
+          "start_ms": 101120,
+          "end_ms": 101360
+        },
+        {
+          "word": "five",
+          "start_ms": 101360,
+          "end_ms": 101740
+        },
+        {
+          "word": "times",
+          "start_ms": 101740,
+          "end_ms": 102140
+        },
+        {
+          "word": "in",
+          "start_ms": 102140,
+          "end_ms": 102300
+        },
+        {
+          "word": "a",
+          "start_ms": 102300,
+          "end_ms": 102360
+        },
+        {
+          "word": "single",
+          "start_ms": 102360,
+          "end_ms": 102540
+        },
+        {
+          "word": "sitting.",
+          "start_ms": 102540,
+          "end_ms": 102840
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "So the next time a phrase slips right off the tip of your tongue, don't sigh at yourself.",
+      "start_ms": 104040,
+      "end_ms": 109050,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 104040,
+          "end_ms": 104180
+        },
+        {
+          "word": "the",
+          "start_ms": 104700,
+          "end_ms": 104800
+        },
+        {
+          "word": "next",
+          "start_ms": 104800,
+          "end_ms": 104920
+        },
+        {
+          "word": "time",
+          "start_ms": 104920,
+          "end_ms": 105240
+        },
+        {
+          "word": "a",
+          "start_ms": 105240,
+          "end_ms": 105320
+        },
+        {
+          "word": "phrase",
+          "start_ms": 105320,
+          "end_ms": 105580
+        },
+        {
+          "word": "slips",
+          "start_ms": 105580,
+          "end_ms": 106040
+        },
+        {
+          "word": "right",
+          "start_ms": 106040,
+          "end_ms": 106360
+        },
+        {
+          "word": "off",
+          "start_ms": 106360,
+          "end_ms": 106540
+        },
+        {
+          "word": "the",
+          "start_ms": 106540,
+          "end_ms": 106700
+        },
+        {
+          "word": "tip",
+          "start_ms": 106740,
+          "end_ms": 106860
+        },
+        {
+          "word": "of",
+          "start_ms": 106860,
+          "end_ms": 106980
+        },
+        {
+          "word": "your",
+          "start_ms": 106980,
+          "end_ms": 107040
+        },
+        {
+          "word": "tongue,",
+          "start_ms": 107040,
+          "end_ms": 107300
+        },
+        {
+          "word": "don't",
+          "start_ms": 107980,
+          "end_ms": 108080
+        },
+        {
+          "word": "sigh",
+          "start_ms": 108080,
+          "end_ms": 108300
+        },
+        {
+          "word": "at",
+          "start_ms": 108400,
+          "end_ms": 108500
+        },
+        {
+          "word": "yourself.",
+          "start_ms": 108500,
+          "end_ms": 109050
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Smile, check it once more, and use it in one short sentence today.",
+      "start_ms": 109800,
+      "end_ms": 114200,
+      "words": [
+        {
+          "word": "Smile,",
+          "start_ms": 109800,
+          "end_ms": 110840
+        },
+        {
+          "word": "check",
+          "start_ms": 110840,
+          "end_ms": 110860
+        },
+        {
+          "word": "it",
+          "start_ms": 110840,
+          "end_ms": 110920
+        },
+        {
+          "word": "once",
+          "start_ms": 110920,
+          "end_ms": 111080
+        },
+        {
+          "word": "more,",
+          "start_ms": 111080,
+          "end_ms": 111480
+        },
+        {
+          "word": "and",
+          "start_ms": 111860,
+          "end_ms": 111960
+        },
+        {
+          "word": "use",
+          "start_ms": 111960,
+          "end_ms": 112180
+        },
+        {
+          "word": "it",
+          "start_ms": 112180,
+          "end_ms": 112360
+        },
+        {
+          "word": "in",
+          "start_ms": 112360,
+          "end_ms": 112520
+        },
+        {
+          "word": "one",
+          "start_ms": 112520,
+          "end_ms": 112780
+        },
+        {
+          "word": "short",
+          "start_ms": 112780,
+          "end_ms": 113200
+        },
+        {
+          "word": "sentence",
+          "start_ms": 113200,
+          "end_ms": 113600
+        },
+        {
+          "word": "today.",
+          "start_ms": 113600,
+          "end_ms": 114200
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Forgetting didn't erase your progress—trying again is what finally locks it in.",
+      "start_ms": 115100,
+      "end_ms": 120100,
+      "words": [
+        {
+          "word": "Forgetting",
+          "start_ms": 115100,
+          "end_ms": 115500
+        },
+        {
+          "word": "didn't",
+          "start_ms": 115500,
+          "end_ms": 115940
+        },
+        {
+          "word": "erase",
+          "start_ms": 115940,
+          "end_ms": 116100
+        },
+        {
+          "word": "your",
+          "start_ms": 116100,
+          "end_ms": 116340
+        },
+        {
+          "word": "progress—trying",
+          "start_ms": 117110,
+          "end_ms": 117660
+        },
+        {
+          "word": "again",
+          "start_ms": 117660,
+          "end_ms": 118000
+        },
+        {
+          "word": "is",
+          "start_ms": 118300,
+          "end_ms": 118400
+        },
+        {
+          "word": "what",
+          "start_ms": 118400,
+          "end_ms": 118540
+        },
+        {
+          "word": "finally",
+          "start_ms": 118540,
+          "end_ms": 118760
+        },
+        {
+          "word": "locks",
+          "start_ms": 118760,
+          "end_ms": 118780
+        },
+        {
+          "word": "it",
+          "start_ms": 120080,
+          "end_ms": 120100
+        },
+        {
+          "word": "in.",
+          "start_ms": 120080,
+          "end_ms": 120100
+        }
+      ]
+    }
+  ]
+}

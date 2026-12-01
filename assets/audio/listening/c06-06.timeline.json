@@ -1,0 +1,1615 @@
+{
+  "article_id": "C06-06",
+  "voice_name": "Despina",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "226efc408e8bea5bde955aa078abb32604107c6b498e188cda469bd9f1b20ce4",
+  "duration_ms": 131980,
+  "input_lufs": -16.29,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Is a Nest a Bird's Bedroom?",
+      "start_ms": 0,
+      "end_ms": 2450,
+      "words": [
+        {
+          "word": "Is",
+          "start_ms": 0,
+          "end_ms": 100
+        },
+        {
+          "word": "a",
+          "start_ms": 100,
+          "end_ms": 200
+        },
+        {
+          "word": "Nest",
+          "start_ms": 200,
+          "end_ms": 440
+        },
+        {
+          "word": "a",
+          "start_ms": 440,
+          "end_ms": 860
+        },
+        {
+          "word": "Bird's",
+          "start_ms": 860,
+          "end_ms": 1400
+        },
+        {
+          "word": "Bedroom?",
+          "start_ms": 1400,
+          "end_ms": 2450
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Spot a tidy bowl of woven twigs tucked deep inside a garden hedge, and it is easy to smile and picture a cosy little bird bedroom—somewhere a songbird tucks itself in every night all year round.",
+      "start_ms": 3280,
+      "end_ms": 18940,
+      "words": [
+        {
+          "word": "Spot",
+          "start_ms": 3280,
+          "end_ms": 3320
+        },
+        {
+          "word": "a",
+          "start_ms": 3320,
+          "end_ms": 3660
+        },
+        {
+          "word": "tidy",
+          "start_ms": 3860,
+          "end_ms": 4140
+        },
+        {
+          "word": "bowl",
+          "start_ms": 4140,
+          "end_ms": 4680
+        },
+        {
+          "word": "of",
+          "start_ms": 4680,
+          "end_ms": 5080
+        },
+        {
+          "word": "woven",
+          "start_ms": 5080,
+          "end_ms": 5340
+        },
+        {
+          "word": "twigs",
+          "start_ms": 5340,
+          "end_ms": 6060
+        },
+        {
+          "word": "tucked",
+          "start_ms": 6500,
+          "end_ms": 6600
+        },
+        {
+          "word": "deep",
+          "start_ms": 6600,
+          "end_ms": 7040
+        },
+        {
+          "word": "inside",
+          "start_ms": 7040,
+          "end_ms": 7520
+        },
+        {
+          "word": "a",
+          "start_ms": 7520,
+          "end_ms": 7820
+        },
+        {
+          "word": "garden",
+          "start_ms": 7820,
+          "end_ms": 8020
+        },
+        {
+          "word": "hedge,",
+          "start_ms": 8020,
+          "end_ms": 8660
+        },
+        {
+          "word": "and",
+          "start_ms": 9260,
+          "end_ms": 9380
+        },
+        {
+          "word": "it",
+          "start_ms": 9380,
+          "end_ms": 9560
+        },
+        {
+          "word": "is",
+          "start_ms": 9560,
+          "end_ms": 9700
+        },
+        {
+          "word": "easy",
+          "start_ms": 9700,
+          "end_ms": 10180
+        },
+        {
+          "word": "to",
+          "start_ms": 10180,
+          "end_ms": 10400
+        },
+        {
+          "word": "smile",
+          "start_ms": 10400,
+          "end_ms": 10760
+        },
+        {
+          "word": "and",
+          "start_ms": 10760,
+          "end_ms": 11300
+        },
+        {
+          "word": "picture",
+          "start_ms": 11300,
+          "end_ms": 11600
+        },
+        {
+          "word": "a",
+          "start_ms": 11600,
+          "end_ms": 11940
+        },
+        {
+          "word": "cosy",
+          "start_ms": 12240,
+          "end_ms": 12620
+        },
+        {
+          "word": "little",
+          "start_ms": 12620,
+          "end_ms": 12820
+        },
+        {
+          "word": "bird",
+          "start_ms": 12820,
+          "end_ms": 13220
+        },
+        {
+          "word": "bedroom—somewhere",
+          "start_ms": 13970,
+          "end_ms": 15020
+        },
+        {
+          "word": "a",
+          "start_ms": 15020,
+          "end_ms": 15260
+        },
+        {
+          "word": "songbird",
+          "start_ms": 15260,
+          "end_ms": 15800
+        },
+        {
+          "word": "tucks",
+          "start_ms": 15800,
+          "end_ms": 16240
+        },
+        {
+          "word": "itself",
+          "start_ms": 16240,
+          "end_ms": 16540
+        },
+        {
+          "word": "in",
+          "start_ms": 16540,
+          "end_ms": 16780
+        },
+        {
+          "word": "every",
+          "start_ms": 16780,
+          "end_ms": 17120
+        },
+        {
+          "word": "night",
+          "start_ms": 17120,
+          "end_ms": 17640
+        },
+        {
+          "word": "all",
+          "start_ms": 17640,
+          "end_ms": 18280
+        },
+        {
+          "word": "year",
+          "start_ms": 18280,
+          "end_ms": 18520
+        },
+        {
+          "word": "round.",
+          "start_ms": 18520,
+          "end_ms": 18940
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Watch a common garden blackbird through the seasons, though, and you quickly discover that a nest is nothing like a bedroom at all.",
+      "start_ms": 20220,
+      "end_ms": 28340,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 20220,
+          "end_ms": 20360
+        },
+        {
+          "word": "a",
+          "start_ms": 20360,
+          "end_ms": 20640
+        },
+        {
+          "word": "common",
+          "start_ms": 20840,
+          "end_ms": 21040
+        },
+        {
+          "word": "garden",
+          "start_ms": 21040,
+          "end_ms": 21340
+        },
+        {
+          "word": "blackbird",
+          "start_ms": 21340,
+          "end_ms": 22000
+        },
+        {
+          "word": "through",
+          "start_ms": 22000,
+          "end_ms": 22300
+        },
+        {
+          "word": "the",
+          "start_ms": 22300,
+          "end_ms": 22440
+        },
+        {
+          "word": "seasons,",
+          "start_ms": 22440,
+          "end_ms": 23120
+        },
+        {
+          "word": "though,",
+          "start_ms": 23200,
+          "end_ms": 23300
+        },
+        {
+          "word": "and",
+          "start_ms": 23900,
+          "end_ms": 23940
+        },
+        {
+          "word": "you",
+          "start_ms": 23940,
+          "end_ms": 24060
+        },
+        {
+          "word": "quickly",
+          "start_ms": 24060,
+          "end_ms": 24300
+        },
+        {
+          "word": "discover",
+          "start_ms": 24300,
+          "end_ms": 24920
+        },
+        {
+          "word": "that",
+          "start_ms": 24920,
+          "end_ms": 25360
+        },
+        {
+          "word": "a",
+          "start_ms": 25360,
+          "end_ms": 25580
+        },
+        {
+          "word": "nest",
+          "start_ms": 25580,
+          "end_ms": 25860
+        },
+        {
+          "word": "is",
+          "start_ms": 25860,
+          "end_ms": 26380
+        },
+        {
+          "word": "nothing",
+          "start_ms": 26380,
+          "end_ms": 26720
+        },
+        {
+          "word": "like",
+          "start_ms": 26720,
+          "end_ms": 27180
+        },
+        {
+          "word": "a",
+          "start_ms": 27260,
+          "end_ms": 27360
+        },
+        {
+          "word": "bedroom",
+          "start_ms": 27360,
+          "end_ms": 27680
+        },
+        {
+          "word": "at",
+          "start_ms": 27680,
+          "end_ms": 28100
+        },
+        {
+          "word": "all.",
+          "start_ms": 28100,
+          "end_ms": 28340
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "A bird's nest is really a temporary nursery.",
+      "start_ms": 29460,
+      "end_ms": 32300,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 29460,
+          "end_ms": 29560
+        },
+        {
+          "word": "bird's",
+          "start_ms": 29560,
+          "end_ms": 29960
+        },
+        {
+          "word": "nest",
+          "start_ms": 29960,
+          "end_ms": 29980
+        },
+        {
+          "word": "is",
+          "start_ms": 30160,
+          "end_ms": 30520
+        },
+        {
+          "word": "really",
+          "start_ms": 30520,
+          "end_ms": 30880
+        },
+        {
+          "word": "a",
+          "start_ms": 30880,
+          "end_ms": 31160
+        },
+        {
+          "word": "temporary",
+          "start_ms": 31160,
+          "end_ms": 31600
+        },
+        {
+          "word": "nursery.",
+          "start_ms": 31600,
+          "end_ms": 32300
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "In spring, a female blackbird gathers dry grass, slender twigs, and damp mud, shaping them with her chest into a sturdy cup lined with soft moss.",
+      "start_ms": 33240,
+      "end_ms": 44280,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 33240,
+          "end_ms": 33260
+        },
+        {
+          "word": "spring,",
+          "start_ms": 33240,
+          "end_ms": 33940
+        },
+        {
+          "word": "a",
+          "start_ms": 34140,
+          "end_ms": 34160
+        },
+        {
+          "word": "female",
+          "start_ms": 34140,
+          "end_ms": 34380
+        },
+        {
+          "word": "blackbird",
+          "start_ms": 34380,
+          "end_ms": 35120
+        },
+        {
+          "word": "gathers",
+          "start_ms": 35120,
+          "end_ms": 35460
+        },
+        {
+          "word": "dry",
+          "start_ms": 35460,
+          "end_ms": 35940
+        },
+        {
+          "word": "grass,",
+          "start_ms": 35940,
+          "end_ms": 36780
+        },
+        {
+          "word": "slender",
+          "start_ms": 37220,
+          "end_ms": 37400
+        },
+        {
+          "word": "twigs,",
+          "start_ms": 37400,
+          "end_ms": 38340
+        },
+        {
+          "word": "and",
+          "start_ms": 38340,
+          "end_ms": 38420
+        },
+        {
+          "word": "damp",
+          "start_ms": 38420,
+          "end_ms": 38740
+        },
+        {
+          "word": "mud,",
+          "start_ms": 38740,
+          "end_ms": 39180
+        },
+        {
+          "word": "shaping",
+          "start_ms": 39740,
+          "end_ms": 39900
+        },
+        {
+          "word": "them",
+          "start_ms": 39900,
+          "end_ms": 40220
+        },
+        {
+          "word": "with",
+          "start_ms": 40220,
+          "end_ms": 40440
+        },
+        {
+          "word": "her",
+          "start_ms": 40440,
+          "end_ms": 40620
+        },
+        {
+          "word": "chest",
+          "start_ms": 40620,
+          "end_ms": 40920
+        },
+        {
+          "word": "into",
+          "start_ms": 40920,
+          "end_ms": 41460
+        },
+        {
+          "word": "a",
+          "start_ms": 41460,
+          "end_ms": 41780
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 41780,
+          "end_ms": 42100
+        },
+        {
+          "word": "cup",
+          "start_ms": 42100,
+          "end_ms": 42540
+        },
+        {
+          "word": "lined",
+          "start_ms": 42540,
+          "end_ms": 43000
+        },
+        {
+          "word": "with",
+          "start_ms": 43000,
+          "end_ms": 43340
+        },
+        {
+          "word": "soft",
+          "start_ms": 43340,
+          "end_ms": 43620
+        },
+        {
+          "word": "moss.",
+          "start_ms": 43620,
+          "end_ms": 44280
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Its sole job is to hold a clutch of delicate blue-green eggs safe and warm until they hatch—and then shelter helpless, featherless chicks until they are strong enough to fly.",
+      "start_ms": 45220,
+      "end_ms": 57120,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 45220,
+          "end_ms": 45320
+        },
+        {
+          "word": "sole",
+          "start_ms": 45320,
+          "end_ms": 45540
+        },
+        {
+          "word": "job",
+          "start_ms": 45540,
+          "end_ms": 45960
+        },
+        {
+          "word": "is",
+          "start_ms": 45960,
+          "end_ms": 46240
+        },
+        {
+          "word": "to",
+          "start_ms": 46240,
+          "end_ms": 46380
+        },
+        {
+          "word": "hold",
+          "start_ms": 46380,
+          "end_ms": 46660
+        },
+        {
+          "word": "a",
+          "start_ms": 46660,
+          "end_ms": 46920
+        },
+        {
+          "word": "clutch",
+          "start_ms": 47000,
+          "end_ms": 47340
+        },
+        {
+          "word": "of",
+          "start_ms": 47360,
+          "end_ms": 47580
+        },
+        {
+          "word": "delicate",
+          "start_ms": 47580,
+          "end_ms": 47920
+        },
+        {
+          "word": "blue-green",
+          "start_ms": 47920,
+          "end_ms": 48940
+        },
+        {
+          "word": "eggs",
+          "start_ms": 48940,
+          "end_ms": 49260
+        },
+        {
+          "word": "safe",
+          "start_ms": 49260,
+          "end_ms": 49940
+        },
+        {
+          "word": "and",
+          "start_ms": 49940,
+          "end_ms": 50380
+        },
+        {
+          "word": "warm",
+          "start_ms": 50400,
+          "end_ms": 50700
+        },
+        {
+          "word": "until",
+          "start_ms": 50700,
+          "end_ms": 51140
+        },
+        {
+          "word": "they",
+          "start_ms": 51160,
+          "end_ms": 51320
+        },
+        {
+          "word": "hatch—and",
+          "start_ms": 51320,
+          "end_ms": 52560
+        },
+        {
+          "word": "then",
+          "start_ms": 52560,
+          "end_ms": 52720
+        },
+        {
+          "word": "shelter",
+          "start_ms": 52720,
+          "end_ms": 53120
+        },
+        {
+          "word": "helpless,",
+          "start_ms": 53120,
+          "end_ms": 54140
+        },
+        {
+          "word": "featherless",
+          "start_ms": 54400,
+          "end_ms": 54740
+        },
+        {
+          "word": "chicks",
+          "start_ms": 54740,
+          "end_ms": 55020
+        },
+        {
+          "word": "until",
+          "start_ms": 55020,
+          "end_ms": 55580
+        },
+        {
+          "word": "they",
+          "start_ms": 55580,
+          "end_ms": 55940
+        },
+        {
+          "word": "are",
+          "start_ms": 55940,
+          "end_ms": 56020
+        },
+        {
+          "word": "strong",
+          "start_ms": 56020,
+          "end_ms": 56320
+        },
+        {
+          "word": "enough",
+          "start_ms": 56320,
+          "end_ms": 56540
+        },
+        {
+          "word": "to",
+          "start_ms": 56540,
+          "end_ms": 56800
+        },
+        {
+          "word": "fly.",
+          "start_ms": 56800,
+          "end_ms": 57120
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "For those frantic three or four weeks, the nest is the busiest address in the garden, with parents flying back and forth nonstop carrying worms and caterpillars.",
+      "start_ms": 58060,
+      "end_ms": 69080,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 58060,
+          "end_ms": 58160
+        },
+        {
+          "word": "those",
+          "start_ms": 58160,
+          "end_ms": 58320
+        },
+        {
+          "word": "frantic",
+          "start_ms": 58320,
+          "end_ms": 58760
+        },
+        {
+          "word": "three",
+          "start_ms": 58760,
+          "end_ms": 59340
+        },
+        {
+          "word": "or",
+          "start_ms": 59340,
+          "end_ms": 59600
+        },
+        {
+          "word": "four",
+          "start_ms": 59600,
+          "end_ms": 59840
+        },
+        {
+          "word": "weeks,",
+          "start_ms": 59840,
+          "end_ms": 60400
+        },
+        {
+          "word": "the",
+          "start_ms": 60700,
+          "end_ms": 60720
+        },
+        {
+          "word": "nest",
+          "start_ms": 60700,
+          "end_ms": 60940
+        },
+        {
+          "word": "is",
+          "start_ms": 60940,
+          "end_ms": 61320
+        },
+        {
+          "word": "the",
+          "start_ms": 61320,
+          "end_ms": 61480
+        },
+        {
+          "word": "busiest",
+          "start_ms": 61480,
+          "end_ms": 62040
+        },
+        {
+          "word": "address",
+          "start_ms": 62040,
+          "end_ms": 62420
+        },
+        {
+          "word": "in",
+          "start_ms": 62420,
+          "end_ms": 62780
+        },
+        {
+          "word": "the",
+          "start_ms": 62780,
+          "end_ms": 62860
+        },
+        {
+          "word": "garden,",
+          "start_ms": 62860,
+          "end_ms": 63260
+        },
+        {
+          "word": "with",
+          "start_ms": 63800,
+          "end_ms": 63900
+        },
+        {
+          "word": "parents",
+          "start_ms": 63900,
+          "end_ms": 64280
+        },
+        {
+          "word": "flying",
+          "start_ms": 64280,
+          "end_ms": 64700
+        },
+        {
+          "word": "back",
+          "start_ms": 64700,
+          "end_ms": 65140
+        },
+        {
+          "word": "and",
+          "start_ms": 65140,
+          "end_ms": 65500
+        },
+        {
+          "word": "forth",
+          "start_ms": 65500,
+          "end_ms": 65860
+        },
+        {
+          "word": "nonstop",
+          "start_ms": 65860,
+          "end_ms": 66880
+        },
+        {
+          "word": "carrying",
+          "start_ms": 66880,
+          "end_ms": 67460
+        },
+        {
+          "word": "worms",
+          "start_ms": 67460,
+          "end_ms": 67880
+        },
+        {
+          "word": "and",
+          "start_ms": 67880,
+          "end_ms": 68400
+        },
+        {
+          "word": "caterpillars.",
+          "start_ms": 68400,
+          "end_ms": 69080
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Yet the very day the young birds fledge—spreading their wings and hopping out into the bushes—the nursery closes down.",
+      "start_ms": 69960,
+      "end_ms": 77640,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 69960,
+          "end_ms": 70100
+        },
+        {
+          "word": "the",
+          "start_ms": 70100,
+          "end_ms": 70340
+        },
+        {
+          "word": "very",
+          "start_ms": 70340,
+          "end_ms": 70660
+        },
+        {
+          "word": "day",
+          "start_ms": 70660,
+          "end_ms": 71000
+        },
+        {
+          "word": "the",
+          "start_ms": 71000,
+          "end_ms": 71300
+        },
+        {
+          "word": "young",
+          "start_ms": 71300,
+          "end_ms": 71520
+        },
+        {
+          "word": "birds",
+          "start_ms": 71520,
+          "end_ms": 71780
+        },
+        {
+          "word": "fledge—spreading",
+          "start_ms": 71780,
+          "end_ms": 72530
+        },
+        {
+          "word": "their",
+          "start_ms": 73080,
+          "end_ms": 73320
+        },
+        {
+          "word": "wings",
+          "start_ms": 73320,
+          "end_ms": 73560
+        },
+        {
+          "word": "and",
+          "start_ms": 73560,
+          "end_ms": 74060
+        },
+        {
+          "word": "hopping",
+          "start_ms": 74060,
+          "end_ms": 74360
+        },
+        {
+          "word": "out",
+          "start_ms": 74360,
+          "end_ms": 74760
+        },
+        {
+          "word": "into",
+          "start_ms": 74760,
+          "end_ms": 75080
+        },
+        {
+          "word": "the",
+          "start_ms": 75080,
+          "end_ms": 75220
+        },
+        {
+          "word": "bushes—the",
+          "start_ms": 76180,
+          "end_ms": 76280
+        },
+        {
+          "word": "nursery",
+          "start_ms": 76280,
+          "end_ms": 76520
+        },
+        {
+          "word": "closes",
+          "start_ms": 76520,
+          "end_ms": 77120
+        },
+        {
+          "word": "down.",
+          "start_ms": 77120,
+          "end_ms": 77640
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Most garden songbirds never sleep inside that old nest again.",
+      "start_ms": 78320,
+      "end_ms": 82300,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 78320,
+          "end_ms": 78660
+        },
+        {
+          "word": "garden",
+          "start_ms": 78660,
+          "end_ms": 78920
+        },
+        {
+          "word": "songbirds",
+          "start_ms": 78920,
+          "end_ms": 79580
+        },
+        {
+          "word": "never",
+          "start_ms": 79580,
+          "end_ms": 80100
+        },
+        {
+          "word": "sleep",
+          "start_ms": 80100,
+          "end_ms": 80580
+        },
+        {
+          "word": "inside",
+          "start_ms": 80580,
+          "end_ms": 81020
+        },
+        {
+          "word": "that",
+          "start_ms": 81020,
+          "end_ms": 81280
+        },
+        {
+          "word": "old",
+          "start_ms": 81280,
+          "end_ms": 81520
+        },
+        {
+          "word": "nest",
+          "start_ms": 81520,
+          "end_ms": 81820
+        },
+        {
+          "word": "again.",
+          "start_ms": 81820,
+          "end_ms": 82300
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Why abandon such careful craftsmanship?",
+      "start_ms": 83080,
+      "end_ms": 85720,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 83080,
+          "end_ms": 83360
+        },
+        {
+          "word": "abandon",
+          "start_ms": 83360,
+          "end_ms": 83840
+        },
+        {
+          "word": "such",
+          "start_ms": 83840,
+          "end_ms": 84280
+        },
+        {
+          "word": "careful",
+          "start_ms": 84280,
+          "end_ms": 84780
+        },
+        {
+          "word": "craftsmanship?",
+          "start_ms": 84780,
+          "end_ms": 85720
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Safety and hygiene.",
+      "start_ms": 86520,
+      "end_ms": 87900,
+      "words": [
+        {
+          "word": "Safety",
+          "start_ms": 86520,
+          "end_ms": 86640
+        },
+        {
+          "word": "and",
+          "start_ms": 86640,
+          "end_ms": 87260
+        },
+        {
+          "word": "hygiene.",
+          "start_ms": 87260,
+          "end_ms": 87900
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "A heavily used nest quickly builds up droppings, mites, and lingering scents that act like a neon sign for passing cats, jays, and squirrels.",
+      "start_ms": 88540,
+      "end_ms": 99580,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 88540,
+          "end_ms": 88600
+        },
+        {
+          "word": "heavily",
+          "start_ms": 88600,
+          "end_ms": 88900
+        },
+        {
+          "word": "used",
+          "start_ms": 88900,
+          "end_ms": 89380
+        },
+        {
+          "word": "nest",
+          "start_ms": 89380,
+          "end_ms": 89660
+        },
+        {
+          "word": "quickly",
+          "start_ms": 89840,
+          "end_ms": 90080
+        },
+        {
+          "word": "builds",
+          "start_ms": 90240,
+          "end_ms": 90580
+        },
+        {
+          "word": "up",
+          "start_ms": 90580,
+          "end_ms": 90800
+        },
+        {
+          "word": "droppings,",
+          "start_ms": 90800,
+          "end_ms": 91550
+        },
+        {
+          "word": "mites,",
+          "start_ms": 92000,
+          "end_ms": 92420
+        },
+        {
+          "word": "and",
+          "start_ms": 92720,
+          "end_ms": 92820
+        },
+        {
+          "word": "lingering",
+          "start_ms": 92820,
+          "end_ms": 93140
+        },
+        {
+          "word": "scents",
+          "start_ms": 93140,
+          "end_ms": 93860
+        },
+        {
+          "word": "that",
+          "start_ms": 93860,
+          "end_ms": 94160
+        },
+        {
+          "word": "act",
+          "start_ms": 94160,
+          "end_ms": 94400
+        },
+        {
+          "word": "like",
+          "start_ms": 94400,
+          "end_ms": 94740
+        },
+        {
+          "word": "a",
+          "start_ms": 94740,
+          "end_ms": 94900
+        },
+        {
+          "word": "neon",
+          "start_ms": 94900,
+          "end_ms": 95160
+        },
+        {
+          "word": "sign",
+          "start_ms": 95160,
+          "end_ms": 95740
+        },
+        {
+          "word": "for",
+          "start_ms": 95740,
+          "end_ms": 96100
+        },
+        {
+          "word": "passing",
+          "start_ms": 96220,
+          "end_ms": 96380
+        },
+        {
+          "word": "cats,",
+          "start_ms": 96380,
+          "end_ms": 97180
+        },
+        {
+          "word": "jays,",
+          "start_ms": 97560,
+          "end_ms": 98180
+        },
+        {
+          "word": "and",
+          "start_ms": 98260,
+          "end_ms": 98340
+        },
+        {
+          "word": "squirrels.",
+          "start_ms": 98340,
+          "end_ms": 99580
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Leaving it behind keeps both parents and fledglings much safer.",
+      "start_ms": 99600,
+      "end_ms": 104010,
+      "words": [
+        {
+          "word": "Leaving",
+          "start_ms": 99600,
+          "end_ms": 99700
+        },
+        {
+          "word": "it",
+          "start_ms": 99700,
+          "end_ms": 99900
+        },
+        {
+          "word": "behind",
+          "start_ms": 99900,
+          "end_ms": 100200
+        },
+        {
+          "word": "keeps",
+          "start_ms": 100200,
+          "end_ms": 100620
+        },
+        {
+          "word": "both",
+          "start_ms": 100620,
+          "end_ms": 100920
+        },
+        {
+          "word": "parents",
+          "start_ms": 100920,
+          "end_ms": 101320
+        },
+        {
+          "word": "and",
+          "start_ms": 101320,
+          "end_ms": 101780
+        },
+        {
+          "word": "fledglings",
+          "start_ms": 101780,
+          "end_ms": 102540
+        },
+        {
+          "word": "much",
+          "start_ms": 102540,
+          "end_ms": 102960
+        },
+        {
+          "word": "safer.",
+          "start_ms": 102960,
+          "end_ms": 104010
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "So where do adult birds actually sleep through freezing autumn and winter nights?",
+      "start_ms": 104460,
+      "end_ms": 109200,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 104460,
+          "end_ms": 104520
+        },
+        {
+          "word": "where",
+          "start_ms": 104520,
+          "end_ms": 104760
+        },
+        {
+          "word": "do",
+          "start_ms": 104760,
+          "end_ms": 105020
+        },
+        {
+          "word": "adult",
+          "start_ms": 105020,
+          "end_ms": 105280
+        },
+        {
+          "word": "birds",
+          "start_ms": 105280,
+          "end_ms": 105700
+        },
+        {
+          "word": "actually",
+          "start_ms": 105700,
+          "end_ms": 106240
+        },
+        {
+          "word": "sleep",
+          "start_ms": 106240,
+          "end_ms": 106680
+        },
+        {
+          "word": "through",
+          "start_ms": 106680,
+          "end_ms": 107200
+        },
+        {
+          "word": "freezing",
+          "start_ms": 107200,
+          "end_ms": 107620
+        },
+        {
+          "word": "autumn",
+          "start_ms": 107620,
+          "end_ms": 108200
+        },
+        {
+          "word": "and",
+          "start_ms": 108200,
+          "end_ms": 108540
+        },
+        {
+          "word": "winter",
+          "start_ms": 108540,
+          "end_ms": 108740
+        },
+        {
+          "word": "nights?",
+          "start_ms": 108740,
+          "end_ms": 109200
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Right out on hidden branches—tucked deep inside dense evergreens, ivy walls, or thorn hedges out of the biting wind, with their feathers puffed up like tiny down jackets and their toes locked automatically around the twig.",
+      "start_ms": 110180,
+      "end_ms": 126080,
+      "words": [
+        {
+          "word": "Right",
+          "start_ms": 110180,
+          "end_ms": 110400
+        },
+        {
+          "word": "out",
+          "start_ms": 110400,
+          "end_ms": 110680
+        },
+        {
+          "word": "on",
+          "start_ms": 110680,
+          "end_ms": 110980
+        },
+        {
+          "word": "hidden",
+          "start_ms": 110980,
+          "end_ms": 111140
+        },
+        {
+          "word": "branches—tucked",
+          "start_ms": 111140,
+          "end_ms": 112540
+        },
+        {
+          "word": "deep",
+          "start_ms": 112540,
+          "end_ms": 112940
+        },
+        {
+          "word": "inside",
+          "start_ms": 112940,
+          "end_ms": 113480
+        },
+        {
+          "word": "dense",
+          "start_ms": 113480,
+          "end_ms": 113900
+        },
+        {
+          "word": "evergreens,",
+          "start_ms": 113900,
+          "end_ms": 114900
+        },
+        {
+          "word": "ivy",
+          "start_ms": 115260,
+          "end_ms": 115520
+        },
+        {
+          "word": "walls,",
+          "start_ms": 115520,
+          "end_ms": 116120
+        },
+        {
+          "word": "or",
+          "start_ms": 116400,
+          "end_ms": 116500
+        },
+        {
+          "word": "thorn",
+          "start_ms": 116500,
+          "end_ms": 116700
+        },
+        {
+          "word": "hedges",
+          "start_ms": 116700,
+          "end_ms": 117120
+        },
+        {
+          "word": "out",
+          "start_ms": 117120,
+          "end_ms": 117580
+        },
+        {
+          "word": "of",
+          "start_ms": 117580,
+          "end_ms": 117740
+        },
+        {
+          "word": "the",
+          "start_ms": 117740,
+          "end_ms": 117820
+        },
+        {
+          "word": "biting",
+          "start_ms": 117820,
+          "end_ms": 118140
+        },
+        {
+          "word": "wind,",
+          "start_ms": 118140,
+          "end_ms": 118500
+        },
+        {
+          "word": "with",
+          "start_ms": 119240,
+          "end_ms": 119360
+        },
+        {
+          "word": "their",
+          "start_ms": 119360,
+          "end_ms": 119600
+        },
+        {
+          "word": "feathers",
+          "start_ms": 119640,
+          "end_ms": 119920
+        },
+        {
+          "word": "puffed",
+          "start_ms": 119920,
+          "end_ms": 120320
+        },
+        {
+          "word": "up",
+          "start_ms": 120360,
+          "end_ms": 120480
+        },
+        {
+          "word": "like",
+          "start_ms": 120480,
+          "end_ms": 120820
+        },
+        {
+          "word": "tiny",
+          "start_ms": 120820,
+          "end_ms": 121320
+        },
+        {
+          "word": "down",
+          "start_ms": 121320,
+          "end_ms": 121680
+        },
+        {
+          "word": "jackets",
+          "start_ms": 121680,
+          "end_ms": 122080
+        },
+        {
+          "word": "and",
+          "start_ms": 122760,
+          "end_ms": 122860
+        },
+        {
+          "word": "their",
+          "start_ms": 122860,
+          "end_ms": 122980
+        },
+        {
+          "word": "toes",
+          "start_ms": 122980,
+          "end_ms": 123300
+        },
+        {
+          "word": "locked",
+          "start_ms": 123300,
+          "end_ms": 123660
+        },
+        {
+          "word": "automatically",
+          "start_ms": 123660,
+          "end_ms": 124380
+        },
+        {
+          "word": "around",
+          "start_ms": 124380,
+          "end_ms": 125000
+        },
+        {
+          "word": "the",
+          "start_ms": 125000,
+          "end_ms": 125180
+        },
+        {
+          "word": "twig.",
+          "start_ms": 125180,
+          "end_ms": 126080
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "A nest is for raising the next generation; the whole wide tree is the bedroom.",
+      "start_ms": 126300,
+      "end_ms": 131660,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 126300,
+          "end_ms": 126320
+        },
+        {
+          "word": "nest",
+          "start_ms": 126300,
+          "end_ms": 126500
+        },
+        {
+          "word": "is",
+          "start_ms": 126500,
+          "end_ms": 126880
+        },
+        {
+          "word": "for",
+          "start_ms": 126880,
+          "end_ms": 127060
+        },
+        {
+          "word": "raising",
+          "start_ms": 127060,
+          "end_ms": 127300
+        },
+        {
+          "word": "the",
+          "start_ms": 127300,
+          "end_ms": 127660
+        },
+        {
+          "word": "next",
+          "start_ms": 127660,
+          "end_ms": 127940
+        },
+        {
+          "word": "generation;",
+          "start_ms": 128200,
+          "end_ms": 128900
+        },
+        {
+          "word": "the",
+          "start_ms": 129340,
+          "end_ms": 129440
+        },
+        {
+          "word": "whole",
+          "start_ms": 129440,
+          "end_ms": 129720
+        },
+        {
+          "word": "wide",
+          "start_ms": 129720,
+          "end_ms": 130180
+        },
+        {
+          "word": "tree",
+          "start_ms": 130180,
+          "end_ms": 130540
+        },
+        {
+          "word": "is",
+          "start_ms": 130540,
+          "end_ms": 131040
+        },
+        {
+          "word": "the",
+          "start_ms": 131040,
+          "end_ms": 131160
+        },
+        {
+          "word": "bedroom.",
+          "start_ms": 131160,
+          "end_ms": 131660
+        }
+      ]
+    }
+  ]
+}

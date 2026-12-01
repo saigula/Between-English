@@ -1,0 +1,1735 @@
+{
+  "article_id": "C01-08",
+  "voice_name": "Sulafat",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "6939fb96bc197acb948a01d1937a7a5fe5a4a9a6fe2985f696e66391a5b677f8",
+  "duration_ms": 136491,
+  "input_lufs": -18.22,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Van Gogh and His Sunflowers",
+      "start_ms": 220,
+      "end_ms": 1940,
+      "words": [
+        {
+          "word": "Van",
+          "start_ms": 220,
+          "end_ms": 240
+        },
+        {
+          "word": "Gogh",
+          "start_ms": 240,
+          "end_ms": 720
+        },
+        {
+          "word": "and",
+          "start_ms": 720,
+          "end_ms": 1100
+        },
+        {
+          "word": "His",
+          "start_ms": 1100,
+          "end_ms": 1280
+        },
+        {
+          "word": "Sunflowers",
+          "start_ms": 1280,
+          "end_ms": 1940
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Stand in front of Vincent van Gogh's Sunflowers at the National Gallery in London, and almost the entire canvas glows yellow.",
+      "start_ms": 1940,
+      "end_ms": 11700,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 1940,
+          "end_ms": 3380
+        },
+        {
+          "word": "in",
+          "start_ms": 3380,
+          "end_ms": 3740
+        },
+        {
+          "word": "front",
+          "start_ms": 3740,
+          "end_ms": 3960
+        },
+        {
+          "word": "of",
+          "start_ms": 3960,
+          "end_ms": 4160
+        },
+        {
+          "word": "Vincent",
+          "start_ms": 4160,
+          "end_ms": 4360
+        },
+        {
+          "word": "van",
+          "start_ms": 4360,
+          "end_ms": 4800
+        },
+        {
+          "word": "Gogh's",
+          "start_ms": 4800,
+          "end_ms": 5240
+        },
+        {
+          "word": "Sunflowers",
+          "start_ms": 5240,
+          "end_ms": 6080
+        },
+        {
+          "word": "at",
+          "start_ms": 6080,
+          "end_ms": 6280
+        },
+        {
+          "word": "the",
+          "start_ms": 6280,
+          "end_ms": 6400
+        },
+        {
+          "word": "National",
+          "start_ms": 6420,
+          "end_ms": 6660
+        },
+        {
+          "word": "Gallery",
+          "start_ms": 6660,
+          "end_ms": 7060
+        },
+        {
+          "word": "in",
+          "start_ms": 7060,
+          "end_ms": 7560
+        },
+        {
+          "word": "London,",
+          "start_ms": 7560,
+          "end_ms": 8560
+        },
+        {
+          "word": "and",
+          "start_ms": 8560,
+          "end_ms": 8580
+        },
+        {
+          "word": "almost",
+          "start_ms": 8560,
+          "end_ms": 9020
+        },
+        {
+          "word": "the",
+          "start_ms": 9020,
+          "end_ms": 9440
+        },
+        {
+          "word": "entire",
+          "start_ms": 9440,
+          "end_ms": 9860
+        },
+        {
+          "word": "canvas",
+          "start_ms": 9860,
+          "end_ms": 10620
+        },
+        {
+          "word": "glows",
+          "start_ms": 10620,
+          "end_ms": 11160
+        },
+        {
+          "word": "yellow.",
+          "start_ms": 11160,
+          "end_ms": 11700
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Yet if you look closely, you will spot two thin strokes of blue: a crisp line marking the table, and a single word painted across the vase—Vincent.",
+      "start_ms": 12520,
+      "end_ms": 23590,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 12520,
+          "end_ms": 12580
+        },
+        {
+          "word": "if",
+          "start_ms": 12580,
+          "end_ms": 12820
+        },
+        {
+          "word": "you",
+          "start_ms": 12820,
+          "end_ms": 12980
+        },
+        {
+          "word": "look",
+          "start_ms": 12980,
+          "end_ms": 13180
+        },
+        {
+          "word": "closely,",
+          "start_ms": 13180,
+          "end_ms": 13680
+        },
+        {
+          "word": "you",
+          "start_ms": 14400,
+          "end_ms": 14440
+        },
+        {
+          "word": "will",
+          "start_ms": 14440,
+          "end_ms": 14580
+        },
+        {
+          "word": "spot",
+          "start_ms": 14580,
+          "end_ms": 14860
+        },
+        {
+          "word": "two",
+          "start_ms": 14860,
+          "end_ms": 15360
+        },
+        {
+          "word": "thin",
+          "start_ms": 15360,
+          "end_ms": 15840
+        },
+        {
+          "word": "strokes",
+          "start_ms": 15840,
+          "end_ms": 16280
+        },
+        {
+          "word": "of",
+          "start_ms": 16280,
+          "end_ms": 16600
+        },
+        {
+          "word": "blue:",
+          "start_ms": 16600,
+          "end_ms": 17140
+        },
+        {
+          "word": "a",
+          "start_ms": 17640,
+          "end_ms": 17720
+        },
+        {
+          "word": "crisp",
+          "start_ms": 17720,
+          "end_ms": 17960
+        },
+        {
+          "word": "line",
+          "start_ms": 17960,
+          "end_ms": 18400
+        },
+        {
+          "word": "marking",
+          "start_ms": 18400,
+          "end_ms": 18720
+        },
+        {
+          "word": "the",
+          "start_ms": 18720,
+          "end_ms": 19020
+        },
+        {
+          "word": "table,",
+          "start_ms": 19020,
+          "end_ms": 19560
+        },
+        {
+          "word": "and",
+          "start_ms": 20040,
+          "end_ms": 20140
+        },
+        {
+          "word": "a",
+          "start_ms": 20140,
+          "end_ms": 20260
+        },
+        {
+          "word": "single",
+          "start_ms": 20260,
+          "end_ms": 20680
+        },
+        {
+          "word": "word",
+          "start_ms": 20680,
+          "end_ms": 21060
+        },
+        {
+          "word": "painted",
+          "start_ms": 21060,
+          "end_ms": 21620
+        },
+        {
+          "word": "across",
+          "start_ms": 21620,
+          "end_ms": 22280
+        },
+        {
+          "word": "the",
+          "start_ms": 22280,
+          "end_ms": 22540
+        },
+        {
+          "word": "vase—Vincent.",
+          "start_ms": 22540,
+          "end_ms": 23590
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Van Gogh, a Dutch painter, created this canvas in 1888 after moving to Arles, a sunlit town in the south of France.",
+      "start_ms": 25700,
+      "end_ms": 34440,
+      "words": [
+        {
+          "word": "Van",
+          "start_ms": 25700,
+          "end_ms": 25920
+        },
+        {
+          "word": "Gogh,",
+          "start_ms": 25920,
+          "end_ms": 26680
+        },
+        {
+          "word": "a",
+          "start_ms": 26720,
+          "end_ms": 26760
+        },
+        {
+          "word": "Dutch",
+          "start_ms": 26760,
+          "end_ms": 27080
+        },
+        {
+          "word": "painter,",
+          "start_ms": 27080,
+          "end_ms": 27740
+        },
+        {
+          "word": "created",
+          "start_ms": 27980,
+          "end_ms": 28280
+        },
+        {
+          "word": "this",
+          "start_ms": 28280,
+          "end_ms": 28560
+        },
+        {
+          "word": "canvas",
+          "start_ms": 28560,
+          "end_ms": 28880
+        },
+        {
+          "word": "in",
+          "start_ms": 28880,
+          "end_ms": 29260
+        },
+        {
+          "word": "1888",
+          "start_ms": 29260,
+          "end_ms": 29640
+        },
+        {
+          "word": "after",
+          "start_ms": 30020,
+          "end_ms": 30780
+        },
+        {
+          "word": "moving",
+          "start_ms": 30780,
+          "end_ms": 31240
+        },
+        {
+          "word": "to",
+          "start_ms": 31240,
+          "end_ms": 31460
+        },
+        {
+          "word": "Arles,",
+          "start_ms": 31460,
+          "end_ms": 31980
+        },
+        {
+          "word": "a",
+          "start_ms": 32420,
+          "end_ms": 32440
+        },
+        {
+          "word": "sunlit",
+          "start_ms": 32420,
+          "end_ms": 32880
+        },
+        {
+          "word": "town",
+          "start_ms": 32880,
+          "end_ms": 33140
+        },
+        {
+          "word": "in",
+          "start_ms": 33140,
+          "end_ms": 33300
+        },
+        {
+          "word": "the",
+          "start_ms": 33300,
+          "end_ms": 33360
+        },
+        {
+          "word": "south",
+          "start_ms": 33360,
+          "end_ms": 33620
+        },
+        {
+          "word": "of",
+          "start_ms": 33620,
+          "end_ms": 33820
+        },
+        {
+          "word": "France.",
+          "start_ms": 33820,
+          "end_ms": 34440
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "He had rented rooms in a building known as the Yellow House, hoping to build a small community of artists working under one roof.",
+      "start_ms": 35120,
+      "end_ms": 42500,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 35120,
+          "end_ms": 35140
+        },
+        {
+          "word": "had",
+          "start_ms": 35120,
+          "end_ms": 35260
+        },
+        {
+          "word": "rented",
+          "start_ms": 35260,
+          "end_ms": 35520
+        },
+        {
+          "word": "rooms",
+          "start_ms": 35520,
+          "end_ms": 35840
+        },
+        {
+          "word": "in",
+          "start_ms": 35840,
+          "end_ms": 36200
+        },
+        {
+          "word": "a",
+          "start_ms": 36200,
+          "end_ms": 36240
+        },
+        {
+          "word": "building",
+          "start_ms": 36240,
+          "end_ms": 36500
+        },
+        {
+          "word": "known",
+          "start_ms": 36500,
+          "end_ms": 36840
+        },
+        {
+          "word": "as",
+          "start_ms": 36840,
+          "end_ms": 37080
+        },
+        {
+          "word": "the",
+          "start_ms": 37080,
+          "end_ms": 37340
+        },
+        {
+          "word": "Yellow",
+          "start_ms": 37340,
+          "end_ms": 37580
+        },
+        {
+          "word": "House,",
+          "start_ms": 37580,
+          "end_ms": 38230
+        },
+        {
+          "word": "hoping",
+          "start_ms": 38680,
+          "end_ms": 38880
+        },
+        {
+          "word": "to",
+          "start_ms": 38880,
+          "end_ms": 39060
+        },
+        {
+          "word": "build",
+          "start_ms": 39060,
+          "end_ms": 39260
+        },
+        {
+          "word": "a",
+          "start_ms": 39260,
+          "end_ms": 39480
+        },
+        {
+          "word": "small",
+          "start_ms": 39480,
+          "end_ms": 39740
+        },
+        {
+          "word": "community",
+          "start_ms": 39740,
+          "end_ms": 40240
+        },
+        {
+          "word": "of",
+          "start_ms": 40240,
+          "end_ms": 40560
+        },
+        {
+          "word": "artists",
+          "start_ms": 40560,
+          "end_ms": 40960
+        },
+        {
+          "word": "working",
+          "start_ms": 40960,
+          "end_ms": 41440
+        },
+        {
+          "word": "under",
+          "start_ms": 41440,
+          "end_ms": 41880
+        },
+        {
+          "word": "one",
+          "start_ms": 41880,
+          "end_ms": 42140
+        },
+        {
+          "word": "roof.",
+          "start_ms": 42140,
+          "end_ms": 42500
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "That autumn, he invited the French painter Paul Gauguin to come and stay.",
+      "start_ms": 43420,
+      "end_ms": 47700,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 43420,
+          "end_ms": 43560
+        },
+        {
+          "word": "autumn,",
+          "start_ms": 43560,
+          "end_ms": 44240
+        },
+        {
+          "word": "he",
+          "start_ms": 44340,
+          "end_ms": 44360
+        },
+        {
+          "word": "invited",
+          "start_ms": 44340,
+          "end_ms": 44700
+        },
+        {
+          "word": "the",
+          "start_ms": 44700,
+          "end_ms": 44960
+        },
+        {
+          "word": "French",
+          "start_ms": 44960,
+          "end_ms": 45220
+        },
+        {
+          "word": "painter",
+          "start_ms": 45220,
+          "end_ms": 45640
+        },
+        {
+          "word": "Paul",
+          "start_ms": 45640,
+          "end_ms": 46100
+        },
+        {
+          "word": "Gauguin",
+          "start_ms": 46100,
+          "end_ms": 46680
+        },
+        {
+          "word": "to",
+          "start_ms": 46820,
+          "end_ms": 46920
+        },
+        {
+          "word": "come",
+          "start_ms": 46920,
+          "end_ms": 47140
+        },
+        {
+          "word": "and",
+          "start_ms": 47140,
+          "end_ms": 47280
+        },
+        {
+          "word": "stay.",
+          "start_ms": 47280,
+          "end_ms": 47700
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "To welcome his friend, Van Gogh set out to decorate Gauguin's guest bedroom with a bright series of sunflower paintings.",
+      "start_ms": 48940,
+      "end_ms": 55780,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 48940,
+          "end_ms": 49040
+        },
+        {
+          "word": "welcome",
+          "start_ms": 49040,
+          "end_ms": 49240
+        },
+        {
+          "word": "his",
+          "start_ms": 49240,
+          "end_ms": 49520
+        },
+        {
+          "word": "friend,",
+          "start_ms": 49520,
+          "end_ms": 50040
+        },
+        {
+          "word": "Van",
+          "start_ms": 50360,
+          "end_ms": 50460
+        },
+        {
+          "word": "Gogh",
+          "start_ms": 50460,
+          "end_ms": 50740
+        },
+        {
+          "word": "set",
+          "start_ms": 50740,
+          "end_ms": 51000
+        },
+        {
+          "word": "out",
+          "start_ms": 51000,
+          "end_ms": 51180
+        },
+        {
+          "word": "to",
+          "start_ms": 51180,
+          "end_ms": 51340
+        },
+        {
+          "word": "decorate",
+          "start_ms": 51340,
+          "end_ms": 51840
+        },
+        {
+          "word": "Gauguin's",
+          "start_ms": 51840,
+          "end_ms": 52360
+        },
+        {
+          "word": "guest",
+          "start_ms": 52360,
+          "end_ms": 52520
+        },
+        {
+          "word": "bedroom",
+          "start_ms": 52520,
+          "end_ms": 52980
+        },
+        {
+          "word": "with",
+          "start_ms": 52980,
+          "end_ms": 53340
+        },
+        {
+          "word": "a",
+          "start_ms": 53340,
+          "end_ms": 53520
+        },
+        {
+          "word": "bright",
+          "start_ms": 53520,
+          "end_ms": 53800
+        },
+        {
+          "word": "series",
+          "start_ms": 53800,
+          "end_ms": 54180
+        },
+        {
+          "word": "of",
+          "start_ms": 54180,
+          "end_ms": 54600
+        },
+        {
+          "word": "sunflower",
+          "start_ms": 54600,
+          "end_ms": 55160
+        },
+        {
+          "word": "paintings.",
+          "start_ms": 55160,
+          "end_ms": 55780
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Instead of painting a neat, spotless bouquet, he arranged fifteen blossoms at every stage of life: a few wide open, some drooping heavily, and others already losing their petals to reveal dark seed heads.",
+      "start_ms": 56940,
+      "end_ms": 72600,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 56940,
+          "end_ms": 57220
+        },
+        {
+          "word": "of",
+          "start_ms": 57220,
+          "end_ms": 57400
+        },
+        {
+          "word": "painting",
+          "start_ms": 57400,
+          "end_ms": 57640
+        },
+        {
+          "word": "a",
+          "start_ms": 57640,
+          "end_ms": 58020
+        },
+        {
+          "word": "neat,",
+          "start_ms": 58020,
+          "end_ms": 58360
+        },
+        {
+          "word": "spotless",
+          "start_ms": 58980,
+          "end_ms": 59280
+        },
+        {
+          "word": "bouquet,",
+          "start_ms": 59280,
+          "end_ms": 60400
+        },
+        {
+          "word": "he",
+          "start_ms": 60420,
+          "end_ms": 60440
+        },
+        {
+          "word": "arranged",
+          "start_ms": 60440,
+          "end_ms": 60720
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 60720,
+          "end_ms": 61540
+        },
+        {
+          "word": "blossoms",
+          "start_ms": 61540,
+          "end_ms": 62160
+        },
+        {
+          "word": "at",
+          "start_ms": 62160,
+          "end_ms": 62400
+        },
+        {
+          "word": "every",
+          "start_ms": 62400,
+          "end_ms": 62740
+        },
+        {
+          "word": "stage",
+          "start_ms": 62740,
+          "end_ms": 63320
+        },
+        {
+          "word": "of",
+          "start_ms": 63320,
+          "end_ms": 63500
+        },
+        {
+          "word": "life:",
+          "start_ms": 63500,
+          "end_ms": 63840
+        },
+        {
+          "word": "a",
+          "start_ms": 64520,
+          "end_ms": 64600
+        },
+        {
+          "word": "few",
+          "start_ms": 64600,
+          "end_ms": 64820
+        },
+        {
+          "word": "wide",
+          "start_ms": 64820,
+          "end_ms": 65240
+        },
+        {
+          "word": "open,",
+          "start_ms": 65240,
+          "end_ms": 65940
+        },
+        {
+          "word": "some",
+          "start_ms": 66360,
+          "end_ms": 66580
+        },
+        {
+          "word": "drooping",
+          "start_ms": 66580,
+          "end_ms": 66960
+        },
+        {
+          "word": "heavily,",
+          "start_ms": 66960,
+          "end_ms": 67640
+        },
+        {
+          "word": "and",
+          "start_ms": 68080,
+          "end_ms": 68180
+        },
+        {
+          "word": "others",
+          "start_ms": 68180,
+          "end_ms": 68520
+        },
+        {
+          "word": "already",
+          "start_ms": 68520,
+          "end_ms": 68920
+        },
+        {
+          "word": "losing",
+          "start_ms": 68920,
+          "end_ms": 69480
+        },
+        {
+          "word": "their",
+          "start_ms": 69480,
+          "end_ms": 69700
+        },
+        {
+          "word": "petals",
+          "start_ms": 69700,
+          "end_ms": 70100
+        },
+        {
+          "word": "to",
+          "start_ms": 70100,
+          "end_ms": 70380
+        },
+        {
+          "word": "reveal",
+          "start_ms": 70380,
+          "end_ms": 70660
+        },
+        {
+          "word": "dark",
+          "start_ms": 70660,
+          "end_ms": 71140
+        },
+        {
+          "word": "seed",
+          "start_ms": 71140,
+          "end_ms": 71600
+        },
+        {
+          "word": "heads.",
+          "start_ms": 71600,
+          "end_ms": 72600
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "What makes the painting feel alive is the paint itself.",
+      "start_ms": 73640,
+      "end_ms": 77040,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 73640,
+          "end_ms": 73660
+        },
+        {
+          "word": "makes",
+          "start_ms": 73640,
+          "end_ms": 73880
+        },
+        {
+          "word": "the",
+          "start_ms": 73880,
+          "end_ms": 74160
+        },
+        {
+          "word": "painting",
+          "start_ms": 74160,
+          "end_ms": 74380
+        },
+        {
+          "word": "feel",
+          "start_ms": 74380,
+          "end_ms": 74800
+        },
+        {
+          "word": "alive",
+          "start_ms": 74800,
+          "end_ms": 75420
+        },
+        {
+          "word": "is",
+          "start_ms": 75420,
+          "end_ms": 76120
+        },
+        {
+          "word": "the",
+          "start_ms": 76120,
+          "end_ms": 76260
+        },
+        {
+          "word": "paint",
+          "start_ms": 76260,
+          "end_ms": 76460
+        },
+        {
+          "word": "itself.",
+          "start_ms": 76460,
+          "end_ms": 77040
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Van Gogh piled thick layers of chrome yellow, ochre, and orange straight onto the canvas, sculpting the rough centres of the flowers so the ridges catch real gallery light.",
+      "start_ms": 78040,
+      "end_ms": 89080,
+      "words": [
+        {
+          "word": "Van",
+          "start_ms": 78040,
+          "end_ms": 78120
+        },
+        {
+          "word": "Gogh",
+          "start_ms": 78120,
+          "end_ms": 78480
+        },
+        {
+          "word": "piled",
+          "start_ms": 78480,
+          "end_ms": 78980
+        },
+        {
+          "word": "thick",
+          "start_ms": 78980,
+          "end_ms": 79360
+        },
+        {
+          "word": "layers",
+          "start_ms": 79360,
+          "end_ms": 79820
+        },
+        {
+          "word": "of",
+          "start_ms": 79820,
+          "end_ms": 80060
+        },
+        {
+          "word": "chrome",
+          "start_ms": 80060,
+          "end_ms": 80300
+        },
+        {
+          "word": "yellow,",
+          "start_ms": 80300,
+          "end_ms": 81140
+        },
+        {
+          "word": "ochre,",
+          "start_ms": 81360,
+          "end_ms": 81920
+        },
+        {
+          "word": "and",
+          "start_ms": 81920,
+          "end_ms": 81980
+        },
+        {
+          "word": "orange",
+          "start_ms": 81980,
+          "end_ms": 82420
+        },
+        {
+          "word": "straight",
+          "start_ms": 82420,
+          "end_ms": 83000
+        },
+        {
+          "word": "onto",
+          "start_ms": 83000,
+          "end_ms": 83320
+        },
+        {
+          "word": "the",
+          "start_ms": 83320,
+          "end_ms": 83520
+        },
+        {
+          "word": "canvas,",
+          "start_ms": 83520,
+          "end_ms": 84620
+        },
+        {
+          "word": "sculpting",
+          "start_ms": 84620,
+          "end_ms": 85100
+        },
+        {
+          "word": "the",
+          "start_ms": 85100,
+          "end_ms": 85200
+        },
+        {
+          "word": "rough",
+          "start_ms": 85200,
+          "end_ms": 85400
+        },
+        {
+          "word": "centres",
+          "start_ms": 85400,
+          "end_ms": 85760
+        },
+        {
+          "word": "of",
+          "start_ms": 85760,
+          "end_ms": 86060
+        },
+        {
+          "word": "the",
+          "start_ms": 86060,
+          "end_ms": 86160
+        },
+        {
+          "word": "flowers",
+          "start_ms": 86160,
+          "end_ms": 86380
+        },
+        {
+          "word": "so",
+          "start_ms": 86380,
+          "end_ms": 86840
+        },
+        {
+          "word": "the",
+          "start_ms": 86840,
+          "end_ms": 86980
+        },
+        {
+          "word": "ridges",
+          "start_ms": 86980,
+          "end_ms": 87300
+        },
+        {
+          "word": "catch",
+          "start_ms": 87300,
+          "end_ms": 87580
+        },
+        {
+          "word": "real",
+          "start_ms": 87940,
+          "end_ms": 88120
+        },
+        {
+          "word": "gallery",
+          "start_ms": 88120,
+          "end_ms": 88380
+        },
+        {
+          "word": "light.",
+          "start_ms": 88380,
+          "end_ms": 89080
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Even today, the flowers look less like flat shapes and more like objects you could almost reach out and touch.",
+      "start_ms": 90160,
+      "end_ms": 96740,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 90160,
+          "end_ms": 90180
+        },
+        {
+          "word": "today,",
+          "start_ms": 90160,
+          "end_ms": 90780
+        },
+        {
+          "word": "the",
+          "start_ms": 90960,
+          "end_ms": 90980
+        },
+        {
+          "word": "flowers",
+          "start_ms": 90960,
+          "end_ms": 91260
+        },
+        {
+          "word": "look",
+          "start_ms": 91260,
+          "end_ms": 91580
+        },
+        {
+          "word": "less",
+          "start_ms": 91580,
+          "end_ms": 91900
+        },
+        {
+          "word": "like",
+          "start_ms": 91900,
+          "end_ms": 92180
+        },
+        {
+          "word": "flat",
+          "start_ms": 92180,
+          "end_ms": 92460
+        },
+        {
+          "word": "shapes",
+          "start_ms": 92460,
+          "end_ms": 92820
+        },
+        {
+          "word": "and",
+          "start_ms": 92820,
+          "end_ms": 93540
+        },
+        {
+          "word": "more",
+          "start_ms": 93540,
+          "end_ms": 93740
+        },
+        {
+          "word": "like",
+          "start_ms": 93740,
+          "end_ms": 94020
+        },
+        {
+          "word": "objects",
+          "start_ms": 94020,
+          "end_ms": 94500
+        },
+        {
+          "word": "you",
+          "start_ms": 94500,
+          "end_ms": 94840
+        },
+        {
+          "word": "could",
+          "start_ms": 94840,
+          "end_ms": 94960
+        },
+        {
+          "word": "almost",
+          "start_ms": 94960,
+          "end_ms": 95240
+        },
+        {
+          "word": "reach",
+          "start_ms": 95240,
+          "end_ms": 95620
+        },
+        {
+          "word": "out",
+          "start_ms": 95620,
+          "end_ms": 95940
+        },
+        {
+          "word": "and",
+          "start_ms": 95940,
+          "end_ms": 96160
+        },
+        {
+          "word": "touch.",
+          "start_ms": 96160,
+          "end_ms": 96740
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Just as remarkable is his restraint with colour.",
+      "start_ms": 98060,
+      "end_ms": 100940,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 98060,
+          "end_ms": 98160
+        },
+        {
+          "word": "as",
+          "start_ms": 98160,
+          "end_ms": 98460
+        },
+        {
+          "word": "remarkable",
+          "start_ms": 98460,
+          "end_ms": 98780
+        },
+        {
+          "word": "is",
+          "start_ms": 98780,
+          "end_ms": 99440
+        },
+        {
+          "word": "his",
+          "start_ms": 99440,
+          "end_ms": 99640
+        },
+        {
+          "word": "restraint",
+          "start_ms": 99640,
+          "end_ms": 100020
+        },
+        {
+          "word": "with",
+          "start_ms": 100040,
+          "end_ms": 100420
+        },
+        {
+          "word": "colour.",
+          "start_ms": 100420,
+          "end_ms": 100940
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Using almost nothing but shades of yellow—from pale lemon to deep burnt gold—he still managed to separate the wall, the tabletop, the heavy earthenware vase, and every individual petal.",
+      "start_ms": 101820,
+      "end_ms": 115000,
+      "words": [
+        {
+          "word": "Using",
+          "start_ms": 101820,
+          "end_ms": 102020
+        },
+        {
+          "word": "almost",
+          "start_ms": 102020,
+          "end_ms": 102440
+        },
+        {
+          "word": "nothing",
+          "start_ms": 102440,
+          "end_ms": 102820
+        },
+        {
+          "word": "but",
+          "start_ms": 102820,
+          "end_ms": 103220
+        },
+        {
+          "word": "shades",
+          "start_ms": 103220,
+          "end_ms": 103480
+        },
+        {
+          "word": "of",
+          "start_ms": 103480,
+          "end_ms": 103740
+        },
+        {
+          "word": "yellow—from",
+          "start_ms": 103740,
+          "end_ms": 104820
+        },
+        {
+          "word": "pale",
+          "start_ms": 104820,
+          "end_ms": 105080
+        },
+        {
+          "word": "lemon",
+          "start_ms": 105080,
+          "end_ms": 105460
+        },
+        {
+          "word": "to",
+          "start_ms": 105460,
+          "end_ms": 105820
+        },
+        {
+          "word": "deep",
+          "start_ms": 105820,
+          "end_ms": 106120
+        },
+        {
+          "word": "burnt",
+          "start_ms": 106120,
+          "end_ms": 106540
+        },
+        {
+          "word": "gold—he",
+          "start_ms": 106540,
+          "end_ms": 107660
+        },
+        {
+          "word": "still",
+          "start_ms": 107800,
+          "end_ms": 107900
+        },
+        {
+          "word": "managed",
+          "start_ms": 107900,
+          "end_ms": 108340
+        },
+        {
+          "word": "to",
+          "start_ms": 108340,
+          "end_ms": 108660
+        },
+        {
+          "word": "separate",
+          "start_ms": 108660,
+          "end_ms": 109040
+        },
+        {
+          "word": "the",
+          "start_ms": 109040,
+          "end_ms": 109340
+        },
+        {
+          "word": "wall,",
+          "start_ms": 109340,
+          "end_ms": 110020
+        },
+        {
+          "word": "the",
+          "start_ms": 110300,
+          "end_ms": 110360
+        },
+        {
+          "word": "tabletop,",
+          "start_ms": 110360,
+          "end_ms": 111080
+        },
+        {
+          "word": "the",
+          "start_ms": 111460,
+          "end_ms": 111560
+        },
+        {
+          "word": "heavy",
+          "start_ms": 111560,
+          "end_ms": 111780
+        },
+        {
+          "word": "earthenware",
+          "start_ms": 111780,
+          "end_ms": 112480
+        },
+        {
+          "word": "vase,",
+          "start_ms": 112480,
+          "end_ms": 113000
+        },
+        {
+          "word": "and",
+          "start_ms": 113360,
+          "end_ms": 113480
+        },
+        {
+          "word": "every",
+          "start_ms": 113480,
+          "end_ms": 113900
+        },
+        {
+          "word": "individual",
+          "start_ms": 113900,
+          "end_ms": 114560
+        },
+        {
+          "word": "petal.",
+          "start_ms": 114560,
+          "end_ms": 115000
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Each yellow talks to the yellow beside it.",
+      "start_ms": 115740,
+      "end_ms": 118000,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 115740,
+          "end_ms": 115980
+        },
+        {
+          "word": "yellow",
+          "start_ms": 115980,
+          "end_ms": 116260
+        },
+        {
+          "word": "talks",
+          "start_ms": 116260,
+          "end_ms": 116660
+        },
+        {
+          "word": "to",
+          "start_ms": 116660,
+          "end_ms": 117040
+        },
+        {
+          "word": "the",
+          "start_ms": 117040,
+          "end_ms": 117120
+        },
+        {
+          "word": "yellow",
+          "start_ms": 117120,
+          "end_ms": 117380
+        },
+        {
+          "word": "beside",
+          "start_ms": 117380,
+          "end_ms": 117760
+        },
+        {
+          "word": "it.",
+          "start_ms": 117860,
+          "end_ms": 118000
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Van Gogh was so attached to the theme that he painted several versions in Arles, including copies he made later.",
+      "start_ms": 119640,
+      "end_ms": 125760,
+      "words": [
+        {
+          "word": "Van",
+          "start_ms": 119640,
+          "end_ms": 119660
+        },
+        {
+          "word": "Gogh",
+          "start_ms": 119640,
+          "end_ms": 119940
+        },
+        {
+          "word": "was",
+          "start_ms": 119940,
+          "end_ms": 120100
+        },
+        {
+          "word": "so",
+          "start_ms": 120100,
+          "end_ms": 120380
+        },
+        {
+          "word": "attached",
+          "start_ms": 120380,
+          "end_ms": 120800
+        },
+        {
+          "word": "to",
+          "start_ms": 120800,
+          "end_ms": 121140
+        },
+        {
+          "word": "the",
+          "start_ms": 121140,
+          "end_ms": 121240
+        },
+        {
+          "word": "theme",
+          "start_ms": 121360,
+          "end_ms": 121540
+        },
+        {
+          "word": "that",
+          "start_ms": 121540,
+          "end_ms": 121760
+        },
+        {
+          "word": "he",
+          "start_ms": 121760,
+          "end_ms": 121940
+        },
+        {
+          "word": "painted",
+          "start_ms": 121940,
+          "end_ms": 122220
+        },
+        {
+          "word": "several",
+          "start_ms": 122220,
+          "end_ms": 122620
+        },
+        {
+          "word": "versions",
+          "start_ms": 122620,
+          "end_ms": 123220
+        },
+        {
+          "word": "in",
+          "start_ms": 123220,
+          "end_ms": 123480
+        },
+        {
+          "word": "Arles,",
+          "start_ms": 123480,
+          "end_ms": 124180
+        },
+        {
+          "word": "including",
+          "start_ms": 124540,
+          "end_ms": 124560
+        },
+        {
+          "word": "copies",
+          "start_ms": 124540,
+          "end_ms": 124880
+        },
+        {
+          "word": "he",
+          "start_ms": 124880,
+          "end_ms": 125180
+        },
+        {
+          "word": "made",
+          "start_ms": 125180,
+          "end_ms": 125320
+        },
+        {
+          "word": "later.",
+          "start_ms": 125320,
+          "end_ms": 125760
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "The London canvas remains one of the best known—a humble bunch of cut flowers turned into a lasting study of warmth, texture, and passing time.",
+      "start_ms": 126700,
+      "end_ms": 136300,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 126700,
+          "end_ms": 126780
+        },
+        {
+          "word": "London",
+          "start_ms": 126780,
+          "end_ms": 127040
+        },
+        {
+          "word": "canvas",
+          "start_ms": 127040,
+          "end_ms": 127460
+        },
+        {
+          "word": "remains",
+          "start_ms": 127460,
+          "end_ms": 127880
+        },
+        {
+          "word": "one",
+          "start_ms": 127880,
+          "end_ms": 128240
+        },
+        {
+          "word": "of",
+          "start_ms": 128240,
+          "end_ms": 128340
+        },
+        {
+          "word": "the",
+          "start_ms": 128340,
+          "end_ms": 128440
+        },
+        {
+          "word": "best",
+          "start_ms": 128620,
+          "end_ms": 128740
+        },
+        {
+          "word": "known—a",
+          "start_ms": 128740,
+          "end_ms": 129960
+        },
+        {
+          "word": "humble",
+          "start_ms": 129960,
+          "end_ms": 130220
+        },
+        {
+          "word": "bunch",
+          "start_ms": 130220,
+          "end_ms": 130700
+        },
+        {
+          "word": "of",
+          "start_ms": 130700,
+          "end_ms": 130800
+        },
+        {
+          "word": "cut",
+          "start_ms": 130800,
+          "end_ms": 130980
+        },
+        {
+          "word": "flowers",
+          "start_ms": 131000,
+          "end_ms": 131320
+        },
+        {
+          "word": "turned",
+          "start_ms": 131320,
+          "end_ms": 131880
+        },
+        {
+          "word": "into",
+          "start_ms": 131880,
+          "end_ms": 132300
+        },
+        {
+          "word": "a",
+          "start_ms": 132300,
+          "end_ms": 132440
+        },
+        {
+          "word": "lasting",
+          "start_ms": 132440,
+          "end_ms": 132780
+        },
+        {
+          "word": "study",
+          "start_ms": 132780,
+          "end_ms": 133260
+        },
+        {
+          "word": "of",
+          "start_ms": 133260,
+          "end_ms": 133560
+        },
+        {
+          "word": "warmth,",
+          "start_ms": 133560,
+          "end_ms": 134100
+        },
+        {
+          "word": "texture,",
+          "start_ms": 134600,
+          "end_ms": 135360
+        },
+        {
+          "word": "and",
+          "start_ms": 135360,
+          "end_ms": 135420
+        },
+        {
+          "word": "passing",
+          "start_ms": 135420,
+          "end_ms": 135680
+        },
+        {
+          "word": "time.",
+          "start_ms": 135680,
+          "end_ms": 136300
+        }
+      ]
+    }
+  ]
+}

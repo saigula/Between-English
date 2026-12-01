@@ -1,0 +1,4790 @@
+{
+  "article_id": "C02-19",
+  "voice_name": "Puck",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "2d2d488c86c1fc2a50b7f4f783c5b11bda4f0ba50f5dc45876faff80f98e45ae",
+  "duration_ms": 249220,
+  "input_lufs": -21.29,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 76,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Extra Glove in the Photo",
+      "start_ms": 40,
+      "end_ms": 1140,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40,
+          "end_ms": 60
+        },
+        {
+          "word": "Extra",
+          "start_ms": 60,
+          "end_ms": 300
+        },
+        {
+          "word": "Glove",
+          "start_ms": 520,
+          "end_ms": 740
+        },
+        {
+          "word": "in",
+          "start_ms": 740,
+          "end_ms": 820
+        },
+        {
+          "word": "the",
+          "start_ms": 820,
+          "end_ms": 900
+        },
+        {
+          "word": "Photo",
+          "start_ms": 900,
+          "end_ms": 1140
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "The photo has been on our mother's fridge for twenty-two years, held up by a magnet shaped like a lemon.",
+      "start_ms": 1140,
+      "end_ms": 7240,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 1140,
+          "end_ms": 2060
+        },
+        {
+          "word": "photo",
+          "start_ms": 2120,
+          "end_ms": 2240
+        },
+        {
+          "word": "has",
+          "start_ms": 2240,
+          "end_ms": 2440
+        },
+        {
+          "word": "been",
+          "start_ms": 2440,
+          "end_ms": 2620
+        },
+        {
+          "word": "on",
+          "start_ms": 2620,
+          "end_ms": 2740
+        },
+        {
+          "word": "our",
+          "start_ms": 2740,
+          "end_ms": 2840
+        },
+        {
+          "word": "mother's",
+          "start_ms": 2840,
+          "end_ms": 3160
+        },
+        {
+          "word": "fridge",
+          "start_ms": 3160,
+          "end_ms": 3360
+        },
+        {
+          "word": "for",
+          "start_ms": 3360,
+          "end_ms": 3660
+        },
+        {
+          "word": "twenty-two",
+          "start_ms": 3660,
+          "end_ms": 4340
+        },
+        {
+          "word": "years,",
+          "start_ms": 4340,
+          "end_ms": 4840
+        },
+        {
+          "word": "held",
+          "start_ms": 5200,
+          "end_ms": 5260
+        },
+        {
+          "word": "up",
+          "start_ms": 5260,
+          "end_ms": 5420
+        },
+        {
+          "word": "by",
+          "start_ms": 5420,
+          "end_ms": 5640
+        },
+        {
+          "word": "a",
+          "start_ms": 5640,
+          "end_ms": 5740
+        },
+        {
+          "word": "magnet",
+          "start_ms": 5740,
+          "end_ms": 6060
+        },
+        {
+          "word": "shaped",
+          "start_ms": 6060,
+          "end_ms": 6400
+        },
+        {
+          "word": "like",
+          "start_ms": 6400,
+          "end_ms": 6840
+        },
+        {
+          "word": "a",
+          "start_ms": 6840,
+          "end_ms": 6980
+        },
+        {
+          "word": "lemon.",
+          "start_ms": 6980,
+          "end_ms": 7240
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Most days, nobody looks at it.",
+      "start_ms": 7920,
+      "end_ms": 9240,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 7920,
+          "end_ms": 8080
+        },
+        {
+          "word": "days,",
+          "start_ms": 8080,
+          "end_ms": 8520
+        },
+        {
+          "word": "nobody",
+          "start_ms": 8520,
+          "end_ms": 8720
+        },
+        {
+          "word": "looks",
+          "start_ms": 8720,
+          "end_ms": 8940
+        },
+        {
+          "word": "at",
+          "start_ms": 8940,
+          "end_ms": 9140
+        },
+        {
+          "word": "it.",
+          "start_ms": 9140,
+          "end_ms": 9240
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "That is what happens to photos on fridges.",
+      "start_ms": 9820,
+      "end_ms": 11660,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 9820,
+          "end_ms": 9920
+        },
+        {
+          "word": "is",
+          "start_ms": 9920,
+          "end_ms": 10060
+        },
+        {
+          "word": "what",
+          "start_ms": 10060,
+          "end_ms": 10260
+        },
+        {
+          "word": "happens",
+          "start_ms": 10260,
+          "end_ms": 10600
+        },
+        {
+          "word": "to",
+          "start_ms": 10600,
+          "end_ms": 10840
+        },
+        {
+          "word": "photos",
+          "start_ms": 10920,
+          "end_ms": 11040
+        },
+        {
+          "word": "on",
+          "start_ms": 11040,
+          "end_ms": 11280
+        },
+        {
+          "word": "fridges.",
+          "start_ms": 11280,
+          "end_ms": 11660
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "After a while, they become part of the door.",
+      "start_ms": 12180,
+      "end_ms": 14000,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 12180,
+          "end_ms": 12340
+        },
+        {
+          "word": "a",
+          "start_ms": 12340,
+          "end_ms": 12480
+        },
+        {
+          "word": "while,",
+          "start_ms": 12480,
+          "end_ms": 12860
+        },
+        {
+          "word": "they",
+          "start_ms": 12920,
+          "end_ms": 12980
+        },
+        {
+          "word": "become",
+          "start_ms": 12980,
+          "end_ms": 13200
+        },
+        {
+          "word": "part",
+          "start_ms": 13200,
+          "end_ms": 13460
+        },
+        {
+          "word": "of",
+          "start_ms": 13460,
+          "end_ms": 13600
+        },
+        {
+          "word": "the",
+          "start_ms": 13600,
+          "end_ms": 13680
+        },
+        {
+          "word": "door.",
+          "start_ms": 13680,
+          "end_ms": 14000
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "It was taken on a winter trip to the mountains, when I was nine and my brother, Sam, was six.",
+      "start_ms": 14880,
+      "end_ms": 20600,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 14880,
+          "end_ms": 14940
+        },
+        {
+          "word": "was",
+          "start_ms": 14940,
+          "end_ms": 15000
+        },
+        {
+          "word": "taken",
+          "start_ms": 15000,
+          "end_ms": 15180
+        },
+        {
+          "word": "on",
+          "start_ms": 15180,
+          "end_ms": 15360
+        },
+        {
+          "word": "a",
+          "start_ms": 15360,
+          "end_ms": 15440
+        },
+        {
+          "word": "winter",
+          "start_ms": 15440,
+          "end_ms": 15580
+        },
+        {
+          "word": "trip",
+          "start_ms": 15580,
+          "end_ms": 15960
+        },
+        {
+          "word": "to",
+          "start_ms": 15960,
+          "end_ms": 16120
+        },
+        {
+          "word": "the",
+          "start_ms": 16120,
+          "end_ms": 16200
+        },
+        {
+          "word": "mountains,",
+          "start_ms": 16200,
+          "end_ms": 16500
+        },
+        {
+          "word": "when",
+          "start_ms": 16840,
+          "end_ms": 16920
+        },
+        {
+          "word": "I",
+          "start_ms": 16920,
+          "end_ms": 17160
+        },
+        {
+          "word": "was",
+          "start_ms": 17160,
+          "end_ms": 17360
+        },
+        {
+          "word": "nine",
+          "start_ms": 17360,
+          "end_ms": 17580
+        },
+        {
+          "word": "and",
+          "start_ms": 17580,
+          "end_ms": 17960
+        },
+        {
+          "word": "my",
+          "start_ms": 17960,
+          "end_ms": 18080
+        },
+        {
+          "word": "brother,",
+          "start_ms": 18080,
+          "end_ms": 18460
+        },
+        {
+          "word": "Sam,",
+          "start_ms": 18460,
+          "end_ms": 18660
+        },
+        {
+          "word": "was",
+          "start_ms": 18660,
+          "end_ms": 18700
+        },
+        {
+          "word": "six.",
+          "start_ms": 18700,
+          "end_ms": 20600
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "The four of us are standing in front of a low stone wall covered in snow.",
+      "start_ms": 20640,
+      "end_ms": 23020,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "four",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "of",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "us",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "are",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "standing",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "in",
+          "start_ms": 20640,
+          "end_ms": 20660
+        },
+        {
+          "word": "front",
+          "start_ms": 20700,
+          "end_ms": 20800
+        },
+        {
+          "word": "of",
+          "start_ms": 20800,
+          "end_ms": 20960
+        },
+        {
+          "word": "a",
+          "start_ms": 20960,
+          "end_ms": 21020
+        },
+        {
+          "word": "low",
+          "start_ms": 21060,
+          "end_ms": 21240
+        },
+        {
+          "word": "stone",
+          "start_ms": 21240,
+          "end_ms": 21600
+        },
+        {
+          "word": "wall",
+          "start_ms": 21600,
+          "end_ms": 21880
+        },
+        {
+          "word": "covered",
+          "start_ms": 21880,
+          "end_ms": 22320
+        },
+        {
+          "word": "in",
+          "start_ms": 22340,
+          "end_ms": 22620
+        },
+        {
+          "word": "snow.",
+          "start_ms": 22620,
+          "end_ms": 23020
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Mum is laughing at something outside the picture.",
+      "start_ms": 23900,
+      "end_ms": 26120,
+      "words": [
+        {
+          "word": "Mum",
+          "start_ms": 23900,
+          "end_ms": 23920
+        },
+        {
+          "word": "is",
+          "start_ms": 23920,
+          "end_ms": 24220
+        },
+        {
+          "word": "laughing",
+          "start_ms": 24220,
+          "end_ms": 24500
+        },
+        {
+          "word": "at",
+          "start_ms": 24500,
+          "end_ms": 24800
+        },
+        {
+          "word": "something",
+          "start_ms": 24800,
+          "end_ms": 25000
+        },
+        {
+          "word": "outside",
+          "start_ms": 25100,
+          "end_ms": 25300
+        },
+        {
+          "word": "the",
+          "start_ms": 25300,
+          "end_ms": 25580
+        },
+        {
+          "word": "picture.",
+          "start_ms": 25580,
+          "end_ms": 26120
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Sam is holding a snowball he was clearly told not to throw.",
+      "start_ms": 26520,
+      "end_ms": 29240,
+      "words": [
+        {
+          "word": "Sam",
+          "start_ms": 26520,
+          "end_ms": 26540
+        },
+        {
+          "word": "is",
+          "start_ms": 26520,
+          "end_ms": 26760
+        },
+        {
+          "word": "holding",
+          "start_ms": 26760,
+          "end_ms": 26940
+        },
+        {
+          "word": "a",
+          "start_ms": 26940,
+          "end_ms": 27040
+        },
+        {
+          "word": "snowball",
+          "start_ms": 27080,
+          "end_ms": 27300
+        },
+        {
+          "word": "he",
+          "start_ms": 27300,
+          "end_ms": 27660
+        },
+        {
+          "word": "was",
+          "start_ms": 27660,
+          "end_ms": 27780
+        },
+        {
+          "word": "clearly",
+          "start_ms": 27780,
+          "end_ms": 28180
+        },
+        {
+          "word": "told",
+          "start_ms": 28180,
+          "end_ms": 28540
+        },
+        {
+          "word": "not",
+          "start_ms": 28540,
+          "end_ms": 28740
+        },
+        {
+          "word": "to",
+          "start_ms": 28740,
+          "end_ms": 28880
+        },
+        {
+          "word": "throw.",
+          "start_ms": 28880,
+          "end_ms": 29240
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "I am wearing a hat with a pom-pom so big it looks like a second head.",
+      "start_ms": 29920,
+      "end_ms": 33100,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 29920,
+          "end_ms": 29940
+        },
+        {
+          "word": "am",
+          "start_ms": 29920,
+          "end_ms": 30040
+        },
+        {
+          "word": "wearing",
+          "start_ms": 30040,
+          "end_ms": 30180
+        },
+        {
+          "word": "a",
+          "start_ms": 30180,
+          "end_ms": 30380
+        },
+        {
+          "word": "hat",
+          "start_ms": 30380,
+          "end_ms": 30540
+        },
+        {
+          "word": "with",
+          "start_ms": 30540,
+          "end_ms": 30720
+        },
+        {
+          "word": "a",
+          "start_ms": 30720,
+          "end_ms": 30860
+        },
+        {
+          "word": "pom-pom",
+          "start_ms": 31040,
+          "end_ms": 31340
+        },
+        {
+          "word": "so",
+          "start_ms": 31340,
+          "end_ms": 31560
+        },
+        {
+          "word": "big",
+          "start_ms": 31560,
+          "end_ms": 31940
+        },
+        {
+          "word": "it",
+          "start_ms": 31940,
+          "end_ms": 32060
+        },
+        {
+          "word": "looks",
+          "start_ms": 32060,
+          "end_ms": 32200
+        },
+        {
+          "word": "like",
+          "start_ms": 32200,
+          "end_ms": 32340
+        },
+        {
+          "word": "a",
+          "start_ms": 32340,
+          "end_ms": 32420
+        },
+        {
+          "word": "second",
+          "start_ms": 32420,
+          "end_ms": 32700
+        },
+        {
+          "word": "head.",
+          "start_ms": 32700,
+          "end_ms": 33100
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 2,
+      "text": "Dad is at the far right edge, a little out of breath, with his left hand pushed deep into his coat pocket.",
+      "start_ms": 33900,
+      "end_ms": 38540,
+      "words": [
+        {
+          "word": "Dad",
+          "start_ms": 33900,
+          "end_ms": 34020
+        },
+        {
+          "word": "is",
+          "start_ms": 34020,
+          "end_ms": 34220
+        },
+        {
+          "word": "at",
+          "start_ms": 34220,
+          "end_ms": 34340
+        },
+        {
+          "word": "the",
+          "start_ms": 34340,
+          "end_ms": 34440
+        },
+        {
+          "word": "far",
+          "start_ms": 34520,
+          "end_ms": 34620
+        },
+        {
+          "word": "right",
+          "start_ms": 34620,
+          "end_ms": 34860
+        },
+        {
+          "word": "edge,",
+          "start_ms": 34860,
+          "end_ms": 35160
+        },
+        {
+          "word": "a",
+          "start_ms": 35480,
+          "end_ms": 35500
+        },
+        {
+          "word": "little",
+          "start_ms": 35480,
+          "end_ms": 35600
+        },
+        {
+          "word": "out",
+          "start_ms": 35600,
+          "end_ms": 35760
+        },
+        {
+          "word": "of",
+          "start_ms": 35760,
+          "end_ms": 35860
+        },
+        {
+          "word": "breath,",
+          "start_ms": 35860,
+          "end_ms": 36160
+        },
+        {
+          "word": "with",
+          "start_ms": 36360,
+          "end_ms": 36400
+        },
+        {
+          "word": "his",
+          "start_ms": 36400,
+          "end_ms": 36540
+        },
+        {
+          "word": "left",
+          "start_ms": 36540,
+          "end_ms": 36700
+        },
+        {
+          "word": "hand",
+          "start_ms": 36700,
+          "end_ms": 37000
+        },
+        {
+          "word": "pushed",
+          "start_ms": 37000,
+          "end_ms": 37160
+        },
+        {
+          "word": "deep",
+          "start_ms": 37160,
+          "end_ms": 37560
+        },
+        {
+          "word": "into",
+          "start_ms": 37560,
+          "end_ms": 37840
+        },
+        {
+          "word": "his",
+          "start_ms": 37840,
+          "end_ms": 38060
+        },
+        {
+          "word": "coat",
+          "start_ms": 38060,
+          "end_ms": 38200
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 38200,
+          "end_ms": 38540
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Last Sunday, while Mum was making tea, Sam took the photo down, looked at it for a long time, and said, \"Whose is that?\"",
+      "start_ms": 39600,
+      "end_ms": 45780,
+      "words": [
+        {
+          "word": "Last",
+          "start_ms": 39600,
+          "end_ms": 39720
+        },
+        {
+          "word": "Sunday,",
+          "start_ms": 39720,
+          "end_ms": 40220
+        },
+        {
+          "word": "while",
+          "start_ms": 40280,
+          "end_ms": 40300
+        },
+        {
+          "word": "Mum",
+          "start_ms": 40300,
+          "end_ms": 40380
+        },
+        {
+          "word": "was",
+          "start_ms": 40380,
+          "end_ms": 40600
+        },
+        {
+          "word": "making",
+          "start_ms": 40600,
+          "end_ms": 40740
+        },
+        {
+          "word": "tea,",
+          "start_ms": 40740,
+          "end_ms": 41090
+        },
+        {
+          "word": "Sam",
+          "start_ms": 41560,
+          "end_ms": 41580
+        },
+        {
+          "word": "took",
+          "start_ms": 41560,
+          "end_ms": 41840
+        },
+        {
+          "word": "the",
+          "start_ms": 41840,
+          "end_ms": 41940
+        },
+        {
+          "word": "photo",
+          "start_ms": 41940,
+          "end_ms": 42100
+        },
+        {
+          "word": "down,",
+          "start_ms": 42100,
+          "end_ms": 42480
+        },
+        {
+          "word": "looked",
+          "start_ms": 42920,
+          "end_ms": 42940
+        },
+        {
+          "word": "at",
+          "start_ms": 43020,
+          "end_ms": 43120
+        },
+        {
+          "word": "it",
+          "start_ms": 43120,
+          "end_ms": 43220
+        },
+        {
+          "word": "for",
+          "start_ms": 43220,
+          "end_ms": 43380
+        },
+        {
+          "word": "a",
+          "start_ms": 43400,
+          "end_ms": 43500
+        },
+        {
+          "word": "long",
+          "start_ms": 43500,
+          "end_ms": 43660
+        },
+        {
+          "word": "time,",
+          "start_ms": 43660,
+          "end_ms": 43910
+        },
+        {
+          "word": "and",
+          "start_ms": 43940,
+          "end_ms": 44100
+        },
+        {
+          "word": "said,",
+          "start_ms": 44100,
+          "end_ms": 44460
+        },
+        {
+          "word": "\"Whose",
+          "start_ms": 45060,
+          "end_ms": 45220
+        },
+        {
+          "word": "is",
+          "start_ms": 45220,
+          "end_ms": 45380
+        },
+        {
+          "word": "that?\"",
+          "start_ms": 45380,
+          "end_ms": 45780
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "He was pointing at the wall.",
+      "start_ms": 46680,
+      "end_ms": 47560,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 46680,
+          "end_ms": 46700
+        },
+        {
+          "word": "was",
+          "start_ms": 46680,
+          "end_ms": 46780
+        },
+        {
+          "word": "pointing",
+          "start_ms": 46780,
+          "end_ms": 46980
+        },
+        {
+          "word": "at",
+          "start_ms": 46980,
+          "end_ms": 47160
+        },
+        {
+          "word": "the",
+          "start_ms": 47160,
+          "end_ms": 47220
+        },
+        {
+          "word": "wall.",
+          "start_ms": 47220,
+          "end_ms": 47560
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "On top of the snow, just behind Dad's shoulder, there was a glove.",
+      "start_ms": 48260,
+      "end_ms": 51440,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 48260,
+          "end_ms": 48280
+        },
+        {
+          "word": "top",
+          "start_ms": 48260,
+          "end_ms": 48420
+        },
+        {
+          "word": "of",
+          "start_ms": 48420,
+          "end_ms": 48520
+        },
+        {
+          "word": "the",
+          "start_ms": 48520,
+          "end_ms": 48580
+        },
+        {
+          "word": "snow,",
+          "start_ms": 48580,
+          "end_ms": 48830
+        },
+        {
+          "word": "just",
+          "start_ms": 49200,
+          "end_ms": 49260
+        },
+        {
+          "word": "behind",
+          "start_ms": 49260,
+          "end_ms": 49620
+        },
+        {
+          "word": "Dad's",
+          "start_ms": 49620,
+          "end_ms": 50040
+        },
+        {
+          "word": "shoulder,",
+          "start_ms": 50040,
+          "end_ms": 50540
+        },
+        {
+          "word": "there",
+          "start_ms": 50560,
+          "end_ms": 50660
+        },
+        {
+          "word": "was",
+          "start_ms": 50660,
+          "end_ms": 50820
+        },
+        {
+          "word": "a",
+          "start_ms": 50820,
+          "end_ms": 51080
+        },
+        {
+          "word": "glove.",
+          "start_ms": 51080,
+          "end_ms": 51440
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "One dark, woolly glove, lying flat, its fingers slightly spread, as if someone had pressed it there and walked away.",
+      "start_ms": 52180,
+      "end_ms": 58690,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 52180,
+          "end_ms": 52340
+        },
+        {
+          "word": "dark,",
+          "start_ms": 52340,
+          "end_ms": 52860
+        },
+        {
+          "word": "woolly",
+          "start_ms": 53300,
+          "end_ms": 53400
+        },
+        {
+          "word": "glove,",
+          "start_ms": 53400,
+          "end_ms": 53800
+        },
+        {
+          "word": "lying",
+          "start_ms": 54160,
+          "end_ms": 54280
+        },
+        {
+          "word": "flat,",
+          "start_ms": 54280,
+          "end_ms": 54760
+        },
+        {
+          "word": "its",
+          "start_ms": 55200,
+          "end_ms": 55300
+        },
+        {
+          "word": "fingers",
+          "start_ms": 55300,
+          "end_ms": 55480
+        },
+        {
+          "word": "slightly",
+          "start_ms": 55480,
+          "end_ms": 55840
+        },
+        {
+          "word": "spread,",
+          "start_ms": 55840,
+          "end_ms": 56540
+        },
+        {
+          "word": "as",
+          "start_ms": 56540,
+          "end_ms": 56620
+        },
+        {
+          "word": "if",
+          "start_ms": 56620,
+          "end_ms": 56720
+        },
+        {
+          "word": "someone",
+          "start_ms": 56720,
+          "end_ms": 57060
+        },
+        {
+          "word": "had",
+          "start_ms": 57060,
+          "end_ms": 57220
+        },
+        {
+          "word": "pressed",
+          "start_ms": 57220,
+          "end_ms": 57520
+        },
+        {
+          "word": "it",
+          "start_ms": 57520,
+          "end_ms": 57740
+        },
+        {
+          "word": "there",
+          "start_ms": 57740,
+          "end_ms": 57900
+        },
+        {
+          "word": "and",
+          "start_ms": 57900,
+          "end_ms": 58080
+        },
+        {
+          "word": "walked",
+          "start_ms": 58080,
+          "end_ms": 58240
+        },
+        {
+          "word": "away.",
+          "start_ms": 58240,
+          "end_ms": 58690
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "I had seen that photo hundreds of times.",
+      "start_ms": 59640,
+      "end_ms": 62560,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 59640,
+          "end_ms": 59740
+        },
+        {
+          "word": "had",
+          "start_ms": 59740,
+          "end_ms": 59800
+        },
+        {
+          "word": "seen",
+          "start_ms": 59800,
+          "end_ms": 59940
+        },
+        {
+          "word": "that",
+          "start_ms": 59940,
+          "end_ms": 60020
+        },
+        {
+          "word": "photo",
+          "start_ms": 60020,
+          "end_ms": 60240
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 60240,
+          "end_ms": 60560
+        },
+        {
+          "word": "of",
+          "start_ms": 60560,
+          "end_ms": 62540
+        },
+        {
+          "word": "times.",
+          "start_ms": 62540,
+          "end_ms": 62560
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "I had never once seen the glove.",
+      "start_ms": 62540,
+      "end_ms": 62900,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 62540,
+          "end_ms": 62560
+        },
+        {
+          "word": "had",
+          "start_ms": 62540,
+          "end_ms": 62560
+        },
+        {
+          "word": "never",
+          "start_ms": 62540,
+          "end_ms": 62560
+        },
+        {
+          "word": "once",
+          "start_ms": 62540,
+          "end_ms": 62560
+        },
+        {
+          "word": "seen",
+          "start_ms": 62540,
+          "end_ms": 62560
+        },
+        {
+          "word": "the",
+          "start_ms": 62540,
+          "end_ms": 62580
+        },
+        {
+          "word": "glove.",
+          "start_ms": 62580,
+          "end_ms": 62900
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "\"It's mine,\" I said, because that was the easiest answer.",
+      "start_ms": 64160,
+      "end_ms": 67110,
+      "words": [
+        {
+          "word": "\"It's",
+          "start_ms": 64160,
+          "end_ms": 64320
+        },
+        {
+          "word": "mine,\"",
+          "start_ms": 64320,
+          "end_ms": 64620
+        },
+        {
+          "word": "I",
+          "start_ms": 65020,
+          "end_ms": 65040
+        },
+        {
+          "word": "said,",
+          "start_ms": 65020,
+          "end_ms": 65280
+        },
+        {
+          "word": "because",
+          "start_ms": 65580,
+          "end_ms": 65680
+        },
+        {
+          "word": "that",
+          "start_ms": 65680,
+          "end_ms": 65940
+        },
+        {
+          "word": "was",
+          "start_ms": 65940,
+          "end_ms": 66080
+        },
+        {
+          "word": "the",
+          "start_ms": 66080,
+          "end_ms": 66180
+        },
+        {
+          "word": "easiest",
+          "start_ms": 66180,
+          "end_ms": 66460
+        },
+        {
+          "word": "answer.",
+          "start_ms": 66460,
+          "end_ms": 67110
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "But in the photo I am wearing both of my gloves.",
+      "start_ms": 67740,
+      "end_ms": 69800,
+      "words": [
+        {
+          "word": "But",
+          "start_ms": 67740,
+          "end_ms": 67760
+        },
+        {
+          "word": "in",
+          "start_ms": 67760,
+          "end_ms": 67900
+        },
+        {
+          "word": "the",
+          "start_ms": 67900,
+          "end_ms": 67980
+        },
+        {
+          "word": "photo",
+          "start_ms": 67980,
+          "end_ms": 68160
+        },
+        {
+          "word": "I",
+          "start_ms": 68160,
+          "end_ms": 68440
+        },
+        {
+          "word": "am",
+          "start_ms": 68440,
+          "end_ms": 68560
+        },
+        {
+          "word": "wearing",
+          "start_ms": 68560,
+          "end_ms": 68720
+        },
+        {
+          "word": "both",
+          "start_ms": 68720,
+          "end_ms": 69040
+        },
+        {
+          "word": "of",
+          "start_ms": 69040,
+          "end_ms": 69260
+        },
+        {
+          "word": "my",
+          "start_ms": 69260,
+          "end_ms": 69400
+        },
+        {
+          "word": "gloves.",
+          "start_ms": 69400,
+          "end_ms": 69800
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "They are red, with white stars.",
+      "start_ms": 70220,
+      "end_ms": 71440,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 70220,
+          "end_ms": 70240
+        },
+        {
+          "word": "are",
+          "start_ms": 70220,
+          "end_ms": 70320
+        },
+        {
+          "word": "red,",
+          "start_ms": 70320,
+          "end_ms": 70660
+        },
+        {
+          "word": "with",
+          "start_ms": 70780,
+          "end_ms": 70880
+        },
+        {
+          "word": "white",
+          "start_ms": 70880,
+          "end_ms": 71040
+        },
+        {
+          "word": "stars.",
+          "start_ms": 71040,
+          "end_ms": 71440
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 6,
+      "text": "Sam's are blue.",
+      "start_ms": 72180,
+      "end_ms": 72640,
+      "words": [
+        {
+          "word": "Sam's",
+          "start_ms": 72180,
+          "end_ms": 72300
+        },
+        {
+          "word": "are",
+          "start_ms": 72300,
+          "end_ms": 72340
+        },
+        {
+          "word": "blue.",
+          "start_ms": 72340,
+          "end_ms": 72640
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "Mum's are tied to her sleeves with string, because she lost at least one glove every winter of her life.",
+      "start_ms": 73240,
+      "end_ms": 77080,
+      "words": [
+        {
+          "word": "Mum's",
+          "start_ms": 73240,
+          "end_ms": 73360
+        },
+        {
+          "word": "are",
+          "start_ms": 73360,
+          "end_ms": 73420
+        },
+        {
+          "word": "tied",
+          "start_ms": 73420,
+          "end_ms": 73640
+        },
+        {
+          "word": "to",
+          "start_ms": 73640,
+          "end_ms": 73800
+        },
+        {
+          "word": "her",
+          "start_ms": 73800,
+          "end_ms": 73900
+        },
+        {
+          "word": "sleeves",
+          "start_ms": 73900,
+          "end_ms": 74080
+        },
+        {
+          "word": "with",
+          "start_ms": 74080,
+          "end_ms": 74420
+        },
+        {
+          "word": "string,",
+          "start_ms": 74420,
+          "end_ms": 74870
+        },
+        {
+          "word": "because",
+          "start_ms": 74880,
+          "end_ms": 75080
+        },
+        {
+          "word": "she",
+          "start_ms": 75080,
+          "end_ms": 75360
+        },
+        {
+          "word": "lost",
+          "start_ms": 75360,
+          "end_ms": 75540
+        },
+        {
+          "word": "at",
+          "start_ms": 75540,
+          "end_ms": 75740
+        },
+        {
+          "word": "least",
+          "start_ms": 75740,
+          "end_ms": 75880
+        },
+        {
+          "word": "one",
+          "start_ms": 75880,
+          "end_ms": 76120
+        },
+        {
+          "word": "glove",
+          "start_ms": 76120,
+          "end_ms": 76320
+        },
+        {
+          "word": "every",
+          "start_ms": 76320,
+          "end_ms": 76580
+        },
+        {
+          "word": "winter",
+          "start_ms": 76580,
+          "end_ms": 76740
+        },
+        {
+          "word": "of",
+          "start_ms": 76740,
+          "end_ms": 76980
+        },
+        {
+          "word": "her",
+          "start_ms": 76980,
+          "end_ms": 77000
+        },
+        {
+          "word": "life.",
+          "start_ms": 76980,
+          "end_ms": 77080
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 6,
+      "text": "Every hand was accounted for.",
+      "start_ms": 78120,
+      "end_ms": 79520,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 78120,
+          "end_ms": 78300
+        },
+        {
+          "word": "hand",
+          "start_ms": 78300,
+          "end_ms": 78660
+        },
+        {
+          "word": "was",
+          "start_ms": 78660,
+          "end_ms": 78900
+        },
+        {
+          "word": "accounted",
+          "start_ms": 78900,
+          "end_ms": 79100
+        },
+        {
+          "word": "for.",
+          "start_ms": 79100,
+          "end_ms": 79520
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 6,
+      "text": "At least, every hand we could see.",
+      "start_ms": 80120,
+      "end_ms": 81820,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 80120,
+          "end_ms": 80160
+        },
+        {
+          "word": "least,",
+          "start_ms": 80160,
+          "end_ms": 80540
+        },
+        {
+          "word": "every",
+          "start_ms": 80900,
+          "end_ms": 80920
+        },
+        {
+          "word": "hand",
+          "start_ms": 80900,
+          "end_ms": 81140
+        },
+        {
+          "word": "we",
+          "start_ms": 81140,
+          "end_ms": 81320
+        },
+        {
+          "word": "could",
+          "start_ms": 81320,
+          "end_ms": 81440
+        },
+        {
+          "word": "see.",
+          "start_ms": 81440,
+          "end_ms": 81820
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 7,
+      "text": "\"A stranger,\" said Sam.",
+      "start_ms": 82900,
+      "end_ms": 84220,
+      "words": [
+        {
+          "word": "\"A",
+          "start_ms": 82900,
+          "end_ms": 83000
+        },
+        {
+          "word": "stranger,\"",
+          "start_ms": 83000,
+          "end_ms": 83420
+        },
+        {
+          "word": "said",
+          "start_ms": 83960,
+          "end_ms": 83980
+        },
+        {
+          "word": "Sam.",
+          "start_ms": 83960,
+          "end_ms": 84220
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 7,
+      "text": "\"Someone left it there that morning, and it has been in our family photo ever since.",
+      "start_ms": 84980,
+      "end_ms": 88420,
+      "words": [
+        {
+          "word": "\"Someone",
+          "start_ms": 84980,
+          "end_ms": 85080
+        },
+        {
+          "word": "left",
+          "start_ms": 85080,
+          "end_ms": 85300
+        },
+        {
+          "word": "it",
+          "start_ms": 85300,
+          "end_ms": 85440
+        },
+        {
+          "word": "there",
+          "start_ms": 85480,
+          "end_ms": 85580
+        },
+        {
+          "word": "that",
+          "start_ms": 85580,
+          "end_ms": 85680
+        },
+        {
+          "word": "morning,",
+          "start_ms": 85680,
+          "end_ms": 85960
+        },
+        {
+          "word": "and",
+          "start_ms": 85960,
+          "end_ms": 86260
+        },
+        {
+          "word": "it",
+          "start_ms": 86260,
+          "end_ms": 86400
+        },
+        {
+          "word": "has",
+          "start_ms": 86400,
+          "end_ms": 86540
+        },
+        {
+          "word": "been",
+          "start_ms": 86540,
+          "end_ms": 86700
+        },
+        {
+          "word": "in",
+          "start_ms": 86700,
+          "end_ms": 86820
+        },
+        {
+          "word": "our",
+          "start_ms": 86820,
+          "end_ms": 86920
+        },
+        {
+          "word": "family",
+          "start_ms": 86920,
+          "end_ms": 87140
+        },
+        {
+          "word": "photo",
+          "start_ms": 87140,
+          "end_ms": 87520
+        },
+        {
+          "word": "ever",
+          "start_ms": 87520,
+          "end_ms": 87900
+        },
+        {
+          "word": "since.",
+          "start_ms": 87900,
+          "end_ms": 88420
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 7,
+      "text": "A complete stranger's glove, on our fridge, for twenty-two years.\"",
+      "start_ms": 89040,
+      "end_ms": 92700,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 89040,
+          "end_ms": 89140
+        },
+        {
+          "word": "complete",
+          "start_ms": 89140,
+          "end_ms": 89360
+        },
+        {
+          "word": "stranger's",
+          "start_ms": 89360,
+          "end_ms": 89960
+        },
+        {
+          "word": "glove,",
+          "start_ms": 89960,
+          "end_ms": 90300
+        },
+        {
+          "word": "on",
+          "start_ms": 90660,
+          "end_ms": 90760
+        },
+        {
+          "word": "our",
+          "start_ms": 90760,
+          "end_ms": 90940
+        },
+        {
+          "word": "fridge,",
+          "start_ms": 90940,
+          "end_ms": 91300
+        },
+        {
+          "word": "for",
+          "start_ms": 91580,
+          "end_ms": 91780
+        },
+        {
+          "word": "twenty-two",
+          "start_ms": 92000,
+          "end_ms": 92360
+        },
+        {
+          "word": "years.\"",
+          "start_ms": 92360,
+          "end_ms": 92700
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 8,
+      "text": "\"Or a ghost,\" I said.",
+      "start_ms": 93860,
+      "end_ms": 95340,
+      "words": [
+        {
+          "word": "\"Or",
+          "start_ms": 93860,
+          "end_ms": 93960
+        },
+        {
+          "word": "a",
+          "start_ms": 93960,
+          "end_ms": 94200
+        },
+        {
+          "word": "ghost,\"",
+          "start_ms": 94200,
+          "end_ms": 94380
+        },
+        {
+          "word": "I",
+          "start_ms": 95040,
+          "end_ms": 95060
+        },
+        {
+          "word": "said.",
+          "start_ms": 95060,
+          "end_ms": 95340
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 8,
+      "text": "\"A ghost with very cold hands.\"",
+      "start_ms": 96000,
+      "end_ms": 97620,
+      "words": [
+        {
+          "word": "\"A",
+          "start_ms": 96000,
+          "end_ms": 96100
+        },
+        {
+          "word": "ghost",
+          "start_ms": 96100,
+          "end_ms": 96240
+        },
+        {
+          "word": "with",
+          "start_ms": 96240,
+          "end_ms": 96480
+        },
+        {
+          "word": "very",
+          "start_ms": 96680,
+          "end_ms": 96820
+        },
+        {
+          "word": "cold",
+          "start_ms": 96820,
+          "end_ms": 97120
+        },
+        {
+          "word": "hands.\"",
+          "start_ms": 97120,
+          "end_ms": 97620
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 9,
+      "text": "We built theories the way we used to build snowmen: quickly, and badly.",
+      "start_ms": 98260,
+      "end_ms": 102400,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 98260,
+          "end_ms": 98360
+        },
+        {
+          "word": "built",
+          "start_ms": 98360,
+          "end_ms": 98560
+        },
+        {
+          "word": "theories",
+          "start_ms": 98560,
+          "end_ms": 98800
+        },
+        {
+          "word": "the",
+          "start_ms": 98800,
+          "end_ms": 99060
+        },
+        {
+          "word": "way",
+          "start_ms": 99060,
+          "end_ms": 99180
+        },
+        {
+          "word": "we",
+          "start_ms": 99180,
+          "end_ms": 99320
+        },
+        {
+          "word": "used",
+          "start_ms": 99320,
+          "end_ms": 99460
+        },
+        {
+          "word": "to",
+          "start_ms": 99460,
+          "end_ms": 99580
+        },
+        {
+          "word": "build",
+          "start_ms": 99580,
+          "end_ms": 99720
+        },
+        {
+          "word": "snowmen:",
+          "start_ms": 99720,
+          "end_ms": 100240
+        },
+        {
+          "word": "quickly,",
+          "start_ms": 100660,
+          "end_ms": 101010
+        },
+        {
+          "word": "and",
+          "start_ms": 101140,
+          "end_ms": 101260
+        },
+        {
+          "word": "badly.",
+          "start_ms": 101320,
+          "end_ms": 102400
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 9,
+      "text": "A lost skier.",
+      "start_ms": 102400,
+      "end_ms": 102840,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 102400,
+          "end_ms": 102420
+        },
+        {
+          "word": "lost",
+          "start_ms": 102420,
+          "end_ms": 102540
+        },
+        {
+          "word": "skier.",
+          "start_ms": 102540,
+          "end_ms": 102840
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 9,
+      "text": "A secret admirer of Mum's who had followed us to the mountains and then lost his nerve.",
+      "start_ms": 103600,
+      "end_ms": 107120,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 103600,
+          "end_ms": 103620
+        },
+        {
+          "word": "secret",
+          "start_ms": 103620,
+          "end_ms": 103820
+        },
+        {
+          "word": "admirer",
+          "start_ms": 103820,
+          "end_ms": 104320
+        },
+        {
+          "word": "of",
+          "start_ms": 104320,
+          "end_ms": 104360
+        },
+        {
+          "word": "Mum's",
+          "start_ms": 104360,
+          "end_ms": 104740
+        },
+        {
+          "word": "who",
+          "start_ms": 104740,
+          "end_ms": 104840
+        },
+        {
+          "word": "had",
+          "start_ms": 104840,
+          "end_ms": 104980
+        },
+        {
+          "word": "followed",
+          "start_ms": 104980,
+          "end_ms": 105360
+        },
+        {
+          "word": "us",
+          "start_ms": 105360,
+          "end_ms": 105560
+        },
+        {
+          "word": "to",
+          "start_ms": 105560,
+          "end_ms": 105660
+        },
+        {
+          "word": "the",
+          "start_ms": 105660,
+          "end_ms": 105700
+        },
+        {
+          "word": "mountains",
+          "start_ms": 105700,
+          "end_ms": 105900
+        },
+        {
+          "word": "and",
+          "start_ms": 105900,
+          "end_ms": 106180
+        },
+        {
+          "word": "then",
+          "start_ms": 106180,
+          "end_ms": 106300
+        },
+        {
+          "word": "lost",
+          "start_ms": 106300,
+          "end_ms": 106580
+        },
+        {
+          "word": "his",
+          "start_ms": 106580,
+          "end_ms": 106760
+        },
+        {
+          "word": "nerve.",
+          "start_ms": 106760,
+          "end_ms": 107120
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 9,
+      "text": "A glove that had been lying on that wall for a hundred years, waiting for the right family to stand in front of it.",
+      "start_ms": 107680,
+      "end_ms": 112800,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 107680,
+          "end_ms": 107880
+        },
+        {
+          "word": "glove",
+          "start_ms": 107960,
+          "end_ms": 108060
+        },
+        {
+          "word": "that",
+          "start_ms": 108060,
+          "end_ms": 108280
+        },
+        {
+          "word": "had",
+          "start_ms": 108280,
+          "end_ms": 108400
+        },
+        {
+          "word": "been",
+          "start_ms": 108400,
+          "end_ms": 108540
+        },
+        {
+          "word": "lying",
+          "start_ms": 108540,
+          "end_ms": 108760
+        },
+        {
+          "word": "on",
+          "start_ms": 108760,
+          "end_ms": 108980
+        },
+        {
+          "word": "that",
+          "start_ms": 108980,
+          "end_ms": 109100
+        },
+        {
+          "word": "wall",
+          "start_ms": 109100,
+          "end_ms": 109280
+        },
+        {
+          "word": "for",
+          "start_ms": 109280,
+          "end_ms": 109520
+        },
+        {
+          "word": "a",
+          "start_ms": 109520,
+          "end_ms": 109620
+        },
+        {
+          "word": "hundred",
+          "start_ms": 109620,
+          "end_ms": 109940
+        },
+        {
+          "word": "years,",
+          "start_ms": 109940,
+          "end_ms": 110440
+        },
+        {
+          "word": "waiting",
+          "start_ms": 110780,
+          "end_ms": 110820
+        },
+        {
+          "word": "for",
+          "start_ms": 110820,
+          "end_ms": 111100
+        },
+        {
+          "word": "the",
+          "start_ms": 111100,
+          "end_ms": 111160
+        },
+        {
+          "word": "right",
+          "start_ms": 111160,
+          "end_ms": 111360
+        },
+        {
+          "word": "family",
+          "start_ms": 111360,
+          "end_ms": 111680
+        },
+        {
+          "word": "to",
+          "start_ms": 111680,
+          "end_ms": 112060
+        },
+        {
+          "word": "stand",
+          "start_ms": 112100,
+          "end_ms": 112300
+        },
+        {
+          "word": "in",
+          "start_ms": 112300,
+          "end_ms": 112420
+        },
+        {
+          "word": "front",
+          "start_ms": 112420,
+          "end_ms": 112560
+        },
+        {
+          "word": "of",
+          "start_ms": 112560,
+          "end_ms": 112700
+        },
+        {
+          "word": "it.",
+          "start_ms": 112700,
+          "end_ms": 112800
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 10,
+      "text": "Mum came in with the tea, looked at the photo, and said, \"Ask your father.\"",
+      "start_ms": 113500,
+      "end_ms": 117500,
+      "words": [
+        {
+          "word": "Mum",
+          "start_ms": 113500,
+          "end_ms": 113660
+        },
+        {
+          "word": "came",
+          "start_ms": 113660,
+          "end_ms": 113860
+        },
+        {
+          "word": "in",
+          "start_ms": 113960,
+          "end_ms": 114060
+        },
+        {
+          "word": "with",
+          "start_ms": 114060,
+          "end_ms": 114180
+        },
+        {
+          "word": "the",
+          "start_ms": 114180,
+          "end_ms": 114300
+        },
+        {
+          "word": "tea,",
+          "start_ms": 114300,
+          "end_ms": 114700
+        },
+        {
+          "word": "looked",
+          "start_ms": 115060,
+          "end_ms": 115100
+        },
+        {
+          "word": "at",
+          "start_ms": 115100,
+          "end_ms": 115260
+        },
+        {
+          "word": "the",
+          "start_ms": 115260,
+          "end_ms": 115320
+        },
+        {
+          "word": "photo,",
+          "start_ms": 115320,
+          "end_ms": 115720
+        },
+        {
+          "word": "and",
+          "start_ms": 115860,
+          "end_ms": 115880
+        },
+        {
+          "word": "said,",
+          "start_ms": 115860,
+          "end_ms": 116780
+        },
+        {
+          "word": "\"Ask",
+          "start_ms": 116780,
+          "end_ms": 116900
+        },
+        {
+          "word": "your",
+          "start_ms": 116900,
+          "end_ms": 117080
+        },
+        {
+          "word": "father.\"",
+          "start_ms": 117080,
+          "end_ms": 117500
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 11,
+      "text": "We laughed.",
+      "start_ms": 118400,
+      "end_ms": 119660,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 118400,
+          "end_ms": 118500
+        },
+        {
+          "word": "laughed.",
+          "start_ms": 118500,
+          "end_ms": 119660
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 11,
+      "text": "Dad is the person you ask last.",
+      "start_ms": 119660,
+      "end_ms": 121570,
+      "words": [
+        {
+          "word": "Dad",
+          "start_ms": 119660,
+          "end_ms": 119680
+        },
+        {
+          "word": "is",
+          "start_ms": 119660,
+          "end_ms": 119980
+        },
+        {
+          "word": "the",
+          "start_ms": 119980,
+          "end_ms": 120140
+        },
+        {
+          "word": "person",
+          "start_ms": 120140,
+          "end_ms": 120460
+        },
+        {
+          "word": "you",
+          "start_ms": 120460,
+          "end_ms": 120660
+        },
+        {
+          "word": "ask",
+          "start_ms": 120660,
+          "end_ms": 120920
+        },
+        {
+          "word": "last.",
+          "start_ms": 120920,
+          "end_ms": 121570
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 11,
+      "text": "He is wonderful with broken bicycles and hopeless with dates.",
+      "start_ms": 122160,
+      "end_ms": 126060,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 122160,
+          "end_ms": 122260
+        },
+        {
+          "word": "is",
+          "start_ms": 122260,
+          "end_ms": 122440
+        },
+        {
+          "word": "wonderful",
+          "start_ms": 122440,
+          "end_ms": 122740
+        },
+        {
+          "word": "with",
+          "start_ms": 123100,
+          "end_ms": 123340
+        },
+        {
+          "word": "broken",
+          "start_ms": 123340,
+          "end_ms": 123580
+        },
+        {
+          "word": "bicycles",
+          "start_ms": 123580,
+          "end_ms": 123940
+        },
+        {
+          "word": "and",
+          "start_ms": 123940,
+          "end_ms": 124600
+        },
+        {
+          "word": "hopeless",
+          "start_ms": 124600,
+          "end_ms": 125160
+        },
+        {
+          "word": "with",
+          "start_ms": 125200,
+          "end_ms": 125620
+        },
+        {
+          "word": "dates.",
+          "start_ms": 125620,
+          "end_ms": 126060
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 11,
+      "text": "He once arrived at my birthday dinner a day early and, by his own account, enjoyed it very much on his own.",
+      "start_ms": 126560,
+      "end_ms": 132360,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 126560,
+          "end_ms": 126580
+        },
+        {
+          "word": "once",
+          "start_ms": 126560,
+          "end_ms": 126700
+        },
+        {
+          "word": "arrived",
+          "start_ms": 126700,
+          "end_ms": 127100
+        },
+        {
+          "word": "at",
+          "start_ms": 127100,
+          "end_ms": 127400
+        },
+        {
+          "word": "my",
+          "start_ms": 127400,
+          "end_ms": 127560
+        },
+        {
+          "word": "birthday",
+          "start_ms": 127560,
+          "end_ms": 127760
+        },
+        {
+          "word": "dinner",
+          "start_ms": 127760,
+          "end_ms": 128200
+        },
+        {
+          "word": "a",
+          "start_ms": 128200,
+          "end_ms": 128480
+        },
+        {
+          "word": "day",
+          "start_ms": 128480,
+          "end_ms": 128640
+        },
+        {
+          "word": "early",
+          "start_ms": 128640,
+          "end_ms": 128980
+        },
+        {
+          "word": "and,",
+          "start_ms": 128980,
+          "end_ms": 129680
+        },
+        {
+          "word": "by",
+          "start_ms": 129840,
+          "end_ms": 129860
+        },
+        {
+          "word": "his",
+          "start_ms": 129840,
+          "end_ms": 130000
+        },
+        {
+          "word": "own",
+          "start_ms": 130000,
+          "end_ms": 130140
+        },
+        {
+          "word": "account,",
+          "start_ms": 130140,
+          "end_ms": 130500
+        },
+        {
+          "word": "enjoyed",
+          "start_ms": 130880,
+          "end_ms": 131040
+        },
+        {
+          "word": "it",
+          "start_ms": 131040,
+          "end_ms": 131240
+        },
+        {
+          "word": "very",
+          "start_ms": 131240,
+          "end_ms": 131380
+        },
+        {
+          "word": "much",
+          "start_ms": 131380,
+          "end_ms": 131660
+        },
+        {
+          "word": "on",
+          "start_ms": 131660,
+          "end_ms": 132020
+        },
+        {
+          "word": "his",
+          "start_ms": 132020,
+          "end_ms": 132120
+        },
+        {
+          "word": "own.",
+          "start_ms": 132120,
+          "end_ms": 132360
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 12,
+      "text": "But Sam called him anyway and put him on speaker.",
+      "start_ms": 133180,
+      "end_ms": 135460,
+      "words": [
+        {
+          "word": "But",
+          "start_ms": 133180,
+          "end_ms": 133280
+        },
+        {
+          "word": "Sam",
+          "start_ms": 133280,
+          "end_ms": 133520
+        },
+        {
+          "word": "called",
+          "start_ms": 133520,
+          "end_ms": 133780
+        },
+        {
+          "word": "him",
+          "start_ms": 133780,
+          "end_ms": 133980
+        },
+        {
+          "word": "anyway",
+          "start_ms": 133980,
+          "end_ms": 134120
+        },
+        {
+          "word": "and",
+          "start_ms": 134120,
+          "end_ms": 134620
+        },
+        {
+          "word": "put",
+          "start_ms": 134620,
+          "end_ms": 134760
+        },
+        {
+          "word": "him",
+          "start_ms": 134760,
+          "end_ms": 134880
+        },
+        {
+          "word": "on",
+          "start_ms": 134880,
+          "end_ms": 134960
+        },
+        {
+          "word": "speaker.",
+          "start_ms": 134960,
+          "end_ms": 135460
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 12,
+      "text": "\"Dad, the photo on the fridge.",
+      "start_ms": 136340,
+      "end_ms": 137720,
+      "words": [
+        {
+          "word": "\"Dad,",
+          "start_ms": 136340,
+          "end_ms": 136520
+        },
+        {
+          "word": "the",
+          "start_ms": 136820,
+          "end_ms": 136920
+        },
+        {
+          "word": "photo",
+          "start_ms": 136920,
+          "end_ms": 137120
+        },
+        {
+          "word": "on",
+          "start_ms": 137120,
+          "end_ms": 137360
+        },
+        {
+          "word": "the",
+          "start_ms": 137360,
+          "end_ms": 137460
+        },
+        {
+          "word": "fridge.",
+          "start_ms": 137460,
+          "end_ms": 137720
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 12,
+      "text": "The one by the stone wall.",
+      "start_ms": 138040,
+      "end_ms": 139180,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 138040,
+          "end_ms": 138140
+        },
+        {
+          "word": "one",
+          "start_ms": 138140,
+          "end_ms": 138300
+        },
+        {
+          "word": "by",
+          "start_ms": 138300,
+          "end_ms": 138500
+        },
+        {
+          "word": "the",
+          "start_ms": 138500,
+          "end_ms": 138600
+        },
+        {
+          "word": "stone",
+          "start_ms": 138600,
+          "end_ms": 138780
+        },
+        {
+          "word": "wall.",
+          "start_ms": 138780,
+          "end_ms": 139180
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "paragraph": 12,
+      "text": "There's a glove on the wall.\"",
+      "start_ms": 139720,
+      "end_ms": 140960,
+      "words": [
+        {
+          "word": "There's",
+          "start_ms": 139720,
+          "end_ms": 139840
+        },
+        {
+          "word": "a",
+          "start_ms": 139840,
+          "end_ms": 139920
+        },
+        {
+          "word": "glove",
+          "start_ms": 139920,
+          "end_ms": 140140
+        },
+        {
+          "word": "on",
+          "start_ms": 140140,
+          "end_ms": 140640
+        },
+        {
+          "word": "the",
+          "start_ms": 140640,
+          "end_ms": 140740
+        },
+        {
+          "word": "wall.\"",
+          "start_ms": 140740,
+          "end_ms": 140960
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "paragraph": 13,
+      "text": "There was a short silence on the line.",
+      "start_ms": 141980,
+      "end_ms": 143820,
+      "words": [
+        {
+          "word": "There",
+          "start_ms": 141980,
+          "end_ms": 142080
+        },
+        {
+          "word": "was",
+          "start_ms": 142080,
+          "end_ms": 142180
+        },
+        {
+          "word": "a",
+          "start_ms": 142180,
+          "end_ms": 142300
+        },
+        {
+          "word": "short",
+          "start_ms": 142300,
+          "end_ms": 142540
+        },
+        {
+          "word": "silence",
+          "start_ms": 142540,
+          "end_ms": 142980
+        },
+        {
+          "word": "on",
+          "start_ms": 142980,
+          "end_ms": 143460
+        },
+        {
+          "word": "the",
+          "start_ms": 143460,
+          "end_ms": 143560
+        },
+        {
+          "word": "line.",
+          "start_ms": 143560,
+          "end_ms": 143820
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "paragraph": 13,
+      "text": "Then Dad laughed, in the slow way he laughs when he is pleased with himself.",
+      "start_ms": 144420,
+      "end_ms": 148320,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 144420,
+          "end_ms": 144560
+        },
+        {
+          "word": "Dad",
+          "start_ms": 144560,
+          "end_ms": 144800
+        },
+        {
+          "word": "laughed,",
+          "start_ms": 144800,
+          "end_ms": 145180
+        },
+        {
+          "word": "in",
+          "start_ms": 145580,
+          "end_ms": 145600
+        },
+        {
+          "word": "the",
+          "start_ms": 145600,
+          "end_ms": 145700
+        },
+        {
+          "word": "slow",
+          "start_ms": 145700,
+          "end_ms": 145960
+        },
+        {
+          "word": "way",
+          "start_ms": 145960,
+          "end_ms": 146340
+        },
+        {
+          "word": "he",
+          "start_ms": 146340,
+          "end_ms": 146560
+        },
+        {
+          "word": "laughs",
+          "start_ms": 146560,
+          "end_ms": 146880
+        },
+        {
+          "word": "when",
+          "start_ms": 146880,
+          "end_ms": 147140
+        },
+        {
+          "word": "he",
+          "start_ms": 147140,
+          "end_ms": 147280
+        },
+        {
+          "word": "is",
+          "start_ms": 147280,
+          "end_ms": 147440
+        },
+        {
+          "word": "pleased",
+          "start_ms": 147440,
+          "end_ms": 147700
+        },
+        {
+          "word": "with",
+          "start_ms": 147700,
+          "end_ms": 148000
+        },
+        {
+          "word": "himself.",
+          "start_ms": 148000,
+          "end_ms": 148320
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "paragraph": 14,
+      "text": "\"Of course there is,\" he said.",
+      "start_ms": 149380,
+      "end_ms": 150900,
+      "words": [
+        {
+          "word": "\"Of",
+          "start_ms": 149380,
+          "end_ms": 149640
+        },
+        {
+          "word": "course",
+          "start_ms": 149640,
+          "end_ms": 149820
+        },
+        {
+          "word": "there",
+          "start_ms": 149820,
+          "end_ms": 150080
+        },
+        {
+          "word": "is,\"",
+          "start_ms": 150080,
+          "end_ms": 150440
+        },
+        {
+          "word": "he",
+          "start_ms": 150720,
+          "end_ms": 150740
+        },
+        {
+          "word": "said.",
+          "start_ms": 150720,
+          "end_ms": 150900
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "paragraph": 14,
+      "text": "\"It's my glove.\"",
+      "start_ms": 151540,
+      "end_ms": 152050,
+      "words": [
+        {
+          "word": "\"It's",
+          "start_ms": 151540,
+          "end_ms": 151640
+        },
+        {
+          "word": "my",
+          "start_ms": 151700,
+          "end_ms": 151800
+        },
+        {
+          "word": "glove.\"",
+          "start_ms": 151800,
+          "end_ms": 152050
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "paragraph": 15,
+      "text": "\"Then why is your hand in your pocket?\"",
+      "start_ms": 152920,
+      "end_ms": 154220,
+      "words": [
+        {
+          "word": "\"Then",
+          "start_ms": 152920,
+          "end_ms": 153020
+        },
+        {
+          "word": "why",
+          "start_ms": 153020,
+          "end_ms": 153300
+        },
+        {
+          "word": "is",
+          "start_ms": 153300,
+          "end_ms": 153480
+        },
+        {
+          "word": "your",
+          "start_ms": 153480,
+          "end_ms": 153580
+        },
+        {
+          "word": "hand",
+          "start_ms": 153580,
+          "end_ms": 153760
+        },
+        {
+          "word": "in",
+          "start_ms": 153760,
+          "end_ms": 153880
+        },
+        {
+          "word": "your",
+          "start_ms": 153880,
+          "end_ms": 153940
+        },
+        {
+          "word": "pocket?\"",
+          "start_ms": 153940,
+          "end_ms": 154220
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "paragraph": 16,
+      "text": "\"Because it was cold,\" he said, as if we were the slow ones.",
+      "start_ms": 154920,
+      "end_ms": 158060,
+      "words": [
+        {
+          "word": "\"Because",
+          "start_ms": 154920,
+          "end_ms": 155140
+        },
+        {
+          "word": "it",
+          "start_ms": 155160,
+          "end_ms": 155340
+        },
+        {
+          "word": "was",
+          "start_ms": 155340,
+          "end_ms": 155420
+        },
+        {
+          "word": "cold,\"",
+          "start_ms": 155420,
+          "end_ms": 155820
+        },
+        {
+          "word": "he",
+          "start_ms": 156200,
+          "end_ms": 156220
+        },
+        {
+          "word": "said,",
+          "start_ms": 156200,
+          "end_ms": 156500
+        },
+        {
+          "word": "as",
+          "start_ms": 156960,
+          "end_ms": 156980
+        },
+        {
+          "word": "if",
+          "start_ms": 156960,
+          "end_ms": 157060
+        },
+        {
+          "word": "we",
+          "start_ms": 157060,
+          "end_ms": 157260
+        },
+        {
+          "word": "were",
+          "start_ms": 157260,
+          "end_ms": 157480
+        },
+        {
+          "word": "the",
+          "start_ms": 157480,
+          "end_ms": 157580
+        },
+        {
+          "word": "slow",
+          "start_ms": 157580,
+          "end_ms": 157760
+        },
+        {
+          "word": "ones.",
+          "start_ms": 157760,
+          "end_ms": 158060
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "paragraph": 16,
+      "text": "\"I'd taken the glove off.\"",
+      "start_ms": 158640,
+      "end_ms": 159860,
+      "words": [
+        {
+          "word": "\"I'd",
+          "start_ms": 158640,
+          "end_ms": 158820
+        },
+        {
+          "word": "taken",
+          "start_ms": 158820,
+          "end_ms": 159060
+        },
+        {
+          "word": "the",
+          "start_ms": 159060,
+          "end_ms": 159300
+        },
+        {
+          "word": "glove",
+          "start_ms": 159300,
+          "end_ms": 159400
+        },
+        {
+          "word": "off.\"",
+          "start_ms": 159400,
+          "end_ms": 159860
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "paragraph": 17,
+      "text": "He explained it the way he explains a bicycle chain.",
+      "start_ms": 160760,
+      "end_ms": 162880,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 160760,
+          "end_ms": 160860
+        },
+        {
+          "word": "explained",
+          "start_ms": 160860,
+          "end_ms": 161160
+        },
+        {
+          "word": "it",
+          "start_ms": 161160,
+          "end_ms": 161360
+        },
+        {
+          "word": "the",
+          "start_ms": 161360,
+          "end_ms": 161420
+        },
+        {
+          "word": "way",
+          "start_ms": 161420,
+          "end_ms": 161560
+        },
+        {
+          "word": "he",
+          "start_ms": 161560,
+          "end_ms": 161700
+        },
+        {
+          "word": "explains",
+          "start_ms": 161700,
+          "end_ms": 162000
+        },
+        {
+          "word": "a",
+          "start_ms": 162000,
+          "end_ms": 162280
+        },
+        {
+          "word": "bicycle",
+          "start_ms": 162360,
+          "end_ms": 162520
+        },
+        {
+          "word": "chain.",
+          "start_ms": 162520,
+          "end_ms": 162880
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "paragraph": 17,
+      "text": "The camera was on a tripod in the snow, set to a ten-second timer.",
+      "start_ms": 163600,
+      "end_ms": 167590,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 163600,
+          "end_ms": 163620
+        },
+        {
+          "word": "camera",
+          "start_ms": 163620,
+          "end_ms": 163860
+        },
+        {
+          "word": "was",
+          "start_ms": 163860,
+          "end_ms": 164100
+        },
+        {
+          "word": "on",
+          "start_ms": 164100,
+          "end_ms": 164280
+        },
+        {
+          "word": "a",
+          "start_ms": 164280,
+          "end_ms": 164360
+        },
+        {
+          "word": "tripod",
+          "start_ms": 164360,
+          "end_ms": 164580
+        },
+        {
+          "word": "in",
+          "start_ms": 164580,
+          "end_ms": 164960
+        },
+        {
+          "word": "the",
+          "start_ms": 164960,
+          "end_ms": 165040
+        },
+        {
+          "word": "snow,",
+          "start_ms": 165040,
+          "end_ms": 165360
+        },
+        {
+          "word": "set",
+          "start_ms": 165860,
+          "end_ms": 165920
+        },
+        {
+          "word": "to",
+          "start_ms": 165920,
+          "end_ms": 166100
+        },
+        {
+          "word": "a",
+          "start_ms": 166100,
+          "end_ms": 166200
+        },
+        {
+          "word": "ten-second",
+          "start_ms": 166200,
+          "end_ms": 166760
+        },
+        {
+          "word": "timer.",
+          "start_ms": 167140,
+          "end_ms": 167590
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "paragraph": 17,
+      "text": "For years, he had pressed the button, run, and arrived too late, or stopped in the wrong place.",
+      "start_ms": 167880,
+      "end_ms": 172700,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 167880,
+          "end_ms": 167900
+        },
+        {
+          "word": "years,",
+          "start_ms": 167900,
+          "end_ms": 168420
+        },
+        {
+          "word": "he",
+          "start_ms": 168600,
+          "end_ms": 168620
+        },
+        {
+          "word": "had",
+          "start_ms": 168600,
+          "end_ms": 168700
+        },
+        {
+          "word": "pressed",
+          "start_ms": 168700,
+          "end_ms": 168940
+        },
+        {
+          "word": "the",
+          "start_ms": 169020,
+          "end_ms": 169120
+        },
+        {
+          "word": "button,",
+          "start_ms": 169120,
+          "end_ms": 169370
+        },
+        {
+          "word": "run,",
+          "start_ms": 169820,
+          "end_ms": 170200
+        },
+        {
+          "word": "and",
+          "start_ms": 170240,
+          "end_ms": 170340
+        },
+        {
+          "word": "arrived",
+          "start_ms": 170340,
+          "end_ms": 170580
+        },
+        {
+          "word": "too",
+          "start_ms": 170780,
+          "end_ms": 170880
+        },
+        {
+          "word": "late,",
+          "start_ms": 170880,
+          "end_ms": 171160
+        },
+        {
+          "word": "or",
+          "start_ms": 171500,
+          "end_ms": 171600
+        },
+        {
+          "word": "stopped",
+          "start_ms": 171600,
+          "end_ms": 171800
+        },
+        {
+          "word": "in",
+          "start_ms": 171800,
+          "end_ms": 172040
+        },
+        {
+          "word": "the",
+          "start_ms": 172040,
+          "end_ms": 172100
+        },
+        {
+          "word": "wrong",
+          "start_ms": 172100,
+          "end_ms": 172200
+        },
+        {
+          "word": "place.",
+          "start_ms": 172200,
+          "end_ms": 172700
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "paragraph": 17,
+      "text": "Our family photos were full of three happy faces and one blurred piece of Dad.",
+      "start_ms": 173340,
+      "end_ms": 177520,
+      "words": [
+        {
+          "word": "Our",
+          "start_ms": 173340,
+          "end_ms": 173460
+        },
+        {
+          "word": "family",
+          "start_ms": 173460,
+          "end_ms": 173680
+        },
+        {
+          "word": "photos",
+          "start_ms": 173680,
+          "end_ms": 174040
+        },
+        {
+          "word": "were",
+          "start_ms": 174040,
+          "end_ms": 174320
+        },
+        {
+          "word": "full",
+          "start_ms": 174320,
+          "end_ms": 174540
+        },
+        {
+          "word": "of",
+          "start_ms": 174540,
+          "end_ms": 174680
+        },
+        {
+          "word": "three",
+          "start_ms": 174680,
+          "end_ms": 174940
+        },
+        {
+          "word": "happy",
+          "start_ms": 174940,
+          "end_ms": 175200
+        },
+        {
+          "word": "faces",
+          "start_ms": 175200,
+          "end_ms": 175520
+        },
+        {
+          "word": "and",
+          "start_ms": 175520,
+          "end_ms": 176160
+        },
+        {
+          "word": "one",
+          "start_ms": 176160,
+          "end_ms": 176360
+        },
+        {
+          "word": "blurred",
+          "start_ms": 176360,
+          "end_ms": 176700
+        },
+        {
+          "word": "piece",
+          "start_ms": 176700,
+          "end_ms": 177080
+        },
+        {
+          "word": "of",
+          "start_ms": 177080,
+          "end_ms": 177220
+        },
+        {
+          "word": "Dad.",
+          "start_ms": 177220,
+          "end_ms": 177520
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "paragraph": 17,
+      "text": "So that morning, before he set the timer, he walked over to the wall, took off his left glove, and laid it on the snow at the very edge of the picture.",
+      "start_ms": 178000,
+      "end_ms": 185610,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 178000,
+          "end_ms": 178120
+        },
+        {
+          "word": "that",
+          "start_ms": 178120,
+          "end_ms": 178260
+        },
+        {
+          "word": "morning,",
+          "start_ms": 178260,
+          "end_ms": 178800
+        },
+        {
+          "word": "before",
+          "start_ms": 178960,
+          "end_ms": 179060
+        },
+        {
+          "word": "he",
+          "start_ms": 179060,
+          "end_ms": 179280
+        },
+        {
+          "word": "set",
+          "start_ms": 179280,
+          "end_ms": 179440
+        },
+        {
+          "word": "the",
+          "start_ms": 179440,
+          "end_ms": 179560
+        },
+        {
+          "word": "timer,",
+          "start_ms": 179560,
+          "end_ms": 179960
+        },
+        {
+          "word": "he",
+          "start_ms": 180260,
+          "end_ms": 180340
+        },
+        {
+          "word": "walked",
+          "start_ms": 180340,
+          "end_ms": 180500
+        },
+        {
+          "word": "over",
+          "start_ms": 180500,
+          "end_ms": 180780
+        },
+        {
+          "word": "to",
+          "start_ms": 180780,
+          "end_ms": 180900
+        },
+        {
+          "word": "the",
+          "start_ms": 180900,
+          "end_ms": 180980
+        },
+        {
+          "word": "wall,",
+          "start_ms": 180980,
+          "end_ms": 181380
+        },
+        {
+          "word": "took",
+          "start_ms": 181680,
+          "end_ms": 181740
+        },
+        {
+          "word": "off",
+          "start_ms": 181740,
+          "end_ms": 181960
+        },
+        {
+          "word": "his",
+          "start_ms": 181960,
+          "end_ms": 182180
+        },
+        {
+          "word": "left",
+          "start_ms": 182200,
+          "end_ms": 182380
+        },
+        {
+          "word": "glove,",
+          "start_ms": 182380,
+          "end_ms": 182840
+        },
+        {
+          "word": "and",
+          "start_ms": 183220,
+          "end_ms": 183320
+        },
+        {
+          "word": "laid",
+          "start_ms": 183320,
+          "end_ms": 183520
+        },
+        {
+          "word": "it",
+          "start_ms": 183520,
+          "end_ms": 183660
+        },
+        {
+          "word": "on",
+          "start_ms": 183660,
+          "end_ms": 183800
+        },
+        {
+          "word": "the",
+          "start_ms": 183800,
+          "end_ms": 183900
+        },
+        {
+          "word": "snow",
+          "start_ms": 183900,
+          "end_ms": 184100
+        },
+        {
+          "word": "at",
+          "start_ms": 184100,
+          "end_ms": 184400
+        },
+        {
+          "word": "the",
+          "start_ms": 184400,
+          "end_ms": 184480
+        },
+        {
+          "word": "very",
+          "start_ms": 184660,
+          "end_ms": 184780
+        },
+        {
+          "word": "edge",
+          "start_ms": 184780,
+          "end_ms": 185100
+        },
+        {
+          "word": "of",
+          "start_ms": 185100,
+          "end_ms": 185180
+        },
+        {
+          "word": "the",
+          "start_ms": 185180,
+          "end_ms": 185260
+        },
+        {
+          "word": "picture.",
+          "start_ms": 185260,
+          "end_ms": 185610
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "paragraph": 18,
+      "text": "\"Then I went back, pressed the button, and ran towards the glove,\" he said.",
+      "start_ms": 186560,
+      "end_ms": 190260,
+      "words": [
+        {
+          "word": "\"Then",
+          "start_ms": 186560,
+          "end_ms": 186660
+        },
+        {
+          "word": "I",
+          "start_ms": 186660,
+          "end_ms": 186880
+        },
+        {
+          "word": "went",
+          "start_ms": 186880,
+          "end_ms": 187060
+        },
+        {
+          "word": "back,",
+          "start_ms": 187060,
+          "end_ms": 187460
+        },
+        {
+          "word": "pressed",
+          "start_ms": 187940,
+          "end_ms": 187960
+        },
+        {
+          "word": "the",
+          "start_ms": 187940,
+          "end_ms": 188120
+        },
+        {
+          "word": "button,",
+          "start_ms": 188120,
+          "end_ms": 188480
+        },
+        {
+          "word": "and",
+          "start_ms": 188760,
+          "end_ms": 188780
+        },
+        {
+          "word": "ran",
+          "start_ms": 188760,
+          "end_ms": 188940
+        },
+        {
+          "word": "towards",
+          "start_ms": 188940,
+          "end_ms": 189180
+        },
+        {
+          "word": "the",
+          "start_ms": 189180,
+          "end_ms": 189340
+        },
+        {
+          "word": "glove,\"",
+          "start_ms": 189340,
+          "end_ms": 189560
+        },
+        {
+          "word": "he",
+          "start_ms": 190020,
+          "end_ms": 190040
+        },
+        {
+          "word": "said.",
+          "start_ms": 190020,
+          "end_ms": 190260
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "paragraph": 18,
+      "text": "\"When I reached it, I stopped.",
+      "start_ms": 191000,
+      "end_ms": 192160,
+      "words": [
+        {
+          "word": "\"When",
+          "start_ms": 191000,
+          "end_ms": 191100
+        },
+        {
+          "word": "I",
+          "start_ms": 191100,
+          "end_ms": 191200
+        },
+        {
+          "word": "reached",
+          "start_ms": 191200,
+          "end_ms": 191360
+        },
+        {
+          "word": "it,",
+          "start_ms": 191360,
+          "end_ms": 191600
+        },
+        {
+          "word": "I",
+          "start_ms": 191880,
+          "end_ms": 192060
+        },
+        {
+          "word": "stopped.",
+          "start_ms": 192060,
+          "end_ms": 192160
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "paragraph": 18,
+      "text": "That's all.",
+      "start_ms": 192780,
+      "end_ms": 193120,
+      "words": [
+        {
+          "word": "That's",
+          "start_ms": 192780,
+          "end_ms": 192920
+        },
+        {
+          "word": "all.",
+          "start_ms": 192920,
+          "end_ms": 193120
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "paragraph": 18,
+      "text": "It was the first photo in years with all of me in it.\"",
+      "start_ms": 193820,
+      "end_ms": 196400,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 193820,
+          "end_ms": 193920
+        },
+        {
+          "word": "was",
+          "start_ms": 193920,
+          "end_ms": 193980
+        },
+        {
+          "word": "the",
+          "start_ms": 193980,
+          "end_ms": 194100
+        },
+        {
+          "word": "first",
+          "start_ms": 194100,
+          "end_ms": 194360
+        },
+        {
+          "word": "photo",
+          "start_ms": 194360,
+          "end_ms": 194700
+        },
+        {
+          "word": "in",
+          "start_ms": 194700,
+          "end_ms": 194900
+        },
+        {
+          "word": "years",
+          "start_ms": 194900,
+          "end_ms": 195180
+        },
+        {
+          "word": "with",
+          "start_ms": 195180,
+          "end_ms": 195560
+        },
+        {
+          "word": "all",
+          "start_ms": 195660,
+          "end_ms": 195800
+        },
+        {
+          "word": "of",
+          "start_ms": 195800,
+          "end_ms": 195980
+        },
+        {
+          "word": "me",
+          "start_ms": 195980,
+          "end_ms": 196120
+        },
+        {
+          "word": "in",
+          "start_ms": 196120,
+          "end_ms": 196300
+        },
+        {
+          "word": "it.\"",
+          "start_ms": 196300,
+          "end_ms": 196400
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "paragraph": 19,
+      "text": "Sam and I looked at the picture again.",
+      "start_ms": 197260,
+      "end_ms": 198570,
+      "words": [
+        {
+          "word": "Sam",
+          "start_ms": 197260,
+          "end_ms": 197380
+        },
+        {
+          "word": "and",
+          "start_ms": 197380,
+          "end_ms": 197540
+        },
+        {
+          "word": "I",
+          "start_ms": 197540,
+          "end_ms": 197640
+        },
+        {
+          "word": "looked",
+          "start_ms": 197640,
+          "end_ms": 197780
+        },
+        {
+          "word": "at",
+          "start_ms": 197780,
+          "end_ms": 197900
+        },
+        {
+          "word": "the",
+          "start_ms": 197900,
+          "end_ms": 197980
+        },
+        {
+          "word": "picture",
+          "start_ms": 197980,
+          "end_ms": 198220
+        },
+        {
+          "word": "again.",
+          "start_ms": 198220,
+          "end_ms": 198570
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "paragraph": 19,
+      "text": "It was true.",
+      "start_ms": 199180,
+      "end_ms": 199630,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 199180,
+          "end_ms": 199280
+        },
+        {
+          "word": "was",
+          "start_ms": 199280,
+          "end_ms": 199380
+        },
+        {
+          "word": "true.",
+          "start_ms": 199380,
+          "end_ms": 199630
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "paragraph": 19,
+      "text": "Dad was not blurred.",
+      "start_ms": 200480,
+      "end_ms": 201460,
+      "words": [
+        {
+          "word": "Dad",
+          "start_ms": 200480,
+          "end_ms": 200580
+        },
+        {
+          "word": "was",
+          "start_ms": 200580,
+          "end_ms": 200780
+        },
+        {
+          "word": "not",
+          "start_ms": 200780,
+          "end_ms": 200960
+        },
+        {
+          "word": "blurred.",
+          "start_ms": 200960,
+          "end_ms": 201460
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "paragraph": 19,
+      "text": "He was not cut in half.",
+      "start_ms": 201760,
+      "end_ms": 202700,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 201760,
+          "end_ms": 201820
+        },
+        {
+          "word": "was",
+          "start_ms": 201820,
+          "end_ms": 201900
+        },
+        {
+          "word": "not",
+          "start_ms": 201900,
+          "end_ms": 202080
+        },
+        {
+          "word": "cut",
+          "start_ms": 202080,
+          "end_ms": 202280
+        },
+        {
+          "word": "in",
+          "start_ms": 202280,
+          "end_ms": 202420
+        },
+        {
+          "word": "half.",
+          "start_ms": 202420,
+          "end_ms": 202700
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "paragraph": 19,
+      "text": "He was standing exactly where he had meant to stand, slightly out of breath, one bare hand hidden from the cold, right next to the thing he had left there to find his way back.",
+      "start_ms": 203260,
+      "end_ms": 211800,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 203260,
+          "end_ms": 203360
+        },
+        {
+          "word": "was",
+          "start_ms": 203360,
+          "end_ms": 203440
+        },
+        {
+          "word": "standing",
+          "start_ms": 203440,
+          "end_ms": 203720
+        },
+        {
+          "word": "exactly",
+          "start_ms": 203720,
+          "end_ms": 204260
+        },
+        {
+          "word": "where",
+          "start_ms": 204260,
+          "end_ms": 204600
+        },
+        {
+          "word": "he",
+          "start_ms": 204600,
+          "end_ms": 204720
+        },
+        {
+          "word": "had",
+          "start_ms": 204720,
+          "end_ms": 204800
+        },
+        {
+          "word": "meant",
+          "start_ms": 204800,
+          "end_ms": 204980
+        },
+        {
+          "word": "to",
+          "start_ms": 204980,
+          "end_ms": 205140
+        },
+        {
+          "word": "stand,",
+          "start_ms": 205140,
+          "end_ms": 205480
+        },
+        {
+          "word": "slightly",
+          "start_ms": 206080,
+          "end_ms": 206260
+        },
+        {
+          "word": "out",
+          "start_ms": 206260,
+          "end_ms": 206520
+        },
+        {
+          "word": "of",
+          "start_ms": 206520,
+          "end_ms": 206600
+        },
+        {
+          "word": "breath,",
+          "start_ms": 206600,
+          "end_ms": 207250
+        },
+        {
+          "word": "one",
+          "start_ms": 207400,
+          "end_ms": 207460
+        },
+        {
+          "word": "bare",
+          "start_ms": 207460,
+          "end_ms": 207660
+        },
+        {
+          "word": "hand",
+          "start_ms": 207660,
+          "end_ms": 207940
+        },
+        {
+          "word": "hidden",
+          "start_ms": 208340,
+          "end_ms": 208440
+        },
+        {
+          "word": "from",
+          "start_ms": 208440,
+          "end_ms": 208600
+        },
+        {
+          "word": "the",
+          "start_ms": 208600,
+          "end_ms": 208720
+        },
+        {
+          "word": "cold,",
+          "start_ms": 208720,
+          "end_ms": 209020
+        },
+        {
+          "word": "right",
+          "start_ms": 209520,
+          "end_ms": 209560
+        },
+        {
+          "word": "next",
+          "start_ms": 209560,
+          "end_ms": 209900
+        },
+        {
+          "word": "to",
+          "start_ms": 209920,
+          "end_ms": 210020
+        },
+        {
+          "word": "the",
+          "start_ms": 210020,
+          "end_ms": 210100
+        },
+        {
+          "word": "thing",
+          "start_ms": 210100,
+          "end_ms": 210280
+        },
+        {
+          "word": "he",
+          "start_ms": 210280,
+          "end_ms": 210460
+        },
+        {
+          "word": "had",
+          "start_ms": 210460,
+          "end_ms": 210560
+        },
+        {
+          "word": "left",
+          "start_ms": 210560,
+          "end_ms": 210740
+        },
+        {
+          "word": "there",
+          "start_ms": 210740,
+          "end_ms": 210960
+        },
+        {
+          "word": "to",
+          "start_ms": 210960,
+          "end_ms": 211260
+        },
+        {
+          "word": "find",
+          "start_ms": 211320,
+          "end_ms": 211420
+        },
+        {
+          "word": "his",
+          "start_ms": 211420,
+          "end_ms": 211560
+        },
+        {
+          "word": "way",
+          "start_ms": 211560,
+          "end_ms": 211680
+        },
+        {
+          "word": "back.",
+          "start_ms": 211680,
+          "end_ms": 211800
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "paragraph": 20,
+      "text": "\"Did you ever pick it up again?\"",
+      "start_ms": 212880,
+      "end_ms": 214120,
+      "words": [
+        {
+          "word": "\"Did",
+          "start_ms": 212880,
+          "end_ms": 212980
+        },
+        {
+          "word": "you",
+          "start_ms": 212980,
+          "end_ms": 213100
+        },
+        {
+          "word": "ever",
+          "start_ms": 213100,
+          "end_ms": 213220
+        },
+        {
+          "word": "pick",
+          "start_ms": 213220,
+          "end_ms": 213480
+        },
+        {
+          "word": "it",
+          "start_ms": 213480,
+          "end_ms": 213620
+        },
+        {
+          "word": "up",
+          "start_ms": 213620,
+          "end_ms": 213700
+        },
+        {
+          "word": "again?\"",
+          "start_ms": 213700,
+          "end_ms": 214120
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "paragraph": 20,
+      "text": "I asked.",
+      "start_ms": 214400,
+      "end_ms": 214680,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 214400,
+          "end_ms": 214420
+        },
+        {
+          "word": "asked.",
+          "start_ms": 214400,
+          "end_ms": 214680
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "paragraph": 21,
+      "text": "\"I must have,\" he said.",
+      "start_ms": 215460,
+      "end_ms": 216540,
+      "words": [
+        {
+          "word": "\"I",
+          "start_ms": 215460,
+          "end_ms": 215560
+        },
+        {
+          "word": "must",
+          "start_ms": 215560,
+          "end_ms": 215660
+        },
+        {
+          "word": "have,\"",
+          "start_ms": 215660,
+          "end_ms": 215900
+        },
+        {
+          "word": "he",
+          "start_ms": 216300,
+          "end_ms": 216320
+        },
+        {
+          "word": "said.",
+          "start_ms": 216300,
+          "end_ms": 216540
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "paragraph": 21,
+      "text": "\"Or your mother did.",
+      "start_ms": 217020,
+      "end_ms": 217640,
+      "words": [
+        {
+          "word": "\"Or",
+          "start_ms": 217020,
+          "end_ms": 217120
+        },
+        {
+          "word": "your",
+          "start_ms": 217120,
+          "end_ms": 217260
+        },
+        {
+          "word": "mother",
+          "start_ms": 217260,
+          "end_ms": 217500
+        },
+        {
+          "word": "did.",
+          "start_ms": 217500,
+          "end_ms": 217640
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "paragraph": 21,
+      "text": "She was always picking up gloves.\"",
+      "start_ms": 218140,
+      "end_ms": 219640,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 218140,
+          "end_ms": 218240
+        },
+        {
+          "word": "was",
+          "start_ms": 218240,
+          "end_ms": 218340
+        },
+        {
+          "word": "always",
+          "start_ms": 218340,
+          "end_ms": 218600
+        },
+        {
+          "word": "picking",
+          "start_ms": 218600,
+          "end_ms": 218960
+        },
+        {
+          "word": "up",
+          "start_ms": 218960,
+          "end_ms": 219200
+        },
+        {
+          "word": "gloves.\"",
+          "start_ms": 219200,
+          "end_ms": 219640
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "paragraph": 22,
+      "text": "After the call, Sam put the photo back on the fridge, under the lemon.",
+      "start_ms": 220360,
+      "end_ms": 223320,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 220360,
+          "end_ms": 220460
+        },
+        {
+          "word": "the",
+          "start_ms": 220460,
+          "end_ms": 220680
+        },
+        {
+          "word": "call,",
+          "start_ms": 220680,
+          "end_ms": 221020
+        },
+        {
+          "word": "Sam",
+          "start_ms": 221100,
+          "end_ms": 221180
+        },
+        {
+          "word": "put",
+          "start_ms": 221180,
+          "end_ms": 221340
+        },
+        {
+          "word": "the",
+          "start_ms": 221340,
+          "end_ms": 221400
+        },
+        {
+          "word": "photo",
+          "start_ms": 221500,
+          "end_ms": 221600
+        },
+        {
+          "word": "back",
+          "start_ms": 221600,
+          "end_ms": 221900
+        },
+        {
+          "word": "on",
+          "start_ms": 221900,
+          "end_ms": 222120
+        },
+        {
+          "word": "the",
+          "start_ms": 222120,
+          "end_ms": 222200
+        },
+        {
+          "word": "fridge,",
+          "start_ms": 222200,
+          "end_ms": 222600
+        },
+        {
+          "word": "under",
+          "start_ms": 222940,
+          "end_ms": 222960
+        },
+        {
+          "word": "the",
+          "start_ms": 222940,
+          "end_ms": 223100
+        },
+        {
+          "word": "lemon.",
+          "start_ms": 223100,
+          "end_ms": 223320
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "paragraph": 22,
+      "text": "For a moment, neither of us said anything.",
+      "start_ms": 224100,
+      "end_ms": 225860,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 224100,
+          "end_ms": 224200
+        },
+        {
+          "word": "a",
+          "start_ms": 224200,
+          "end_ms": 224280
+        },
+        {
+          "word": "moment,",
+          "start_ms": 224280,
+          "end_ms": 224640
+        },
+        {
+          "word": "neither",
+          "start_ms": 224900,
+          "end_ms": 225060
+        },
+        {
+          "word": "of",
+          "start_ms": 225060,
+          "end_ms": 225260
+        },
+        {
+          "word": "us",
+          "start_ms": 225260,
+          "end_ms": 225340
+        },
+        {
+          "word": "said",
+          "start_ms": 225340,
+          "end_ms": 225560
+        },
+        {
+          "word": "anything.",
+          "start_ms": 225560,
+          "end_ms": 225860
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "paragraph": 22,
+      "text": "Then Mum, who had been listening the whole time, said, \"He tried it with a scarf the year before.",
+      "start_ms": 226840,
+      "end_ms": 234680,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 226840,
+          "end_ms": 226880
+        },
+        {
+          "word": "Mum,",
+          "start_ms": 226880,
+          "end_ms": 227340
+        },
+        {
+          "word": "who",
+          "start_ms": 233840,
+          "end_ms": 233980
+        },
+        {
+          "word": "had",
+          "start_ms": 233980,
+          "end_ms": 234000
+        },
+        {
+          "word": "been",
+          "start_ms": 233980,
+          "end_ms": 234660
+        },
+        {
+          "word": "listening",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "the",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "whole",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "time,",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "said,",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "\"He",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "tried",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "it",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "with",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "a",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "scarf",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "the",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "year",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "before.",
+          "start_ms": 234660,
+          "end_ms": 234680
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "paragraph": 22,
+      "text": "The wind took it.\"",
+      "start_ms": 234660,
+      "end_ms": 234710,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "wind",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "took",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "it.\"",
+          "start_ms": 234660,
+          "end_ms": 234680
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "paragraph": 23,
+      "text": "Now, when I take photos with my own children, I set the timer, put something small at the edge of the frame, and run towards it.",
+      "start_ms": 234660,
+      "end_ms": 240300,
+      "words": [
+        {
+          "word": "Now,",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "when",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "I",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "take",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "photos",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "with",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "my",
+          "start_ms": 234660,
+          "end_ms": 234680
+        },
+        {
+          "word": "own",
+          "start_ms": 234660,
+          "end_ms": 234820
+        },
+        {
+          "word": "children,",
+          "start_ms": 234820,
+          "end_ms": 235360
+        },
+        {
+          "word": "I",
+          "start_ms": 235700,
+          "end_ms": 235800
+        },
+        {
+          "word": "set",
+          "start_ms": 235800,
+          "end_ms": 236160
+        },
+        {
+          "word": "the",
+          "start_ms": 236160,
+          "end_ms": 236320
+        },
+        {
+          "word": "timer,",
+          "start_ms": 236320,
+          "end_ms": 236860
+        },
+        {
+          "word": "put",
+          "start_ms": 237000,
+          "end_ms": 237080
+        },
+        {
+          "word": "something",
+          "start_ms": 237180,
+          "end_ms": 237320
+        },
+        {
+          "word": "small",
+          "start_ms": 237320,
+          "end_ms": 237820
+        },
+        {
+          "word": "at",
+          "start_ms": 237820,
+          "end_ms": 238160
+        },
+        {
+          "word": "the",
+          "start_ms": 238160,
+          "end_ms": 238240
+        },
+        {
+          "word": "edge",
+          "start_ms": 238240,
+          "end_ms": 238420
+        },
+        {
+          "word": "of",
+          "start_ms": 238420,
+          "end_ms": 238520
+        },
+        {
+          "word": "the",
+          "start_ms": 238520,
+          "end_ms": 238620
+        },
+        {
+          "word": "frame,",
+          "start_ms": 238620,
+          "end_ms": 238970
+        },
+        {
+          "word": "and",
+          "start_ms": 239220,
+          "end_ms": 239320
+        },
+        {
+          "word": "run",
+          "start_ms": 239320,
+          "end_ms": 239700
+        },
+        {
+          "word": "towards",
+          "start_ms": 239700,
+          "end_ms": 240200
+        },
+        {
+          "word": "it.",
+          "start_ms": 240200,
+          "end_ms": 240300
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "paragraph": 23,
+      "text": "They think it is a strange family rule.",
+      "start_ms": 241360,
+      "end_ms": 243060,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 241360,
+          "end_ms": 241460
+        },
+        {
+          "word": "think",
+          "start_ms": 241460,
+          "end_ms": 241680
+        },
+        {
+          "word": "it",
+          "start_ms": 241680,
+          "end_ms": 241780
+        },
+        {
+          "word": "is",
+          "start_ms": 241780,
+          "end_ms": 241900
+        },
+        {
+          "word": "a",
+          "start_ms": 241900,
+          "end_ms": 241980
+        },
+        {
+          "word": "strange",
+          "start_ms": 241980,
+          "end_ms": 242200
+        },
+        {
+          "word": "family",
+          "start_ms": 242200,
+          "end_ms": 242540
+        },
+        {
+          "word": "rule.",
+          "start_ms": 242540,
+          "end_ms": 243060
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "paragraph": 23,
+      "text": "I suppose it is.",
+      "start_ms": 243900,
+      "end_ms": 244800,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 243900,
+          "end_ms": 244000
+        },
+        {
+          "word": "suppose",
+          "start_ms": 244000,
+          "end_ms": 244300
+        },
+        {
+          "word": "it",
+          "start_ms": 244300,
+          "end_ms": 244520
+        },
+        {
+          "word": "is.",
+          "start_ms": 244520,
+          "end_ms": 244800
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "paragraph": 23,
+      "text": "But I have noticed that I always arrive.",
+      "start_ms": 245560,
+      "end_ms": 248110,
+      "words": [
+        {
+          "word": "But",
+          "start_ms": 245560,
+          "end_ms": 245660
+        },
+        {
+          "word": "I",
+          "start_ms": 245660,
+          "end_ms": 245820
+        },
+        {
+          "word": "have",
+          "start_ms": 245820,
+          "end_ms": 246060
+        },
+        {
+          "word": "noticed",
+          "start_ms": 246060,
+          "end_ms": 246420
+        },
+        {
+          "word": "that",
+          "start_ms": 246420,
+          "end_ms": 246880
+        },
+        {
+          "word": "I",
+          "start_ms": 246880,
+          "end_ms": 247140
+        },
+        {
+          "word": "always",
+          "start_ms": 247140,
+          "end_ms": 247660
+        },
+        {
+          "word": "arrive.",
+          "start_ms": 247660,
+          "end_ms": 248110
+        }
+      ]
+    }
+  ]
+}

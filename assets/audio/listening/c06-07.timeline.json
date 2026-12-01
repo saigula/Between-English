@@ -1,0 +1,1630 @@
+{
+  "article_id": "C06-07",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5fd59f2f8db1d0b1a55d23afac4cd06d2ba4c222a6c8adb03b371ce8c4e0be7e",
+  "duration_ms": 130330,
+  "input_lufs": -20.41,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Do Bees Visit Flowers?",
+      "start_ms": 60,
+      "end_ms": 2310,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 60,
+          "end_ms": 300
+        },
+        {
+          "word": "Do",
+          "start_ms": 300,
+          "end_ms": 520
+        },
+        {
+          "word": "Bees",
+          "start_ms": 520,
+          "end_ms": 860
+        },
+        {
+          "word": "Visit",
+          "start_ms": 860,
+          "end_ms": 1460
+        },
+        {
+          "word": "Flowers?",
+          "start_ms": 1460,
+          "end_ms": 2310
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Watch a honey bee drop onto a bright purple lavender blossom on a warm afternoon.",
+      "start_ms": 4140,
+      "end_ms": 9660,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 4140,
+          "end_ms": 4180
+        },
+        {
+          "word": "a",
+          "start_ms": 4180,
+          "end_ms": 4420
+        },
+        {
+          "word": "honey",
+          "start_ms": 4420,
+          "end_ms": 4680
+        },
+        {
+          "word": "bee",
+          "start_ms": 4680,
+          "end_ms": 4980
+        },
+        {
+          "word": "drop",
+          "start_ms": 4980,
+          "end_ms": 5500
+        },
+        {
+          "word": "onto",
+          "start_ms": 5500,
+          "end_ms": 6000
+        },
+        {
+          "word": "a",
+          "start_ms": 6000,
+          "end_ms": 6200
+        },
+        {
+          "word": "bright",
+          "start_ms": 6200,
+          "end_ms": 6540
+        },
+        {
+          "word": "purple",
+          "start_ms": 6540,
+          "end_ms": 7060
+        },
+        {
+          "word": "lavender",
+          "start_ms": 7060,
+          "end_ms": 7720
+        },
+        {
+          "word": "blossom",
+          "start_ms": 7720,
+          "end_ms": 8220
+        },
+        {
+          "word": "on",
+          "start_ms": 8600,
+          "end_ms": 8700
+        },
+        {
+          "word": "a",
+          "start_ms": 8700,
+          "end_ms": 8800
+        },
+        {
+          "word": "warm",
+          "start_ms": 8800,
+          "end_ms": 8980
+        },
+        {
+          "word": "afternoon.",
+          "start_ms": 8980,
+          "end_ms": 9660
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "She dives straight between the petals, lingers for two busy seconds, and buzzes straight off to the next flower.",
+      "start_ms": 11040,
+      "end_ms": 18280,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 11040,
+          "end_ms": 11160
+        },
+        {
+          "word": "dives",
+          "start_ms": 11160,
+          "end_ms": 11400
+        },
+        {
+          "word": "straight",
+          "start_ms": 11400,
+          "end_ms": 12020
+        },
+        {
+          "word": "between",
+          "start_ms": 12020,
+          "end_ms": 12400
+        },
+        {
+          "word": "the",
+          "start_ms": 12400,
+          "end_ms": 12580
+        },
+        {
+          "word": "petals,",
+          "start_ms": 12580,
+          "end_ms": 13530
+        },
+        {
+          "word": "lingers",
+          "start_ms": 13740,
+          "end_ms": 13980
+        },
+        {
+          "word": "for",
+          "start_ms": 13980,
+          "end_ms": 14240
+        },
+        {
+          "word": "two",
+          "start_ms": 14240,
+          "end_ms": 14480
+        },
+        {
+          "word": "busy",
+          "start_ms": 14480,
+          "end_ms": 14900
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 14900,
+          "end_ms": 15550
+        },
+        {
+          "word": "and",
+          "start_ms": 16160,
+          "end_ms": 16260
+        },
+        {
+          "word": "buzzes",
+          "start_ms": 16260,
+          "end_ms": 16640
+        },
+        {
+          "word": "straight",
+          "start_ms": 16640,
+          "end_ms": 17140
+        },
+        {
+          "word": "off",
+          "start_ms": 17140,
+          "end_ms": 17400
+        },
+        {
+          "word": "to",
+          "start_ms": 17400,
+          "end_ms": 17640
+        },
+        {
+          "word": "the",
+          "start_ms": 17640,
+          "end_ms": 17740
+        },
+        {
+          "word": "next",
+          "start_ms": 17740,
+          "end_ms": 17880
+        },
+        {
+          "word": "flower.",
+          "start_ms": 17880,
+          "end_ms": 18280
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Look closely at her fuzzy legs as she lifts off, and you spot tiny golden specks clinging to her body.",
+      "start_ms": 20040,
+      "end_ms": 27080,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 20040,
+          "end_ms": 20140
+        },
+        {
+          "word": "closely",
+          "start_ms": 20140,
+          "end_ms": 20440
+        },
+        {
+          "word": "at",
+          "start_ms": 20440,
+          "end_ms": 20880
+        },
+        {
+          "word": "her",
+          "start_ms": 20880,
+          "end_ms": 20900
+        },
+        {
+          "word": "fuzzy",
+          "start_ms": 20880,
+          "end_ms": 21080
+        },
+        {
+          "word": "legs",
+          "start_ms": 21080,
+          "end_ms": 21480
+        },
+        {
+          "word": "as",
+          "start_ms": 21480,
+          "end_ms": 21740
+        },
+        {
+          "word": "she",
+          "start_ms": 21740,
+          "end_ms": 21880
+        },
+        {
+          "word": "lifts",
+          "start_ms": 21880,
+          "end_ms": 22060
+        },
+        {
+          "word": "off,",
+          "start_ms": 22060,
+          "end_ms": 22480
+        },
+        {
+          "word": "and",
+          "start_ms": 23120,
+          "end_ms": 23220
+        },
+        {
+          "word": "you",
+          "start_ms": 23220,
+          "end_ms": 23300
+        },
+        {
+          "word": "spot",
+          "start_ms": 23300,
+          "end_ms": 23540
+        },
+        {
+          "word": "tiny",
+          "start_ms": 23540,
+          "end_ms": 24220
+        },
+        {
+          "word": "golden",
+          "start_ms": 24220,
+          "end_ms": 24880
+        },
+        {
+          "word": "specks",
+          "start_ms": 24880,
+          "end_ms": 25820
+        },
+        {
+          "word": "clinging",
+          "start_ms": 25820,
+          "end_ms": 26260
+        },
+        {
+          "word": "to",
+          "start_ms": 26260,
+          "end_ms": 26600
+        },
+        {
+          "word": "her",
+          "start_ms": 26600,
+          "end_ms": 26720
+        },
+        {
+          "word": "body.",
+          "start_ms": 26720,
+          "end_ms": 27080
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "A honey bee is not wandering around admiring the scenery—she is out grocery shopping for an entire colony of tens of thousands of hive-mates.",
+      "start_ms": 29060,
+      "end_ms": 38140,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 29060,
+          "end_ms": 29160
+        },
+        {
+          "word": "honey",
+          "start_ms": 29160,
+          "end_ms": 29320
+        },
+        {
+          "word": "bee",
+          "start_ms": 29320,
+          "end_ms": 29600
+        },
+        {
+          "word": "is",
+          "start_ms": 29600,
+          "end_ms": 29840
+        },
+        {
+          "word": "not",
+          "start_ms": 29840,
+          "end_ms": 29980
+        },
+        {
+          "word": "wandering",
+          "start_ms": 30280,
+          "end_ms": 30440
+        },
+        {
+          "word": "around",
+          "start_ms": 30440,
+          "end_ms": 31100
+        },
+        {
+          "word": "admiring",
+          "start_ms": 31100,
+          "end_ms": 31800
+        },
+        {
+          "word": "the",
+          "start_ms": 31800,
+          "end_ms": 32020
+        },
+        {
+          "word": "scenery—she",
+          "start_ms": 32970,
+          "end_ms": 33420
+        },
+        {
+          "word": "is",
+          "start_ms": 33420,
+          "end_ms": 33540
+        },
+        {
+          "word": "out",
+          "start_ms": 33540,
+          "end_ms": 33720
+        },
+        {
+          "word": "grocery",
+          "start_ms": 33720,
+          "end_ms": 34020
+        },
+        {
+          "word": "shopping",
+          "start_ms": 34020,
+          "end_ms": 34600
+        },
+        {
+          "word": "for",
+          "start_ms": 34780,
+          "end_ms": 34880
+        },
+        {
+          "word": "an",
+          "start_ms": 34880,
+          "end_ms": 34940
+        },
+        {
+          "word": "entire",
+          "start_ms": 34940,
+          "end_ms": 35240
+        },
+        {
+          "word": "colony",
+          "start_ms": 35240,
+          "end_ms": 35940
+        },
+        {
+          "word": "of",
+          "start_ms": 35940,
+          "end_ms": 36100
+        },
+        {
+          "word": "tens",
+          "start_ms": 36100,
+          "end_ms": 36340
+        },
+        {
+          "word": "of",
+          "start_ms": 36340,
+          "end_ms": 36680
+        },
+        {
+          "word": "thousands",
+          "start_ms": 36680,
+          "end_ms": 37040
+        },
+        {
+          "word": "of",
+          "start_ms": 37040,
+          "end_ms": 37360
+        },
+        {
+          "word": "hive-mates.",
+          "start_ms": 37360,
+          "end_ms": 38140
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Flowers offer her two completely different foods.",
+      "start_ms": 39700,
+      "end_ms": 43140,
+      "words": [
+        {
+          "word": "Flowers",
+          "start_ms": 39700,
+          "end_ms": 39760
+        },
+        {
+          "word": "offer",
+          "start_ms": 39760,
+          "end_ms": 40400
+        },
+        {
+          "word": "her",
+          "start_ms": 40400,
+          "end_ms": 40560
+        },
+        {
+          "word": "two",
+          "start_ms": 40560,
+          "end_ms": 40840
+        },
+        {
+          "word": "completely",
+          "start_ms": 40840,
+          "end_ms": 41460
+        },
+        {
+          "word": "different",
+          "start_ms": 41460,
+          "end_ms": 41940
+        },
+        {
+          "word": "foods.",
+          "start_ms": 41940,
+          "end_ms": 43140
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Deep at the base of the blossom sits sweet, watery nectar, which bees sip up with a long, straw-like tongue and carry home to ripen into energy-rich honey.",
+      "start_ms": 43840,
+      "end_ms": 54360,
+      "words": [
+        {
+          "word": "Deep",
+          "start_ms": 43840,
+          "end_ms": 43860
+        },
+        {
+          "word": "at",
+          "start_ms": 43840,
+          "end_ms": 44040
+        },
+        {
+          "word": "the",
+          "start_ms": 44040,
+          "end_ms": 44140
+        },
+        {
+          "word": "base",
+          "start_ms": 44140,
+          "end_ms": 44340
+        },
+        {
+          "word": "of",
+          "start_ms": 44340,
+          "end_ms": 44560
+        },
+        {
+          "word": "the",
+          "start_ms": 44560,
+          "end_ms": 44660
+        },
+        {
+          "word": "blossom",
+          "start_ms": 44660,
+          "end_ms": 44980
+        },
+        {
+          "word": "sits",
+          "start_ms": 44980,
+          "end_ms": 45320
+        },
+        {
+          "word": "sweet,",
+          "start_ms": 45320,
+          "end_ms": 45820
+        },
+        {
+          "word": "watery",
+          "start_ms": 46380,
+          "end_ms": 46700
+        },
+        {
+          "word": "nectar,",
+          "start_ms": 46700,
+          "end_ms": 47020
+        },
+        {
+          "word": "which",
+          "start_ms": 47780,
+          "end_ms": 47880
+        },
+        {
+          "word": "bees",
+          "start_ms": 47880,
+          "end_ms": 48100
+        },
+        {
+          "word": "sip",
+          "start_ms": 48100,
+          "end_ms": 48700
+        },
+        {
+          "word": "up",
+          "start_ms": 48700,
+          "end_ms": 48920
+        },
+        {
+          "word": "with",
+          "start_ms": 48920,
+          "end_ms": 49160
+        },
+        {
+          "word": "a",
+          "start_ms": 49160,
+          "end_ms": 49280
+        },
+        {
+          "word": "long,",
+          "start_ms": 49280,
+          "end_ms": 49830
+        },
+        {
+          "word": "straw-like",
+          "start_ms": 50160,
+          "end_ms": 50540
+        },
+        {
+          "word": "tongue",
+          "start_ms": 50540,
+          "end_ms": 50860
+        },
+        {
+          "word": "and",
+          "start_ms": 50860,
+          "end_ms": 51620
+        },
+        {
+          "word": "carry",
+          "start_ms": 51620,
+          "end_ms": 51820
+        },
+        {
+          "word": "home",
+          "start_ms": 51820,
+          "end_ms": 52140
+        },
+        {
+          "word": "to",
+          "start_ms": 52140,
+          "end_ms": 52360
+        },
+        {
+          "word": "ripen",
+          "start_ms": 52360,
+          "end_ms": 52880
+        },
+        {
+          "word": "into",
+          "start_ms": 52880,
+          "end_ms": 52980
+        },
+        {
+          "word": "energy-rich",
+          "start_ms": 52980,
+          "end_ms": 53840
+        },
+        {
+          "word": "honey.",
+          "start_ms": 53840,
+          "end_ms": 54360
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "The second prize is that golden dust: pollen.",
+      "start_ms": 56100,
+      "end_ms": 59560,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 56100,
+          "end_ms": 56200
+        },
+        {
+          "word": "second",
+          "start_ms": 56200,
+          "end_ms": 56540
+        },
+        {
+          "word": "prize",
+          "start_ms": 56540,
+          "end_ms": 56820
+        },
+        {
+          "word": "is",
+          "start_ms": 56820,
+          "end_ms": 57540
+        },
+        {
+          "word": "that",
+          "start_ms": 57540,
+          "end_ms": 57680
+        },
+        {
+          "word": "golden",
+          "start_ms": 57740,
+          "end_ms": 57980
+        },
+        {
+          "word": "dust:",
+          "start_ms": 57980,
+          "end_ms": 59280
+        },
+        {
+          "word": "pollen.",
+          "start_ms": 59280,
+          "end_ms": 59560
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Packed with protein, fats, and vitamins, pollen is essential baby food for growing bee larvae back in the hive.",
+      "start_ms": 60900,
+      "end_ms": 68000,
+      "words": [
+        {
+          "word": "Packed",
+          "start_ms": 60900,
+          "end_ms": 61120
+        },
+        {
+          "word": "with",
+          "start_ms": 61120,
+          "end_ms": 61300
+        },
+        {
+          "word": "protein,",
+          "start_ms": 61300,
+          "end_ms": 62220
+        },
+        {
+          "word": "fats,",
+          "start_ms": 62600,
+          "end_ms": 63020
+        },
+        {
+          "word": "and",
+          "start_ms": 63080,
+          "end_ms": 63100
+        },
+        {
+          "word": "vitamins,",
+          "start_ms": 63080,
+          "end_ms": 63720
+        },
+        {
+          "word": "pollen",
+          "start_ms": 64460,
+          "end_ms": 64560
+        },
+        {
+          "word": "is",
+          "start_ms": 64560,
+          "end_ms": 64780
+        },
+        {
+          "word": "essential",
+          "start_ms": 64780,
+          "end_ms": 65080
+        },
+        {
+          "word": "baby",
+          "start_ms": 65080,
+          "end_ms": 65520
+        },
+        {
+          "word": "food",
+          "start_ms": 65520,
+          "end_ms": 65860
+        },
+        {
+          "word": "for",
+          "start_ms": 65860,
+          "end_ms": 66120
+        },
+        {
+          "word": "growing",
+          "start_ms": 66120,
+          "end_ms": 66420
+        },
+        {
+          "word": "bee",
+          "start_ms": 66420,
+          "end_ms": 66680
+        },
+        {
+          "word": "larvae",
+          "start_ms": 66680,
+          "end_ms": 67020
+        },
+        {
+          "word": "back",
+          "start_ms": 67020,
+          "end_ms": 67460
+        },
+        {
+          "word": "in",
+          "start_ms": 67460,
+          "end_ms": 67600
+        },
+        {
+          "word": "the",
+          "start_ms": 67600,
+          "end_ms": 67660
+        },
+        {
+          "word": "hive.",
+          "start_ms": 67660,
+          "end_ms": 68000
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "As a worker bee brushes through a flower, static electricity on her fine body hairs attracts pollen grains like tiny magnets; she then combs the dust neatly into little curved 'pollen baskets' on her hind legs before flying home.",
+      "start_ms": 69620,
+      "end_ms": 84840,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 69620,
+          "end_ms": 69640
+        },
+        {
+          "word": "a",
+          "start_ms": 69620,
+          "end_ms": 69760
+        },
+        {
+          "word": "worker",
+          "start_ms": 69760,
+          "end_ms": 69940
+        },
+        {
+          "word": "bee",
+          "start_ms": 69940,
+          "end_ms": 70300
+        },
+        {
+          "word": "brushes",
+          "start_ms": 70300,
+          "end_ms": 70700
+        },
+        {
+          "word": "through",
+          "start_ms": 70700,
+          "end_ms": 71080
+        },
+        {
+          "word": "a",
+          "start_ms": 71080,
+          "end_ms": 71160
+        },
+        {
+          "word": "flower,",
+          "start_ms": 71160,
+          "end_ms": 72060
+        },
+        {
+          "word": "static",
+          "start_ms": 72260,
+          "end_ms": 72560
+        },
+        {
+          "word": "electricity",
+          "start_ms": 72560,
+          "end_ms": 73040
+        },
+        {
+          "word": "on",
+          "start_ms": 73040,
+          "end_ms": 73500
+        },
+        {
+          "word": "her",
+          "start_ms": 73500,
+          "end_ms": 73580
+        },
+        {
+          "word": "fine",
+          "start_ms": 73780,
+          "end_ms": 73880
+        },
+        {
+          "word": "body",
+          "start_ms": 73880,
+          "end_ms": 74180
+        },
+        {
+          "word": "hairs",
+          "start_ms": 74180,
+          "end_ms": 74640
+        },
+        {
+          "word": "attracts",
+          "start_ms": 74640,
+          "end_ms": 74900
+        },
+        {
+          "word": "pollen",
+          "start_ms": 74940,
+          "end_ms": 75760
+        },
+        {
+          "word": "grains",
+          "start_ms": 75760,
+          "end_ms": 76160
+        },
+        {
+          "word": "like",
+          "start_ms": 76160,
+          "end_ms": 76640
+        },
+        {
+          "word": "tiny",
+          "start_ms": 76920,
+          "end_ms": 77020
+        },
+        {
+          "word": "magnets;",
+          "start_ms": 77020,
+          "end_ms": 78220
+        },
+        {
+          "word": "she",
+          "start_ms": 78940,
+          "end_ms": 79040
+        },
+        {
+          "word": "then",
+          "start_ms": 79040,
+          "end_ms": 79200
+        },
+        {
+          "word": "combs",
+          "start_ms": 79200,
+          "end_ms": 79840
+        },
+        {
+          "word": "the",
+          "start_ms": 79840,
+          "end_ms": 79920
+        },
+        {
+          "word": "dust",
+          "start_ms": 79920,
+          "end_ms": 80240
+        },
+        {
+          "word": "neatly",
+          "start_ms": 80240,
+          "end_ms": 80540
+        },
+        {
+          "word": "into",
+          "start_ms": 80540,
+          "end_ms": 80980
+        },
+        {
+          "word": "little",
+          "start_ms": 80980,
+          "end_ms": 81200
+        },
+        {
+          "word": "curved",
+          "start_ms": 81200,
+          "end_ms": 81480
+        },
+        {
+          "word": "'pollen",
+          "start_ms": 81480,
+          "end_ms": 82160
+        },
+        {
+          "word": "baskets'",
+          "start_ms": 82160,
+          "end_ms": 82660
+        },
+        {
+          "word": "on",
+          "start_ms": 83020,
+          "end_ms": 83040
+        },
+        {
+          "word": "her",
+          "start_ms": 83020,
+          "end_ms": 83100
+        },
+        {
+          "word": "hind",
+          "start_ms": 83100,
+          "end_ms": 83380
+        },
+        {
+          "word": "legs",
+          "start_ms": 83380,
+          "end_ms": 83640
+        },
+        {
+          "word": "before",
+          "start_ms": 83640,
+          "end_ms": 84020
+        },
+        {
+          "word": "flying",
+          "start_ms": 84100,
+          "end_ms": 84460
+        },
+        {
+          "word": "home.",
+          "start_ms": 84460,
+          "end_ms": 84840
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Here is why the flowers put out bright petals and sweet perfume to welcome her in the first place.",
+      "start_ms": 86400,
+      "end_ms": 91380,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 86400,
+          "end_ms": 86500
+        },
+        {
+          "word": "is",
+          "start_ms": 86500,
+          "end_ms": 86660
+        },
+        {
+          "word": "why",
+          "start_ms": 86660,
+          "end_ms": 86840
+        },
+        {
+          "word": "the",
+          "start_ms": 86840,
+          "end_ms": 86960
+        },
+        {
+          "word": "flowers",
+          "start_ms": 86960,
+          "end_ms": 87220
+        },
+        {
+          "word": "put",
+          "start_ms": 87220,
+          "end_ms": 87640
+        },
+        {
+          "word": "out",
+          "start_ms": 87640,
+          "end_ms": 87800
+        },
+        {
+          "word": "bright",
+          "start_ms": 87800,
+          "end_ms": 88080
+        },
+        {
+          "word": "petals",
+          "start_ms": 88080,
+          "end_ms": 88620
+        },
+        {
+          "word": "and",
+          "start_ms": 88620,
+          "end_ms": 88800
+        },
+        {
+          "word": "sweet",
+          "start_ms": 89020,
+          "end_ms": 89120
+        },
+        {
+          "word": "perfume",
+          "start_ms": 89300,
+          "end_ms": 89500
+        },
+        {
+          "word": "to",
+          "start_ms": 89500,
+          "end_ms": 89960
+        },
+        {
+          "word": "welcome",
+          "start_ms": 89960,
+          "end_ms": 90220
+        },
+        {
+          "word": "her",
+          "start_ms": 90220,
+          "end_ms": 90480
+        },
+        {
+          "word": "in",
+          "start_ms": 90480,
+          "end_ms": 90620
+        },
+        {
+          "word": "the",
+          "start_ms": 90620,
+          "end_ms": 90700
+        },
+        {
+          "word": "first",
+          "start_ms": 90700,
+          "end_ms": 90880
+        },
+        {
+          "word": "place.",
+          "start_ms": 90880,
+          "end_ms": 91380
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Plants cannot walk across a meadow to find a mate.",
+      "start_ms": 92800,
+      "end_ms": 95440,
+      "words": [
+        {
+          "word": "Plants",
+          "start_ms": 92800,
+          "end_ms": 92820
+        },
+        {
+          "word": "cannot",
+          "start_ms": 92800,
+          "end_ms": 93220
+        },
+        {
+          "word": "walk",
+          "start_ms": 93220,
+          "end_ms": 93660
+        },
+        {
+          "word": "across",
+          "start_ms": 93660,
+          "end_ms": 94080
+        },
+        {
+          "word": "a",
+          "start_ms": 94080,
+          "end_ms": 94260
+        },
+        {
+          "word": "meadow",
+          "start_ms": 94260,
+          "end_ms": 94660
+        },
+        {
+          "word": "to",
+          "start_ms": 94660,
+          "end_ms": 94820
+        },
+        {
+          "word": "find",
+          "start_ms": 94920,
+          "end_ms": 95080
+        },
+        {
+          "word": "a",
+          "start_ms": 95080,
+          "end_ms": 95180
+        },
+        {
+          "word": "mate.",
+          "start_ms": 95180,
+          "end_ms": 95440
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "To produce seeds and fruit, pollen from one blossom has to reach another flower of the exact same species.",
+      "start_ms": 96560,
+      "end_ms": 102700,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 96560,
+          "end_ms": 96660
+        },
+        {
+          "word": "produce",
+          "start_ms": 96660,
+          "end_ms": 96900
+        },
+        {
+          "word": "seeds",
+          "start_ms": 96900,
+          "end_ms": 97220
+        },
+        {
+          "word": "and",
+          "start_ms": 97220,
+          "end_ms": 97540
+        },
+        {
+          "word": "fruit,",
+          "start_ms": 97540,
+          "end_ms": 98340
+        },
+        {
+          "word": "pollen",
+          "start_ms": 98600,
+          "end_ms": 98720
+        },
+        {
+          "word": "from",
+          "start_ms": 98720,
+          "end_ms": 99000
+        },
+        {
+          "word": "one",
+          "start_ms": 99000,
+          "end_ms": 99200
+        },
+        {
+          "word": "blossom",
+          "start_ms": 99200,
+          "end_ms": 99660
+        },
+        {
+          "word": "has",
+          "start_ms": 99660,
+          "end_ms": 99920
+        },
+        {
+          "word": "to",
+          "start_ms": 99920,
+          "end_ms": 100080
+        },
+        {
+          "word": "reach",
+          "start_ms": 100080,
+          "end_ms": 100220
+        },
+        {
+          "word": "another",
+          "start_ms": 100220,
+          "end_ms": 100660
+        },
+        {
+          "word": "flower",
+          "start_ms": 100660,
+          "end_ms": 101060
+        },
+        {
+          "word": "of",
+          "start_ms": 101060,
+          "end_ms": 101400
+        },
+        {
+          "word": "the",
+          "start_ms": 101400,
+          "end_ms": 101500
+        },
+        {
+          "word": "exact",
+          "start_ms": 101500,
+          "end_ms": 101640
+        },
+        {
+          "word": "same",
+          "start_ms": 101640,
+          "end_ms": 102160
+        },
+        {
+          "word": "species.",
+          "start_ms": 102160,
+          "end_ms": 102700
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "When that dusted honey bee lands on the next lavender spike, a few grains rub off right onto the flower's receptive centre—completing pollination.",
+      "start_ms": 104140,
+      "end_ms": 113040,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 104140,
+          "end_ms": 104240
+        },
+        {
+          "word": "that",
+          "start_ms": 104240,
+          "end_ms": 104360
+        },
+        {
+          "word": "dusted",
+          "start_ms": 104360,
+          "end_ms": 104860
+        },
+        {
+          "word": "honey",
+          "start_ms": 104860,
+          "end_ms": 105120
+        },
+        {
+          "word": "bee",
+          "start_ms": 105120,
+          "end_ms": 105380
+        },
+        {
+          "word": "lands",
+          "start_ms": 105380,
+          "end_ms": 105700
+        },
+        {
+          "word": "on",
+          "start_ms": 105700,
+          "end_ms": 106000
+        },
+        {
+          "word": "the",
+          "start_ms": 106000,
+          "end_ms": 106100
+        },
+        {
+          "word": "next",
+          "start_ms": 106100,
+          "end_ms": 106340
+        },
+        {
+          "word": "lavender",
+          "start_ms": 106340,
+          "end_ms": 106740
+        },
+        {
+          "word": "spike,",
+          "start_ms": 106740,
+          "end_ms": 107220
+        },
+        {
+          "word": "a",
+          "start_ms": 107680,
+          "end_ms": 107780
+        },
+        {
+          "word": "few",
+          "start_ms": 107780,
+          "end_ms": 107960
+        },
+        {
+          "word": "grains",
+          "start_ms": 107960,
+          "end_ms": 108200
+        },
+        {
+          "word": "rub",
+          "start_ms": 108200,
+          "end_ms": 108600
+        },
+        {
+          "word": "off",
+          "start_ms": 108600,
+          "end_ms": 108820
+        },
+        {
+          "word": "right",
+          "start_ms": 108820,
+          "end_ms": 109200
+        },
+        {
+          "word": "onto",
+          "start_ms": 109200,
+          "end_ms": 109420
+        },
+        {
+          "word": "the",
+          "start_ms": 109420,
+          "end_ms": 109560
+        },
+        {
+          "word": "flower's",
+          "start_ms": 109560,
+          "end_ms": 110060
+        },
+        {
+          "word": "receptive",
+          "start_ms": 110060,
+          "end_ms": 110400
+        },
+        {
+          "word": "centre—completing",
+          "start_ms": 110400,
+          "end_ms": 112200
+        },
+        {
+          "word": "pollination.",
+          "start_ms": 112200,
+          "end_ms": 113040
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Neither side is doing the other a favour out of charity.",
+      "start_ms": 114680,
+      "end_ms": 117420,
+      "words": [
+        {
+          "word": "Neither",
+          "start_ms": 114680,
+          "end_ms": 114960
+        },
+        {
+          "word": "side",
+          "start_ms": 114960,
+          "end_ms": 115340
+        },
+        {
+          "word": "is",
+          "start_ms": 115340,
+          "end_ms": 115520
+        },
+        {
+          "word": "doing",
+          "start_ms": 115520,
+          "end_ms": 115740
+        },
+        {
+          "word": "the",
+          "start_ms": 115740,
+          "end_ms": 115940
+        },
+        {
+          "word": "other",
+          "start_ms": 115940,
+          "end_ms": 116100
+        },
+        {
+          "word": "a",
+          "start_ms": 116100,
+          "end_ms": 116260
+        },
+        {
+          "word": "favour",
+          "start_ms": 116260,
+          "end_ms": 116620
+        },
+        {
+          "word": "out",
+          "start_ms": 116620,
+          "end_ms": 116820
+        },
+        {
+          "word": "of",
+          "start_ms": 116820,
+          "end_ms": 116920
+        },
+        {
+          "word": "charity.",
+          "start_ms": 116920,
+          "end_ms": 117420
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "The bee gets a full pantry; the plant gets a free courier—a quiet partnership that helps fill orchards, meadows, and our own kitchen fruit bowls every single summer.",
+      "start_ms": 118360,
+      "end_ms": 129960,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 118360,
+          "end_ms": 118460
+        },
+        {
+          "word": "bee",
+          "start_ms": 118460,
+          "end_ms": 118580
+        },
+        {
+          "word": "gets",
+          "start_ms": 118580,
+          "end_ms": 118920
+        },
+        {
+          "word": "a",
+          "start_ms": 118920,
+          "end_ms": 118980
+        },
+        {
+          "word": "full",
+          "start_ms": 119140,
+          "end_ms": 119240
+        },
+        {
+          "word": "pantry;",
+          "start_ms": 119240,
+          "end_ms": 120360
+        },
+        {
+          "word": "the",
+          "start_ms": 120360,
+          "end_ms": 120460
+        },
+        {
+          "word": "plant",
+          "start_ms": 120460,
+          "end_ms": 120660
+        },
+        {
+          "word": "gets",
+          "start_ms": 120660,
+          "end_ms": 120980
+        },
+        {
+          "word": "a",
+          "start_ms": 120980,
+          "end_ms": 121100
+        },
+        {
+          "word": "free",
+          "start_ms": 121100,
+          "end_ms": 121320
+        },
+        {
+          "word": "courier—a",
+          "start_ms": 123160,
+          "end_ms": 123260
+        },
+        {
+          "word": "quiet",
+          "start_ms": 123260,
+          "end_ms": 123600
+        },
+        {
+          "word": "partnership",
+          "start_ms": 123600,
+          "end_ms": 124180
+        },
+        {
+          "word": "that",
+          "start_ms": 124180,
+          "end_ms": 124560
+        },
+        {
+          "word": "helps",
+          "start_ms": 124660,
+          "end_ms": 124760
+        },
+        {
+          "word": "fill",
+          "start_ms": 124760,
+          "end_ms": 125040
+        },
+        {
+          "word": "orchards,",
+          "start_ms": 125040,
+          "end_ms": 125890
+        },
+        {
+          "word": "meadows,",
+          "start_ms": 126220,
+          "end_ms": 126700
+        },
+        {
+          "word": "and",
+          "start_ms": 127180,
+          "end_ms": 127240
+        },
+        {
+          "word": "our",
+          "start_ms": 127240,
+          "end_ms": 127360
+        },
+        {
+          "word": "own",
+          "start_ms": 127360,
+          "end_ms": 127500
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 127500,
+          "end_ms": 127720
+        },
+        {
+          "word": "fruit",
+          "start_ms": 127720,
+          "end_ms": 128120
+        },
+        {
+          "word": "bowls",
+          "start_ms": 128120,
+          "end_ms": 128400
+        },
+        {
+          "word": "every",
+          "start_ms": 128400,
+          "end_ms": 129020
+        },
+        {
+          "word": "single",
+          "start_ms": 129020,
+          "end_ms": 129480
+        },
+        {
+          "word": "summer.",
+          "start_ms": 129480,
+          "end_ms": 129960
+        }
+      ]
+    }
+  ]
+}

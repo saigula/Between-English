@@ -1,0 +1,1947 @@
+{
+  "article_id": "C05-20",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "237a86c880aa927a9648189670ac33174d2ec7883ba43e46474439805edfac28",
+  "duration_ms": 135890,
+  "input_lufs": -20.44,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C05",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Not Every Comparison Is a Competition",
+      "start_ms": 140,
+      "end_ms": 2200,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 140,
+          "end_ms": 160
+        },
+        {
+          "word": "Every",
+          "start_ms": 140,
+          "end_ms": 680
+        },
+        {
+          "word": "Comparison",
+          "start_ms": 680,
+          "end_ms": 1300
+        },
+        {
+          "word": "Is",
+          "start_ms": 1300,
+          "end_ms": 1820
+        },
+        {
+          "word": "a",
+          "start_ms": 1820,
+          "end_ms": 1920
+        },
+        {
+          "word": "Competition",
+          "start_ms": 1920,
+          "end_ms": 2200
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "You open a social app while waiting for the bus and see an old classmate's post: they just ran a half-marathon, landed a promotion, or baked sourdough bread that looks straight out of a Paris bakery.",
+      "start_ms": 2200,
+      "end_ms": 14780,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 2200,
+          "end_ms": 3500
+        },
+        {
+          "word": "open",
+          "start_ms": 3500,
+          "end_ms": 3740
+        },
+        {
+          "word": "a",
+          "start_ms": 3740,
+          "end_ms": 3940
+        },
+        {
+          "word": "social",
+          "start_ms": 3940,
+          "end_ms": 4100
+        },
+        {
+          "word": "app",
+          "start_ms": 4100,
+          "end_ms": 4460
+        },
+        {
+          "word": "while",
+          "start_ms": 4460,
+          "end_ms": 4640
+        },
+        {
+          "word": "waiting",
+          "start_ms": 4640,
+          "end_ms": 4900
+        },
+        {
+          "word": "for",
+          "start_ms": 4900,
+          "end_ms": 5100
+        },
+        {
+          "word": "the",
+          "start_ms": 5100,
+          "end_ms": 5200
+        },
+        {
+          "word": "bus",
+          "start_ms": 5200,
+          "end_ms": 5400
+        },
+        {
+          "word": "and",
+          "start_ms": 5400,
+          "end_ms": 5900
+        },
+        {
+          "word": "see",
+          "start_ms": 5900,
+          "end_ms": 6260
+        },
+        {
+          "word": "an",
+          "start_ms": 6260,
+          "end_ms": 6380
+        },
+        {
+          "word": "old",
+          "start_ms": 6380,
+          "end_ms": 6620
+        },
+        {
+          "word": "classmate's",
+          "start_ms": 6620,
+          "end_ms": 7020
+        },
+        {
+          "word": "post:",
+          "start_ms": 7020,
+          "end_ms": 8240
+        },
+        {
+          "word": "they",
+          "start_ms": 8240,
+          "end_ms": 8260
+        },
+        {
+          "word": "just",
+          "start_ms": 8240,
+          "end_ms": 8440
+        },
+        {
+          "word": "ran",
+          "start_ms": 8440,
+          "end_ms": 8660
+        },
+        {
+          "word": "a",
+          "start_ms": 8660,
+          "end_ms": 8820
+        },
+        {
+          "word": "half-marathon,",
+          "start_ms": 8820,
+          "end_ms": 9370
+        },
+        {
+          "word": "landed",
+          "start_ms": 10020,
+          "end_ms": 10100
+        },
+        {
+          "word": "a",
+          "start_ms": 10100,
+          "end_ms": 10300
+        },
+        {
+          "word": "promotion,",
+          "start_ms": 10300,
+          "end_ms": 10800
+        },
+        {
+          "word": "or",
+          "start_ms": 11440,
+          "end_ms": 11540
+        },
+        {
+          "word": "baked",
+          "start_ms": 11540,
+          "end_ms": 11700
+        },
+        {
+          "word": "sourdough",
+          "start_ms": 11700,
+          "end_ms": 12220
+        },
+        {
+          "word": "bread",
+          "start_ms": 12220,
+          "end_ms": 12400
+        },
+        {
+          "word": "that",
+          "start_ms": 12400,
+          "end_ms": 12640
+        },
+        {
+          "word": "looks",
+          "start_ms": 12640,
+          "end_ms": 12940
+        },
+        {
+          "word": "straight",
+          "start_ms": 12960,
+          "end_ms": 13460
+        },
+        {
+          "word": "out",
+          "start_ms": 13460,
+          "end_ms": 13780
+        },
+        {
+          "word": "of",
+          "start_ms": 13780,
+          "end_ms": 13880
+        },
+        {
+          "word": "a",
+          "start_ms": 13880,
+          "end_ms": 13960
+        },
+        {
+          "word": "Paris",
+          "start_ms": 13960,
+          "end_ms": 14180
+        },
+        {
+          "word": "bakery.",
+          "start_ms": 14180,
+          "end_ms": 14780
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Seconds earlier you were perfectly content with your ordinary Tuesday—yet suddenly a quiet pinch of restlessness settles in your chest.",
+      "start_ms": 15360,
+      "end_ms": 23480,
+      "words": [
+        {
+          "word": "Seconds",
+          "start_ms": 15360,
+          "end_ms": 15540
+        },
+        {
+          "word": "earlier",
+          "start_ms": 15540,
+          "end_ms": 15800
+        },
+        {
+          "word": "you",
+          "start_ms": 15800,
+          "end_ms": 16240
+        },
+        {
+          "word": "were",
+          "start_ms": 16240,
+          "end_ms": 16380
+        },
+        {
+          "word": "perfectly",
+          "start_ms": 16380,
+          "end_ms": 16720
+        },
+        {
+          "word": "content",
+          "start_ms": 16720,
+          "end_ms": 17040
+        },
+        {
+          "word": "with",
+          "start_ms": 17040,
+          "end_ms": 17360
+        },
+        {
+          "word": "your",
+          "start_ms": 17360,
+          "end_ms": 17480
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 17480,
+          "end_ms": 17740
+        },
+        {
+          "word": "Tuesday—yet",
+          "start_ms": 18050,
+          "end_ms": 19100
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 19100,
+          "end_ms": 19640
+        },
+        {
+          "word": "a",
+          "start_ms": 19640,
+          "end_ms": 20060
+        },
+        {
+          "word": "quiet",
+          "start_ms": 20060,
+          "end_ms": 20520
+        },
+        {
+          "word": "pinch",
+          "start_ms": 20520,
+          "end_ms": 20980
+        },
+        {
+          "word": "of",
+          "start_ms": 20980,
+          "end_ms": 21220
+        },
+        {
+          "word": "restlessness",
+          "start_ms": 21660,
+          "end_ms": 21760
+        },
+        {
+          "word": "settles",
+          "start_ms": 21760,
+          "end_ms": 22100
+        },
+        {
+          "word": "in",
+          "start_ms": 22100,
+          "end_ms": 22360
+        },
+        {
+          "word": "your",
+          "start_ms": 22360,
+          "end_ms": 22460
+        },
+        {
+          "word": "chest.",
+          "start_ms": 22460,
+          "end_ms": 23480
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "People love offering tidy advice like 'Never compare yourself with anyone!'",
+      "start_ms": 23480,
+      "end_ms": 27660,
+      "words": [
+        {
+          "word": "People",
+          "start_ms": 23480,
+          "end_ms": 23660
+        },
+        {
+          "word": "love",
+          "start_ms": 23660,
+          "end_ms": 23900
+        },
+        {
+          "word": "offering",
+          "start_ms": 23900,
+          "end_ms": 24340
+        },
+        {
+          "word": "tidy",
+          "start_ms": 24340,
+          "end_ms": 24660
+        },
+        {
+          "word": "advice",
+          "start_ms": 24660,
+          "end_ms": 25080
+        },
+        {
+          "word": "like",
+          "start_ms": 25080,
+          "end_ms": 25360
+        },
+        {
+          "word": "'Never",
+          "start_ms": 25360,
+          "end_ms": 26020
+        },
+        {
+          "word": "compare",
+          "start_ms": 26020,
+          "end_ms": 26340
+        },
+        {
+          "word": "yourself",
+          "start_ms": 26340,
+          "end_ms": 26800
+        },
+        {
+          "word": "with",
+          "start_ms": 26800,
+          "end_ms": 27040
+        },
+        {
+          "word": "anyone!'",
+          "start_ms": 27040,
+          "end_ms": 27660
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Sounds noble, yet it is almost biologically impossible.",
+      "start_ms": 28280,
+      "end_ms": 30920,
+      "words": [
+        {
+          "word": "Sounds",
+          "start_ms": 28280,
+          "end_ms": 28460
+        },
+        {
+          "word": "noble,",
+          "start_ms": 28460,
+          "end_ms": 28960
+        },
+        {
+          "word": "yet",
+          "start_ms": 29220,
+          "end_ms": 29300
+        },
+        {
+          "word": "it",
+          "start_ms": 29300,
+          "end_ms": 29320
+        },
+        {
+          "word": "is",
+          "start_ms": 29460,
+          "end_ms": 29680
+        },
+        {
+          "word": "almost",
+          "start_ms": 29680,
+          "end_ms": 29920
+        },
+        {
+          "word": "biologically",
+          "start_ms": 29920,
+          "end_ms": 30320
+        },
+        {
+          "word": "impossible.",
+          "start_ms": 30320,
+          "end_ms": 30920
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Humans are social creatures who learn how the world works by watching one another.",
+      "start_ms": 32040,
+      "end_ms": 36080,
+      "words": [
+        {
+          "word": "Humans",
+          "start_ms": 32040,
+          "end_ms": 32140
+        },
+        {
+          "word": "are",
+          "start_ms": 32140,
+          "end_ms": 32440
+        },
+        {
+          "word": "social",
+          "start_ms": 32440,
+          "end_ms": 32740
+        },
+        {
+          "word": "creatures",
+          "start_ms": 32740,
+          "end_ms": 33240
+        },
+        {
+          "word": "who",
+          "start_ms": 33240,
+          "end_ms": 33820
+        },
+        {
+          "word": "learn",
+          "start_ms": 33820,
+          "end_ms": 34000
+        },
+        {
+          "word": "how",
+          "start_ms": 34000,
+          "end_ms": 34240
+        },
+        {
+          "word": "the",
+          "start_ms": 34240,
+          "end_ms": 34320
+        },
+        {
+          "word": "world",
+          "start_ms": 34320,
+          "end_ms": 34480
+        },
+        {
+          "word": "works",
+          "start_ms": 34480,
+          "end_ms": 34800
+        },
+        {
+          "word": "by",
+          "start_ms": 34900,
+          "end_ms": 35020
+        },
+        {
+          "word": "watching",
+          "start_ms": 35020,
+          "end_ms": 35420
+        },
+        {
+          "word": "one",
+          "start_ms": 35420,
+          "end_ms": 35620
+        },
+        {
+          "word": "another.",
+          "start_ms": 35620,
+          "end_ms": 36080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Telling your brain never to compare is like telling your eyes never to notice height.",
+      "start_ms": 36640,
+      "end_ms": 40940,
+      "words": [
+        {
+          "word": "Telling",
+          "start_ms": 36640,
+          "end_ms": 36740
+        },
+        {
+          "word": "your",
+          "start_ms": 36740,
+          "end_ms": 36960
+        },
+        {
+          "word": "brain",
+          "start_ms": 36960,
+          "end_ms": 37140
+        },
+        {
+          "word": "never",
+          "start_ms": 37140,
+          "end_ms": 37380
+        },
+        {
+          "word": "to",
+          "start_ms": 37380,
+          "end_ms": 37580
+        },
+        {
+          "word": "compare",
+          "start_ms": 37580,
+          "end_ms": 37880
+        },
+        {
+          "word": "is",
+          "start_ms": 37880,
+          "end_ms": 38300
+        },
+        {
+          "word": "like",
+          "start_ms": 38300,
+          "end_ms": 38520
+        },
+        {
+          "word": "telling",
+          "start_ms": 38520,
+          "end_ms": 38840
+        },
+        {
+          "word": "your",
+          "start_ms": 38840,
+          "end_ms": 39080
+        },
+        {
+          "word": "eyes",
+          "start_ms": 39080,
+          "end_ms": 39400
+        },
+        {
+          "word": "never",
+          "start_ms": 39400,
+          "end_ms": 39720
+        },
+        {
+          "word": "to",
+          "start_ms": 39720,
+          "end_ms": 39920
+        },
+        {
+          "word": "notice",
+          "start_ms": 39920,
+          "end_ms": 40140
+        },
+        {
+          "word": "height.",
+          "start_ms": 40140,
+          "end_ms": 40940
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "The real trouble is not comparison itself—it is automatically turning every single comparison into a zero-sum competition, as if life had only one narrow podium and somebody else's victory automatically bumps you down a step.",
+      "start_ms": 41440,
+      "end_ms": 54260,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 41440,
+          "end_ms": 41480
+        },
+        {
+          "word": "real",
+          "start_ms": 41480,
+          "end_ms": 41660
+        },
+        {
+          "word": "trouble",
+          "start_ms": 41660,
+          "end_ms": 41980
+        },
+        {
+          "word": "is",
+          "start_ms": 41980,
+          "end_ms": 42260
+        },
+        {
+          "word": "not",
+          "start_ms": 42260,
+          "end_ms": 42440
+        },
+        {
+          "word": "comparison",
+          "start_ms": 42440,
+          "end_ms": 42700
+        },
+        {
+          "word": "itself—it",
+          "start_ms": 42700,
+          "end_ms": 43920
+        },
+        {
+          "word": "is",
+          "start_ms": 43920,
+          "end_ms": 44080
+        },
+        {
+          "word": "automatically",
+          "start_ms": 44080,
+          "end_ms": 44540
+        },
+        {
+          "word": "turning",
+          "start_ms": 44540,
+          "end_ms": 45100
+        },
+        {
+          "word": "every",
+          "start_ms": 45100,
+          "end_ms": 45540
+        },
+        {
+          "word": "single",
+          "start_ms": 45540,
+          "end_ms": 45940
+        },
+        {
+          "word": "comparison",
+          "start_ms": 45940,
+          "end_ms": 46300
+        },
+        {
+          "word": "into",
+          "start_ms": 46300,
+          "end_ms": 46940
+        },
+        {
+          "word": "a",
+          "start_ms": 46940,
+          "end_ms": 47280
+        },
+        {
+          "word": "zero-sum",
+          "start_ms": 47280,
+          "end_ms": 47760
+        },
+        {
+          "word": "competition,",
+          "start_ms": 47760,
+          "end_ms": 48440
+        },
+        {
+          "word": "as",
+          "start_ms": 48960,
+          "end_ms": 49060
+        },
+        {
+          "word": "if",
+          "start_ms": 49060,
+          "end_ms": 49180
+        },
+        {
+          "word": "life",
+          "start_ms": 49180,
+          "end_ms": 49340
+        },
+        {
+          "word": "had",
+          "start_ms": 49340,
+          "end_ms": 49600
+        },
+        {
+          "word": "only",
+          "start_ms": 49600,
+          "end_ms": 49820
+        },
+        {
+          "word": "one",
+          "start_ms": 49820,
+          "end_ms": 50120
+        },
+        {
+          "word": "narrow",
+          "start_ms": 50120,
+          "end_ms": 50380
+        },
+        {
+          "word": "podium",
+          "start_ms": 50380,
+          "end_ms": 50780
+        },
+        {
+          "word": "and",
+          "start_ms": 50780,
+          "end_ms": 51200
+        },
+        {
+          "word": "somebody",
+          "start_ms": 51200,
+          "end_ms": 51480
+        },
+        {
+          "word": "else's",
+          "start_ms": 51480,
+          "end_ms": 51980
+        },
+        {
+          "word": "victory",
+          "start_ms": 51980,
+          "end_ms": 52340
+        },
+        {
+          "word": "automatically",
+          "start_ms": 52340,
+          "end_ms": 53060
+        },
+        {
+          "word": "bumps",
+          "start_ms": 53060,
+          "end_ms": 53540
+        },
+        {
+          "word": "you",
+          "start_ms": 53540,
+          "end_ms": 53720
+        },
+        {
+          "word": "down",
+          "start_ms": 53720,
+          "end_ms": 53860
+        },
+        {
+          "word": "a",
+          "start_ms": 53860,
+          "end_ms": 53980
+        },
+        {
+          "word": "step.",
+          "start_ms": 53980,
+          "end_ms": 54260
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Notice two subtle traps hiding inside competitive comparison.",
+      "start_ms": 54940,
+      "end_ms": 58000,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 54940,
+          "end_ms": 55200
+        },
+        {
+          "word": "two",
+          "start_ms": 55200,
+          "end_ms": 55500
+        },
+        {
+          "word": "subtle",
+          "start_ms": 55500,
+          "end_ms": 55780
+        },
+        {
+          "word": "traps",
+          "start_ms": 55780,
+          "end_ms": 56120
+        },
+        {
+          "word": "hiding",
+          "start_ms": 56140,
+          "end_ms": 56380
+        },
+        {
+          "word": "inside",
+          "start_ms": 56380,
+          "end_ms": 56700
+        },
+        {
+          "word": "competitive",
+          "start_ms": 56700,
+          "end_ms": 57200
+        },
+        {
+          "word": "comparison.",
+          "start_ms": 57200,
+          "end_ms": 58000
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "First, we routinely compare our messy, unedited behind-the-scenes footage—our tired mornings, self-doubts, and burnt toast—against someone else's carefully lit highlight reel.",
+      "start_ms": 58320,
+      "end_ms": 69170,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 58320,
+          "end_ms": 58880
+        },
+        {
+          "word": "we",
+          "start_ms": 59320,
+          "end_ms": 59340
+        },
+        {
+          "word": "routinely",
+          "start_ms": 59320,
+          "end_ms": 59560
+        },
+        {
+          "word": "compare",
+          "start_ms": 59560,
+          "end_ms": 60180
+        },
+        {
+          "word": "our",
+          "start_ms": 60180,
+          "end_ms": 60380
+        },
+        {
+          "word": "messy,",
+          "start_ms": 60380,
+          "end_ms": 60980
+        },
+        {
+          "word": "unedited",
+          "start_ms": 61000,
+          "end_ms": 61280
+        },
+        {
+          "word": "behind-the-scenes",
+          "start_ms": 61280,
+          "end_ms": 62120
+        },
+        {
+          "word": "footage—our",
+          "start_ms": 62920,
+          "end_ms": 63020
+        },
+        {
+          "word": "tired",
+          "start_ms": 63020,
+          "end_ms": 63160
+        },
+        {
+          "word": "mornings,",
+          "start_ms": 63160,
+          "end_ms": 63510
+        },
+        {
+          "word": "self-doubts,",
+          "start_ms": 64060,
+          "end_ms": 64800
+        },
+        {
+          "word": "and",
+          "start_ms": 64840,
+          "end_ms": 64860
+        },
+        {
+          "word": "burnt",
+          "start_ms": 64840,
+          "end_ms": 65020
+        },
+        {
+          "word": "toast—against",
+          "start_ms": 65020,
+          "end_ms": 66100
+        },
+        {
+          "word": "someone",
+          "start_ms": 66100,
+          "end_ms": 66700
+        },
+        {
+          "word": "else's",
+          "start_ms": 66700,
+          "end_ms": 67120
+        },
+        {
+          "word": "carefully",
+          "start_ms": 67120,
+          "end_ms": 67400
+        },
+        {
+          "word": "lit",
+          "start_ms": 67400,
+          "end_ms": 67900
+        },
+        {
+          "word": "highlight",
+          "start_ms": 67900,
+          "end_ms": 68120
+        },
+        {
+          "word": "reel.",
+          "start_ms": 68120,
+          "end_ms": 69170
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Second, we compare across completely different tracks: judging your Chapter Two against a colleague's Chapter Twelve, or envying a friend's freedom without noticing the trade-offs they quietly pay behind the scenes.",
+      "start_ms": 69340,
+      "end_ms": 80000,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 69340,
+          "end_ms": 69840
+        },
+        {
+          "word": "we",
+          "start_ms": 69840,
+          "end_ms": 69860
+        },
+        {
+          "word": "compare",
+          "start_ms": 69840,
+          "end_ms": 70160
+        },
+        {
+          "word": "across",
+          "start_ms": 70160,
+          "end_ms": 70440
+        },
+        {
+          "word": "completely",
+          "start_ms": 70440,
+          "end_ms": 71040
+        },
+        {
+          "word": "different",
+          "start_ms": 71040,
+          "end_ms": 71420
+        },
+        {
+          "word": "tracks:",
+          "start_ms": 71420,
+          "end_ms": 72460
+        },
+        {
+          "word": "judging",
+          "start_ms": 72460,
+          "end_ms": 72480
+        },
+        {
+          "word": "your",
+          "start_ms": 72460,
+          "end_ms": 72700
+        },
+        {
+          "word": "Chapter",
+          "start_ms": 72700,
+          "end_ms": 72900
+        },
+        {
+          "word": "Two",
+          "start_ms": 72900,
+          "end_ms": 73300
+        },
+        {
+          "word": "against",
+          "start_ms": 73300,
+          "end_ms": 73720
+        },
+        {
+          "word": "a",
+          "start_ms": 73720,
+          "end_ms": 73980
+        },
+        {
+          "word": "colleague's",
+          "start_ms": 74000,
+          "end_ms": 74460
+        },
+        {
+          "word": "Chapter",
+          "start_ms": 74460,
+          "end_ms": 74620
+        },
+        {
+          "word": "Twelve,",
+          "start_ms": 74620,
+          "end_ms": 75100
+        },
+        {
+          "word": "or",
+          "start_ms": 75560,
+          "end_ms": 75700
+        },
+        {
+          "word": "envying",
+          "start_ms": 75700,
+          "end_ms": 76160
+        },
+        {
+          "word": "a",
+          "start_ms": 76160,
+          "end_ms": 76240
+        },
+        {
+          "word": "friend's",
+          "start_ms": 76240,
+          "end_ms": 76560
+        },
+        {
+          "word": "freedom",
+          "start_ms": 76560,
+          "end_ms": 76860
+        },
+        {
+          "word": "without",
+          "start_ms": 76860,
+          "end_ms": 77220
+        },
+        {
+          "word": "noticing",
+          "start_ms": 77220,
+          "end_ms": 77720
+        },
+        {
+          "word": "the",
+          "start_ms": 77720,
+          "end_ms": 77920
+        },
+        {
+          "word": "trade-offs",
+          "start_ms": 77920,
+          "end_ms": 78320
+        },
+        {
+          "word": "they",
+          "start_ms": 78320,
+          "end_ms": 78600
+        },
+        {
+          "word": "quietly",
+          "start_ms": 78760,
+          "end_ms": 78860
+        },
+        {
+          "word": "pay",
+          "start_ms": 78860,
+          "end_ms": 79300
+        },
+        {
+          "word": "behind",
+          "start_ms": 79300,
+          "end_ms": 79500
+        },
+        {
+          "word": "the",
+          "start_ms": 79500,
+          "end_ms": 79720
+        },
+        {
+          "word": "scenes.",
+          "start_ms": 79720,
+          "end_ms": 80000
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "So what if, instead of trying to ban comparison, you simply shift its job description?",
+      "start_ms": 80760,
+      "end_ms": 85620,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 80760,
+          "end_ms": 80860
+        },
+        {
+          "word": "what",
+          "start_ms": 80860,
+          "end_ms": 81080
+        },
+        {
+          "word": "if,",
+          "start_ms": 81080,
+          "end_ms": 81420
+        },
+        {
+          "word": "instead",
+          "start_ms": 81880,
+          "end_ms": 82000
+        },
+        {
+          "word": "of",
+          "start_ms": 82000,
+          "end_ms": 82160
+        },
+        {
+          "word": "trying",
+          "start_ms": 82160,
+          "end_ms": 82400
+        },
+        {
+          "word": "to",
+          "start_ms": 82400,
+          "end_ms": 82620
+        },
+        {
+          "word": "ban",
+          "start_ms": 82620,
+          "end_ms": 82820
+        },
+        {
+          "word": "comparison,",
+          "start_ms": 82820,
+          "end_ms": 83370
+        },
+        {
+          "word": "you",
+          "start_ms": 84020,
+          "end_ms": 84040
+        },
+        {
+          "word": "simply",
+          "start_ms": 84020,
+          "end_ms": 84220
+        },
+        {
+          "word": "shift",
+          "start_ms": 84220,
+          "end_ms": 84560
+        },
+        {
+          "word": "its",
+          "start_ms": 84560,
+          "end_ms": 84780
+        },
+        {
+          "word": "job",
+          "start_ms": 84780,
+          "end_ms": 85020
+        },
+        {
+          "word": "description?",
+          "start_ms": 85020,
+          "end_ms": 85620
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Turn comparison from a scoreboard into a map.",
+      "start_ms": 86200,
+      "end_ms": 88620,
+      "words": [
+        {
+          "word": "Turn",
+          "start_ms": 86200,
+          "end_ms": 86280
+        },
+        {
+          "word": "comparison",
+          "start_ms": 86280,
+          "end_ms": 86740
+        },
+        {
+          "word": "from",
+          "start_ms": 86740,
+          "end_ms": 87140
+        },
+        {
+          "word": "a",
+          "start_ms": 87220,
+          "end_ms": 87320
+        },
+        {
+          "word": "scoreboard",
+          "start_ms": 87320,
+          "end_ms": 87600
+        },
+        {
+          "word": "into",
+          "start_ms": 87600,
+          "end_ms": 88180
+        },
+        {
+          "word": "a",
+          "start_ms": 88180,
+          "end_ms": 88320
+        },
+        {
+          "word": "map.",
+          "start_ms": 88320,
+          "end_ms": 88620
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "When you spot someone doing something brilliantly—speaking fluent English, staying calm in tough meetings, or painting watercolour landscapes—ask a curious question instead of a harsh one.",
+      "start_ms": 89260,
+      "end_ms": 98940,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 89260,
+          "end_ms": 89280
+        },
+        {
+          "word": "you",
+          "start_ms": 89260,
+          "end_ms": 89400
+        },
+        {
+          "word": "spot",
+          "start_ms": 89400,
+          "end_ms": 89580
+        },
+        {
+          "word": "someone",
+          "start_ms": 89580,
+          "end_ms": 89880
+        },
+        {
+          "word": "doing",
+          "start_ms": 89880,
+          "end_ms": 90100
+        },
+        {
+          "word": "something",
+          "start_ms": 90100,
+          "end_ms": 90360
+        },
+        {
+          "word": "brilliantly—speaking",
+          "start_ms": 90360,
+          "end_ms": 91700
+        },
+        {
+          "word": "fluent",
+          "start_ms": 91700,
+          "end_ms": 92040
+        },
+        {
+          "word": "English,",
+          "start_ms": 92040,
+          "end_ms": 92740
+        },
+        {
+          "word": "staying",
+          "start_ms": 93000,
+          "end_ms": 93020
+        },
+        {
+          "word": "calm",
+          "start_ms": 93000,
+          "end_ms": 93360
+        },
+        {
+          "word": "in",
+          "start_ms": 93360,
+          "end_ms": 93560
+        },
+        {
+          "word": "tough",
+          "start_ms": 93560,
+          "end_ms": 93720
+        },
+        {
+          "word": "meetings,",
+          "start_ms": 93720,
+          "end_ms": 94220
+        },
+        {
+          "word": "or",
+          "start_ms": 94560,
+          "end_ms": 94760
+        },
+        {
+          "word": "painting",
+          "start_ms": 94920,
+          "end_ms": 95020
+        },
+        {
+          "word": "watercolour",
+          "start_ms": 95020,
+          "end_ms": 95600
+        },
+        {
+          "word": "landscapes—ask",
+          "start_ms": 95600,
+          "end_ms": 96840
+        },
+        {
+          "word": "a",
+          "start_ms": 96840,
+          "end_ms": 97040
+        },
+        {
+          "word": "curious",
+          "start_ms": 97040,
+          "end_ms": 97380
+        },
+        {
+          "word": "question",
+          "start_ms": 97380,
+          "end_ms": 97880
+        },
+        {
+          "word": "instead",
+          "start_ms": 97880,
+          "end_ms": 98140
+        },
+        {
+          "word": "of",
+          "start_ms": 98200,
+          "end_ms": 98360
+        },
+        {
+          "word": "a",
+          "start_ms": 98360,
+          "end_ms": 98420
+        },
+        {
+          "word": "harsh",
+          "start_ms": 98420,
+          "end_ms": 98600
+        },
+        {
+          "word": "one.",
+          "start_ms": 98600,
+          "end_ms": 98940
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Swap 'Why am I so far behind?' for 'What tiny habit helped them get good at that—and do I even want that goal for myself?'",
+      "start_ms": 99400,
+      "end_ms": 106570,
+      "words": [
+        {
+          "word": "Swap",
+          "start_ms": 99400,
+          "end_ms": 99500
+        },
+        {
+          "word": "'Why",
+          "start_ms": 99500,
+          "end_ms": 100280
+        },
+        {
+          "word": "am",
+          "start_ms": 100280,
+          "end_ms": 100420
+        },
+        {
+          "word": "I",
+          "start_ms": 100420,
+          "end_ms": 100500
+        },
+        {
+          "word": "so",
+          "start_ms": 100500,
+          "end_ms": 100660
+        },
+        {
+          "word": "far",
+          "start_ms": 100660,
+          "end_ms": 100800
+        },
+        {
+          "word": "behind?'",
+          "start_ms": 100800,
+          "end_ms": 101480
+        },
+        {
+          "word": "for",
+          "start_ms": 101700,
+          "end_ms": 101800
+        },
+        {
+          "word": "'What",
+          "start_ms": 101800,
+          "end_ms": 102360
+        },
+        {
+          "word": "tiny",
+          "start_ms": 102580,
+          "end_ms": 102680
+        },
+        {
+          "word": "habit",
+          "start_ms": 102680,
+          "end_ms": 103140
+        },
+        {
+          "word": "helped",
+          "start_ms": 103140,
+          "end_ms": 103400
+        },
+        {
+          "word": "them",
+          "start_ms": 103400,
+          "end_ms": 103620
+        },
+        {
+          "word": "get",
+          "start_ms": 103620,
+          "end_ms": 103760
+        },
+        {
+          "word": "good",
+          "start_ms": 103760,
+          "end_ms": 103940
+        },
+        {
+          "word": "at",
+          "start_ms": 103940,
+          "end_ms": 104060
+        },
+        {
+          "word": "that—and",
+          "start_ms": 104060,
+          "end_ms": 104820
+        },
+        {
+          "word": "do",
+          "start_ms": 104820,
+          "end_ms": 105040
+        },
+        {
+          "word": "I",
+          "start_ms": 105040,
+          "end_ms": 105160
+        },
+        {
+          "word": "even",
+          "start_ms": 105160,
+          "end_ms": 105380
+        },
+        {
+          "word": "want",
+          "start_ms": 105380,
+          "end_ms": 105620
+        },
+        {
+          "word": "that",
+          "start_ms": 105620,
+          "end_ms": 105760
+        },
+        {
+          "word": "goal",
+          "start_ms": 105760,
+          "end_ms": 105940
+        },
+        {
+          "word": "for",
+          "start_ms": 105940,
+          "end_ms": 106120
+        },
+        {
+          "word": "myself?'",
+          "start_ms": 106120,
+          "end_ms": 106570
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Half the time, you discover you don't actually want their marathon medal at all; you just admire their energy.",
+      "start_ms": 107280,
+      "end_ms": 113190,
+      "words": [
+        {
+          "word": "Half",
+          "start_ms": 107280,
+          "end_ms": 107380
+        },
+        {
+          "word": "the",
+          "start_ms": 107380,
+          "end_ms": 107520
+        },
+        {
+          "word": "time,",
+          "start_ms": 107520,
+          "end_ms": 107870
+        },
+        {
+          "word": "you",
+          "start_ms": 108000,
+          "end_ms": 108020
+        },
+        {
+          "word": "discover",
+          "start_ms": 108020,
+          "end_ms": 108280
+        },
+        {
+          "word": "you",
+          "start_ms": 108280,
+          "end_ms": 108580
+        },
+        {
+          "word": "don't",
+          "start_ms": 108580,
+          "end_ms": 108940
+        },
+        {
+          "word": "actually",
+          "start_ms": 109120,
+          "end_ms": 109220
+        },
+        {
+          "word": "want",
+          "start_ms": 109220,
+          "end_ms": 109500
+        },
+        {
+          "word": "their",
+          "start_ms": 109500,
+          "end_ms": 109660
+        },
+        {
+          "word": "marathon",
+          "start_ms": 109660,
+          "end_ms": 109940
+        },
+        {
+          "word": "medal",
+          "start_ms": 109940,
+          "end_ms": 110280
+        },
+        {
+          "word": "at",
+          "start_ms": 110280,
+          "end_ms": 110480
+        },
+        {
+          "word": "all;",
+          "start_ms": 110480,
+          "end_ms": 111080
+        },
+        {
+          "word": "you",
+          "start_ms": 111100,
+          "end_ms": 111200
+        },
+        {
+          "word": "just",
+          "start_ms": 111200,
+          "end_ms": 111380
+        },
+        {
+          "word": "admire",
+          "start_ms": 111380,
+          "end_ms": 111860
+        },
+        {
+          "word": "their",
+          "start_ms": 111860,
+          "end_ms": 112240
+        },
+        {
+          "word": "energy.",
+          "start_ms": 112240,
+          "end_ms": 113190
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "And the other half of the time, their success hands you a free trail marker showing what is genuinely possible.",
+      "start_ms": 113400,
+      "end_ms": 119860,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 113400,
+          "end_ms": 113420
+        },
+        {
+          "word": "the",
+          "start_ms": 113400,
+          "end_ms": 113520
+        },
+        {
+          "word": "other",
+          "start_ms": 113520,
+          "end_ms": 113760
+        },
+        {
+          "word": "half",
+          "start_ms": 113760,
+          "end_ms": 114020
+        },
+        {
+          "word": "of",
+          "start_ms": 114020,
+          "end_ms": 114160
+        },
+        {
+          "word": "the",
+          "start_ms": 114160,
+          "end_ms": 114280
+        },
+        {
+          "word": "time,",
+          "start_ms": 114280,
+          "end_ms": 114630
+        },
+        {
+          "word": "their",
+          "start_ms": 115340,
+          "end_ms": 115360
+        },
+        {
+          "word": "success",
+          "start_ms": 115340,
+          "end_ms": 115600
+        },
+        {
+          "word": "hands",
+          "start_ms": 115600,
+          "end_ms": 116060
+        },
+        {
+          "word": "you",
+          "start_ms": 116060,
+          "end_ms": 116300
+        },
+        {
+          "word": "a",
+          "start_ms": 116300,
+          "end_ms": 116480
+        },
+        {
+          "word": "free",
+          "start_ms": 116480,
+          "end_ms": 116780
+        },
+        {
+          "word": "trail",
+          "start_ms": 116780,
+          "end_ms": 117100
+        },
+        {
+          "word": "marker",
+          "start_ms": 117100,
+          "end_ms": 117400
+        },
+        {
+          "word": "showing",
+          "start_ms": 117400,
+          "end_ms": 118200
+        },
+        {
+          "word": "what",
+          "start_ms": 118200,
+          "end_ms": 118460
+        },
+        {
+          "word": "is",
+          "start_ms": 118460,
+          "end_ms": 118560
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 118560,
+          "end_ms": 118960
+        },
+        {
+          "word": "possible.",
+          "start_ms": 118960,
+          "end_ms": 119860
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Life is far wider than a single racetrack.",
+      "start_ms": 121340,
+      "end_ms": 123770,
+      "words": [
+        {
+          "word": "Life",
+          "start_ms": 121340,
+          "end_ms": 121520
+        },
+        {
+          "word": "is",
+          "start_ms": 121520,
+          "end_ms": 121780
+        },
+        {
+          "word": "far",
+          "start_ms": 121780,
+          "end_ms": 122120
+        },
+        {
+          "word": "wider",
+          "start_ms": 122120,
+          "end_ms": 122560
+        },
+        {
+          "word": "than",
+          "start_ms": 122560,
+          "end_ms": 122800
+        },
+        {
+          "word": "a",
+          "start_ms": 122800,
+          "end_ms": 122880
+        },
+        {
+          "word": "single",
+          "start_ms": 122880,
+          "end_ms": 123120
+        },
+        {
+          "word": "racetrack.",
+          "start_ms": 123120,
+          "end_ms": 123770
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Another person's bright afternoon does not dim your sunlight—and once you stop treating every neighbour as a rival, comparison turns smoothly from envy into quiet inspiration.",
+      "start_ms": 124560,
+      "end_ms": 135340,
+      "words": [
+        {
+          "word": "Another",
+          "start_ms": 124560,
+          "end_ms": 124580
+        },
+        {
+          "word": "person's",
+          "start_ms": 124580,
+          "end_ms": 125140
+        },
+        {
+          "word": "bright",
+          "start_ms": 125140,
+          "end_ms": 125400
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 125400,
+          "end_ms": 125860
+        },
+        {
+          "word": "does",
+          "start_ms": 125860,
+          "end_ms": 126180
+        },
+        {
+          "word": "not",
+          "start_ms": 126180,
+          "end_ms": 126400
+        },
+        {
+          "word": "dim",
+          "start_ms": 126400,
+          "end_ms": 126700
+        },
+        {
+          "word": "your",
+          "start_ms": 126700,
+          "end_ms": 126980
+        },
+        {
+          "word": "sunlight—and",
+          "start_ms": 128300,
+          "end_ms": 128400
+        },
+        {
+          "word": "once",
+          "start_ms": 128400,
+          "end_ms": 128580
+        },
+        {
+          "word": "you",
+          "start_ms": 128580,
+          "end_ms": 128720
+        },
+        {
+          "word": "stop",
+          "start_ms": 128720,
+          "end_ms": 128940
+        },
+        {
+          "word": "treating",
+          "start_ms": 128940,
+          "end_ms": 129240
+        },
+        {
+          "word": "every",
+          "start_ms": 129240,
+          "end_ms": 129640
+        },
+        {
+          "word": "neighbour",
+          "start_ms": 129640,
+          "end_ms": 130080
+        },
+        {
+          "word": "as",
+          "start_ms": 130080,
+          "end_ms": 130440
+        },
+        {
+          "word": "a",
+          "start_ms": 130440,
+          "end_ms": 130520
+        },
+        {
+          "word": "rival,",
+          "start_ms": 130520,
+          "end_ms": 131120
+        },
+        {
+          "word": "comparison",
+          "start_ms": 131620,
+          "end_ms": 131900
+        },
+        {
+          "word": "turns",
+          "start_ms": 131900,
+          "end_ms": 132280
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 132280,
+          "end_ms": 132700
+        },
+        {
+          "word": "from",
+          "start_ms": 132700,
+          "end_ms": 133200
+        },
+        {
+          "word": "envy",
+          "start_ms": 133200,
+          "end_ms": 133560
+        },
+        {
+          "word": "into",
+          "start_ms": 133560,
+          "end_ms": 134180
+        },
+        {
+          "word": "quiet",
+          "start_ms": 134180,
+          "end_ms": 134640
+        },
+        {
+          "word": "inspiration.",
+          "start_ms": 134640,
+          "end_ms": 135340
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2353 @@
+{
+  "article_id": "C09-21",
+  "voice_name": "Fenrir",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "222b2a2802cb895bbbc260116a9609761e1beecad766986cdb24aec504b9d225",
+  "duration_ms": 201370,
+  "input_lufs": -21.78,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 23,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Midas and the Golden Touch",
+      "start_ms": 120,
+      "end_ms": 2220,
+      "words": [
+        {
+          "word": "Midas",
+          "start_ms": 120,
+          "end_ms": 600
+        },
+        {
+          "word": "and",
+          "start_ms": 600,
+          "end_ms": 1200
+        },
+        {
+          "word": "the",
+          "start_ms": 1200,
+          "end_ms": 1340
+        },
+        {
+          "word": "Golden",
+          "start_ms": 1340,
+          "end_ms": 1720
+        },
+        {
+          "word": "Touch",
+          "start_ms": 1720,
+          "end_ms": 2220
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Be careful what you wish for—especially when a god offers you a blank cheque.",
+      "start_ms": 2220,
+      "end_ms": 8080,
+      "words": [
+        {
+          "word": "Be",
+          "start_ms": 2220,
+          "end_ms": 3920
+        },
+        {
+          "word": "careful",
+          "start_ms": 3920,
+          "end_ms": 4260
+        },
+        {
+          "word": "what",
+          "start_ms": 4260,
+          "end_ms": 4640
+        },
+        {
+          "word": "you",
+          "start_ms": 4640,
+          "end_ms": 4820
+        },
+        {
+          "word": "wish",
+          "start_ms": 4820,
+          "end_ms": 4980
+        },
+        {
+          "word": "for—especially",
+          "start_ms": 5450,
+          "end_ms": 5900
+        },
+        {
+          "word": "when",
+          "start_ms": 5900,
+          "end_ms": 6420
+        },
+        {
+          "word": "a",
+          "start_ms": 6420,
+          "end_ms": 6500
+        },
+        {
+          "word": "god",
+          "start_ms": 6500,
+          "end_ms": 6680
+        },
+        {
+          "word": "offers",
+          "start_ms": 6680,
+          "end_ms": 7180
+        },
+        {
+          "word": "you",
+          "start_ms": 7180,
+          "end_ms": 7360
+        },
+        {
+          "word": "a",
+          "start_ms": 7360,
+          "end_ms": 7460
+        },
+        {
+          "word": "blank",
+          "start_ms": 7460,
+          "end_ms": 7640
+        },
+        {
+          "word": "cheque.",
+          "start_ms": 7640,
+          "end_ms": 8080
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Few ancient myths deliver that warning with sharper bite than the tale of King Midas of Phrygia, retold memorably by the Roman poet Ovid two thousand years ago.",
+      "start_ms": 9020,
+      "end_ms": 18960,
+      "words": [
+        {
+          "word": "Few",
+          "start_ms": 9020,
+          "end_ms": 9160
+        },
+        {
+          "word": "ancient",
+          "start_ms": 9160,
+          "end_ms": 9460
+        },
+        {
+          "word": "myths",
+          "start_ms": 9460,
+          "end_ms": 9920
+        },
+        {
+          "word": "deliver",
+          "start_ms": 9920,
+          "end_ms": 10260
+        },
+        {
+          "word": "that",
+          "start_ms": 10260,
+          "end_ms": 10540
+        },
+        {
+          "word": "warning",
+          "start_ms": 10540,
+          "end_ms": 10860
+        },
+        {
+          "word": "with",
+          "start_ms": 10860,
+          "end_ms": 11080
+        },
+        {
+          "word": "sharper",
+          "start_ms": 11080,
+          "end_ms": 11440
+        },
+        {
+          "word": "bite",
+          "start_ms": 11440,
+          "end_ms": 11840
+        },
+        {
+          "word": "than",
+          "start_ms": 11840,
+          "end_ms": 12380
+        },
+        {
+          "word": "the",
+          "start_ms": 12380,
+          "end_ms": 12460
+        },
+        {
+          "word": "tale",
+          "start_ms": 12460,
+          "end_ms": 12780
+        },
+        {
+          "word": "of",
+          "start_ms": 12780,
+          "end_ms": 13060
+        },
+        {
+          "word": "King",
+          "start_ms": 13160,
+          "end_ms": 13260
+        },
+        {
+          "word": "Midas",
+          "start_ms": 13260,
+          "end_ms": 13860
+        },
+        {
+          "word": "of",
+          "start_ms": 13860,
+          "end_ms": 14060
+        },
+        {
+          "word": "Phrygia,",
+          "start_ms": 14060,
+          "end_ms": 14660
+        },
+        {
+          "word": "retold",
+          "start_ms": 15180,
+          "end_ms": 15420
+        },
+        {
+          "word": "memorably",
+          "start_ms": 15420,
+          "end_ms": 16020
+        },
+        {
+          "word": "by",
+          "start_ms": 16020,
+          "end_ms": 16200
+        },
+        {
+          "word": "the",
+          "start_ms": 16200,
+          "end_ms": 16320
+        },
+        {
+          "word": "Roman",
+          "start_ms": 16320,
+          "end_ms": 16480
+        },
+        {
+          "word": "poet",
+          "start_ms": 16480,
+          "end_ms": 16860
+        },
+        {
+          "word": "Ovid",
+          "start_ms": 16860,
+          "end_ms": 17340
+        },
+        {
+          "word": "two",
+          "start_ms": 17680,
+          "end_ms": 17780
+        },
+        {
+          "word": "thousand",
+          "start_ms": 17780,
+          "end_ms": 18140
+        },
+        {
+          "word": "years",
+          "start_ms": 18140,
+          "end_ms": 18500
+        },
+        {
+          "word": "ago.",
+          "start_ms": 18500,
+          "end_ms": 18960
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Midas was already fabulously wealthy, ruling a prosperous kingdom with lush rose gardens and overflowing treasuries.",
+      "start_ms": 20020,
+      "end_ms": 27840,
+      "words": [
+        {
+          "word": "Midas",
+          "start_ms": 20020,
+          "end_ms": 20600
+        },
+        {
+          "word": "was",
+          "start_ms": 20600,
+          "end_ms": 20780
+        },
+        {
+          "word": "already",
+          "start_ms": 20780,
+          "end_ms": 21260
+        },
+        {
+          "word": "fabulously",
+          "start_ms": 21260,
+          "end_ms": 21980
+        },
+        {
+          "word": "wealthy,",
+          "start_ms": 21980,
+          "end_ms": 23160
+        },
+        {
+          "word": "ruling",
+          "start_ms": 23160,
+          "end_ms": 23380
+        },
+        {
+          "word": "a",
+          "start_ms": 23380,
+          "end_ms": 23500
+        },
+        {
+          "word": "prosperous",
+          "start_ms": 23500,
+          "end_ms": 23840
+        },
+        {
+          "word": "kingdom",
+          "start_ms": 23840,
+          "end_ms": 24340
+        },
+        {
+          "word": "with",
+          "start_ms": 24340,
+          "end_ms": 24840
+        },
+        {
+          "word": "lush",
+          "start_ms": 24840,
+          "end_ms": 25120
+        },
+        {
+          "word": "rose",
+          "start_ms": 25120,
+          "end_ms": 25480
+        },
+        {
+          "word": "gardens",
+          "start_ms": 25480,
+          "end_ms": 26020
+        },
+        {
+          "word": "and",
+          "start_ms": 26020,
+          "end_ms": 26500
+        },
+        {
+          "word": "overflowing",
+          "start_ms": 26500,
+          "end_ms": 26880
+        },
+        {
+          "word": "treasuries.",
+          "start_ms": 26880,
+          "end_ms": 27840
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "One day, his guards brought in Silenus—an elderly, wandering satyr and beloved tutor to Dionysus, the god of wine and revelry—who had fallen asleep drunk among the king's roses.",
+      "start_ms": 28920,
+      "end_ms": 40300,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 28920,
+          "end_ms": 29020
+        },
+        {
+          "word": "day,",
+          "start_ms": 29020,
+          "end_ms": 29360
+        },
+        {
+          "word": "his",
+          "start_ms": 29700,
+          "end_ms": 29800
+        },
+        {
+          "word": "guards",
+          "start_ms": 29800,
+          "end_ms": 29940
+        },
+        {
+          "word": "brought",
+          "start_ms": 30020,
+          "end_ms": 30140
+        },
+        {
+          "word": "in",
+          "start_ms": 30140,
+          "end_ms": 30520
+        },
+        {
+          "word": "Silenus—an",
+          "start_ms": 30520,
+          "end_ms": 31800
+        },
+        {
+          "word": "elderly,",
+          "start_ms": 31800,
+          "end_ms": 32400
+        },
+        {
+          "word": "wandering",
+          "start_ms": 32540,
+          "end_ms": 32960
+        },
+        {
+          "word": "satyr",
+          "start_ms": 32960,
+          "end_ms": 33420
+        },
+        {
+          "word": "and",
+          "start_ms": 33420,
+          "end_ms": 33720
+        },
+        {
+          "word": "beloved",
+          "start_ms": 33720,
+          "end_ms": 33960
+        },
+        {
+          "word": "tutor",
+          "start_ms": 33960,
+          "end_ms": 34360
+        },
+        {
+          "word": "to",
+          "start_ms": 34360,
+          "end_ms": 34680
+        },
+        {
+          "word": "Dionysus,",
+          "start_ms": 34680,
+          "end_ms": 35540
+        },
+        {
+          "word": "the",
+          "start_ms": 35700,
+          "end_ms": 35800
+        },
+        {
+          "word": "god",
+          "start_ms": 35800,
+          "end_ms": 35980
+        },
+        {
+          "word": "of",
+          "start_ms": 35980,
+          "end_ms": 36100
+        },
+        {
+          "word": "wine",
+          "start_ms": 36100,
+          "end_ms": 36360
+        },
+        {
+          "word": "and",
+          "start_ms": 36360,
+          "end_ms": 36640
+        },
+        {
+          "word": "revelry—who",
+          "start_ms": 36640,
+          "end_ms": 37740
+        },
+        {
+          "word": "had",
+          "start_ms": 37740,
+          "end_ms": 37800
+        },
+        {
+          "word": "fallen",
+          "start_ms": 37800,
+          "end_ms": 38080
+        },
+        {
+          "word": "asleep",
+          "start_ms": 38080,
+          "end_ms": 38400
+        },
+        {
+          "word": "drunk",
+          "start_ms": 38400,
+          "end_ms": 38780
+        },
+        {
+          "word": "among",
+          "start_ms": 38780,
+          "end_ms": 39200
+        },
+        {
+          "word": "the",
+          "start_ms": 39200,
+          "end_ms": 39360
+        },
+        {
+          "word": "king's",
+          "start_ms": 39360,
+          "end_ms": 39700
+        },
+        {
+          "word": "roses.",
+          "start_ms": 39700,
+          "end_ms": 40300
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Treating the old visitor with generous hospitality for ten festive days, Midas returned him safely to Dionysus.",
+      "start_ms": 41220,
+      "end_ms": 47840,
+      "words": [
+        {
+          "word": "Treating",
+          "start_ms": 41220,
+          "end_ms": 41520
+        },
+        {
+          "word": "the",
+          "start_ms": 41520,
+          "end_ms": 41620
+        },
+        {
+          "word": "old",
+          "start_ms": 41620,
+          "end_ms": 41760
+        },
+        {
+          "word": "visitor",
+          "start_ms": 41760,
+          "end_ms": 42040
+        },
+        {
+          "word": "with",
+          "start_ms": 42040,
+          "end_ms": 42320
+        },
+        {
+          "word": "generous",
+          "start_ms": 42320,
+          "end_ms": 42620
+        },
+        {
+          "word": "hospitality",
+          "start_ms": 42620,
+          "end_ms": 43080
+        },
+        {
+          "word": "for",
+          "start_ms": 43080,
+          "end_ms": 43700
+        },
+        {
+          "word": "ten",
+          "start_ms": 43820,
+          "end_ms": 43920
+        },
+        {
+          "word": "festive",
+          "start_ms": 43920,
+          "end_ms": 44320
+        },
+        {
+          "word": "days,",
+          "start_ms": 44320,
+          "end_ms": 44940
+        },
+        {
+          "word": "Midas",
+          "start_ms": 45300,
+          "end_ms": 45620
+        },
+        {
+          "word": "returned",
+          "start_ms": 45620,
+          "end_ms": 45880
+        },
+        {
+          "word": "him",
+          "start_ms": 45880,
+          "end_ms": 46240
+        },
+        {
+          "word": "safely",
+          "start_ms": 46240,
+          "end_ms": 46580
+        },
+        {
+          "word": "to",
+          "start_ms": 46580,
+          "end_ms": 46940
+        },
+        {
+          "word": "Dionysus.",
+          "start_ms": 46940,
+          "end_ms": 47840
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Delighted, Dionysus offered Midas any single wish he desired.",
+      "start_ms": 48880,
+      "end_ms": 53040,
+      "words": [
+        {
+          "word": "Delighted,",
+          "start_ms": 48880,
+          "end_ms": 49460
+        },
+        {
+          "word": "Dionysus",
+          "start_ms": 49820,
+          "end_ms": 50380
+        },
+        {
+          "word": "offered",
+          "start_ms": 50380,
+          "end_ms": 50760
+        },
+        {
+          "word": "Midas",
+          "start_ms": 50760,
+          "end_ms": 51240
+        },
+        {
+          "word": "any",
+          "start_ms": 51240,
+          "end_ms": 51500
+        },
+        {
+          "word": "single",
+          "start_ms": 51500,
+          "end_ms": 52120
+        },
+        {
+          "word": "wish",
+          "start_ms": 52120,
+          "end_ms": 52380
+        },
+        {
+          "word": "he",
+          "start_ms": 52380,
+          "end_ms": 52640
+        },
+        {
+          "word": "desired.",
+          "start_ms": 52640,
+          "end_ms": 53040
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Midas did not hesitate for a heartbeat: 'Grant that whatever my body touches may turn immediately into gleaming yellow gold!'",
+      "start_ms": 54100,
+      "end_ms": 64760,
+      "words": [
+        {
+          "word": "Midas",
+          "start_ms": 54100,
+          "end_ms": 54500
+        },
+        {
+          "word": "did",
+          "start_ms": 54500,
+          "end_ms": 54660
+        },
+        {
+          "word": "not",
+          "start_ms": 54660,
+          "end_ms": 54900
+        },
+        {
+          "word": "hesitate",
+          "start_ms": 54900,
+          "end_ms": 55380
+        },
+        {
+          "word": "for",
+          "start_ms": 55380,
+          "end_ms": 55700
+        },
+        {
+          "word": "a",
+          "start_ms": 55700,
+          "end_ms": 55820
+        },
+        {
+          "word": "heartbeat:",
+          "start_ms": 55820,
+          "end_ms": 56300
+        },
+        {
+          "word": "'Grant",
+          "start_ms": 57320,
+          "end_ms": 57540
+        },
+        {
+          "word": "that",
+          "start_ms": 57540,
+          "end_ms": 57940
+        },
+        {
+          "word": "whatever",
+          "start_ms": 57940,
+          "end_ms": 58140
+        },
+        {
+          "word": "my",
+          "start_ms": 58140,
+          "end_ms": 58620
+        },
+        {
+          "word": "body",
+          "start_ms": 58620,
+          "end_ms": 58820
+        },
+        {
+          "word": "touches",
+          "start_ms": 58820,
+          "end_ms": 59340
+        },
+        {
+          "word": "may",
+          "start_ms": 59380,
+          "end_ms": 59900
+        },
+        {
+          "word": "turn",
+          "start_ms": 59900,
+          "end_ms": 60180
+        },
+        {
+          "word": "immediately",
+          "start_ms": 60180,
+          "end_ms": 60840
+        },
+        {
+          "word": "into",
+          "start_ms": 60840,
+          "end_ms": 61460
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 61460,
+          "end_ms": 62080
+        },
+        {
+          "word": "yellow",
+          "start_ms": 62080,
+          "end_ms": 62520
+        },
+        {
+          "word": "gold!'",
+          "start_ms": 62520,
+          "end_ms": 64760
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Dionysus sighed slightly—knowing a trap when he heard one—yet kept his divine word.",
+      "start_ms": 64760,
+      "end_ms": 69800,
+      "words": [
+        {
+          "word": "Dionysus",
+          "start_ms": 64760,
+          "end_ms": 65260
+        },
+        {
+          "word": "sighed",
+          "start_ms": 65260,
+          "end_ms": 65600
+        },
+        {
+          "word": "slightly—knowing",
+          "start_ms": 65600,
+          "end_ms": 66920
+        },
+        {
+          "word": "a",
+          "start_ms": 66920,
+          "end_ms": 66980
+        },
+        {
+          "word": "trap",
+          "start_ms": 66980,
+          "end_ms": 67200
+        },
+        {
+          "word": "when",
+          "start_ms": 67200,
+          "end_ms": 67460
+        },
+        {
+          "word": "he",
+          "start_ms": 67460,
+          "end_ms": 67560
+        },
+        {
+          "word": "heard",
+          "start_ms": 67560,
+          "end_ms": 67740
+        },
+        {
+          "word": "one—yet",
+          "start_ms": 67740,
+          "end_ms": 68520
+        },
+        {
+          "word": "kept",
+          "start_ms": 68520,
+          "end_ms": 68860
+        },
+        {
+          "word": "his",
+          "start_ms": 68860,
+          "end_ms": 69100
+        },
+        {
+          "word": "divine",
+          "start_ms": 69100,
+          "end_ms": 69320
+        },
+        {
+          "word": "word.",
+          "start_ms": 69320,
+          "end_ms": 69800
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "At first, Midas felt dizzy with triumph.",
+      "start_ms": 70740,
+      "end_ms": 74050,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 70740,
+          "end_ms": 71160
+        },
+        {
+          "word": "first,",
+          "start_ms": 71160,
+          "end_ms": 71680
+        },
+        {
+          "word": "Midas",
+          "start_ms": 71880,
+          "end_ms": 72100
+        },
+        {
+          "word": "felt",
+          "start_ms": 72100,
+          "end_ms": 72320
+        },
+        {
+          "word": "dizzy",
+          "start_ms": 72320,
+          "end_ms": 72860
+        },
+        {
+          "word": "with",
+          "start_ms": 72860,
+          "end_ms": 73000
+        },
+        {
+          "word": "triumph.",
+          "start_ms": 73000,
+          "end_ms": 74050
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Stepping outside, he snapped a green oak twig—instant heavy gold!",
+      "start_ms": 74160,
+      "end_ms": 78640,
+      "words": [
+        {
+          "word": "Stepping",
+          "start_ms": 74160,
+          "end_ms": 74400
+        },
+        {
+          "word": "outside,",
+          "start_ms": 74400,
+          "end_ms": 75020
+        },
+        {
+          "word": "he",
+          "start_ms": 75280,
+          "end_ms": 75300
+        },
+        {
+          "word": "snapped",
+          "start_ms": 75360,
+          "end_ms": 75580
+        },
+        {
+          "word": "a",
+          "start_ms": 75580,
+          "end_ms": 75820
+        },
+        {
+          "word": "green",
+          "start_ms": 75940,
+          "end_ms": 76100
+        },
+        {
+          "word": "oak",
+          "start_ms": 76100,
+          "end_ms": 76440
+        },
+        {
+          "word": "twig—instant",
+          "start_ms": 76440,
+          "end_ms": 77740
+        },
+        {
+          "word": "heavy",
+          "start_ms": 78000,
+          "end_ms": 78100
+        },
+        {
+          "word": "gold!",
+          "start_ms": 78100,
+          "end_ms": 78640
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "He picked up a rough grey pebble—pure solid bullion!",
+      "start_ms": 79440,
+      "end_ms": 82430,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 79440,
+          "end_ms": 79460
+        },
+        {
+          "word": "picked",
+          "start_ms": 79460,
+          "end_ms": 79580
+        },
+        {
+          "word": "up",
+          "start_ms": 79700,
+          "end_ms": 79800
+        },
+        {
+          "word": "a",
+          "start_ms": 79800,
+          "end_ms": 79920
+        },
+        {
+          "word": "rough",
+          "start_ms": 79920,
+          "end_ms": 80100
+        },
+        {
+          "word": "grey",
+          "start_ms": 80100,
+          "end_ms": 80360
+        },
+        {
+          "word": "pebble—pure",
+          "start_ms": 80360,
+          "end_ms": 81540
+        },
+        {
+          "word": "solid",
+          "start_ms": 81540,
+          "end_ms": 81980
+        },
+        {
+          "word": "bullion!",
+          "start_ms": 81980,
+          "end_ms": 82430
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "He touched an apple on a branch, a stone pillar, even the palace doorpost, laughing wildly as his courtyard blazed with blinding metallic brilliance.",
+      "start_ms": 83120,
+      "end_ms": 92760,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 83120,
+          "end_ms": 83140
+        },
+        {
+          "word": "touched",
+          "start_ms": 83140,
+          "end_ms": 83320
+        },
+        {
+          "word": "an",
+          "start_ms": 83320,
+          "end_ms": 83540
+        },
+        {
+          "word": "apple",
+          "start_ms": 83540,
+          "end_ms": 83800
+        },
+        {
+          "word": "on",
+          "start_ms": 83800,
+          "end_ms": 84020
+        },
+        {
+          "word": "a",
+          "start_ms": 84020,
+          "end_ms": 84100
+        },
+        {
+          "word": "branch,",
+          "start_ms": 84100,
+          "end_ms": 84650
+        },
+        {
+          "word": "a",
+          "start_ms": 84800,
+          "end_ms": 84900
+        },
+        {
+          "word": "stone",
+          "start_ms": 84900,
+          "end_ms": 85100
+        },
+        {
+          "word": "pillar,",
+          "start_ms": 85100,
+          "end_ms": 85600
+        },
+        {
+          "word": "even",
+          "start_ms": 85940,
+          "end_ms": 86080
+        },
+        {
+          "word": "the",
+          "start_ms": 86080,
+          "end_ms": 86200
+        },
+        {
+          "word": "palace",
+          "start_ms": 86200,
+          "end_ms": 86520
+        },
+        {
+          "word": "doorpost,",
+          "start_ms": 86520,
+          "end_ms": 87320
+        },
+        {
+          "word": "laughing",
+          "start_ms": 87780,
+          "end_ms": 88040
+        },
+        {
+          "word": "wildly",
+          "start_ms": 88040,
+          "end_ms": 88420
+        },
+        {
+          "word": "as",
+          "start_ms": 88980,
+          "end_ms": 89080
+        },
+        {
+          "word": "his",
+          "start_ms": 89080,
+          "end_ms": 89220
+        },
+        {
+          "word": "courtyard",
+          "start_ms": 89220,
+          "end_ms": 89580
+        },
+        {
+          "word": "blazed",
+          "start_ms": 89580,
+          "end_ms": 90440
+        },
+        {
+          "word": "with",
+          "start_ms": 90440,
+          "end_ms": 90720
+        },
+        {
+          "word": "blinding",
+          "start_ms": 90720,
+          "end_ms": 91300
+        },
+        {
+          "word": "metallic",
+          "start_ms": 91300,
+          "end_ms": 91820
+        },
+        {
+          "word": "brilliance.",
+          "start_ms": 91820,
+          "end_ms": 92760
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Then lunchtime arrived—and the fairy tale turned swiftly into a horror story.",
+      "start_ms": 94160,
+      "end_ms": 98900,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 94160,
+          "end_ms": 94300
+        },
+        {
+          "word": "lunchtime",
+          "start_ms": 94300,
+          "end_ms": 95120
+        },
+        {
+          "word": "arrived—and",
+          "start_ms": 96180,
+          "end_ms": 96280
+        },
+        {
+          "word": "the",
+          "start_ms": 96280,
+          "end_ms": 96380
+        },
+        {
+          "word": "fairy",
+          "start_ms": 96380,
+          "end_ms": 96540
+        },
+        {
+          "word": "tale",
+          "start_ms": 96540,
+          "end_ms": 96900
+        },
+        {
+          "word": "turned",
+          "start_ms": 96900,
+          "end_ms": 97220
+        },
+        {
+          "word": "swiftly",
+          "start_ms": 97220,
+          "end_ms": 97580
+        },
+        {
+          "word": "into",
+          "start_ms": 97580,
+          "end_ms": 98280
+        },
+        {
+          "word": "a",
+          "start_ms": 98300,
+          "end_ms": 98400
+        },
+        {
+          "word": "horror",
+          "start_ms": 98400,
+          "end_ms": 98580
+        },
+        {
+          "word": "story.",
+          "start_ms": 98580,
+          "end_ms": 98900
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Seated happily before a lavish feast, Midas lifted a warm piece of bread to his lips; the moment it brushed his teeth, it hardened into a cold slab of metal.",
+      "start_ms": 100500,
+      "end_ms": 110180,
+      "words": [
+        {
+          "word": "Seated",
+          "start_ms": 100500,
+          "end_ms": 100700
+        },
+        {
+          "word": "happily",
+          "start_ms": 100700,
+          "end_ms": 100940
+        },
+        {
+          "word": "before",
+          "start_ms": 100940,
+          "end_ms": 101440
+        },
+        {
+          "word": "a",
+          "start_ms": 101440,
+          "end_ms": 101640
+        },
+        {
+          "word": "lavish",
+          "start_ms": 101640,
+          "end_ms": 101880
+        },
+        {
+          "word": "feast,",
+          "start_ms": 101880,
+          "end_ms": 102440
+        },
+        {
+          "word": "Midas",
+          "start_ms": 102920,
+          "end_ms": 103220
+        },
+        {
+          "word": "lifted",
+          "start_ms": 103220,
+          "end_ms": 103400
+        },
+        {
+          "word": "a",
+          "start_ms": 103400,
+          "end_ms": 103700
+        },
+        {
+          "word": "warm",
+          "start_ms": 103700,
+          "end_ms": 103940
+        },
+        {
+          "word": "piece",
+          "start_ms": 103940,
+          "end_ms": 104260
+        },
+        {
+          "word": "of",
+          "start_ms": 104260,
+          "end_ms": 104420
+        },
+        {
+          "word": "bread",
+          "start_ms": 104420,
+          "end_ms": 104620
+        },
+        {
+          "word": "to",
+          "start_ms": 104620,
+          "end_ms": 104880
+        },
+        {
+          "word": "his",
+          "start_ms": 104880,
+          "end_ms": 104980
+        },
+        {
+          "word": "lips;",
+          "start_ms": 105090,
+          "end_ms": 105840
+        },
+        {
+          "word": "the",
+          "start_ms": 105860,
+          "end_ms": 105960
+        },
+        {
+          "word": "moment",
+          "start_ms": 105960,
+          "end_ms": 106200
+        },
+        {
+          "word": "it",
+          "start_ms": 106200,
+          "end_ms": 106520
+        },
+        {
+          "word": "brushed",
+          "start_ms": 106620,
+          "end_ms": 106720
+        },
+        {
+          "word": "his",
+          "start_ms": 106720,
+          "end_ms": 107020
+        },
+        {
+          "word": "teeth,",
+          "start_ms": 107020,
+          "end_ms": 107460
+        },
+        {
+          "word": "it",
+          "start_ms": 107800,
+          "end_ms": 107900
+        },
+        {
+          "word": "hardened",
+          "start_ms": 108040,
+          "end_ms": 108180
+        },
+        {
+          "word": "into",
+          "start_ms": 108180,
+          "end_ms": 108700
+        },
+        {
+          "word": "a",
+          "start_ms": 108700,
+          "end_ms": 108820
+        },
+        {
+          "word": "cold",
+          "start_ms": 108920,
+          "end_ms": 109120
+        },
+        {
+          "word": "slab",
+          "start_ms": 109120,
+          "end_ms": 109620
+        },
+        {
+          "word": "of",
+          "start_ms": 109620,
+          "end_ms": 109920
+        },
+        {
+          "word": "metal.",
+          "start_ms": 109920,
+          "end_ms": 110180
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "He reached for roast meat—clink, solid gold.",
+      "start_ms": 111160,
+      "end_ms": 114580,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 111160,
+          "end_ms": 111220
+        },
+        {
+          "word": "reached",
+          "start_ms": 111220,
+          "end_ms": 111400
+        },
+        {
+          "word": "for",
+          "start_ms": 111400,
+          "end_ms": 111700
+        },
+        {
+          "word": "roast",
+          "start_ms": 111700,
+          "end_ms": 111880
+        },
+        {
+          "word": "meat—clink,",
+          "start_ms": 111880,
+          "end_ms": 112330
+        },
+        {
+          "word": "solid",
+          "start_ms": 113940,
+          "end_ms": 114200
+        },
+        {
+          "word": "gold.",
+          "start_ms": 114200,
+          "end_ms": 114580
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Terrified and parched, he raised a goblet of chilled wine—and choked as liquid gold froze stiff across his tongue.",
+      "start_ms": 115920,
+      "end_ms": 124280,
+      "words": [
+        {
+          "word": "Terrified",
+          "start_ms": 115920,
+          "end_ms": 116340
+        },
+        {
+          "word": "and",
+          "start_ms": 116380,
+          "end_ms": 116480
+        },
+        {
+          "word": "parched,",
+          "start_ms": 116480,
+          "end_ms": 117300
+        },
+        {
+          "word": "he",
+          "start_ms": 117320,
+          "end_ms": 117340
+        },
+        {
+          "word": "raised",
+          "start_ms": 117320,
+          "end_ms": 117500
+        },
+        {
+          "word": "a",
+          "start_ms": 117500,
+          "end_ms": 117680
+        },
+        {
+          "word": "goblet",
+          "start_ms": 117680,
+          "end_ms": 118160
+        },
+        {
+          "word": "of",
+          "start_ms": 118160,
+          "end_ms": 118180
+        },
+        {
+          "word": "chilled",
+          "start_ms": 118160,
+          "end_ms": 118520
+        },
+        {
+          "word": "wine—and",
+          "start_ms": 118520,
+          "end_ms": 119840
+        },
+        {
+          "word": "choked",
+          "start_ms": 119840,
+          "end_ms": 120200
+        },
+        {
+          "word": "as",
+          "start_ms": 120200,
+          "end_ms": 120840
+        },
+        {
+          "word": "liquid",
+          "start_ms": 120840,
+          "end_ms": 121080
+        },
+        {
+          "word": "gold",
+          "start_ms": 121080,
+          "end_ms": 121560
+        },
+        {
+          "word": "froze",
+          "start_ms": 121560,
+          "end_ms": 121900
+        },
+        {
+          "word": "stiff",
+          "start_ms": 121900,
+          "end_ms": 122480
+        },
+        {
+          "word": "across",
+          "start_ms": 122480,
+          "end_ms": 122860
+        },
+        {
+          "word": "his",
+          "start_ms": 122860,
+          "end_ms": 123080
+        },
+        {
+          "word": "tongue.",
+          "start_ms": 123080,
+          "end_ms": 124280
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "In later popular retellings, the nightmare cut even deeper: when his beloved young daughter ran into the hall to comfort her weeping father, his embrace turned her warm laughter into a silent, motionless golden statue.",
+      "start_ms": 124760,
+      "end_ms": 138800,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 124760,
+          "end_ms": 124820
+        },
+        {
+          "word": "later",
+          "start_ms": 124820,
+          "end_ms": 125060
+        },
+        {
+          "word": "popular",
+          "start_ms": 125060,
+          "end_ms": 125380
+        },
+        {
+          "word": "retellings,",
+          "start_ms": 125380,
+          "end_ms": 126180
+        },
+        {
+          "word": "the",
+          "start_ms": 126460,
+          "end_ms": 126560
+        },
+        {
+          "word": "nightmare",
+          "start_ms": 126560,
+          "end_ms": 126800
+        },
+        {
+          "word": "cut",
+          "start_ms": 126800,
+          "end_ms": 127200
+        },
+        {
+          "word": "even",
+          "start_ms": 127200,
+          "end_ms": 127500
+        },
+        {
+          "word": "deeper:",
+          "start_ms": 127500,
+          "end_ms": 128020
+        },
+        {
+          "word": "when",
+          "start_ms": 128720,
+          "end_ms": 128800
+        },
+        {
+          "word": "his",
+          "start_ms": 128800,
+          "end_ms": 128940
+        },
+        {
+          "word": "beloved",
+          "start_ms": 128940,
+          "end_ms": 129160
+        },
+        {
+          "word": "young",
+          "start_ms": 129160,
+          "end_ms": 129520
+        },
+        {
+          "word": "daughter",
+          "start_ms": 129520,
+          "end_ms": 129900
+        },
+        {
+          "word": "ran",
+          "start_ms": 129900,
+          "end_ms": 130200
+        },
+        {
+          "word": "into",
+          "start_ms": 130200,
+          "end_ms": 130460
+        },
+        {
+          "word": "the",
+          "start_ms": 130460,
+          "end_ms": 130600
+        },
+        {
+          "word": "hall",
+          "start_ms": 130600,
+          "end_ms": 130820
+        },
+        {
+          "word": "to",
+          "start_ms": 130820,
+          "end_ms": 131020
+        },
+        {
+          "word": "comfort",
+          "start_ms": 131020,
+          "end_ms": 131360
+        },
+        {
+          "word": "her",
+          "start_ms": 131420,
+          "end_ms": 131660
+        },
+        {
+          "word": "weeping",
+          "start_ms": 131660,
+          "end_ms": 131880
+        },
+        {
+          "word": "father,",
+          "start_ms": 131880,
+          "end_ms": 132430
+        },
+        {
+          "word": "his",
+          "start_ms": 132980,
+          "end_ms": 133080
+        },
+        {
+          "word": "embrace",
+          "start_ms": 133080,
+          "end_ms": 133400
+        },
+        {
+          "word": "turned",
+          "start_ms": 133400,
+          "end_ms": 133840
+        },
+        {
+          "word": "her",
+          "start_ms": 133840,
+          "end_ms": 134080
+        },
+        {
+          "word": "warm",
+          "start_ms": 134080,
+          "end_ms": 134320
+        },
+        {
+          "word": "laughter",
+          "start_ms": 134320,
+          "end_ms": 134700
+        },
+        {
+          "word": "into",
+          "start_ms": 134880,
+          "end_ms": 135380
+        },
+        {
+          "word": "a",
+          "start_ms": 135380,
+          "end_ms": 135560
+        },
+        {
+          "word": "silent,",
+          "start_ms": 135560,
+          "end_ms": 136360
+        },
+        {
+          "word": "motionless",
+          "start_ms": 136580,
+          "end_ms": 137100
+        },
+        {
+          "word": "golden",
+          "start_ms": 137280,
+          "end_ms": 137500
+        },
+        {
+          "word": "statue.",
+          "start_ms": 137500,
+          "end_ms": 138800
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Suddenly, the richest man on Earth was starving to death surrounded by priceless metal.",
+      "start_ms": 139600,
+      "end_ms": 144820,
+      "words": [
+        {
+          "word": "Suddenly,",
+          "start_ms": 139600,
+          "end_ms": 139800
+        },
+        {
+          "word": "the",
+          "start_ms": 140140,
+          "end_ms": 140240
+        },
+        {
+          "word": "richest",
+          "start_ms": 140240,
+          "end_ms": 140480
+        },
+        {
+          "word": "man",
+          "start_ms": 140480,
+          "end_ms": 140780
+        },
+        {
+          "word": "on",
+          "start_ms": 140780,
+          "end_ms": 141020
+        },
+        {
+          "word": "Earth",
+          "start_ms": 141020,
+          "end_ms": 141220
+        },
+        {
+          "word": "was",
+          "start_ms": 141740,
+          "end_ms": 141840
+        },
+        {
+          "word": "starving",
+          "start_ms": 141840,
+          "end_ms": 142180
+        },
+        {
+          "word": "to",
+          "start_ms": 142180,
+          "end_ms": 142540
+        },
+        {
+          "word": "death",
+          "start_ms": 142540,
+          "end_ms": 142740
+        },
+        {
+          "word": "surrounded",
+          "start_ms": 142740,
+          "end_ms": 143460
+        },
+        {
+          "word": "by",
+          "start_ms": 143460,
+          "end_ms": 144020
+        },
+        {
+          "word": "priceless",
+          "start_ms": 144180,
+          "end_ms": 144480
+        },
+        {
+          "word": "metal.",
+          "start_ms": 144480,
+          "end_ms": 144820
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Falling to his knees, Midas begged Dionysus to strip away the cursed gift.",
+      "start_ms": 146120,
+      "end_ms": 152260,
+      "words": [
+        {
+          "word": "Falling",
+          "start_ms": 146120,
+          "end_ms": 146160
+        },
+        {
+          "word": "to",
+          "start_ms": 146200,
+          "end_ms": 146520
+        },
+        {
+          "word": "his",
+          "start_ms": 146520,
+          "end_ms": 146720
+        },
+        {
+          "word": "knees,",
+          "start_ms": 146720,
+          "end_ms": 147520
+        },
+        {
+          "word": "Midas",
+          "start_ms": 147960,
+          "end_ms": 148200
+        },
+        {
+          "word": "begged",
+          "start_ms": 148200,
+          "end_ms": 148600
+        },
+        {
+          "word": "Dionysus",
+          "start_ms": 148600,
+          "end_ms": 149720
+        },
+        {
+          "word": "to",
+          "start_ms": 149720,
+          "end_ms": 150040
+        },
+        {
+          "word": "strip",
+          "start_ms": 150040,
+          "end_ms": 150440
+        },
+        {
+          "word": "away",
+          "start_ms": 150440,
+          "end_ms": 150880
+        },
+        {
+          "word": "the",
+          "start_ms": 150880,
+          "end_ms": 151340
+        },
+        {
+          "word": "cursed",
+          "start_ms": 151500,
+          "end_ms": 151740
+        },
+        {
+          "word": "gift.",
+          "start_ms": 151740,
+          "end_ms": 152260
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Mercifully, the god instructed him to walk to the source of the Pactolus River and plunge his head and hands beneath the rushing stream—washing the golden touch off into the riverbed sands (which ancient Greeks said explained why golden flecks still glittered in Pactolus silt).",
+      "start_ms": 153680,
+      "end_ms": 175020,
+      "words": [
+        {
+          "word": "Mercifully,",
+          "start_ms": 153680,
+          "end_ms": 154380
+        },
+        {
+          "word": "the",
+          "start_ms": 154740,
+          "end_ms": 154820
+        },
+        {
+          "word": "god",
+          "start_ms": 154820,
+          "end_ms": 155020
+        },
+        {
+          "word": "instructed",
+          "start_ms": 155020,
+          "end_ms": 155720
+        },
+        {
+          "word": "him",
+          "start_ms": 155920,
+          "end_ms": 156020
+        },
+        {
+          "word": "to",
+          "start_ms": 156020,
+          "end_ms": 156300
+        },
+        {
+          "word": "walk",
+          "start_ms": 156300,
+          "end_ms": 156660
+        },
+        {
+          "word": "to",
+          "start_ms": 156900,
+          "end_ms": 157000
+        },
+        {
+          "word": "the",
+          "start_ms": 157000,
+          "end_ms": 157100
+        },
+        {
+          "word": "source",
+          "start_ms": 157100,
+          "end_ms": 157440
+        },
+        {
+          "word": "of",
+          "start_ms": 157440,
+          "end_ms": 157840
+        },
+        {
+          "word": "the",
+          "start_ms": 157840,
+          "end_ms": 157940
+        },
+        {
+          "word": "Pactolus",
+          "start_ms": 158340,
+          "end_ms": 158600
+        },
+        {
+          "word": "River",
+          "start_ms": 158600,
+          "end_ms": 158820
+        },
+        {
+          "word": "and",
+          "start_ms": 158820,
+          "end_ms": 159640
+        },
+        {
+          "word": "plunge",
+          "start_ms": 159640,
+          "end_ms": 159900
+        },
+        {
+          "word": "his",
+          "start_ms": 159900,
+          "end_ms": 160380
+        },
+        {
+          "word": "head",
+          "start_ms": 160380,
+          "end_ms": 160660
+        },
+        {
+          "word": "and",
+          "start_ms": 160660,
+          "end_ms": 161060
+        },
+        {
+          "word": "hands",
+          "start_ms": 161060,
+          "end_ms": 161400
+        },
+        {
+          "word": "beneath",
+          "start_ms": 161400,
+          "end_ms": 162080
+        },
+        {
+          "word": "the",
+          "start_ms": 162080,
+          "end_ms": 162480
+        },
+        {
+          "word": "rushing",
+          "start_ms": 162480,
+          "end_ms": 162760
+        },
+        {
+          "word": "stream—washing",
+          "start_ms": 163460,
+          "end_ms": 164460
+        },
+        {
+          "word": "the",
+          "start_ms": 164460,
+          "end_ms": 164980
+        },
+        {
+          "word": "golden",
+          "start_ms": 164980,
+          "end_ms": 165320
+        },
+        {
+          "word": "touch",
+          "start_ms": 165320,
+          "end_ms": 165660
+        },
+        {
+          "word": "off",
+          "start_ms": 165660,
+          "end_ms": 166040
+        },
+        {
+          "word": "into",
+          "start_ms": 166040,
+          "end_ms": 166620
+        },
+        {
+          "word": "the",
+          "start_ms": 166620,
+          "end_ms": 167020
+        },
+        {
+          "word": "riverbed",
+          "start_ms": 167020,
+          "end_ms": 167500
+        },
+        {
+          "word": "sands",
+          "start_ms": 167500,
+          "end_ms": 167760
+        },
+        {
+          "word": "(which",
+          "start_ms": 168960,
+          "end_ms": 169060
+        },
+        {
+          "word": "ancient",
+          "start_ms": 169060,
+          "end_ms": 169400
+        },
+        {
+          "word": "Greeks",
+          "start_ms": 169400,
+          "end_ms": 169820
+        },
+        {
+          "word": "said",
+          "start_ms": 169820,
+          "end_ms": 170220
+        },
+        {
+          "word": "explained",
+          "start_ms": 170220,
+          "end_ms": 170940
+        },
+        {
+          "word": "why",
+          "start_ms": 170940,
+          "end_ms": 171520
+        },
+        {
+          "word": "golden",
+          "start_ms": 171520,
+          "end_ms": 171880
+        },
+        {
+          "word": "flecks",
+          "start_ms": 171880,
+          "end_ms": 172480
+        },
+        {
+          "word": "still",
+          "start_ms": 172500,
+          "end_ms": 172960
+        },
+        {
+          "word": "glittered",
+          "start_ms": 172960,
+          "end_ms": 173500
+        },
+        {
+          "word": "in",
+          "start_ms": 173500,
+          "end_ms": 174040
+        },
+        {
+          "word": "Pactolus",
+          "start_ms": 174040,
+          "end_ms": 174700
+        },
+        {
+          "word": "silt).",
+          "start_ms": 174700,
+          "end_ms": 175020
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Midas's myth endures because it punctures a timeless human illusion: confusing the scorecard for the game itself.",
+      "start_ms": 176580,
+      "end_ms": 185120,
+      "words": [
+        {
+          "word": "Midas's",
+          "start_ms": 176580,
+          "end_ms": 176900
+        },
+        {
+          "word": "myth",
+          "start_ms": 176900,
+          "end_ms": 177200
+        },
+        {
+          "word": "endures",
+          "start_ms": 177200,
+          "end_ms": 177820
+        },
+        {
+          "word": "because",
+          "start_ms": 177820,
+          "end_ms": 178340
+        },
+        {
+          "word": "it",
+          "start_ms": 178340,
+          "end_ms": 178500
+        },
+        {
+          "word": "punctures",
+          "start_ms": 178500,
+          "end_ms": 179100
+        },
+        {
+          "word": "a",
+          "start_ms": 179100,
+          "end_ms": 179360
+        },
+        {
+          "word": "timeless",
+          "start_ms": 179600,
+          "end_ms": 179860
+        },
+        {
+          "word": "human",
+          "start_ms": 179860,
+          "end_ms": 180380
+        },
+        {
+          "word": "illusion:",
+          "start_ms": 180970,
+          "end_ms": 182220
+        },
+        {
+          "word": "confusing",
+          "start_ms": 182260,
+          "end_ms": 182340
+        },
+        {
+          "word": "the",
+          "start_ms": 182340,
+          "end_ms": 182760
+        },
+        {
+          "word": "scorecard",
+          "start_ms": 182760,
+          "end_ms": 183480
+        },
+        {
+          "word": "for",
+          "start_ms": 183480,
+          "end_ms": 183980
+        },
+        {
+          "word": "the",
+          "start_ms": 183980,
+          "end_ms": 184080
+        },
+        {
+          "word": "game",
+          "start_ms": 184080,
+          "end_ms": 184400
+        },
+        {
+          "word": "itself.",
+          "start_ms": 184400,
+          "end_ms": 185120
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Gold is useful only because it can be traded for warm bread, cool water, blooming roses, and living hugs—turn everything you touch into wealth, and you erase everything that makes wealth worth having.",
+      "start_ms": 186220,
+      "end_ms": 200780,
+      "words": [
+        {
+          "word": "Gold",
+          "start_ms": 186220,
+          "end_ms": 186400
+        },
+        {
+          "word": "is",
+          "start_ms": 186400,
+          "end_ms": 186800
+        },
+        {
+          "word": "useful",
+          "start_ms": 186800,
+          "end_ms": 187040
+        },
+        {
+          "word": "only",
+          "start_ms": 187040,
+          "end_ms": 187480
+        },
+        {
+          "word": "because",
+          "start_ms": 187480,
+          "end_ms": 187920
+        },
+        {
+          "word": "it",
+          "start_ms": 187920,
+          "end_ms": 188080
+        },
+        {
+          "word": "can",
+          "start_ms": 188080,
+          "end_ms": 188220
+        },
+        {
+          "word": "be",
+          "start_ms": 188220,
+          "end_ms": 188380
+        },
+        {
+          "word": "traded",
+          "start_ms": 188380,
+          "end_ms": 188720
+        },
+        {
+          "word": "for",
+          "start_ms": 188720,
+          "end_ms": 189120
+        },
+        {
+          "word": "warm",
+          "start_ms": 189220,
+          "end_ms": 189380
+        },
+        {
+          "word": "bread,",
+          "start_ms": 189380,
+          "end_ms": 189920
+        },
+        {
+          "word": "cool",
+          "start_ms": 190420,
+          "end_ms": 190540
+        },
+        {
+          "word": "water,",
+          "start_ms": 190540,
+          "end_ms": 191160
+        },
+        {
+          "word": "blooming",
+          "start_ms": 191540,
+          "end_ms": 191880
+        },
+        {
+          "word": "roses,",
+          "start_ms": 191880,
+          "end_ms": 192720
+        },
+        {
+          "word": "and",
+          "start_ms": 192780,
+          "end_ms": 192820
+        },
+        {
+          "word": "living",
+          "start_ms": 192820,
+          "end_ms": 193120
+        },
+        {
+          "word": "hugs—turn",
+          "start_ms": 193120,
+          "end_ms": 194660
+        },
+        {
+          "word": "everything",
+          "start_ms": 194660,
+          "end_ms": 195180
+        },
+        {
+          "word": "you",
+          "start_ms": 195180,
+          "end_ms": 195560
+        },
+        {
+          "word": "touch",
+          "start_ms": 195560,
+          "end_ms": 195820
+        },
+        {
+          "word": "into",
+          "start_ms": 195920,
+          "end_ms": 196240
+        },
+        {
+          "word": "wealth,",
+          "start_ms": 196240,
+          "end_ms": 196780
+        },
+        {
+          "word": "and",
+          "start_ms": 197400,
+          "end_ms": 197500
+        },
+        {
+          "word": "you",
+          "start_ms": 197500,
+          "end_ms": 197640
+        },
+        {
+          "word": "erase",
+          "start_ms": 197640,
+          "end_ms": 197860
+        },
+        {
+          "word": "everything",
+          "start_ms": 197860,
+          "end_ms": 198720
+        },
+        {
+          "word": "that",
+          "start_ms": 198720,
+          "end_ms": 199080
+        },
+        {
+          "word": "makes",
+          "start_ms": 199080,
+          "end_ms": 199360
+        },
+        {
+          "word": "wealth",
+          "start_ms": 199500,
+          "end_ms": 199660
+        },
+        {
+          "word": "worth",
+          "start_ms": 199660,
+          "end_ms": 200300
+        },
+        {
+          "word": "having.",
+          "start_ms": 200300,
+          "end_ms": 200780
+        }
+      ]
+    }
+  ]
+}

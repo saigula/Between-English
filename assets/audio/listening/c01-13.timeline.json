@@ -1,0 +1,4057 @@
+{
+  "article_id": "C01-13",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "136ff008a06cbcd2d884ad137689e3d06e29f2d413fb80172500644b970d28a3",
+  "duration_ms": 291670,
+  "input_lufs": -19.82,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 39,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Did Helen Keller Learn to Communicate?",
+      "start_ms": 0,
+      "end_ms": 1780,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 0,
+          "end_ms": 180
+        },
+        {
+          "word": "Did",
+          "start_ms": 180,
+          "end_ms": 340
+        },
+        {
+          "word": "Helen",
+          "start_ms": 340,
+          "end_ms": 560
+        },
+        {
+          "word": "Keller",
+          "start_ms": 560,
+          "end_ms": 800
+        },
+        {
+          "word": "Learn",
+          "start_ms": 800,
+          "end_ms": 1180
+        },
+        {
+          "word": "to",
+          "start_ms": 1180,
+          "end_ms": 1360
+        },
+        {
+          "word": "Communicate?",
+          "start_ms": 1360,
+          "end_ms": 1780
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In the archives of the Perkins School for the Blind in Massachusetts lies a fragile sheet of paper dated June 1887.",
+      "start_ms": 2960,
+      "end_ms": 9840,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 2960,
+          "end_ms": 2980
+        },
+        {
+          "word": "the",
+          "start_ms": 2960,
+          "end_ms": 3060
+        },
+        {
+          "word": "archives",
+          "start_ms": 3060,
+          "end_ms": 3380
+        },
+        {
+          "word": "of",
+          "start_ms": 3380,
+          "end_ms": 3700
+        },
+        {
+          "word": "the",
+          "start_ms": 3700,
+          "end_ms": 3780
+        },
+        {
+          "word": "Perkins",
+          "start_ms": 3780,
+          "end_ms": 4040
+        },
+        {
+          "word": "School",
+          "start_ms": 4100,
+          "end_ms": 4340
+        },
+        {
+          "word": "for",
+          "start_ms": 4340,
+          "end_ms": 4600
+        },
+        {
+          "word": "the",
+          "start_ms": 4600,
+          "end_ms": 4680
+        },
+        {
+          "word": "Blind",
+          "start_ms": 4680,
+          "end_ms": 4920
+        },
+        {
+          "word": "in",
+          "start_ms": 4920,
+          "end_ms": 5200
+        },
+        {
+          "word": "Massachusetts",
+          "start_ms": 5200,
+          "end_ms": 5640
+        },
+        {
+          "word": "lies",
+          "start_ms": 5750,
+          "end_ms": 6500
+        },
+        {
+          "word": "a",
+          "start_ms": 6500,
+          "end_ms": 6820
+        },
+        {
+          "word": "fragile",
+          "start_ms": 6820,
+          "end_ms": 7040
+        },
+        {
+          "word": "sheet",
+          "start_ms": 7040,
+          "end_ms": 7480
+        },
+        {
+          "word": "of",
+          "start_ms": 7480,
+          "end_ms": 7620
+        },
+        {
+          "word": "paper",
+          "start_ms": 7620,
+          "end_ms": 7900
+        },
+        {
+          "word": "dated",
+          "start_ms": 7940,
+          "end_ms": 8240
+        },
+        {
+          "word": "June",
+          "start_ms": 8240,
+          "end_ms": 8720
+        },
+        {
+          "word": "1887.",
+          "start_ms": 8720,
+          "end_ms": 9840
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "The letters are neat, square, and pencilled along straight grooved lines.",
+      "start_ms": 10700,
+      "end_ms": 15100,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 10700,
+          "end_ms": 10800
+        },
+        {
+          "word": "letters",
+          "start_ms": 10800,
+          "end_ms": 10980
+        },
+        {
+          "word": "are",
+          "start_ms": 10980,
+          "end_ms": 11200
+        },
+        {
+          "word": "neat,",
+          "start_ms": 11200,
+          "end_ms": 11950
+        },
+        {
+          "word": "square,",
+          "start_ms": 12080,
+          "end_ms": 12740
+        },
+        {
+          "word": "and",
+          "start_ms": 12740,
+          "end_ms": 12820
+        },
+        {
+          "word": "pencilled",
+          "start_ms": 12820,
+          "end_ms": 13340
+        },
+        {
+          "word": "along",
+          "start_ms": 13340,
+          "end_ms": 13540
+        },
+        {
+          "word": "straight",
+          "start_ms": 13540,
+          "end_ms": 14040
+        },
+        {
+          "word": "grooved",
+          "start_ms": 14040,
+          "end_ms": 14780
+        },
+        {
+          "word": "lines.",
+          "start_ms": 14780,
+          "end_ms": 15100
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "The writer was Helen Keller—just six years old, and both deaf and blind.",
+      "start_ms": 16180,
+      "end_ms": 20920,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 16180,
+          "end_ms": 16280
+        },
+        {
+          "word": "writer",
+          "start_ms": 16280,
+          "end_ms": 16460
+        },
+        {
+          "word": "was",
+          "start_ms": 16460,
+          "end_ms": 16820
+        },
+        {
+          "word": "Helen",
+          "start_ms": 16820,
+          "end_ms": 17180
+        },
+        {
+          "word": "Keller—just",
+          "start_ms": 18120,
+          "end_ms": 18220
+        },
+        {
+          "word": "six",
+          "start_ms": 18220,
+          "end_ms": 18560
+        },
+        {
+          "word": "years",
+          "start_ms": 18560,
+          "end_ms": 18840
+        },
+        {
+          "word": "old,",
+          "start_ms": 18840,
+          "end_ms": 19240
+        },
+        {
+          "word": "and",
+          "start_ms": 19640,
+          "end_ms": 19720
+        },
+        {
+          "word": "both",
+          "start_ms": 19720,
+          "end_ms": 19900
+        },
+        {
+          "word": "deaf",
+          "start_ms": 19900,
+          "end_ms": 20160
+        },
+        {
+          "word": "and",
+          "start_ms": 20160,
+          "end_ms": 20500
+        },
+        {
+          "word": "blind.",
+          "start_ms": 20500,
+          "end_ms": 20920
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Only a few months earlier, she had still been discovering that a series of finger taps in her palm could stand for a real object in the world.",
+      "start_ms": 21980,
+      "end_ms": 29440,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 21980,
+          "end_ms": 22120
+        },
+        {
+          "word": "a",
+          "start_ms": 22120,
+          "end_ms": 22240
+        },
+        {
+          "word": "few",
+          "start_ms": 22240,
+          "end_ms": 22440
+        },
+        {
+          "word": "months",
+          "start_ms": 22440,
+          "end_ms": 22640
+        },
+        {
+          "word": "earlier,",
+          "start_ms": 22640,
+          "end_ms": 23140
+        },
+        {
+          "word": "she",
+          "start_ms": 23280,
+          "end_ms": 23380
+        },
+        {
+          "word": "had",
+          "start_ms": 23380,
+          "end_ms": 23460
+        },
+        {
+          "word": "still",
+          "start_ms": 23460,
+          "end_ms": 23740
+        },
+        {
+          "word": "been",
+          "start_ms": 23740,
+          "end_ms": 23940
+        },
+        {
+          "word": "discovering",
+          "start_ms": 23940,
+          "end_ms": 24380
+        },
+        {
+          "word": "that",
+          "start_ms": 24380,
+          "end_ms": 24880
+        },
+        {
+          "word": "a",
+          "start_ms": 24880,
+          "end_ms": 24960
+        },
+        {
+          "word": "series",
+          "start_ms": 24960,
+          "end_ms": 25320
+        },
+        {
+          "word": "of",
+          "start_ms": 25320,
+          "end_ms": 25520
+        },
+        {
+          "word": "finger",
+          "start_ms": 25520,
+          "end_ms": 25800
+        },
+        {
+          "word": "taps",
+          "start_ms": 25800,
+          "end_ms": 26140
+        },
+        {
+          "word": "in",
+          "start_ms": 26160,
+          "end_ms": 26420
+        },
+        {
+          "word": "her",
+          "start_ms": 26420,
+          "end_ms": 26480
+        },
+        {
+          "word": "palm",
+          "start_ms": 26480,
+          "end_ms": 26720
+        },
+        {
+          "word": "could",
+          "start_ms": 26720,
+          "end_ms": 27400
+        },
+        {
+          "word": "stand",
+          "start_ms": 27400,
+          "end_ms": 27680
+        },
+        {
+          "word": "for",
+          "start_ms": 27680,
+          "end_ms": 27920
+        },
+        {
+          "word": "a",
+          "start_ms": 27920,
+          "end_ms": 28040
+        },
+        {
+          "word": "real",
+          "start_ms": 28040,
+          "end_ms": 28300
+        },
+        {
+          "word": "object",
+          "start_ms": 28300,
+          "end_ms": 28720
+        },
+        {
+          "word": "in",
+          "start_ms": 28720,
+          "end_ms": 29040
+        },
+        {
+          "word": "the",
+          "start_ms": 29040,
+          "end_ms": 29120
+        },
+        {
+          "word": "world.",
+          "start_ms": 29120,
+          "end_ms": 29440
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Helen grew up in Tuscumbia, Alabama.",
+      "start_ms": 30960,
+      "end_ms": 32840,
+      "words": [
+        {
+          "word": "Helen",
+          "start_ms": 30960,
+          "end_ms": 31000
+        },
+        {
+          "word": "grew",
+          "start_ms": 31000,
+          "end_ms": 31220
+        },
+        {
+          "word": "up",
+          "start_ms": 31220,
+          "end_ms": 31420
+        },
+        {
+          "word": "in",
+          "start_ms": 31420,
+          "end_ms": 31600
+        },
+        {
+          "word": "Tuscumbia,",
+          "start_ms": 31600,
+          "end_ms": 32640
+        },
+        {
+          "word": "Alabama.",
+          "start_ms": 32640,
+          "end_ms": 32840
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "A severe illness at nineteen months old left her unable to see or hear.",
+      "start_ms": 33840,
+      "end_ms": 37400,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 33840,
+          "end_ms": 33860
+        },
+        {
+          "word": "severe",
+          "start_ms": 33840,
+          "end_ms": 34060
+        },
+        {
+          "word": "illness",
+          "start_ms": 34060,
+          "end_ms": 34500
+        },
+        {
+          "word": "at",
+          "start_ms": 34500,
+          "end_ms": 34740
+        },
+        {
+          "word": "nineteen",
+          "start_ms": 34740,
+          "end_ms": 34960
+        },
+        {
+          "word": "months",
+          "start_ms": 34960,
+          "end_ms": 35320
+        },
+        {
+          "word": "old",
+          "start_ms": 35320,
+          "end_ms": 35540
+        },
+        {
+          "word": "left",
+          "start_ms": 35540,
+          "end_ms": 35820
+        },
+        {
+          "word": "her",
+          "start_ms": 35820,
+          "end_ms": 36000
+        },
+        {
+          "word": "unable",
+          "start_ms": 36000,
+          "end_ms": 36300
+        },
+        {
+          "word": "to",
+          "start_ms": 36300,
+          "end_ms": 36560
+        },
+        {
+          "word": "see",
+          "start_ms": 36580,
+          "end_ms": 36780
+        },
+        {
+          "word": "or",
+          "start_ms": 36780,
+          "end_ms": 37080
+        },
+        {
+          "word": "hear.",
+          "start_ms": 37080,
+          "end_ms": 37400
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Even before a teacher ever arrived, she was not locked in total silence; she invented dozens of home signs to make herself understood by her family.",
+      "start_ms": 38560,
+      "end_ms": 46960,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 38560,
+          "end_ms": 38660
+        },
+        {
+          "word": "before",
+          "start_ms": 38660,
+          "end_ms": 38920
+        },
+        {
+          "word": "a",
+          "start_ms": 38920,
+          "end_ms": 39080
+        },
+        {
+          "word": "teacher",
+          "start_ms": 39080,
+          "end_ms": 39340
+        },
+        {
+          "word": "ever",
+          "start_ms": 39340,
+          "end_ms": 39640
+        },
+        {
+          "word": "arrived,",
+          "start_ms": 39640,
+          "end_ms": 40200
+        },
+        {
+          "word": "she",
+          "start_ms": 40560,
+          "end_ms": 40580
+        },
+        {
+          "word": "was",
+          "start_ms": 40580,
+          "end_ms": 40700
+        },
+        {
+          "word": "not",
+          "start_ms": 40700,
+          "end_ms": 40880
+        },
+        {
+          "word": "locked",
+          "start_ms": 40880,
+          "end_ms": 41160
+        },
+        {
+          "word": "in",
+          "start_ms": 41160,
+          "end_ms": 41420
+        },
+        {
+          "word": "total",
+          "start_ms": 41420,
+          "end_ms": 41600
+        },
+        {
+          "word": "silence;",
+          "start_ms": 41600,
+          "end_ms": 42800
+        },
+        {
+          "word": "she",
+          "start_ms": 42920,
+          "end_ms": 43020
+        },
+        {
+          "word": "invented",
+          "start_ms": 43020,
+          "end_ms": 43280
+        },
+        {
+          "word": "dozens",
+          "start_ms": 43280,
+          "end_ms": 43800
+        },
+        {
+          "word": "of",
+          "start_ms": 43800,
+          "end_ms": 44060
+        },
+        {
+          "word": "home",
+          "start_ms": 44060,
+          "end_ms": 44220
+        },
+        {
+          "word": "signs",
+          "start_ms": 44220,
+          "end_ms": 44560
+        },
+        {
+          "word": "to",
+          "start_ms": 44560,
+          "end_ms": 44880
+        },
+        {
+          "word": "make",
+          "start_ms": 44920,
+          "end_ms": 45020
+        },
+        {
+          "word": "herself",
+          "start_ms": 45020,
+          "end_ms": 45260
+        },
+        {
+          "word": "understood",
+          "start_ms": 45260,
+          "end_ms": 45600
+        },
+        {
+          "word": "by",
+          "start_ms": 45600,
+          "end_ms": 46060
+        },
+        {
+          "word": "her",
+          "start_ms": 46060,
+          "end_ms": 46160
+        },
+        {
+          "word": "family.",
+          "start_ms": 46160,
+          "end_ms": 46960
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Pulling someone's hand meant come; pushing meant go; mimicking the motion of turning a freezer handle asked for ice cream.",
+      "start_ms": 47280,
+      "end_ms": 53980,
+      "words": [
+        {
+          "word": "Pulling",
+          "start_ms": 47280,
+          "end_ms": 47460
+        },
+        {
+          "word": "someone's",
+          "start_ms": 47460,
+          "end_ms": 47840
+        },
+        {
+          "word": "hand",
+          "start_ms": 47840,
+          "end_ms": 48080
+        },
+        {
+          "word": "meant",
+          "start_ms": 48080,
+          "end_ms": 48380
+        },
+        {
+          "word": "come;",
+          "start_ms": 48380,
+          "end_ms": 49220
+        },
+        {
+          "word": "pushing",
+          "start_ms": 49300,
+          "end_ms": 49460
+        },
+        {
+          "word": "meant",
+          "start_ms": 49460,
+          "end_ms": 49680
+        },
+        {
+          "word": "go;",
+          "start_ms": 49680,
+          "end_ms": 50680
+        },
+        {
+          "word": "mimicking",
+          "start_ms": 50700,
+          "end_ms": 51040
+        },
+        {
+          "word": "the",
+          "start_ms": 51040,
+          "end_ms": 51260
+        },
+        {
+          "word": "motion",
+          "start_ms": 51260,
+          "end_ms": 51560
+        },
+        {
+          "word": "of",
+          "start_ms": 51560,
+          "end_ms": 51740
+        },
+        {
+          "word": "turning",
+          "start_ms": 51740,
+          "end_ms": 52020
+        },
+        {
+          "word": "a",
+          "start_ms": 52020,
+          "end_ms": 52200
+        },
+        {
+          "word": "freezer",
+          "start_ms": 52200,
+          "end_ms": 52420
+        },
+        {
+          "word": "handle",
+          "start_ms": 52420,
+          "end_ms": 52900
+        },
+        {
+          "word": "asked",
+          "start_ms": 52900,
+          "end_ms": 53240
+        },
+        {
+          "word": "for",
+          "start_ms": 53240,
+          "end_ms": 53480
+        },
+        {
+          "word": "ice",
+          "start_ms": 53480,
+          "end_ms": 53600
+        },
+        {
+          "word": "cream.",
+          "start_ms": 53600,
+          "end_ms": 53980
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "Those gestures worked for basic wants, yet they could not express complex thoughts or questions.",
+      "start_ms": 55440,
+      "end_ms": 60700,
+      "words": [
+        {
+          "word": "Those",
+          "start_ms": 55440,
+          "end_ms": 55540
+        },
+        {
+          "word": "gestures",
+          "start_ms": 55540,
+          "end_ms": 55780
+        },
+        {
+          "word": "worked",
+          "start_ms": 55780,
+          "end_ms": 56120
+        },
+        {
+          "word": "for",
+          "start_ms": 56120,
+          "end_ms": 56400
+        },
+        {
+          "word": "basic",
+          "start_ms": 56400,
+          "end_ms": 56700
+        },
+        {
+          "word": "wants,",
+          "start_ms": 56700,
+          "end_ms": 57400
+        },
+        {
+          "word": "yet",
+          "start_ms": 57820,
+          "end_ms": 57860
+        },
+        {
+          "word": "they",
+          "start_ms": 57860,
+          "end_ms": 58000
+        },
+        {
+          "word": "could",
+          "start_ms": 58000,
+          "end_ms": 58240
+        },
+        {
+          "word": "not",
+          "start_ms": 58240,
+          "end_ms": 58420
+        },
+        {
+          "word": "express",
+          "start_ms": 58420,
+          "end_ms": 58820
+        },
+        {
+          "word": "complex",
+          "start_ms": 58820,
+          "end_ms": 59100
+        },
+        {
+          "word": "thoughts",
+          "start_ms": 59100,
+          "end_ms": 59700
+        },
+        {
+          "word": "or",
+          "start_ms": 59700,
+          "end_ms": 60000
+        },
+        {
+          "word": "questions.",
+          "start_ms": 60000,
+          "end_ms": 60700
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "In March 1887, twenty-year-old Anne Sullivan came from the Perkins School to live with the Keller family.",
+      "start_ms": 61860,
+      "end_ms": 67520,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 61860,
+          "end_ms": 61880
+        },
+        {
+          "word": "March",
+          "start_ms": 61860,
+          "end_ms": 62020
+        },
+        {
+          "word": "1887,",
+          "start_ms": 62020,
+          "end_ms": 62420
+        },
+        {
+          "word": "twenty-year-old",
+          "start_ms": 63600,
+          "end_ms": 64080
+        },
+        {
+          "word": "Anne",
+          "start_ms": 64080,
+          "end_ms": 64340
+        },
+        {
+          "word": "Sullivan",
+          "start_ms": 64340,
+          "end_ms": 64700
+        },
+        {
+          "word": "came",
+          "start_ms": 64700,
+          "end_ms": 65080
+        },
+        {
+          "word": "from",
+          "start_ms": 65080,
+          "end_ms": 65300
+        },
+        {
+          "word": "the",
+          "start_ms": 65300,
+          "end_ms": 65440
+        },
+        {
+          "word": "Perkins",
+          "start_ms": 65440,
+          "end_ms": 65700
+        },
+        {
+          "word": "School",
+          "start_ms": 65700,
+          "end_ms": 66040
+        },
+        {
+          "word": "to",
+          "start_ms": 66040,
+          "end_ms": 66320
+        },
+        {
+          "word": "live",
+          "start_ms": 66340,
+          "end_ms": 66520
+        },
+        {
+          "word": "with",
+          "start_ms": 66520,
+          "end_ms": 66720
+        },
+        {
+          "word": "the",
+          "start_ms": 66720,
+          "end_ms": 66820
+        },
+        {
+          "word": "Keller",
+          "start_ms": 66820,
+          "end_ms": 66980
+        },
+        {
+          "word": "family.",
+          "start_ms": 66980,
+          "end_ms": 67520
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Sullivan began right away with the manual alphabet—spelling words letter by letter directly into Helen's palm.",
+      "start_ms": 68360,
+      "end_ms": 74740,
+      "words": [
+        {
+          "word": "Sullivan",
+          "start_ms": 68360,
+          "end_ms": 68560
+        },
+        {
+          "word": "began",
+          "start_ms": 68560,
+          "end_ms": 68900
+        },
+        {
+          "word": "right",
+          "start_ms": 68900,
+          "end_ms": 69240
+        },
+        {
+          "word": "away",
+          "start_ms": 69240,
+          "end_ms": 69400
+        },
+        {
+          "word": "with",
+          "start_ms": 69400,
+          "end_ms": 69720
+        },
+        {
+          "word": "the",
+          "start_ms": 69720,
+          "end_ms": 69800
+        },
+        {
+          "word": "manual",
+          "start_ms": 69800,
+          "end_ms": 70060
+        },
+        {
+          "word": "alphabet—spelling",
+          "start_ms": 70060,
+          "end_ms": 70860
+        },
+        {
+          "word": "words",
+          "start_ms": 71520,
+          "end_ms": 71740
+        },
+        {
+          "word": "letter",
+          "start_ms": 71740,
+          "end_ms": 72100
+        },
+        {
+          "word": "by",
+          "start_ms": 72100,
+          "end_ms": 72360
+        },
+        {
+          "word": "letter",
+          "start_ms": 72360,
+          "end_ms": 72640
+        },
+        {
+          "word": "directly",
+          "start_ms": 72640,
+          "end_ms": 73060
+        },
+        {
+          "word": "into",
+          "start_ms": 73060,
+          "end_ms": 73480
+        },
+        {
+          "word": "Helen's",
+          "start_ms": 73480,
+          "end_ms": 73840
+        },
+        {
+          "word": "palm.",
+          "start_ms": 73840,
+          "end_ms": 74740
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "She gave Helen a doll and spelled d-o-l-l into her hand.",
+      "start_ms": 75160,
+      "end_ms": 78980,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 75160,
+          "end_ms": 75200
+        },
+        {
+          "word": "gave",
+          "start_ms": 75200,
+          "end_ms": 75340
+        },
+        {
+          "word": "Helen",
+          "start_ms": 75340,
+          "end_ms": 75540
+        },
+        {
+          "word": "a",
+          "start_ms": 75540,
+          "end_ms": 75720
+        },
+        {
+          "word": "doll",
+          "start_ms": 75720,
+          "end_ms": 75940
+        },
+        {
+          "word": "and",
+          "start_ms": 76460,
+          "end_ms": 76560
+        },
+        {
+          "word": "spelled",
+          "start_ms": 76560,
+          "end_ms": 76800
+        },
+        {
+          "word": "d-o-l-l",
+          "start_ms": 76800,
+          "end_ms": 78160
+        },
+        {
+          "word": "into",
+          "start_ms": 78160,
+          "end_ms": 78480
+        },
+        {
+          "word": "her",
+          "start_ms": 78480,
+          "end_ms": 78640
+        },
+        {
+          "word": "hand.",
+          "start_ms": 78640,
+          "end_ms": 78980
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 3,
+      "text": "Helen copied the finger movements smoothly, like a clever game, without yet realising that every object around her had its own name.",
+      "start_ms": 80080,
+      "end_ms": 87080,
+      "words": [
+        {
+          "word": "Helen",
+          "start_ms": 80080,
+          "end_ms": 80200
+        },
+        {
+          "word": "copied",
+          "start_ms": 80200,
+          "end_ms": 80560
+        },
+        {
+          "word": "the",
+          "start_ms": 80560,
+          "end_ms": 80800
+        },
+        {
+          "word": "finger",
+          "start_ms": 80800,
+          "end_ms": 80980
+        },
+        {
+          "word": "movements",
+          "start_ms": 80980,
+          "end_ms": 81300
+        },
+        {
+          "word": "smoothly,",
+          "start_ms": 81300,
+          "end_ms": 82020
+        },
+        {
+          "word": "like",
+          "start_ms": 82080,
+          "end_ms": 82140
+        },
+        {
+          "word": "a",
+          "start_ms": 82140,
+          "end_ms": 82320
+        },
+        {
+          "word": "clever",
+          "start_ms": 82380,
+          "end_ms": 82480
+        },
+        {
+          "word": "game,",
+          "start_ms": 82480,
+          "end_ms": 82930
+        },
+        {
+          "word": "without",
+          "start_ms": 83400,
+          "end_ms": 83540
+        },
+        {
+          "word": "yet",
+          "start_ms": 83540,
+          "end_ms": 83820
+        },
+        {
+          "word": "realising",
+          "start_ms": 83820,
+          "end_ms": 84400
+        },
+        {
+          "word": "that",
+          "start_ms": 84400,
+          "end_ms": 84660
+        },
+        {
+          "word": "every",
+          "start_ms": 84660,
+          "end_ms": 84940
+        },
+        {
+          "word": "object",
+          "start_ms": 84940,
+          "end_ms": 85360
+        },
+        {
+          "word": "around",
+          "start_ms": 85360,
+          "end_ms": 85720
+        },
+        {
+          "word": "her",
+          "start_ms": 85760,
+          "end_ms": 86000
+        },
+        {
+          "word": "had",
+          "start_ms": 86000,
+          "end_ms": 86240
+        },
+        {
+          "word": "its",
+          "start_ms": 86260,
+          "end_ms": 86420
+        },
+        {
+          "word": "own",
+          "start_ms": 86480,
+          "end_ms": 86580
+        },
+        {
+          "word": "name.",
+          "start_ms": 86580,
+          "end_ms": 87080
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Progress was rarely smooth.",
+      "start_ms": 88220,
+      "end_ms": 89680,
+      "words": [
+        {
+          "word": "Progress",
+          "start_ms": 88220,
+          "end_ms": 88440
+        },
+        {
+          "word": "was",
+          "start_ms": 88440,
+          "end_ms": 88740
+        },
+        {
+          "word": "rarely",
+          "start_ms": 88740,
+          "end_ms": 89140
+        },
+        {
+          "word": "smooth.",
+          "start_ms": 89140,
+          "end_ms": 89680
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "In the beginning, Helen could be fiercely frustrated when she wanted something and no one understood her, and Sullivan realised that simply teaching isolated words would not be enough unless Helen had calm focus and clear boundaries.",
+      "start_ms": 90680,
+      "end_ms": 102820,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 90680,
+          "end_ms": 90700
+        },
+        {
+          "word": "the",
+          "start_ms": 90680,
+          "end_ms": 90760
+        },
+        {
+          "word": "beginning,",
+          "start_ms": 90760,
+          "end_ms": 90960
+        },
+        {
+          "word": "Helen",
+          "start_ms": 91400,
+          "end_ms": 91420
+        },
+        {
+          "word": "could",
+          "start_ms": 91420,
+          "end_ms": 91640
+        },
+        {
+          "word": "be",
+          "start_ms": 91640,
+          "end_ms": 91780
+        },
+        {
+          "word": "fiercely",
+          "start_ms": 91780,
+          "end_ms": 92180
+        },
+        {
+          "word": "frustrated",
+          "start_ms": 92180,
+          "end_ms": 92760
+        },
+        {
+          "word": "when",
+          "start_ms": 92760,
+          "end_ms": 93120
+        },
+        {
+          "word": "she",
+          "start_ms": 93120,
+          "end_ms": 93260
+        },
+        {
+          "word": "wanted",
+          "start_ms": 93260,
+          "end_ms": 93440
+        },
+        {
+          "word": "something",
+          "start_ms": 93440,
+          "end_ms": 93820
+        },
+        {
+          "word": "and",
+          "start_ms": 93820,
+          "end_ms": 94080
+        },
+        {
+          "word": "no",
+          "start_ms": 94080,
+          "end_ms": 94300
+        },
+        {
+          "word": "one",
+          "start_ms": 94300,
+          "end_ms": 94460
+        },
+        {
+          "word": "understood",
+          "start_ms": 94460,
+          "end_ms": 94640
+        },
+        {
+          "word": "her,",
+          "start_ms": 94640,
+          "end_ms": 95140
+        },
+        {
+          "word": "and",
+          "start_ms": 95660,
+          "end_ms": 95720
+        },
+        {
+          "word": "Sullivan",
+          "start_ms": 95720,
+          "end_ms": 95980
+        },
+        {
+          "word": "realised",
+          "start_ms": 95980,
+          "end_ms": 96380
+        },
+        {
+          "word": "that",
+          "start_ms": 96380,
+          "end_ms": 96700
+        },
+        {
+          "word": "simply",
+          "start_ms": 96700,
+          "end_ms": 97060
+        },
+        {
+          "word": "teaching",
+          "start_ms": 97060,
+          "end_ms": 97480
+        },
+        {
+          "word": "isolated",
+          "start_ms": 97480,
+          "end_ms": 97860
+        },
+        {
+          "word": "words",
+          "start_ms": 97860,
+          "end_ms": 98500
+        },
+        {
+          "word": "would",
+          "start_ms": 98500,
+          "end_ms": 98780
+        },
+        {
+          "word": "not",
+          "start_ms": 98780,
+          "end_ms": 99060
+        },
+        {
+          "word": "be",
+          "start_ms": 99060,
+          "end_ms": 99240
+        },
+        {
+          "word": "enough",
+          "start_ms": 99240,
+          "end_ms": 99520
+        },
+        {
+          "word": "unless",
+          "start_ms": 99520,
+          "end_ms": 100200
+        },
+        {
+          "word": "Helen",
+          "start_ms": 100200,
+          "end_ms": 100580
+        },
+        {
+          "word": "had",
+          "start_ms": 100580,
+          "end_ms": 100860
+        },
+        {
+          "word": "calm",
+          "start_ms": 100860,
+          "end_ms": 101140
+        },
+        {
+          "word": "focus",
+          "start_ms": 101140,
+          "end_ms": 101660
+        },
+        {
+          "word": "and",
+          "start_ms": 101660,
+          "end_ms": 102000
+        },
+        {
+          "word": "clear",
+          "start_ms": 102000,
+          "end_ms": 102320
+        },
+        {
+          "word": "boundaries.",
+          "start_ms": 102320,
+          "end_ms": 102820
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "With the family's agreement, Sullivan moved Helen for two weeks into a small garden house on the property, away from daily interruptions.",
+      "start_ms": 103920,
+      "end_ms": 110300,
+      "words": [
+        {
+          "word": "With",
+          "start_ms": 103920,
+          "end_ms": 104020
+        },
+        {
+          "word": "the",
+          "start_ms": 104020,
+          "end_ms": 104120
+        },
+        {
+          "word": "family's",
+          "start_ms": 104120,
+          "end_ms": 104480
+        },
+        {
+          "word": "agreement,",
+          "start_ms": 104480,
+          "end_ms": 104900
+        },
+        {
+          "word": "Sullivan",
+          "start_ms": 105280,
+          "end_ms": 105420
+        },
+        {
+          "word": "moved",
+          "start_ms": 105420,
+          "end_ms": 105760
+        },
+        {
+          "word": "Helen",
+          "start_ms": 105760,
+          "end_ms": 106000
+        },
+        {
+          "word": "for",
+          "start_ms": 106000,
+          "end_ms": 106300
+        },
+        {
+          "word": "two",
+          "start_ms": 106300,
+          "end_ms": 106480
+        },
+        {
+          "word": "weeks",
+          "start_ms": 106480,
+          "end_ms": 106700
+        },
+        {
+          "word": "into",
+          "start_ms": 106700,
+          "end_ms": 107020
+        },
+        {
+          "word": "a",
+          "start_ms": 107020,
+          "end_ms": 107140
+        },
+        {
+          "word": "small",
+          "start_ms": 107140,
+          "end_ms": 107380
+        },
+        {
+          "word": "garden",
+          "start_ms": 107380,
+          "end_ms": 107740
+        },
+        {
+          "word": "house",
+          "start_ms": 107740,
+          "end_ms": 108040
+        },
+        {
+          "word": "on",
+          "start_ms": 108040,
+          "end_ms": 108300
+        },
+        {
+          "word": "the",
+          "start_ms": 108300,
+          "end_ms": 108380
+        },
+        {
+          "word": "property,",
+          "start_ms": 108380,
+          "end_ms": 108660
+        },
+        {
+          "word": "away",
+          "start_ms": 109140,
+          "end_ms": 109260
+        },
+        {
+          "word": "from",
+          "start_ms": 109260,
+          "end_ms": 109500
+        },
+        {
+          "word": "daily",
+          "start_ms": 109500,
+          "end_ms": 109700
+        },
+        {
+          "word": "interruptions.",
+          "start_ms": 109700,
+          "end_ms": 110300
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 4,
+      "text": "There, just the two of them lived, ate, and played together, building the trust that made real learning possible.",
+      "start_ms": 111480,
+      "end_ms": 117480,
+      "words": [
+        {
+          "word": "There,",
+          "start_ms": 111480,
+          "end_ms": 111840
+        },
+        {
+          "word": "just",
+          "start_ms": 112180,
+          "end_ms": 112280
+        },
+        {
+          "word": "the",
+          "start_ms": 112280,
+          "end_ms": 112380
+        },
+        {
+          "word": "two",
+          "start_ms": 112380,
+          "end_ms": 112540
+        },
+        {
+          "word": "of",
+          "start_ms": 112540,
+          "end_ms": 112660
+        },
+        {
+          "word": "them",
+          "start_ms": 112660,
+          "end_ms": 112800
+        },
+        {
+          "word": "lived,",
+          "start_ms": 112800,
+          "end_ms": 113150
+        },
+        {
+          "word": "ate,",
+          "start_ms": 113580,
+          "end_ms": 113920
+        },
+        {
+          "word": "and",
+          "start_ms": 113920,
+          "end_ms": 114000
+        },
+        {
+          "word": "played",
+          "start_ms": 114000,
+          "end_ms": 114260
+        },
+        {
+          "word": "together,",
+          "start_ms": 114260,
+          "end_ms": 114720
+        },
+        {
+          "word": "building",
+          "start_ms": 115200,
+          "end_ms": 115380
+        },
+        {
+          "word": "the",
+          "start_ms": 115380,
+          "end_ms": 115540
+        },
+        {
+          "word": "trust",
+          "start_ms": 115540,
+          "end_ms": 115780
+        },
+        {
+          "word": "that",
+          "start_ms": 115780,
+          "end_ms": 116020
+        },
+        {
+          "word": "made",
+          "start_ms": 116020,
+          "end_ms": 116200
+        },
+        {
+          "word": "real",
+          "start_ms": 116200,
+          "end_ms": 116480
+        },
+        {
+          "word": "learning",
+          "start_ms": 116480,
+          "end_ms": 116900
+        },
+        {
+          "word": "possible.",
+          "start_ms": 116900,
+          "end_ms": 117480
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "The breakthrough came a month later at an outdoor water pump.",
+      "start_ms": 118600,
+      "end_ms": 122050,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 118600,
+          "end_ms": 118620
+        },
+        {
+          "word": "breakthrough",
+          "start_ms": 118960,
+          "end_ms": 119160
+        },
+        {
+          "word": "came",
+          "start_ms": 119160,
+          "end_ms": 119680
+        },
+        {
+          "word": "a",
+          "start_ms": 119680,
+          "end_ms": 119860
+        },
+        {
+          "word": "month",
+          "start_ms": 119860,
+          "end_ms": 120020
+        },
+        {
+          "word": "later",
+          "start_ms": 120020,
+          "end_ms": 120320
+        },
+        {
+          "word": "at",
+          "start_ms": 120320,
+          "end_ms": 120800
+        },
+        {
+          "word": "an",
+          "start_ms": 120800,
+          "end_ms": 120900
+        },
+        {
+          "word": "outdoor",
+          "start_ms": 120900,
+          "end_ms": 121120
+        },
+        {
+          "word": "water",
+          "start_ms": 121120,
+          "end_ms": 121500
+        },
+        {
+          "word": "pump.",
+          "start_ms": 121500,
+          "end_ms": 122050
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "Sullivan held one of Helen's hands under the cool rush of water while spelling w-a-t-e-r into the other—slowly at first, then faster.",
+      "start_ms": 122540,
+      "end_ms": 133880,
+      "words": [
+        {
+          "word": "Sullivan",
+          "start_ms": 122540,
+          "end_ms": 122800
+        },
+        {
+          "word": "held",
+          "start_ms": 122800,
+          "end_ms": 123200
+        },
+        {
+          "word": "one",
+          "start_ms": 123200,
+          "end_ms": 123500
+        },
+        {
+          "word": "of",
+          "start_ms": 123500,
+          "end_ms": 123600
+        },
+        {
+          "word": "Helen's",
+          "start_ms": 123600,
+          "end_ms": 124020
+        },
+        {
+          "word": "hands",
+          "start_ms": 124040,
+          "end_ms": 124200
+        },
+        {
+          "word": "under",
+          "start_ms": 124200,
+          "end_ms": 124540
+        },
+        {
+          "word": "the",
+          "start_ms": 124540,
+          "end_ms": 124740
+        },
+        {
+          "word": "cool",
+          "start_ms": 124740,
+          "end_ms": 124980
+        },
+        {
+          "word": "rush",
+          "start_ms": 124980,
+          "end_ms": 125320
+        },
+        {
+          "word": "of",
+          "start_ms": 125320,
+          "end_ms": 125460
+        },
+        {
+          "word": "water",
+          "start_ms": 125460,
+          "end_ms": 125760
+        },
+        {
+          "word": "while",
+          "start_ms": 126140,
+          "end_ms": 126240
+        },
+        {
+          "word": "spelling",
+          "start_ms": 126240,
+          "end_ms": 126500
+        },
+        {
+          "word": "w-a-t-e-r",
+          "start_ms": 126500,
+          "end_ms": 128860
+        },
+        {
+          "word": "into",
+          "start_ms": 128860,
+          "end_ms": 129140
+        },
+        {
+          "word": "the",
+          "start_ms": 129140,
+          "end_ms": 129400
+        },
+        {
+          "word": "other—slowly",
+          "start_ms": 129400,
+          "end_ms": 130820
+        },
+        {
+          "word": "at",
+          "start_ms": 130820,
+          "end_ms": 130920
+        },
+        {
+          "word": "first,",
+          "start_ms": 130920,
+          "end_ms": 131620
+        },
+        {
+          "word": "then",
+          "start_ms": 131720,
+          "end_ms": 131840
+        },
+        {
+          "word": "faster.",
+          "start_ms": 131840,
+          "end_ms": 133880
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 5,
+      "text": "Suddenly, the two sensations clicked together.",
+      "start_ms": 133880,
+      "end_ms": 135760,
+      "words": [
+        {
+          "word": "Suddenly,",
+          "start_ms": 133880,
+          "end_ms": 134080
+        },
+        {
+          "word": "the",
+          "start_ms": 134120,
+          "end_ms": 134140
+        },
+        {
+          "word": "two",
+          "start_ms": 134220,
+          "end_ms": 134320
+        },
+        {
+          "word": "sensations",
+          "start_ms": 134320,
+          "end_ms": 134640
+        },
+        {
+          "word": "clicked",
+          "start_ms": 134640,
+          "end_ms": 135220
+        },
+        {
+          "word": "together.",
+          "start_ms": 135220,
+          "end_ms": 135760
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 5,
+      "text": "The cool liquid flowing over her skin and the five letters tapped into her palm were the same thing.",
+      "start_ms": 136620,
+      "end_ms": 142400,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 136620,
+          "end_ms": 136640
+        },
+        {
+          "word": "cool",
+          "start_ms": 136640,
+          "end_ms": 136840
+        },
+        {
+          "word": "liquid",
+          "start_ms": 136840,
+          "end_ms": 137220
+        },
+        {
+          "word": "flowing",
+          "start_ms": 137220,
+          "end_ms": 137660
+        },
+        {
+          "word": "over",
+          "start_ms": 137660,
+          "end_ms": 138140
+        },
+        {
+          "word": "her",
+          "start_ms": 138140,
+          "end_ms": 138280
+        },
+        {
+          "word": "skin",
+          "start_ms": 138280,
+          "end_ms": 138560
+        },
+        {
+          "word": "and",
+          "start_ms": 138560,
+          "end_ms": 139140
+        },
+        {
+          "word": "the",
+          "start_ms": 139140,
+          "end_ms": 139240
+        },
+        {
+          "word": "five",
+          "start_ms": 139240,
+          "end_ms": 139540
+        },
+        {
+          "word": "letters",
+          "start_ms": 139540,
+          "end_ms": 139840
+        },
+        {
+          "word": "tapped",
+          "start_ms": 139840,
+          "end_ms": 140220
+        },
+        {
+          "word": "into",
+          "start_ms": 140380,
+          "end_ms": 140480
+        },
+        {
+          "word": "her",
+          "start_ms": 140480,
+          "end_ms": 140700
+        },
+        {
+          "word": "palm",
+          "start_ms": 140700,
+          "end_ms": 141000
+        },
+        {
+          "word": "were",
+          "start_ms": 141000,
+          "end_ms": 141360
+        },
+        {
+          "word": "the",
+          "start_ms": 141360,
+          "end_ms": 141540
+        },
+        {
+          "word": "same",
+          "start_ms": 141540,
+          "end_ms": 141900
+        },
+        {
+          "word": "thing.",
+          "start_ms": 141900,
+          "end_ms": 142400
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 5,
+      "text": "That afternoon, Helen pointed to everything within reach—the ground, the pump, her teacher—hungry for names.",
+      "start_ms": 143560,
+      "end_ms": 151440,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 143560,
+          "end_ms": 143580
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 143580,
+          "end_ms": 144200
+        },
+        {
+          "word": "Helen",
+          "start_ms": 144880,
+          "end_ms": 144900
+        },
+        {
+          "word": "pointed",
+          "start_ms": 144900,
+          "end_ms": 145240
+        },
+        {
+          "word": "to",
+          "start_ms": 145240,
+          "end_ms": 145500
+        },
+        {
+          "word": "everything",
+          "start_ms": 145500,
+          "end_ms": 145900
+        },
+        {
+          "word": "within",
+          "start_ms": 145900,
+          "end_ms": 146340
+        },
+        {
+          "word": "reach—the",
+          "start_ms": 146340,
+          "end_ms": 147460
+        },
+        {
+          "word": "ground,",
+          "start_ms": 147460,
+          "end_ms": 148100
+        },
+        {
+          "word": "the",
+          "start_ms": 148420,
+          "end_ms": 148440
+        },
+        {
+          "word": "pump,",
+          "start_ms": 148440,
+          "end_ms": 148840
+        },
+        {
+          "word": "her",
+          "start_ms": 149280,
+          "end_ms": 149360
+        },
+        {
+          "word": "teacher—hungry",
+          "start_ms": 149460,
+          "end_ms": 150820
+        },
+        {
+          "word": "for",
+          "start_ms": 150820,
+          "end_ms": 150980
+        },
+        {
+          "word": "names.",
+          "start_ms": 150980,
+          "end_ms": 151440
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 6,
+      "text": "Once the door opened, Helen moved quickly from single nouns to whole sentences.",
+      "start_ms": 152620,
+      "end_ms": 156740,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 152620,
+          "end_ms": 152720
+        },
+        {
+          "word": "the",
+          "start_ms": 152720,
+          "end_ms": 152900
+        },
+        {
+          "word": "door",
+          "start_ms": 152900,
+          "end_ms": 153060
+        },
+        {
+          "word": "opened,",
+          "start_ms": 153060,
+          "end_ms": 153510
+        },
+        {
+          "word": "Helen",
+          "start_ms": 153880,
+          "end_ms": 154040
+        },
+        {
+          "word": "moved",
+          "start_ms": 154040,
+          "end_ms": 154260
+        },
+        {
+          "word": "quickly",
+          "start_ms": 154260,
+          "end_ms": 154620
+        },
+        {
+          "word": "from",
+          "start_ms": 154620,
+          "end_ms": 155040
+        },
+        {
+          "word": "single",
+          "start_ms": 155040,
+          "end_ms": 155280
+        },
+        {
+          "word": "nouns",
+          "start_ms": 155280,
+          "end_ms": 155840
+        },
+        {
+          "word": "to",
+          "start_ms": 155840,
+          "end_ms": 155960
+        },
+        {
+          "word": "whole",
+          "start_ms": 156040,
+          "end_ms": 156140
+        },
+        {
+          "word": "sentences.",
+          "start_ms": 156140,
+          "end_ms": 156740
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 6,
+      "text": "Sullivan printed words on thick cardboard slips with raised letters, placing them beside chairs, cups, and doors.",
+      "start_ms": 157920,
+      "end_ms": 165030,
+      "words": [
+        {
+          "word": "Sullivan",
+          "start_ms": 157920,
+          "end_ms": 157940
+        },
+        {
+          "word": "printed",
+          "start_ms": 157920,
+          "end_ms": 158420
+        },
+        {
+          "word": "words",
+          "start_ms": 158420,
+          "end_ms": 158660
+        },
+        {
+          "word": "on",
+          "start_ms": 158660,
+          "end_ms": 159020
+        },
+        {
+          "word": "thick",
+          "start_ms": 159380,
+          "end_ms": 159480
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 159480,
+          "end_ms": 159860
+        },
+        {
+          "word": "slips",
+          "start_ms": 159860,
+          "end_ms": 160340
+        },
+        {
+          "word": "with",
+          "start_ms": 160340,
+          "end_ms": 160740
+        },
+        {
+          "word": "raised",
+          "start_ms": 160740,
+          "end_ms": 160940
+        },
+        {
+          "word": "letters,",
+          "start_ms": 160940,
+          "end_ms": 161520
+        },
+        {
+          "word": "placing",
+          "start_ms": 162080,
+          "end_ms": 162220
+        },
+        {
+          "word": "them",
+          "start_ms": 162220,
+          "end_ms": 162420
+        },
+        {
+          "word": "beside",
+          "start_ms": 162420,
+          "end_ms": 162680
+        },
+        {
+          "word": "chairs,",
+          "start_ms": 162680,
+          "end_ms": 163580
+        },
+        {
+          "word": "cups,",
+          "start_ms": 163880,
+          "end_ms": 164340
+        },
+        {
+          "word": "and",
+          "start_ms": 164360,
+          "end_ms": 164380
+        },
+        {
+          "word": "doors.",
+          "start_ms": 164380,
+          "end_ms": 165030
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 6,
+      "text": "Soon Helen was arranging those slips in a wooden frame to build her own sentences—'doll is on bed'—turning reading into something she could physically touch and rearrange.",
+      "start_ms": 165980,
+      "end_ms": 176600,
+      "words": [
+        {
+          "word": "Soon",
+          "start_ms": 165980,
+          "end_ms": 166000
+        },
+        {
+          "word": "Helen",
+          "start_ms": 165980,
+          "end_ms": 166540
+        },
+        {
+          "word": "was",
+          "start_ms": 166540,
+          "end_ms": 166820
+        },
+        {
+          "word": "arranging",
+          "start_ms": 166820,
+          "end_ms": 167160
+        },
+        {
+          "word": "those",
+          "start_ms": 167160,
+          "end_ms": 167540
+        },
+        {
+          "word": "slips",
+          "start_ms": 167540,
+          "end_ms": 167820
+        },
+        {
+          "word": "in",
+          "start_ms": 167820,
+          "end_ms": 168060
+        },
+        {
+          "word": "a",
+          "start_ms": 168060,
+          "end_ms": 168120
+        },
+        {
+          "word": "wooden",
+          "start_ms": 168120,
+          "end_ms": 168300
+        },
+        {
+          "word": "frame",
+          "start_ms": 168300,
+          "end_ms": 168660
+        },
+        {
+          "word": "to",
+          "start_ms": 168660,
+          "end_ms": 168940
+        },
+        {
+          "word": "build",
+          "start_ms": 168960,
+          "end_ms": 169100
+        },
+        {
+          "word": "her",
+          "start_ms": 169100,
+          "end_ms": 169300
+        },
+        {
+          "word": "own",
+          "start_ms": 169300,
+          "end_ms": 169480
+        },
+        {
+          "word": "sentences—'doll",
+          "start_ms": 169480,
+          "end_ms": 171120
+        },
+        {
+          "word": "is",
+          "start_ms": 171120,
+          "end_ms": 171480
+        },
+        {
+          "word": "on",
+          "start_ms": 171480,
+          "end_ms": 171760
+        },
+        {
+          "word": "bed'—turning",
+          "start_ms": 171840,
+          "end_ms": 173120
+        },
+        {
+          "word": "reading",
+          "start_ms": 173120,
+          "end_ms": 173320
+        },
+        {
+          "word": "into",
+          "start_ms": 173320,
+          "end_ms": 173760
+        },
+        {
+          "word": "something",
+          "start_ms": 173760,
+          "end_ms": 174160
+        },
+        {
+          "word": "she",
+          "start_ms": 174160,
+          "end_ms": 174460
+        },
+        {
+          "word": "could",
+          "start_ms": 174460,
+          "end_ms": 174600
+        },
+        {
+          "word": "physically",
+          "start_ms": 174600,
+          "end_ms": 175000
+        },
+        {
+          "word": "touch",
+          "start_ms": 175000,
+          "end_ms": 175480
+        },
+        {
+          "word": "and",
+          "start_ms": 175480,
+          "end_ms": 175820
+        },
+        {
+          "word": "rearrange.",
+          "start_ms": 175820,
+          "end_ms": 176600
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 7,
+      "text": "Her curiosity grew faster than anyone expected.",
+      "start_ms": 177580,
+      "end_ms": 180270,
+      "words": [
+        {
+          "word": "Her",
+          "start_ms": 177580,
+          "end_ms": 177600
+        },
+        {
+          "word": "curiosity",
+          "start_ms": 177580,
+          "end_ms": 178000
+        },
+        {
+          "word": "grew",
+          "start_ms": 178340,
+          "end_ms": 178440
+        },
+        {
+          "word": "faster",
+          "start_ms": 178440,
+          "end_ms": 178780
+        },
+        {
+          "word": "than",
+          "start_ms": 178780,
+          "end_ms": 179080
+        },
+        {
+          "word": "anyone",
+          "start_ms": 179080,
+          "end_ms": 179420
+        },
+        {
+          "word": "expected.",
+          "start_ms": 179420,
+          "end_ms": 180270
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 7,
+      "text": "Once Helen grasped concrete nouns like water, mug, and tree, she began asking harder questions about invisible ideas: what was 'love', and what did 'think' mean?",
+      "start_ms": 180740,
+      "end_ms": 191380,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 180740,
+          "end_ms": 180840
+        },
+        {
+          "word": "Helen",
+          "start_ms": 180840,
+          "end_ms": 181000
+        },
+        {
+          "word": "grasped",
+          "start_ms": 181000,
+          "end_ms": 181320
+        },
+        {
+          "word": "concrete",
+          "start_ms": 181320,
+          "end_ms": 182000
+        },
+        {
+          "word": "nouns",
+          "start_ms": 182000,
+          "end_ms": 182520
+        },
+        {
+          "word": "like",
+          "start_ms": 182520,
+          "end_ms": 182640
+        },
+        {
+          "word": "water,",
+          "start_ms": 182640,
+          "end_ms": 183440
+        },
+        {
+          "word": "mug,",
+          "start_ms": 183640,
+          "end_ms": 184000
+        },
+        {
+          "word": "and",
+          "start_ms": 184040,
+          "end_ms": 184060
+        },
+        {
+          "word": "tree,",
+          "start_ms": 184040,
+          "end_ms": 184460
+        },
+        {
+          "word": "she",
+          "start_ms": 185000,
+          "end_ms": 185020
+        },
+        {
+          "word": "began",
+          "start_ms": 185020,
+          "end_ms": 185220
+        },
+        {
+          "word": "asking",
+          "start_ms": 185220,
+          "end_ms": 185580
+        },
+        {
+          "word": "harder",
+          "start_ms": 185580,
+          "end_ms": 185960
+        },
+        {
+          "word": "questions",
+          "start_ms": 185960,
+          "end_ms": 186400
+        },
+        {
+          "word": "about",
+          "start_ms": 186440,
+          "end_ms": 186760
+        },
+        {
+          "word": "invisible",
+          "start_ms": 186760,
+          "end_ms": 187060
+        },
+        {
+          "word": "ideas:",
+          "start_ms": 187060,
+          "end_ms": 188440
+        },
+        {
+          "word": "what",
+          "start_ms": 188440,
+          "end_ms": 188520
+        },
+        {
+          "word": "was",
+          "start_ms": 188520,
+          "end_ms": 188700
+        },
+        {
+          "word": "'love',",
+          "start_ms": 188700,
+          "end_ms": 189280
+        },
+        {
+          "word": "and",
+          "start_ms": 189420,
+          "end_ms": 189440
+        },
+        {
+          "word": "what",
+          "start_ms": 189440,
+          "end_ms": 190020
+        },
+        {
+          "word": "did",
+          "start_ms": 190020,
+          "end_ms": 190180
+        },
+        {
+          "word": "'think'",
+          "start_ms": 190180,
+          "end_ms": 190780
+        },
+        {
+          "word": "mean?",
+          "start_ms": 191220,
+          "end_ms": 191380
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 7,
+      "text": "Sullivan did not hand her dictionary definitions.",
+      "start_ms": 192480,
+      "end_ms": 194500,
+      "words": [
+        {
+          "word": "Sullivan",
+          "start_ms": 192480,
+          "end_ms": 192680
+        },
+        {
+          "word": "did",
+          "start_ms": 192680,
+          "end_ms": 192980
+        },
+        {
+          "word": "not",
+          "start_ms": 192980,
+          "end_ms": 193220
+        },
+        {
+          "word": "hand",
+          "start_ms": 193220,
+          "end_ms": 193460
+        },
+        {
+          "word": "her",
+          "start_ms": 193460,
+          "end_ms": 193680
+        },
+        {
+          "word": "dictionary",
+          "start_ms": 193680,
+          "end_ms": 193900
+        },
+        {
+          "word": "definitions.",
+          "start_ms": 193900,
+          "end_ms": 194500
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 7,
+      "text": "Instead, she waited for everyday moments—the warmth of sunlight after rain, or Helen pausing with a furrowed brow over a bead pattern—and tapped the word into her hand right when the feeling was real.",
+      "start_ms": 195420,
+      "end_ms": 206780,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 195420,
+          "end_ms": 196000
+        },
+        {
+          "word": "she",
+          "start_ms": 196160,
+          "end_ms": 196180
+        },
+        {
+          "word": "waited",
+          "start_ms": 196160,
+          "end_ms": 196380
+        },
+        {
+          "word": "for",
+          "start_ms": 196380,
+          "end_ms": 196580
+        },
+        {
+          "word": "everyday",
+          "start_ms": 196580,
+          "end_ms": 196880
+        },
+        {
+          "word": "moments—the",
+          "start_ms": 196880,
+          "end_ms": 198080
+        },
+        {
+          "word": "warmth",
+          "start_ms": 198100,
+          "end_ms": 198320
+        },
+        {
+          "word": "of",
+          "start_ms": 198320,
+          "end_ms": 198500
+        },
+        {
+          "word": "sunlight",
+          "start_ms": 198500,
+          "end_ms": 198800
+        },
+        {
+          "word": "after",
+          "start_ms": 199260,
+          "end_ms": 199360
+        },
+        {
+          "word": "rain,",
+          "start_ms": 199360,
+          "end_ms": 199910
+        },
+        {
+          "word": "or",
+          "start_ms": 200240,
+          "end_ms": 200360
+        },
+        {
+          "word": "Helen",
+          "start_ms": 200360,
+          "end_ms": 200560
+        },
+        {
+          "word": "pausing",
+          "start_ms": 200560,
+          "end_ms": 201140
+        },
+        {
+          "word": "with",
+          "start_ms": 201140,
+          "end_ms": 201340
+        },
+        {
+          "word": "a",
+          "start_ms": 201340,
+          "end_ms": 201420
+        },
+        {
+          "word": "furrowed",
+          "start_ms": 201420,
+          "end_ms": 201880
+        },
+        {
+          "word": "brow",
+          "start_ms": 201880,
+          "end_ms": 202100
+        },
+        {
+          "word": "over",
+          "start_ms": 202100,
+          "end_ms": 202460
+        },
+        {
+          "word": "a",
+          "start_ms": 202460,
+          "end_ms": 202600
+        },
+        {
+          "word": "bead",
+          "start_ms": 202600,
+          "end_ms": 202800
+        },
+        {
+          "word": "pattern—and",
+          "start_ms": 202800,
+          "end_ms": 203300
+        },
+        {
+          "word": "tapped",
+          "start_ms": 203800,
+          "end_ms": 204140
+        },
+        {
+          "word": "the",
+          "start_ms": 204140,
+          "end_ms": 204420
+        },
+        {
+          "word": "word",
+          "start_ms": 204420,
+          "end_ms": 204640
+        },
+        {
+          "word": "into",
+          "start_ms": 204640,
+          "end_ms": 204860
+        },
+        {
+          "word": "her",
+          "start_ms": 204860,
+          "end_ms": 205060
+        },
+        {
+          "word": "hand",
+          "start_ms": 205060,
+          "end_ms": 205360
+        },
+        {
+          "word": "right",
+          "start_ms": 205360,
+          "end_ms": 205760
+        },
+        {
+          "word": "when",
+          "start_ms": 205760,
+          "end_ms": 205960
+        },
+        {
+          "word": "the",
+          "start_ms": 205960,
+          "end_ms": 206060
+        },
+        {
+          "word": "feeling",
+          "start_ms": 206060,
+          "end_ms": 206320
+        },
+        {
+          "word": "was",
+          "start_ms": 206320,
+          "end_ms": 206520
+        },
+        {
+          "word": "real.",
+          "start_ms": 206520,
+          "end_ms": 206780
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 8,
+      "text": "Next came Braille—a system of raised dots read with the fingertips—along with a grooved writing board that guided her pencil in straight lines.",
+      "start_ms": 207900,
+      "end_ms": 215820,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 207900,
+          "end_ms": 208000
+        },
+        {
+          "word": "came",
+          "start_ms": 208000,
+          "end_ms": 208420
+        },
+        {
+          "word": "Braille—a",
+          "start_ms": 208420,
+          "end_ms": 209540
+        },
+        {
+          "word": "system",
+          "start_ms": 209540,
+          "end_ms": 209760
+        },
+        {
+          "word": "of",
+          "start_ms": 209760,
+          "end_ms": 210000
+        },
+        {
+          "word": "raised",
+          "start_ms": 210000,
+          "end_ms": 210220
+        },
+        {
+          "word": "dots",
+          "start_ms": 210220,
+          "end_ms": 210580
+        },
+        {
+          "word": "read",
+          "start_ms": 210580,
+          "end_ms": 210900
+        },
+        {
+          "word": "with",
+          "start_ms": 210900,
+          "end_ms": 211120
+        },
+        {
+          "word": "the",
+          "start_ms": 211120,
+          "end_ms": 211220
+        },
+        {
+          "word": "fingertips—along",
+          "start_ms": 211220,
+          "end_ms": 212480
+        },
+        {
+          "word": "with",
+          "start_ms": 212480,
+          "end_ms": 212820
+        },
+        {
+          "word": "a",
+          "start_ms": 212820,
+          "end_ms": 212920
+        },
+        {
+          "word": "grooved",
+          "start_ms": 212920,
+          "end_ms": 213260
+        },
+        {
+          "word": "writing",
+          "start_ms": 213260,
+          "end_ms": 213480
+        },
+        {
+          "word": "board",
+          "start_ms": 213480,
+          "end_ms": 213780
+        },
+        {
+          "word": "that",
+          "start_ms": 213780,
+          "end_ms": 214080
+        },
+        {
+          "word": "guided",
+          "start_ms": 214080,
+          "end_ms": 214380
+        },
+        {
+          "word": "her",
+          "start_ms": 214380,
+          "end_ms": 214640
+        },
+        {
+          "word": "pencil",
+          "start_ms": 214640,
+          "end_ms": 214940
+        },
+        {
+          "word": "in",
+          "start_ms": 214940,
+          "end_ms": 215160
+        },
+        {
+          "word": "straight",
+          "start_ms": 215160,
+          "end_ms": 215400
+        },
+        {
+          "word": "lines.",
+          "start_ms": 215400,
+          "end_ms": 215820
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 8,
+      "text": "That was how, just weeks after the afternoon at the pump, she wrote her first letters to cousins and friends, sending her thoughts to people she could not even touch.",
+      "start_ms": 216720,
+      "end_ms": 225040,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 216720,
+          "end_ms": 216820
+        },
+        {
+          "word": "was",
+          "start_ms": 216820,
+          "end_ms": 216960
+        },
+        {
+          "word": "how,",
+          "start_ms": 216960,
+          "end_ms": 217310
+        },
+        {
+          "word": "just",
+          "start_ms": 217720,
+          "end_ms": 217740
+        },
+        {
+          "word": "weeks",
+          "start_ms": 217720,
+          "end_ms": 218040
+        },
+        {
+          "word": "after",
+          "start_ms": 218040,
+          "end_ms": 218340
+        },
+        {
+          "word": "the",
+          "start_ms": 218340,
+          "end_ms": 218560
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 218560,
+          "end_ms": 218920
+        },
+        {
+          "word": "at",
+          "start_ms": 218920,
+          "end_ms": 219120
+        },
+        {
+          "word": "the",
+          "start_ms": 219120,
+          "end_ms": 219220
+        },
+        {
+          "word": "pump,",
+          "start_ms": 219220,
+          "end_ms": 219560
+        },
+        {
+          "word": "she",
+          "start_ms": 219980,
+          "end_ms": 220000
+        },
+        {
+          "word": "wrote",
+          "start_ms": 220000,
+          "end_ms": 220140
+        },
+        {
+          "word": "her",
+          "start_ms": 220140,
+          "end_ms": 220320
+        },
+        {
+          "word": "first",
+          "start_ms": 220320,
+          "end_ms": 220660
+        },
+        {
+          "word": "letters",
+          "start_ms": 220660,
+          "end_ms": 220920
+        },
+        {
+          "word": "to",
+          "start_ms": 220920,
+          "end_ms": 221240
+        },
+        {
+          "word": "cousins",
+          "start_ms": 221380,
+          "end_ms": 221500
+        },
+        {
+          "word": "and",
+          "start_ms": 221500,
+          "end_ms": 221800
+        },
+        {
+          "word": "friends,",
+          "start_ms": 221800,
+          "end_ms": 222240
+        },
+        {
+          "word": "sending",
+          "start_ms": 222740,
+          "end_ms": 222840
+        },
+        {
+          "word": "her",
+          "start_ms": 222840,
+          "end_ms": 223060
+        },
+        {
+          "word": "thoughts",
+          "start_ms": 223060,
+          "end_ms": 223320
+        },
+        {
+          "word": "to",
+          "start_ms": 223320,
+          "end_ms": 223600
+        },
+        {
+          "word": "people",
+          "start_ms": 223760,
+          "end_ms": 223860
+        },
+        {
+          "word": "she",
+          "start_ms": 223860,
+          "end_ms": 224120
+        },
+        {
+          "word": "could",
+          "start_ms": 224120,
+          "end_ms": 224280
+        },
+        {
+          "word": "not",
+          "start_ms": 224280,
+          "end_ms": 224520
+        },
+        {
+          "word": "even",
+          "start_ms": 224520,
+          "end_ms": 224700
+        },
+        {
+          "word": "touch.",
+          "start_ms": 224700,
+          "end_ms": 225040
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 9,
+      "text": "Years later, Helen went even further and worked tirelessly to learn to speak aloud, placing her fingers gently against a teacher's lips and throat to feel how breath and vibration shaped each sound.",
+      "start_ms": 226220,
+      "end_ms": 237600,
+      "words": [
+        {
+          "word": "Years",
+          "start_ms": 226220,
+          "end_ms": 226320
+        },
+        {
+          "word": "later,",
+          "start_ms": 226320,
+          "end_ms": 226420
+        },
+        {
+          "word": "Helen",
+          "start_ms": 227280,
+          "end_ms": 227300
+        },
+        {
+          "word": "went",
+          "start_ms": 227300,
+          "end_ms": 227560
+        },
+        {
+          "word": "even",
+          "start_ms": 227560,
+          "end_ms": 227840
+        },
+        {
+          "word": "further",
+          "start_ms": 227840,
+          "end_ms": 228160
+        },
+        {
+          "word": "and",
+          "start_ms": 228160,
+          "end_ms": 228700
+        },
+        {
+          "word": "worked",
+          "start_ms": 228700,
+          "end_ms": 228860
+        },
+        {
+          "word": "tirelessly",
+          "start_ms": 228860,
+          "end_ms": 229240
+        },
+        {
+          "word": "to",
+          "start_ms": 229240,
+          "end_ms": 229760
+        },
+        {
+          "word": "learn",
+          "start_ms": 229760,
+          "end_ms": 229960
+        },
+        {
+          "word": "to",
+          "start_ms": 229960,
+          "end_ms": 230100
+        },
+        {
+          "word": "speak",
+          "start_ms": 230100,
+          "end_ms": 230300
+        },
+        {
+          "word": "aloud,",
+          "start_ms": 230300,
+          "end_ms": 230800
+        },
+        {
+          "word": "placing",
+          "start_ms": 231480,
+          "end_ms": 231620
+        },
+        {
+          "word": "her",
+          "start_ms": 231620,
+          "end_ms": 231820
+        },
+        {
+          "word": "fingers",
+          "start_ms": 231820,
+          "end_ms": 232220
+        },
+        {
+          "word": "gently",
+          "start_ms": 232220,
+          "end_ms": 232460
+        },
+        {
+          "word": "against",
+          "start_ms": 232460,
+          "end_ms": 232980
+        },
+        {
+          "word": "a",
+          "start_ms": 232980,
+          "end_ms": 233160
+        },
+        {
+          "word": "teacher's",
+          "start_ms": 233160,
+          "end_ms": 233560
+        },
+        {
+          "word": "lips",
+          "start_ms": 233560,
+          "end_ms": 233780
+        },
+        {
+          "word": "and",
+          "start_ms": 233780,
+          "end_ms": 234100
+        },
+        {
+          "word": "throat",
+          "start_ms": 234100,
+          "end_ms": 234360
+        },
+        {
+          "word": "to",
+          "start_ms": 234360,
+          "end_ms": 234860
+        },
+        {
+          "word": "feel",
+          "start_ms": 234940,
+          "end_ms": 235040
+        },
+        {
+          "word": "how",
+          "start_ms": 235040,
+          "end_ms": 235260
+        },
+        {
+          "word": "breath",
+          "start_ms": 235260,
+          "end_ms": 235620
+        },
+        {
+          "word": "and",
+          "start_ms": 235620,
+          "end_ms": 235900
+        },
+        {
+          "word": "vibration",
+          "start_ms": 235900,
+          "end_ms": 236440
+        },
+        {
+          "word": "shaped",
+          "start_ms": 236440,
+          "end_ms": 236980
+        },
+        {
+          "word": "each",
+          "start_ms": 236980,
+          "end_ms": 237180
+        },
+        {
+          "word": "sound.",
+          "start_ms": 237180,
+          "end_ms": 237600
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 9,
+      "text": "Her spoken voice was never effortless for strangers to follow, so she never gave up manual spelling, Braille, or writing.",
+      "start_ms": 238580,
+      "end_ms": 245840,
+      "words": [
+        {
+          "word": "Her",
+          "start_ms": 238580,
+          "end_ms": 238680
+        },
+        {
+          "word": "spoken",
+          "start_ms": 238680,
+          "end_ms": 238880
+        },
+        {
+          "word": "voice",
+          "start_ms": 238880,
+          "end_ms": 239300
+        },
+        {
+          "word": "was",
+          "start_ms": 239300,
+          "end_ms": 239540
+        },
+        {
+          "word": "never",
+          "start_ms": 239540,
+          "end_ms": 239960
+        },
+        {
+          "word": "effortless",
+          "start_ms": 239960,
+          "end_ms": 240500
+        },
+        {
+          "word": "for",
+          "start_ms": 240500,
+          "end_ms": 240700
+        },
+        {
+          "word": "strangers",
+          "start_ms": 240700,
+          "end_ms": 241000
+        },
+        {
+          "word": "to",
+          "start_ms": 241000,
+          "end_ms": 241260
+        },
+        {
+          "word": "follow,",
+          "start_ms": 241260,
+          "end_ms": 241480
+        },
+        {
+          "word": "so",
+          "start_ms": 241480,
+          "end_ms": 241900
+        },
+        {
+          "word": "she",
+          "start_ms": 241900,
+          "end_ms": 242380
+        },
+        {
+          "word": "never",
+          "start_ms": 242380,
+          "end_ms": 242580
+        },
+        {
+          "word": "gave",
+          "start_ms": 242580,
+          "end_ms": 242880
+        },
+        {
+          "word": "up",
+          "start_ms": 242880,
+          "end_ms": 243060
+        },
+        {
+          "word": "manual",
+          "start_ms": 243060,
+          "end_ms": 243300
+        },
+        {
+          "word": "spelling,",
+          "start_ms": 243300,
+          "end_ms": 244050
+        },
+        {
+          "word": "Braille,",
+          "start_ms": 244260,
+          "end_ms": 244640
+        },
+        {
+          "word": "or",
+          "start_ms": 244680,
+          "end_ms": 244720
+        },
+        {
+          "word": "writing.",
+          "start_ms": 244720,
+          "end_ms": 245840
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 9,
+      "text": "Instead, she built an entire toolkit of ways to reach other minds.",
+      "start_ms": 245840,
+      "end_ms": 249380,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 245840,
+          "end_ms": 246180
+        },
+        {
+          "word": "she",
+          "start_ms": 246600,
+          "end_ms": 246620
+        },
+        {
+          "word": "built",
+          "start_ms": 246620,
+          "end_ms": 246800
+        },
+        {
+          "word": "an",
+          "start_ms": 246800,
+          "end_ms": 246940
+        },
+        {
+          "word": "entire",
+          "start_ms": 246940,
+          "end_ms": 247240
+        },
+        {
+          "word": "toolkit",
+          "start_ms": 247240,
+          "end_ms": 247960
+        },
+        {
+          "word": "of",
+          "start_ms": 247960,
+          "end_ms": 248100
+        },
+        {
+          "word": "ways",
+          "start_ms": 248100,
+          "end_ms": 248280
+        },
+        {
+          "word": "to",
+          "start_ms": 248280,
+          "end_ms": 248560
+        },
+        {
+          "word": "reach",
+          "start_ms": 248560,
+          "end_ms": 248760
+        },
+        {
+          "word": "other",
+          "start_ms": 248760,
+          "end_ms": 248960
+        },
+        {
+          "word": "minds.",
+          "start_ms": 248960,
+          "end_ms": 249380
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 10,
+      "text": "As a young woman, Helen went on to attend Radcliffe College in Massachusetts, with Sullivan sitting beside her in lecture halls and spelling professors' spoken words into her hand at top speed.",
+      "start_ms": 250140,
+      "end_ms": 260820,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 250140,
+          "end_ms": 250240
+        },
+        {
+          "word": "a",
+          "start_ms": 250240,
+          "end_ms": 250320
+        },
+        {
+          "word": "young",
+          "start_ms": 250320,
+          "end_ms": 250500
+        },
+        {
+          "word": "woman,",
+          "start_ms": 250500,
+          "end_ms": 250820
+        },
+        {
+          "word": "Helen",
+          "start_ms": 250820,
+          "end_ms": 251480
+        },
+        {
+          "word": "went",
+          "start_ms": 251480,
+          "end_ms": 251640
+        },
+        {
+          "word": "on",
+          "start_ms": 251640,
+          "end_ms": 251820
+        },
+        {
+          "word": "to",
+          "start_ms": 251920,
+          "end_ms": 252020
+        },
+        {
+          "word": "attend",
+          "start_ms": 252020,
+          "end_ms": 252300
+        },
+        {
+          "word": "Radcliffe",
+          "start_ms": 252300,
+          "end_ms": 252860
+        },
+        {
+          "word": "College",
+          "start_ms": 252860,
+          "end_ms": 253160
+        },
+        {
+          "word": "in",
+          "start_ms": 253160,
+          "end_ms": 253460
+        },
+        {
+          "word": "Massachusetts,",
+          "start_ms": 253460,
+          "end_ms": 254210
+        },
+        {
+          "word": "with",
+          "start_ms": 254700,
+          "end_ms": 254720
+        },
+        {
+          "word": "Sullivan",
+          "start_ms": 254700,
+          "end_ms": 254920
+        },
+        {
+          "word": "sitting",
+          "start_ms": 254920,
+          "end_ms": 255380
+        },
+        {
+          "word": "beside",
+          "start_ms": 255380,
+          "end_ms": 255860
+        },
+        {
+          "word": "her",
+          "start_ms": 255860,
+          "end_ms": 256060
+        },
+        {
+          "word": "in",
+          "start_ms": 256060,
+          "end_ms": 256220
+        },
+        {
+          "word": "lecture",
+          "start_ms": 256220,
+          "end_ms": 256380
+        },
+        {
+          "word": "halls",
+          "start_ms": 256380,
+          "end_ms": 256840
+        },
+        {
+          "word": "and",
+          "start_ms": 256840,
+          "end_ms": 257140
+        },
+        {
+          "word": "spelling",
+          "start_ms": 257140,
+          "end_ms": 257600
+        },
+        {
+          "word": "professors'",
+          "start_ms": 257600,
+          "end_ms": 258560
+        },
+        {
+          "word": "spoken",
+          "start_ms": 258560,
+          "end_ms": 258760
+        },
+        {
+          "word": "words",
+          "start_ms": 258760,
+          "end_ms": 259020
+        },
+        {
+          "word": "into",
+          "start_ms": 259020,
+          "end_ms": 259320
+        },
+        {
+          "word": "her",
+          "start_ms": 259320,
+          "end_ms": 259560
+        },
+        {
+          "word": "hand",
+          "start_ms": 259560,
+          "end_ms": 259800
+        },
+        {
+          "word": "at",
+          "start_ms": 259800,
+          "end_ms": 260040
+        },
+        {
+          "word": "top",
+          "start_ms": 260220,
+          "end_ms": 260360
+        },
+        {
+          "word": "speed.",
+          "start_ms": 260360,
+          "end_ms": 260820
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 10,
+      "text": "In 1904, she graduated with honours, becoming the first deafblind person to earn a Bachelor of Arts degree.",
+      "start_ms": 261800,
+      "end_ms": 267900,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 261800,
+          "end_ms": 261820
+        },
+        {
+          "word": "1904,",
+          "start_ms": 261800,
+          "end_ms": 262900
+        },
+        {
+          "word": "she",
+          "start_ms": 262940,
+          "end_ms": 262960
+        },
+        {
+          "word": "graduated",
+          "start_ms": 262940,
+          "end_ms": 263340
+        },
+        {
+          "word": "with",
+          "start_ms": 263340,
+          "end_ms": 263720
+        },
+        {
+          "word": "honours,",
+          "start_ms": 263720,
+          "end_ms": 264300
+        },
+        {
+          "word": "becoming",
+          "start_ms": 264740,
+          "end_ms": 264900
+        },
+        {
+          "word": "the",
+          "start_ms": 264900,
+          "end_ms": 265120
+        },
+        {
+          "word": "first",
+          "start_ms": 265120,
+          "end_ms": 265360
+        },
+        {
+          "word": "deafblind",
+          "start_ms": 265360,
+          "end_ms": 265880
+        },
+        {
+          "word": "person",
+          "start_ms": 265880,
+          "end_ms": 266200
+        },
+        {
+          "word": "to",
+          "start_ms": 266200,
+          "end_ms": 266520
+        },
+        {
+          "word": "earn",
+          "start_ms": 266520,
+          "end_ms": 266660
+        },
+        {
+          "word": "a",
+          "start_ms": 266660,
+          "end_ms": 266740
+        },
+        {
+          "word": "Bachelor",
+          "start_ms": 266740,
+          "end_ms": 267040
+        },
+        {
+          "word": "of",
+          "start_ms": 267100,
+          "end_ms": 267320
+        },
+        {
+          "word": "Arts",
+          "start_ms": 267320,
+          "end_ms": 267440
+        },
+        {
+          "word": "degree.",
+          "start_ms": 267440,
+          "end_ms": 267900
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 10,
+      "text": "She went on to write books, deliver lectures across the globe, and campaign tirelessly for people with disabilities.",
+      "start_ms": 269640,
+      "end_ms": 275800,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 269640,
+          "end_ms": 269740
+        },
+        {
+          "word": "went",
+          "start_ms": 269740,
+          "end_ms": 269880
+        },
+        {
+          "word": "on",
+          "start_ms": 269880,
+          "end_ms": 270040
+        },
+        {
+          "word": "to",
+          "start_ms": 270040,
+          "end_ms": 270200
+        },
+        {
+          "word": "write",
+          "start_ms": 270200,
+          "end_ms": 270400
+        },
+        {
+          "word": "books,",
+          "start_ms": 270400,
+          "end_ms": 270800
+        },
+        {
+          "word": "deliver",
+          "start_ms": 271260,
+          "end_ms": 271400
+        },
+        {
+          "word": "lectures",
+          "start_ms": 271400,
+          "end_ms": 271800
+        },
+        {
+          "word": "across",
+          "start_ms": 272040,
+          "end_ms": 272140
+        },
+        {
+          "word": "the",
+          "start_ms": 272140,
+          "end_ms": 272420
+        },
+        {
+          "word": "globe,",
+          "start_ms": 272420,
+          "end_ms": 272820
+        },
+        {
+          "word": "and",
+          "start_ms": 273140,
+          "end_ms": 273240
+        },
+        {
+          "word": "campaign",
+          "start_ms": 273240,
+          "end_ms": 273580
+        },
+        {
+          "word": "tirelessly",
+          "start_ms": 273580,
+          "end_ms": 274060
+        },
+        {
+          "word": "for",
+          "start_ms": 274060,
+          "end_ms": 274660
+        },
+        {
+          "word": "people",
+          "start_ms": 274800,
+          "end_ms": 274960
+        },
+        {
+          "word": "with",
+          "start_ms": 274960,
+          "end_ms": 275100
+        },
+        {
+          "word": "disabilities.",
+          "start_ms": 275100,
+          "end_ms": 275800
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 11,
+      "text": "That little 1887 letter at Perkins is barely a few lines long, yet it marks a breathtaking leap: from pulling a hand in a quiet room to sending words across distance, and eventually writing books read around the world.",
+      "start_ms": 276720,
+      "end_ms": 291380,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 276720,
+          "end_ms": 276820
+        },
+        {
+          "word": "little",
+          "start_ms": 276820,
+          "end_ms": 277040
+        },
+        {
+          "word": "1887",
+          "start_ms": 277040,
+          "end_ms": 278360
+        },
+        {
+          "word": "letter",
+          "start_ms": 278360,
+          "end_ms": 278560
+        },
+        {
+          "word": "at",
+          "start_ms": 278560,
+          "end_ms": 278780
+        },
+        {
+          "word": "Perkins",
+          "start_ms": 278780,
+          "end_ms": 278960
+        },
+        {
+          "word": "is",
+          "start_ms": 278960,
+          "end_ms": 279480
+        },
+        {
+          "word": "barely",
+          "start_ms": 279480,
+          "end_ms": 279800
+        },
+        {
+          "word": "a",
+          "start_ms": 279800,
+          "end_ms": 280140
+        },
+        {
+          "word": "few",
+          "start_ms": 280140,
+          "end_ms": 280320
+        },
+        {
+          "word": "lines",
+          "start_ms": 280320,
+          "end_ms": 280560
+        },
+        {
+          "word": "long,",
+          "start_ms": 280560,
+          "end_ms": 281080
+        },
+        {
+          "word": "yet",
+          "start_ms": 281640,
+          "end_ms": 281760
+        },
+        {
+          "word": "it",
+          "start_ms": 281760,
+          "end_ms": 282060
+        },
+        {
+          "word": "marks",
+          "start_ms": 282060,
+          "end_ms": 282240
+        },
+        {
+          "word": "a",
+          "start_ms": 282240,
+          "end_ms": 282560
+        },
+        {
+          "word": "breathtaking",
+          "start_ms": 282560,
+          "end_ms": 283100
+        },
+        {
+          "word": "leap:",
+          "start_ms": 283240,
+          "end_ms": 283480
+        },
+        {
+          "word": "from",
+          "start_ms": 284360,
+          "end_ms": 284420
+        },
+        {
+          "word": "pulling",
+          "start_ms": 284420,
+          "end_ms": 284660
+        },
+        {
+          "word": "a",
+          "start_ms": 284660,
+          "end_ms": 284840
+        },
+        {
+          "word": "hand",
+          "start_ms": 284840,
+          "end_ms": 285120
+        },
+        {
+          "word": "in",
+          "start_ms": 285120,
+          "end_ms": 285340
+        },
+        {
+          "word": "a",
+          "start_ms": 285340,
+          "end_ms": 285400
+        },
+        {
+          "word": "quiet",
+          "start_ms": 285400,
+          "end_ms": 285660
+        },
+        {
+          "word": "room",
+          "start_ms": 285660,
+          "end_ms": 286000
+        },
+        {
+          "word": "to",
+          "start_ms": 286440,
+          "end_ms": 286540
+        },
+        {
+          "word": "sending",
+          "start_ms": 286540,
+          "end_ms": 286780
+        },
+        {
+          "word": "words",
+          "start_ms": 286780,
+          "end_ms": 287180
+        },
+        {
+          "word": "across",
+          "start_ms": 287580,
+          "end_ms": 287680
+        },
+        {
+          "word": "distance,",
+          "start_ms": 287680,
+          "end_ms": 288160
+        },
+        {
+          "word": "and",
+          "start_ms": 288960,
+          "end_ms": 289020
+        },
+        {
+          "word": "eventually",
+          "start_ms": 289020,
+          "end_ms": 289240
+        },
+        {
+          "word": "writing",
+          "start_ms": 289240,
+          "end_ms": 289680
+        },
+        {
+          "word": "books",
+          "start_ms": 289680,
+          "end_ms": 290020
+        },
+        {
+          "word": "read",
+          "start_ms": 290020,
+          "end_ms": 290340
+        },
+        {
+          "word": "around",
+          "start_ms": 290340,
+          "end_ms": 290800
+        },
+        {
+          "word": "the",
+          "start_ms": 290800,
+          "end_ms": 291040
+        },
+        {
+          "word": "world.",
+          "start_ms": 291040,
+          "end_ms": 291380
+        }
+      ]
+    }
+  ]
+}

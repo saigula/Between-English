@@ -1,0 +1,1908 @@
+{
+  "article_id": "C01-20",
+  "voice_name": "Sulafat",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "1a03079d390f3de88c26ca05e7d5629a49b54e90018470d61b4dbdf81fb9a725",
+  "duration_ms": 150390,
+  "input_lufs": -18.24,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 18,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Einstein at the Patent Office",
+      "start_ms": 220,
+      "end_ms": 1680,
+      "words": [
+        {
+          "word": "Einstein",
+          "start_ms": 220,
+          "end_ms": 400
+        },
+        {
+          "word": "at",
+          "start_ms": 400,
+          "end_ms": 1000
+        },
+        {
+          "word": "the",
+          "start_ms": 1000,
+          "end_ms": 1120
+        },
+        {
+          "word": "Patent",
+          "start_ms": 1120,
+          "end_ms": 1340
+        },
+        {
+          "word": "Office",
+          "start_ms": 1340,
+          "end_ms": 1680
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "When we picture Albert Einstein, we usually see a wild-haired professor scribbling equations across a university chalkboard.",
+      "start_ms": 1680,
+      "end_ms": 9860,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 1680,
+          "end_ms": 3040
+        },
+        {
+          "word": "we",
+          "start_ms": 3040,
+          "end_ms": 3200
+        },
+        {
+          "word": "picture",
+          "start_ms": 3200,
+          "end_ms": 3560
+        },
+        {
+          "word": "Albert",
+          "start_ms": 3560,
+          "end_ms": 3920
+        },
+        {
+          "word": "Einstein,",
+          "start_ms": 3920,
+          "end_ms": 4660
+        },
+        {
+          "word": "we",
+          "start_ms": 5060,
+          "end_ms": 5080
+        },
+        {
+          "word": "usually",
+          "start_ms": 5060,
+          "end_ms": 5340
+        },
+        {
+          "word": "see",
+          "start_ms": 5340,
+          "end_ms": 5740
+        },
+        {
+          "word": "a",
+          "start_ms": 5740,
+          "end_ms": 5920
+        },
+        {
+          "word": "wild-haired",
+          "start_ms": 5920,
+          "end_ms": 6640
+        },
+        {
+          "word": "professor",
+          "start_ms": 6640,
+          "end_ms": 7120
+        },
+        {
+          "word": "scribbling",
+          "start_ms": 7120,
+          "end_ms": 7880
+        },
+        {
+          "word": "equations",
+          "start_ms": 7880,
+          "end_ms": 8300
+        },
+        {
+          "word": "across",
+          "start_ms": 8300,
+          "end_ms": 8700
+        },
+        {
+          "word": "a",
+          "start_ms": 8700,
+          "end_ms": 8940
+        },
+        {
+          "word": "university",
+          "start_ms": 8940,
+          "end_ms": 9200
+        },
+        {
+          "word": "chalkboard.",
+          "start_ms": 9200,
+          "end_ms": 9860
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Yet when Einstein wrote the papers that overturned modern physics, he had no university post at all.",
+      "start_ms": 10940,
+      "end_ms": 17220,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 10940,
+          "end_ms": 11040
+        },
+        {
+          "word": "when",
+          "start_ms": 11040,
+          "end_ms": 11320
+        },
+        {
+          "word": "Einstein",
+          "start_ms": 11320,
+          "end_ms": 11720
+        },
+        {
+          "word": "wrote",
+          "start_ms": 11720,
+          "end_ms": 12160
+        },
+        {
+          "word": "the",
+          "start_ms": 12160,
+          "end_ms": 12340
+        },
+        {
+          "word": "papers",
+          "start_ms": 12460,
+          "end_ms": 12660
+        },
+        {
+          "word": "that",
+          "start_ms": 12660,
+          "end_ms": 12920
+        },
+        {
+          "word": "overturned",
+          "start_ms": 13320,
+          "end_ms": 13460
+        },
+        {
+          "word": "modern",
+          "start_ms": 13460,
+          "end_ms": 14080
+        },
+        {
+          "word": "physics,",
+          "start_ms": 14080,
+          "end_ms": 14680
+        },
+        {
+          "word": "he",
+          "start_ms": 15280,
+          "end_ms": 15320
+        },
+        {
+          "word": "had",
+          "start_ms": 15320,
+          "end_ms": 15520
+        },
+        {
+          "word": "no",
+          "start_ms": 15520,
+          "end_ms": 15800
+        },
+        {
+          "word": "university",
+          "start_ms": 15800,
+          "end_ms": 16280
+        },
+        {
+          "word": "post",
+          "start_ms": 16280,
+          "end_ms": 16660
+        },
+        {
+          "word": "at",
+          "start_ms": 16660,
+          "end_ms": 16940
+        },
+        {
+          "word": "all.",
+          "start_ms": 16940,
+          "end_ms": 17220
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "He worked six days a week at a wooden desk in the Swiss Patent Office in Bern.",
+      "start_ms": 17880,
+      "end_ms": 22200,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 17880,
+          "end_ms": 17960
+        },
+        {
+          "word": "worked",
+          "start_ms": 17960,
+          "end_ms": 18100
+        },
+        {
+          "word": "six",
+          "start_ms": 18100,
+          "end_ms": 18420
+        },
+        {
+          "word": "days",
+          "start_ms": 18540,
+          "end_ms": 18740
+        },
+        {
+          "word": "a",
+          "start_ms": 18740,
+          "end_ms": 18900
+        },
+        {
+          "word": "week",
+          "start_ms": 18900,
+          "end_ms": 19080
+        },
+        {
+          "word": "at",
+          "start_ms": 19080,
+          "end_ms": 19420
+        },
+        {
+          "word": "a",
+          "start_ms": 19420,
+          "end_ms": 19500
+        },
+        {
+          "word": "wooden",
+          "start_ms": 19500,
+          "end_ms": 19720
+        },
+        {
+          "word": "desk",
+          "start_ms": 19720,
+          "end_ms": 20100
+        },
+        {
+          "word": "in",
+          "start_ms": 20100,
+          "end_ms": 20380
+        },
+        {
+          "word": "the",
+          "start_ms": 20380,
+          "end_ms": 20500
+        },
+        {
+          "word": "Swiss",
+          "start_ms": 20500,
+          "end_ms": 20720
+        },
+        {
+          "word": "Patent",
+          "start_ms": 20720,
+          "end_ms": 21100
+        },
+        {
+          "word": "Office",
+          "start_ms": 21100,
+          "end_ms": 21580
+        },
+        {
+          "word": "in",
+          "start_ms": 21580,
+          "end_ms": 21820
+        },
+        {
+          "word": "Bern.",
+          "start_ms": 21820,
+          "end_ms": 22200
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "In 1902, after graduating from Zurich with modest prospects and failing to land an academic job, twenty-three-year-old Einstein accepted a post as a Technical Expert, Third Class—thanks to a recommendation from his friend Marcel Grossmann's father.",
+      "start_ms": 23120,
+      "end_ms": 38400,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 23120,
+          "end_ms": 23220
+        },
+        {
+          "word": "1902,",
+          "start_ms": 23220,
+          "end_ms": 24080
+        },
+        {
+          "word": "after",
+          "start_ms": 24480,
+          "end_ms": 24580
+        },
+        {
+          "word": "graduating",
+          "start_ms": 24580,
+          "end_ms": 24980
+        },
+        {
+          "word": "from",
+          "start_ms": 24980,
+          "end_ms": 25320
+        },
+        {
+          "word": "Zurich",
+          "start_ms": 25320,
+          "end_ms": 25540
+        },
+        {
+          "word": "with",
+          "start_ms": 25540,
+          "end_ms": 25920
+        },
+        {
+          "word": "modest",
+          "start_ms": 25920,
+          "end_ms": 26420
+        },
+        {
+          "word": "prospects",
+          "start_ms": 26420,
+          "end_ms": 26920
+        },
+        {
+          "word": "and",
+          "start_ms": 26960,
+          "end_ms": 27400
+        },
+        {
+          "word": "failing",
+          "start_ms": 27400,
+          "end_ms": 27800
+        },
+        {
+          "word": "to",
+          "start_ms": 27800,
+          "end_ms": 28120
+        },
+        {
+          "word": "land",
+          "start_ms": 28120,
+          "end_ms": 28320
+        },
+        {
+          "word": "an",
+          "start_ms": 28320,
+          "end_ms": 28500
+        },
+        {
+          "word": "academic",
+          "start_ms": 28680,
+          "end_ms": 28780
+        },
+        {
+          "word": "job,",
+          "start_ms": 28780,
+          "end_ms": 29460
+        },
+        {
+          "word": "twenty-three-year-old",
+          "start_ms": 30020,
+          "end_ms": 30720
+        },
+        {
+          "word": "Einstein",
+          "start_ms": 30720,
+          "end_ms": 30880
+        },
+        {
+          "word": "accepted",
+          "start_ms": 30880,
+          "end_ms": 31540
+        },
+        {
+          "word": "a",
+          "start_ms": 31540,
+          "end_ms": 31760
+        },
+        {
+          "word": "post",
+          "start_ms": 31760,
+          "end_ms": 32000
+        },
+        {
+          "word": "as",
+          "start_ms": 32000,
+          "end_ms": 32380
+        },
+        {
+          "word": "a",
+          "start_ms": 32380,
+          "end_ms": 32620
+        },
+        {
+          "word": "Technical",
+          "start_ms": 32620,
+          "end_ms": 33040
+        },
+        {
+          "word": "Expert,",
+          "start_ms": 33040,
+          "end_ms": 33990
+        },
+        {
+          "word": "Third",
+          "start_ms": 34180,
+          "end_ms": 34280
+        },
+        {
+          "word": "Class—thanks",
+          "start_ms": 34280,
+          "end_ms": 35400
+        },
+        {
+          "word": "to",
+          "start_ms": 35400,
+          "end_ms": 35580
+        },
+        {
+          "word": "a",
+          "start_ms": 35580,
+          "end_ms": 35680
+        },
+        {
+          "word": "recommendation",
+          "start_ms": 35680,
+          "end_ms": 35960
+        },
+        {
+          "word": "from",
+          "start_ms": 35960,
+          "end_ms": 36500
+        },
+        {
+          "word": "his",
+          "start_ms": 36500,
+          "end_ms": 36700
+        },
+        {
+          "word": "friend",
+          "start_ms": 36700,
+          "end_ms": 36920
+        },
+        {
+          "word": "Marcel",
+          "start_ms": 36920,
+          "end_ms": 37200
+        },
+        {
+          "word": "Grossmann's",
+          "start_ms": 37200,
+          "end_ms": 38020
+        },
+        {
+          "word": "father.",
+          "start_ms": 38020,
+          "end_ms": 38400
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "To many observers, it looked like a quiet dead end.",
+      "start_ms": 39120,
+      "end_ms": 42200,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 39120,
+          "end_ms": 39220
+        },
+        {
+          "word": "many",
+          "start_ms": 39220,
+          "end_ms": 39400
+        },
+        {
+          "word": "observers,",
+          "start_ms": 39400,
+          "end_ms": 39850
+        },
+        {
+          "word": "it",
+          "start_ms": 40320,
+          "end_ms": 40340
+        },
+        {
+          "word": "looked",
+          "start_ms": 40320,
+          "end_ms": 40460
+        },
+        {
+          "word": "like",
+          "start_ms": 40460,
+          "end_ms": 40760
+        },
+        {
+          "word": "a",
+          "start_ms": 40760,
+          "end_ms": 40900
+        },
+        {
+          "word": "quiet",
+          "start_ms": 40900,
+          "end_ms": 41220
+        },
+        {
+          "word": "dead",
+          "start_ms": 41220,
+          "end_ms": 41500
+        },
+        {
+          "word": "end.",
+          "start_ms": 41500,
+          "end_ms": 42200
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Einstein saw it differently.",
+      "start_ms": 43060,
+      "end_ms": 44120,
+      "words": [
+        {
+          "word": "Einstein",
+          "start_ms": 43060,
+          "end_ms": 43080
+        },
+        {
+          "word": "saw",
+          "start_ms": 43060,
+          "end_ms": 43440
+        },
+        {
+          "word": "it",
+          "start_ms": 43440,
+          "end_ms": 43580
+        },
+        {
+          "word": "differently.",
+          "start_ms": 43580,
+          "end_ms": 44120
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "He later called the patent office his 'worldly cloister where I hatched my most beautiful ideas.'",
+      "start_ms": 44780,
+      "end_ms": 50300,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 44780,
+          "end_ms": 44800
+        },
+        {
+          "word": "later",
+          "start_ms": 44780,
+          "end_ms": 45000
+        },
+        {
+          "word": "called",
+          "start_ms": 45000,
+          "end_ms": 45340
+        },
+        {
+          "word": "the",
+          "start_ms": 45340,
+          "end_ms": 45500
+        },
+        {
+          "word": "patent",
+          "start_ms": 45500,
+          "end_ms": 45720
+        },
+        {
+          "word": "office",
+          "start_ms": 45720,
+          "end_ms": 46040
+        },
+        {
+          "word": "his",
+          "start_ms": 46060,
+          "end_ms": 46760
+        },
+        {
+          "word": "'worldly",
+          "start_ms": 46760,
+          "end_ms": 47160
+        },
+        {
+          "word": "cloister",
+          "start_ms": 47160,
+          "end_ms": 47820
+        },
+        {
+          "word": "where",
+          "start_ms": 47860,
+          "end_ms": 48160
+        },
+        {
+          "word": "I",
+          "start_ms": 48160,
+          "end_ms": 48300
+        },
+        {
+          "word": "hatched",
+          "start_ms": 48300,
+          "end_ms": 48580
+        },
+        {
+          "word": "my",
+          "start_ms": 48580,
+          "end_ms": 48880
+        },
+        {
+          "word": "most",
+          "start_ms": 48880,
+          "end_ms": 49100
+        },
+        {
+          "word": "beautiful",
+          "start_ms": 49100,
+          "end_ms": 49560
+        },
+        {
+          "word": "ideas.'",
+          "start_ms": 49560,
+          "end_ms": 50300
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "His day job was practical and crisp: examine inventors' drawings, cut through vague claims, and decide whether a new device actually obeyed the laws of physics.",
+      "start_ms": 51280,
+      "end_ms": 59700,
+      "words": [
+        {
+          "word": "His",
+          "start_ms": 51280,
+          "end_ms": 51320
+        },
+        {
+          "word": "day",
+          "start_ms": 51320,
+          "end_ms": 51480
+        },
+        {
+          "word": "job",
+          "start_ms": 51480,
+          "end_ms": 51700
+        },
+        {
+          "word": "was",
+          "start_ms": 51700,
+          "end_ms": 51860
+        },
+        {
+          "word": "practical",
+          "start_ms": 51860,
+          "end_ms": 52280
+        },
+        {
+          "word": "and",
+          "start_ms": 52280,
+          "end_ms": 52700
+        },
+        {
+          "word": "crisp:",
+          "start_ms": 52700,
+          "end_ms": 52820
+        },
+        {
+          "word": "examine",
+          "start_ms": 53540,
+          "end_ms": 53780
+        },
+        {
+          "word": "inventors'",
+          "start_ms": 53780,
+          "end_ms": 54520
+        },
+        {
+          "word": "drawings,",
+          "start_ms": 54520,
+          "end_ms": 55060
+        },
+        {
+          "word": "cut",
+          "start_ms": 55240,
+          "end_ms": 55300
+        },
+        {
+          "word": "through",
+          "start_ms": 55300,
+          "end_ms": 55540
+        },
+        {
+          "word": "vague",
+          "start_ms": 55540,
+          "end_ms": 55720
+        },
+        {
+          "word": "claims,",
+          "start_ms": 55720,
+          "end_ms": 56320
+        },
+        {
+          "word": "and",
+          "start_ms": 56540,
+          "end_ms": 56560
+        },
+        {
+          "word": "decide",
+          "start_ms": 56560,
+          "end_ms": 56960
+        },
+        {
+          "word": "whether",
+          "start_ms": 56960,
+          "end_ms": 57320
+        },
+        {
+          "word": "a",
+          "start_ms": 57320,
+          "end_ms": 57480
+        },
+        {
+          "word": "new",
+          "start_ms": 57480,
+          "end_ms": 57640
+        },
+        {
+          "word": "device",
+          "start_ms": 57640,
+          "end_ms": 57940
+        },
+        {
+          "word": "actually",
+          "start_ms": 57940,
+          "end_ms": 58600
+        },
+        {
+          "word": "obeyed",
+          "start_ms": 58600,
+          "end_ms": 59140
+        },
+        {
+          "word": "the",
+          "start_ms": 59140,
+          "end_ms": 59240
+        },
+        {
+          "word": "laws",
+          "start_ms": 59240,
+          "end_ms": 59440
+        },
+        {
+          "word": "of",
+          "start_ms": 59440,
+          "end_ms": 59600
+        },
+        {
+          "word": "physics.",
+          "start_ms": 59600,
+          "end_ms": 59700
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "He finished his daily stack quickly, leaving his evenings—and plenty of quiet mental space—completely free.",
+      "start_ms": 60840,
+      "end_ms": 68140,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 60840,
+          "end_ms": 60860
+        },
+        {
+          "word": "finished",
+          "start_ms": 60860,
+          "end_ms": 61140
+        },
+        {
+          "word": "his",
+          "start_ms": 61140,
+          "end_ms": 61400
+        },
+        {
+          "word": "daily",
+          "start_ms": 61400,
+          "end_ms": 61560
+        },
+        {
+          "word": "stack",
+          "start_ms": 61560,
+          "end_ms": 61960
+        },
+        {
+          "word": "quickly,",
+          "start_ms": 61960,
+          "end_ms": 62060
+        },
+        {
+          "word": "leaving",
+          "start_ms": 63120,
+          "end_ms": 63140
+        },
+        {
+          "word": "his",
+          "start_ms": 63120,
+          "end_ms": 63340
+        },
+        {
+          "word": "evenings—and",
+          "start_ms": 63340,
+          "end_ms": 64120
+        },
+        {
+          "word": "plenty",
+          "start_ms": 64120,
+          "end_ms": 64560
+        },
+        {
+          "word": "of",
+          "start_ms": 64560,
+          "end_ms": 64900
+        },
+        {
+          "word": "quiet",
+          "start_ms": 64900,
+          "end_ms": 65140
+        },
+        {
+          "word": "mental",
+          "start_ms": 65140,
+          "end_ms": 65400
+        },
+        {
+          "word": "space—completely",
+          "start_ms": 65400,
+          "end_ms": 66640
+        },
+        {
+          "word": "free.",
+          "start_ms": 66640,
+          "end_ms": 68140
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Even the patent applications themselves may have sparked his imagination.",
+      "start_ms": 68140,
+      "end_ms": 71590,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 68140,
+          "end_ms": 68280
+        },
+        {
+          "word": "the",
+          "start_ms": 68280,
+          "end_ms": 68420
+        },
+        {
+          "word": "patent",
+          "start_ms": 68420,
+          "end_ms": 68620
+        },
+        {
+          "word": "applications",
+          "start_ms": 68620,
+          "end_ms": 69120
+        },
+        {
+          "word": "themselves",
+          "start_ms": 69120,
+          "end_ms": 69620
+        },
+        {
+          "word": "may",
+          "start_ms": 69960,
+          "end_ms": 70280
+        },
+        {
+          "word": "have",
+          "start_ms": 70280,
+          "end_ms": 70460
+        },
+        {
+          "word": "sparked",
+          "start_ms": 70580,
+          "end_ms": 70680
+        },
+        {
+          "word": "his",
+          "start_ms": 70680,
+          "end_ms": 70940
+        },
+        {
+          "word": "imagination.",
+          "start_ms": 70940,
+          "end_ms": 71590
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Around 1905, Bern was obsessed with synchronising railway clocks across Switzerland using electrical signals—the very kind of practical puzzle involving light, time, and distance that sat right at the heart of special relativity.",
+      "start_ms": 72280,
+      "end_ms": 86140,
+      "words": [
+        {
+          "word": "Around",
+          "start_ms": 72280,
+          "end_ms": 72440
+        },
+        {
+          "word": "1905,",
+          "start_ms": 72440,
+          "end_ms": 73420
+        },
+        {
+          "word": "Bern",
+          "start_ms": 73600,
+          "end_ms": 73700
+        },
+        {
+          "word": "was",
+          "start_ms": 73700,
+          "end_ms": 73980
+        },
+        {
+          "word": "obsessed",
+          "start_ms": 73980,
+          "end_ms": 74440
+        },
+        {
+          "word": "with",
+          "start_ms": 74440,
+          "end_ms": 74840
+        },
+        {
+          "word": "synchronising",
+          "start_ms": 74840,
+          "end_ms": 75580
+        },
+        {
+          "word": "railway",
+          "start_ms": 75580,
+          "end_ms": 75880
+        },
+        {
+          "word": "clocks",
+          "start_ms": 75880,
+          "end_ms": 76340
+        },
+        {
+          "word": "across",
+          "start_ms": 76340,
+          "end_ms": 76760
+        },
+        {
+          "word": "Switzerland",
+          "start_ms": 76760,
+          "end_ms": 77440
+        },
+        {
+          "word": "using",
+          "start_ms": 77440,
+          "end_ms": 77760
+        },
+        {
+          "word": "electrical",
+          "start_ms": 77760,
+          "end_ms": 78120
+        },
+        {
+          "word": "signals—the",
+          "start_ms": 78120,
+          "end_ms": 79170
+        },
+        {
+          "word": "very",
+          "start_ms": 79560,
+          "end_ms": 79760
+        },
+        {
+          "word": "kind",
+          "start_ms": 79760,
+          "end_ms": 80020
+        },
+        {
+          "word": "of",
+          "start_ms": 80020,
+          "end_ms": 80180
+        },
+        {
+          "word": "practical",
+          "start_ms": 80180,
+          "end_ms": 80640
+        },
+        {
+          "word": "puzzle",
+          "start_ms": 80640,
+          "end_ms": 81020
+        },
+        {
+          "word": "involving",
+          "start_ms": 81020,
+          "end_ms": 81340
+        },
+        {
+          "word": "light,",
+          "start_ms": 81340,
+          "end_ms": 82020
+        },
+        {
+          "word": "time,",
+          "start_ms": 82340,
+          "end_ms": 82680
+        },
+        {
+          "word": "and",
+          "start_ms": 82680,
+          "end_ms": 82720
+        },
+        {
+          "word": "distance",
+          "start_ms": 82720,
+          "end_ms": 82960
+        },
+        {
+          "word": "that",
+          "start_ms": 82960,
+          "end_ms": 83700
+        },
+        {
+          "word": "sat",
+          "start_ms": 83840,
+          "end_ms": 83940
+        },
+        {
+          "word": "right",
+          "start_ms": 83940,
+          "end_ms": 84520
+        },
+        {
+          "word": "at",
+          "start_ms": 84520,
+          "end_ms": 84760
+        },
+        {
+          "word": "the",
+          "start_ms": 84760,
+          "end_ms": 84860
+        },
+        {
+          "word": "heart",
+          "start_ms": 85020,
+          "end_ms": 85120
+        },
+        {
+          "word": "of",
+          "start_ms": 85120,
+          "end_ms": 85320
+        },
+        {
+          "word": "special",
+          "start_ms": 85320,
+          "end_ms": 85580
+        },
+        {
+          "word": "relativity.",
+          "start_ms": 85580,
+          "end_ms": 86140
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "After work, Einstein often walked home through Bern's arcaded streets arguing physics with his closest sounding board, fellow patent clerk Michele Besso.",
+      "start_ms": 87540,
+      "end_ms": 95940,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 87540,
+          "end_ms": 87560
+        },
+        {
+          "word": "work,",
+          "start_ms": 87540,
+          "end_ms": 88240
+        },
+        {
+          "word": "Einstein",
+          "start_ms": 88240,
+          "end_ms": 88320
+        },
+        {
+          "word": "often",
+          "start_ms": 88320,
+          "end_ms": 88820
+        },
+        {
+          "word": "walked",
+          "start_ms": 88820,
+          "end_ms": 89120
+        },
+        {
+          "word": "home",
+          "start_ms": 89120,
+          "end_ms": 89360
+        },
+        {
+          "word": "through",
+          "start_ms": 89360,
+          "end_ms": 89620
+        },
+        {
+          "word": "Bern's",
+          "start_ms": 89620,
+          "end_ms": 90100
+        },
+        {
+          "word": "arcaded",
+          "start_ms": 90100,
+          "end_ms": 90520
+        },
+        {
+          "word": "streets",
+          "start_ms": 90520,
+          "end_ms": 91000
+        },
+        {
+          "word": "arguing",
+          "start_ms": 91000,
+          "end_ms": 91560
+        },
+        {
+          "word": "physics",
+          "start_ms": 91560,
+          "end_ms": 91980
+        },
+        {
+          "word": "with",
+          "start_ms": 91980,
+          "end_ms": 92380
+        },
+        {
+          "word": "his",
+          "start_ms": 92380,
+          "end_ms": 92500
+        },
+        {
+          "word": "closest",
+          "start_ms": 92500,
+          "end_ms": 92780
+        },
+        {
+          "word": "sounding",
+          "start_ms": 92780,
+          "end_ms": 93340
+        },
+        {
+          "word": "board,",
+          "start_ms": 93340,
+          "end_ms": 93660
+        },
+        {
+          "word": "fellow",
+          "start_ms": 94220,
+          "end_ms": 94380
+        },
+        {
+          "word": "patent",
+          "start_ms": 94380,
+          "end_ms": 94620
+        },
+        {
+          "word": "clerk",
+          "start_ms": 94620,
+          "end_ms": 94980
+        },
+        {
+          "word": "Michele",
+          "start_ms": 94980,
+          "end_ms": 95420
+        },
+        {
+          "word": "Besso.",
+          "start_ms": 95420,
+          "end_ms": 95940
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "In one famous breakthrough, a single afternoon of back-and-forth with Besso untangled the riddle of time—and Einstein greeted him the next morning announcing he had completely solved the problem.",
+      "start_ms": 96580,
+      "end_ms": 106940,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 96580,
+          "end_ms": 96680
+        },
+        {
+          "word": "one",
+          "start_ms": 96680,
+          "end_ms": 96860
+        },
+        {
+          "word": "famous",
+          "start_ms": 96860,
+          "end_ms": 97220
+        },
+        {
+          "word": "breakthrough,",
+          "start_ms": 97220,
+          "end_ms": 98040
+        },
+        {
+          "word": "a",
+          "start_ms": 98200,
+          "end_ms": 98280
+        },
+        {
+          "word": "single",
+          "start_ms": 98280,
+          "end_ms": 98600
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 98600,
+          "end_ms": 99140
+        },
+        {
+          "word": "of",
+          "start_ms": 99140,
+          "end_ms": 99320
+        },
+        {
+          "word": "back-and-forth",
+          "start_ms": 99320,
+          "end_ms": 100000
+        },
+        {
+          "word": "with",
+          "start_ms": 100000,
+          "end_ms": 100160
+        },
+        {
+          "word": "Besso",
+          "start_ms": 100160,
+          "end_ms": 100580
+        },
+        {
+          "word": "untangled",
+          "start_ms": 100580,
+          "end_ms": 101300
+        },
+        {
+          "word": "the",
+          "start_ms": 101300,
+          "end_ms": 101560
+        },
+        {
+          "word": "riddle",
+          "start_ms": 101560,
+          "end_ms": 101780
+        },
+        {
+          "word": "of",
+          "start_ms": 101780,
+          "end_ms": 101960
+        },
+        {
+          "word": "time—and",
+          "start_ms": 101960,
+          "end_ms": 102980
+        },
+        {
+          "word": "Einstein",
+          "start_ms": 102980,
+          "end_ms": 103220
+        },
+        {
+          "word": "greeted",
+          "start_ms": 103220,
+          "end_ms": 103640
+        },
+        {
+          "word": "him",
+          "start_ms": 103640,
+          "end_ms": 103900
+        },
+        {
+          "word": "the",
+          "start_ms": 103900,
+          "end_ms": 104000
+        },
+        {
+          "word": "next",
+          "start_ms": 104000,
+          "end_ms": 104160
+        },
+        {
+          "word": "morning",
+          "start_ms": 104160,
+          "end_ms": 104440
+        },
+        {
+          "word": "announcing",
+          "start_ms": 104440,
+          "end_ms": 104900
+        },
+        {
+          "word": "he",
+          "start_ms": 104900,
+          "end_ms": 105320
+        },
+        {
+          "word": "had",
+          "start_ms": 105320,
+          "end_ms": 105420
+        },
+        {
+          "word": "completely",
+          "start_ms": 105420,
+          "end_ms": 105900
+        },
+        {
+          "word": "solved",
+          "start_ms": 105900,
+          "end_ms": 106400
+        },
+        {
+          "word": "the",
+          "start_ms": 106400,
+          "end_ms": 106640
+        },
+        {
+          "word": "problem.",
+          "start_ms": 106640,
+          "end_ms": 106940
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Away from academic politics and pressure to publish safe, fashionable papers, Einstein could ask childishly bold questions: what would a beam of light look like if you raced alongside it?",
+      "start_ms": 108020,
+      "end_ms": 119920,
+      "words": [
+        {
+          "word": "Away",
+          "start_ms": 108020,
+          "end_ms": 108180
+        },
+        {
+          "word": "from",
+          "start_ms": 108180,
+          "end_ms": 108440
+        },
+        {
+          "word": "academic",
+          "start_ms": 108440,
+          "end_ms": 108720
+        },
+        {
+          "word": "politics",
+          "start_ms": 108720,
+          "end_ms": 109420
+        },
+        {
+          "word": "and",
+          "start_ms": 109580,
+          "end_ms": 109720
+        },
+        {
+          "word": "pressure",
+          "start_ms": 109720,
+          "end_ms": 110040
+        },
+        {
+          "word": "to",
+          "start_ms": 110040,
+          "end_ms": 110380
+        },
+        {
+          "word": "publish",
+          "start_ms": 110380,
+          "end_ms": 110640
+        },
+        {
+          "word": "safe,",
+          "start_ms": 110640,
+          "end_ms": 111340
+        },
+        {
+          "word": "fashionable",
+          "start_ms": 111680,
+          "end_ms": 112000
+        },
+        {
+          "word": "papers,",
+          "start_ms": 112000,
+          "end_ms": 112600
+        },
+        {
+          "word": "Einstein",
+          "start_ms": 113300,
+          "end_ms": 113400
+        },
+        {
+          "word": "could",
+          "start_ms": 113400,
+          "end_ms": 113700
+        },
+        {
+          "word": "ask",
+          "start_ms": 113700,
+          "end_ms": 114000
+        },
+        {
+          "word": "childishly",
+          "start_ms": 114000,
+          "end_ms": 114880
+        },
+        {
+          "word": "bold",
+          "start_ms": 114880,
+          "end_ms": 115160
+        },
+        {
+          "word": "questions:",
+          "start_ms": 115160,
+          "end_ms": 116780
+        },
+        {
+          "word": "what",
+          "start_ms": 116840,
+          "end_ms": 116860
+        },
+        {
+          "word": "would",
+          "start_ms": 116840,
+          "end_ms": 117020
+        },
+        {
+          "word": "a",
+          "start_ms": 117020,
+          "end_ms": 117100
+        },
+        {
+          "word": "beam",
+          "start_ms": 117100,
+          "end_ms": 117300
+        },
+        {
+          "word": "of",
+          "start_ms": 117300,
+          "end_ms": 117460
+        },
+        {
+          "word": "light",
+          "start_ms": 117460,
+          "end_ms": 117680
+        },
+        {
+          "word": "look",
+          "start_ms": 117680,
+          "end_ms": 118020
+        },
+        {
+          "word": "like",
+          "start_ms": 118020,
+          "end_ms": 118280
+        },
+        {
+          "word": "if",
+          "start_ms": 118280,
+          "end_ms": 118700
+        },
+        {
+          "word": "you",
+          "start_ms": 118700,
+          "end_ms": 118780
+        },
+        {
+          "word": "raced",
+          "start_ms": 118780,
+          "end_ms": 119040
+        },
+        {
+          "word": "alongside",
+          "start_ms": 119040,
+          "end_ms": 119500
+        },
+        {
+          "word": "it?",
+          "start_ms": 119500,
+          "end_ms": 119920
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "In 1905 alone—his famous 'miracle year'—this young patent clerk published four groundbreaking papers on light quanta, atoms in motion, special relativity, and the link between mass and energy.",
+      "start_ms": 120600,
+      "end_ms": 136170,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 120600,
+          "end_ms": 120620
+        },
+        {
+          "word": "1905",
+          "start_ms": 120620,
+          "end_ms": 121280
+        },
+        {
+          "word": "alone—his",
+          "start_ms": 121280,
+          "end_ms": 122720
+        },
+        {
+          "word": "famous",
+          "start_ms": 122720,
+          "end_ms": 123120
+        },
+        {
+          "word": "'miracle",
+          "start_ms": 123120,
+          "end_ms": 123720
+        },
+        {
+          "word": "year'—this",
+          "start_ms": 123740,
+          "end_ms": 124760
+        },
+        {
+          "word": "young",
+          "start_ms": 124760,
+          "end_ms": 125120
+        },
+        {
+          "word": "patent",
+          "start_ms": 125120,
+          "end_ms": 125600
+        },
+        {
+          "word": "clerk",
+          "start_ms": 125600,
+          "end_ms": 126000
+        },
+        {
+          "word": "published",
+          "start_ms": 126000,
+          "end_ms": 126520
+        },
+        {
+          "word": "four",
+          "start_ms": 126520,
+          "end_ms": 126980
+        },
+        {
+          "word": "groundbreaking",
+          "start_ms": 126980,
+          "end_ms": 127700
+        },
+        {
+          "word": "papers",
+          "start_ms": 127700,
+          "end_ms": 128400
+        },
+        {
+          "word": "on",
+          "start_ms": 128500,
+          "end_ms": 129220
+        },
+        {
+          "word": "light",
+          "start_ms": 129220,
+          "end_ms": 129480
+        },
+        {
+          "word": "quanta,",
+          "start_ms": 129480,
+          "end_ms": 130580
+        },
+        {
+          "word": "atoms",
+          "start_ms": 130600,
+          "end_ms": 130760
+        },
+        {
+          "word": "in",
+          "start_ms": 130760,
+          "end_ms": 131060
+        },
+        {
+          "word": "motion,",
+          "start_ms": 131060,
+          "end_ms": 131810
+        },
+        {
+          "word": "special",
+          "start_ms": 132120,
+          "end_ms": 132380
+        },
+        {
+          "word": "relativity,",
+          "start_ms": 132380,
+          "end_ms": 133480
+        },
+        {
+          "word": "and",
+          "start_ms": 133640,
+          "end_ms": 133740
+        },
+        {
+          "word": "the",
+          "start_ms": 133740,
+          "end_ms": 133900
+        },
+        {
+          "word": "link",
+          "start_ms": 133900,
+          "end_ms": 134140
+        },
+        {
+          "word": "between",
+          "start_ms": 134140,
+          "end_ms": 134600
+        },
+        {
+          "word": "mass",
+          "start_ms": 134600,
+          "end_ms": 134980
+        },
+        {
+          "word": "and",
+          "start_ms": 134980,
+          "end_ms": 135320
+        },
+        {
+          "word": "energy.",
+          "start_ms": 135320,
+          "end_ms": 136170
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Sometimes an ordinary day job is not an obstacle to original thought.",
+      "start_ms": 137000,
+      "end_ms": 140820,
+      "words": [
+        {
+          "word": "Sometimes",
+          "start_ms": 137000,
+          "end_ms": 137020
+        },
+        {
+          "word": "an",
+          "start_ms": 137000,
+          "end_ms": 137380
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 137380,
+          "end_ms": 137620
+        },
+        {
+          "word": "day",
+          "start_ms": 137620,
+          "end_ms": 138160
+        },
+        {
+          "word": "job",
+          "start_ms": 138160,
+          "end_ms": 138360
+        },
+        {
+          "word": "is",
+          "start_ms": 138360,
+          "end_ms": 138660
+        },
+        {
+          "word": "not",
+          "start_ms": 138660,
+          "end_ms": 138960
+        },
+        {
+          "word": "an",
+          "start_ms": 139120,
+          "end_ms": 139220
+        },
+        {
+          "word": "obstacle",
+          "start_ms": 139220,
+          "end_ms": 139600
+        },
+        {
+          "word": "to",
+          "start_ms": 139680,
+          "end_ms": 139980
+        },
+        {
+          "word": "original",
+          "start_ms": 139980,
+          "end_ms": 140200
+        },
+        {
+          "word": "thought.",
+          "start_ms": 140200,
+          "end_ms": 140820
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "For Einstein, a steady salary, sharp practical problems, and an unbothered mind proved far richer than any ivory tower.",
+      "start_ms": 141620,
+      "end_ms": 149980,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 141620,
+          "end_ms": 141720
+        },
+        {
+          "word": "Einstein,",
+          "start_ms": 141720,
+          "end_ms": 142480
+        },
+        {
+          "word": "a",
+          "start_ms": 142720,
+          "end_ms": 142800
+        },
+        {
+          "word": "steady",
+          "start_ms": 142800,
+          "end_ms": 143040
+        },
+        {
+          "word": "salary,",
+          "start_ms": 143040,
+          "end_ms": 143640
+        },
+        {
+          "word": "sharp",
+          "start_ms": 144160,
+          "end_ms": 144380
+        },
+        {
+          "word": "practical",
+          "start_ms": 144380,
+          "end_ms": 145020
+        },
+        {
+          "word": "problems,",
+          "start_ms": 145140,
+          "end_ms": 145900
+        },
+        {
+          "word": "and",
+          "start_ms": 145960,
+          "end_ms": 145980
+        },
+        {
+          "word": "an",
+          "start_ms": 145980,
+          "end_ms": 146260
+        },
+        {
+          "word": "unbothered",
+          "start_ms": 146260,
+          "end_ms": 146900
+        },
+        {
+          "word": "mind",
+          "start_ms": 146900,
+          "end_ms": 147120
+        },
+        {
+          "word": "proved",
+          "start_ms": 147120,
+          "end_ms": 147600
+        },
+        {
+          "word": "far",
+          "start_ms": 147600,
+          "end_ms": 148160
+        },
+        {
+          "word": "richer",
+          "start_ms": 148160,
+          "end_ms": 148560
+        },
+        {
+          "word": "than",
+          "start_ms": 148560,
+          "end_ms": 148940
+        },
+        {
+          "word": "any",
+          "start_ms": 148940,
+          "end_ms": 149240
+        },
+        {
+          "word": "ivory",
+          "start_ms": 149240,
+          "end_ms": 149500
+        },
+        {
+          "word": "tower.",
+          "start_ms": 149500,
+          "end_ms": 149980
+        }
+      ]
+    }
+  ]
+}

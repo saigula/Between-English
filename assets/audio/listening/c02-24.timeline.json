@@ -1,0 +1,5035 @@
+{
+  "article_id": "C02-24",
+  "voice_name": "Leda",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "205dcd5f74b4c6d25e677ab0ee1679d580ffc23ff172f679d189049ac41f1253",
+  "duration_ms": 317340,
+  "input_lufs": -16.97,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 61,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Ten Minutes Back",
+      "start_ms": 160,
+      "end_ms": 860,
+      "words": [
+        {
+          "word": "Ten",
+          "start_ms": 160,
+          "end_ms": 220
+        },
+        {
+          "word": "Minutes",
+          "start_ms": 220,
+          "end_ms": 540
+        },
+        {
+          "word": "Back",
+          "start_ms": 540,
+          "end_ms": 860
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Nora hurried into the cluttered secondhand shop on Bell Street with a single photograph tucked inside a cardboard folder and a deadline breathing down her neck.",
+      "start_ms": 2200,
+      "end_ms": 11160,
+      "words": [
+        {
+          "word": "Nora",
+          "start_ms": 2200,
+          "end_ms": 2420
+        },
+        {
+          "word": "hurried",
+          "start_ms": 2420,
+          "end_ms": 3000
+        },
+        {
+          "word": "into",
+          "start_ms": 3000,
+          "end_ms": 3400
+        },
+        {
+          "word": "the",
+          "start_ms": 3400,
+          "end_ms": 3540
+        },
+        {
+          "word": "cluttered",
+          "start_ms": 3540,
+          "end_ms": 3960
+        },
+        {
+          "word": "secondhand",
+          "start_ms": 3960,
+          "end_ms": 4540
+        },
+        {
+          "word": "shop",
+          "start_ms": 4540,
+          "end_ms": 4840
+        },
+        {
+          "word": "on",
+          "start_ms": 4840,
+          "end_ms": 5100
+        },
+        {
+          "word": "Bell",
+          "start_ms": 5100,
+          "end_ms": 5320
+        },
+        {
+          "word": "Street",
+          "start_ms": 5320,
+          "end_ms": 5660
+        },
+        {
+          "word": "with",
+          "start_ms": 5660,
+          "end_ms": 5960
+        },
+        {
+          "word": "a",
+          "start_ms": 5960,
+          "end_ms": 6060
+        },
+        {
+          "word": "single",
+          "start_ms": 6080,
+          "end_ms": 6320
+        },
+        {
+          "word": "photograph",
+          "start_ms": 6320,
+          "end_ms": 6900
+        },
+        {
+          "word": "tucked",
+          "start_ms": 6900,
+          "end_ms": 7200
+        },
+        {
+          "word": "inside",
+          "start_ms": 7200,
+          "end_ms": 7700
+        },
+        {
+          "word": "a",
+          "start_ms": 7700,
+          "end_ms": 7920
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 8060,
+          "end_ms": 8260
+        },
+        {
+          "word": "folder",
+          "start_ms": 8260,
+          "end_ms": 8880
+        },
+        {
+          "word": "and",
+          "start_ms": 8880,
+          "end_ms": 9440
+        },
+        {
+          "word": "a",
+          "start_ms": 9440,
+          "end_ms": 9540
+        },
+        {
+          "word": "deadline",
+          "start_ms": 9540,
+          "end_ms": 9900
+        },
+        {
+          "word": "breathing",
+          "start_ms": 9900,
+          "end_ms": 10280
+        },
+        {
+          "word": "down",
+          "start_ms": 10280,
+          "end_ms": 10760
+        },
+        {
+          "word": "her",
+          "start_ms": 10760,
+          "end_ms": 10920
+        },
+        {
+          "word": "neck.",
+          "start_ms": 10920,
+          "end_ms": 11160
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "By nine the next morning, she had to hang a small local history exhibition along the library wall.",
+      "start_ms": 11880,
+      "end_ms": 17840,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 11880,
+          "end_ms": 11900
+        },
+        {
+          "word": "nine",
+          "start_ms": 11880,
+          "end_ms": 12100
+        },
+        {
+          "word": "the",
+          "start_ms": 12100,
+          "end_ms": 12360
+        },
+        {
+          "word": "next",
+          "start_ms": 12360,
+          "end_ms": 12500
+        },
+        {
+          "word": "morning,",
+          "start_ms": 12500,
+          "end_ms": 13040
+        },
+        {
+          "word": "she",
+          "start_ms": 13420,
+          "end_ms": 13440
+        },
+        {
+          "word": "had",
+          "start_ms": 13420,
+          "end_ms": 13560
+        },
+        {
+          "word": "to",
+          "start_ms": 13560,
+          "end_ms": 13680
+        },
+        {
+          "word": "hang",
+          "start_ms": 13680,
+          "end_ms": 13840
+        },
+        {
+          "word": "a",
+          "start_ms": 13840,
+          "end_ms": 14000
+        },
+        {
+          "word": "small",
+          "start_ms": 14000,
+          "end_ms": 14320
+        },
+        {
+          "word": "local",
+          "start_ms": 14320,
+          "end_ms": 14780
+        },
+        {
+          "word": "history",
+          "start_ms": 14780,
+          "end_ms": 15140
+        },
+        {
+          "word": "exhibition",
+          "start_ms": 15140,
+          "end_ms": 15920
+        },
+        {
+          "word": "along",
+          "start_ms": 15920,
+          "end_ms": 16320
+        },
+        {
+          "word": "the",
+          "start_ms": 16320,
+          "end_ms": 16580
+        },
+        {
+          "word": "library",
+          "start_ms": 16580,
+          "end_ms": 16840
+        },
+        {
+          "word": "wall.",
+          "start_ms": 16840,
+          "end_ms": 17840
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Most of the old prints had names pencilled neatly on the back.",
+      "start_ms": 18080,
+      "end_ms": 21640,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 18080,
+          "end_ms": 18280
+        },
+        {
+          "word": "of",
+          "start_ms": 18280,
+          "end_ms": 18380
+        },
+        {
+          "word": "the",
+          "start_ms": 18380,
+          "end_ms": 18460
+        },
+        {
+          "word": "old",
+          "start_ms": 18460,
+          "end_ms": 18640
+        },
+        {
+          "word": "prints",
+          "start_ms": 18640,
+          "end_ms": 18920
+        },
+        {
+          "word": "had",
+          "start_ms": 18920,
+          "end_ms": 19200
+        },
+        {
+          "word": "names",
+          "start_ms": 19200,
+          "end_ms": 19580
+        },
+        {
+          "word": "pencilled",
+          "start_ms": 19580,
+          "end_ms": 20160
+        },
+        {
+          "word": "neatly",
+          "start_ms": 20160,
+          "end_ms": 20400
+        },
+        {
+          "word": "on",
+          "start_ms": 20400,
+          "end_ms": 20820
+        },
+        {
+          "word": "the",
+          "start_ms": 20820,
+          "end_ms": 20940
+        },
+        {
+          "word": "back.",
+          "start_ms": 20940,
+          "end_ms": 21640
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "This one—a grainy shot of the old Bell Street bus depot—carried nothing but a street name.",
+      "start_ms": 21880,
+      "end_ms": 27160,
+      "words": [
+        {
+          "word": "This",
+          "start_ms": 21880,
+          "end_ms": 22020
+        },
+        {
+          "word": "one—a",
+          "start_ms": 22020,
+          "end_ms": 22760
+        },
+        {
+          "word": "grainy",
+          "start_ms": 22760,
+          "end_ms": 23220
+        },
+        {
+          "word": "shot",
+          "start_ms": 23220,
+          "end_ms": 23460
+        },
+        {
+          "word": "of",
+          "start_ms": 23460,
+          "end_ms": 23620
+        },
+        {
+          "word": "the",
+          "start_ms": 23620,
+          "end_ms": 23720
+        },
+        {
+          "word": "old",
+          "start_ms": 23720,
+          "end_ms": 23900
+        },
+        {
+          "word": "Bell",
+          "start_ms": 23900,
+          "end_ms": 24160
+        },
+        {
+          "word": "Street",
+          "start_ms": 24160,
+          "end_ms": 24480
+        },
+        {
+          "word": "bus",
+          "start_ms": 24480,
+          "end_ms": 24700
+        },
+        {
+          "word": "depot—carried",
+          "start_ms": 24700,
+          "end_ms": 25900
+        },
+        {
+          "word": "nothing",
+          "start_ms": 25900,
+          "end_ms": 26100
+        },
+        {
+          "word": "but",
+          "start_ms": 26100,
+          "end_ms": 26500
+        },
+        {
+          "word": "a",
+          "start_ms": 26500,
+          "end_ms": 26580
+        },
+        {
+          "word": "street",
+          "start_ms": 26580,
+          "end_ms": 26800
+        },
+        {
+          "word": "name.",
+          "start_ms": 26800,
+          "end_ms": 27160
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "Reluctantly, Nora had already typed up a plain label: 'Driver and woman on chair, names unknown.'",
+      "start_ms": 27800,
+      "end_ms": 34080,
+      "words": [
+        {
+          "word": "Reluctantly,",
+          "start_ms": 27800,
+          "end_ms": 29980
+        },
+        {
+          "word": "Nora",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "had",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "already",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "typed",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "up",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "a",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "plain",
+          "start_ms": 30200,
+          "end_ms": 30220
+        },
+        {
+          "word": "label:",
+          "start_ms": 30200,
+          "end_ms": 30820
+        },
+        {
+          "word": "'Driver",
+          "start_ms": 31320,
+          "end_ms": 31460
+        },
+        {
+          "word": "and",
+          "start_ms": 31460,
+          "end_ms": 31920
+        },
+        {
+          "word": "woman",
+          "start_ms": 31920,
+          "end_ms": 32180
+        },
+        {
+          "word": "on",
+          "start_ms": 32180,
+          "end_ms": 32460
+        },
+        {
+          "word": "chair,",
+          "start_ms": 32460,
+          "end_ms": 33400
+        },
+        {
+          "word": "names",
+          "start_ms": 33440,
+          "end_ms": 33660
+        },
+        {
+          "word": "unknown.'",
+          "start_ms": 33660,
+          "end_ms": 34080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "All she needed now was a decent wooden frame.",
+      "start_ms": 35020,
+      "end_ms": 37140,
+      "words": [
+        {
+          "word": "All",
+          "start_ms": 35020,
+          "end_ms": 35040
+        },
+        {
+          "word": "she",
+          "start_ms": 35020,
+          "end_ms": 35180
+        },
+        {
+          "word": "needed",
+          "start_ms": 35180,
+          "end_ms": 35380
+        },
+        {
+          "word": "now",
+          "start_ms": 35380,
+          "end_ms": 35740
+        },
+        {
+          "word": "was",
+          "start_ms": 35740,
+          "end_ms": 35940
+        },
+        {
+          "word": "a",
+          "start_ms": 35940,
+          "end_ms": 36040
+        },
+        {
+          "word": "decent",
+          "start_ms": 36040,
+          "end_ms": 36380
+        },
+        {
+          "word": "wooden",
+          "start_ms": 36380,
+          "end_ms": 36640
+        },
+        {
+          "word": "frame.",
+          "start_ms": 36640,
+          "end_ms": 37140
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Scanning the dusty shelf, she spotted a sturdy grey frame whose outside measurements nearly matched the scrap of paper in her pocket.",
+      "start_ms": 37800,
+      "end_ms": 44860,
+      "words": [
+        {
+          "word": "Scanning",
+          "start_ms": 37800,
+          "end_ms": 38200
+        },
+        {
+          "word": "the",
+          "start_ms": 38200,
+          "end_ms": 38320
+        },
+        {
+          "word": "dusty",
+          "start_ms": 38320,
+          "end_ms": 38460
+        },
+        {
+          "word": "shelf,",
+          "start_ms": 38460,
+          "end_ms": 39260
+        },
+        {
+          "word": "she",
+          "start_ms": 39320,
+          "end_ms": 39340
+        },
+        {
+          "word": "spotted",
+          "start_ms": 39340,
+          "end_ms": 39680
+        },
+        {
+          "word": "a",
+          "start_ms": 39680,
+          "end_ms": 39960
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 39960,
+          "end_ms": 40220
+        },
+        {
+          "word": "grey",
+          "start_ms": 40220,
+          "end_ms": 40680
+        },
+        {
+          "word": "frame",
+          "start_ms": 40680,
+          "end_ms": 41000
+        },
+        {
+          "word": "whose",
+          "start_ms": 41000,
+          "end_ms": 41340
+        },
+        {
+          "word": "outside",
+          "start_ms": 41340,
+          "end_ms": 41660
+        },
+        {
+          "word": "measurements",
+          "start_ms": 41660,
+          "end_ms": 42240
+        },
+        {
+          "word": "nearly",
+          "start_ms": 42310,
+          "end_ms": 42860
+        },
+        {
+          "word": "matched",
+          "start_ms": 42860,
+          "end_ms": 43280
+        },
+        {
+          "word": "the",
+          "start_ms": 43280,
+          "end_ms": 43500
+        },
+        {
+          "word": "scrap",
+          "start_ms": 43500,
+          "end_ms": 43720
+        },
+        {
+          "word": "of",
+          "start_ms": 43720,
+          "end_ms": 43860
+        },
+        {
+          "word": "paper",
+          "start_ms": 43860,
+          "end_ms": 44040
+        },
+        {
+          "word": "in",
+          "start_ms": 44040,
+          "end_ms": 44320
+        },
+        {
+          "word": "her",
+          "start_ms": 44320,
+          "end_ms": 44420
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 44420,
+          "end_ms": 44860
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Beside the old brass till sat a faded printed notice: 'Ten minutes back.",
+      "start_ms": 45700,
+      "end_ms": 50040,
+      "words": [
+        {
+          "word": "Beside",
+          "start_ms": 45700,
+          "end_ms": 45940
+        },
+        {
+          "word": "the",
+          "start_ms": 45940,
+          "end_ms": 46080
+        },
+        {
+          "word": "old",
+          "start_ms": 46080,
+          "end_ms": 46260
+        },
+        {
+          "word": "brass",
+          "start_ms": 46260,
+          "end_ms": 46520
+        },
+        {
+          "word": "till",
+          "start_ms": 46520,
+          "end_ms": 46840
+        },
+        {
+          "word": "sat",
+          "start_ms": 46840,
+          "end_ms": 47180
+        },
+        {
+          "word": "a",
+          "start_ms": 47180,
+          "end_ms": 47340
+        },
+        {
+          "word": "faded",
+          "start_ms": 47520,
+          "end_ms": 47680
+        },
+        {
+          "word": "printed",
+          "start_ms": 47680,
+          "end_ms": 48020
+        },
+        {
+          "word": "notice:",
+          "start_ms": 48020,
+          "end_ms": 49260
+        },
+        {
+          "word": "'Ten",
+          "start_ms": 49260,
+          "end_ms": 49340
+        },
+        {
+          "word": "minutes",
+          "start_ms": 49340,
+          "end_ms": 49660
+        },
+        {
+          "word": "back.",
+          "start_ms": 49660,
+          "end_ms": 50040
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "For this sale only.'",
+      "start_ms": 50600,
+      "end_ms": 51640,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 50600,
+          "end_ms": 50640
+        },
+        {
+          "word": "this",
+          "start_ms": 50640,
+          "end_ms": 50840
+        },
+        {
+          "word": "sale",
+          "start_ms": 50840,
+          "end_ms": 51100
+        },
+        {
+          "word": "only.'",
+          "start_ms": 51100,
+          "end_ms": 51640
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 2,
+      "text": "Underneath stood a shallow wooden box with two slots—one holding ordinary white receipt paper, the other a narrow roll edged in bright red.",
+      "start_ms": 52420,
+      "end_ms": 61080,
+      "words": [
+        {
+          "word": "Underneath",
+          "start_ms": 52420,
+          "end_ms": 52780
+        },
+        {
+          "word": "stood",
+          "start_ms": 52780,
+          "end_ms": 53040
+        },
+        {
+          "word": "a",
+          "start_ms": 53040,
+          "end_ms": 53220
+        },
+        {
+          "word": "shallow",
+          "start_ms": 53220,
+          "end_ms": 53520
+        },
+        {
+          "word": "wooden",
+          "start_ms": 53520,
+          "end_ms": 53860
+        },
+        {
+          "word": "box",
+          "start_ms": 53860,
+          "end_ms": 54160
+        },
+        {
+          "word": "with",
+          "start_ms": 54160,
+          "end_ms": 54460
+        },
+        {
+          "word": "two",
+          "start_ms": 54680,
+          "end_ms": 54780
+        },
+        {
+          "word": "slots—one",
+          "start_ms": 54850,
+          "end_ms": 56100
+        },
+        {
+          "word": "holding",
+          "start_ms": 56100,
+          "end_ms": 56460
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 56460,
+          "end_ms": 56760
+        },
+        {
+          "word": "white",
+          "start_ms": 56760,
+          "end_ms": 57260
+        },
+        {
+          "word": "receipt",
+          "start_ms": 57460,
+          "end_ms": 57580
+        },
+        {
+          "word": "paper,",
+          "start_ms": 57580,
+          "end_ms": 58080
+        },
+        {
+          "word": "the",
+          "start_ms": 58500,
+          "end_ms": 58520
+        },
+        {
+          "word": "other",
+          "start_ms": 58580,
+          "end_ms": 58740
+        },
+        {
+          "word": "a",
+          "start_ms": 58740,
+          "end_ms": 58980
+        },
+        {
+          "word": "narrow",
+          "start_ms": 58980,
+          "end_ms": 59240
+        },
+        {
+          "word": "roll",
+          "start_ms": 59240,
+          "end_ms": 59680
+        },
+        {
+          "word": "edged",
+          "start_ms": 59680,
+          "end_ms": 60100
+        },
+        {
+          "word": "in",
+          "start_ms": 60100,
+          "end_ms": 60380
+        },
+        {
+          "word": "bright",
+          "start_ms": 60380,
+          "end_ms": 60660
+        },
+        {
+          "word": "red.",
+          "start_ms": 60660,
+          "end_ms": 61080
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 2,
+      "text": "Too rushed to wonder what it meant, Nora paid in cash while the shopkeeper stepped into the back room for wrapping paper.",
+      "start_ms": 61800,
+      "end_ms": 67220,
+      "words": [
+        {
+          "word": "Too",
+          "start_ms": 61800,
+          "end_ms": 61900
+        },
+        {
+          "word": "rushed",
+          "start_ms": 61900,
+          "end_ms": 62120
+        },
+        {
+          "word": "to",
+          "start_ms": 62120,
+          "end_ms": 62340
+        },
+        {
+          "word": "wonder",
+          "start_ms": 62340,
+          "end_ms": 62520
+        },
+        {
+          "word": "what",
+          "start_ms": 62520,
+          "end_ms": 62780
+        },
+        {
+          "word": "it",
+          "start_ms": 62780,
+          "end_ms": 62880
+        },
+        {
+          "word": "meant,",
+          "start_ms": 62880,
+          "end_ms": 63430
+        },
+        {
+          "word": "Nora",
+          "start_ms": 63580,
+          "end_ms": 63640
+        },
+        {
+          "word": "paid",
+          "start_ms": 63640,
+          "end_ms": 63960
+        },
+        {
+          "word": "in",
+          "start_ms": 63960,
+          "end_ms": 64140
+        },
+        {
+          "word": "cash",
+          "start_ms": 64140,
+          "end_ms": 64320
+        },
+        {
+          "word": "while",
+          "start_ms": 64320,
+          "end_ms": 64640
+        },
+        {
+          "word": "the",
+          "start_ms": 64640,
+          "end_ms": 64780
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 64780,
+          "end_ms": 65200
+        },
+        {
+          "word": "stepped",
+          "start_ms": 65200,
+          "end_ms": 65580
+        },
+        {
+          "word": "into",
+          "start_ms": 65580,
+          "end_ms": 65900
+        },
+        {
+          "word": "the",
+          "start_ms": 65900,
+          "end_ms": 66040
+        },
+        {
+          "word": "back",
+          "start_ms": 66040,
+          "end_ms": 66240
+        },
+        {
+          "word": "room",
+          "start_ms": 66240,
+          "end_ms": 66420
+        },
+        {
+          "word": "for",
+          "start_ms": 66420,
+          "end_ms": 66620
+        },
+        {
+          "word": "wrapping",
+          "start_ms": 66620,
+          "end_ms": 66840
+        },
+        {
+          "word": "paper.",
+          "start_ms": 66840,
+          "end_ms": 67220
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "While she waited, Nora slid her photograph behind the glass to test the fit—and winced.",
+      "start_ms": 68120,
+      "end_ms": 73160,
+      "words": [
+        {
+          "word": "While",
+          "start_ms": 68120,
+          "end_ms": 68220
+        },
+        {
+          "word": "she",
+          "start_ms": 68220,
+          "end_ms": 68400
+        },
+        {
+          "word": "waited,",
+          "start_ms": 68400,
+          "end_ms": 68840
+        },
+        {
+          "word": "Nora",
+          "start_ms": 69200,
+          "end_ms": 69400
+        },
+        {
+          "word": "slid",
+          "start_ms": 69400,
+          "end_ms": 69740
+        },
+        {
+          "word": "her",
+          "start_ms": 69740,
+          "end_ms": 69980
+        },
+        {
+          "word": "photograph",
+          "start_ms": 69980,
+          "end_ms": 70300
+        },
+        {
+          "word": "behind",
+          "start_ms": 70300,
+          "end_ms": 70740
+        },
+        {
+          "word": "the",
+          "start_ms": 70740,
+          "end_ms": 70940
+        },
+        {
+          "word": "glass",
+          "start_ms": 70940,
+          "end_ms": 71140
+        },
+        {
+          "word": "to",
+          "start_ms": 71140,
+          "end_ms": 71400
+        },
+        {
+          "word": "test",
+          "start_ms": 71460,
+          "end_ms": 71560
+        },
+        {
+          "word": "the",
+          "start_ms": 71560,
+          "end_ms": 71760
+        },
+        {
+          "word": "fit—and",
+          "start_ms": 71880,
+          "end_ms": 72760
+        },
+        {
+          "word": "winced.",
+          "start_ms": 72760,
+          "end_ms": 73160
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 3,
+      "text": "The wooden border swallowed the outer edges of the print.",
+      "start_ms": 73880,
+      "end_ms": 76320,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 73880,
+          "end_ms": 73900
+        },
+        {
+          "word": "wooden",
+          "start_ms": 73880,
+          "end_ms": 74040
+        },
+        {
+          "word": "border",
+          "start_ms": 74040,
+          "end_ms": 74400
+        },
+        {
+          "word": "swallowed",
+          "start_ms": 74400,
+          "end_ms": 74800
+        },
+        {
+          "word": "the",
+          "start_ms": 74800,
+          "end_ms": 75180
+        },
+        {
+          "word": "outer",
+          "start_ms": 75180,
+          "end_ms": 75380
+        },
+        {
+          "word": "edges",
+          "start_ms": 75380,
+          "end_ms": 75700
+        },
+        {
+          "word": "of",
+          "start_ms": 75700,
+          "end_ms": 75900
+        },
+        {
+          "word": "the",
+          "start_ms": 75900,
+          "end_ms": 76000
+        },
+        {
+          "word": "print.",
+          "start_ms": 76000,
+          "end_ms": 76320
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 3,
+      "text": "The woman perched on the chair lost her raised hand completely, and the last letter of the painted bus-depot sign was sliced clean in half.",
+      "start_ms": 76880,
+      "end_ms": 84040,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 76880,
+          "end_ms": 76920
+        },
+        {
+          "word": "woman",
+          "start_ms": 76920,
+          "end_ms": 77120
+        },
+        {
+          "word": "perched",
+          "start_ms": 77120,
+          "end_ms": 77400
+        },
+        {
+          "word": "on",
+          "start_ms": 77400,
+          "end_ms": 77700
+        },
+        {
+          "word": "the",
+          "start_ms": 77700,
+          "end_ms": 77780
+        },
+        {
+          "word": "chair",
+          "start_ms": 77780,
+          "end_ms": 77980
+        },
+        {
+          "word": "lost",
+          "start_ms": 77980,
+          "end_ms": 78300
+        },
+        {
+          "word": "her",
+          "start_ms": 78300,
+          "end_ms": 78540
+        },
+        {
+          "word": "raised",
+          "start_ms": 78540,
+          "end_ms": 78760
+        },
+        {
+          "word": "hand",
+          "start_ms": 78760,
+          "end_ms": 79060
+        },
+        {
+          "word": "completely,",
+          "start_ms": 79060,
+          "end_ms": 79660
+        },
+        {
+          "word": "and",
+          "start_ms": 80360,
+          "end_ms": 80400
+        },
+        {
+          "word": "the",
+          "start_ms": 80400,
+          "end_ms": 80500
+        },
+        {
+          "word": "last",
+          "start_ms": 80500,
+          "end_ms": 80680
+        },
+        {
+          "word": "letter",
+          "start_ms": 80680,
+          "end_ms": 80960
+        },
+        {
+          "word": "of",
+          "start_ms": 80960,
+          "end_ms": 81140
+        },
+        {
+          "word": "the",
+          "start_ms": 81140,
+          "end_ms": 81220
+        },
+        {
+          "word": "painted",
+          "start_ms": 81220,
+          "end_ms": 81480
+        },
+        {
+          "word": "bus-depot",
+          "start_ms": 81480,
+          "end_ms": 82120
+        },
+        {
+          "word": "sign",
+          "start_ms": 82120,
+          "end_ms": 82420
+        },
+        {
+          "word": "was",
+          "start_ms": 82420,
+          "end_ms": 82640
+        },
+        {
+          "word": "sliced",
+          "start_ms": 82640,
+          "end_ms": 82860
+        },
+        {
+          "word": "clean",
+          "start_ms": 82860,
+          "end_ms": 83380
+        },
+        {
+          "word": "in",
+          "start_ms": 83380,
+          "end_ms": 83680
+        },
+        {
+          "word": "half.",
+          "start_ms": 83680,
+          "end_ms": 84040
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 3,
+      "text": "Nora pulled the photo back out and groaned quietly.",
+      "start_ms": 85060,
+      "end_ms": 87370,
+      "words": [
+        {
+          "word": "Nora",
+          "start_ms": 85060,
+          "end_ms": 85120
+        },
+        {
+          "word": "pulled",
+          "start_ms": 85120,
+          "end_ms": 85420
+        },
+        {
+          "word": "the",
+          "start_ms": 85420,
+          "end_ms": 85560
+        },
+        {
+          "word": "photo",
+          "start_ms": 85560,
+          "end_ms": 85760
+        },
+        {
+          "word": "back",
+          "start_ms": 85760,
+          "end_ms": 85980
+        },
+        {
+          "word": "out",
+          "start_ms": 85980,
+          "end_ms": 86220
+        },
+        {
+          "word": "and",
+          "start_ms": 86220,
+          "end_ms": 86400
+        },
+        {
+          "word": "groaned",
+          "start_ms": 86400,
+          "end_ms": 86820
+        },
+        {
+          "word": "quietly.",
+          "start_ms": 86820,
+          "end_ms": 87370
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 3,
+      "text": "She had compared the picture's width with the outside of the frame instead of the inner opening.",
+      "start_ms": 88060,
+      "end_ms": 92240,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 88060,
+          "end_ms": 88080
+        },
+        {
+          "word": "had",
+          "start_ms": 88060,
+          "end_ms": 88180
+        },
+        {
+          "word": "compared",
+          "start_ms": 88180,
+          "end_ms": 88420
+        },
+        {
+          "word": "the",
+          "start_ms": 88420,
+          "end_ms": 88700
+        },
+        {
+          "word": "picture's",
+          "start_ms": 88700,
+          "end_ms": 89080
+        },
+        {
+          "word": "width",
+          "start_ms": 89080,
+          "end_ms": 89260
+        },
+        {
+          "word": "with",
+          "start_ms": 89260,
+          "end_ms": 89480
+        },
+        {
+          "word": "the",
+          "start_ms": 89520,
+          "end_ms": 89620
+        },
+        {
+          "word": "outside",
+          "start_ms": 89620,
+          "end_ms": 89920
+        },
+        {
+          "word": "of",
+          "start_ms": 89920,
+          "end_ms": 90260
+        },
+        {
+          "word": "the",
+          "start_ms": 90260,
+          "end_ms": 90360
+        },
+        {
+          "word": "frame",
+          "start_ms": 90360,
+          "end_ms": 90660
+        },
+        {
+          "word": "instead",
+          "start_ms": 90660,
+          "end_ms": 91260
+        },
+        {
+          "word": "of",
+          "start_ms": 91260,
+          "end_ms": 91640
+        },
+        {
+          "word": "the",
+          "start_ms": 91640,
+          "end_ms": 91720
+        },
+        {
+          "word": "inner",
+          "start_ms": 91720,
+          "end_ms": 91940
+        },
+        {
+          "word": "opening.",
+          "start_ms": 91940,
+          "end_ms": 92240
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 3,
+      "text": "She set the frame aside, leaving the photograph face up across the counter.",
+      "start_ms": 93180,
+      "end_ms": 96770,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 93180,
+          "end_ms": 93200
+        },
+        {
+          "word": "set",
+          "start_ms": 93180,
+          "end_ms": 93340
+        },
+        {
+          "word": "the",
+          "start_ms": 93340,
+          "end_ms": 93460
+        },
+        {
+          "word": "frame",
+          "start_ms": 93460,
+          "end_ms": 93640
+        },
+        {
+          "word": "aside,",
+          "start_ms": 93640,
+          "end_ms": 94040
+        },
+        {
+          "word": "leaving",
+          "start_ms": 94380,
+          "end_ms": 94420
+        },
+        {
+          "word": "the",
+          "start_ms": 94420,
+          "end_ms": 94600
+        },
+        {
+          "word": "photograph",
+          "start_ms": 94600,
+          "end_ms": 94860
+        },
+        {
+          "word": "face",
+          "start_ms": 94860,
+          "end_ms": 95340
+        },
+        {
+          "word": "up",
+          "start_ms": 95340,
+          "end_ms": 95600
+        },
+        {
+          "word": "across",
+          "start_ms": 95800,
+          "end_ms": 95900
+        },
+        {
+          "word": "the",
+          "start_ms": 95900,
+          "end_ms": 96120
+        },
+        {
+          "word": "counter.",
+          "start_ms": 96120,
+          "end_ms": 96770
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 4,
+      "text": "Behind her in the queue stood an older man clutching a battered paperback.",
+      "start_ms": 97540,
+      "end_ms": 101190,
+      "words": [
+        {
+          "word": "Behind",
+          "start_ms": 97540,
+          "end_ms": 97580
+        },
+        {
+          "word": "her",
+          "start_ms": 97580,
+          "end_ms": 97800
+        },
+        {
+          "word": "in",
+          "start_ms": 97800,
+          "end_ms": 97920
+        },
+        {
+          "word": "the",
+          "start_ms": 97920,
+          "end_ms": 98000
+        },
+        {
+          "word": "queue",
+          "start_ms": 98000,
+          "end_ms": 98200
+        },
+        {
+          "word": "stood",
+          "start_ms": 98660,
+          "end_ms": 98760
+        },
+        {
+          "word": "an",
+          "start_ms": 98760,
+          "end_ms": 98940
+        },
+        {
+          "word": "older",
+          "start_ms": 98940,
+          "end_ms": 99140
+        },
+        {
+          "word": "man",
+          "start_ms": 99140,
+          "end_ms": 99480
+        },
+        {
+          "word": "clutching",
+          "start_ms": 99480,
+          "end_ms": 99820
+        },
+        {
+          "word": "a",
+          "start_ms": 99820,
+          "end_ms": 100120
+        },
+        {
+          "word": "battered",
+          "start_ms": 100120,
+          "end_ms": 100340
+        },
+        {
+          "word": "paperback.",
+          "start_ms": 100340,
+          "end_ms": 101190
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 4,
+      "text": "As he reached into his coat for coins, his eyes drifted down to the photograph on the counter—and he froze.",
+      "start_ms": 101680,
+      "end_ms": 107540,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 101680,
+          "end_ms": 101740
+        },
+        {
+          "word": "he",
+          "start_ms": 101740,
+          "end_ms": 101840
+        },
+        {
+          "word": "reached",
+          "start_ms": 101840,
+          "end_ms": 102000
+        },
+        {
+          "word": "into",
+          "start_ms": 102000,
+          "end_ms": 102260
+        },
+        {
+          "word": "his",
+          "start_ms": 102260,
+          "end_ms": 102480
+        },
+        {
+          "word": "coat",
+          "start_ms": 102480,
+          "end_ms": 102620
+        },
+        {
+          "word": "for",
+          "start_ms": 102620,
+          "end_ms": 102820
+        },
+        {
+          "word": "coins,",
+          "start_ms": 102820,
+          "end_ms": 103240
+        },
+        {
+          "word": "his",
+          "start_ms": 103520,
+          "end_ms": 103600
+        },
+        {
+          "word": "eyes",
+          "start_ms": 103600,
+          "end_ms": 103840
+        },
+        {
+          "word": "drifted",
+          "start_ms": 103840,
+          "end_ms": 104120
+        },
+        {
+          "word": "down",
+          "start_ms": 104120,
+          "end_ms": 104580
+        },
+        {
+          "word": "to",
+          "start_ms": 104580,
+          "end_ms": 104760
+        },
+        {
+          "word": "the",
+          "start_ms": 104760,
+          "end_ms": 104840
+        },
+        {
+          "word": "photograph",
+          "start_ms": 104840,
+          "end_ms": 105140
+        },
+        {
+          "word": "on",
+          "start_ms": 105140,
+          "end_ms": 105420
+        },
+        {
+          "word": "the",
+          "start_ms": 105420,
+          "end_ms": 105520
+        },
+        {
+          "word": "counter—and",
+          "start_ms": 105520,
+          "end_ms": 106720
+        },
+        {
+          "word": "he",
+          "start_ms": 106720,
+          "end_ms": 106840
+        },
+        {
+          "word": "froze.",
+          "start_ms": 106840,
+          "end_ms": 107540
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 4,
+      "text": "Leaning closer, he tapped a dark smear near the top edge.",
+      "start_ms": 108260,
+      "end_ms": 111120,
+      "words": [
+        {
+          "word": "Leaning",
+          "start_ms": 108260,
+          "end_ms": 108400
+        },
+        {
+          "word": "closer,",
+          "start_ms": 108400,
+          "end_ms": 108940
+        },
+        {
+          "word": "he",
+          "start_ms": 109040,
+          "end_ms": 109060
+        },
+        {
+          "word": "tapped",
+          "start_ms": 109040,
+          "end_ms": 109280
+        },
+        {
+          "word": "a",
+          "start_ms": 109280,
+          "end_ms": 109500
+        },
+        {
+          "word": "dark",
+          "start_ms": 109500,
+          "end_ms": 109740
+        },
+        {
+          "word": "smear",
+          "start_ms": 109740,
+          "end_ms": 110060
+        },
+        {
+          "word": "near",
+          "start_ms": 110060,
+          "end_ms": 110400
+        },
+        {
+          "word": "the",
+          "start_ms": 110400,
+          "end_ms": 110560
+        },
+        {
+          "word": "top",
+          "start_ms": 110560,
+          "end_ms": 110800
+        },
+        {
+          "word": "edge.",
+          "start_ms": 110800,
+          "end_ms": 111120
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 4,
+      "text": "'That's a paintbrush in her hand,' he murmured.",
+      "start_ms": 112140,
+      "end_ms": 114600,
+      "words": [
+        {
+          "word": "'That's",
+          "start_ms": 112140,
+          "end_ms": 112360
+        },
+        {
+          "word": "a",
+          "start_ms": 112400,
+          "end_ms": 112500
+        },
+        {
+          "word": "paintbrush",
+          "start_ms": 112500,
+          "end_ms": 113020
+        },
+        {
+          "word": "in",
+          "start_ms": 113020,
+          "end_ms": 113340
+        },
+        {
+          "word": "her",
+          "start_ms": 113340,
+          "end_ms": 113500
+        },
+        {
+          "word": "hand,'",
+          "start_ms": 113500,
+          "end_ms": 113880
+        },
+        {
+          "word": "he",
+          "start_ms": 114180,
+          "end_ms": 114200
+        },
+        {
+          "word": "murmured.",
+          "start_ms": 114200,
+          "end_ms": 114600
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 4,
+      "text": "'She's still holding the flat brush.'",
+      "start_ms": 115080,
+      "end_ms": 116700,
+      "words": [
+        {
+          "word": "'She's",
+          "start_ms": 115080,
+          "end_ms": 115220
+        },
+        {
+          "word": "still",
+          "start_ms": 115220,
+          "end_ms": 115500
+        },
+        {
+          "word": "holding",
+          "start_ms": 115500,
+          "end_ms": 115880
+        },
+        {
+          "word": "the",
+          "start_ms": 115880,
+          "end_ms": 116080
+        },
+        {
+          "word": "flat",
+          "start_ms": 116080,
+          "end_ms": 116280
+        },
+        {
+          "word": "brush.'",
+          "start_ms": 116280,
+          "end_ms": 116700
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 5,
+      "text": "Nora blinked and leaned in.",
+      "start_ms": 117460,
+      "end_ms": 119220,
+      "words": [
+        {
+          "word": "Nora",
+          "start_ms": 117460,
+          "end_ms": 117680
+        },
+        {
+          "word": "blinked",
+          "start_ms": 117680,
+          "end_ms": 117980
+        },
+        {
+          "word": "and",
+          "start_ms": 117980,
+          "end_ms": 118480
+        },
+        {
+          "word": "leaned",
+          "start_ms": 118480,
+          "end_ms": 118720
+        },
+        {
+          "word": "in.",
+          "start_ms": 118720,
+          "end_ms": 119220
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 5,
+      "text": "She had always assumed that dark mark was just a shadow on the signboard.",
+      "start_ms": 119880,
+      "end_ms": 123600,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 119880,
+          "end_ms": 119980
+        },
+        {
+          "word": "had",
+          "start_ms": 119980,
+          "end_ms": 120100
+        },
+        {
+          "word": "always",
+          "start_ms": 120100,
+          "end_ms": 120320
+        },
+        {
+          "word": "assumed",
+          "start_ms": 120320,
+          "end_ms": 120700
+        },
+        {
+          "word": "that",
+          "start_ms": 120700,
+          "end_ms": 121000
+        },
+        {
+          "word": "dark",
+          "start_ms": 121000,
+          "end_ms": 121280
+        },
+        {
+          "word": "mark",
+          "start_ms": 121280,
+          "end_ms": 121580
+        },
+        {
+          "word": "was",
+          "start_ms": 121580,
+          "end_ms": 121860
+        },
+        {
+          "word": "just",
+          "start_ms": 121860,
+          "end_ms": 122140
+        },
+        {
+          "word": "a",
+          "start_ms": 122140,
+          "end_ms": 122300
+        },
+        {
+          "word": "shadow",
+          "start_ms": 122300,
+          "end_ms": 122680
+        },
+        {
+          "word": "on",
+          "start_ms": 122680,
+          "end_ms": 122860
+        },
+        {
+          "word": "the",
+          "start_ms": 122860,
+          "end_ms": 122980
+        },
+        {
+          "word": "signboard.",
+          "start_ms": 122980,
+          "end_ms": 123600
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 5,
+      "text": "Now that he pointed it out, the shape jumped into focus: a woman with her back turned to the camera, right arm lifted high, touching the tip of a flat brush to the final letter of 'Bell Street.'",
+      "start_ms": 124280,
+      "end_ms": 136320,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 124280,
+          "end_ms": 124400
+        },
+        {
+          "word": "that",
+          "start_ms": 124400,
+          "end_ms": 124540
+        },
+        {
+          "word": "he",
+          "start_ms": 124540,
+          "end_ms": 124700
+        },
+        {
+          "word": "pointed",
+          "start_ms": 124700,
+          "end_ms": 124920
+        },
+        {
+          "word": "it",
+          "start_ms": 124920,
+          "end_ms": 125180
+        },
+        {
+          "word": "out,",
+          "start_ms": 125180,
+          "end_ms": 125620
+        },
+        {
+          "word": "the",
+          "start_ms": 125860,
+          "end_ms": 125880
+        },
+        {
+          "word": "shape",
+          "start_ms": 125880,
+          "end_ms": 126100
+        },
+        {
+          "word": "jumped",
+          "start_ms": 126100,
+          "end_ms": 126460
+        },
+        {
+          "word": "into",
+          "start_ms": 126460,
+          "end_ms": 126800
+        },
+        {
+          "word": "focus:",
+          "start_ms": 126800,
+          "end_ms": 127320
+        },
+        {
+          "word": "a",
+          "start_ms": 127940,
+          "end_ms": 128040
+        },
+        {
+          "word": "woman",
+          "start_ms": 128040,
+          "end_ms": 128280
+        },
+        {
+          "word": "with",
+          "start_ms": 128280,
+          "end_ms": 128760
+        },
+        {
+          "word": "her",
+          "start_ms": 128760,
+          "end_ms": 128920
+        },
+        {
+          "word": "back",
+          "start_ms": 128920,
+          "end_ms": 129140
+        },
+        {
+          "word": "turned",
+          "start_ms": 129140,
+          "end_ms": 129440
+        },
+        {
+          "word": "to",
+          "start_ms": 129460,
+          "end_ms": 129740
+        },
+        {
+          "word": "the",
+          "start_ms": 129740,
+          "end_ms": 129820
+        },
+        {
+          "word": "camera,",
+          "start_ms": 129820,
+          "end_ms": 130420
+        },
+        {
+          "word": "right",
+          "start_ms": 130740,
+          "end_ms": 130800
+        },
+        {
+          "word": "arm",
+          "start_ms": 130800,
+          "end_ms": 131100
+        },
+        {
+          "word": "lifted",
+          "start_ms": 131100,
+          "end_ms": 131440
+        },
+        {
+          "word": "high,",
+          "start_ms": 131440,
+          "end_ms": 132140
+        },
+        {
+          "word": "touching",
+          "start_ms": 132580,
+          "end_ms": 132760
+        },
+        {
+          "word": "the",
+          "start_ms": 132760,
+          "end_ms": 132980
+        },
+        {
+          "word": "tip",
+          "start_ms": 132980,
+          "end_ms": 133280
+        },
+        {
+          "word": "of",
+          "start_ms": 133280,
+          "end_ms": 133520
+        },
+        {
+          "word": "a",
+          "start_ms": 133520,
+          "end_ms": 133600
+        },
+        {
+          "word": "flat",
+          "start_ms": 133600,
+          "end_ms": 133860
+        },
+        {
+          "word": "brush",
+          "start_ms": 133860,
+          "end_ms": 134160
+        },
+        {
+          "word": "to",
+          "start_ms": 134480,
+          "end_ms": 134580
+        },
+        {
+          "word": "the",
+          "start_ms": 134580,
+          "end_ms": 134700
+        },
+        {
+          "word": "final",
+          "start_ms": 134700,
+          "end_ms": 134980
+        },
+        {
+          "word": "letter",
+          "start_ms": 134980,
+          "end_ms": 135340
+        },
+        {
+          "word": "of",
+          "start_ms": 135340,
+          "end_ms": 135700
+        },
+        {
+          "word": "'Bell",
+          "start_ms": 135700,
+          "end_ms": 135880
+        },
+        {
+          "word": "Street.'",
+          "start_ms": 135880,
+          "end_ms": 136320
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 6,
+      "text": "'That's my mother,' the man said softly, a quiet wonder warming his voice.",
+      "start_ms": 137560,
+      "end_ms": 142590,
+      "words": [
+        {
+          "word": "'That's",
+          "start_ms": 137560,
+          "end_ms": 137820
+        },
+        {
+          "word": "my",
+          "start_ms": 137840,
+          "end_ms": 137960
+        },
+        {
+          "word": "mother,'",
+          "start_ms": 137960,
+          "end_ms": 138520
+        },
+        {
+          "word": "the",
+          "start_ms": 139020,
+          "end_ms": 139040
+        },
+        {
+          "word": "man",
+          "start_ms": 139020,
+          "end_ms": 139200
+        },
+        {
+          "word": "said",
+          "start_ms": 139200,
+          "end_ms": 139420
+        },
+        {
+          "word": "softly,",
+          "start_ms": 139420,
+          "end_ms": 139970
+        },
+        {
+          "word": "a",
+          "start_ms": 140360,
+          "end_ms": 140380
+        },
+        {
+          "word": "quiet",
+          "start_ms": 140360,
+          "end_ms": 140680
+        },
+        {
+          "word": "wonder",
+          "start_ms": 140680,
+          "end_ms": 140980
+        },
+        {
+          "word": "warming",
+          "start_ms": 140980,
+          "end_ms": 141400
+        },
+        {
+          "word": "his",
+          "start_ms": 141400,
+          "end_ms": 141740
+        },
+        {
+          "word": "voice.",
+          "start_ms": 141740,
+          "end_ms": 142590
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 6,
+      "text": "'May Field.",
+      "start_ms": 143140,
+      "end_ms": 143760,
+      "words": [
+        {
+          "word": "'May",
+          "start_ms": 143140,
+          "end_ms": 143160
+        },
+        {
+          "word": "Field.",
+          "start_ms": 143140,
+          "end_ms": 143760
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 6,
+      "text": "She hand-painted route boards for the bus company back in the fifties, and when I was a boy my job was carrying her paint tins.",
+      "start_ms": 144280,
+      "end_ms": 150800,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 144280,
+          "end_ms": 144380
+        },
+        {
+          "word": "hand-painted",
+          "start_ms": 144380,
+          "end_ms": 144980
+        },
+        {
+          "word": "route",
+          "start_ms": 144980,
+          "end_ms": 145260
+        },
+        {
+          "word": "boards",
+          "start_ms": 145260,
+          "end_ms": 145540
+        },
+        {
+          "word": "for",
+          "start_ms": 145540,
+          "end_ms": 145820
+        },
+        {
+          "word": "the",
+          "start_ms": 145820,
+          "end_ms": 145920
+        },
+        {
+          "word": "bus",
+          "start_ms": 145920,
+          "end_ms": 146080
+        },
+        {
+          "word": "company",
+          "start_ms": 146080,
+          "end_ms": 146380
+        },
+        {
+          "word": "back",
+          "start_ms": 146380,
+          "end_ms": 146700
+        },
+        {
+          "word": "in",
+          "start_ms": 146700,
+          "end_ms": 146900
+        },
+        {
+          "word": "the",
+          "start_ms": 146900,
+          "end_ms": 146960
+        },
+        {
+          "word": "fifties,",
+          "start_ms": 146960,
+          "end_ms": 147460
+        },
+        {
+          "word": "and",
+          "start_ms": 147800,
+          "end_ms": 147900
+        },
+        {
+          "word": "when",
+          "start_ms": 147900,
+          "end_ms": 148000
+        },
+        {
+          "word": "I",
+          "start_ms": 148000,
+          "end_ms": 148140
+        },
+        {
+          "word": "was",
+          "start_ms": 148140,
+          "end_ms": 148240
+        },
+        {
+          "word": "a",
+          "start_ms": 148240,
+          "end_ms": 148320
+        },
+        {
+          "word": "boy",
+          "start_ms": 148320,
+          "end_ms": 148520
+        },
+        {
+          "word": "my",
+          "start_ms": 148520,
+          "end_ms": 148920
+        },
+        {
+          "word": "job",
+          "start_ms": 148920,
+          "end_ms": 149260
+        },
+        {
+          "word": "was",
+          "start_ms": 149260,
+          "end_ms": 149420
+        },
+        {
+          "word": "carrying",
+          "start_ms": 149420,
+          "end_ms": 149740
+        },
+        {
+          "word": "her",
+          "start_ms": 149740,
+          "end_ms": 150100
+        },
+        {
+          "word": "paint",
+          "start_ms": 150100,
+          "end_ms": 150300
+        },
+        {
+          "word": "tins.",
+          "start_ms": 150300,
+          "end_ms": 150800
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 6,
+      "text": "Look—the first coat of white didn't quite hide the old lettering, so she climbed up on a wooden chair to touch it up while the driver steadied the legs.'",
+      "start_ms": 151900,
+      "end_ms": 159080,
+      "words": [
+        {
+          "word": "Look—the",
+          "start_ms": 151900,
+          "end_ms": 152000
+        },
+        {
+          "word": "first",
+          "start_ms": 152000,
+          "end_ms": 152220
+        },
+        {
+          "word": "coat",
+          "start_ms": 152220,
+          "end_ms": 152420
+        },
+        {
+          "word": "of",
+          "start_ms": 152420,
+          "end_ms": 152560
+        },
+        {
+          "word": "white",
+          "start_ms": 152560,
+          "end_ms": 152720
+        },
+        {
+          "word": "didn't",
+          "start_ms": 152720,
+          "end_ms": 153140
+        },
+        {
+          "word": "quite",
+          "start_ms": 153140,
+          "end_ms": 153400
+        },
+        {
+          "word": "hide",
+          "start_ms": 153400,
+          "end_ms": 153780
+        },
+        {
+          "word": "the",
+          "start_ms": 153780,
+          "end_ms": 153960
+        },
+        {
+          "word": "old",
+          "start_ms": 153960,
+          "end_ms": 154140
+        },
+        {
+          "word": "lettering,",
+          "start_ms": 154140,
+          "end_ms": 154640
+        },
+        {
+          "word": "so",
+          "start_ms": 154900,
+          "end_ms": 155000
+        },
+        {
+          "word": "she",
+          "start_ms": 155000,
+          "end_ms": 155120
+        },
+        {
+          "word": "climbed",
+          "start_ms": 155120,
+          "end_ms": 155300
+        },
+        {
+          "word": "up",
+          "start_ms": 155300,
+          "end_ms": 155600
+        },
+        {
+          "word": "on",
+          "start_ms": 155600,
+          "end_ms": 155760
+        },
+        {
+          "word": "a",
+          "start_ms": 155760,
+          "end_ms": 155840
+        },
+        {
+          "word": "wooden",
+          "start_ms": 155840,
+          "end_ms": 156020
+        },
+        {
+          "word": "chair",
+          "start_ms": 156020,
+          "end_ms": 156340
+        },
+        {
+          "word": "to",
+          "start_ms": 156340,
+          "end_ms": 156540
+        },
+        {
+          "word": "touch",
+          "start_ms": 156660,
+          "end_ms": 156760
+        },
+        {
+          "word": "it",
+          "start_ms": 156760,
+          "end_ms": 156860
+        },
+        {
+          "word": "up",
+          "start_ms": 156860,
+          "end_ms": 157040
+        },
+        {
+          "word": "while",
+          "start_ms": 157040,
+          "end_ms": 157520
+        },
+        {
+          "word": "the",
+          "start_ms": 157520,
+          "end_ms": 157660
+        },
+        {
+          "word": "driver",
+          "start_ms": 157660,
+          "end_ms": 157900
+        },
+        {
+          "word": "steadied",
+          "start_ms": 157900,
+          "end_ms": 158560
+        },
+        {
+          "word": "the",
+          "start_ms": 158560,
+          "end_ms": 158640
+        },
+        {
+          "word": "legs.'",
+          "start_ms": 158640,
+          "end_ms": 159080
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 7,
+      "text": "Nora's heart raced.",
+      "start_ms": 160140,
+      "end_ms": 161160,
+      "words": [
+        {
+          "word": "Nora's",
+          "start_ms": 160140,
+          "end_ms": 160380
+        },
+        {
+          "word": "heart",
+          "start_ms": 160400,
+          "end_ms": 160560
+        },
+        {
+          "word": "raced.",
+          "start_ms": 160560,
+          "end_ms": 161160
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 7,
+      "text": "'May Field,' she repeated, flipping over her typed label card to scribble the name—and his own name, Ed—on the back.",
+      "start_ms": 161880,
+      "end_ms": 168660,
+      "words": [
+        {
+          "word": "'May",
+          "start_ms": 161880,
+          "end_ms": 161940
+        },
+        {
+          "word": "Field,'",
+          "start_ms": 161940,
+          "end_ms": 162680
+        },
+        {
+          "word": "she",
+          "start_ms": 163100,
+          "end_ms": 163120
+        },
+        {
+          "word": "repeated,",
+          "start_ms": 163100,
+          "end_ms": 163300
+        },
+        {
+          "word": "flipping",
+          "start_ms": 164100,
+          "end_ms": 164120
+        },
+        {
+          "word": "over",
+          "start_ms": 164120,
+          "end_ms": 164460
+        },
+        {
+          "word": "her",
+          "start_ms": 164460,
+          "end_ms": 164620
+        },
+        {
+          "word": "typed",
+          "start_ms": 164620,
+          "end_ms": 164840
+        },
+        {
+          "word": "label",
+          "start_ms": 164840,
+          "end_ms": 165200
+        },
+        {
+          "word": "card",
+          "start_ms": 165200,
+          "end_ms": 165580
+        },
+        {
+          "word": "to",
+          "start_ms": 165580,
+          "end_ms": 165740
+        },
+        {
+          "word": "scribble",
+          "start_ms": 165740,
+          "end_ms": 166060
+        },
+        {
+          "word": "the",
+          "start_ms": 166060,
+          "end_ms": 166140
+        },
+        {
+          "word": "name—and",
+          "start_ms": 166140,
+          "end_ms": 167040
+        },
+        {
+          "word": "his",
+          "start_ms": 167040,
+          "end_ms": 167200
+        },
+        {
+          "word": "own",
+          "start_ms": 167200,
+          "end_ms": 167400
+        },
+        {
+          "word": "name,",
+          "start_ms": 167400,
+          "end_ms": 167820
+        },
+        {
+          "word": "Ed—on",
+          "start_ms": 167920,
+          "end_ms": 168360
+        },
+        {
+          "word": "the",
+          "start_ms": 168360,
+          "end_ms": 168460
+        },
+        {
+          "word": "back.",
+          "start_ms": 168460,
+          "end_ms": 168660
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 7,
+      "text": "Ed asked when the library show opened, snapped a quick photo of the card on his phone, and tucked his paperback under his arm.",
+      "start_ms": 169460,
+      "end_ms": 175240,
+      "words": [
+        {
+          "word": "Ed",
+          "start_ms": 169460,
+          "end_ms": 169580
+        },
+        {
+          "word": "asked",
+          "start_ms": 169580,
+          "end_ms": 169900
+        },
+        {
+          "word": "when",
+          "start_ms": 169900,
+          "end_ms": 170120
+        },
+        {
+          "word": "the",
+          "start_ms": 170120,
+          "end_ms": 170280
+        },
+        {
+          "word": "library",
+          "start_ms": 170280,
+          "end_ms": 170480
+        },
+        {
+          "word": "show",
+          "start_ms": 170480,
+          "end_ms": 170880
+        },
+        {
+          "word": "opened,",
+          "start_ms": 170880,
+          "end_ms": 171430
+        },
+        {
+          "word": "snapped",
+          "start_ms": 171640,
+          "end_ms": 171720
+        },
+        {
+          "word": "a",
+          "start_ms": 171720,
+          "end_ms": 171920
+        },
+        {
+          "word": "quick",
+          "start_ms": 171920,
+          "end_ms": 172060
+        },
+        {
+          "word": "photo",
+          "start_ms": 172060,
+          "end_ms": 172380
+        },
+        {
+          "word": "of",
+          "start_ms": 172380,
+          "end_ms": 172540
+        },
+        {
+          "word": "the",
+          "start_ms": 172540,
+          "end_ms": 172640
+        },
+        {
+          "word": "card",
+          "start_ms": 172640,
+          "end_ms": 172840
+        },
+        {
+          "word": "on",
+          "start_ms": 172840,
+          "end_ms": 173020
+        },
+        {
+          "word": "his",
+          "start_ms": 173020,
+          "end_ms": 173140
+        },
+        {
+          "word": "phone,",
+          "start_ms": 173140,
+          "end_ms": 173590
+        },
+        {
+          "word": "and",
+          "start_ms": 173600,
+          "end_ms": 173680
+        },
+        {
+          "word": "tucked",
+          "start_ms": 173680,
+          "end_ms": 173900
+        },
+        {
+          "word": "his",
+          "start_ms": 173900,
+          "end_ms": 174140
+        },
+        {
+          "word": "paperback",
+          "start_ms": 174140,
+          "end_ms": 174400
+        },
+        {
+          "word": "under",
+          "start_ms": 174400,
+          "end_ms": 174880
+        },
+        {
+          "word": "his",
+          "start_ms": 174880,
+          "end_ms": 175040
+        },
+        {
+          "word": "arm.",
+          "start_ms": 175040,
+          "end_ms": 175240
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 7,
+      "text": "'Got to run or I'll miss the four-fifteen,' he said, beaming as the shop bell jingled behind him.",
+      "start_ms": 175920,
+      "end_ms": 180700,
+      "words": [
+        {
+          "word": "'Got",
+          "start_ms": 175920,
+          "end_ms": 176020
+        },
+        {
+          "word": "to",
+          "start_ms": 176020,
+          "end_ms": 176120
+        },
+        {
+          "word": "run",
+          "start_ms": 176120,
+          "end_ms": 176260
+        },
+        {
+          "word": "or",
+          "start_ms": 176260,
+          "end_ms": 176480
+        },
+        {
+          "word": "I'll",
+          "start_ms": 176480,
+          "end_ms": 176580
+        },
+        {
+          "word": "miss",
+          "start_ms": 176580,
+          "end_ms": 176700
+        },
+        {
+          "word": "the",
+          "start_ms": 176700,
+          "end_ms": 176860
+        },
+        {
+          "word": "four-fifteen,'",
+          "start_ms": 176860,
+          "end_ms": 177460
+        },
+        {
+          "word": "he",
+          "start_ms": 177780,
+          "end_ms": 177800
+        },
+        {
+          "word": "said,",
+          "start_ms": 177780,
+          "end_ms": 178130
+        },
+        {
+          "word": "beaming",
+          "start_ms": 178380,
+          "end_ms": 178640
+        },
+        {
+          "word": "as",
+          "start_ms": 178640,
+          "end_ms": 178880
+        },
+        {
+          "word": "the",
+          "start_ms": 178880,
+          "end_ms": 179020
+        },
+        {
+          "word": "shop",
+          "start_ms": 179020,
+          "end_ms": 179240
+        },
+        {
+          "word": "bell",
+          "start_ms": 179240,
+          "end_ms": 179440
+        },
+        {
+          "word": "jingled",
+          "start_ms": 179440,
+          "end_ms": 179860
+        },
+        {
+          "word": "behind",
+          "start_ms": 179860,
+          "end_ms": 180100
+        },
+        {
+          "word": "him.",
+          "start_ms": 180100,
+          "end_ms": 180700
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 8,
+      "text": "Only after the door shut did Nora remember her useless frame.",
+      "start_ms": 181400,
+      "end_ms": 184820,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 181400,
+          "end_ms": 181520
+        },
+        {
+          "word": "after",
+          "start_ms": 181520,
+          "end_ms": 181840
+        },
+        {
+          "word": "the",
+          "start_ms": 181840,
+          "end_ms": 182120
+        },
+        {
+          "word": "door",
+          "start_ms": 182120,
+          "end_ms": 182280
+        },
+        {
+          "word": "shut",
+          "start_ms": 182280,
+          "end_ms": 182600
+        },
+        {
+          "word": "did",
+          "start_ms": 182600,
+          "end_ms": 182960
+        },
+        {
+          "word": "Nora",
+          "start_ms": 182960,
+          "end_ms": 183140
+        },
+        {
+          "word": "remember",
+          "start_ms": 183140,
+          "end_ms": 183580
+        },
+        {
+          "word": "her",
+          "start_ms": 183580,
+          "end_ms": 183920
+        },
+        {
+          "word": "useless",
+          "start_ms": 183920,
+          "end_ms": 184240
+        },
+        {
+          "word": "frame.",
+          "start_ms": 184240,
+          "end_ms": 184820
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 8,
+      "text": "She asked the shopkeeper if she could swap it for the larger one still sitting on the shelf at the exact same price.",
+      "start_ms": 185660,
+      "end_ms": 190980,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 185660,
+          "end_ms": 185760
+        },
+        {
+          "word": "asked",
+          "start_ms": 185760,
+          "end_ms": 185960
+        },
+        {
+          "word": "the",
+          "start_ms": 185960,
+          "end_ms": 186160
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 186160,
+          "end_ms": 186540
+        },
+        {
+          "word": "if",
+          "start_ms": 186540,
+          "end_ms": 186840
+        },
+        {
+          "word": "she",
+          "start_ms": 186840,
+          "end_ms": 186960
+        },
+        {
+          "word": "could",
+          "start_ms": 186960,
+          "end_ms": 187100
+        },
+        {
+          "word": "swap",
+          "start_ms": 187200,
+          "end_ms": 187380
+        },
+        {
+          "word": "it",
+          "start_ms": 187380,
+          "end_ms": 187600
+        },
+        {
+          "word": "for",
+          "start_ms": 187620,
+          "end_ms": 187720
+        },
+        {
+          "word": "the",
+          "start_ms": 187720,
+          "end_ms": 187840
+        },
+        {
+          "word": "larger",
+          "start_ms": 187840,
+          "end_ms": 188060
+        },
+        {
+          "word": "one",
+          "start_ms": 188060,
+          "end_ms": 188400
+        },
+        {
+          "word": "still",
+          "start_ms": 188400,
+          "end_ms": 188660
+        },
+        {
+          "word": "sitting",
+          "start_ms": 188660,
+          "end_ms": 188920
+        },
+        {
+          "word": "on",
+          "start_ms": 188920,
+          "end_ms": 189080
+        },
+        {
+          "word": "the",
+          "start_ms": 189080,
+          "end_ms": 189180
+        },
+        {
+          "word": "shelf",
+          "start_ms": 189180,
+          "end_ms": 189380
+        },
+        {
+          "word": "at",
+          "start_ms": 189380,
+          "end_ms": 189780
+        },
+        {
+          "word": "the",
+          "start_ms": 189780,
+          "end_ms": 189940
+        },
+        {
+          "word": "exact",
+          "start_ms": 189940,
+          "end_ms": 190160
+        },
+        {
+          "word": "same",
+          "start_ms": 190160,
+          "end_ms": 190600
+        },
+        {
+          "word": "price.",
+          "start_ms": 190600,
+          "end_ms": 190980
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 8,
+      "text": "The shopkeeper checked Nora's receipt against the wall clock—eight minutes ago—and calmly pulled a strip of red-edged paper from the wooden box.",
+      "start_ms": 191740,
+      "end_ms": 198720,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 191740,
+          "end_ms": 191840
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 191840,
+          "end_ms": 192220
+        },
+        {
+          "word": "checked",
+          "start_ms": 192220,
+          "end_ms": 192540
+        },
+        {
+          "word": "Nora's",
+          "start_ms": 192540,
+          "end_ms": 193000
+        },
+        {
+          "word": "receipt",
+          "start_ms": 193000,
+          "end_ms": 193280
+        },
+        {
+          "word": "against",
+          "start_ms": 193280,
+          "end_ms": 193580
+        },
+        {
+          "word": "the",
+          "start_ms": 193580,
+          "end_ms": 193800
+        },
+        {
+          "word": "wall",
+          "start_ms": 193800,
+          "end_ms": 193940
+        },
+        {
+          "word": "clock—eight",
+          "start_ms": 194700,
+          "end_ms": 194800
+        },
+        {
+          "word": "minutes",
+          "start_ms": 194800,
+          "end_ms": 195040
+        },
+        {
+          "word": "ago—and",
+          "start_ms": 195040,
+          "end_ms": 195940
+        },
+        {
+          "word": "calmly",
+          "start_ms": 195940,
+          "end_ms": 196140
+        },
+        {
+          "word": "pulled",
+          "start_ms": 196140,
+          "end_ms": 196540
+        },
+        {
+          "word": "a",
+          "start_ms": 196540,
+          "end_ms": 196720
+        },
+        {
+          "word": "strip",
+          "start_ms": 196720,
+          "end_ms": 196900
+        },
+        {
+          "word": "of",
+          "start_ms": 196900,
+          "end_ms": 197060
+        },
+        {
+          "word": "red-edged",
+          "start_ms": 197060,
+          "end_ms": 197540
+        },
+        {
+          "word": "paper",
+          "start_ms": 197540,
+          "end_ms": 197780
+        },
+        {
+          "word": "from",
+          "start_ms": 197780,
+          "end_ms": 198140
+        },
+        {
+          "word": "the",
+          "start_ms": 198140,
+          "end_ms": 198240
+        },
+        {
+          "word": "wooden",
+          "start_ms": 198240,
+          "end_ms": 198360
+        },
+        {
+          "word": "box.",
+          "start_ms": 198360,
+          "end_ms": 198720
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 9,
+      "text": "'Easy enough,' the shopkeeper said.",
+      "start_ms": 199540,
+      "end_ms": 202040,
+      "words": [
+        {
+          "word": "'Easy",
+          "start_ms": 199540,
+          "end_ms": 199640
+        },
+        {
+          "word": "enough,'",
+          "start_ms": 199640,
+          "end_ms": 200100
+        },
+        {
+          "word": "the",
+          "start_ms": 201950,
+          "end_ms": 202000
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 202000,
+          "end_ms": 202020
+        },
+        {
+          "word": "said.",
+          "start_ms": 202020,
+          "end_ms": 202040
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 9,
+      "text": "'Point to the larger frame you want.",
+      "start_ms": 202020,
+      "end_ms": 202880,
+      "words": [
+        {
+          "word": "'Point",
+          "start_ms": 202020,
+          "end_ms": 202040
+        },
+        {
+          "word": "to",
+          "start_ms": 202020,
+          "end_ms": 202040
+        },
+        {
+          "word": "the",
+          "start_ms": 202020,
+          "end_ms": 202040
+        },
+        {
+          "word": "larger",
+          "start_ms": 202020,
+          "end_ms": 202160
+        },
+        {
+          "word": "frame",
+          "start_ms": 202160,
+          "end_ms": 202540
+        },
+        {
+          "word": "you",
+          "start_ms": 202540,
+          "end_ms": 202700
+        },
+        {
+          "word": "want.",
+          "start_ms": 202700,
+          "end_ms": 202880
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 9,
+      "text": "Once I run this red slip through the till, the last ten minutes roll back to the start.",
+      "start_ms": 203420,
+      "end_ms": 207460,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 203420,
+          "end_ms": 203440
+        },
+        {
+          "word": "I",
+          "start_ms": 203440,
+          "end_ms": 203620
+        },
+        {
+          "word": "run",
+          "start_ms": 203620,
+          "end_ms": 203780
+        },
+        {
+          "word": "this",
+          "start_ms": 203780,
+          "end_ms": 203940
+        },
+        {
+          "word": "red",
+          "start_ms": 203940,
+          "end_ms": 204120
+        },
+        {
+          "word": "slip",
+          "start_ms": 204120,
+          "end_ms": 204420
+        },
+        {
+          "word": "through",
+          "start_ms": 204420,
+          "end_ms": 204680
+        },
+        {
+          "word": "the",
+          "start_ms": 204680,
+          "end_ms": 204820
+        },
+        {
+          "word": "till,",
+          "start_ms": 204820,
+          "end_ms": 205140
+        },
+        {
+          "word": "the",
+          "start_ms": 205460,
+          "end_ms": 205480
+        },
+        {
+          "word": "last",
+          "start_ms": 205460,
+          "end_ms": 205660
+        },
+        {
+          "word": "ten",
+          "start_ms": 205660,
+          "end_ms": 206060
+        },
+        {
+          "word": "minutes",
+          "start_ms": 206060,
+          "end_ms": 206300
+        },
+        {
+          "word": "roll",
+          "start_ms": 206300,
+          "end_ms": 206660
+        },
+        {
+          "word": "back",
+          "start_ms": 206660,
+          "end_ms": 206880
+        },
+        {
+          "word": "to",
+          "start_ms": 206880,
+          "end_ms": 207080
+        },
+        {
+          "word": "the",
+          "start_ms": 207080,
+          "end_ms": 207180
+        },
+        {
+          "word": "start.",
+          "start_ms": 207180,
+          "end_ms": 207460
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 9,
+      "text": "You'll walk straight to the shelf, buy the right frame, and walk out happy.'",
+      "start_ms": 207960,
+      "end_ms": 211120,
+      "words": [
+        {
+          "word": "You'll",
+          "start_ms": 207960,
+          "end_ms": 208060
+        },
+        {
+          "word": "walk",
+          "start_ms": 208060,
+          "end_ms": 208240
+        },
+        {
+          "word": "straight",
+          "start_ms": 208240,
+          "end_ms": 208480
+        },
+        {
+          "word": "to",
+          "start_ms": 208480,
+          "end_ms": 208660
+        },
+        {
+          "word": "the",
+          "start_ms": 208660,
+          "end_ms": 208760
+        },
+        {
+          "word": "shelf,",
+          "start_ms": 208760,
+          "end_ms": 209040
+        },
+        {
+          "word": "buy",
+          "start_ms": 209340,
+          "end_ms": 209440
+        },
+        {
+          "word": "the",
+          "start_ms": 209440,
+          "end_ms": 209600
+        },
+        {
+          "word": "right",
+          "start_ms": 209600,
+          "end_ms": 209720
+        },
+        {
+          "word": "frame,",
+          "start_ms": 209720,
+          "end_ms": 210120
+        },
+        {
+          "word": "and",
+          "start_ms": 210340,
+          "end_ms": 210440
+        },
+        {
+          "word": "walk",
+          "start_ms": 210440,
+          "end_ms": 210580
+        },
+        {
+          "word": "out",
+          "start_ms": 210580,
+          "end_ms": 210760
+        },
+        {
+          "word": "happy.'",
+          "start_ms": 210760,
+          "end_ms": 211120
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "paragraph": 10,
+      "text": "Nora's hand hovered over the receipt.",
+      "start_ms": 212160,
+      "end_ms": 214000,
+      "words": [
+        {
+          "word": "Nora's",
+          "start_ms": 212160,
+          "end_ms": 212460
+        },
+        {
+          "word": "hand",
+          "start_ms": 212460,
+          "end_ms": 212660
+        },
+        {
+          "word": "hovered",
+          "start_ms": 212660,
+          "end_ms": 213080
+        },
+        {
+          "word": "over",
+          "start_ms": 213080,
+          "end_ms": 213380
+        },
+        {
+          "word": "the",
+          "start_ms": 213380,
+          "end_ms": 213520
+        },
+        {
+          "word": "receipt.",
+          "start_ms": 213520,
+          "end_ms": 214000
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "paragraph": 10,
+      "text": "Then she glanced down at the ink still fresh on her label card.",
+      "start_ms": 214460,
+      "end_ms": 217400,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 214460,
+          "end_ms": 214560
+        },
+        {
+          "word": "she",
+          "start_ms": 214560,
+          "end_ms": 214700
+        },
+        {
+          "word": "glanced",
+          "start_ms": 214700,
+          "end_ms": 214880
+        },
+        {
+          "word": "down",
+          "start_ms": 214880,
+          "end_ms": 215320
+        },
+        {
+          "word": "at",
+          "start_ms": 215320,
+          "end_ms": 215460
+        },
+        {
+          "word": "the",
+          "start_ms": 215460,
+          "end_ms": 215540
+        },
+        {
+          "word": "ink",
+          "start_ms": 215540,
+          "end_ms": 215720
+        },
+        {
+          "word": "still",
+          "start_ms": 215720,
+          "end_ms": 216140
+        },
+        {
+          "word": "fresh",
+          "start_ms": 216140,
+          "end_ms": 216400
+        },
+        {
+          "word": "on",
+          "start_ms": 216400,
+          "end_ms": 216680
+        },
+        {
+          "word": "her",
+          "start_ms": 216680,
+          "end_ms": 216820
+        },
+        {
+          "word": "label",
+          "start_ms": 216820,
+          "end_ms": 216980
+        },
+        {
+          "word": "card.",
+          "start_ms": 216980,
+          "end_ms": 217400
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "paragraph": 10,
+      "text": "'Wait,' she asked slowly.",
+      "start_ms": 218260,
+      "end_ms": 220100,
+      "words": [
+        {
+          "word": "'Wait,'",
+          "start_ms": 218260,
+          "end_ms": 218600
+        },
+        {
+          "word": "she",
+          "start_ms": 219100,
+          "end_ms": 219200
+        },
+        {
+          "word": "asked",
+          "start_ms": 219200,
+          "end_ms": 219380
+        },
+        {
+          "word": "slowly.",
+          "start_ms": 219380,
+          "end_ms": 220100
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "paragraph": 10,
+      "text": "'What about the man with the paperback?",
+      "start_ms": 220760,
+      "end_ms": 221940,
+      "words": [
+        {
+          "word": "'What",
+          "start_ms": 220760,
+          "end_ms": 220780
+        },
+        {
+          "word": "about",
+          "start_ms": 220760,
+          "end_ms": 220940
+        },
+        {
+          "word": "the",
+          "start_ms": 220940,
+          "end_ms": 221120
+        },
+        {
+          "word": "man",
+          "start_ms": 221120,
+          "end_ms": 221280
+        },
+        {
+          "word": "with",
+          "start_ms": 221280,
+          "end_ms": 221440
+        },
+        {
+          "word": "the",
+          "start_ms": 221440,
+          "end_ms": 221540
+        },
+        {
+          "word": "paperback?",
+          "start_ms": 221540,
+          "end_ms": 221940
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "paragraph": 10,
+      "text": "Will he still come in and see the photograph?'",
+      "start_ms": 222620,
+      "end_ms": 224470,
+      "words": [
+        {
+          "word": "Will",
+          "start_ms": 222620,
+          "end_ms": 222680
+        },
+        {
+          "word": "he",
+          "start_ms": 222680,
+          "end_ms": 222860
+        },
+        {
+          "word": "still",
+          "start_ms": 222860,
+          "end_ms": 223120
+        },
+        {
+          "word": "come",
+          "start_ms": 223120,
+          "end_ms": 223400
+        },
+        {
+          "word": "in",
+          "start_ms": 223400,
+          "end_ms": 223560
+        },
+        {
+          "word": "and",
+          "start_ms": 223560,
+          "end_ms": 223740
+        },
+        {
+          "word": "see",
+          "start_ms": 223740,
+          "end_ms": 223900
+        },
+        {
+          "word": "the",
+          "start_ms": 223900,
+          "end_ms": 224020
+        },
+        {
+          "word": "photograph?'",
+          "start_ms": 224020,
+          "end_ms": 224470
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "paragraph": 11,
+      "text": "The shopkeeper tapped the red border gently.",
+      "start_ms": 225480,
+      "end_ms": 227340,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 225480,
+          "end_ms": 225500
+        },
+        {
+          "word": "shopkeeper",
+          "start_ms": 225500,
+          "end_ms": 225860
+        },
+        {
+          "word": "tapped",
+          "start_ms": 225860,
+          "end_ms": 226220
+        },
+        {
+          "word": "the",
+          "start_ms": 226220,
+          "end_ms": 226520
+        },
+        {
+          "word": "red",
+          "start_ms": 226520,
+          "end_ms": 226680
+        },
+        {
+          "word": "border",
+          "start_ms": 226680,
+          "end_ms": 226940
+        },
+        {
+          "word": "gently.",
+          "start_ms": 226940,
+          "end_ms": 227340
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "paragraph": 11,
+      "text": "'He may still buy his book.",
+      "start_ms": 228100,
+      "end_ms": 229420,
+      "words": [
+        {
+          "word": "'He",
+          "start_ms": 228100,
+          "end_ms": 228180
+        },
+        {
+          "word": "may",
+          "start_ms": 228180,
+          "end_ms": 228440
+        },
+        {
+          "word": "still",
+          "start_ms": 228440,
+          "end_ms": 228700
+        },
+        {
+          "word": "buy",
+          "start_ms": 228700,
+          "end_ms": 228900
+        },
+        {
+          "word": "his",
+          "start_ms": 228900,
+          "end_ms": 229100
+        },
+        {
+          "word": "book.",
+          "start_ms": 229100,
+          "end_ms": 229420
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "paragraph": 11,
+      "text": "Yet if you pick the larger frame first, you won't pull the photo out across the counter.",
+      "start_ms": 229720,
+      "end_ms": 233880,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 229720,
+          "end_ms": 229800
+        },
+        {
+          "word": "if",
+          "start_ms": 229800,
+          "end_ms": 230080
+        },
+        {
+          "word": "you",
+          "start_ms": 230080,
+          "end_ms": 230180
+        },
+        {
+          "word": "pick",
+          "start_ms": 230180,
+          "end_ms": 230320
+        },
+        {
+          "word": "the",
+          "start_ms": 230320,
+          "end_ms": 230480
+        },
+        {
+          "word": "larger",
+          "start_ms": 230480,
+          "end_ms": 230740
+        },
+        {
+          "word": "frame",
+          "start_ms": 230740,
+          "end_ms": 231120
+        },
+        {
+          "word": "first,",
+          "start_ms": 231120,
+          "end_ms": 231700
+        },
+        {
+          "word": "you",
+          "start_ms": 232000,
+          "end_ms": 232020
+        },
+        {
+          "word": "won't",
+          "start_ms": 232020,
+          "end_ms": 232220
+        },
+        {
+          "word": "pull",
+          "start_ms": 232220,
+          "end_ms": 232400
+        },
+        {
+          "word": "the",
+          "start_ms": 232400,
+          "end_ms": 232520
+        },
+        {
+          "word": "photo",
+          "start_ms": 232520,
+          "end_ms": 232800
+        },
+        {
+          "word": "out",
+          "start_ms": 232800,
+          "end_ms": 232960
+        },
+        {
+          "word": "across",
+          "start_ms": 232960,
+          "end_ms": 233220
+        },
+        {
+          "word": "the",
+          "start_ms": 233220,
+          "end_ms": 233480
+        },
+        {
+          "word": "counter.",
+          "start_ms": 233480,
+          "end_ms": 233880
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "paragraph": 11,
+      "text": "Everything in those ten minutes resets—including the conversation, and the name in your hand.",
+      "start_ms": 234460,
+      "end_ms": 240380,
+      "words": [
+        {
+          "word": "Everything",
+          "start_ms": 234460,
+          "end_ms": 234760
+        },
+        {
+          "word": "in",
+          "start_ms": 234760,
+          "end_ms": 235100
+        },
+        {
+          "word": "those",
+          "start_ms": 235100,
+          "end_ms": 235260
+        },
+        {
+          "word": "ten",
+          "start_ms": 235260,
+          "end_ms": 235540
+        },
+        {
+          "word": "minutes",
+          "start_ms": 235540,
+          "end_ms": 235860
+        },
+        {
+          "word": "resets—including",
+          "start_ms": 235860,
+          "end_ms": 237300
+        },
+        {
+          "word": "the",
+          "start_ms": 237300,
+          "end_ms": 237680
+        },
+        {
+          "word": "conversation,",
+          "start_ms": 237680,
+          "end_ms": 238530
+        },
+        {
+          "word": "and",
+          "start_ms": 238720,
+          "end_ms": 238800
+        },
+        {
+          "word": "the",
+          "start_ms": 238800,
+          "end_ms": 238940
+        },
+        {
+          "word": "name",
+          "start_ms": 238940,
+          "end_ms": 239260
+        },
+        {
+          "word": "in",
+          "start_ms": 239260,
+          "end_ms": 239640
+        },
+        {
+          "word": "your",
+          "start_ms": 239640,
+          "end_ms": 239860
+        },
+        {
+          "word": "hand.",
+          "start_ms": 239860,
+          "end_ms": 240380
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "paragraph": 11,
+      "text": "You won't even know you lost it.'",
+      "start_ms": 240800,
+      "end_ms": 242100,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 240800,
+          "end_ms": 240900
+        },
+        {
+          "word": "won't",
+          "start_ms": 240900,
+          "end_ms": 241140
+        },
+        {
+          "word": "even",
+          "start_ms": 241140,
+          "end_ms": 241240
+        },
+        {
+          "word": "know",
+          "start_ms": 241240,
+          "end_ms": 241460
+        },
+        {
+          "word": "you",
+          "start_ms": 241460,
+          "end_ms": 241600
+        },
+        {
+          "word": "lost",
+          "start_ms": 241600,
+          "end_ms": 241800
+        },
+        {
+          "word": "it.'",
+          "start_ms": 241800,
+          "end_ms": 242100
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "paragraph": 12,
+      "text": "Silence settled over the dusty counter.",
+      "start_ms": 243120,
+      "end_ms": 245240,
+      "words": [
+        {
+          "word": "Silence",
+          "start_ms": 243120,
+          "end_ms": 243480
+        },
+        {
+          "word": "settled",
+          "start_ms": 243480,
+          "end_ms": 243920
+        },
+        {
+          "word": "over",
+          "start_ms": 243980,
+          "end_ms": 244240
+        },
+        {
+          "word": "the",
+          "start_ms": 244240,
+          "end_ms": 244500
+        },
+        {
+          "word": "dusty",
+          "start_ms": 244500,
+          "end_ms": 244680
+        },
+        {
+          "word": "counter.",
+          "start_ms": 244680,
+          "end_ms": 245240
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "paragraph": 12,
+      "text": "Up on the shelf sat the larger frame, neat and waiting.",
+      "start_ms": 246120,
+      "end_ms": 250240,
+      "words": [
+        {
+          "word": "Up",
+          "start_ms": 246120,
+          "end_ms": 246140
+        },
+        {
+          "word": "on",
+          "start_ms": 246200,
+          "end_ms": 246300
+        },
+        {
+          "word": "the",
+          "start_ms": 246300,
+          "end_ms": 246420
+        },
+        {
+          "word": "shelf",
+          "start_ms": 246420,
+          "end_ms": 246660
+        },
+        {
+          "word": "sat",
+          "start_ms": 246660,
+          "end_ms": 247020
+        },
+        {
+          "word": "the",
+          "start_ms": 247020,
+          "end_ms": 247220
+        },
+        {
+          "word": "larger",
+          "start_ms": 247220,
+          "end_ms": 247520
+        },
+        {
+          "word": "frame,",
+          "start_ms": 247520,
+          "end_ms": 248120
+        },
+        {
+          "word": "neat",
+          "start_ms": 248640,
+          "end_ms": 248700
+        },
+        {
+          "word": "and",
+          "start_ms": 248700,
+          "end_ms": 249140
+        },
+        {
+          "word": "waiting.",
+          "start_ms": 249140,
+          "end_ms": 250240
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "paragraph": 12,
+      "text": "In Nora's fingers sat a scrap of card carrying a real name, a painted brush, and a son's voice recalling a long-gone afternoon.",
+      "start_ms": 250280,
+      "end_ms": 259660,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 250280,
+          "end_ms": 250300
+        },
+        {
+          "word": "Nora's",
+          "start_ms": 250280,
+          "end_ms": 250640
+        },
+        {
+          "word": "fingers",
+          "start_ms": 250640,
+          "end_ms": 250920
+        },
+        {
+          "word": "sat",
+          "start_ms": 250920,
+          "end_ms": 251500
+        },
+        {
+          "word": "a",
+          "start_ms": 251500,
+          "end_ms": 251700
+        },
+        {
+          "word": "scrap",
+          "start_ms": 251700,
+          "end_ms": 252020
+        },
+        {
+          "word": "of",
+          "start_ms": 252020,
+          "end_ms": 252260
+        },
+        {
+          "word": "card",
+          "start_ms": 252260,
+          "end_ms": 252540
+        },
+        {
+          "word": "carrying",
+          "start_ms": 252540,
+          "end_ms": 252980
+        },
+        {
+          "word": "a",
+          "start_ms": 252980,
+          "end_ms": 253400
+        },
+        {
+          "word": "real",
+          "start_ms": 253400,
+          "end_ms": 253740
+        },
+        {
+          "word": "name,",
+          "start_ms": 253740,
+          "end_ms": 254340
+        },
+        {
+          "word": "a",
+          "start_ms": 254760,
+          "end_ms": 254860
+        },
+        {
+          "word": "painted",
+          "start_ms": 254860,
+          "end_ms": 255100
+        },
+        {
+          "word": "brush,",
+          "start_ms": 255100,
+          "end_ms": 255700
+        },
+        {
+          "word": "and",
+          "start_ms": 256140,
+          "end_ms": 256260
+        },
+        {
+          "word": "a",
+          "start_ms": 256260,
+          "end_ms": 256340
+        },
+        {
+          "word": "son's",
+          "start_ms": 256340,
+          "end_ms": 256820
+        },
+        {
+          "word": "voice",
+          "start_ms": 256820,
+          "end_ms": 257100
+        },
+        {
+          "word": "recalling",
+          "start_ms": 257100,
+          "end_ms": 257480
+        },
+        {
+          "word": "a",
+          "start_ms": 257480,
+          "end_ms": 258080
+        },
+        {
+          "word": "long-gone",
+          "start_ms": 258080,
+          "end_ms": 258780
+        },
+        {
+          "word": "afternoon.",
+          "start_ms": 258780,
+          "end_ms": 259660
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "paragraph": 12,
+      "text": "Slowly, Nora turned the red-edged strip face down and slid it back across the wood.",
+      "start_ms": 260640,
+      "end_ms": 266140,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 260640,
+          "end_ms": 261420
+        },
+        {
+          "word": "Nora",
+          "start_ms": 261460,
+          "end_ms": 261620
+        },
+        {
+          "word": "turned",
+          "start_ms": 261620,
+          "end_ms": 261940
+        },
+        {
+          "word": "the",
+          "start_ms": 261940,
+          "end_ms": 262160
+        },
+        {
+          "word": "red-edged",
+          "start_ms": 262160,
+          "end_ms": 262740
+        },
+        {
+          "word": "strip",
+          "start_ms": 262740,
+          "end_ms": 263200
+        },
+        {
+          "word": "face",
+          "start_ms": 263200,
+          "end_ms": 263580
+        },
+        {
+          "word": "down",
+          "start_ms": 263580,
+          "end_ms": 263880
+        },
+        {
+          "word": "and",
+          "start_ms": 263880,
+          "end_ms": 264380
+        },
+        {
+          "word": "slid",
+          "start_ms": 264380,
+          "end_ms": 264660
+        },
+        {
+          "word": "it",
+          "start_ms": 264660,
+          "end_ms": 264840
+        },
+        {
+          "word": "back",
+          "start_ms": 264840,
+          "end_ms": 265060
+        },
+        {
+          "word": "across",
+          "start_ms": 265060,
+          "end_ms": 265480
+        },
+        {
+          "word": "the",
+          "start_ms": 265480,
+          "end_ms": 265780
+        },
+        {
+          "word": "wood.",
+          "start_ms": 265780,
+          "end_ms": 266140
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "paragraph": 12,
+      "text": "'Never mind,' she said with a smile.",
+      "start_ms": 266900,
+      "end_ms": 268720,
+      "words": [
+        {
+          "word": "'Never",
+          "start_ms": 266900,
+          "end_ms": 267020
+        },
+        {
+          "word": "mind,'",
+          "start_ms": 267020,
+          "end_ms": 267520
+        },
+        {
+          "word": "she",
+          "start_ms": 267780,
+          "end_ms": 267820
+        },
+        {
+          "word": "said",
+          "start_ms": 267820,
+          "end_ms": 268020
+        },
+        {
+          "word": "with",
+          "start_ms": 268020,
+          "end_ms": 268180
+        },
+        {
+          "word": "a",
+          "start_ms": 268180,
+          "end_ms": 268320
+        },
+        {
+          "word": "smile.",
+          "start_ms": 268320,
+          "end_ms": 268720
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "paragraph": 12,
+      "text": "'Wrap the small frame just as it is.'",
+      "start_ms": 269280,
+      "end_ms": 271520,
+      "words": [
+        {
+          "word": "'Wrap",
+          "start_ms": 269280,
+          "end_ms": 269440
+        },
+        {
+          "word": "the",
+          "start_ms": 269440,
+          "end_ms": 269660
+        },
+        {
+          "word": "small",
+          "start_ms": 269660,
+          "end_ms": 269880
+        },
+        {
+          "word": "frame",
+          "start_ms": 269880,
+          "end_ms": 270300
+        },
+        {
+          "word": "just",
+          "start_ms": 270300,
+          "end_ms": 270740
+        },
+        {
+          "word": "as",
+          "start_ms": 270740,
+          "end_ms": 271020
+        },
+        {
+          "word": "it",
+          "start_ms": 271020,
+          "end_ms": 271160
+        },
+        {
+          "word": "is.'",
+          "start_ms": 271160,
+          "end_ms": 271520
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "paragraph": 13,
+      "text": "Back at the library that afternoon, Nora hung the unframed photograph cleanly between the clock and the ticket window using two brass clips, leaving every millimetre of the board—and the flat brush—in full view.",
+      "start_ms": 272240,
+      "end_ms": 285660,
+      "words": [
+        {
+          "word": "Back",
+          "start_ms": 272240,
+          "end_ms": 272340
+        },
+        {
+          "word": "at",
+          "start_ms": 272340,
+          "end_ms": 272520
+        },
+        {
+          "word": "the",
+          "start_ms": 272520,
+          "end_ms": 272580
+        },
+        {
+          "word": "library",
+          "start_ms": 272580,
+          "end_ms": 272900
+        },
+        {
+          "word": "that",
+          "start_ms": 272900,
+          "end_ms": 273320
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 273320,
+          "end_ms": 274120
+        },
+        {
+          "word": "Nora",
+          "start_ms": 274540,
+          "end_ms": 274620
+        },
+        {
+          "word": "hung",
+          "start_ms": 274620,
+          "end_ms": 274900
+        },
+        {
+          "word": "the",
+          "start_ms": 274900,
+          "end_ms": 275100
+        },
+        {
+          "word": "unframed",
+          "start_ms": 275100,
+          "end_ms": 275860
+        },
+        {
+          "word": "photograph",
+          "start_ms": 275860,
+          "end_ms": 276160
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 276160,
+          "end_ms": 277040
+        },
+        {
+          "word": "between",
+          "start_ms": 277040,
+          "end_ms": 277340
+        },
+        {
+          "word": "the",
+          "start_ms": 277340,
+          "end_ms": 277600
+        },
+        {
+          "word": "clock",
+          "start_ms": 277600,
+          "end_ms": 277880
+        },
+        {
+          "word": "and",
+          "start_ms": 277880,
+          "end_ms": 278380
+        },
+        {
+          "word": "the",
+          "start_ms": 278380,
+          "end_ms": 278500
+        },
+        {
+          "word": "ticket",
+          "start_ms": 278500,
+          "end_ms": 278720
+        },
+        {
+          "word": "window",
+          "start_ms": 278720,
+          "end_ms": 279080
+        },
+        {
+          "word": "using",
+          "start_ms": 279080,
+          "end_ms": 279720
+        },
+        {
+          "word": "two",
+          "start_ms": 279720,
+          "end_ms": 280040
+        },
+        {
+          "word": "brass",
+          "start_ms": 280040,
+          "end_ms": 280360
+        },
+        {
+          "word": "clips,",
+          "start_ms": 280360,
+          "end_ms": 280980
+        },
+        {
+          "word": "leaving",
+          "start_ms": 281400,
+          "end_ms": 281560
+        },
+        {
+          "word": "every",
+          "start_ms": 281560,
+          "end_ms": 281980
+        },
+        {
+          "word": "millimetre",
+          "start_ms": 281980,
+          "end_ms": 282860
+        },
+        {
+          "word": "of",
+          "start_ms": 282860,
+          "end_ms": 283020
+        },
+        {
+          "word": "the",
+          "start_ms": 283020,
+          "end_ms": 283120
+        },
+        {
+          "word": "board—and",
+          "start_ms": 283120,
+          "end_ms": 283880
+        },
+        {
+          "word": "the",
+          "start_ms": 283880,
+          "end_ms": 283980
+        },
+        {
+          "word": "flat",
+          "start_ms": 283980,
+          "end_ms": 284160
+        },
+        {
+          "word": "brush—in",
+          "start_ms": 284160,
+          "end_ms": 284960
+        },
+        {
+          "word": "full",
+          "start_ms": 284960,
+          "end_ms": 285200
+        },
+        {
+          "word": "view.",
+          "start_ms": 285200,
+          "end_ms": 285660
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "paragraph": 13,
+      "text": "Then she measured the small frame's inner opening properly, hand-lettered a crisp card reading 'May Field, sign painter — identified by her son, Ed', and slipped it behind the glass directly underneath.",
+      "start_ms": 286440,
+      "end_ms": 299230,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 286440,
+          "end_ms": 286580
+        },
+        {
+          "word": "she",
+          "start_ms": 286580,
+          "end_ms": 286860
+        },
+        {
+          "word": "measured",
+          "start_ms": 286860,
+          "end_ms": 287200
+        },
+        {
+          "word": "the",
+          "start_ms": 287200,
+          "end_ms": 287420
+        },
+        {
+          "word": "small",
+          "start_ms": 287420,
+          "end_ms": 287700
+        },
+        {
+          "word": "frame's",
+          "start_ms": 287700,
+          "end_ms": 288240
+        },
+        {
+          "word": "inner",
+          "start_ms": 288240,
+          "end_ms": 288460
+        },
+        {
+          "word": "opening",
+          "start_ms": 288460,
+          "end_ms": 288860
+        },
+        {
+          "word": "properly,",
+          "start_ms": 288860,
+          "end_ms": 289560
+        },
+        {
+          "word": "hand-lettered",
+          "start_ms": 290140,
+          "end_ms": 290560
+        },
+        {
+          "word": "a",
+          "start_ms": 290560,
+          "end_ms": 290760
+        },
+        {
+          "word": "crisp",
+          "start_ms": 290760,
+          "end_ms": 291040
+        },
+        {
+          "word": "card",
+          "start_ms": 291040,
+          "end_ms": 291440
+        },
+        {
+          "word": "reading",
+          "start_ms": 291440,
+          "end_ms": 291700
+        },
+        {
+          "word": "'May",
+          "start_ms": 291700,
+          "end_ms": 292520
+        },
+        {
+          "word": "Field,",
+          "start_ms": 292520,
+          "end_ms": 293120
+        },
+        {
+          "word": "sign",
+          "start_ms": 293560,
+          "end_ms": 293660
+        },
+        {
+          "word": "painter",
+          "start_ms": 293660,
+          "end_ms": 293960
+        },
+        {
+          "word": "identified",
+          "start_ms": 294540,
+          "end_ms": 294660
+        },
+        {
+          "word": "by",
+          "start_ms": 294660,
+          "end_ms": 295260
+        },
+        {
+          "word": "her",
+          "start_ms": 295260,
+          "end_ms": 295440
+        },
+        {
+          "word": "son,",
+          "start_ms": 295440,
+          "end_ms": 296140
+        },
+        {
+          "word": "Ed',",
+          "start_ms": 296140,
+          "end_ms": 296340
+        },
+        {
+          "word": "and",
+          "start_ms": 296900,
+          "end_ms": 296940
+        },
+        {
+          "word": "slipped",
+          "start_ms": 296940,
+          "end_ms": 297200
+        },
+        {
+          "word": "it",
+          "start_ms": 297200,
+          "end_ms": 297420
+        },
+        {
+          "word": "behind",
+          "start_ms": 297420,
+          "end_ms": 297700
+        },
+        {
+          "word": "the",
+          "start_ms": 297700,
+          "end_ms": 297920
+        },
+        {
+          "word": "glass",
+          "start_ms": 297920,
+          "end_ms": 298120
+        },
+        {
+          "word": "directly",
+          "start_ms": 298120,
+          "end_ms": 298580
+        },
+        {
+          "word": "underneath.",
+          "start_ms": 298580,
+          "end_ms": 299230
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "paragraph": 14,
+      "text": "The next morning, when the exhibition doors opened, an older man in a familiar wool coat stopped in front of the wall.",
+      "start_ms": 300260,
+      "end_ms": 306900,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 300260,
+          "end_ms": 300360
+        },
+        {
+          "word": "next",
+          "start_ms": 300360,
+          "end_ms": 300480
+        },
+        {
+          "word": "morning,",
+          "start_ms": 300480,
+          "end_ms": 300780
+        },
+        {
+          "word": "when",
+          "start_ms": 301440,
+          "end_ms": 301480
+        },
+        {
+          "word": "the",
+          "start_ms": 301480,
+          "end_ms": 301580
+        },
+        {
+          "word": "exhibition",
+          "start_ms": 301580,
+          "end_ms": 301960
+        },
+        {
+          "word": "doors",
+          "start_ms": 301960,
+          "end_ms": 302300
+        },
+        {
+          "word": "opened,",
+          "start_ms": 302300,
+          "end_ms": 303150
+        },
+        {
+          "word": "an",
+          "start_ms": 303280,
+          "end_ms": 303300
+        },
+        {
+          "word": "older",
+          "start_ms": 303300,
+          "end_ms": 303520
+        },
+        {
+          "word": "man",
+          "start_ms": 303520,
+          "end_ms": 303940
+        },
+        {
+          "word": "in",
+          "start_ms": 303940,
+          "end_ms": 304300
+        },
+        {
+          "word": "a",
+          "start_ms": 304300,
+          "end_ms": 304400
+        },
+        {
+          "word": "familiar",
+          "start_ms": 304400,
+          "end_ms": 304680
+        },
+        {
+          "word": "wool",
+          "start_ms": 304680,
+          "end_ms": 305120
+        },
+        {
+          "word": "coat",
+          "start_ms": 305120,
+          "end_ms": 305420
+        },
+        {
+          "word": "stopped",
+          "start_ms": 305420,
+          "end_ms": 305820
+        },
+        {
+          "word": "in",
+          "start_ms": 305820,
+          "end_ms": 306200
+        },
+        {
+          "word": "front",
+          "start_ms": 306200,
+          "end_ms": 306360
+        },
+        {
+          "word": "of",
+          "start_ms": 306360,
+          "end_ms": 306500
+        },
+        {
+          "word": "the",
+          "start_ms": 306500,
+          "end_ms": 306600
+        },
+        {
+          "word": "wall.",
+          "start_ms": 306600,
+          "end_ms": 306900
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "paragraph": 14,
+      "text": "He read the framed name beneath the glass, smiled softly, and lifted his hand—just high enough to trace the painted tip of his mother's brush.",
+      "start_ms": 307620,
+      "end_ms": 316920,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 307620,
+          "end_ms": 307720
+        },
+        {
+          "word": "read",
+          "start_ms": 307720,
+          "end_ms": 307960
+        },
+        {
+          "word": "the",
+          "start_ms": 307960,
+          "end_ms": 308160
+        },
+        {
+          "word": "framed",
+          "start_ms": 308160,
+          "end_ms": 308460
+        },
+        {
+          "word": "name",
+          "start_ms": 308460,
+          "end_ms": 308820
+        },
+        {
+          "word": "beneath",
+          "start_ms": 308820,
+          "end_ms": 309140
+        },
+        {
+          "word": "the",
+          "start_ms": 309140,
+          "end_ms": 309360
+        },
+        {
+          "word": "glass,",
+          "start_ms": 309360,
+          "end_ms": 309840
+        },
+        {
+          "word": "smiled",
+          "start_ms": 310500,
+          "end_ms": 310760
+        },
+        {
+          "word": "softly,",
+          "start_ms": 310760,
+          "end_ms": 311680
+        },
+        {
+          "word": "and",
+          "start_ms": 311800,
+          "end_ms": 311900
+        },
+        {
+          "word": "lifted",
+          "start_ms": 311900,
+          "end_ms": 312120
+        },
+        {
+          "word": "his",
+          "start_ms": 312120,
+          "end_ms": 312460
+        },
+        {
+          "word": "hand—just",
+          "start_ms": 312460,
+          "end_ms": 313500
+        },
+        {
+          "word": "high",
+          "start_ms": 313500,
+          "end_ms": 313940
+        },
+        {
+          "word": "enough",
+          "start_ms": 313940,
+          "end_ms": 314200
+        },
+        {
+          "word": "to",
+          "start_ms": 314200,
+          "end_ms": 314560
+        },
+        {
+          "word": "trace",
+          "start_ms": 314680,
+          "end_ms": 314780
+        },
+        {
+          "word": "the",
+          "start_ms": 314780,
+          "end_ms": 315040
+        },
+        {
+          "word": "painted",
+          "start_ms": 315220,
+          "end_ms": 315360
+        },
+        {
+          "word": "tip",
+          "start_ms": 315360,
+          "end_ms": 315720
+        },
+        {
+          "word": "of",
+          "start_ms": 315720,
+          "end_ms": 316100
+        },
+        {
+          "word": "his",
+          "start_ms": 316100,
+          "end_ms": 316260
+        },
+        {
+          "word": "mother's",
+          "start_ms": 316340,
+          "end_ms": 316640
+        },
+        {
+          "word": "brush.",
+          "start_ms": 316640,
+          "end_ms": 316920
+        }
+      ]
+    }
+  ]
+}

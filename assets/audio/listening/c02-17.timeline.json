@@ -1,0 +1,2068 @@
+{
+  "article_id": "C02-17",
+  "voice_name": "Puck",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "1f9191a0289a44cd333b1f2996a8c8c3b68d05a8cb98b57d42b1d7b4dfebaf49",
+  "duration_ms": 141280,
+  "input_lufs": -20.77,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 23,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Blank Five-Star Review",
+      "start_ms": 40,
+      "end_ms": 1520,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40,
+          "end_ms": 60
+        },
+        {
+          "word": "Blank",
+          "start_ms": 140,
+          "end_ms": 280
+        },
+        {
+          "word": "Five-Star",
+          "start_ms": 280,
+          "end_ms": 1180
+        },
+        {
+          "word": "Review",
+          "start_ms": 1180,
+          "end_ms": 1520
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Hannah ran a tiny second-hand bookshop tucked between a dry cleaner and a noodle bar.",
+      "start_ms": 2860,
+      "end_ms": 7460,
+      "words": [
+        {
+          "word": "Hannah",
+          "start_ms": 2860,
+          "end_ms": 2960
+        },
+        {
+          "word": "ran",
+          "start_ms": 2960,
+          "end_ms": 3300
+        },
+        {
+          "word": "a",
+          "start_ms": 3300,
+          "end_ms": 3460
+        },
+        {
+          "word": "tiny",
+          "start_ms": 3460,
+          "end_ms": 3740
+        },
+        {
+          "word": "second-hand",
+          "start_ms": 3740,
+          "end_ms": 4460
+        },
+        {
+          "word": "bookshop",
+          "start_ms": 4460,
+          "end_ms": 4980
+        },
+        {
+          "word": "tucked",
+          "start_ms": 4980,
+          "end_ms": 5260
+        },
+        {
+          "word": "between",
+          "start_ms": 5260,
+          "end_ms": 5800
+        },
+        {
+          "word": "a",
+          "start_ms": 5800,
+          "end_ms": 5920
+        },
+        {
+          "word": "dry",
+          "start_ms": 5920,
+          "end_ms": 6160
+        },
+        {
+          "word": "cleaner",
+          "start_ms": 6160,
+          "end_ms": 6500
+        },
+        {
+          "word": "and",
+          "start_ms": 6500,
+          "end_ms": 6820
+        },
+        {
+          "word": "a",
+          "start_ms": 6820,
+          "end_ms": 6900
+        },
+        {
+          "word": "noodle",
+          "start_ms": 6900,
+          "end_ms": 7200
+        },
+        {
+          "word": "bar.",
+          "start_ms": 7200,
+          "end_ms": 7460
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Like most small business owners, she checked her online reviews every Sunday night—bracing herself for the occasional grumpy complaint about squeaky floorboards or narrow aisles.",
+      "start_ms": 8160,
+      "end_ms": 17560,
+      "words": [
+        {
+          "word": "Like",
+          "start_ms": 8160,
+          "end_ms": 8260
+        },
+        {
+          "word": "most",
+          "start_ms": 8260,
+          "end_ms": 8520
+        },
+        {
+          "word": "small",
+          "start_ms": 8520,
+          "end_ms": 8720
+        },
+        {
+          "word": "business",
+          "start_ms": 8720,
+          "end_ms": 8980
+        },
+        {
+          "word": "owners,",
+          "start_ms": 8980,
+          "end_ms": 9630
+        },
+        {
+          "word": "she",
+          "start_ms": 9740,
+          "end_ms": 9760
+        },
+        {
+          "word": "checked",
+          "start_ms": 9740,
+          "end_ms": 9960
+        },
+        {
+          "word": "her",
+          "start_ms": 9960,
+          "end_ms": 10140
+        },
+        {
+          "word": "online",
+          "start_ms": 10140,
+          "end_ms": 10380
+        },
+        {
+          "word": "reviews",
+          "start_ms": 10380,
+          "end_ms": 10800
+        },
+        {
+          "word": "every",
+          "start_ms": 10800,
+          "end_ms": 11240
+        },
+        {
+          "word": "Sunday",
+          "start_ms": 11240,
+          "end_ms": 11620
+        },
+        {
+          "word": "night—bracing",
+          "start_ms": 12040,
+          "end_ms": 12840
+        },
+        {
+          "word": "herself",
+          "start_ms": 12840,
+          "end_ms": 13080
+        },
+        {
+          "word": "for",
+          "start_ms": 13080,
+          "end_ms": 13400
+        },
+        {
+          "word": "the",
+          "start_ms": 13400,
+          "end_ms": 13500
+        },
+        {
+          "word": "occasional",
+          "start_ms": 13500,
+          "end_ms": 13800
+        },
+        {
+          "word": "grumpy",
+          "start_ms": 13800,
+          "end_ms": 14460
+        },
+        {
+          "word": "complaint",
+          "start_ms": 14460,
+          "end_ms": 14980
+        },
+        {
+          "word": "about",
+          "start_ms": 14980,
+          "end_ms": 15220
+        },
+        {
+          "word": "squeaky",
+          "start_ms": 15220,
+          "end_ms": 15800
+        },
+        {
+          "word": "floorboards",
+          "start_ms": 15940,
+          "end_ms": 16440
+        },
+        {
+          "word": "or",
+          "start_ms": 16440,
+          "end_ms": 16580
+        },
+        {
+          "word": "narrow",
+          "start_ms": 16580,
+          "end_ms": 16820
+        },
+        {
+          "word": "aisles.",
+          "start_ms": 16820,
+          "end_ms": 17560
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "One rainy November evening, a strange new entry appeared at the top of her page: five shining gold stars, posted by an account named 'M.K.', with not a single word written underneath.",
+      "start_ms": 18440,
+      "end_ms": 29860,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 18440,
+          "end_ms": 18600
+        },
+        {
+          "word": "rainy",
+          "start_ms": 18600,
+          "end_ms": 18980
+        },
+        {
+          "word": "November",
+          "start_ms": 18980,
+          "end_ms": 19460
+        },
+        {
+          "word": "evening,",
+          "start_ms": 19460,
+          "end_ms": 20660
+        },
+        {
+          "word": "a",
+          "start_ms": 20660,
+          "end_ms": 20680
+        },
+        {
+          "word": "strange",
+          "start_ms": 20680,
+          "end_ms": 20940
+        },
+        {
+          "word": "new",
+          "start_ms": 20940,
+          "end_ms": 21300
+        },
+        {
+          "word": "entry",
+          "start_ms": 21300,
+          "end_ms": 21520
+        },
+        {
+          "word": "appeared",
+          "start_ms": 21520,
+          "end_ms": 21980
+        },
+        {
+          "word": "at",
+          "start_ms": 21980,
+          "end_ms": 22220
+        },
+        {
+          "word": "the",
+          "start_ms": 22220,
+          "end_ms": 22280
+        },
+        {
+          "word": "top",
+          "start_ms": 22280,
+          "end_ms": 22520
+        },
+        {
+          "word": "of",
+          "start_ms": 22520,
+          "end_ms": 22660
+        },
+        {
+          "word": "her",
+          "start_ms": 22660,
+          "end_ms": 22720
+        },
+        {
+          "word": "page:",
+          "start_ms": 22720,
+          "end_ms": 23080
+        },
+        {
+          "word": "five",
+          "start_ms": 23980,
+          "end_ms": 24220
+        },
+        {
+          "word": "shining",
+          "start_ms": 24220,
+          "end_ms": 24740
+        },
+        {
+          "word": "gold",
+          "start_ms": 24740,
+          "end_ms": 25040
+        },
+        {
+          "word": "stars,",
+          "start_ms": 25040,
+          "end_ms": 25680
+        },
+        {
+          "word": "posted",
+          "start_ms": 25920,
+          "end_ms": 26040
+        },
+        {
+          "word": "by",
+          "start_ms": 26040,
+          "end_ms": 26360
+        },
+        {
+          "word": "an",
+          "start_ms": 26360,
+          "end_ms": 26460
+        },
+        {
+          "word": "account",
+          "start_ms": 26460,
+          "end_ms": 26680
+        },
+        {
+          "word": "named",
+          "start_ms": 26680,
+          "end_ms": 26940
+        },
+        {
+          "word": "'M.K.',",
+          "start_ms": 26940,
+          "end_ms": 27590
+        },
+        {
+          "word": "with",
+          "start_ms": 27960,
+          "end_ms": 27980
+        },
+        {
+          "word": "not",
+          "start_ms": 28140,
+          "end_ms": 28240
+        },
+        {
+          "word": "a",
+          "start_ms": 28240,
+          "end_ms": 28420
+        },
+        {
+          "word": "single",
+          "start_ms": 28420,
+          "end_ms": 28680
+        },
+        {
+          "word": "word",
+          "start_ms": 28680,
+          "end_ms": 29020
+        },
+        {
+          "word": "written",
+          "start_ms": 29020,
+          "end_ms": 29260
+        },
+        {
+          "word": "underneath.",
+          "start_ms": 29260,
+          "end_ms": 29860
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "No praise for the poetry shelf, no mention of the free bookmarks—just five quiet stars floating over empty white space.",
+      "start_ms": 30860,
+      "end_ms": 38660,
+      "words": [
+        {
+          "word": "No",
+          "start_ms": 30860,
+          "end_ms": 30920
+        },
+        {
+          "word": "praise",
+          "start_ms": 30920,
+          "end_ms": 31160
+        },
+        {
+          "word": "for",
+          "start_ms": 31160,
+          "end_ms": 31480
+        },
+        {
+          "word": "the",
+          "start_ms": 31480,
+          "end_ms": 31580
+        },
+        {
+          "word": "poetry",
+          "start_ms": 31580,
+          "end_ms": 31840
+        },
+        {
+          "word": "shelf,",
+          "start_ms": 31840,
+          "end_ms": 32420
+        },
+        {
+          "word": "no",
+          "start_ms": 32860,
+          "end_ms": 32960
+        },
+        {
+          "word": "mention",
+          "start_ms": 32960,
+          "end_ms": 33260
+        },
+        {
+          "word": "of",
+          "start_ms": 33260,
+          "end_ms": 33420
+        },
+        {
+          "word": "the",
+          "start_ms": 33420,
+          "end_ms": 33500
+        },
+        {
+          "word": "free",
+          "start_ms": 33500,
+          "end_ms": 33660
+        },
+        {
+          "word": "bookmarks—just",
+          "start_ms": 33660,
+          "end_ms": 34860
+        },
+        {
+          "word": "five",
+          "start_ms": 34860,
+          "end_ms": 35260
+        },
+        {
+          "word": "quiet",
+          "start_ms": 35300,
+          "end_ms": 35720
+        },
+        {
+          "word": "stars",
+          "start_ms": 35720,
+          "end_ms": 36260
+        },
+        {
+          "word": "floating",
+          "start_ms": 36260,
+          "end_ms": 36760
+        },
+        {
+          "word": "over",
+          "start_ms": 36760,
+          "end_ms": 37220
+        },
+        {
+          "word": "empty",
+          "start_ms": 37220,
+          "end_ms": 37500
+        },
+        {
+          "word": "white",
+          "start_ms": 37500,
+          "end_ms": 38040
+        },
+        {
+          "word": "space.",
+          "start_ms": 38040,
+          "end_ms": 38660
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Normally, Hannah would have shrugged and moved on.",
+      "start_ms": 39980,
+      "end_ms": 42230,
+      "words": [
+        {
+          "word": "Normally,",
+          "start_ms": 39980,
+          "end_ms": 40520
+        },
+        {
+          "word": "Hannah",
+          "start_ms": 40600,
+          "end_ms": 40700
+        },
+        {
+          "word": "would",
+          "start_ms": 40700,
+          "end_ms": 40860
+        },
+        {
+          "word": "have",
+          "start_ms": 40860,
+          "end_ms": 40940
+        },
+        {
+          "word": "shrugged",
+          "start_ms": 40940,
+          "end_ms": 41160
+        },
+        {
+          "word": "and",
+          "start_ms": 41160,
+          "end_ms": 41460
+        },
+        {
+          "word": "moved",
+          "start_ms": 41460,
+          "end_ms": 41680
+        },
+        {
+          "word": "on.",
+          "start_ms": 41680,
+          "end_ms": 42230
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Yet the very next Sunday, another blank five-star review popped up—this time from 'M.K.2.'",
+      "start_ms": 42720,
+      "end_ms": 48570,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 42720,
+          "end_ms": 42760
+        },
+        {
+          "word": "the",
+          "start_ms": 42760,
+          "end_ms": 42900
+        },
+        {
+          "word": "very",
+          "start_ms": 42900,
+          "end_ms": 43080
+        },
+        {
+          "word": "next",
+          "start_ms": 43080,
+          "end_ms": 43440
+        },
+        {
+          "word": "Sunday,",
+          "start_ms": 43440,
+          "end_ms": 43890
+        },
+        {
+          "word": "another",
+          "start_ms": 44560,
+          "end_ms": 44840
+        },
+        {
+          "word": "blank",
+          "start_ms": 44840,
+          "end_ms": 45200
+        },
+        {
+          "word": "five-star",
+          "start_ms": 45200,
+          "end_ms": 45820
+        },
+        {
+          "word": "review",
+          "start_ms": 45820,
+          "end_ms": 46080
+        },
+        {
+          "word": "popped",
+          "start_ms": 46080,
+          "end_ms": 46440
+        },
+        {
+          "word": "up—this",
+          "start_ms": 47320,
+          "end_ms": 47420
+        },
+        {
+          "word": "time",
+          "start_ms": 47420,
+          "end_ms": 47660
+        },
+        {
+          "word": "from",
+          "start_ms": 47660,
+          "end_ms": 47920
+        },
+        {
+          "word": "'M.K.2.'",
+          "start_ms": 47920,
+          "end_ms": 48570
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Two weeks later, a third arrived.",
+      "start_ms": 49920,
+      "end_ms": 51560,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 49920,
+          "end_ms": 50020
+        },
+        {
+          "word": "weeks",
+          "start_ms": 50020,
+          "end_ms": 50180
+        },
+        {
+          "word": "later,",
+          "start_ms": 50180,
+          "end_ms": 50880
+        },
+        {
+          "word": "a",
+          "start_ms": 50880,
+          "end_ms": 50900
+        },
+        {
+          "word": "third",
+          "start_ms": 50900,
+          "end_ms": 51160
+        },
+        {
+          "word": "arrived.",
+          "start_ms": 51160,
+          "end_ms": 51560
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Every time, zero words.",
+      "start_ms": 52600,
+      "end_ms": 54820,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 52600,
+          "end_ms": 52740
+        },
+        {
+          "word": "time,",
+          "start_ms": 52740,
+          "end_ms": 53220
+        },
+        {
+          "word": "zero",
+          "start_ms": 53520,
+          "end_ms": 53820
+        },
+        {
+          "word": "words.",
+          "start_ms": 53820,
+          "end_ms": 54820
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Five full stars.",
+      "start_ms": 54820,
+      "end_ms": 55740,
+      "words": [
+        {
+          "word": "Five",
+          "start_ms": 54820,
+          "end_ms": 54980
+        },
+        {
+          "word": "full",
+          "start_ms": 55240,
+          "end_ms": 55340
+        },
+        {
+          "word": "stars.",
+          "start_ms": 55340,
+          "end_ms": 55740
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Curiosity got the better of her.",
+      "start_ms": 57240,
+      "end_ms": 58360,
+      "words": [
+        {
+          "word": "Curiosity",
+          "start_ms": 57240,
+          "end_ms": 57380
+        },
+        {
+          "word": "got",
+          "start_ms": 57380,
+          "end_ms": 57720
+        },
+        {
+          "word": "the",
+          "start_ms": 57720,
+          "end_ms": 57900
+        },
+        {
+          "word": "better",
+          "start_ms": 57900,
+          "end_ms": 58060
+        },
+        {
+          "word": "of",
+          "start_ms": 58060,
+          "end_ms": 58260
+        },
+        {
+          "word": "her.",
+          "start_ms": 58260,
+          "end_ms": 58360
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Was someone testing a bot?",
+      "start_ms": 59160,
+      "end_ms": 60460,
+      "words": [
+        {
+          "word": "Was",
+          "start_ms": 59160,
+          "end_ms": 59180
+        },
+        {
+          "word": "someone",
+          "start_ms": 59180,
+          "end_ms": 59400
+        },
+        {
+          "word": "testing",
+          "start_ms": 59400,
+          "end_ms": 59720
+        },
+        {
+          "word": "a",
+          "start_ms": 59720,
+          "end_ms": 60000
+        },
+        {
+          "word": "bot?",
+          "start_ms": 60000,
+          "end_ms": 60460
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Was a loyal customer accidentally hitting 'Submit' before typing?",
+      "start_ms": 61000,
+      "end_ms": 64220,
+      "words": [
+        {
+          "word": "Was",
+          "start_ms": 61000,
+          "end_ms": 61100
+        },
+        {
+          "word": "a",
+          "start_ms": 61100,
+          "end_ms": 61200
+        },
+        {
+          "word": "loyal",
+          "start_ms": 61200,
+          "end_ms": 61400
+        },
+        {
+          "word": "customer",
+          "start_ms": 61400,
+          "end_ms": 61900
+        },
+        {
+          "word": "accidentally",
+          "start_ms": 61900,
+          "end_ms": 62440
+        },
+        {
+          "word": "hitting",
+          "start_ms": 62440,
+          "end_ms": 62820
+        },
+        {
+          "word": "'Submit'",
+          "start_ms": 62820,
+          "end_ms": 63520
+        },
+        {
+          "word": "before",
+          "start_ms": 63680,
+          "end_ms": 63780
+        },
+        {
+          "word": "typing?",
+          "start_ms": 63780,
+          "end_ms": 64220
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Hannah began paying closer attention to every visitor who slipped through her brass-belled door—especially anyone lingering quietly near the back window.",
+      "start_ms": 65440,
+      "end_ms": 72700,
+      "words": [
+        {
+          "word": "Hannah",
+          "start_ms": 65440,
+          "end_ms": 65480
+        },
+        {
+          "word": "began",
+          "start_ms": 65480,
+          "end_ms": 65700
+        },
+        {
+          "word": "paying",
+          "start_ms": 65700,
+          "end_ms": 66020
+        },
+        {
+          "word": "closer",
+          "start_ms": 66020,
+          "end_ms": 66360
+        },
+        {
+          "word": "attention",
+          "start_ms": 66360,
+          "end_ms": 66760
+        },
+        {
+          "word": "to",
+          "start_ms": 66760,
+          "end_ms": 67120
+        },
+        {
+          "word": "every",
+          "start_ms": 67120,
+          "end_ms": 67420
+        },
+        {
+          "word": "visitor",
+          "start_ms": 67420,
+          "end_ms": 67760
+        },
+        {
+          "word": "who",
+          "start_ms": 67760,
+          "end_ms": 68060
+        },
+        {
+          "word": "slipped",
+          "start_ms": 68060,
+          "end_ms": 68300
+        },
+        {
+          "word": "through",
+          "start_ms": 68300,
+          "end_ms": 68540
+        },
+        {
+          "word": "her",
+          "start_ms": 68540,
+          "end_ms": 68700
+        },
+        {
+          "word": "brass-belled",
+          "start_ms": 68700,
+          "end_ms": 69280
+        },
+        {
+          "word": "door—especially",
+          "start_ms": 70240,
+          "end_ms": 70420
+        },
+        {
+          "word": "anyone",
+          "start_ms": 70420,
+          "end_ms": 70920
+        },
+        {
+          "word": "lingering",
+          "start_ms": 70920,
+          "end_ms": 71260
+        },
+        {
+          "word": "quietly",
+          "start_ms": 71260,
+          "end_ms": 71580
+        },
+        {
+          "word": "near",
+          "start_ms": 71580,
+          "end_ms": 72000
+        },
+        {
+          "word": "the",
+          "start_ms": 72000,
+          "end_ms": 72080
+        },
+        {
+          "word": "back",
+          "start_ms": 72080,
+          "end_ms": 72260
+        },
+        {
+          "word": "window.",
+          "start_ms": 72260,
+          "end_ms": 72700
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "On a crisp Friday afternoon, she noticed an elderly man in a worn tweed coat who had visited three times that month.",
+      "start_ms": 73680,
+      "end_ms": 79840,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 73680,
+          "end_ms": 73780
+        },
+        {
+          "word": "a",
+          "start_ms": 73780,
+          "end_ms": 73860
+        },
+        {
+          "word": "crisp",
+          "start_ms": 73860,
+          "end_ms": 74080
+        },
+        {
+          "word": "Friday",
+          "start_ms": 74080,
+          "end_ms": 74460
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 74460,
+          "end_ms": 75010
+        },
+        {
+          "word": "she",
+          "start_ms": 75560,
+          "end_ms": 75580
+        },
+        {
+          "word": "noticed",
+          "start_ms": 75580,
+          "end_ms": 75820
+        },
+        {
+          "word": "an",
+          "start_ms": 75820,
+          "end_ms": 76100
+        },
+        {
+          "word": "elderly",
+          "start_ms": 76100,
+          "end_ms": 76320
+        },
+        {
+          "word": "man",
+          "start_ms": 76320,
+          "end_ms": 76880
+        },
+        {
+          "word": "in",
+          "start_ms": 76880,
+          "end_ms": 77060
+        },
+        {
+          "word": "a",
+          "start_ms": 77060,
+          "end_ms": 77140
+        },
+        {
+          "word": "worn",
+          "start_ms": 77140,
+          "end_ms": 77360
+        },
+        {
+          "word": "tweed",
+          "start_ms": 77360,
+          "end_ms": 77800
+        },
+        {
+          "word": "coat",
+          "start_ms": 77800,
+          "end_ms": 78060
+        },
+        {
+          "word": "who",
+          "start_ms": 78060,
+          "end_ms": 78320
+        },
+        {
+          "word": "had",
+          "start_ms": 78320,
+          "end_ms": 78380
+        },
+        {
+          "word": "visited",
+          "start_ms": 78380,
+          "end_ms": 78640
+        },
+        {
+          "word": "three",
+          "start_ms": 78640,
+          "end_ms": 79020
+        },
+        {
+          "word": "times",
+          "start_ms": 79260,
+          "end_ms": 79360
+        },
+        {
+          "word": "that",
+          "start_ms": 79360,
+          "end_ms": 79540
+        },
+        {
+          "word": "month.",
+          "start_ms": 79540,
+          "end_ms": 79840
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Each time he picked a battered paperback from the travel shelf, sat in the cracked leather armchair by the radiator for an hour, bought one modest book in cash, and left with a polite nod—never speaking more than 'Thank you.'",
+      "start_ms": 80640,
+      "end_ms": 91880,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 80640,
+          "end_ms": 80780
+        },
+        {
+          "word": "time",
+          "start_ms": 80780,
+          "end_ms": 80960
+        },
+        {
+          "word": "he",
+          "start_ms": 80960,
+          "end_ms": 81100
+        },
+        {
+          "word": "picked",
+          "start_ms": 81100,
+          "end_ms": 81240
+        },
+        {
+          "word": "a",
+          "start_ms": 81240,
+          "end_ms": 81380
+        },
+        {
+          "word": "battered",
+          "start_ms": 81380,
+          "end_ms": 81660
+        },
+        {
+          "word": "paperback",
+          "start_ms": 81660,
+          "end_ms": 82000
+        },
+        {
+          "word": "from",
+          "start_ms": 82000,
+          "end_ms": 82160
+        },
+        {
+          "word": "the",
+          "start_ms": 82160,
+          "end_ms": 82520
+        },
+        {
+          "word": "travel",
+          "start_ms": 82520,
+          "end_ms": 82780
+        },
+        {
+          "word": "shelf,",
+          "start_ms": 82780,
+          "end_ms": 83230
+        },
+        {
+          "word": "sat",
+          "start_ms": 83720,
+          "end_ms": 83780
+        },
+        {
+          "word": "in",
+          "start_ms": 83780,
+          "end_ms": 83940
+        },
+        {
+          "word": "the",
+          "start_ms": 83940,
+          "end_ms": 84000
+        },
+        {
+          "word": "cracked",
+          "start_ms": 84000,
+          "end_ms": 84180
+        },
+        {
+          "word": "leather",
+          "start_ms": 84180,
+          "end_ms": 84500
+        },
+        {
+          "word": "armchair",
+          "start_ms": 84500,
+          "end_ms": 85020
+        },
+        {
+          "word": "by",
+          "start_ms": 85020,
+          "end_ms": 85180
+        },
+        {
+          "word": "the",
+          "start_ms": 85180,
+          "end_ms": 85260
+        },
+        {
+          "word": "radiator",
+          "start_ms": 85260,
+          "end_ms": 85660
+        },
+        {
+          "word": "for",
+          "start_ms": 85660,
+          "end_ms": 85920
+        },
+        {
+          "word": "an",
+          "start_ms": 85920,
+          "end_ms": 86000
+        },
+        {
+          "word": "hour,",
+          "start_ms": 86000,
+          "end_ms": 86440
+        },
+        {
+          "word": "bought",
+          "start_ms": 86880,
+          "end_ms": 86980
+        },
+        {
+          "word": "one",
+          "start_ms": 86980,
+          "end_ms": 87280
+        },
+        {
+          "word": "modest",
+          "start_ms": 87280,
+          "end_ms": 87580
+        },
+        {
+          "word": "book",
+          "start_ms": 87580,
+          "end_ms": 87860
+        },
+        {
+          "word": "in",
+          "start_ms": 87860,
+          "end_ms": 88000
+        },
+        {
+          "word": "cash,",
+          "start_ms": 88000,
+          "end_ms": 88500
+        },
+        {
+          "word": "and",
+          "start_ms": 88760,
+          "end_ms": 88860
+        },
+        {
+          "word": "left",
+          "start_ms": 88860,
+          "end_ms": 89000
+        },
+        {
+          "word": "with",
+          "start_ms": 89000,
+          "end_ms": 89200
+        },
+        {
+          "word": "a",
+          "start_ms": 89200,
+          "end_ms": 89280
+        },
+        {
+          "word": "polite",
+          "start_ms": 89280,
+          "end_ms": 89480
+        },
+        {
+          "word": "nod—never",
+          "start_ms": 89480,
+          "end_ms": 90540
+        },
+        {
+          "word": "speaking",
+          "start_ms": 90540,
+          "end_ms": 90840
+        },
+        {
+          "word": "more",
+          "start_ms": 90840,
+          "end_ms": 91160
+        },
+        {
+          "word": "than",
+          "start_ms": 91160,
+          "end_ms": 91360
+        },
+        {
+          "word": "'Thank",
+          "start_ms": 91360,
+          "end_ms": 91740
+        },
+        {
+          "word": "you.'",
+          "start_ms": 91740,
+          "end_ms": 91880
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "When he paid at the counter that day, Hannah slipped a fresh bookmark inside his novel and remarked gently, 'I love seeing regulars enjoy the quiet corner.'",
+      "start_ms": 93100,
+      "end_ms": 101040,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 93100,
+          "end_ms": 93200
+        },
+        {
+          "word": "he",
+          "start_ms": 93200,
+          "end_ms": 93280
+        },
+        {
+          "word": "paid",
+          "start_ms": 93280,
+          "end_ms": 93440
+        },
+        {
+          "word": "at",
+          "start_ms": 93440,
+          "end_ms": 93560
+        },
+        {
+          "word": "the",
+          "start_ms": 93560,
+          "end_ms": 93640
+        },
+        {
+          "word": "counter",
+          "start_ms": 93640,
+          "end_ms": 93820
+        },
+        {
+          "word": "that",
+          "start_ms": 93820,
+          "end_ms": 94040
+        },
+        {
+          "word": "day,",
+          "start_ms": 94040,
+          "end_ms": 94140
+        },
+        {
+          "word": "Hannah",
+          "start_ms": 94700,
+          "end_ms": 94860
+        },
+        {
+          "word": "slipped",
+          "start_ms": 94860,
+          "end_ms": 95060
+        },
+        {
+          "word": "a",
+          "start_ms": 95060,
+          "end_ms": 95260
+        },
+        {
+          "word": "fresh",
+          "start_ms": 95260,
+          "end_ms": 95520
+        },
+        {
+          "word": "bookmark",
+          "start_ms": 95520,
+          "end_ms": 95820
+        },
+        {
+          "word": "inside",
+          "start_ms": 95820,
+          "end_ms": 96220
+        },
+        {
+          "word": "his",
+          "start_ms": 96220,
+          "end_ms": 96460
+        },
+        {
+          "word": "novel",
+          "start_ms": 96460,
+          "end_ms": 96700
+        },
+        {
+          "word": "and",
+          "start_ms": 96700,
+          "end_ms": 96960
+        },
+        {
+          "word": "remarked",
+          "start_ms": 96960,
+          "end_ms": 97220
+        },
+        {
+          "word": "gently,",
+          "start_ms": 97220,
+          "end_ms": 97840
+        },
+        {
+          "word": "'I",
+          "start_ms": 98500,
+          "end_ms": 98600
+        },
+        {
+          "word": "love",
+          "start_ms": 98600,
+          "end_ms": 98880
+        },
+        {
+          "word": "seeing",
+          "start_ms": 98880,
+          "end_ms": 99240
+        },
+        {
+          "word": "regulars",
+          "start_ms": 99240,
+          "end_ms": 99620
+        },
+        {
+          "word": "enjoy",
+          "start_ms": 99620,
+          "end_ms": 100040
+        },
+        {
+          "word": "the",
+          "start_ms": 100040,
+          "end_ms": 100320
+        },
+        {
+          "word": "quiet",
+          "start_ms": 100460,
+          "end_ms": 100560
+        },
+        {
+          "word": "corner.'",
+          "start_ms": 100560,
+          "end_ms": 101040
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "The man smiled shyly and pulled a tiny notebook from his pocket.",
+      "start_ms": 102100,
+      "end_ms": 104960,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 102100,
+          "end_ms": 102200
+        },
+        {
+          "word": "man",
+          "start_ms": 102200,
+          "end_ms": 102340
+        },
+        {
+          "word": "smiled",
+          "start_ms": 102340,
+          "end_ms": 102740
+        },
+        {
+          "word": "shyly",
+          "start_ms": 102740,
+          "end_ms": 103240
+        },
+        {
+          "word": "and",
+          "start_ms": 103240,
+          "end_ms": 103380
+        },
+        {
+          "word": "pulled",
+          "start_ms": 103380,
+          "end_ms": 103640
+        },
+        {
+          "word": "a",
+          "start_ms": 103640,
+          "end_ms": 103780
+        },
+        {
+          "word": "tiny",
+          "start_ms": 103780,
+          "end_ms": 103960
+        },
+        {
+          "word": "notebook",
+          "start_ms": 103960,
+          "end_ms": 104240
+        },
+        {
+          "word": "from",
+          "start_ms": 104240,
+          "end_ms": 104540
+        },
+        {
+          "word": "his",
+          "start_ms": 104580,
+          "end_ms": 104680
+        },
+        {
+          "word": "pocket.",
+          "start_ms": 104680,
+          "end_ms": 104960
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "'My daughter set up that map app on my phone,' he explained, his voice soft and slightly hesitant.",
+      "start_ms": 106000,
+      "end_ms": 111160,
+      "words": [
+        {
+          "word": "'My",
+          "start_ms": 106000,
+          "end_ms": 106080
+        },
+        {
+          "word": "daughter",
+          "start_ms": 106080,
+          "end_ms": 106360
+        },
+        {
+          "word": "set",
+          "start_ms": 106360,
+          "end_ms": 106640
+        },
+        {
+          "word": "up",
+          "start_ms": 106640,
+          "end_ms": 106780
+        },
+        {
+          "word": "that",
+          "start_ms": 106780,
+          "end_ms": 106940
+        },
+        {
+          "word": "map",
+          "start_ms": 106940,
+          "end_ms": 107200
+        },
+        {
+          "word": "app",
+          "start_ms": 107200,
+          "end_ms": 107500
+        },
+        {
+          "word": "on",
+          "start_ms": 107500,
+          "end_ms": 107700
+        },
+        {
+          "word": "my",
+          "start_ms": 107700,
+          "end_ms": 107820
+        },
+        {
+          "word": "phone,'",
+          "start_ms": 107820,
+          "end_ms": 108220
+        },
+        {
+          "word": "he",
+          "start_ms": 108600,
+          "end_ms": 108620
+        },
+        {
+          "word": "explained,",
+          "start_ms": 108600,
+          "end_ms": 109020
+        },
+        {
+          "word": "his",
+          "start_ms": 109520,
+          "end_ms": 109540
+        },
+        {
+          "word": "voice",
+          "start_ms": 109520,
+          "end_ms": 109720
+        },
+        {
+          "word": "soft",
+          "start_ms": 109720,
+          "end_ms": 110040
+        },
+        {
+          "word": "and",
+          "start_ms": 110040,
+          "end_ms": 110300
+        },
+        {
+          "word": "slightly",
+          "start_ms": 110300,
+          "end_ms": 110580
+        },
+        {
+          "word": "hesitant.",
+          "start_ms": 110580,
+          "end_ms": 111160
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "'My hands shake too much to type on glass, and I keep forgetting my password so she makes me new accounts—but I wanted people to know this shop is a peaceful place to rest.'",
+      "start_ms": 111960,
+      "end_ms": 122040,
+      "words": [
+        {
+          "word": "'My",
+          "start_ms": 111960,
+          "end_ms": 112060
+        },
+        {
+          "word": "hands",
+          "start_ms": 112060,
+          "end_ms": 112300
+        },
+        {
+          "word": "shake",
+          "start_ms": 112300,
+          "end_ms": 112520
+        },
+        {
+          "word": "too",
+          "start_ms": 112520,
+          "end_ms": 112780
+        },
+        {
+          "word": "much",
+          "start_ms": 112780,
+          "end_ms": 112960
+        },
+        {
+          "word": "to",
+          "start_ms": 112960,
+          "end_ms": 113160
+        },
+        {
+          "word": "type",
+          "start_ms": 113160,
+          "end_ms": 113360
+        },
+        {
+          "word": "on",
+          "start_ms": 113360,
+          "end_ms": 113540
+        },
+        {
+          "word": "glass,",
+          "start_ms": 113540,
+          "end_ms": 114020
+        },
+        {
+          "word": "and",
+          "start_ms": 114020,
+          "end_ms": 114120
+        },
+        {
+          "word": "I",
+          "start_ms": 114120,
+          "end_ms": 114580
+        },
+        {
+          "word": "keep",
+          "start_ms": 114660,
+          "end_ms": 114760
+        },
+        {
+          "word": "forgetting",
+          "start_ms": 114760,
+          "end_ms": 115000
+        },
+        {
+          "word": "my",
+          "start_ms": 115000,
+          "end_ms": 115240
+        },
+        {
+          "word": "password",
+          "start_ms": 115240,
+          "end_ms": 115580
+        },
+        {
+          "word": "so",
+          "start_ms": 115580,
+          "end_ms": 115920
+        },
+        {
+          "word": "she",
+          "start_ms": 115920,
+          "end_ms": 116100
+        },
+        {
+          "word": "makes",
+          "start_ms": 116100,
+          "end_ms": 116260
+        },
+        {
+          "word": "me",
+          "start_ms": 116260,
+          "end_ms": 116460
+        },
+        {
+          "word": "new",
+          "start_ms": 116460,
+          "end_ms": 116600
+        },
+        {
+          "word": "accounts—but",
+          "start_ms": 117450,
+          "end_ms": 118000
+        },
+        {
+          "word": "I",
+          "start_ms": 118000,
+          "end_ms": 118260
+        },
+        {
+          "word": "wanted",
+          "start_ms": 118260,
+          "end_ms": 118620
+        },
+        {
+          "word": "people",
+          "start_ms": 118620,
+          "end_ms": 118900
+        },
+        {
+          "word": "to",
+          "start_ms": 118980,
+          "end_ms": 119100
+        },
+        {
+          "word": "know",
+          "start_ms": 119100,
+          "end_ms": 119260
+        },
+        {
+          "word": "this",
+          "start_ms": 119260,
+          "end_ms": 119420
+        },
+        {
+          "word": "shop",
+          "start_ms": 119420,
+          "end_ms": 119680
+        },
+        {
+          "word": "is",
+          "start_ms": 119680,
+          "end_ms": 119900
+        },
+        {
+          "word": "a",
+          "start_ms": 119900,
+          "end_ms": 120020
+        },
+        {
+          "word": "peaceful",
+          "start_ms": 120200,
+          "end_ms": 120300
+        },
+        {
+          "word": "place",
+          "start_ms": 120300,
+          "end_ms": 120700
+        },
+        {
+          "word": "to",
+          "start_ms": 120800,
+          "end_ms": 120900
+        },
+        {
+          "word": "rest.'",
+          "start_ms": 120900,
+          "end_ms": 122040
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Hannah's throat tightened unexpectedly.",
+      "start_ms": 122040,
+      "end_ms": 123740,
+      "words": [
+        {
+          "word": "Hannah's",
+          "start_ms": 122040,
+          "end_ms": 122100
+        },
+        {
+          "word": "throat",
+          "start_ms": 122100,
+          "end_ms": 122300
+        },
+        {
+          "word": "tightened",
+          "start_ms": 122300,
+          "end_ms": 122740
+        },
+        {
+          "word": "unexpectedly.",
+          "start_ms": 122740,
+          "end_ms": 123740
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "For months she had worried that online algorithms only rewarded clever slogans and long, glowing paragraphs.",
+      "start_ms": 124480,
+      "end_ms": 131300,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 124480,
+          "end_ms": 124500
+        },
+        {
+          "word": "months",
+          "start_ms": 124500,
+          "end_ms": 124800
+        },
+        {
+          "word": "she",
+          "start_ms": 124800,
+          "end_ms": 125240
+        },
+        {
+          "word": "had",
+          "start_ms": 125240,
+          "end_ms": 125340
+        },
+        {
+          "word": "worried",
+          "start_ms": 125340,
+          "end_ms": 125620
+        },
+        {
+          "word": "that",
+          "start_ms": 125620,
+          "end_ms": 125840
+        },
+        {
+          "word": "online",
+          "start_ms": 125840,
+          "end_ms": 126120
+        },
+        {
+          "word": "algorithms",
+          "start_ms": 126120,
+          "end_ms": 126840
+        },
+        {
+          "word": "only",
+          "start_ms": 126840,
+          "end_ms": 127380
+        },
+        {
+          "word": "rewarded",
+          "start_ms": 127380,
+          "end_ms": 127820
+        },
+        {
+          "word": "clever",
+          "start_ms": 127820,
+          "end_ms": 128240
+        },
+        {
+          "word": "slogans",
+          "start_ms": 128240,
+          "end_ms": 128700
+        },
+        {
+          "word": "and",
+          "start_ms": 128700,
+          "end_ms": 129340
+        },
+        {
+          "word": "long,",
+          "start_ms": 129340,
+          "end_ms": 130180
+        },
+        {
+          "word": "glowing",
+          "start_ms": 130180,
+          "end_ms": 130380
+        },
+        {
+          "word": "paragraphs.",
+          "start_ms": 130380,
+          "end_ms": 131300
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 7,
+      "text": "Yet staring at those three silent lines of gold stars that night, she realized they were the loudest compliment her bookshop had ever received.",
+      "start_ms": 132080,
+      "end_ms": 140640,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 132080,
+          "end_ms": 132200
+        },
+        {
+          "word": "staring",
+          "start_ms": 132200,
+          "end_ms": 132760
+        },
+        {
+          "word": "at",
+          "start_ms": 132880,
+          "end_ms": 132960
+        },
+        {
+          "word": "those",
+          "start_ms": 132960,
+          "end_ms": 133120
+        },
+        {
+          "word": "three",
+          "start_ms": 133120,
+          "end_ms": 133480
+        },
+        {
+          "word": "silent",
+          "start_ms": 133480,
+          "end_ms": 134080
+        },
+        {
+          "word": "lines",
+          "start_ms": 134080,
+          "end_ms": 134520
+        },
+        {
+          "word": "of",
+          "start_ms": 134520,
+          "end_ms": 134820
+        },
+        {
+          "word": "gold",
+          "start_ms": 134820,
+          "end_ms": 135080
+        },
+        {
+          "word": "stars",
+          "start_ms": 135080,
+          "end_ms": 135480
+        },
+        {
+          "word": "that",
+          "start_ms": 135480,
+          "end_ms": 135820
+        },
+        {
+          "word": "night,",
+          "start_ms": 135820,
+          "end_ms": 136220
+        },
+        {
+          "word": "she",
+          "start_ms": 136720,
+          "end_ms": 136740
+        },
+        {
+          "word": "realized",
+          "start_ms": 136740,
+          "end_ms": 137000
+        },
+        {
+          "word": "they",
+          "start_ms": 137000,
+          "end_ms": 137420
+        },
+        {
+          "word": "were",
+          "start_ms": 137420,
+          "end_ms": 137560
+        },
+        {
+          "word": "the",
+          "start_ms": 137560,
+          "end_ms": 137680
+        },
+        {
+          "word": "loudest",
+          "start_ms": 137680,
+          "end_ms": 138180
+        },
+        {
+          "word": "compliment",
+          "start_ms": 138180,
+          "end_ms": 138580
+        },
+        {
+          "word": "her",
+          "start_ms": 139000,
+          "end_ms": 139100
+        },
+        {
+          "word": "bookshop",
+          "start_ms": 139100,
+          "end_ms": 139560
+        },
+        {
+          "word": "had",
+          "start_ms": 139560,
+          "end_ms": 139880
+        },
+        {
+          "word": "ever",
+          "start_ms": 140160,
+          "end_ms": 140260
+        },
+        {
+          "word": "received.",
+          "start_ms": 140260,
+          "end_ms": 140640
+        }
+      ]
+    }
+  ]
+}

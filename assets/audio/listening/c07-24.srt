@@ -1,360 +1,359 @@
 1
-00:00:00,100 --> 00:00:03,247
+00:00:00,180 --> 00:00:02,380
 Why Does Navigation Suggest an Odd Route?
 
 2
-00:00:03,197 --> 00:00:06,276
+00:00:03,320 --> 00:00:05,020
 You are driving home on a road you know well.
 
 3
-00:00:06,276 --> 00:00:13,776
-Your phone, which has calmly sent you the same way for weeks, suddenly says, "In four hundred metres, turn right.
+00:00:05,660 --> 00:00:12,120
+Your phone, which has calmly sent you the same way for weeks, suddenly says, "In four hundred metres, turn right."
 
 4
-00:00:13,776 --> 00:00:14,723
+00:00:12,980 --> 00:00:14,380
 Right?
 
 5
-00:00:14,723 --> 00:00:22,971
+00:00:14,380 --> 00:00:20,220
 Turning right takes you into a narrow side street, past a school, round two corners, and back onto the main road a kilometre later.
 
 6
-00:00:22,971 --> 00:00:24,434
+00:00:20,780 --> 00:00:21,310
 It feels wrong.
 
 7
-00:00:24,434 --> 00:00:26,078
+00:00:22,160 --> 00:00:22,820
 Is the app broken?
 
 8
-00:00:26,078 --> 00:00:28,326
+00:00:23,680 --> 00:00:24,820
 Does it know something you don't?
 
 9
-00:00:28,326 --> 00:00:32,063
+00:00:25,300 --> 00:00:27,880
 Or does it simply not care about the things you care about?
 
 10
-00:00:32,063 --> 00:00:35,618
+00:00:29,100 --> 00:00:31,820
 The honest answer is: usually a little of each.
 
 11
-00:00:35,618 --> 00:00:42,537
+00:00:32,420 --> 00:00:38,220
 To see why, we need to look at how a navigation app chooses a route, what it knows, and what it cannot know.
 
 12
-00:00:42,537 --> 00:00:46,116
+00:00:39,400 --> 00:00:42,060
 To a navigation system, a map is not a picture.
 
 13
-00:00:46,116 --> 00:00:47,644
+00:00:42,360 --> 00:00:43,320
 It is a network.
 
 14
-00:00:47,644 --> 00:00:53,223
+00:00:43,920 --> 00:00:48,280
 Every junction is a point, and every stretch of road between two junctions is a link.
 
 15
-00:00:53,223 --> 00:01:03,447
+00:00:49,080 --> 00:00:58,220
 Each link carries information: how long it is, which way traffic can go, what the speed limit is, what kind of road it is, and which turns are allowed at each end.
 
 16
-00:01:03,447 --> 00:01:06,986
+00:00:58,220 --> 00:01:00,700
 A large city can contain millions of these links.
 
 17
-00:01:06,986 --> 00:01:13,407
+00:01:01,820 --> 00:01:06,980
 When you ask for directions, the app's job is to find a chain of links from where you are to where you want to go.
 
 18
-00:01:13,407 --> 00:01:18,103
+00:01:07,500 --> 00:01:11,260
 But "the best chain" means nothing until someone decides what "best" means.
 
 19
-00:01:18,103 --> 00:01:20,355
+00:01:12,460 --> 00:01:13,540
 This is the first key idea.
 
 20
-00:01:20,355 --> 00:01:24,973
+00:01:14,220 --> 00:01:17,280
 Route planning is always about making some cost as small as possible.
 
 21
-00:01:24,973 --> 00:01:30,092
+00:01:18,360 --> 00:01:22,160
 Each link is given a number, and the app looks for the route with the smallest total.
 
 22
-00:01:30,092 --> 00:01:32,368
+00:01:22,800 --> 00:01:23,830
 That cost could be distance.
 
 23
-00:01:32,368 --> 00:01:37,984
+00:01:24,260 --> 00:01:28,520
 But for most apps, most of the time, the main cost is estimated travel time.
 
 24
-00:01:37,984 --> 00:01:41,539
+00:01:29,340 --> 00:01:31,540
 That one choice explains a great many odd routes.
 
 25
-00:01:41,539 --> 00:01:47,986
+00:01:32,300 --> 00:01:37,160
 A route that is two kilometres longer but four minutes faster is, by the app's definition, better.
 
 26
-00:01:47,986 --> 00:01:50,210
+00:01:37,780 --> 00:01:38,650
 It is not trying to be short.
 
 27
-00:01:50,210 --> 00:01:52,223
+00:01:39,200 --> 00:01:40,060
 It is trying to be quick.
 
 28
-00:01:52,223 --> 00:01:58,434
+00:01:41,060 --> 00:01:46,050
 The cost can include other things too: a toll, a ferry, a motorway you have asked to avoid.
 
 29
-00:01:58,434 --> 00:02:09,090
+00:01:46,680 --> 00:01:55,720
 Some systems also add a small extra cost to certain kinds of turns, such as turning across a busy stream of oncoming traffic, because these turns can mean long waits.
 
 30
-00:02:09,090 --> 00:02:13,407
+00:01:56,820 --> 00:01:59,560
 Delivery companies have taken this idea seriously for years.
 
 31
-00:02:13,407 --> 00:02:21,407
+00:01:59,900 --> 00:02:07,560
 The parcel company UPS, for example, has long planned its drivers' routes to avoid many of these turns wherever it can.
 
 32
-00:02:21,407 --> 00:02:27,736
+00:02:07,840 --> 00:02:13,440
 Once every link has a cost, finding the cheapest route is a well-studied problem in mathematics.
 
 33
-00:02:27,736 --> 00:02:34,763
+00:02:14,240 --> 00:02:20,720
 In 1959, the Dutch computer scientist Edsger Dijkstra published a famous method for solving it.
 
 34
-00:02:34,763 --> 00:02:44,513
+00:02:20,960 --> 00:02:29,830
 The idea is to spread outwards from the starting point, step by step, always extending the cheapest path found so far, until you reach the destination.
 
 35
-00:02:44,513 --> 00:02:54,986
+00:02:30,800 --> 00:02:40,480
 Modern apps use much faster methods built on similar ideas, so that they can search enormous networks in a fraction of a second, and search again whenever conditions change.
 
 36
-00:02:54,986 --> 00:02:58,000
+00:02:41,500 --> 00:02:44,120
 So the search itself is rarely the problem.
 
 37
-00:02:58,000 --> 00:03:02,776
+00:02:44,840 --> 00:02:49,760
 The hard part is the numbers: knowing how long each link will really take.
 
 38
-00:03:02,776 --> 00:03:07,669
+00:02:50,760 --> 00:02:54,080
 To estimate travel time, apps combine several kinds of information.
 
 39
-00:03:07,669 --> 00:03:13,223
+00:02:54,620 --> 00:02:59,040
 There is the fixed information in the map: length, speed limit, type of road.
 
 40
-00:03:13,223 --> 00:03:20,052
+00:02:59,540 --> 00:03:05,360
 There is history: how fast traffic has usually moved on this road, at this hour, on this day of the week.
 
 41
-00:03:20,052 --> 00:03:22,250
+00:03:05,900 --> 00:03:07,090
 And there is live information.
 
 42
-00:03:22,250 --> 00:03:33,934
+00:03:08,120 --> 00:03:19,020
 Many apps use location data from phones that are running the service, usually collected in a form that is meant not to identify individual people, to see how fast vehicles are moving right now.
 
 43
-00:03:33,934 --> 00:03:40,355
+00:03:19,260 --> 00:03:24,930
 If many phones on a stretch of motorway are suddenly moving at walking speed, something has happened there.
 
 44
-00:03:40,355 --> 00:03:48,065
+00:03:25,140 --> 00:03:30,980
 Some apps also add reports from drivers, information from road authorities, or data from sensors in the road.
 
 45
-00:03:48,065 --> 00:03:49,973
+00:03:32,280 --> 00:03:33,580
 There is one more twist.
 
 46
-00:03:49,973 --> 00:03:55,881
+00:03:34,300 --> 00:03:39,260
 The app has to estimate not how busy a road is now, but how busy it will be when you get there.
 
 47
-00:03:55,881 --> 00:04:01,118
+00:03:39,800 --> 00:03:43,940
 A junction twenty minutes ahead may be clear now and jammed by the time you arrive.
 
 48
-00:04:01,118 --> 00:04:05,881
+00:03:44,660 --> 00:03:49,000
 So route planning is partly a forecast, and forecasts can be wrong.
 
 49
-00:04:05,881 --> 00:04:10,394
+00:03:50,220 --> 00:03:53,740
 With all this in mind, we can sort odd routes into a few kinds.
 
 50
-00:04:10,612 --> 00:04:14,390
+00:03:54,760 --> 00:03:58,110
 The first kind is the route that looks odd but is right.
 
 51
-00:04:14,340 --> 00:04:22,735
+00:03:58,580 --> 00:04:06,360
 The app can see slow traffic on your usual way, perhaps an accident or a closed lane two kilometres ahead, where you cannot see it yet.
 
 52
-00:04:22,735 --> 00:04:25,946
+00:04:06,600 --> 00:04:08,620
 Today, the side street really is faster.
 
 53
-00:04:25,946 --> 00:04:32,459
+00:04:09,460 --> 00:04:14,220
 From your seat, the turn looks strange, because you can only see the part of the problem that is in front of you.
 
 54
-00:04:32,459 --> 00:04:34,972
+00:04:15,200 --> 00:04:16,980
 The second kind is the near tie.
 
 55
-00:04:34,972 --> 00:04:41,814
+00:04:17,600 --> 00:04:22,980
 Often, two or three routes have almost the same estimated time: twenty-three minutes against twenty-four.
 
 56
-00:04:41,814 --> 00:04:49,262
+00:04:23,480 --> 00:04:30,640
 The app has to pick one, and a small change in the data, a few slow cars here or there, can tip it from one to the other.
 
 57
-00:04:49,262 --> 00:04:51,735
+00:04:32,760 --> 00:04:34,010
 The new route is not much better.
 
 58
-00:04:51,735 --> 00:04:57,327
+00:04:34,090 --> 00:04:37,200
 It has simply won by a minute or less, in a calculation that is itself uncertain.
 
 59
-00:04:57,327 --> 00:05:00,958
+00:04:38,000 --> 00:04:40,360
 To the driver, it feels like a dramatic decision.
 
 60
-00:05:00,958 --> 00:05:04,299
+00:04:41,000 --> 00:04:43,230
 To the system, it was close to a coin toss.
 
 61
-00:05:04,299 --> 00:05:07,893
+00:04:44,320 --> 00:04:46,990
 The third kind is the route based on wrong information.
 
 62
-00:05:07,893 --> 00:05:14,485
+00:04:47,700 --> 00:04:53,220
 The map may not yet know about a new road layout, a closed bridge, or a turn that is no longer allowed.
 
 63
-00:05:14,485 --> 00:05:16,933
+00:04:53,920 --> 00:04:56,010
 Your location can be wrong too.
 
 64
-00:05:16,933 --> 00:05:24,419
+00:04:56,220 --> 00:05:02,560
 Among tall buildings, satellite signals bounce off walls, and your phone may briefly believe you are on a parallel street.
 
 65
-00:05:24,419 --> 00:05:29,446
+00:05:03,040 --> 00:05:07,540
 The app then corrects your route for a mistake that exists only in its own data.
 
 66
-00:05:29,446 --> 00:05:35,196
+00:05:07,980 --> 00:05:12,120
 The fourth kind is the route that is correct by the app's definition, but not by yours.
 
 67
-00:05:35,196 --> 00:05:47,959
+00:05:12,720 --> 00:05:24,560
 The app may be making the travel time as short as possible, while you care about other things: a road you find less stressful, a place to stop for coffee, a street where it is easier to park, fewer sharp turns in the rain.
 
 68
-00:05:47,959 --> 00:05:53,985
+00:05:25,380 --> 00:05:30,100
 Unless you have told it, and often there is no way to tell it, it cannot weigh what it does not know.
 
 69
-00:05:53,985 --> 00:05:59,196
+00:05:31,020 --> 00:05:35,140
 There is also a problem that appears only when many people follow the same advice.
 
 70
-00:05:59,196 --> 00:06:07,104
+00:05:35,760 --> 00:05:42,600
 If thousands of drivers are each sent onto the same faster side street, that street can fill with traffic it was never designed for.
 
 71
-00:06:07,104 --> 00:06:11,696
+00:05:43,060 --> 00:05:46,660
 Some quiet neighbourhoods have found themselves on busy commuter routes.
 
 72
-00:06:11,696 --> 00:06:27,827
+00:05:46,780 --> 00:06:02,420
 In early 2018, the small town of Leonia, in New Jersey, close to one of the busiest bridges into New York City, closed about sixty of its streets to drivers from outside the town during rush hours, after navigation apps had sent large numbers of commuters through it.
 
 73
-00:06:27,827 --> 00:06:35,564
+00:06:03,120 --> 00:06:10,260
 The rule calmed traffic on those streets, but it also brought complaints from local businesses and from people visiting the town.
 
 74
-00:06:35,564 --> 00:06:41,327
+00:06:10,640 --> 00:06:16,120
 It showed that the best route for each driver is not always best for the place they are driving through.
 
 75
-00:06:41,327 --> 00:06:50,117
+00:06:17,200 --> 00:06:24,400
 Some systems try to take this into account, for example by spreading drivers across several routes, or by giving extra weight to main roads.
 
 76
-00:06:50,117 --> 00:06:55,301
+00:06:25,220 --> 00:06:29,830
 How much each app does this, and how well it works, is not always made public.
 
 77
-00:06:55,301 --> 00:06:58,854
+00:06:30,700 --> 00:06:33,220
 None of this means you should ignore your navigation app.
 
 78
-00:06:58,854 --> 00:07:04,433
+00:06:33,740 --> 00:06:38,540
 On unfamiliar roads, and in changing traffic, it often knows far more than you do.
 
 79
-00:07:04,433 --> 00:07:07,760
+00:06:39,160 --> 00:06:41,540
 But it helps to remember what kind of thing it is.
 
 80
-00:07:07,760 --> 00:07:10,933
+00:06:42,100 --> 00:06:44,000
 It is not a local person who knows the area.
 
 81
-00:07:10,933 --> 00:07:19,643
+00:06:44,500 --> 00:06:53,040
 It is a calculation: a network of links, a set of time estimates, a forecast, and a definition of "best" that someone else chose.
 
 82
-00:07:19,643 --> 00:07:24,854
+00:06:54,040 --> 00:06:57,390
 So, when it suggests a strange turn, you can ask a few quick questions.
 
 83
-00:07:24,854 --> 00:07:27,696
+00:06:58,400 --> 00:07:00,580
 Is there something ahead that I can't see?
 
 84
-00:07:27,696 --> 00:07:30,959
+00:07:00,900 --> 00:07:03,160
 Is the time saved large, or just a minute?
 
 85
-00:07:30,959 --> 00:07:34,235
+00:07:03,840 --> 00:07:05,810
 Could the map, or my location, be wrong?
 
 86
-00:07:34,235 --> 00:07:38,498
+00:07:06,400 --> 00:07:09,980
 And is the app solving my problem, or only its own version of it?
 
 87
-00:07:38,498 --> 00:07:41,735
+00:07:10,820 --> 00:07:13,080
 Sometimes the right answer is to take the turn.
 
 88
-00:07:41,735 --> 00:07:44,880
+00:07:13,740 --> 00:07:15,700
 Sometimes it is to keep going the way you know.
 
 89
-00:07:44,880 --> 00:07:48,512
+00:07:16,460 --> 00:07:19,400
 Either way, you are no longer just following a voice.
 
 90
-00:07:48,512 --> 00:07:50,906
+00:07:19,960 --> 00:07:21,420
 You are making a decision with it.
-

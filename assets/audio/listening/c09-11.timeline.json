@@ -1,0 +1,1847 @@
+{
+  "article_id": "C09-11",
+  "voice_name": "Fenrir",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "f4f66e20b26438958a7c9926137e2f1d0f63c96a2537fbc2ee042d6d4b1eb51a",
+  "duration_ms": 147290,
+  "input_lufs": -21.64,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Crow and the Pitcher",
+      "start_ms": 40,
+      "end_ms": 1840,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40,
+          "end_ms": 80
+        },
+        {
+          "word": "Crow",
+          "start_ms": 120,
+          "end_ms": 340
+        },
+        {
+          "word": "and",
+          "start_ms": 340,
+          "end_ms": 1200
+        },
+        {
+          "word": "the",
+          "start_ms": 1200,
+          "end_ms": 1400
+        },
+        {
+          "word": "Pitcher",
+          "start_ms": 1400,
+          "end_ms": 1840
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "At the peak of a scorching summer drought, every creek in the valley had cracked into dry brown clay.",
+      "start_ms": 1840,
+      "end_ms": 10320,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 1840,
+          "end_ms": 3260
+        },
+        {
+          "word": "the",
+          "start_ms": 3280,
+          "end_ms": 3380
+        },
+        {
+          "word": "peak",
+          "start_ms": 3380,
+          "end_ms": 3760
+        },
+        {
+          "word": "of",
+          "start_ms": 3920,
+          "end_ms": 4020
+        },
+        {
+          "word": "a",
+          "start_ms": 4020,
+          "end_ms": 4100
+        },
+        {
+          "word": "scorching",
+          "start_ms": 4100,
+          "end_ms": 4680
+        },
+        {
+          "word": "summer",
+          "start_ms": 4680,
+          "end_ms": 5100
+        },
+        {
+          "word": "drought,",
+          "start_ms": 5100,
+          "end_ms": 5720
+        },
+        {
+          "word": "every",
+          "start_ms": 6360,
+          "end_ms": 6620
+        },
+        {
+          "word": "creek",
+          "start_ms": 6620,
+          "end_ms": 6900
+        },
+        {
+          "word": "in",
+          "start_ms": 6900,
+          "end_ms": 7240
+        },
+        {
+          "word": "the",
+          "start_ms": 7240,
+          "end_ms": 7340
+        },
+        {
+          "word": "valley",
+          "start_ms": 7340,
+          "end_ms": 7700
+        },
+        {
+          "word": "had",
+          "start_ms": 7700,
+          "end_ms": 7940
+        },
+        {
+          "word": "cracked",
+          "start_ms": 7940,
+          "end_ms": 8240
+        },
+        {
+          "word": "into",
+          "start_ms": 8240,
+          "end_ms": 8740
+        },
+        {
+          "word": "dry",
+          "start_ms": 8740,
+          "end_ms": 9160
+        },
+        {
+          "word": "brown",
+          "start_ms": 9160,
+          "end_ms": 9580
+        },
+        {
+          "word": "clay.",
+          "start_ms": 9580,
+          "end_ms": 10320
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "A half-fainting Crow with a parched throat spotted a tall earthen pitcher sitting forgotten in a dusty courtyard—and swooped down with a burst of desperate hope.",
+      "start_ms": 11200,
+      "end_ms": 23120,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 11200,
+          "end_ms": 11300
+        },
+        {
+          "word": "half-fainting",
+          "start_ms": 11300,
+          "end_ms": 12100
+        },
+        {
+          "word": "Crow",
+          "start_ms": 12100,
+          "end_ms": 12420
+        },
+        {
+          "word": "with",
+          "start_ms": 12420,
+          "end_ms": 13040
+        },
+        {
+          "word": "a",
+          "start_ms": 13040,
+          "end_ms": 13120
+        },
+        {
+          "word": "parched",
+          "start_ms": 13120,
+          "end_ms": 13780
+        },
+        {
+          "word": "throat",
+          "start_ms": 13940,
+          "end_ms": 14060
+        },
+        {
+          "word": "spotted",
+          "start_ms": 14060,
+          "end_ms": 14540
+        },
+        {
+          "word": "a",
+          "start_ms": 14540,
+          "end_ms": 14800
+        },
+        {
+          "word": "tall",
+          "start_ms": 14800,
+          "end_ms": 15240
+        },
+        {
+          "word": "earthen",
+          "start_ms": 15240,
+          "end_ms": 16020
+        },
+        {
+          "word": "pitcher",
+          "start_ms": 16020,
+          "end_ms": 16360
+        },
+        {
+          "word": "sitting",
+          "start_ms": 16360,
+          "end_ms": 17220
+        },
+        {
+          "word": "forgotten",
+          "start_ms": 17220,
+          "end_ms": 17600
+        },
+        {
+          "word": "in",
+          "start_ms": 17600,
+          "end_ms": 18220
+        },
+        {
+          "word": "a",
+          "start_ms": 18220,
+          "end_ms": 18280
+        },
+        {
+          "word": "dusty",
+          "start_ms": 18280,
+          "end_ms": 18540
+        },
+        {
+          "word": "courtyard—and",
+          "start_ms": 19060,
+          "end_ms": 20060
+        },
+        {
+          "word": "swooped",
+          "start_ms": 20060,
+          "end_ms": 20600
+        },
+        {
+          "word": "down",
+          "start_ms": 20600,
+          "end_ms": 20860
+        },
+        {
+          "word": "with",
+          "start_ms": 20860,
+          "end_ms": 21420
+        },
+        {
+          "word": "a",
+          "start_ms": 21420,
+          "end_ms": 21520
+        },
+        {
+          "word": "burst",
+          "start_ms": 21520,
+          "end_ms": 21920
+        },
+        {
+          "word": "of",
+          "start_ms": 21920,
+          "end_ms": 22300
+        },
+        {
+          "word": "desperate",
+          "start_ms": 22300,
+          "end_ms": 22760
+        },
+        {
+          "word": "hope.",
+          "start_ms": 22760,
+          "end_ms": 23120
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Peering over the narrow rim, his heart leaped: gleaming right down near the bottom lay a cool pool of clear water!",
+      "start_ms": 24440,
+      "end_ms": 32760,
+      "words": [
+        {
+          "word": "Peering",
+          "start_ms": 24440,
+          "end_ms": 24640
+        },
+        {
+          "word": "over",
+          "start_ms": 24640,
+          "end_ms": 25020
+        },
+        {
+          "word": "the",
+          "start_ms": 25020,
+          "end_ms": 25180
+        },
+        {
+          "word": "narrow",
+          "start_ms": 25180,
+          "end_ms": 25400
+        },
+        {
+          "word": "rim,",
+          "start_ms": 25400,
+          "end_ms": 25950
+        },
+        {
+          "word": "his",
+          "start_ms": 26360,
+          "end_ms": 26460
+        },
+        {
+          "word": "heart",
+          "start_ms": 26460,
+          "end_ms": 26700
+        },
+        {
+          "word": "leaped:",
+          "start_ms": 26700,
+          "end_ms": 27980
+        },
+        {
+          "word": "gleaming",
+          "start_ms": 27980,
+          "end_ms": 28240
+        },
+        {
+          "word": "right",
+          "start_ms": 28240,
+          "end_ms": 28600
+        },
+        {
+          "word": "down",
+          "start_ms": 28600,
+          "end_ms": 29060
+        },
+        {
+          "word": "near",
+          "start_ms": 29060,
+          "end_ms": 29360
+        },
+        {
+          "word": "the",
+          "start_ms": 29360,
+          "end_ms": 29480
+        },
+        {
+          "word": "bottom",
+          "start_ms": 29480,
+          "end_ms": 29840
+        },
+        {
+          "word": "lay",
+          "start_ms": 30220,
+          "end_ms": 30340
+        },
+        {
+          "word": "a",
+          "start_ms": 30340,
+          "end_ms": 30480
+        },
+        {
+          "word": "cool",
+          "start_ms": 30480,
+          "end_ms": 30900
+        },
+        {
+          "word": "pool",
+          "start_ms": 30900,
+          "end_ms": 31300
+        },
+        {
+          "word": "of",
+          "start_ms": 31300,
+          "end_ms": 31620
+        },
+        {
+          "word": "clear",
+          "start_ms": 31620,
+          "end_ms": 31960
+        },
+        {
+          "word": "water!",
+          "start_ms": 31960,
+          "end_ms": 32760
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Eagerly, he stretched his neck as far as it would go, then angled his beak sideways—yet the pitcher's neck was far too slender, and the water sat stubbornly out of reach.",
+      "start_ms": 33700,
+      "end_ms": 45550,
+      "words": [
+        {
+          "word": "Eagerly,",
+          "start_ms": 33700,
+          "end_ms": 34040
+        },
+        {
+          "word": "he",
+          "start_ms": 34580,
+          "end_ms": 34600
+        },
+        {
+          "word": "stretched",
+          "start_ms": 34580,
+          "end_ms": 34840
+        },
+        {
+          "word": "his",
+          "start_ms": 34840,
+          "end_ms": 35220
+        },
+        {
+          "word": "neck",
+          "start_ms": 35220,
+          "end_ms": 35440
+        },
+        {
+          "word": "as",
+          "start_ms": 35440,
+          "end_ms": 35680
+        },
+        {
+          "word": "far",
+          "start_ms": 35680,
+          "end_ms": 36020
+        },
+        {
+          "word": "as",
+          "start_ms": 36020,
+          "end_ms": 36300
+        },
+        {
+          "word": "it",
+          "start_ms": 36300,
+          "end_ms": 36440
+        },
+        {
+          "word": "would",
+          "start_ms": 36440,
+          "end_ms": 36580
+        },
+        {
+          "word": "go,",
+          "start_ms": 36580,
+          "end_ms": 37230
+        },
+        {
+          "word": "then",
+          "start_ms": 37480,
+          "end_ms": 37520
+        },
+        {
+          "word": "angled",
+          "start_ms": 37520,
+          "end_ms": 37800
+        },
+        {
+          "word": "his",
+          "start_ms": 37800,
+          "end_ms": 38120
+        },
+        {
+          "word": "beak",
+          "start_ms": 38120,
+          "end_ms": 38440
+        },
+        {
+          "word": "sideways—yet",
+          "start_ms": 38440,
+          "end_ms": 39820
+        },
+        {
+          "word": "the",
+          "start_ms": 39820,
+          "end_ms": 40000
+        },
+        {
+          "word": "pitcher's",
+          "start_ms": 40100,
+          "end_ms": 40380
+        },
+        {
+          "word": "neck",
+          "start_ms": 40380,
+          "end_ms": 40560
+        },
+        {
+          "word": "was",
+          "start_ms": 40560,
+          "end_ms": 40780
+        },
+        {
+          "word": "far",
+          "start_ms": 40780,
+          "end_ms": 41160
+        },
+        {
+          "word": "too",
+          "start_ms": 41160,
+          "end_ms": 41500
+        },
+        {
+          "word": "slender,",
+          "start_ms": 41500,
+          "end_ms": 42280
+        },
+        {
+          "word": "and",
+          "start_ms": 42660,
+          "end_ms": 42760
+        },
+        {
+          "word": "the",
+          "start_ms": 42760,
+          "end_ms": 42840
+        },
+        {
+          "word": "water",
+          "start_ms": 42840,
+          "end_ms": 43140
+        },
+        {
+          "word": "sat",
+          "start_ms": 43140,
+          "end_ms": 43680
+        },
+        {
+          "word": "stubbornly",
+          "start_ms": 43680,
+          "end_ms": 44420
+        },
+        {
+          "word": "out",
+          "start_ms": 44420,
+          "end_ms": 44680
+        },
+        {
+          "word": "of",
+          "start_ms": 44680,
+          "end_ms": 44800
+        },
+        {
+          "word": "reach.",
+          "start_ms": 44800,
+          "end_ms": 45550
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Next, the Crow tried pure brute force.",
+      "start_ms": 46480,
+      "end_ms": 49300,
+      "words": [
+        {
+          "word": "Next,",
+          "start_ms": 46480,
+          "end_ms": 46780
+        },
+        {
+          "word": "the",
+          "start_ms": 47060,
+          "end_ms": 47080
+        },
+        {
+          "word": "Crow",
+          "start_ms": 47080,
+          "end_ms": 47260
+        },
+        {
+          "word": "tried",
+          "start_ms": 47260,
+          "end_ms": 47820
+        },
+        {
+          "word": "pure",
+          "start_ms": 47820,
+          "end_ms": 48140
+        },
+        {
+          "word": "brute",
+          "start_ms": 48140,
+          "end_ms": 48500
+        },
+        {
+          "word": "force.",
+          "start_ms": 48500,
+          "end_ms": 49300
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "He leaned his shoulder against the baked clay and shoved with all his strength, hoping to tip the heavy jar onto its side so the water would spill out.",
+      "start_ms": 49840,
+      "end_ms": 59120,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 49840,
+          "end_ms": 49860
+        },
+        {
+          "word": "leaned",
+          "start_ms": 49860,
+          "end_ms": 50040
+        },
+        {
+          "word": "his",
+          "start_ms": 50040,
+          "end_ms": 50380
+        },
+        {
+          "word": "shoulder",
+          "start_ms": 50380,
+          "end_ms": 50800
+        },
+        {
+          "word": "against",
+          "start_ms": 50800,
+          "end_ms": 51180
+        },
+        {
+          "word": "the",
+          "start_ms": 51180,
+          "end_ms": 51460
+        },
+        {
+          "word": "baked",
+          "start_ms": 51540,
+          "end_ms": 51640
+        },
+        {
+          "word": "clay",
+          "start_ms": 51640,
+          "end_ms": 51980
+        },
+        {
+          "word": "and",
+          "start_ms": 51980,
+          "end_ms": 52620
+        },
+        {
+          "word": "shoved",
+          "start_ms": 52620,
+          "end_ms": 52940
+        },
+        {
+          "word": "with",
+          "start_ms": 52940,
+          "end_ms": 53380
+        },
+        {
+          "word": "all",
+          "start_ms": 53380,
+          "end_ms": 53660
+        },
+        {
+          "word": "his",
+          "start_ms": 53660,
+          "end_ms": 53940
+        },
+        {
+          "word": "strength,",
+          "start_ms": 53940,
+          "end_ms": 54420
+        },
+        {
+          "word": "hoping",
+          "start_ms": 55060,
+          "end_ms": 55120
+        },
+        {
+          "word": "to",
+          "start_ms": 55120,
+          "end_ms": 55340
+        },
+        {
+          "word": "tip",
+          "start_ms": 55340,
+          "end_ms": 55600
+        },
+        {
+          "word": "the",
+          "start_ms": 55600,
+          "end_ms": 55820
+        },
+        {
+          "word": "heavy",
+          "start_ms": 55820,
+          "end_ms": 56060
+        },
+        {
+          "word": "jar",
+          "start_ms": 56060,
+          "end_ms": 56340
+        },
+        {
+          "word": "onto",
+          "start_ms": 56340,
+          "end_ms": 56740
+        },
+        {
+          "word": "its",
+          "start_ms": 56740,
+          "end_ms": 57020
+        },
+        {
+          "word": "side",
+          "start_ms": 57020,
+          "end_ms": 57400
+        },
+        {
+          "word": "so",
+          "start_ms": 57400,
+          "end_ms": 57900
+        },
+        {
+          "word": "the",
+          "start_ms": 57900,
+          "end_ms": 58000
+        },
+        {
+          "word": "water",
+          "start_ms": 58000,
+          "end_ms": 58240
+        },
+        {
+          "word": "would",
+          "start_ms": 58240,
+          "end_ms": 58480
+        },
+        {
+          "word": "spill",
+          "start_ms": 58640,
+          "end_ms": 58740
+        },
+        {
+          "word": "out.",
+          "start_ms": 58740,
+          "end_ms": 59120
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "The thick pitcher barely wobbled—it was far too heavy for one tired bird.",
+      "start_ms": 59860,
+      "end_ms": 65140,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 59860,
+          "end_ms": 60220
+        },
+        {
+          "word": "thick",
+          "start_ms": 60280,
+          "end_ms": 60380
+        },
+        {
+          "word": "pitcher",
+          "start_ms": 60380,
+          "end_ms": 60720
+        },
+        {
+          "word": "barely",
+          "start_ms": 60720,
+          "end_ms": 61400
+        },
+        {
+          "word": "wobbled—it",
+          "start_ms": 61400,
+          "end_ms": 62300
+        },
+        {
+          "word": "was",
+          "start_ms": 62560,
+          "end_ms": 62660
+        },
+        {
+          "word": "far",
+          "start_ms": 62660,
+          "end_ms": 62940
+        },
+        {
+          "word": "too",
+          "start_ms": 62940,
+          "end_ms": 63200
+        },
+        {
+          "word": "heavy",
+          "start_ms": 63200,
+          "end_ms": 63540
+        },
+        {
+          "word": "for",
+          "start_ms": 63540,
+          "end_ms": 63840
+        },
+        {
+          "word": "one",
+          "start_ms": 63840,
+          "end_ms": 64080
+        },
+        {
+          "word": "tired",
+          "start_ms": 64080,
+          "end_ms": 64600
+        },
+        {
+          "word": "bird.",
+          "start_ms": 64600,
+          "end_ms": 65140
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Exhausted, the Crow hopped back onto the ground and paused to think.",
+      "start_ms": 66440,
+      "end_ms": 70960,
+      "words": [
+        {
+          "word": "Exhausted,",
+          "start_ms": 66440,
+          "end_ms": 67020
+        },
+        {
+          "word": "the",
+          "start_ms": 67560,
+          "end_ms": 67660
+        },
+        {
+          "word": "Crow",
+          "start_ms": 67660,
+          "end_ms": 67840
+        },
+        {
+          "word": "hopped",
+          "start_ms": 67840,
+          "end_ms": 68160
+        },
+        {
+          "word": "back",
+          "start_ms": 68160,
+          "end_ms": 68460
+        },
+        {
+          "word": "onto",
+          "start_ms": 68460,
+          "end_ms": 68700
+        },
+        {
+          "word": "the",
+          "start_ms": 68700,
+          "end_ms": 68900
+        },
+        {
+          "word": "ground",
+          "start_ms": 68900,
+          "end_ms": 69140
+        },
+        {
+          "word": "and",
+          "start_ms": 69140,
+          "end_ms": 69840
+        },
+        {
+          "word": "paused",
+          "start_ms": 69840,
+          "end_ms": 70080
+        },
+        {
+          "word": "to",
+          "start_ms": 70080,
+          "end_ms": 70360
+        },
+        {
+          "word": "think.",
+          "start_ms": 70360,
+          "end_ms": 70960
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Glancing down beside his claws, he noticed dozens of smooth grey pebbles scattered across the courtyard gravel.",
+      "start_ms": 71920,
+      "end_ms": 78710,
+      "words": [
+        {
+          "word": "Glancing",
+          "start_ms": 71920,
+          "end_ms": 72140
+        },
+        {
+          "word": "down",
+          "start_ms": 72140,
+          "end_ms": 72460
+        },
+        {
+          "word": "beside",
+          "start_ms": 72460,
+          "end_ms": 72720
+        },
+        {
+          "word": "his",
+          "start_ms": 72720,
+          "end_ms": 73060
+        },
+        {
+          "word": "claws,",
+          "start_ms": 73060,
+          "end_ms": 73560
+        },
+        {
+          "word": "he",
+          "start_ms": 74040,
+          "end_ms": 74140
+        },
+        {
+          "word": "noticed",
+          "start_ms": 74140,
+          "end_ms": 74400
+        },
+        {
+          "word": "dozens",
+          "start_ms": 74400,
+          "end_ms": 74880
+        },
+        {
+          "word": "of",
+          "start_ms": 74880,
+          "end_ms": 75220
+        },
+        {
+          "word": "smooth",
+          "start_ms": 75220,
+          "end_ms": 75540
+        },
+        {
+          "word": "grey",
+          "start_ms": 75540,
+          "end_ms": 75940
+        },
+        {
+          "word": "pebbles",
+          "start_ms": 75940,
+          "end_ms": 76440
+        },
+        {
+          "word": "scattered",
+          "start_ms": 76440,
+          "end_ms": 77000
+        },
+        {
+          "word": "across",
+          "start_ms": 77340,
+          "end_ms": 77440
+        },
+        {
+          "word": "the",
+          "start_ms": 77440,
+          "end_ms": 77740
+        },
+        {
+          "word": "courtyard",
+          "start_ms": 77840,
+          "end_ms": 77960
+        },
+        {
+          "word": "gravel.",
+          "start_ms": 77960,
+          "end_ms": 78710
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Slowly, a bright spark lit his dark eyes.",
+      "start_ms": 79640,
+      "end_ms": 82500,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 79640,
+          "end_ms": 79880
+        },
+        {
+          "word": "a",
+          "start_ms": 80240,
+          "end_ms": 80340
+        },
+        {
+          "word": "bright",
+          "start_ms": 80340,
+          "end_ms": 80520
+        },
+        {
+          "word": "spark",
+          "start_ms": 80520,
+          "end_ms": 80880
+        },
+        {
+          "word": "lit",
+          "start_ms": 80880,
+          "end_ms": 81480
+        },
+        {
+          "word": "his",
+          "start_ms": 81480,
+          "end_ms": 81820
+        },
+        {
+          "word": "dark",
+          "start_ms": 81820,
+          "end_ms": 82020
+        },
+        {
+          "word": "eyes.",
+          "start_ms": 82020,
+          "end_ms": 82500
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Picking up one pebble in his beak, he hopped onto the pitcher's lip and dropped it straight in.",
+      "start_ms": 83680,
+      "end_ms": 88600,
+      "words": [
+        {
+          "word": "Picking",
+          "start_ms": 83680,
+          "end_ms": 83800
+        },
+        {
+          "word": "up",
+          "start_ms": 83800,
+          "end_ms": 84000
+        },
+        {
+          "word": "one",
+          "start_ms": 84000,
+          "end_ms": 84180
+        },
+        {
+          "word": "pebble",
+          "start_ms": 84180,
+          "end_ms": 84600
+        },
+        {
+          "word": "in",
+          "start_ms": 84600,
+          "end_ms": 84720
+        },
+        {
+          "word": "his",
+          "start_ms": 84720,
+          "end_ms": 84820
+        },
+        {
+          "word": "beak,",
+          "start_ms": 84820,
+          "end_ms": 85100
+        },
+        {
+          "word": "he",
+          "start_ms": 85620,
+          "end_ms": 85720
+        },
+        {
+          "word": "hopped",
+          "start_ms": 85720,
+          "end_ms": 85940
+        },
+        {
+          "word": "onto",
+          "start_ms": 85940,
+          "end_ms": 86220
+        },
+        {
+          "word": "the",
+          "start_ms": 86220,
+          "end_ms": 86480
+        },
+        {
+          "word": "pitcher's",
+          "start_ms": 86480,
+          "end_ms": 86860
+        },
+        {
+          "word": "lip",
+          "start_ms": 86860,
+          "end_ms": 87040
+        },
+        {
+          "word": "and",
+          "start_ms": 87040,
+          "end_ms": 87720
+        },
+        {
+          "word": "dropped",
+          "start_ms": 87720,
+          "end_ms": 87920
+        },
+        {
+          "word": "it",
+          "start_ms": 87920,
+          "end_ms": 88140
+        },
+        {
+          "word": "straight",
+          "start_ms": 88140,
+          "end_ms": 88400
+        },
+        {
+          "word": "in.",
+          "start_ms": 88400,
+          "end_ms": 88600
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Plop!",
+      "start_ms": 89600,
+      "end_ms": 89880,
+      "words": [
+        {
+          "word": "Plop!",
+          "start_ms": 89600,
+          "end_ms": 89880
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "The water rose by a tiny hair.",
+      "start_ms": 90760,
+      "end_ms": 92560,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 90760,
+          "end_ms": 90780
+        },
+        {
+          "word": "water",
+          "start_ms": 90760,
+          "end_ms": 91020
+        },
+        {
+          "word": "rose",
+          "start_ms": 91020,
+          "end_ms": 91340
+        },
+        {
+          "word": "by",
+          "start_ms": 91340,
+          "end_ms": 91660
+        },
+        {
+          "word": "a",
+          "start_ms": 91660,
+          "end_ms": 91780
+        },
+        {
+          "word": "tiny",
+          "start_ms": 91780,
+          "end_ms": 92040
+        },
+        {
+          "word": "hair.",
+          "start_ms": 92040,
+          "end_ms": 92560
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "He fetched a second stone, then a third, then twenty more—back and forth under the hot sun without rushing or quitting—watching the cool surface climb steadily higher with every quiet splash.",
+      "start_ms": 93380,
+      "end_ms": 106780,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 93380,
+          "end_ms": 93400
+        },
+        {
+          "word": "fetched",
+          "start_ms": 93380,
+          "end_ms": 93660
+        },
+        {
+          "word": "a",
+          "start_ms": 93660,
+          "end_ms": 93760
+        },
+        {
+          "word": "second",
+          "start_ms": 93760,
+          "end_ms": 94000
+        },
+        {
+          "word": "stone,",
+          "start_ms": 94000,
+          "end_ms": 94340
+        },
+        {
+          "word": "then",
+          "start_ms": 94860,
+          "end_ms": 94900
+        },
+        {
+          "word": "a",
+          "start_ms": 94900,
+          "end_ms": 94980
+        },
+        {
+          "word": "third,",
+          "start_ms": 94980,
+          "end_ms": 95180
+        },
+        {
+          "word": "then",
+          "start_ms": 95880,
+          "end_ms": 96000
+        },
+        {
+          "word": "twenty",
+          "start_ms": 96000,
+          "end_ms": 96180
+        },
+        {
+          "word": "more—back",
+          "start_ms": 96180,
+          "end_ms": 97400
+        },
+        {
+          "word": "and",
+          "start_ms": 97400,
+          "end_ms": 97760
+        },
+        {
+          "word": "forth",
+          "start_ms": 97760,
+          "end_ms": 98100
+        },
+        {
+          "word": "under",
+          "start_ms": 98100,
+          "end_ms": 98500
+        },
+        {
+          "word": "the",
+          "start_ms": 98500,
+          "end_ms": 98720
+        },
+        {
+          "word": "hot",
+          "start_ms": 98720,
+          "end_ms": 98880
+        },
+        {
+          "word": "sun",
+          "start_ms": 98880,
+          "end_ms": 99260
+        },
+        {
+          "word": "without",
+          "start_ms": 99260,
+          "end_ms": 99780
+        },
+        {
+          "word": "rushing",
+          "start_ms": 99780,
+          "end_ms": 100340
+        },
+        {
+          "word": "or",
+          "start_ms": 100340,
+          "end_ms": 100760
+        },
+        {
+          "word": "quitting—watching",
+          "start_ms": 100820,
+          "end_ms": 101960
+        },
+        {
+          "word": "the",
+          "start_ms": 101960,
+          "end_ms": 102260
+        },
+        {
+          "word": "cool",
+          "start_ms": 102260,
+          "end_ms": 102520
+        },
+        {
+          "word": "surface",
+          "start_ms": 102520,
+          "end_ms": 103140
+        },
+        {
+          "word": "climb",
+          "start_ms": 103140,
+          "end_ms": 103600
+        },
+        {
+          "word": "steadily",
+          "start_ms": 103600,
+          "end_ms": 104180
+        },
+        {
+          "word": "higher",
+          "start_ms": 104180,
+          "end_ms": 104700
+        },
+        {
+          "word": "with",
+          "start_ms": 104700,
+          "end_ms": 105240
+        },
+        {
+          "word": "every",
+          "start_ms": 105400,
+          "end_ms": 105680
+        },
+        {
+          "word": "quiet",
+          "start_ms": 105680,
+          "end_ms": 106040
+        },
+        {
+          "word": "splash.",
+          "start_ms": 106040,
+          "end_ms": 106780
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "At last, clear water brimmed right up to the clay rim.",
+      "start_ms": 107820,
+      "end_ms": 111500,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 107820,
+          "end_ms": 107920
+        },
+        {
+          "word": "last,",
+          "start_ms": 107920,
+          "end_ms": 108400
+        },
+        {
+          "word": "clear",
+          "start_ms": 109080,
+          "end_ms": 109100
+        },
+        {
+          "word": "water",
+          "start_ms": 109080,
+          "end_ms": 109400
+        },
+        {
+          "word": "brimmed",
+          "start_ms": 109400,
+          "end_ms": 110080
+        },
+        {
+          "word": "right",
+          "start_ms": 110080,
+          "end_ms": 110320
+        },
+        {
+          "word": "up",
+          "start_ms": 110320,
+          "end_ms": 110500
+        },
+        {
+          "word": "to",
+          "start_ms": 110500,
+          "end_ms": 110720
+        },
+        {
+          "word": "the",
+          "start_ms": 110720,
+          "end_ms": 110820
+        },
+        {
+          "word": "clay",
+          "start_ms": 110820,
+          "end_ms": 111000
+        },
+        {
+          "word": "rim.",
+          "start_ms": 111000,
+          "end_ms": 111500
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "The Crow dipped his beak deep, drank long and gratefully, and flapped off into the cool shade of an olive tree.",
+      "start_ms": 112100,
+      "end_ms": 119720,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 112100,
+          "end_ms": 112200
+        },
+        {
+          "word": "Crow",
+          "start_ms": 112200,
+          "end_ms": 112360
+        },
+        {
+          "word": "dipped",
+          "start_ms": 112360,
+          "end_ms": 112640
+        },
+        {
+          "word": "his",
+          "start_ms": 112640,
+          "end_ms": 112960
+        },
+        {
+          "word": "beak",
+          "start_ms": 112960,
+          "end_ms": 113260
+        },
+        {
+          "word": "deep,",
+          "start_ms": 113260,
+          "end_ms": 113520
+        },
+        {
+          "word": "drank",
+          "start_ms": 114120,
+          "end_ms": 114140
+        },
+        {
+          "word": "long",
+          "start_ms": 114140,
+          "end_ms": 114500
+        },
+        {
+          "word": "and",
+          "start_ms": 114500,
+          "end_ms": 115100
+        },
+        {
+          "word": "gratefully,",
+          "start_ms": 115100,
+          "end_ms": 115780
+        },
+        {
+          "word": "and",
+          "start_ms": 116220,
+          "end_ms": 116320
+        },
+        {
+          "word": "flapped",
+          "start_ms": 116320,
+          "end_ms": 116680
+        },
+        {
+          "word": "off",
+          "start_ms": 116680,
+          "end_ms": 116940
+        },
+        {
+          "word": "into",
+          "start_ms": 116940,
+          "end_ms": 117340
+        },
+        {
+          "word": "the",
+          "start_ms": 117340,
+          "end_ms": 117520
+        },
+        {
+          "word": "cool",
+          "start_ms": 117520,
+          "end_ms": 117800
+        },
+        {
+          "word": "shade",
+          "start_ms": 117800,
+          "end_ms": 118180
+        },
+        {
+          "word": "of",
+          "start_ms": 118440,
+          "end_ms": 118720
+        },
+        {
+          "word": "an",
+          "start_ms": 118720,
+          "end_ms": 118860
+        },
+        {
+          "word": "olive",
+          "start_ms": 118860,
+          "end_ms": 119020
+        },
+        {
+          "word": "tree.",
+          "start_ms": 119020,
+          "end_ms": 119720
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Here is the delightful modern footnote: over two thousand years after Aesop told this fable, behavioural scientists tested real wild crows with narrow water tubes and floating treats—and discovered that real crows actually do drop heavy stones to raise the water level!",
+      "start_ms": 120880,
+      "end_ms": 138940,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 120880,
+          "end_ms": 120900
+        },
+        {
+          "word": "is",
+          "start_ms": 120880,
+          "end_ms": 121040
+        },
+        {
+          "word": "the",
+          "start_ms": 121040,
+          "end_ms": 121180
+        },
+        {
+          "word": "delightful",
+          "start_ms": 121180,
+          "end_ms": 121500
+        },
+        {
+          "word": "modern",
+          "start_ms": 121500,
+          "end_ms": 121900
+        },
+        {
+          "word": "footnote:",
+          "start_ms": 121900,
+          "end_ms": 123580
+        },
+        {
+          "word": "over",
+          "start_ms": 123580,
+          "end_ms": 123600
+        },
+        {
+          "word": "two",
+          "start_ms": 123580,
+          "end_ms": 123840
+        },
+        {
+          "word": "thousand",
+          "start_ms": 123840,
+          "end_ms": 124180
+        },
+        {
+          "word": "years",
+          "start_ms": 124180,
+          "end_ms": 124720
+        },
+        {
+          "word": "after",
+          "start_ms": 124720,
+          "end_ms": 125240
+        },
+        {
+          "word": "Aesop",
+          "start_ms": 125240,
+          "end_ms": 125680
+        },
+        {
+          "word": "told",
+          "start_ms": 125680,
+          "end_ms": 126020
+        },
+        {
+          "word": "this",
+          "start_ms": 126020,
+          "end_ms": 126260
+        },
+        {
+          "word": "fable,",
+          "start_ms": 126260,
+          "end_ms": 127360
+        },
+        {
+          "word": "behavioural",
+          "start_ms": 127380,
+          "end_ms": 127740
+        },
+        {
+          "word": "scientists",
+          "start_ms": 127740,
+          "end_ms": 128280
+        },
+        {
+          "word": "tested",
+          "start_ms": 128280,
+          "end_ms": 128960
+        },
+        {
+          "word": "real",
+          "start_ms": 128960,
+          "end_ms": 129320
+        },
+        {
+          "word": "wild",
+          "start_ms": 129320,
+          "end_ms": 129800
+        },
+        {
+          "word": "crows",
+          "start_ms": 129800,
+          "end_ms": 130320
+        },
+        {
+          "word": "with",
+          "start_ms": 130320,
+          "end_ms": 130780
+        },
+        {
+          "word": "narrow",
+          "start_ms": 130880,
+          "end_ms": 131080
+        },
+        {
+          "word": "water",
+          "start_ms": 131080,
+          "end_ms": 131400
+        },
+        {
+          "word": "tubes",
+          "start_ms": 131400,
+          "end_ms": 131760
+        },
+        {
+          "word": "and",
+          "start_ms": 131760,
+          "end_ms": 132020
+        },
+        {
+          "word": "floating",
+          "start_ms": 132020,
+          "end_ms": 132240
+        },
+        {
+          "word": "treats—and",
+          "start_ms": 133580,
+          "end_ms": 133680
+        },
+        {
+          "word": "discovered",
+          "start_ms": 133680,
+          "end_ms": 134100
+        },
+        {
+          "word": "that",
+          "start_ms": 134100,
+          "end_ms": 134680
+        },
+        {
+          "word": "real",
+          "start_ms": 134680,
+          "end_ms": 134880
+        },
+        {
+          "word": "crows",
+          "start_ms": 134880,
+          "end_ms": 135380
+        },
+        {
+          "word": "actually",
+          "start_ms": 135380,
+          "end_ms": 135720
+        },
+        {
+          "word": "do",
+          "start_ms": 135720,
+          "end_ms": 136220
+        },
+        {
+          "word": "drop",
+          "start_ms": 136220,
+          "end_ms": 136720
+        },
+        {
+          "word": "heavy",
+          "start_ms": 136720,
+          "end_ms": 137000
+        },
+        {
+          "word": "stones",
+          "start_ms": 137000,
+          "end_ms": 137340
+        },
+        {
+          "word": "to",
+          "start_ms": 137340,
+          "end_ms": 137920
+        },
+        {
+          "word": "raise",
+          "start_ms": 137920,
+          "end_ms": 138140
+        },
+        {
+          "word": "the",
+          "start_ms": 138140,
+          "end_ms": 138400
+        },
+        {
+          "word": "water",
+          "start_ms": 138400,
+          "end_ms": 138600
+        },
+        {
+          "word": "level!",
+          "start_ms": 138600,
+          "end_ms": 138940
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Necessity, patience, and one clear idea still beat brute force every single time.",
+      "start_ms": 140100,
+      "end_ms": 146860,
+      "words": [
+        {
+          "word": "Necessity,",
+          "start_ms": 140100,
+          "end_ms": 140680
+        },
+        {
+          "word": "patience,",
+          "start_ms": 141220,
+          "end_ms": 141720
+        },
+        {
+          "word": "and",
+          "start_ms": 142240,
+          "end_ms": 142320
+        },
+        {
+          "word": "one",
+          "start_ms": 142320,
+          "end_ms": 142600
+        },
+        {
+          "word": "clear",
+          "start_ms": 142600,
+          "end_ms": 143040
+        },
+        {
+          "word": "idea",
+          "start_ms": 143040,
+          "end_ms": 143700
+        },
+        {
+          "word": "still",
+          "start_ms": 143700,
+          "end_ms": 144420
+        },
+        {
+          "word": "beat",
+          "start_ms": 144420,
+          "end_ms": 144720
+        },
+        {
+          "word": "brute",
+          "start_ms": 144720,
+          "end_ms": 144920
+        },
+        {
+          "word": "force",
+          "start_ms": 144920,
+          "end_ms": 145360
+        },
+        {
+          "word": "every",
+          "start_ms": 145440,
+          "end_ms": 146060
+        },
+        {
+          "word": "single",
+          "start_ms": 146060,
+          "end_ms": 146480
+        },
+        {
+          "word": "time.",
+          "start_ms": 146480,
+          "end_ms": 146860
+        }
+      ]
+    }
+  ]
+}

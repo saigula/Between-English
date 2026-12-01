@@ -1,0 +1,3694 @@
+{
+  "article_id": "C07-30",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "ab0ad880ddc04cfc7b788e755acd2f011d0bc424a3183148160583e9fbf616e2",
+  "duration_ms": 265260,
+  "input_lufs": -18.67,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "voice_key": "B",
+  "voice_label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+  "tier_label": "极难压轴档 (D10 · 长难句思辨)",
+  "title_zh": "让AI作决定责任留给谁",
+  "align_model": "base.en",
+  "sentence_count": 29,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Who Is Responsible When AI Makes a Decision?",
+      "start_ms": 120,
+      "end_ms": 3210,
+      "words": [
+        {
+          "word": "Who",
+          "start_ms": 120,
+          "end_ms": 140
+        },
+        {
+          "word": "Is",
+          "start_ms": 140,
+          "end_ms": 340
+        },
+        {
+          "word": "Responsible",
+          "start_ms": 340,
+          "end_ms": 1080
+        },
+        {
+          "word": "When",
+          "start_ms": 1080,
+          "end_ms": 1320
+        },
+        {
+          "word": "AI",
+          "start_ms": 1320,
+          "end_ms": 1660
+        },
+        {
+          "word": "Makes",
+          "start_ms": 1660,
+          "end_ms": 2120
+        },
+        {
+          "word": "a",
+          "start_ms": 2120,
+          "end_ms": 2360
+        },
+        {
+          "word": "Decision?",
+          "start_ms": 2360,
+          "end_ms": 3210
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Imagine three ordinary scenes unfolding tomorrow morning.",
+      "start_ms": 3800,
+      "end_ms": 6600,
+      "words": [
+        {
+          "word": "Imagine",
+          "start_ms": 3800,
+          "end_ms": 3820
+        },
+        {
+          "word": "three",
+          "start_ms": 3800,
+          "end_ms": 4080
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 4080,
+          "end_ms": 4540
+        },
+        {
+          "word": "scenes",
+          "start_ms": 4540,
+          "end_ms": 5160
+        },
+        {
+          "word": "unfolding",
+          "start_ms": 5160,
+          "end_ms": 5440
+        },
+        {
+          "word": "tomorrow",
+          "start_ms": 5440,
+          "end_ms": 5960
+        },
+        {
+          "word": "morning.",
+          "start_ms": 5960,
+          "end_ms": 6600
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "A hospital's AI triage tool misreads a subtle shadow on a lung scan, delaying a patient's treatment by two critical months.",
+      "start_ms": 7080,
+      "end_ms": 14090,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 7080,
+          "end_ms": 7100
+        },
+        {
+          "word": "hospital's",
+          "start_ms": 7100,
+          "end_ms": 7620
+        },
+        {
+          "word": "AI",
+          "start_ms": 7620,
+          "end_ms": 7800
+        },
+        {
+          "word": "triage",
+          "start_ms": 7800,
+          "end_ms": 8280
+        },
+        {
+          "word": "tool",
+          "start_ms": 8280,
+          "end_ms": 8580
+        },
+        {
+          "word": "misreads",
+          "start_ms": 8580,
+          "end_ms": 9080
+        },
+        {
+          "word": "a",
+          "start_ms": 9080,
+          "end_ms": 9300
+        },
+        {
+          "word": "subtle",
+          "start_ms": 9300,
+          "end_ms": 9480
+        },
+        {
+          "word": "shadow",
+          "start_ms": 9480,
+          "end_ms": 9860
+        },
+        {
+          "word": "on",
+          "start_ms": 9860,
+          "end_ms": 10120
+        },
+        {
+          "word": "a",
+          "start_ms": 10120,
+          "end_ms": 10200
+        },
+        {
+          "word": "lung",
+          "start_ms": 10200,
+          "end_ms": 10320
+        },
+        {
+          "word": "scan,",
+          "start_ms": 10320,
+          "end_ms": 10800
+        },
+        {
+          "word": "delaying",
+          "start_ms": 11180,
+          "end_ms": 11380
+        },
+        {
+          "word": "a",
+          "start_ms": 11380,
+          "end_ms": 11560
+        },
+        {
+          "word": "patient's",
+          "start_ms": 11560,
+          "end_ms": 11980
+        },
+        {
+          "word": "treatment",
+          "start_ms": 11980,
+          "end_ms": 12200
+        },
+        {
+          "word": "by",
+          "start_ms": 12200,
+          "end_ms": 12480
+        },
+        {
+          "word": "two",
+          "start_ms": 12480,
+          "end_ms": 12780
+        },
+        {
+          "word": "critical",
+          "start_ms": 12780,
+          "end_ms": 13340
+        },
+        {
+          "word": "months.",
+          "start_ms": 13340,
+          "end_ms": 14090
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "A bank's automated lending model silently rejects a small bakery owner's loan application—not because her finances are weak, but because historical postcode data skewed the score.",
+      "start_ms": 14480,
+      "end_ms": 24880,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 14480,
+          "end_ms": 14500
+        },
+        {
+          "word": "bank's",
+          "start_ms": 14480,
+          "end_ms": 14860
+        },
+        {
+          "word": "automated",
+          "start_ms": 14860,
+          "end_ms": 15080
+        },
+        {
+          "word": "lending",
+          "start_ms": 15080,
+          "end_ms": 15480
+        },
+        {
+          "word": "model",
+          "start_ms": 15480,
+          "end_ms": 15880
+        },
+        {
+          "word": "silently",
+          "start_ms": 15880,
+          "end_ms": 16280
+        },
+        {
+          "word": "rejects",
+          "start_ms": 16280,
+          "end_ms": 16780
+        },
+        {
+          "word": "a",
+          "start_ms": 16780,
+          "end_ms": 17080
+        },
+        {
+          "word": "small",
+          "start_ms": 17080,
+          "end_ms": 17320
+        },
+        {
+          "word": "bakery",
+          "start_ms": 17320,
+          "end_ms": 17640
+        },
+        {
+          "word": "owner's",
+          "start_ms": 17640,
+          "end_ms": 18180
+        },
+        {
+          "word": "loan",
+          "start_ms": 18180,
+          "end_ms": 18340
+        },
+        {
+          "word": "application—not",
+          "start_ms": 18340,
+          "end_ms": 19780
+        },
+        {
+          "word": "because",
+          "start_ms": 19780,
+          "end_ms": 20060
+        },
+        {
+          "word": "her",
+          "start_ms": 20060,
+          "end_ms": 20200
+        },
+        {
+          "word": "finances",
+          "start_ms": 20200,
+          "end_ms": 20480
+        },
+        {
+          "word": "are",
+          "start_ms": 20480,
+          "end_ms": 20820
+        },
+        {
+          "word": "weak,",
+          "start_ms": 20820,
+          "end_ms": 21120
+        },
+        {
+          "word": "but",
+          "start_ms": 21500,
+          "end_ms": 21600
+        },
+        {
+          "word": "because",
+          "start_ms": 21600,
+          "end_ms": 21840
+        },
+        {
+          "word": "historical",
+          "start_ms": 21840,
+          "end_ms": 22200
+        },
+        {
+          "word": "postcode",
+          "start_ms": 22200,
+          "end_ms": 23020
+        },
+        {
+          "word": "data",
+          "start_ms": 23020,
+          "end_ms": 23260
+        },
+        {
+          "word": "skewed",
+          "start_ms": 23260,
+          "end_ms": 23680
+        },
+        {
+          "word": "the",
+          "start_ms": 23720,
+          "end_ms": 23980
+        },
+        {
+          "word": "score.",
+          "start_ms": 23980,
+          "end_ms": 24880
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "An autonomous delivery van misjudges a cyclist swerving around a puddle and causes an injury.",
+      "start_ms": 25080,
+      "end_ms": 30160,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 25080,
+          "end_ms": 25120
+        },
+        {
+          "word": "autonomous",
+          "start_ms": 25120,
+          "end_ms": 25360
+        },
+        {
+          "word": "delivery",
+          "start_ms": 25360,
+          "end_ms": 25840
+        },
+        {
+          "word": "van",
+          "start_ms": 25840,
+          "end_ms": 26200
+        },
+        {
+          "word": "misjudges",
+          "start_ms": 26200,
+          "end_ms": 26780
+        },
+        {
+          "word": "a",
+          "start_ms": 26780,
+          "end_ms": 26900
+        },
+        {
+          "word": "cyclist",
+          "start_ms": 27040,
+          "end_ms": 27260
+        },
+        {
+          "word": "swerving",
+          "start_ms": 27260,
+          "end_ms": 27820
+        },
+        {
+          "word": "around",
+          "start_ms": 27820,
+          "end_ms": 28100
+        },
+        {
+          "word": "a",
+          "start_ms": 28100,
+          "end_ms": 28240
+        },
+        {
+          "word": "puddle",
+          "start_ms": 28240,
+          "end_ms": 28500
+        },
+        {
+          "word": "and",
+          "start_ms": 28500,
+          "end_ms": 28980
+        },
+        {
+          "word": "causes",
+          "start_ms": 29100,
+          "end_ms": 29280
+        },
+        {
+          "word": "an",
+          "start_ms": 29280,
+          "end_ms": 29460
+        },
+        {
+          "word": "injury.",
+          "start_ms": 29460,
+          "end_ms": 30160
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "In every one of those cases, an algorithm pulled the trigger—yet you cannot put a neural network on trial, fine a spreadsheet, or ask a cluster of graphics chips to apologise to an injured family.",
+      "start_ms": 30600,
+      "end_ms": 41400,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 30600,
+          "end_ms": 30620
+        },
+        {
+          "word": "every",
+          "start_ms": 30600,
+          "end_ms": 30800
+        },
+        {
+          "word": "one",
+          "start_ms": 30800,
+          "end_ms": 31100
+        },
+        {
+          "word": "of",
+          "start_ms": 31100,
+          "end_ms": 31180
+        },
+        {
+          "word": "those",
+          "start_ms": 31180,
+          "end_ms": 31300
+        },
+        {
+          "word": "cases,",
+          "start_ms": 31300,
+          "end_ms": 31800
+        },
+        {
+          "word": "an",
+          "start_ms": 32160,
+          "end_ms": 32180
+        },
+        {
+          "word": "algorithm",
+          "start_ms": 32160,
+          "end_ms": 32520
+        },
+        {
+          "word": "pulled",
+          "start_ms": 32520,
+          "end_ms": 32900
+        },
+        {
+          "word": "the",
+          "start_ms": 32900,
+          "end_ms": 33040
+        },
+        {
+          "word": "trigger—yet",
+          "start_ms": 33040,
+          "end_ms": 34000
+        },
+        {
+          "word": "you",
+          "start_ms": 34000,
+          "end_ms": 34340
+        },
+        {
+          "word": "cannot",
+          "start_ms": 34340,
+          "end_ms": 34600
+        },
+        {
+          "word": "put",
+          "start_ms": 34600,
+          "end_ms": 34940
+        },
+        {
+          "word": "a",
+          "start_ms": 34940,
+          "end_ms": 35080
+        },
+        {
+          "word": "neural",
+          "start_ms": 35080,
+          "end_ms": 35300
+        },
+        {
+          "word": "network",
+          "start_ms": 35300,
+          "end_ms": 35720
+        },
+        {
+          "word": "on",
+          "start_ms": 35720,
+          "end_ms": 36000
+        },
+        {
+          "word": "trial,",
+          "start_ms": 36000,
+          "end_ms": 36440
+        },
+        {
+          "word": "fine",
+          "start_ms": 36880,
+          "end_ms": 37000
+        },
+        {
+          "word": "a",
+          "start_ms": 37000,
+          "end_ms": 37260
+        },
+        {
+          "word": "spreadsheet,",
+          "start_ms": 37260,
+          "end_ms": 37910
+        },
+        {
+          "word": "or",
+          "start_ms": 37920,
+          "end_ms": 37980
+        },
+        {
+          "word": "ask",
+          "start_ms": 37980,
+          "end_ms": 38320
+        },
+        {
+          "word": "a",
+          "start_ms": 38320,
+          "end_ms": 38440
+        },
+        {
+          "word": "cluster",
+          "start_ms": 38440,
+          "end_ms": 38700
+        },
+        {
+          "word": "of",
+          "start_ms": 38700,
+          "end_ms": 38920
+        },
+        {
+          "word": "graphics",
+          "start_ms": 38920,
+          "end_ms": 39240
+        },
+        {
+          "word": "chips",
+          "start_ms": 39240,
+          "end_ms": 39540
+        },
+        {
+          "word": "to",
+          "start_ms": 39540,
+          "end_ms": 39840
+        },
+        {
+          "word": "apologise",
+          "start_ms": 39840,
+          "end_ms": 40240
+        },
+        {
+          "word": "to",
+          "start_ms": 40240,
+          "end_ms": 40660
+        },
+        {
+          "word": "an",
+          "start_ms": 40660,
+          "end_ms": 40740
+        },
+        {
+          "word": "injured",
+          "start_ms": 40740,
+          "end_ms": 40940
+        },
+        {
+          "word": "family.",
+          "start_ms": 40940,
+          "end_ms": 41400
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "That leaves modern society facing one of the sharpest ethical and legal puzzles of our century: when an AI system makes—or heavily shapes—a harmful decision, where does responsibility actually land?",
+      "start_ms": 42140,
+      "end_ms": 53940,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 42140,
+          "end_ms": 42280
+        },
+        {
+          "word": "leaves",
+          "start_ms": 42280,
+          "end_ms": 42560
+        },
+        {
+          "word": "modern",
+          "start_ms": 42560,
+          "end_ms": 42800
+        },
+        {
+          "word": "society",
+          "start_ms": 42800,
+          "end_ms": 43360
+        },
+        {
+          "word": "facing",
+          "start_ms": 43360,
+          "end_ms": 43840
+        },
+        {
+          "word": "one",
+          "start_ms": 43840,
+          "end_ms": 44080
+        },
+        {
+          "word": "of",
+          "start_ms": 44080,
+          "end_ms": 44160
+        },
+        {
+          "word": "the",
+          "start_ms": 44160,
+          "end_ms": 44240
+        },
+        {
+          "word": "sharpest",
+          "start_ms": 44240,
+          "end_ms": 44660
+        },
+        {
+          "word": "ethical",
+          "start_ms": 44660,
+          "end_ms": 45040
+        },
+        {
+          "word": "and",
+          "start_ms": 45040,
+          "end_ms": 45320
+        },
+        {
+          "word": "legal",
+          "start_ms": 45320,
+          "end_ms": 45540
+        },
+        {
+          "word": "puzzles",
+          "start_ms": 45540,
+          "end_ms": 45960
+        },
+        {
+          "word": "of",
+          "start_ms": 45960,
+          "end_ms": 46280
+        },
+        {
+          "word": "our",
+          "start_ms": 46280,
+          "end_ms": 46380
+        },
+        {
+          "word": "century:",
+          "start_ms": 46380,
+          "end_ms": 46680
+        },
+        {
+          "word": "when",
+          "start_ms": 47520,
+          "end_ms": 47620
+        },
+        {
+          "word": "an",
+          "start_ms": 47620,
+          "end_ms": 47740
+        },
+        {
+          "word": "AI",
+          "start_ms": 47740,
+          "end_ms": 48040
+        },
+        {
+          "word": "system",
+          "start_ms": 48040,
+          "end_ms": 48500
+        },
+        {
+          "word": "makes—or",
+          "start_ms": 48500,
+          "end_ms": 49340
+        },
+        {
+          "word": "heavily",
+          "start_ms": 49340,
+          "end_ms": 49800
+        },
+        {
+          "word": "shapes—a",
+          "start_ms": 49800,
+          "end_ms": 50500
+        },
+        {
+          "word": "harmful",
+          "start_ms": 50500,
+          "end_ms": 50700
+        },
+        {
+          "word": "decision,",
+          "start_ms": 50700,
+          "end_ms": 51400
+        },
+        {
+          "word": "where",
+          "start_ms": 51880,
+          "end_ms": 52000
+        },
+        {
+          "word": "does",
+          "start_ms": 52000,
+          "end_ms": 52180
+        },
+        {
+          "word": "responsibility",
+          "start_ms": 52180,
+          "end_ms": 52540
+        },
+        {
+          "word": "actually",
+          "start_ms": 52540,
+          "end_ms": 53300
+        },
+        {
+          "word": "land?",
+          "start_ms": 53300,
+          "end_ms": 53940
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Philosophers and legal scholars call this tangle the 'responsibility gap'—or the problem of many hands.",
+      "start_ms": 55040,
+      "end_ms": 60900,
+      "words": [
+        {
+          "word": "Philosophers",
+          "start_ms": 55040,
+          "end_ms": 55500
+        },
+        {
+          "word": "and",
+          "start_ms": 55500,
+          "end_ms": 55740
+        },
+        {
+          "word": "legal",
+          "start_ms": 55740,
+          "end_ms": 55880
+        },
+        {
+          "word": "scholars",
+          "start_ms": 55880,
+          "end_ms": 56300
+        },
+        {
+          "word": "call",
+          "start_ms": 56300,
+          "end_ms": 56620
+        },
+        {
+          "word": "this",
+          "start_ms": 56620,
+          "end_ms": 56820
+        },
+        {
+          "word": "tangle",
+          "start_ms": 56820,
+          "end_ms": 57080
+        },
+        {
+          "word": "the",
+          "start_ms": 57080,
+          "end_ms": 57360
+        },
+        {
+          "word": "'responsibility",
+          "start_ms": 57360,
+          "end_ms": 58060
+        },
+        {
+          "word": "gap'—or",
+          "start_ms": 58060,
+          "end_ms": 58920
+        },
+        {
+          "word": "the",
+          "start_ms": 58920,
+          "end_ms": 59100
+        },
+        {
+          "word": "problem",
+          "start_ms": 59100,
+          "end_ms": 59500
+        },
+        {
+          "word": "of",
+          "start_ms": 59500,
+          "end_ms": 59760
+        },
+        {
+          "word": "many",
+          "start_ms": 59760,
+          "end_ms": 59900
+        },
+        {
+          "word": "hands.",
+          "start_ms": 59900,
+          "end_ms": 60900
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Unlike a lone craftsman carving a defective wooden chair, a modern AI decision sits at the end of a sprawling chain of actors: the researchers who built the base model, the data collectors who assembled billions of training examples, the software company that packaged it for clinics or banks, the hospital administrator who bought and deployed it, and the human doctor or loan officer who clicked 'Accept Recommendation.'",
+      "start_ms": 61060,
+      "end_ms": 83460,
+      "words": [
+        {
+          "word": "Unlike",
+          "start_ms": 61060,
+          "end_ms": 61200
+        },
+        {
+          "word": "a",
+          "start_ms": 61200,
+          "end_ms": 61440
+        },
+        {
+          "word": "lone",
+          "start_ms": 61440,
+          "end_ms": 61620
+        },
+        {
+          "word": "craftsman",
+          "start_ms": 61620,
+          "end_ms": 62200
+        },
+        {
+          "word": "carving",
+          "start_ms": 62200,
+          "end_ms": 62500
+        },
+        {
+          "word": "a",
+          "start_ms": 62500,
+          "end_ms": 62780
+        },
+        {
+          "word": "defective",
+          "start_ms": 62780,
+          "end_ms": 63140
+        },
+        {
+          "word": "wooden",
+          "start_ms": 63160,
+          "end_ms": 63360
+        },
+        {
+          "word": "chair,",
+          "start_ms": 63360,
+          "end_ms": 63760
+        },
+        {
+          "word": "a",
+          "start_ms": 64260,
+          "end_ms": 64280
+        },
+        {
+          "word": "modern",
+          "start_ms": 64260,
+          "end_ms": 64520
+        },
+        {
+          "word": "AI",
+          "start_ms": 64520,
+          "end_ms": 64900
+        },
+        {
+          "word": "decision",
+          "start_ms": 64900,
+          "end_ms": 65340
+        },
+        {
+          "word": "sits",
+          "start_ms": 65340,
+          "end_ms": 65740
+        },
+        {
+          "word": "at",
+          "start_ms": 65740,
+          "end_ms": 66000
+        },
+        {
+          "word": "the",
+          "start_ms": 66000,
+          "end_ms": 66100
+        },
+        {
+          "word": "end",
+          "start_ms": 66100,
+          "end_ms": 66360
+        },
+        {
+          "word": "of",
+          "start_ms": 66360,
+          "end_ms": 66560
+        },
+        {
+          "word": "a",
+          "start_ms": 66560,
+          "end_ms": 66660
+        },
+        {
+          "word": "sprawling",
+          "start_ms": 66680,
+          "end_ms": 67000
+        },
+        {
+          "word": "chain",
+          "start_ms": 67000,
+          "end_ms": 67440
+        },
+        {
+          "word": "of",
+          "start_ms": 67440,
+          "end_ms": 67560
+        },
+        {
+          "word": "actors:",
+          "start_ms": 67560,
+          "end_ms": 67820
+        },
+        {
+          "word": "the",
+          "start_ms": 68540,
+          "end_ms": 68640
+        },
+        {
+          "word": "researchers",
+          "start_ms": 68640,
+          "end_ms": 68960
+        },
+        {
+          "word": "who",
+          "start_ms": 68960,
+          "end_ms": 69320
+        },
+        {
+          "word": "built",
+          "start_ms": 69320,
+          "end_ms": 69480
+        },
+        {
+          "word": "the",
+          "start_ms": 69480,
+          "end_ms": 69600
+        },
+        {
+          "word": "base",
+          "start_ms": 69600,
+          "end_ms": 69780
+        },
+        {
+          "word": "model,",
+          "start_ms": 69780,
+          "end_ms": 70230
+        },
+        {
+          "word": "the",
+          "start_ms": 70520,
+          "end_ms": 70620
+        },
+        {
+          "word": "data",
+          "start_ms": 70620,
+          "end_ms": 70760
+        },
+        {
+          "word": "collectors",
+          "start_ms": 70760,
+          "end_ms": 71080
+        },
+        {
+          "word": "who",
+          "start_ms": 71080,
+          "end_ms": 71420
+        },
+        {
+          "word": "assembled",
+          "start_ms": 71420,
+          "end_ms": 71680
+        },
+        {
+          "word": "billions",
+          "start_ms": 71680,
+          "end_ms": 72120
+        },
+        {
+          "word": "of",
+          "start_ms": 72120,
+          "end_ms": 72540
+        },
+        {
+          "word": "training",
+          "start_ms": 72660,
+          "end_ms": 72760
+        },
+        {
+          "word": "examples,",
+          "start_ms": 72760,
+          "end_ms": 73560
+        },
+        {
+          "word": "the",
+          "start_ms": 73900,
+          "end_ms": 74000
+        },
+        {
+          "word": "software",
+          "start_ms": 74000,
+          "end_ms": 74260
+        },
+        {
+          "word": "company",
+          "start_ms": 74260,
+          "end_ms": 74680
+        },
+        {
+          "word": "that",
+          "start_ms": 74680,
+          "end_ms": 74940
+        },
+        {
+          "word": "packaged",
+          "start_ms": 74940,
+          "end_ms": 75240
+        },
+        {
+          "word": "it",
+          "start_ms": 75240,
+          "end_ms": 75540
+        },
+        {
+          "word": "for",
+          "start_ms": 75540,
+          "end_ms": 75660
+        },
+        {
+          "word": "clinics",
+          "start_ms": 75660,
+          "end_ms": 75900
+        },
+        {
+          "word": "or",
+          "start_ms": 75900,
+          "end_ms": 76340
+        },
+        {
+          "word": "banks,",
+          "start_ms": 76340,
+          "end_ms": 76520
+        },
+        {
+          "word": "the",
+          "start_ms": 76520,
+          "end_ms": 77220
+        },
+        {
+          "word": "hospital",
+          "start_ms": 77220,
+          "end_ms": 77420
+        },
+        {
+          "word": "administrator",
+          "start_ms": 77500,
+          "end_ms": 77960
+        },
+        {
+          "word": "who",
+          "start_ms": 77960,
+          "end_ms": 78440
+        },
+        {
+          "word": "bought",
+          "start_ms": 78440,
+          "end_ms": 78620
+        },
+        {
+          "word": "and",
+          "start_ms": 78620,
+          "end_ms": 78840
+        },
+        {
+          "word": "deployed",
+          "start_ms": 78840,
+          "end_ms": 79140
+        },
+        {
+          "word": "it,",
+          "start_ms": 79140,
+          "end_ms": 79440
+        },
+        {
+          "word": "and",
+          "start_ms": 79800,
+          "end_ms": 79900
+        },
+        {
+          "word": "the",
+          "start_ms": 79900,
+          "end_ms": 80020
+        },
+        {
+          "word": "human",
+          "start_ms": 80020,
+          "end_ms": 80220
+        },
+        {
+          "word": "doctor",
+          "start_ms": 80480,
+          "end_ms": 80580
+        },
+        {
+          "word": "or",
+          "start_ms": 80580,
+          "end_ms": 80900
+        },
+        {
+          "word": "loan",
+          "start_ms": 80900,
+          "end_ms": 81100
+        },
+        {
+          "word": "officer",
+          "start_ms": 81100,
+          "end_ms": 81460
+        },
+        {
+          "word": "who",
+          "start_ms": 81700,
+          "end_ms": 81800
+        },
+        {
+          "word": "clicked",
+          "start_ms": 81800,
+          "end_ms": 82020
+        },
+        {
+          "word": "'Accept",
+          "start_ms": 82020,
+          "end_ms": 82560
+        },
+        {
+          "word": "Recommendation.'",
+          "start_ms": 82560,
+          "end_ms": 83460
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "When something goes wrong along a chain with five sets of fingerprints, everyone has an irresistible temptation to point politely at the next chair.",
+      "start_ms": 84280,
+      "end_ms": 91560,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 84280,
+          "end_ms": 84380
+        },
+        {
+          "word": "something",
+          "start_ms": 84380,
+          "end_ms": 84700
+        },
+        {
+          "word": "goes",
+          "start_ms": 84700,
+          "end_ms": 84920
+        },
+        {
+          "word": "wrong",
+          "start_ms": 84920,
+          "end_ms": 85200
+        },
+        {
+          "word": "along",
+          "start_ms": 85200,
+          "end_ms": 85500
+        },
+        {
+          "word": "a",
+          "start_ms": 85500,
+          "end_ms": 85520
+        },
+        {
+          "word": "chain",
+          "start_ms": 85500,
+          "end_ms": 85920
+        },
+        {
+          "word": "with",
+          "start_ms": 85920,
+          "end_ms": 86040
+        },
+        {
+          "word": "five",
+          "start_ms": 86220,
+          "end_ms": 86340
+        },
+        {
+          "word": "sets",
+          "start_ms": 86340,
+          "end_ms": 86620
+        },
+        {
+          "word": "of",
+          "start_ms": 86620,
+          "end_ms": 86720
+        },
+        {
+          "word": "fingerprints,",
+          "start_ms": 86720,
+          "end_ms": 87420
+        },
+        {
+          "word": "everyone",
+          "start_ms": 87780,
+          "end_ms": 88000
+        },
+        {
+          "word": "has",
+          "start_ms": 88000,
+          "end_ms": 88260
+        },
+        {
+          "word": "an",
+          "start_ms": 88260,
+          "end_ms": 88360
+        },
+        {
+          "word": "irresistible",
+          "start_ms": 88360,
+          "end_ms": 88700
+        },
+        {
+          "word": "temptation",
+          "start_ms": 88700,
+          "end_ms": 89350
+        },
+        {
+          "word": "to",
+          "start_ms": 89520,
+          "end_ms": 89900
+        },
+        {
+          "word": "point",
+          "start_ms": 89900,
+          "end_ms": 90160
+        },
+        {
+          "word": "politely",
+          "start_ms": 90160,
+          "end_ms": 90480
+        },
+        {
+          "word": "at",
+          "start_ms": 90480,
+          "end_ms": 90920
+        },
+        {
+          "word": "the",
+          "start_ms": 90920,
+          "end_ms": 90980
+        },
+        {
+          "word": "next",
+          "start_ms": 90980,
+          "end_ms": 91140
+        },
+        {
+          "word": "chair.",
+          "start_ms": 91140,
+          "end_ms": 91560
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "The software vendor says, 'Our tool is strictly advisory—the human doctor made the final call!'",
+      "start_ms": 92120,
+      "end_ms": 96560,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 92120,
+          "end_ms": 92140
+        },
+        {
+          "word": "software",
+          "start_ms": 92120,
+          "end_ms": 92320
+        },
+        {
+          "word": "vendor",
+          "start_ms": 92320,
+          "end_ms": 92680
+        },
+        {
+          "word": "says,",
+          "start_ms": 92680,
+          "end_ms": 93020
+        },
+        {
+          "word": "'Our",
+          "start_ms": 93020,
+          "end_ms": 93380
+        },
+        {
+          "word": "tool",
+          "start_ms": 93380,
+          "end_ms": 93660
+        },
+        {
+          "word": "is",
+          "start_ms": 93660,
+          "end_ms": 93860
+        },
+        {
+          "word": "strictly",
+          "start_ms": 93860,
+          "end_ms": 94160
+        },
+        {
+          "word": "advisory—the",
+          "start_ms": 94160,
+          "end_ms": 95240
+        },
+        {
+          "word": "human",
+          "start_ms": 95240,
+          "end_ms": 95400
+        },
+        {
+          "word": "doctor",
+          "start_ms": 95400,
+          "end_ms": 95700
+        },
+        {
+          "word": "made",
+          "start_ms": 95700,
+          "end_ms": 95960
+        },
+        {
+          "word": "the",
+          "start_ms": 95960,
+          "end_ms": 96060
+        },
+        {
+          "word": "final",
+          "start_ms": 96060,
+          "end_ms": 96240
+        },
+        {
+          "word": "call!'",
+          "start_ms": 96240,
+          "end_ms": 96560
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "The exhausted doctor replies, 'The hospital gave me three minutes per patient and told me the AI is ninety-seven percent accurate—how was I supposed to overrule a black box I can't inspect?'",
+      "start_ms": 97160,
+      "end_ms": 106680,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 97160,
+          "end_ms": 97200
+        },
+        {
+          "word": "exhausted",
+          "start_ms": 97200,
+          "end_ms": 97360
+        },
+        {
+          "word": "doctor",
+          "start_ms": 97360,
+          "end_ms": 97900
+        },
+        {
+          "word": "replies,",
+          "start_ms": 97900,
+          "end_ms": 98500
+        },
+        {
+          "word": "'The",
+          "start_ms": 98800,
+          "end_ms": 98900
+        },
+        {
+          "word": "hospital",
+          "start_ms": 98900,
+          "end_ms": 99200
+        },
+        {
+          "word": "gave",
+          "start_ms": 99200,
+          "end_ms": 99400
+        },
+        {
+          "word": "me",
+          "start_ms": 99400,
+          "end_ms": 99560
+        },
+        {
+          "word": "three",
+          "start_ms": 99560,
+          "end_ms": 99760
+        },
+        {
+          "word": "minutes",
+          "start_ms": 99760,
+          "end_ms": 100020
+        },
+        {
+          "word": "per",
+          "start_ms": 100020,
+          "end_ms": 100220
+        },
+        {
+          "word": "patient",
+          "start_ms": 100320,
+          "end_ms": 100520
+        },
+        {
+          "word": "and",
+          "start_ms": 100520,
+          "end_ms": 100980
+        },
+        {
+          "word": "told",
+          "start_ms": 100980,
+          "end_ms": 101120
+        },
+        {
+          "word": "me",
+          "start_ms": 101120,
+          "end_ms": 101280
+        },
+        {
+          "word": "the",
+          "start_ms": 101280,
+          "end_ms": 101380
+        },
+        {
+          "word": "AI",
+          "start_ms": 101380,
+          "end_ms": 101600
+        },
+        {
+          "word": "is",
+          "start_ms": 101600,
+          "end_ms": 101960
+        },
+        {
+          "word": "ninety-seven",
+          "start_ms": 101960,
+          "end_ms": 102640
+        },
+        {
+          "word": "percent",
+          "start_ms": 102640,
+          "end_ms": 102880
+        },
+        {
+          "word": "accurate—how",
+          "start_ms": 102880,
+          "end_ms": 103980
+        },
+        {
+          "word": "was",
+          "start_ms": 103980,
+          "end_ms": 104120
+        },
+        {
+          "word": "I",
+          "start_ms": 104120,
+          "end_ms": 104220
+        },
+        {
+          "word": "supposed",
+          "start_ms": 104220,
+          "end_ms": 104420
+        },
+        {
+          "word": "to",
+          "start_ms": 104420,
+          "end_ms": 104660
+        },
+        {
+          "word": "overrule",
+          "start_ms": 104660,
+          "end_ms": 105120
+        },
+        {
+          "word": "a",
+          "start_ms": 105120,
+          "end_ms": 105240
+        },
+        {
+          "word": "black",
+          "start_ms": 105240,
+          "end_ms": 105440
+        },
+        {
+          "word": "box",
+          "start_ms": 105440,
+          "end_ms": 105740
+        },
+        {
+          "word": "I",
+          "start_ms": 105740,
+          "end_ms": 106020
+        },
+        {
+          "word": "can't",
+          "start_ms": 106160,
+          "end_ms": 106520
+        },
+        {
+          "word": "inspect?'",
+          "start_ms": 106520,
+          "end_ms": 106680
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "That painful standoff highlights a real psychological trap researchers call 'automation bias'—our human tendency to trust crisp, confident machine outputs over our own quieter doubts, especially under time pressure.",
+      "start_ms": 107700,
+      "end_ms": 120640,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 107700,
+          "end_ms": 107840
+        },
+        {
+          "word": "painful",
+          "start_ms": 107840,
+          "end_ms": 108200
+        },
+        {
+          "word": "standoff",
+          "start_ms": 108200,
+          "end_ms": 108760
+        },
+        {
+          "word": "highlights",
+          "start_ms": 108760,
+          "end_ms": 109220
+        },
+        {
+          "word": "a",
+          "start_ms": 109220,
+          "end_ms": 109460
+        },
+        {
+          "word": "real",
+          "start_ms": 109460,
+          "end_ms": 109720
+        },
+        {
+          "word": "psychological",
+          "start_ms": 109720,
+          "end_ms": 110320
+        },
+        {
+          "word": "trap",
+          "start_ms": 110320,
+          "end_ms": 110840
+        },
+        {
+          "word": "researchers",
+          "start_ms": 110840,
+          "end_ms": 111620
+        },
+        {
+          "word": "call",
+          "start_ms": 111620,
+          "end_ms": 111900
+        },
+        {
+          "word": "'automation",
+          "start_ms": 111900,
+          "end_ms": 112460
+        },
+        {
+          "word": "bias'—our",
+          "start_ms": 113320,
+          "end_ms": 113420
+        },
+        {
+          "word": "human",
+          "start_ms": 113420,
+          "end_ms": 113640
+        },
+        {
+          "word": "tendency",
+          "start_ms": 113640,
+          "end_ms": 113960
+        },
+        {
+          "word": "to",
+          "start_ms": 113960,
+          "end_ms": 114280
+        },
+        {
+          "word": "trust",
+          "start_ms": 114280,
+          "end_ms": 114480
+        },
+        {
+          "word": "crisp,",
+          "start_ms": 114480,
+          "end_ms": 114580
+        },
+        {
+          "word": "confident",
+          "start_ms": 115680,
+          "end_ms": 115700
+        },
+        {
+          "word": "machine",
+          "start_ms": 115680,
+          "end_ms": 116080
+        },
+        {
+          "word": "outputs",
+          "start_ms": 116340,
+          "end_ms": 116440
+        },
+        {
+          "word": "over",
+          "start_ms": 116440,
+          "end_ms": 117120
+        },
+        {
+          "word": "our",
+          "start_ms": 117120,
+          "end_ms": 117420
+        },
+        {
+          "word": "own",
+          "start_ms": 117420,
+          "end_ms": 117700
+        },
+        {
+          "word": "quieter",
+          "start_ms": 117700,
+          "end_ms": 118080
+        },
+        {
+          "word": "doubts,",
+          "start_ms": 118080,
+          "end_ms": 118560
+        },
+        {
+          "word": "especially",
+          "start_ms": 119020,
+          "end_ms": 119340
+        },
+        {
+          "word": "under",
+          "start_ms": 119340,
+          "end_ms": 119600
+        },
+        {
+          "word": "time",
+          "start_ms": 119600,
+          "end_ms": 119840
+        },
+        {
+          "word": "pressure.",
+          "start_ms": 119840,
+          "end_ms": 120640
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Putting a rushed human 'in the loop' merely as a rubber stamp does not guarantee true oversight; it often turns that frontline worker into a convenient 'moral crumple zone' absorbing blame for a flawed system they did not design and had no real power to question.",
+      "start_ms": 120900,
+      "end_ms": 135160,
+      "words": [
+        {
+          "word": "Putting",
+          "start_ms": 120900,
+          "end_ms": 120940
+        },
+        {
+          "word": "a",
+          "start_ms": 120940,
+          "end_ms": 121060
+        },
+        {
+          "word": "rushed",
+          "start_ms": 121060,
+          "end_ms": 121240
+        },
+        {
+          "word": "human",
+          "start_ms": 121240,
+          "end_ms": 121520
+        },
+        {
+          "word": "'in",
+          "start_ms": 121520,
+          "end_ms": 121840
+        },
+        {
+          "word": "the",
+          "start_ms": 121840,
+          "end_ms": 122060
+        },
+        {
+          "word": "loop'",
+          "start_ms": 122060,
+          "end_ms": 122540
+        },
+        {
+          "word": "merely",
+          "start_ms": 122620,
+          "end_ms": 122700
+        },
+        {
+          "word": "as",
+          "start_ms": 122700,
+          "end_ms": 123000
+        },
+        {
+          "word": "a",
+          "start_ms": 123000,
+          "end_ms": 123060
+        },
+        {
+          "word": "rubber",
+          "start_ms": 123060,
+          "end_ms": 123240
+        },
+        {
+          "word": "stamp",
+          "start_ms": 123240,
+          "end_ms": 123620
+        },
+        {
+          "word": "does",
+          "start_ms": 123620,
+          "end_ms": 124120
+        },
+        {
+          "word": "not",
+          "start_ms": 124120,
+          "end_ms": 124340
+        },
+        {
+          "word": "guarantee",
+          "start_ms": 124340,
+          "end_ms": 124600
+        },
+        {
+          "word": "true",
+          "start_ms": 124600,
+          "end_ms": 125080
+        },
+        {
+          "word": "oversight;",
+          "start_ms": 125080,
+          "end_ms": 126120
+        },
+        {
+          "word": "it",
+          "start_ms": 126120,
+          "end_ms": 126180
+        },
+        {
+          "word": "often",
+          "start_ms": 126180,
+          "end_ms": 126340
+        },
+        {
+          "word": "turns",
+          "start_ms": 126340,
+          "end_ms": 126600
+        },
+        {
+          "word": "that",
+          "start_ms": 126600,
+          "end_ms": 126800
+        },
+        {
+          "word": "frontline",
+          "start_ms": 126800,
+          "end_ms": 127060
+        },
+        {
+          "word": "worker",
+          "start_ms": 127060,
+          "end_ms": 127540
+        },
+        {
+          "word": "into",
+          "start_ms": 127540,
+          "end_ms": 127800
+        },
+        {
+          "word": "a",
+          "start_ms": 127800,
+          "end_ms": 127920
+        },
+        {
+          "word": "convenient",
+          "start_ms": 127920,
+          "end_ms": 128260
+        },
+        {
+          "word": "'moral",
+          "start_ms": 128260,
+          "end_ms": 128940
+        },
+        {
+          "word": "crumple",
+          "start_ms": 128940,
+          "end_ms": 129520
+        },
+        {
+          "word": "zone'",
+          "start_ms": 129520,
+          "end_ms": 129740
+        },
+        {
+          "word": "absorbing",
+          "start_ms": 130460,
+          "end_ms": 130480
+        },
+        {
+          "word": "blame",
+          "start_ms": 130460,
+          "end_ms": 130840
+        },
+        {
+          "word": "for",
+          "start_ms": 130840,
+          "end_ms": 131160
+        },
+        {
+          "word": "a",
+          "start_ms": 131160,
+          "end_ms": 131340
+        },
+        {
+          "word": "flawed",
+          "start_ms": 131340,
+          "end_ms": 131640
+        },
+        {
+          "word": "system",
+          "start_ms": 131640,
+          "end_ms": 132060
+        },
+        {
+          "word": "they",
+          "start_ms": 132060,
+          "end_ms": 132300
+        },
+        {
+          "word": "did",
+          "start_ms": 132300,
+          "end_ms": 132500
+        },
+        {
+          "word": "not",
+          "start_ms": 132500,
+          "end_ms": 132680
+        },
+        {
+          "word": "design",
+          "start_ms": 132680,
+          "end_ms": 132960
+        },
+        {
+          "word": "and",
+          "start_ms": 132960,
+          "end_ms": 133360
+        },
+        {
+          "word": "had",
+          "start_ms": 133360,
+          "end_ms": 133740
+        },
+        {
+          "word": "no",
+          "start_ms": 133740,
+          "end_ms": 133960
+        },
+        {
+          "word": "real",
+          "start_ms": 133960,
+          "end_ms": 134140
+        },
+        {
+          "word": "power",
+          "start_ms": 134140,
+          "end_ms": 134460
+        },
+        {
+          "word": "to",
+          "start_ms": 134460,
+          "end_ms": 134620
+        },
+        {
+          "word": "question.",
+          "start_ms": 134620,
+          "end_ms": 135160
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "So how do legal systems and thoughtful institutions close the responsibility gap without halting useful innovation?",
+      "start_ms": 135780,
+      "end_ms": 141760,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 135780,
+          "end_ms": 135880
+        },
+        {
+          "word": "how",
+          "start_ms": 135880,
+          "end_ms": 136120
+        },
+        {
+          "word": "do",
+          "start_ms": 136120,
+          "end_ms": 136260
+        },
+        {
+          "word": "legal",
+          "start_ms": 136260,
+          "end_ms": 136480
+        },
+        {
+          "word": "systems",
+          "start_ms": 136480,
+          "end_ms": 136920
+        },
+        {
+          "word": "and",
+          "start_ms": 136920,
+          "end_ms": 137220
+        },
+        {
+          "word": "thoughtful",
+          "start_ms": 137220,
+          "end_ms": 137460
+        },
+        {
+          "word": "institutions",
+          "start_ms": 137460,
+          "end_ms": 138060
+        },
+        {
+          "word": "close",
+          "start_ms": 138500,
+          "end_ms": 138600
+        },
+        {
+          "word": "the",
+          "start_ms": 138600,
+          "end_ms": 138920
+        },
+        {
+          "word": "responsibility",
+          "start_ms": 138920,
+          "end_ms": 139200
+        },
+        {
+          "word": "gap",
+          "start_ms": 139200,
+          "end_ms": 139780
+        },
+        {
+          "word": "without",
+          "start_ms": 139780,
+          "end_ms": 140180
+        },
+        {
+          "word": "halting",
+          "start_ms": 140180,
+          "end_ms": 140740
+        },
+        {
+          "word": "useful",
+          "start_ms": 140740,
+          "end_ms": 141020
+        },
+        {
+          "word": "innovation?",
+          "start_ms": 141020,
+          "end_ms": 141760
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Slowly, a clear principle is crystallising worldwide: AI can perform calculations, predictions, and drafts—yet moral and legal accountability can never be delegated to software.",
+      "start_ms": 142600,
+      "end_ms": 152880,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 142600,
+          "end_ms": 142880
+        },
+        {
+          "word": "a",
+          "start_ms": 143020,
+          "end_ms": 143040
+        },
+        {
+          "word": "clear",
+          "start_ms": 143020,
+          "end_ms": 143220
+        },
+        {
+          "word": "principle",
+          "start_ms": 143220,
+          "end_ms": 143620
+        },
+        {
+          "word": "is",
+          "start_ms": 143620,
+          "end_ms": 143840
+        },
+        {
+          "word": "crystallising",
+          "start_ms": 143840,
+          "end_ms": 144390
+        },
+        {
+          "word": "worldwide:",
+          "start_ms": 145070,
+          "end_ms": 145820
+        },
+        {
+          "word": "AI",
+          "start_ms": 145820,
+          "end_ms": 145840
+        },
+        {
+          "word": "can",
+          "start_ms": 145820,
+          "end_ms": 146120
+        },
+        {
+          "word": "perform",
+          "start_ms": 146120,
+          "end_ms": 146360
+        },
+        {
+          "word": "calculations,",
+          "start_ms": 146360,
+          "end_ms": 147110
+        },
+        {
+          "word": "predictions,",
+          "start_ms": 147500,
+          "end_ms": 148280
+        },
+        {
+          "word": "and",
+          "start_ms": 148280,
+          "end_ms": 148300
+        },
+        {
+          "word": "drafts—yet",
+          "start_ms": 148300,
+          "end_ms": 149280
+        },
+        {
+          "word": "moral",
+          "start_ms": 149280,
+          "end_ms": 149620
+        },
+        {
+          "word": "and",
+          "start_ms": 149620,
+          "end_ms": 149860
+        },
+        {
+          "word": "legal",
+          "start_ms": 149860,
+          "end_ms": 150060
+        },
+        {
+          "word": "accountability",
+          "start_ms": 150060,
+          "end_ms": 150500
+        },
+        {
+          "word": "can",
+          "start_ms": 150500,
+          "end_ms": 151000
+        },
+        {
+          "word": "never",
+          "start_ms": 151000,
+          "end_ms": 151260
+        },
+        {
+          "word": "be",
+          "start_ms": 151260,
+          "end_ms": 151460
+        },
+        {
+          "word": "delegated",
+          "start_ms": 151460,
+          "end_ms": 151760
+        },
+        {
+          "word": "to",
+          "start_ms": 151760,
+          "end_ms": 152080
+        },
+        {
+          "word": "software.",
+          "start_ms": 152080,
+          "end_ms": 152880
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Responsibility must stay anchored explicitly to human beings and organisations, divided cleanly by control.",
+      "start_ms": 153420,
+      "end_ms": 159400,
+      "words": [
+        {
+          "word": "Responsibility",
+          "start_ms": 153420,
+          "end_ms": 153440
+        },
+        {
+          "word": "must",
+          "start_ms": 153420,
+          "end_ms": 153840
+        },
+        {
+          "word": "stay",
+          "start_ms": 153840,
+          "end_ms": 154080
+        },
+        {
+          "word": "anchored",
+          "start_ms": 154080,
+          "end_ms": 154420
+        },
+        {
+          "word": "explicitly",
+          "start_ms": 154440,
+          "end_ms": 154760
+        },
+        {
+          "word": "to",
+          "start_ms": 154760,
+          "end_ms": 155340
+        },
+        {
+          "word": "human",
+          "start_ms": 155340,
+          "end_ms": 155540
+        },
+        {
+          "word": "beings",
+          "start_ms": 155540,
+          "end_ms": 155840
+        },
+        {
+          "word": "and",
+          "start_ms": 155840,
+          "end_ms": 156120
+        },
+        {
+          "word": "organisations,",
+          "start_ms": 156120,
+          "end_ms": 156870
+        },
+        {
+          "word": "divided",
+          "start_ms": 157160,
+          "end_ms": 157420
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 157420,
+          "end_ms": 157940
+        },
+        {
+          "word": "by",
+          "start_ms": 157940,
+          "end_ms": 158100
+        },
+        {
+          "word": "control.",
+          "start_ms": 158100,
+          "end_ms": 159400
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "First, developers and vendors carry product responsibility—just like aircraft makers or pharmaceutical labs.",
+      "start_ms": 159520,
+      "end_ms": 165500,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 159520,
+          "end_ms": 159960
+        },
+        {
+          "word": "developers",
+          "start_ms": 159960,
+          "end_ms": 160140
+        },
+        {
+          "word": "and",
+          "start_ms": 160140,
+          "end_ms": 160340
+        },
+        {
+          "word": "vendors",
+          "start_ms": 160340,
+          "end_ms": 160580
+        },
+        {
+          "word": "carry",
+          "start_ms": 160580,
+          "end_ms": 160900
+        },
+        {
+          "word": "product",
+          "start_ms": 160900,
+          "end_ms": 161460
+        },
+        {
+          "word": "responsibility—just",
+          "start_ms": 161460,
+          "end_ms": 162260
+        },
+        {
+          "word": "like",
+          "start_ms": 162780,
+          "end_ms": 163120
+        },
+        {
+          "word": "aircraft",
+          "start_ms": 163120,
+          "end_ms": 163380
+        },
+        {
+          "word": "makers",
+          "start_ms": 163380,
+          "end_ms": 163940
+        },
+        {
+          "word": "or",
+          "start_ms": 163940,
+          "end_ms": 164360
+        },
+        {
+          "word": "pharmaceutical",
+          "start_ms": 164360,
+          "end_ms": 164840
+        },
+        {
+          "word": "labs.",
+          "start_ms": 164840,
+          "end_ms": 165500
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Before selling high-stakes AI tools for medicine, driving, or hiring, builders must rigorously test for hidden bias across diverse populations, document clearly where the model's accuracy drops off, and face real liability if defective engineering causes foreseeable harm.",
+      "start_ms": 165940,
+      "end_ms": 181710,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 165940,
+          "end_ms": 166120
+        },
+        {
+          "word": "selling",
+          "start_ms": 166120,
+          "end_ms": 166520
+        },
+        {
+          "word": "high-stakes",
+          "start_ms": 166520,
+          "end_ms": 166940
+        },
+        {
+          "word": "AI",
+          "start_ms": 166940,
+          "end_ms": 167260
+        },
+        {
+          "word": "tools",
+          "start_ms": 167260,
+          "end_ms": 167560
+        },
+        {
+          "word": "for",
+          "start_ms": 167560,
+          "end_ms": 167840
+        },
+        {
+          "word": "medicine,",
+          "start_ms": 167840,
+          "end_ms": 168080
+        },
+        {
+          "word": "driving,",
+          "start_ms": 168860,
+          "end_ms": 169040
+        },
+        {
+          "word": "or",
+          "start_ms": 169040,
+          "end_ms": 169060
+        },
+        {
+          "word": "hiring,",
+          "start_ms": 169040,
+          "end_ms": 169920
+        },
+        {
+          "word": "builders",
+          "start_ms": 169920,
+          "end_ms": 170200
+        },
+        {
+          "word": "must",
+          "start_ms": 170200,
+          "end_ms": 170400
+        },
+        {
+          "word": "rigorously",
+          "start_ms": 170400,
+          "end_ms": 171020
+        },
+        {
+          "word": "test",
+          "start_ms": 171020,
+          "end_ms": 171340
+        },
+        {
+          "word": "for",
+          "start_ms": 171340,
+          "end_ms": 171580
+        },
+        {
+          "word": "hidden",
+          "start_ms": 171580,
+          "end_ms": 171760
+        },
+        {
+          "word": "bias",
+          "start_ms": 171760,
+          "end_ms": 172080
+        },
+        {
+          "word": "across",
+          "start_ms": 172080,
+          "end_ms": 172400
+        },
+        {
+          "word": "diverse",
+          "start_ms": 172480,
+          "end_ms": 172920
+        },
+        {
+          "word": "populations,",
+          "start_ms": 172920,
+          "end_ms": 173720
+        },
+        {
+          "word": "document",
+          "start_ms": 174140,
+          "end_ms": 174420
+        },
+        {
+          "word": "clearly",
+          "start_ms": 174420,
+          "end_ms": 174740
+        },
+        {
+          "word": "where",
+          "start_ms": 174740,
+          "end_ms": 175120
+        },
+        {
+          "word": "the",
+          "start_ms": 175120,
+          "end_ms": 175240
+        },
+        {
+          "word": "model's",
+          "start_ms": 175240,
+          "end_ms": 175580
+        },
+        {
+          "word": "accuracy",
+          "start_ms": 175580,
+          "end_ms": 175900
+        },
+        {
+          "word": "drops",
+          "start_ms": 175900,
+          "end_ms": 176300
+        },
+        {
+          "word": "off,",
+          "start_ms": 176300,
+          "end_ms": 176700
+        },
+        {
+          "word": "and",
+          "start_ms": 177080,
+          "end_ms": 177200
+        },
+        {
+          "word": "face",
+          "start_ms": 177200,
+          "end_ms": 177520
+        },
+        {
+          "word": "real",
+          "start_ms": 177520,
+          "end_ms": 177800
+        },
+        {
+          "word": "liability",
+          "start_ms": 177800,
+          "end_ms": 178300
+        },
+        {
+          "word": "if",
+          "start_ms": 178300,
+          "end_ms": 178560
+        },
+        {
+          "word": "defective",
+          "start_ms": 178560,
+          "end_ms": 178700
+        },
+        {
+          "word": "engineering",
+          "start_ms": 178820,
+          "end_ms": 179440
+        },
+        {
+          "word": "causes",
+          "start_ms": 179440,
+          "end_ms": 179860
+        },
+        {
+          "word": "foreseeable",
+          "start_ms": 179860,
+          "end_ms": 180160
+        },
+        {
+          "word": "harm.",
+          "start_ms": 180160,
+          "end_ms": 181710
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "Second, the deploying institution—the bank, hospital, city council, or employer—carries governance responsibility.",
+      "start_ms": 181860,
+      "end_ms": 188220,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 181860,
+          "end_ms": 182460
+        },
+        {
+          "word": "the",
+          "start_ms": 182460,
+          "end_ms": 182480
+        },
+        {
+          "word": "deploying",
+          "start_ms": 182460,
+          "end_ms": 182800
+        },
+        {
+          "word": "institution—the",
+          "start_ms": 182800,
+          "end_ms": 184120
+        },
+        {
+          "word": "bank,",
+          "start_ms": 184120,
+          "end_ms": 184360
+        },
+        {
+          "word": "hospital,",
+          "start_ms": 184600,
+          "end_ms": 185120
+        },
+        {
+          "word": "city",
+          "start_ms": 185220,
+          "end_ms": 185300
+        },
+        {
+          "word": "council,",
+          "start_ms": 185300,
+          "end_ms": 185920
+        },
+        {
+          "word": "or",
+          "start_ms": 185920,
+          "end_ms": 185940
+        },
+        {
+          "word": "employer—carries",
+          "start_ms": 185940,
+          "end_ms": 186940
+        },
+        {
+          "word": "governance",
+          "start_ms": 186940,
+          "end_ms": 187260
+        },
+        {
+          "word": "responsibility.",
+          "start_ms": 187260,
+          "end_ms": 188220
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Choosing to automate a decision is itself a human executive decision.",
+      "start_ms": 188880,
+      "end_ms": 192560,
+      "words": [
+        {
+          "word": "Choosing",
+          "start_ms": 188880,
+          "end_ms": 189100
+        },
+        {
+          "word": "to",
+          "start_ms": 189100,
+          "end_ms": 189200
+        },
+        {
+          "word": "automate",
+          "start_ms": 189200,
+          "end_ms": 189460
+        },
+        {
+          "word": "a",
+          "start_ms": 189460,
+          "end_ms": 189680
+        },
+        {
+          "word": "decision",
+          "start_ms": 189700,
+          "end_ms": 189920
+        },
+        {
+          "word": "is",
+          "start_ms": 189920,
+          "end_ms": 190320
+        },
+        {
+          "word": "itself",
+          "start_ms": 190320,
+          "end_ms": 190760
+        },
+        {
+          "word": "a",
+          "start_ms": 190760,
+          "end_ms": 191120
+        },
+        {
+          "word": "human",
+          "start_ms": 191120,
+          "end_ms": 191440
+        },
+        {
+          "word": "executive",
+          "start_ms": 191440,
+          "end_ms": 191840
+        },
+        {
+          "word": "decision.",
+          "start_ms": 191840,
+          "end_ms": 192560
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "If a bank deploys an opaque scoring tool to slash staffing costs, the bank owns the duty to audit its outcomes continuously, ensure frontline staff have genuine time and authority to override dubious calls, and offer affected citizens a plain-language explanation plus a real human appeal path.",
+      "start_ms": 193020,
+      "end_ms": 208920,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 193020,
+          "end_ms": 193120
+        },
+        {
+          "word": "a",
+          "start_ms": 193120,
+          "end_ms": 193180
+        },
+        {
+          "word": "bank",
+          "start_ms": 193180,
+          "end_ms": 193380
+        },
+        {
+          "word": "deploys",
+          "start_ms": 193380,
+          "end_ms": 193860
+        },
+        {
+          "word": "an",
+          "start_ms": 193860,
+          "end_ms": 193960
+        },
+        {
+          "word": "opaque",
+          "start_ms": 193960,
+          "end_ms": 194080
+        },
+        {
+          "word": "scoring",
+          "start_ms": 194080,
+          "end_ms": 194560
+        },
+        {
+          "word": "tool",
+          "start_ms": 194560,
+          "end_ms": 194880
+        },
+        {
+          "word": "to",
+          "start_ms": 194880,
+          "end_ms": 195120
+        },
+        {
+          "word": "slash",
+          "start_ms": 195120,
+          "end_ms": 195380
+        },
+        {
+          "word": "staffing",
+          "start_ms": 195380,
+          "end_ms": 195900
+        },
+        {
+          "word": "costs,",
+          "start_ms": 195900,
+          "end_ms": 196260
+        },
+        {
+          "word": "the",
+          "start_ms": 196800,
+          "end_ms": 196820
+        },
+        {
+          "word": "bank",
+          "start_ms": 196800,
+          "end_ms": 197060
+        },
+        {
+          "word": "owns",
+          "start_ms": 197060,
+          "end_ms": 197420
+        },
+        {
+          "word": "the",
+          "start_ms": 197420,
+          "end_ms": 197620
+        },
+        {
+          "word": "duty",
+          "start_ms": 197620,
+          "end_ms": 197860
+        },
+        {
+          "word": "to",
+          "start_ms": 197860,
+          "end_ms": 198040
+        },
+        {
+          "word": "audit",
+          "start_ms": 198040,
+          "end_ms": 198340
+        },
+        {
+          "word": "its",
+          "start_ms": 198340,
+          "end_ms": 198660
+        },
+        {
+          "word": "outcomes",
+          "start_ms": 198660,
+          "end_ms": 199000
+        },
+        {
+          "word": "continuously,",
+          "start_ms": 199000,
+          "end_ms": 199750
+        },
+        {
+          "word": "ensure",
+          "start_ms": 200260,
+          "end_ms": 200360
+        },
+        {
+          "word": "frontline",
+          "start_ms": 200360,
+          "end_ms": 200620
+        },
+        {
+          "word": "staff",
+          "start_ms": 200620,
+          "end_ms": 200980
+        },
+        {
+          "word": "have",
+          "start_ms": 200980,
+          "end_ms": 201160
+        },
+        {
+          "word": "genuine",
+          "start_ms": 201160,
+          "end_ms": 201460
+        },
+        {
+          "word": "time",
+          "start_ms": 201460,
+          "end_ms": 201860
+        },
+        {
+          "word": "and",
+          "start_ms": 201860,
+          "end_ms": 202160
+        },
+        {
+          "word": "authority",
+          "start_ms": 202160,
+          "end_ms": 202460
+        },
+        {
+          "word": "to",
+          "start_ms": 202460,
+          "end_ms": 202860
+        },
+        {
+          "word": "override",
+          "start_ms": 202860,
+          "end_ms": 203320
+        },
+        {
+          "word": "dubious",
+          "start_ms": 203320,
+          "end_ms": 203600
+        },
+        {
+          "word": "calls,",
+          "start_ms": 203600,
+          "end_ms": 204260
+        },
+        {
+          "word": "and",
+          "start_ms": 204620,
+          "end_ms": 204720
+        },
+        {
+          "word": "offer",
+          "start_ms": 204720,
+          "end_ms": 205020
+        },
+        {
+          "word": "affected",
+          "start_ms": 205020,
+          "end_ms": 205340
+        },
+        {
+          "word": "citizens",
+          "start_ms": 205340,
+          "end_ms": 205800
+        },
+        {
+          "word": "a",
+          "start_ms": 205800,
+          "end_ms": 206040
+        },
+        {
+          "word": "plain-language",
+          "start_ms": 206220,
+          "end_ms": 206620
+        },
+        {
+          "word": "explanation",
+          "start_ms": 206620,
+          "end_ms": 207040
+        },
+        {
+          "word": "plus",
+          "start_ms": 207040,
+          "end_ms": 207800
+        },
+        {
+          "word": "a",
+          "start_ms": 207800,
+          "end_ms": 208060
+        },
+        {
+          "word": "real",
+          "start_ms": 208060,
+          "end_ms": 208280
+        },
+        {
+          "word": "human",
+          "start_ms": 208280,
+          "end_ms": 208660
+        },
+        {
+          "word": "appeal",
+          "start_ms": 208660,
+          "end_ms": 208820
+        },
+        {
+          "word": "path.",
+          "start_ms": 208820,
+          "end_ms": 208920
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Third, look closely at transparency and proportional stakes.",
+      "start_ms": 209920,
+      "end_ms": 212950,
+      "words": [
+        {
+          "word": "Third,",
+          "start_ms": 209920,
+          "end_ms": 210320
+        },
+        {
+          "word": "look",
+          "start_ms": 210340,
+          "end_ms": 210380
+        },
+        {
+          "word": "closely",
+          "start_ms": 210380,
+          "end_ms": 210660
+        },
+        {
+          "word": "at",
+          "start_ms": 210660,
+          "end_ms": 210960
+        },
+        {
+          "word": "transparency",
+          "start_ms": 210960,
+          "end_ms": 211380
+        },
+        {
+          "word": "and",
+          "start_ms": 211400,
+          "end_ms": 212000
+        },
+        {
+          "word": "proportional",
+          "start_ms": 212000,
+          "end_ms": 212200
+        },
+        {
+          "word": "stakes.",
+          "start_ms": 212200,
+          "end_ms": 212950
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 9,
+      "text": "When a music app recommends a boring song, the stakes are tiny—zero courtroom needed.",
+      "start_ms": 213620,
+      "end_ms": 217740,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 213620,
+          "end_ms": 213640
+        },
+        {
+          "word": "a",
+          "start_ms": 213640,
+          "end_ms": 213720
+        },
+        {
+          "word": "music",
+          "start_ms": 213720,
+          "end_ms": 213960
+        },
+        {
+          "word": "app",
+          "start_ms": 213960,
+          "end_ms": 214200
+        },
+        {
+          "word": "recommends",
+          "start_ms": 214200,
+          "end_ms": 214580
+        },
+        {
+          "word": "a",
+          "start_ms": 214580,
+          "end_ms": 214820
+        },
+        {
+          "word": "boring",
+          "start_ms": 214820,
+          "end_ms": 215060
+        },
+        {
+          "word": "song,",
+          "start_ms": 215060,
+          "end_ms": 215660
+        },
+        {
+          "word": "the",
+          "start_ms": 215800,
+          "end_ms": 215820
+        },
+        {
+          "word": "stakes",
+          "start_ms": 215800,
+          "end_ms": 215960
+        },
+        {
+          "word": "are",
+          "start_ms": 215960,
+          "end_ms": 216160
+        },
+        {
+          "word": "tiny—zero",
+          "start_ms": 216160,
+          "end_ms": 216940
+        },
+        {
+          "word": "courtroom",
+          "start_ms": 216940,
+          "end_ms": 217200
+        },
+        {
+          "word": "needed.",
+          "start_ms": 217200,
+          "end_ms": 217740
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "When an algorithm influences parole, medical triage, insurance coverage, or employment, the stakes touch human dignity and life itself.",
+      "start_ms": 218260,
+      "end_ms": 226870,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 218260,
+          "end_ms": 218420
+        },
+        {
+          "word": "an",
+          "start_ms": 218420,
+          "end_ms": 218520
+        },
+        {
+          "word": "algorithm",
+          "start_ms": 218520,
+          "end_ms": 218920
+        },
+        {
+          "word": "influences",
+          "start_ms": 218920,
+          "end_ms": 219820
+        },
+        {
+          "word": "parole,",
+          "start_ms": 219820,
+          "end_ms": 220820
+        },
+        {
+          "word": "medical",
+          "start_ms": 220900,
+          "end_ms": 221080
+        },
+        {
+          "word": "triage,",
+          "start_ms": 221080,
+          "end_ms": 221600
+        },
+        {
+          "word": "insurance",
+          "start_ms": 221960,
+          "end_ms": 222280
+        },
+        {
+          "word": "coverage,",
+          "start_ms": 222280,
+          "end_ms": 222540
+        },
+        {
+          "word": "or",
+          "start_ms": 222540,
+          "end_ms": 222900
+        },
+        {
+          "word": "employment,",
+          "start_ms": 222900,
+          "end_ms": 223640
+        },
+        {
+          "word": "the",
+          "start_ms": 223960,
+          "end_ms": 224060
+        },
+        {
+          "word": "stakes",
+          "start_ms": 224060,
+          "end_ms": 224320
+        },
+        {
+          "word": "touch",
+          "start_ms": 224540,
+          "end_ms": 224640
+        },
+        {
+          "word": "human",
+          "start_ms": 224640,
+          "end_ms": 225000
+        },
+        {
+          "word": "dignity",
+          "start_ms": 225000,
+          "end_ms": 225560
+        },
+        {
+          "word": "and",
+          "start_ms": 225560,
+          "end_ms": 225860
+        },
+        {
+          "word": "life",
+          "start_ms": 225860,
+          "end_ms": 226120
+        },
+        {
+          "word": "itself.",
+          "start_ms": 226120,
+          "end_ms": 226870
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "Emerging regulations around the world increasingly match rules to risk tiers: light touch for playlists and spam filters, strict independent audits and mandatory human accountability for high-stakes choices.",
+      "start_ms": 227540,
+      "end_ms": 238840,
+      "words": [
+        {
+          "word": "Emerging",
+          "start_ms": 227540,
+          "end_ms": 227640
+        },
+        {
+          "word": "regulations",
+          "start_ms": 227640,
+          "end_ms": 228200
+        },
+        {
+          "word": "around",
+          "start_ms": 228200,
+          "end_ms": 228540
+        },
+        {
+          "word": "the",
+          "start_ms": 228540,
+          "end_ms": 228700
+        },
+        {
+          "word": "world",
+          "start_ms": 228700,
+          "end_ms": 228880
+        },
+        {
+          "word": "increasingly",
+          "start_ms": 228880,
+          "end_ms": 229140
+        },
+        {
+          "word": "match",
+          "start_ms": 229220,
+          "end_ms": 229780
+        },
+        {
+          "word": "rules",
+          "start_ms": 229780,
+          "end_ms": 230100
+        },
+        {
+          "word": "to",
+          "start_ms": 230100,
+          "end_ms": 230360
+        },
+        {
+          "word": "risk",
+          "start_ms": 230360,
+          "end_ms": 230600
+        },
+        {
+          "word": "tiers:",
+          "start_ms": 230600,
+          "end_ms": 231600
+        },
+        {
+          "word": "light",
+          "start_ms": 231700,
+          "end_ms": 231720
+        },
+        {
+          "word": "touch",
+          "start_ms": 231720,
+          "end_ms": 231960
+        },
+        {
+          "word": "for",
+          "start_ms": 231960,
+          "end_ms": 232200
+        },
+        {
+          "word": "playlists",
+          "start_ms": 232380,
+          "end_ms": 232640
+        },
+        {
+          "word": "and",
+          "start_ms": 232640,
+          "end_ms": 232860
+        },
+        {
+          "word": "spam",
+          "start_ms": 232860,
+          "end_ms": 233040
+        },
+        {
+          "word": "filters,",
+          "start_ms": 233040,
+          "end_ms": 233640
+        },
+        {
+          "word": "strict",
+          "start_ms": 234160,
+          "end_ms": 234260
+        },
+        {
+          "word": "independent",
+          "start_ms": 234260,
+          "end_ms": 234780
+        },
+        {
+          "word": "audits",
+          "start_ms": 234780,
+          "end_ms": 235420
+        },
+        {
+          "word": "and",
+          "start_ms": 235420,
+          "end_ms": 235700
+        },
+        {
+          "word": "mandatory",
+          "start_ms": 235700,
+          "end_ms": 235940
+        },
+        {
+          "word": "human",
+          "start_ms": 235940,
+          "end_ms": 236400
+        },
+        {
+          "word": "accountability",
+          "start_ms": 236400,
+          "end_ms": 236800
+        },
+        {
+          "word": "for",
+          "start_ms": 236800,
+          "end_ms": 237240
+        },
+        {
+          "word": "high-stakes",
+          "start_ms": 237640,
+          "end_ms": 237740
+        },
+        {
+          "word": "choices.",
+          "start_ms": 237740,
+          "end_ms": 238840
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Ultimately, asking 'Who is responsible when AI decides?' forces us to look past shiny silicon straight back into the mirror.",
+      "start_ms": 239660,
+      "end_ms": 246880,
+      "words": [
+        {
+          "word": "Ultimately,",
+          "start_ms": 239660,
+          "end_ms": 239980
+        },
+        {
+          "word": "asking",
+          "start_ms": 240100,
+          "end_ms": 240220
+        },
+        {
+          "word": "'Who",
+          "start_ms": 240240,
+          "end_ms": 240820
+        },
+        {
+          "word": "is",
+          "start_ms": 240820,
+          "end_ms": 240960
+        },
+        {
+          "word": "responsible",
+          "start_ms": 240960,
+          "end_ms": 241340
+        },
+        {
+          "word": "when",
+          "start_ms": 241340,
+          "end_ms": 241740
+        },
+        {
+          "word": "AI",
+          "start_ms": 241740,
+          "end_ms": 241980
+        },
+        {
+          "word": "decides?'",
+          "start_ms": 241980,
+          "end_ms": 242640
+        },
+        {
+          "word": "forces",
+          "start_ms": 243100,
+          "end_ms": 243220
+        },
+        {
+          "word": "us",
+          "start_ms": 243220,
+          "end_ms": 243480
+        },
+        {
+          "word": "to",
+          "start_ms": 243480,
+          "end_ms": 243660
+        },
+        {
+          "word": "look",
+          "start_ms": 243660,
+          "end_ms": 243800
+        },
+        {
+          "word": "past",
+          "start_ms": 243800,
+          "end_ms": 244080
+        },
+        {
+          "word": "shiny",
+          "start_ms": 244080,
+          "end_ms": 244580
+        },
+        {
+          "word": "silicon",
+          "start_ms": 244580,
+          "end_ms": 244980
+        },
+        {
+          "word": "straight",
+          "start_ms": 244980,
+          "end_ms": 245700
+        },
+        {
+          "word": "back",
+          "start_ms": 245700,
+          "end_ms": 246120
+        },
+        {
+          "word": "into",
+          "start_ms": 246120,
+          "end_ms": 246340
+        },
+        {
+          "word": "the",
+          "start_ms": 246340,
+          "end_ms": 246460
+        },
+        {
+          "word": "mirror.",
+          "start_ms": 246460,
+          "end_ms": 246880
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "A machine never decides to deploy itself into a clinic, set a speed target, or cut a corner on testing—people and institutions do.",
+      "start_ms": 247360,
+      "end_ms": 255490,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 247360,
+          "end_ms": 247460
+        },
+        {
+          "word": "machine",
+          "start_ms": 247460,
+          "end_ms": 247720
+        },
+        {
+          "word": "never",
+          "start_ms": 247720,
+          "end_ms": 248120
+        },
+        {
+          "word": "decides",
+          "start_ms": 248120,
+          "end_ms": 248500
+        },
+        {
+          "word": "to",
+          "start_ms": 248540,
+          "end_ms": 248900
+        },
+        {
+          "word": "deploy",
+          "start_ms": 249160,
+          "end_ms": 249260
+        },
+        {
+          "word": "itself",
+          "start_ms": 249260,
+          "end_ms": 249580
+        },
+        {
+          "word": "into",
+          "start_ms": 249620,
+          "end_ms": 249960
+        },
+        {
+          "word": "a",
+          "start_ms": 249960,
+          "end_ms": 250120
+        },
+        {
+          "word": "clinic,",
+          "start_ms": 250120,
+          "end_ms": 250500
+        },
+        {
+          "word": "set",
+          "start_ms": 250900,
+          "end_ms": 251000
+        },
+        {
+          "word": "a",
+          "start_ms": 251000,
+          "end_ms": 251220
+        },
+        {
+          "word": "speed",
+          "start_ms": 251220,
+          "end_ms": 251500
+        },
+        {
+          "word": "target,",
+          "start_ms": 251500,
+          "end_ms": 252140
+        },
+        {
+          "word": "or",
+          "start_ms": 252140,
+          "end_ms": 252200
+        },
+        {
+          "word": "cut",
+          "start_ms": 252200,
+          "end_ms": 252500
+        },
+        {
+          "word": "a",
+          "start_ms": 252500,
+          "end_ms": 252620
+        },
+        {
+          "word": "corner",
+          "start_ms": 252620,
+          "end_ms": 252820
+        },
+        {
+          "word": "on",
+          "start_ms": 252820,
+          "end_ms": 253040
+        },
+        {
+          "word": "testing—people",
+          "start_ms": 253040,
+          "end_ms": 254200
+        },
+        {
+          "word": "and",
+          "start_ms": 254320,
+          "end_ms": 254420
+        },
+        {
+          "word": "institutions",
+          "start_ms": 254420,
+          "end_ms": 254940
+        },
+        {
+          "word": "do.",
+          "start_ms": 254940,
+          "end_ms": 255490
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 10,
+      "text": "Keeping accountability unmistakably human is not an obstacle to smarter machines; it is the exact foundation that makes them safe enough for society to trust.",
+      "start_ms": 256260,
+      "end_ms": 264700,
+      "words": [
+        {
+          "word": "Keeping",
+          "start_ms": 256260,
+          "end_ms": 256280
+        },
+        {
+          "word": "accountability",
+          "start_ms": 256260,
+          "end_ms": 256780
+        },
+        {
+          "word": "unmistakably",
+          "start_ms": 256780,
+          "end_ms": 257780
+        },
+        {
+          "word": "human",
+          "start_ms": 257780,
+          "end_ms": 258020
+        },
+        {
+          "word": "is",
+          "start_ms": 258020,
+          "end_ms": 258240
+        },
+        {
+          "word": "not",
+          "start_ms": 258240,
+          "end_ms": 258400
+        },
+        {
+          "word": "an",
+          "start_ms": 258400,
+          "end_ms": 258520
+        },
+        {
+          "word": "obstacle",
+          "start_ms": 258520,
+          "end_ms": 258900
+        },
+        {
+          "word": "to",
+          "start_ms": 258900,
+          "end_ms": 259260
+        },
+        {
+          "word": "smarter",
+          "start_ms": 259260,
+          "end_ms": 259600
+        },
+        {
+          "word": "machines;",
+          "start_ms": 259600,
+          "end_ms": 260860
+        },
+        {
+          "word": "it",
+          "start_ms": 260860,
+          "end_ms": 260960
+        },
+        {
+          "word": "is",
+          "start_ms": 260960,
+          "end_ms": 261060
+        },
+        {
+          "word": "the",
+          "start_ms": 261060,
+          "end_ms": 261200
+        },
+        {
+          "word": "exact",
+          "start_ms": 261200,
+          "end_ms": 261420
+        },
+        {
+          "word": "foundation",
+          "start_ms": 261420,
+          "end_ms": 262100
+        },
+        {
+          "word": "that",
+          "start_ms": 262100,
+          "end_ms": 262380
+        },
+        {
+          "word": "makes",
+          "start_ms": 262380,
+          "end_ms": 262600
+        },
+        {
+          "word": "them",
+          "start_ms": 262600,
+          "end_ms": 262760
+        },
+        {
+          "word": "safe",
+          "start_ms": 262940,
+          "end_ms": 263040
+        },
+        {
+          "word": "enough",
+          "start_ms": 263040,
+          "end_ms": 263240
+        },
+        {
+          "word": "for",
+          "start_ms": 263240,
+          "end_ms": 263680
+        },
+        {
+          "word": "society",
+          "start_ms": 263680,
+          "end_ms": 264000
+        },
+        {
+          "word": "to",
+          "start_ms": 264000,
+          "end_ms": 264420
+        },
+        {
+          "word": "trust.",
+          "start_ms": 264420,
+          "end_ms": 264700
+        }
+      ]
+    }
+  ]
+}

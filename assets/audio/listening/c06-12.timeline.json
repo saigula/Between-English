@@ -1,0 +1,3690 @@
+{
+  "article_id": "C06-12",
+  "voice_name": "Despina",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5ced142b66bd4c597c987c72b2556290f19cbda95f16fafe92e976340be194db",
+  "duration_ms": 326860,
+  "input_lufs": -18.17,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 31,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "From a Seed to a Bean Plant",
+      "start_ms": 140,
+      "end_ms": 1980,
+      "words": [
+        {
+          "word": "From",
+          "start_ms": 140,
+          "end_ms": 240
+        },
+        {
+          "word": "a",
+          "start_ms": 240,
+          "end_ms": 360
+        },
+        {
+          "word": "Seed",
+          "start_ms": 360,
+          "end_ms": 640
+        },
+        {
+          "word": "to",
+          "start_ms": 640,
+          "end_ms": 1200
+        },
+        {
+          "word": "a",
+          "start_ms": 1200,
+          "end_ms": 1340
+        },
+        {
+          "word": "Bean",
+          "start_ms": 1340,
+          "end_ms": 1600
+        },
+        {
+          "word": "Plant",
+          "start_ms": 1600,
+          "end_ms": 1980
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Hold a dry kidney bean or broad bean in the palm of your hand, and it feels as lifeless as a polished pebble.",
+      "start_ms": 3160,
+      "end_ms": 11340,
+      "words": [
+        {
+          "word": "Hold",
+          "start_ms": 3160,
+          "end_ms": 3260
+        },
+        {
+          "word": "a",
+          "start_ms": 3260,
+          "end_ms": 3520
+        },
+        {
+          "word": "dry",
+          "start_ms": 3520,
+          "end_ms": 3860
+        },
+        {
+          "word": "kidney",
+          "start_ms": 3860,
+          "end_ms": 4400
+        },
+        {
+          "word": "bean",
+          "start_ms": 4400,
+          "end_ms": 4860
+        },
+        {
+          "word": "or",
+          "start_ms": 4860,
+          "end_ms": 5320
+        },
+        {
+          "word": "broad",
+          "start_ms": 5320,
+          "end_ms": 5600
+        },
+        {
+          "word": "bean",
+          "start_ms": 5600,
+          "end_ms": 6040
+        },
+        {
+          "word": "in",
+          "start_ms": 6040,
+          "end_ms": 6340
+        },
+        {
+          "word": "the",
+          "start_ms": 6340,
+          "end_ms": 6440
+        },
+        {
+          "word": "palm",
+          "start_ms": 6440,
+          "end_ms": 6660
+        },
+        {
+          "word": "of",
+          "start_ms": 6660,
+          "end_ms": 6940
+        },
+        {
+          "word": "your",
+          "start_ms": 6940,
+          "end_ms": 7080
+        },
+        {
+          "word": "hand,",
+          "start_ms": 7080,
+          "end_ms": 7560
+        },
+        {
+          "word": "and",
+          "start_ms": 8140,
+          "end_ms": 8160
+        },
+        {
+          "word": "it",
+          "start_ms": 8160,
+          "end_ms": 8300
+        },
+        {
+          "word": "feels",
+          "start_ms": 8300,
+          "end_ms": 8600
+        },
+        {
+          "word": "as",
+          "start_ms": 8600,
+          "end_ms": 9020
+        },
+        {
+          "word": "lifeless",
+          "start_ms": 9020,
+          "end_ms": 9440
+        },
+        {
+          "word": "as",
+          "start_ms": 9440,
+          "end_ms": 10080
+        },
+        {
+          "word": "a",
+          "start_ms": 10080,
+          "end_ms": 10200
+        },
+        {
+          "word": "polished",
+          "start_ms": 10200,
+          "end_ms": 10720
+        },
+        {
+          "word": "pebble.",
+          "start_ms": 10720,
+          "end_ms": 11340
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Hard, glossy, and completely silent, it can sit inside a paper packet on a cool shelf for years without changing a single millimetre.",
+      "start_ms": 12000,
+      "end_ms": 22060,
+      "words": [
+        {
+          "word": "Hard,",
+          "start_ms": 12000,
+          "end_ms": 13240
+        },
+        {
+          "word": "glossy,",
+          "start_ms": 13240,
+          "end_ms": 13980
+        },
+        {
+          "word": "and",
+          "start_ms": 13980,
+          "end_ms": 14080
+        },
+        {
+          "word": "completely",
+          "start_ms": 14080,
+          "end_ms": 14660
+        },
+        {
+          "word": "silent,",
+          "start_ms": 14660,
+          "end_ms": 15840
+        },
+        {
+          "word": "it",
+          "start_ms": 15840,
+          "end_ms": 15900
+        },
+        {
+          "word": "can",
+          "start_ms": 15900,
+          "end_ms": 16040
+        },
+        {
+          "word": "sit",
+          "start_ms": 16040,
+          "end_ms": 16300
+        },
+        {
+          "word": "inside",
+          "start_ms": 16300,
+          "end_ms": 16800
+        },
+        {
+          "word": "a",
+          "start_ms": 16800,
+          "end_ms": 16960
+        },
+        {
+          "word": "paper",
+          "start_ms": 16960,
+          "end_ms": 17140
+        },
+        {
+          "word": "packet",
+          "start_ms": 17140,
+          "end_ms": 17600
+        },
+        {
+          "word": "on",
+          "start_ms": 17600,
+          "end_ms": 17920
+        },
+        {
+          "word": "a",
+          "start_ms": 17920,
+          "end_ms": 18020
+        },
+        {
+          "word": "cool",
+          "start_ms": 18020,
+          "end_ms": 18220
+        },
+        {
+          "word": "shelf",
+          "start_ms": 18220,
+          "end_ms": 18620
+        },
+        {
+          "word": "for",
+          "start_ms": 18620,
+          "end_ms": 19140
+        },
+        {
+          "word": "years",
+          "start_ms": 19140,
+          "end_ms": 19500
+        },
+        {
+          "word": "without",
+          "start_ms": 19500,
+          "end_ms": 20180
+        },
+        {
+          "word": "changing",
+          "start_ms": 20180,
+          "end_ms": 20640
+        },
+        {
+          "word": "a",
+          "start_ms": 20640,
+          "end_ms": 20960
+        },
+        {
+          "word": "single",
+          "start_ms": 20960,
+          "end_ms": 21280
+        },
+        {
+          "word": "millimetre.",
+          "start_ms": 21280,
+          "end_ms": 22060
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Yet tucked inside that tiny smooth shell sits a complete living plant—fast asleep, carrying its own packed lunch and waiting for one quiet signal to wake up.",
+      "start_ms": 23360,
+      "end_ms": 36420,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 23360,
+          "end_ms": 23500
+        },
+        {
+          "word": "tucked",
+          "start_ms": 23500,
+          "end_ms": 23920
+        },
+        {
+          "word": "inside",
+          "start_ms": 23920,
+          "end_ms": 24500
+        },
+        {
+          "word": "that",
+          "start_ms": 24500,
+          "end_ms": 24820
+        },
+        {
+          "word": "tiny",
+          "start_ms": 24820,
+          "end_ms": 25220
+        },
+        {
+          "word": "smooth",
+          "start_ms": 25220,
+          "end_ms": 25920
+        },
+        {
+          "word": "shell",
+          "start_ms": 25920,
+          "end_ms": 26420
+        },
+        {
+          "word": "sits",
+          "start_ms": 27140,
+          "end_ms": 27240
+        },
+        {
+          "word": "a",
+          "start_ms": 27240,
+          "end_ms": 27540
+        },
+        {
+          "word": "complete",
+          "start_ms": 27540,
+          "end_ms": 27940
+        },
+        {
+          "word": "living",
+          "start_ms": 28100,
+          "end_ms": 28780
+        },
+        {
+          "word": "plant—fast",
+          "start_ms": 28780,
+          "end_ms": 29980
+        },
+        {
+          "word": "asleep,",
+          "start_ms": 30140,
+          "end_ms": 30800
+        },
+        {
+          "word": "carrying",
+          "start_ms": 31440,
+          "end_ms": 31540
+        },
+        {
+          "word": "its",
+          "start_ms": 31540,
+          "end_ms": 31800
+        },
+        {
+          "word": "own",
+          "start_ms": 31940,
+          "end_ms": 32040
+        },
+        {
+          "word": "packed",
+          "start_ms": 32040,
+          "end_ms": 32440
+        },
+        {
+          "word": "lunch",
+          "start_ms": 32440,
+          "end_ms": 32840
+        },
+        {
+          "word": "and",
+          "start_ms": 33460,
+          "end_ms": 33560
+        },
+        {
+          "word": "waiting",
+          "start_ms": 33560,
+          "end_ms": 33820
+        },
+        {
+          "word": "for",
+          "start_ms": 33820,
+          "end_ms": 34180
+        },
+        {
+          "word": "one",
+          "start_ms": 34180,
+          "end_ms": 34500
+        },
+        {
+          "word": "quiet",
+          "start_ms": 34500,
+          "end_ms": 35020
+        },
+        {
+          "word": "signal",
+          "start_ms": 35020,
+          "end_ms": 35680
+        },
+        {
+          "word": "to",
+          "start_ms": 35900,
+          "end_ms": 36000
+        },
+        {
+          "word": "wake",
+          "start_ms": 36000,
+          "end_ms": 36200
+        },
+        {
+          "word": "up.",
+          "start_ms": 36200,
+          "end_ms": 36420
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "What wakes a sleeping bean?",
+      "start_ms": 37760,
+      "end_ms": 39560,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 37760,
+          "end_ms": 37840
+        },
+        {
+          "word": "wakes",
+          "start_ms": 37840,
+          "end_ms": 38220
+        },
+        {
+          "word": "a",
+          "start_ms": 38220,
+          "end_ms": 38740
+        },
+        {
+          "word": "sleeping",
+          "start_ms": 38740,
+          "end_ms": 38980
+        },
+        {
+          "word": "bean?",
+          "start_ms": 38980,
+          "end_ms": 39560
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Surprisingly, it is not sunlight at first—most beans sprout happily in total darkness beneath damp soil.",
+      "start_ms": 40480,
+      "end_ms": 48020,
+      "words": [
+        {
+          "word": "Surprisingly,",
+          "start_ms": 40480,
+          "end_ms": 41600
+        },
+        {
+          "word": "it",
+          "start_ms": 41660,
+          "end_ms": 41680
+        },
+        {
+          "word": "is",
+          "start_ms": 41680,
+          "end_ms": 41760
+        },
+        {
+          "word": "not",
+          "start_ms": 41760,
+          "end_ms": 42000
+        },
+        {
+          "word": "sunlight",
+          "start_ms": 42000,
+          "end_ms": 42500
+        },
+        {
+          "word": "at",
+          "start_ms": 42500,
+          "end_ms": 42900
+        },
+        {
+          "word": "first—most",
+          "start_ms": 43000,
+          "end_ms": 44140
+        },
+        {
+          "word": "beans",
+          "start_ms": 44140,
+          "end_ms": 44460
+        },
+        {
+          "word": "sprout",
+          "start_ms": 44460,
+          "end_ms": 45080
+        },
+        {
+          "word": "happily",
+          "start_ms": 45080,
+          "end_ms": 45500
+        },
+        {
+          "word": "in",
+          "start_ms": 45500,
+          "end_ms": 45820
+        },
+        {
+          "word": "total",
+          "start_ms": 45820,
+          "end_ms": 46180
+        },
+        {
+          "word": "darkness",
+          "start_ms": 46180,
+          "end_ms": 46640
+        },
+        {
+          "word": "beneath",
+          "start_ms": 46800,
+          "end_ms": 47100
+        },
+        {
+          "word": "damp",
+          "start_ms": 47100,
+          "end_ms": 47500
+        },
+        {
+          "word": "soil.",
+          "start_ms": 47500,
+          "end_ms": 48020
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "The true alarm clock is water paired with gentle warmth.",
+      "start_ms": 49000,
+      "end_ms": 52780,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 49000,
+          "end_ms": 49060
+        },
+        {
+          "word": "true",
+          "start_ms": 49060,
+          "end_ms": 49360
+        },
+        {
+          "word": "alarm",
+          "start_ms": 49360,
+          "end_ms": 49760
+        },
+        {
+          "word": "clock",
+          "start_ms": 49760,
+          "end_ms": 50180
+        },
+        {
+          "word": "is",
+          "start_ms": 50180,
+          "end_ms": 50560
+        },
+        {
+          "word": "water",
+          "start_ms": 50560,
+          "end_ms": 50960
+        },
+        {
+          "word": "paired",
+          "start_ms": 50960,
+          "end_ms": 51720
+        },
+        {
+          "word": "with",
+          "start_ms": 51720,
+          "end_ms": 52000
+        },
+        {
+          "word": "gentle",
+          "start_ms": 52000,
+          "end_ms": 52340
+        },
+        {
+          "word": "warmth.",
+          "start_ms": 52340,
+          "end_ms": 52780
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Plant that dry bean two centimetres deep in moist compost, and within hours an invisible rush begins.",
+      "start_ms": 54280,
+      "end_ms": 61730,
+      "words": [
+        {
+          "word": "Plant",
+          "start_ms": 54280,
+          "end_ms": 54480
+        },
+        {
+          "word": "that",
+          "start_ms": 54480,
+          "end_ms": 54720
+        },
+        {
+          "word": "dry",
+          "start_ms": 54720,
+          "end_ms": 55020
+        },
+        {
+          "word": "bean",
+          "start_ms": 55020,
+          "end_ms": 55360
+        },
+        {
+          "word": "two",
+          "start_ms": 55360,
+          "end_ms": 55760
+        },
+        {
+          "word": "centimetres",
+          "start_ms": 55760,
+          "end_ms": 56560
+        },
+        {
+          "word": "deep",
+          "start_ms": 56560,
+          "end_ms": 56760
+        },
+        {
+          "word": "in",
+          "start_ms": 56760,
+          "end_ms": 57060
+        },
+        {
+          "word": "moist",
+          "start_ms": 57060,
+          "end_ms": 57320
+        },
+        {
+          "word": "compost,",
+          "start_ms": 57320,
+          "end_ms": 58070
+        },
+        {
+          "word": "and",
+          "start_ms": 58580,
+          "end_ms": 58680
+        },
+        {
+          "word": "within",
+          "start_ms": 58680,
+          "end_ms": 58920
+        },
+        {
+          "word": "hours",
+          "start_ms": 58920,
+          "end_ms": 59500
+        },
+        {
+          "word": "an",
+          "start_ms": 59880,
+          "end_ms": 59920
+        },
+        {
+          "word": "invisible",
+          "start_ms": 59920,
+          "end_ms": 60260
+        },
+        {
+          "word": "rush",
+          "start_ms": 60260,
+          "end_ms": 60880
+        },
+        {
+          "word": "begins.",
+          "start_ms": 60880,
+          "end_ms": 61730
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Water seeps through a tiny pore in the tough outer seed coat, soaking the plump inner halves called cotyledons.",
+      "start_ms": 62780,
+      "end_ms": 70230,
+      "words": [
+        {
+          "word": "Water",
+          "start_ms": 62780,
+          "end_ms": 62820
+        },
+        {
+          "word": "seeps",
+          "start_ms": 62820,
+          "end_ms": 63300
+        },
+        {
+          "word": "through",
+          "start_ms": 63300,
+          "end_ms": 63580
+        },
+        {
+          "word": "a",
+          "start_ms": 63580,
+          "end_ms": 63780
+        },
+        {
+          "word": "tiny",
+          "start_ms": 63780,
+          "end_ms": 64180
+        },
+        {
+          "word": "pore",
+          "start_ms": 64180,
+          "end_ms": 64740
+        },
+        {
+          "word": "in",
+          "start_ms": 64740,
+          "end_ms": 64980
+        },
+        {
+          "word": "the",
+          "start_ms": 64980,
+          "end_ms": 65060
+        },
+        {
+          "word": "tough",
+          "start_ms": 65060,
+          "end_ms": 65360
+        },
+        {
+          "word": "outer",
+          "start_ms": 65360,
+          "end_ms": 65700
+        },
+        {
+          "word": "seed",
+          "start_ms": 65700,
+          "end_ms": 66080
+        },
+        {
+          "word": "coat,",
+          "start_ms": 66080,
+          "end_ms": 66930
+        },
+        {
+          "word": "soaking",
+          "start_ms": 67100,
+          "end_ms": 67260
+        },
+        {
+          "word": "the",
+          "start_ms": 67260,
+          "end_ms": 67580
+        },
+        {
+          "word": "plump",
+          "start_ms": 67580,
+          "end_ms": 68000
+        },
+        {
+          "word": "inner",
+          "start_ms": 68000,
+          "end_ms": 68240
+        },
+        {
+          "word": "halves",
+          "start_ms": 68240,
+          "end_ms": 68620
+        },
+        {
+          "word": "called",
+          "start_ms": 68620,
+          "end_ms": 69280
+        },
+        {
+          "word": "cotyledons.",
+          "start_ms": 69280,
+          "end_ms": 70230
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Scientists call this swelling step imbibition.",
+      "start_ms": 70980,
+      "end_ms": 73500,
+      "words": [
+        {
+          "word": "Scientists",
+          "start_ms": 70980,
+          "end_ms": 71200
+        },
+        {
+          "word": "call",
+          "start_ms": 71200,
+          "end_ms": 71640
+        },
+        {
+          "word": "this",
+          "start_ms": 71640,
+          "end_ms": 71860
+        },
+        {
+          "word": "swelling",
+          "start_ms": 71860,
+          "end_ms": 72100
+        },
+        {
+          "word": "step",
+          "start_ms": 72100,
+          "end_ms": 72540
+        },
+        {
+          "word": "imbibition.",
+          "start_ms": 72540,
+          "end_ms": 73500
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "As the bean drinks, it swells to nearly twice its dry size, softening its tight coat until the skin splits gently open.",
+      "start_ms": 74420,
+      "end_ms": 83490,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 74420,
+          "end_ms": 74520
+        },
+        {
+          "word": "the",
+          "start_ms": 74520,
+          "end_ms": 74640
+        },
+        {
+          "word": "bean",
+          "start_ms": 74640,
+          "end_ms": 74860
+        },
+        {
+          "word": "drinks,",
+          "start_ms": 74860,
+          "end_ms": 75410
+        },
+        {
+          "word": "it",
+          "start_ms": 75900,
+          "end_ms": 76000
+        },
+        {
+          "word": "swells",
+          "start_ms": 76000,
+          "end_ms": 76460
+        },
+        {
+          "word": "to",
+          "start_ms": 76460,
+          "end_ms": 76680
+        },
+        {
+          "word": "nearly",
+          "start_ms": 76680,
+          "end_ms": 76880
+        },
+        {
+          "word": "twice",
+          "start_ms": 77180,
+          "end_ms": 77280
+        },
+        {
+          "word": "its",
+          "start_ms": 77280,
+          "end_ms": 77800
+        },
+        {
+          "word": "dry",
+          "start_ms": 77800,
+          "end_ms": 78060
+        },
+        {
+          "word": "size,",
+          "start_ms": 78060,
+          "end_ms": 78660
+        },
+        {
+          "word": "softening",
+          "start_ms": 79140,
+          "end_ms": 79520
+        },
+        {
+          "word": "its",
+          "start_ms": 79520,
+          "end_ms": 79800
+        },
+        {
+          "word": "tight",
+          "start_ms": 79800,
+          "end_ms": 80120
+        },
+        {
+          "word": "coat",
+          "start_ms": 80120,
+          "end_ms": 80420
+        },
+        {
+          "word": "until",
+          "start_ms": 80420,
+          "end_ms": 80860
+        },
+        {
+          "word": "the",
+          "start_ms": 80860,
+          "end_ms": 81160
+        },
+        {
+          "word": "skin",
+          "start_ms": 81160,
+          "end_ms": 81540
+        },
+        {
+          "word": "splits",
+          "start_ms": 81540,
+          "end_ms": 82100
+        },
+        {
+          "word": "gently",
+          "start_ms": 82100,
+          "end_ms": 82540
+        },
+        {
+          "word": "open.",
+          "start_ms": 82540,
+          "end_ms": 83490
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Inside, moisture flips dozens of microscopic chemical switches.",
+      "start_ms": 84920,
+      "end_ms": 89220,
+      "words": [
+        {
+          "word": "Inside,",
+          "start_ms": 84920,
+          "end_ms": 85600
+        },
+        {
+          "word": "moisture",
+          "start_ms": 85600,
+          "end_ms": 85960
+        },
+        {
+          "word": "flips",
+          "start_ms": 85960,
+          "end_ms": 86260
+        },
+        {
+          "word": "dozens",
+          "start_ms": 86260,
+          "end_ms": 86700
+        },
+        {
+          "word": "of",
+          "start_ms": 86700,
+          "end_ms": 87220
+        },
+        {
+          "word": "microscopic",
+          "start_ms": 87220,
+          "end_ms": 87680
+        },
+        {
+          "word": "chemical",
+          "start_ms": 87680,
+          "end_ms": 88400
+        },
+        {
+          "word": "switches.",
+          "start_ms": 88400,
+          "end_ms": 89220
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Enzymes spring awake and begin converting stored starch and protein inside the cotyledons into usable sugars—the packed lunch that fuels the baby plant before it owns a single green leaf to catch sunlight.",
+      "start_ms": 90000,
+      "end_ms": 103700,
+      "words": [
+        {
+          "word": "Enzymes",
+          "start_ms": 90000,
+          "end_ms": 90460
+        },
+        {
+          "word": "spring",
+          "start_ms": 90460,
+          "end_ms": 91000
+        },
+        {
+          "word": "awake",
+          "start_ms": 91000,
+          "end_ms": 91380
+        },
+        {
+          "word": "and",
+          "start_ms": 91880,
+          "end_ms": 91980
+        },
+        {
+          "word": "begin",
+          "start_ms": 91980,
+          "end_ms": 92220
+        },
+        {
+          "word": "converting",
+          "start_ms": 92220,
+          "end_ms": 92660
+        },
+        {
+          "word": "stored",
+          "start_ms": 93040,
+          "end_ms": 93140
+        },
+        {
+          "word": "starch",
+          "start_ms": 93140,
+          "end_ms": 93680
+        },
+        {
+          "word": "and",
+          "start_ms": 93680,
+          "end_ms": 94000
+        },
+        {
+          "word": "protein",
+          "start_ms": 94000,
+          "end_ms": 94420
+        },
+        {
+          "word": "inside",
+          "start_ms": 94440,
+          "end_ms": 95120
+        },
+        {
+          "word": "the",
+          "start_ms": 95120,
+          "end_ms": 95400
+        },
+        {
+          "word": "cotyledons",
+          "start_ms": 95400,
+          "end_ms": 96100
+        },
+        {
+          "word": "into",
+          "start_ms": 96100,
+          "end_ms": 96380
+        },
+        {
+          "word": "usable",
+          "start_ms": 96380,
+          "end_ms": 96840
+        },
+        {
+          "word": "sugars—the",
+          "start_ms": 98160,
+          "end_ms": 98260
+        },
+        {
+          "word": "packed",
+          "start_ms": 98260,
+          "end_ms": 98440
+        },
+        {
+          "word": "lunch",
+          "start_ms": 98440,
+          "end_ms": 98820
+        },
+        {
+          "word": "that",
+          "start_ms": 98820,
+          "end_ms": 99260
+        },
+        {
+          "word": "fuels",
+          "start_ms": 99440,
+          "end_ms": 99540
+        },
+        {
+          "word": "the",
+          "start_ms": 99540,
+          "end_ms": 99940
+        },
+        {
+          "word": "baby",
+          "start_ms": 99940,
+          "end_ms": 100120
+        },
+        {
+          "word": "plant",
+          "start_ms": 100120,
+          "end_ms": 100520
+        },
+        {
+          "word": "before",
+          "start_ms": 100520,
+          "end_ms": 101060
+        },
+        {
+          "word": "it",
+          "start_ms": 101120,
+          "end_ms": 101300
+        },
+        {
+          "word": "owns",
+          "start_ms": 101300,
+          "end_ms": 101560
+        },
+        {
+          "word": "a",
+          "start_ms": 101560,
+          "end_ms": 101760
+        },
+        {
+          "word": "single",
+          "start_ms": 101760,
+          "end_ms": 102140
+        },
+        {
+          "word": "green",
+          "start_ms": 102140,
+          "end_ms": 102460
+        },
+        {
+          "word": "leaf",
+          "start_ms": 102460,
+          "end_ms": 102740
+        },
+        {
+          "word": "to",
+          "start_ms": 102740,
+          "end_ms": 103020
+        },
+        {
+          "word": "catch",
+          "start_ms": 103080,
+          "end_ms": 103180
+        },
+        {
+          "word": "sunlight.",
+          "start_ms": 103180,
+          "end_ms": 103700
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Within two or three days, the very first visible part pokes bravely out of the cracked seed: not a green stem racing for the sky, but a pale white root tip called the radicle.",
+      "start_ms": 104960,
+      "end_ms": 117380,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 104960,
+          "end_ms": 105140
+        },
+        {
+          "word": "two",
+          "start_ms": 105140,
+          "end_ms": 105500
+        },
+        {
+          "word": "or",
+          "start_ms": 105500,
+          "end_ms": 105800
+        },
+        {
+          "word": "three",
+          "start_ms": 105800,
+          "end_ms": 106040
+        },
+        {
+          "word": "days,",
+          "start_ms": 106040,
+          "end_ms": 106480
+        },
+        {
+          "word": "the",
+          "start_ms": 107020,
+          "end_ms": 107040
+        },
+        {
+          "word": "very",
+          "start_ms": 107020,
+          "end_ms": 107340
+        },
+        {
+          "word": "first",
+          "start_ms": 107340,
+          "end_ms": 107900
+        },
+        {
+          "word": "visible",
+          "start_ms": 107900,
+          "end_ms": 108040
+        },
+        {
+          "word": "part",
+          "start_ms": 108040,
+          "end_ms": 108560
+        },
+        {
+          "word": "pokes",
+          "start_ms": 108560,
+          "end_ms": 109060
+        },
+        {
+          "word": "bravely",
+          "start_ms": 109060,
+          "end_ms": 109740
+        },
+        {
+          "word": "out",
+          "start_ms": 109740,
+          "end_ms": 109980
+        },
+        {
+          "word": "of",
+          "start_ms": 109980,
+          "end_ms": 110220
+        },
+        {
+          "word": "the",
+          "start_ms": 110220,
+          "end_ms": 110300
+        },
+        {
+          "word": "cracked",
+          "start_ms": 110300,
+          "end_ms": 110480
+        },
+        {
+          "word": "seed:",
+          "start_ms": 110480,
+          "end_ms": 111060
+        },
+        {
+          "word": "not",
+          "start_ms": 111780,
+          "end_ms": 112060
+        },
+        {
+          "word": "a",
+          "start_ms": 112060,
+          "end_ms": 112240
+        },
+        {
+          "word": "green",
+          "start_ms": 112240,
+          "end_ms": 112480
+        },
+        {
+          "word": "stem",
+          "start_ms": 112480,
+          "end_ms": 112840
+        },
+        {
+          "word": "racing",
+          "start_ms": 112840,
+          "end_ms": 113180
+        },
+        {
+          "word": "for",
+          "start_ms": 113180,
+          "end_ms": 113520
+        },
+        {
+          "word": "the",
+          "start_ms": 113520,
+          "end_ms": 113640
+        },
+        {
+          "word": "sky,",
+          "start_ms": 113640,
+          "end_ms": 114160
+        },
+        {
+          "word": "but",
+          "start_ms": 114500,
+          "end_ms": 114600
+        },
+        {
+          "word": "a",
+          "start_ms": 114600,
+          "end_ms": 114680
+        },
+        {
+          "word": "pale",
+          "start_ms": 114680,
+          "end_ms": 114940
+        },
+        {
+          "word": "white",
+          "start_ms": 114940,
+          "end_ms": 115380
+        },
+        {
+          "word": "root",
+          "start_ms": 115380,
+          "end_ms": 115700
+        },
+        {
+          "word": "tip",
+          "start_ms": 115700,
+          "end_ms": 116060
+        },
+        {
+          "word": "called",
+          "start_ms": 116400,
+          "end_ms": 116520
+        },
+        {
+          "word": "the",
+          "start_ms": 116520,
+          "end_ms": 117000
+        },
+        {
+          "word": "radicle.",
+          "start_ms": 117000,
+          "end_ms": 117380
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Why does the root always go first?",
+      "start_ms": 118620,
+      "end_ms": 120460,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 118620,
+          "end_ms": 118780
+        },
+        {
+          "word": "does",
+          "start_ms": 118780,
+          "end_ms": 118920
+        },
+        {
+          "word": "the",
+          "start_ms": 118920,
+          "end_ms": 119060
+        },
+        {
+          "word": "root",
+          "start_ms": 119060,
+          "end_ms": 119300
+        },
+        {
+          "word": "always",
+          "start_ms": 119540,
+          "end_ms": 119660
+        },
+        {
+          "word": "go",
+          "start_ms": 119660,
+          "end_ms": 120060
+        },
+        {
+          "word": "first?",
+          "start_ms": 120060,
+          "end_ms": 120460
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Because before a plant dares expose delicate leaves to dry wind and sun, it must anchor itself firmly in the ground and start pumping steady water and minerals.",
+      "start_ms": 121420,
+      "end_ms": 131640,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 121420,
+          "end_ms": 121560
+        },
+        {
+          "word": "before",
+          "start_ms": 121560,
+          "end_ms": 121960
+        },
+        {
+          "word": "a",
+          "start_ms": 121960,
+          "end_ms": 122140
+        },
+        {
+          "word": "plant",
+          "start_ms": 122140,
+          "end_ms": 122420
+        },
+        {
+          "word": "dares",
+          "start_ms": 122420,
+          "end_ms": 122880
+        },
+        {
+          "word": "expose",
+          "start_ms": 122880,
+          "end_ms": 123340
+        },
+        {
+          "word": "delicate",
+          "start_ms": 123340,
+          "end_ms": 123860
+        },
+        {
+          "word": "leaves",
+          "start_ms": 123860,
+          "end_ms": 124300
+        },
+        {
+          "word": "to",
+          "start_ms": 124300,
+          "end_ms": 124660
+        },
+        {
+          "word": "dry",
+          "start_ms": 124660,
+          "end_ms": 124940
+        },
+        {
+          "word": "wind",
+          "start_ms": 124940,
+          "end_ms": 125340
+        },
+        {
+          "word": "and",
+          "start_ms": 125340,
+          "end_ms": 125600
+        },
+        {
+          "word": "sun,",
+          "start_ms": 125600,
+          "end_ms": 126080
+        },
+        {
+          "word": "it",
+          "start_ms": 126540,
+          "end_ms": 126580
+        },
+        {
+          "word": "must",
+          "start_ms": 126620,
+          "end_ms": 126760
+        },
+        {
+          "word": "anchor",
+          "start_ms": 126760,
+          "end_ms": 127180
+        },
+        {
+          "word": "itself",
+          "start_ms": 127180,
+          "end_ms": 127640
+        },
+        {
+          "word": "firmly",
+          "start_ms": 127640,
+          "end_ms": 127980
+        },
+        {
+          "word": "in",
+          "start_ms": 127980,
+          "end_ms": 128360
+        },
+        {
+          "word": "the",
+          "start_ms": 128360,
+          "end_ms": 128460
+        },
+        {
+          "word": "ground",
+          "start_ms": 128460,
+          "end_ms": 128700
+        },
+        {
+          "word": "and",
+          "start_ms": 128700,
+          "end_ms": 129260
+        },
+        {
+          "word": "start",
+          "start_ms": 129260,
+          "end_ms": 129520
+        },
+        {
+          "word": "pumping",
+          "start_ms": 129520,
+          "end_ms": 129820
+        },
+        {
+          "word": "steady",
+          "start_ms": 129820,
+          "end_ms": 130280
+        },
+        {
+          "word": "water",
+          "start_ms": 130280,
+          "end_ms": 130720
+        },
+        {
+          "word": "and",
+          "start_ms": 130720,
+          "end_ms": 131060
+        },
+        {
+          "word": "minerals.",
+          "start_ms": 131060,
+          "end_ms": 131640
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Even if you planted the bean upside down by mistake, don't worry.",
+      "start_ms": 132640,
+      "end_ms": 137180,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 132640,
+          "end_ms": 132800
+        },
+        {
+          "word": "if",
+          "start_ms": 132800,
+          "end_ms": 133000
+        },
+        {
+          "word": "you",
+          "start_ms": 133000,
+          "end_ms": 133120
+        },
+        {
+          "word": "planted",
+          "start_ms": 133120,
+          "end_ms": 133400
+        },
+        {
+          "word": "the",
+          "start_ms": 133400,
+          "end_ms": 133640
+        },
+        {
+          "word": "bean",
+          "start_ms": 133640,
+          "end_ms": 133820
+        },
+        {
+          "word": "upside",
+          "start_ms": 133820,
+          "end_ms": 133980
+        },
+        {
+          "word": "down",
+          "start_ms": 133980,
+          "end_ms": 134420
+        },
+        {
+          "word": "by",
+          "start_ms": 134420,
+          "end_ms": 134640
+        },
+        {
+          "word": "mistake,",
+          "start_ms": 134640,
+          "end_ms": 135120
+        },
+        {
+          "word": "don't",
+          "start_ms": 135660,
+          "end_ms": 135800
+        },
+        {
+          "word": "worry.",
+          "start_ms": 135800,
+          "end_ms": 137180
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Tiny starch grains inside the root tip settle downward like miniature spirit levels, telling the root which way gravity pulls—so it curves cleanly downward while the young shoot bends upward toward the surface.",
+      "start_ms": 137180,
+      "end_ms": 149220,
+      "words": [
+        {
+          "word": "Tiny",
+          "start_ms": 137180,
+          "end_ms": 137200
+        },
+        {
+          "word": "starch",
+          "start_ms": 137180,
+          "end_ms": 137440
+        },
+        {
+          "word": "grains",
+          "start_ms": 137440,
+          "end_ms": 137780
+        },
+        {
+          "word": "inside",
+          "start_ms": 137780,
+          "end_ms": 138200
+        },
+        {
+          "word": "the",
+          "start_ms": 138200,
+          "end_ms": 138660
+        },
+        {
+          "word": "root",
+          "start_ms": 138660,
+          "end_ms": 138820
+        },
+        {
+          "word": "tip",
+          "start_ms": 138820,
+          "end_ms": 139040
+        },
+        {
+          "word": "settle",
+          "start_ms": 139040,
+          "end_ms": 139520
+        },
+        {
+          "word": "downward",
+          "start_ms": 139520,
+          "end_ms": 140080
+        },
+        {
+          "word": "like",
+          "start_ms": 140080,
+          "end_ms": 140460
+        },
+        {
+          "word": "miniature",
+          "start_ms": 140620,
+          "end_ms": 140900
+        },
+        {
+          "word": "spirit",
+          "start_ms": 140900,
+          "end_ms": 141440
+        },
+        {
+          "word": "levels,",
+          "start_ms": 141440,
+          "end_ms": 141820
+        },
+        {
+          "word": "telling",
+          "start_ms": 142540,
+          "end_ms": 142640
+        },
+        {
+          "word": "the",
+          "start_ms": 142640,
+          "end_ms": 142840
+        },
+        {
+          "word": "root",
+          "start_ms": 142840,
+          "end_ms": 143020
+        },
+        {
+          "word": "which",
+          "start_ms": 143020,
+          "end_ms": 143240
+        },
+        {
+          "word": "way",
+          "start_ms": 143240,
+          "end_ms": 143540
+        },
+        {
+          "word": "gravity",
+          "start_ms": 143540,
+          "end_ms": 143780
+        },
+        {
+          "word": "pulls—so",
+          "start_ms": 143780,
+          "end_ms": 144880
+        },
+        {
+          "word": "it",
+          "start_ms": 144880,
+          "end_ms": 144980
+        },
+        {
+          "word": "curves",
+          "start_ms": 144980,
+          "end_ms": 145180
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 145180,
+          "end_ms": 145730
+        },
+        {
+          "word": "downward",
+          "start_ms": 146000,
+          "end_ms": 146240
+        },
+        {
+          "word": "while",
+          "start_ms": 146240,
+          "end_ms": 147020
+        },
+        {
+          "word": "the",
+          "start_ms": 147020,
+          "end_ms": 147160
+        },
+        {
+          "word": "young",
+          "start_ms": 147160,
+          "end_ms": 147380
+        },
+        {
+          "word": "shoot",
+          "start_ms": 147380,
+          "end_ms": 147680
+        },
+        {
+          "word": "bends",
+          "start_ms": 147680,
+          "end_ms": 148000
+        },
+        {
+          "word": "upward",
+          "start_ms": 148000,
+          "end_ms": 148360
+        },
+        {
+          "word": "toward",
+          "start_ms": 148400,
+          "end_ms": 148900
+        },
+        {
+          "word": "the",
+          "start_ms": 148900,
+          "end_ms": 149080
+        },
+        {
+          "word": "surface.",
+          "start_ms": 149080,
+          "end_ms": 149220
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Watch how cleverly the bean shoot breaks through heavy crusted soil.",
+      "start_ms": 150180,
+      "end_ms": 155480,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 150180,
+          "end_ms": 150320
+        },
+        {
+          "word": "how",
+          "start_ms": 150320,
+          "end_ms": 150920
+        },
+        {
+          "word": "cleverly",
+          "start_ms": 150920,
+          "end_ms": 151720
+        },
+        {
+          "word": "the",
+          "start_ms": 152180,
+          "end_ms": 152280
+        },
+        {
+          "word": "bean",
+          "start_ms": 152280,
+          "end_ms": 152500
+        },
+        {
+          "word": "shoot",
+          "start_ms": 152500,
+          "end_ms": 152900
+        },
+        {
+          "word": "breaks",
+          "start_ms": 152900,
+          "end_ms": 153380
+        },
+        {
+          "word": "through",
+          "start_ms": 153380,
+          "end_ms": 153780
+        },
+        {
+          "word": "heavy",
+          "start_ms": 153780,
+          "end_ms": 154200
+        },
+        {
+          "word": "crusted",
+          "start_ms": 154200,
+          "end_ms": 154880
+        },
+        {
+          "word": "soil.",
+          "start_ms": 154880,
+          "end_ms": 155480
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Rather than ramming its fragile leaf bud straight upward like a needle—which could easily snap—the young stem bends into a sturdy upside-down hook, pushing its curved back through the dirt first like a tiny green shoulder clearing the way.",
+      "start_ms": 156640,
+      "end_ms": 175260,
+      "words": [
+        {
+          "word": "Rather",
+          "start_ms": 156640,
+          "end_ms": 156820
+        },
+        {
+          "word": "than",
+          "start_ms": 156820,
+          "end_ms": 157200
+        },
+        {
+          "word": "ramming",
+          "start_ms": 157200,
+          "end_ms": 158040
+        },
+        {
+          "word": "its",
+          "start_ms": 158040,
+          "end_ms": 158440
+        },
+        {
+          "word": "fragile",
+          "start_ms": 158440,
+          "end_ms": 158800
+        },
+        {
+          "word": "leaf",
+          "start_ms": 158800,
+          "end_ms": 159280
+        },
+        {
+          "word": "bud",
+          "start_ms": 159280,
+          "end_ms": 159620
+        },
+        {
+          "word": "straight",
+          "start_ms": 159620,
+          "end_ms": 160020
+        },
+        {
+          "word": "upward",
+          "start_ms": 160020,
+          "end_ms": 160420
+        },
+        {
+          "word": "like",
+          "start_ms": 160440,
+          "end_ms": 160820
+        },
+        {
+          "word": "a",
+          "start_ms": 160820,
+          "end_ms": 160960
+        },
+        {
+          "word": "needle—which",
+          "start_ms": 160960,
+          "end_ms": 162040
+        },
+        {
+          "word": "could",
+          "start_ms": 162040,
+          "end_ms": 162340
+        },
+        {
+          "word": "easily",
+          "start_ms": 162340,
+          "end_ms": 162540
+        },
+        {
+          "word": "snap—the",
+          "start_ms": 162540,
+          "end_ms": 163490
+        },
+        {
+          "word": "young",
+          "start_ms": 163900,
+          "end_ms": 164140
+        },
+        {
+          "word": "stem",
+          "start_ms": 164140,
+          "end_ms": 164540
+        },
+        {
+          "word": "bends",
+          "start_ms": 164540,
+          "end_ms": 165160
+        },
+        {
+          "word": "into",
+          "start_ms": 165160,
+          "end_ms": 165980
+        },
+        {
+          "word": "a",
+          "start_ms": 165980,
+          "end_ms": 166240
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 166240,
+          "end_ms": 166620
+        },
+        {
+          "word": "upside-down",
+          "start_ms": 166620,
+          "end_ms": 167840
+        },
+        {
+          "word": "hook,",
+          "start_ms": 167840,
+          "end_ms": 168240
+        },
+        {
+          "word": "pushing",
+          "start_ms": 169120,
+          "end_ms": 169380
+        },
+        {
+          "word": "its",
+          "start_ms": 169380,
+          "end_ms": 169640
+        },
+        {
+          "word": "curved",
+          "start_ms": 169640,
+          "end_ms": 169960
+        },
+        {
+          "word": "back",
+          "start_ms": 169960,
+          "end_ms": 170600
+        },
+        {
+          "word": "through",
+          "start_ms": 170600,
+          "end_ms": 171200
+        },
+        {
+          "word": "the",
+          "start_ms": 171200,
+          "end_ms": 171340
+        },
+        {
+          "word": "dirt",
+          "start_ms": 171340,
+          "end_ms": 171560
+        },
+        {
+          "word": "first",
+          "start_ms": 171560,
+          "end_ms": 171900
+        },
+        {
+          "word": "like",
+          "start_ms": 171900,
+          "end_ms": 172700
+        },
+        {
+          "word": "a",
+          "start_ms": 172700,
+          "end_ms": 172880
+        },
+        {
+          "word": "tiny",
+          "start_ms": 172880,
+          "end_ms": 173160
+        },
+        {
+          "word": "green",
+          "start_ms": 173160,
+          "end_ms": 173560
+        },
+        {
+          "word": "shoulder",
+          "start_ms": 173560,
+          "end_ms": 174240
+        },
+        {
+          "word": "clearing",
+          "start_ms": 174240,
+          "end_ms": 174620
+        },
+        {
+          "word": "the",
+          "start_ms": 174620,
+          "end_ms": 174960
+        },
+        {
+          "word": "way.",
+          "start_ms": 174960,
+          "end_ms": 175260
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Only after bursting into open air does the hook straighten proudly upright.",
+      "start_ms": 176600,
+      "end_ms": 183110,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 176600,
+          "end_ms": 176820
+        },
+        {
+          "word": "after",
+          "start_ms": 176820,
+          "end_ms": 177220
+        },
+        {
+          "word": "bursting",
+          "start_ms": 177260,
+          "end_ms": 177720
+        },
+        {
+          "word": "into",
+          "start_ms": 177720,
+          "end_ms": 178280
+        },
+        {
+          "word": "open",
+          "start_ms": 178280,
+          "end_ms": 178640
+        },
+        {
+          "word": "air",
+          "start_ms": 178640,
+          "end_ms": 178920
+        },
+        {
+          "word": "does",
+          "start_ms": 179540,
+          "end_ms": 179640
+        },
+        {
+          "word": "the",
+          "start_ms": 179640,
+          "end_ms": 179820
+        },
+        {
+          "word": "hook",
+          "start_ms": 179820,
+          "end_ms": 180040
+        },
+        {
+          "word": "straighten",
+          "start_ms": 180040,
+          "end_ms": 181080
+        },
+        {
+          "word": "proudly",
+          "start_ms": 181080,
+          "end_ms": 181660
+        },
+        {
+          "word": "upright.",
+          "start_ms": 181660,
+          "end_ms": 183110
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Then comes the big handover.",
+      "start_ms": 183920,
+      "end_ms": 185530,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 183920,
+          "end_ms": 184040
+        },
+        {
+          "word": "comes",
+          "start_ms": 184040,
+          "end_ms": 184340
+        },
+        {
+          "word": "the",
+          "start_ms": 184340,
+          "end_ms": 184640
+        },
+        {
+          "word": "big",
+          "start_ms": 184640,
+          "end_ms": 184780
+        },
+        {
+          "word": "handover.",
+          "start_ms": 184780,
+          "end_ms": 185530
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Once the stem stands tall in daylight, the wrinkled cotyledons open slightly and two bright, heart-shaped true leaves unfurl between them.",
+      "start_ms": 186240,
+      "end_ms": 198600,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 186240,
+          "end_ms": 186300
+        },
+        {
+          "word": "the",
+          "start_ms": 186300,
+          "end_ms": 186540
+        },
+        {
+          "word": "stem",
+          "start_ms": 186540,
+          "end_ms": 186820
+        },
+        {
+          "word": "stands",
+          "start_ms": 186820,
+          "end_ms": 187380
+        },
+        {
+          "word": "tall",
+          "start_ms": 187380,
+          "end_ms": 187700
+        },
+        {
+          "word": "in",
+          "start_ms": 187700,
+          "end_ms": 188060
+        },
+        {
+          "word": "daylight,",
+          "start_ms": 188060,
+          "end_ms": 188640
+        },
+        {
+          "word": "the",
+          "start_ms": 189360,
+          "end_ms": 189380
+        },
+        {
+          "word": "wrinkled",
+          "start_ms": 189380,
+          "end_ms": 189840
+        },
+        {
+          "word": "cotyledons",
+          "start_ms": 189840,
+          "end_ms": 190820
+        },
+        {
+          "word": "open",
+          "start_ms": 190820,
+          "end_ms": 191160
+        },
+        {
+          "word": "slightly",
+          "start_ms": 191160,
+          "end_ms": 191820
+        },
+        {
+          "word": "and",
+          "start_ms": 191820,
+          "end_ms": 192740
+        },
+        {
+          "word": "two",
+          "start_ms": 192740,
+          "end_ms": 193020
+        },
+        {
+          "word": "bright,",
+          "start_ms": 193020,
+          "end_ms": 194200
+        },
+        {
+          "word": "heart-shaped",
+          "start_ms": 194220,
+          "end_ms": 194640
+        },
+        {
+          "word": "true",
+          "start_ms": 194640,
+          "end_ms": 195240
+        },
+        {
+          "word": "leaves",
+          "start_ms": 195240,
+          "end_ms": 195620
+        },
+        {
+          "word": "unfurl",
+          "start_ms": 195620,
+          "end_ms": 196660
+        },
+        {
+          "word": "between",
+          "start_ms": 196660,
+          "end_ms": 197100
+        },
+        {
+          "word": "them.",
+          "start_ms": 197100,
+          "end_ms": 198600
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "Sunlight hits the green chlorophyll inside those leaves, air enters through microscopic pores underneath, water rises from the roots, and photosynthesis switches on—meaning the young bean plant can finally cook its own sugar from pure light, water, and carbon dioxide.",
+      "start_ms": 198700,
+      "end_ms": 219270,
+      "words": [
+        {
+          "word": "Sunlight",
+          "start_ms": 198700,
+          "end_ms": 198920
+        },
+        {
+          "word": "hits",
+          "start_ms": 198920,
+          "end_ms": 199240
+        },
+        {
+          "word": "the",
+          "start_ms": 199240,
+          "end_ms": 199540
+        },
+        {
+          "word": "green",
+          "start_ms": 199540,
+          "end_ms": 199780
+        },
+        {
+          "word": "chlorophyll",
+          "start_ms": 199780,
+          "end_ms": 200600
+        },
+        {
+          "word": "inside",
+          "start_ms": 200600,
+          "end_ms": 200780
+        },
+        {
+          "word": "those",
+          "start_ms": 200780,
+          "end_ms": 201320
+        },
+        {
+          "word": "leaves,",
+          "start_ms": 201320,
+          "end_ms": 201960
+        },
+        {
+          "word": "air",
+          "start_ms": 202560,
+          "end_ms": 202820
+        },
+        {
+          "word": "enters",
+          "start_ms": 202820,
+          "end_ms": 203420
+        },
+        {
+          "word": "through",
+          "start_ms": 203420,
+          "end_ms": 203760
+        },
+        {
+          "word": "microscopic",
+          "start_ms": 203760,
+          "end_ms": 204180
+        },
+        {
+          "word": "pores",
+          "start_ms": 204180,
+          "end_ms": 205000
+        },
+        {
+          "word": "underneath,",
+          "start_ms": 205000,
+          "end_ms": 205740
+        },
+        {
+          "word": "water",
+          "start_ms": 206660,
+          "end_ms": 206980
+        },
+        {
+          "word": "rises",
+          "start_ms": 206980,
+          "end_ms": 207480
+        },
+        {
+          "word": "from",
+          "start_ms": 207480,
+          "end_ms": 207800
+        },
+        {
+          "word": "the",
+          "start_ms": 207800,
+          "end_ms": 207960
+        },
+        {
+          "word": "roots,",
+          "start_ms": 207960,
+          "end_ms": 208260
+        },
+        {
+          "word": "and",
+          "start_ms": 209060,
+          "end_ms": 209100
+        },
+        {
+          "word": "photosynthesis",
+          "start_ms": 209100,
+          "end_ms": 209920
+        },
+        {
+          "word": "switches",
+          "start_ms": 209920,
+          "end_ms": 210660
+        },
+        {
+          "word": "on—meaning",
+          "start_ms": 210660,
+          "end_ms": 211980
+        },
+        {
+          "word": "the",
+          "start_ms": 211980,
+          "end_ms": 212280
+        },
+        {
+          "word": "young",
+          "start_ms": 212280,
+          "end_ms": 212480
+        },
+        {
+          "word": "bean",
+          "start_ms": 212480,
+          "end_ms": 212740
+        },
+        {
+          "word": "plant",
+          "start_ms": 212740,
+          "end_ms": 213200
+        },
+        {
+          "word": "can",
+          "start_ms": 213200,
+          "end_ms": 213480
+        },
+        {
+          "word": "finally",
+          "start_ms": 213480,
+          "end_ms": 213980
+        },
+        {
+          "word": "cook",
+          "start_ms": 213980,
+          "end_ms": 214400
+        },
+        {
+          "word": "its",
+          "start_ms": 214400,
+          "end_ms": 214660
+        },
+        {
+          "word": "own",
+          "start_ms": 214780,
+          "end_ms": 214900
+        },
+        {
+          "word": "sugar",
+          "start_ms": 214900,
+          "end_ms": 215300
+        },
+        {
+          "word": "from",
+          "start_ms": 215840,
+          "end_ms": 215940
+        },
+        {
+          "word": "pure",
+          "start_ms": 215940,
+          "end_ms": 216280
+        },
+        {
+          "word": "light,",
+          "start_ms": 216280,
+          "end_ms": 216760
+        },
+        {
+          "word": "water,",
+          "start_ms": 217260,
+          "end_ms": 218180
+        },
+        {
+          "word": "and",
+          "start_ms": 218180,
+          "end_ms": 218240
+        },
+        {
+          "word": "carbon",
+          "start_ms": 218240,
+          "end_ms": 218420
+        },
+        {
+          "word": "dioxide.",
+          "start_ms": 218420,
+          "end_ms": 219270
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Its mission complete, the original seed's packed lunch shrivels softly and drops away, while the stem climbs higher week by week—sending out slender twisting tendrils that sweep slowly through the air until they touch a bamboo cane or garden fence, coiling tight like tiny springs to haul the vine toward the sun.",
+      "start_ms": 220280,
+      "end_ms": 244100,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 220280,
+          "end_ms": 220320
+        },
+        {
+          "word": "mission",
+          "start_ms": 220320,
+          "end_ms": 220680
+        },
+        {
+          "word": "complete,",
+          "start_ms": 220680,
+          "end_ms": 221340
+        },
+        {
+          "word": "the",
+          "start_ms": 221920,
+          "end_ms": 222020
+        },
+        {
+          "word": "original",
+          "start_ms": 222020,
+          "end_ms": 222380
+        },
+        {
+          "word": "seed's",
+          "start_ms": 222380,
+          "end_ms": 223120
+        },
+        {
+          "word": "packed",
+          "start_ms": 223260,
+          "end_ms": 223440
+        },
+        {
+          "word": "lunch",
+          "start_ms": 223440,
+          "end_ms": 223860
+        },
+        {
+          "word": "shrivels",
+          "start_ms": 223860,
+          "end_ms": 225020
+        },
+        {
+          "word": "softly",
+          "start_ms": 225020,
+          "end_ms": 225300
+        },
+        {
+          "word": "and",
+          "start_ms": 225300,
+          "end_ms": 226040
+        },
+        {
+          "word": "drops",
+          "start_ms": 226040,
+          "end_ms": 226240
+        },
+        {
+          "word": "away,",
+          "start_ms": 226240,
+          "end_ms": 226680
+        },
+        {
+          "word": "while",
+          "start_ms": 227360,
+          "end_ms": 227460
+        },
+        {
+          "word": "the",
+          "start_ms": 227460,
+          "end_ms": 227620
+        },
+        {
+          "word": "stem",
+          "start_ms": 227620,
+          "end_ms": 228000
+        },
+        {
+          "word": "climbs",
+          "start_ms": 228000,
+          "end_ms": 228380
+        },
+        {
+          "word": "higher",
+          "start_ms": 228400,
+          "end_ms": 229000
+        },
+        {
+          "word": "week",
+          "start_ms": 229000,
+          "end_ms": 229560
+        },
+        {
+          "word": "by",
+          "start_ms": 229560,
+          "end_ms": 229940
+        },
+        {
+          "word": "week—sending",
+          "start_ms": 229940,
+          "end_ms": 230890
+        },
+        {
+          "word": "out",
+          "start_ms": 231360,
+          "end_ms": 231660
+        },
+        {
+          "word": "slender",
+          "start_ms": 231660,
+          "end_ms": 232040
+        },
+        {
+          "word": "twisting",
+          "start_ms": 232040,
+          "end_ms": 232960
+        },
+        {
+          "word": "tendrils",
+          "start_ms": 232960,
+          "end_ms": 233580
+        },
+        {
+          "word": "that",
+          "start_ms": 233580,
+          "end_ms": 234100
+        },
+        {
+          "word": "sweep",
+          "start_ms": 234100,
+          "end_ms": 234340
+        },
+        {
+          "word": "slowly",
+          "start_ms": 234340,
+          "end_ms": 234800
+        },
+        {
+          "word": "through",
+          "start_ms": 234800,
+          "end_ms": 235240
+        },
+        {
+          "word": "the",
+          "start_ms": 235240,
+          "end_ms": 235360
+        },
+        {
+          "word": "air",
+          "start_ms": 235360,
+          "end_ms": 235660
+        },
+        {
+          "word": "until",
+          "start_ms": 235660,
+          "end_ms": 236420
+        },
+        {
+          "word": "they",
+          "start_ms": 236420,
+          "end_ms": 236760
+        },
+        {
+          "word": "touch",
+          "start_ms": 236760,
+          "end_ms": 237020
+        },
+        {
+          "word": "a",
+          "start_ms": 237020,
+          "end_ms": 237280
+        },
+        {
+          "word": "bamboo",
+          "start_ms": 237280,
+          "end_ms": 237520
+        },
+        {
+          "word": "cane",
+          "start_ms": 237520,
+          "end_ms": 237940
+        },
+        {
+          "word": "or",
+          "start_ms": 238480,
+          "end_ms": 238500
+        },
+        {
+          "word": "garden",
+          "start_ms": 238480,
+          "end_ms": 238680
+        },
+        {
+          "word": "fence,",
+          "start_ms": 238680,
+          "end_ms": 239180
+        },
+        {
+          "word": "coiling",
+          "start_ms": 239980,
+          "end_ms": 240180
+        },
+        {
+          "word": "tight",
+          "start_ms": 240180,
+          "end_ms": 240540
+        },
+        {
+          "word": "like",
+          "start_ms": 240540,
+          "end_ms": 240980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 240980,
+          "end_ms": 241360
+        },
+        {
+          "word": "springs",
+          "start_ms": 241360,
+          "end_ms": 241800
+        },
+        {
+          "word": "to",
+          "start_ms": 242480,
+          "end_ms": 242580
+        },
+        {
+          "word": "haul",
+          "start_ms": 242580,
+          "end_ms": 242860
+        },
+        {
+          "word": "the",
+          "start_ms": 242860,
+          "end_ms": 243040
+        },
+        {
+          "word": "vine",
+          "start_ms": 243040,
+          "end_ms": 243300
+        },
+        {
+          "word": "toward",
+          "start_ms": 243300,
+          "end_ms": 243540
+        },
+        {
+          "word": "the",
+          "start_ms": 243540,
+          "end_ms": 243720
+        },
+        {
+          "word": "sun.",
+          "start_ms": 243720,
+          "end_ms": 244100
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "Beneath the soil, meanwhile, beans perform one of nature's most generous hidden tricks.",
+      "start_ms": 245080,
+      "end_ms": 250760,
+      "words": [
+        {
+          "word": "Beneath",
+          "start_ms": 245080,
+          "end_ms": 245380
+        },
+        {
+          "word": "the",
+          "start_ms": 245380,
+          "end_ms": 245480
+        },
+        {
+          "word": "soil,",
+          "start_ms": 245480,
+          "end_ms": 245820
+        },
+        {
+          "word": "meanwhile,",
+          "start_ms": 246180,
+          "end_ms": 246700
+        },
+        {
+          "word": "beans",
+          "start_ms": 247180,
+          "end_ms": 247280
+        },
+        {
+          "word": "perform",
+          "start_ms": 247280,
+          "end_ms": 247660
+        },
+        {
+          "word": "one",
+          "start_ms": 247720,
+          "end_ms": 248100
+        },
+        {
+          "word": "of",
+          "start_ms": 248100,
+          "end_ms": 248220
+        },
+        {
+          "word": "nature's",
+          "start_ms": 248220,
+          "end_ms": 248780
+        },
+        {
+          "word": "most",
+          "start_ms": 248780,
+          "end_ms": 248940
+        },
+        {
+          "word": "generous",
+          "start_ms": 248940,
+          "end_ms": 249400
+        },
+        {
+          "word": "hidden",
+          "start_ms": 249400,
+          "end_ms": 250040
+        },
+        {
+          "word": "tricks.",
+          "start_ms": 250040,
+          "end_ms": 250760
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Small bumpy nodules grow along their roots, housing friendly soil bacteria that pull nitrogen gas straight out of the air and convert it into natural fertiliser—enriching the garden bed not only for the bean plant itself, but for next season's crops too.",
+      "start_ms": 251460,
+      "end_ms": 269120,
+      "words": [
+        {
+          "word": "Small",
+          "start_ms": 251460,
+          "end_ms": 251800
+        },
+        {
+          "word": "bumpy",
+          "start_ms": 251800,
+          "end_ms": 252380
+        },
+        {
+          "word": "nodules",
+          "start_ms": 252380,
+          "end_ms": 252920
+        },
+        {
+          "word": "grow",
+          "start_ms": 252940,
+          "end_ms": 253260
+        },
+        {
+          "word": "along",
+          "start_ms": 253260,
+          "end_ms": 253640
+        },
+        {
+          "word": "their",
+          "start_ms": 253640,
+          "end_ms": 253900
+        },
+        {
+          "word": "roots,",
+          "start_ms": 253900,
+          "end_ms": 254440
+        },
+        {
+          "word": "housing",
+          "start_ms": 255020,
+          "end_ms": 255220
+        },
+        {
+          "word": "friendly",
+          "start_ms": 255220,
+          "end_ms": 255560
+        },
+        {
+          "word": "soil",
+          "start_ms": 255560,
+          "end_ms": 256020
+        },
+        {
+          "word": "bacteria",
+          "start_ms": 256020,
+          "end_ms": 256380
+        },
+        {
+          "word": "that",
+          "start_ms": 256500,
+          "end_ms": 257280
+        },
+        {
+          "word": "pull",
+          "start_ms": 257280,
+          "end_ms": 257560
+        },
+        {
+          "word": "nitrogen",
+          "start_ms": 257560,
+          "end_ms": 258040
+        },
+        {
+          "word": "gas",
+          "start_ms": 258060,
+          "end_ms": 258560
+        },
+        {
+          "word": "straight",
+          "start_ms": 258560,
+          "end_ms": 259100
+        },
+        {
+          "word": "out",
+          "start_ms": 259120,
+          "end_ms": 259480
+        },
+        {
+          "word": "of",
+          "start_ms": 259480,
+          "end_ms": 259600
+        },
+        {
+          "word": "the",
+          "start_ms": 259600,
+          "end_ms": 259720
+        },
+        {
+          "word": "air",
+          "start_ms": 259720,
+          "end_ms": 260020
+        },
+        {
+          "word": "and",
+          "start_ms": 260020,
+          "end_ms": 260620
+        },
+        {
+          "word": "convert",
+          "start_ms": 260620,
+          "end_ms": 260960
+        },
+        {
+          "word": "it",
+          "start_ms": 260960,
+          "end_ms": 261200
+        },
+        {
+          "word": "into",
+          "start_ms": 261200,
+          "end_ms": 261500
+        },
+        {
+          "word": "natural",
+          "start_ms": 261500,
+          "end_ms": 261840
+        },
+        {
+          "word": "fertiliser—enriching",
+          "start_ms": 261840,
+          "end_ms": 262690
+        },
+        {
+          "word": "the",
+          "start_ms": 263840,
+          "end_ms": 263980
+        },
+        {
+          "word": "garden",
+          "start_ms": 263980,
+          "end_ms": 264220
+        },
+        {
+          "word": "bed",
+          "start_ms": 264220,
+          "end_ms": 264540
+        },
+        {
+          "word": "not",
+          "start_ms": 264540,
+          "end_ms": 265140
+        },
+        {
+          "word": "only",
+          "start_ms": 265140,
+          "end_ms": 265360
+        },
+        {
+          "word": "for",
+          "start_ms": 265360,
+          "end_ms": 265640
+        },
+        {
+          "word": "the",
+          "start_ms": 265640,
+          "end_ms": 265780
+        },
+        {
+          "word": "bean",
+          "start_ms": 265780,
+          "end_ms": 266000
+        },
+        {
+          "word": "plant",
+          "start_ms": 266000,
+          "end_ms": 266280
+        },
+        {
+          "word": "itself,",
+          "start_ms": 266280,
+          "end_ms": 266940
+        },
+        {
+          "word": "but",
+          "start_ms": 267500,
+          "end_ms": 267600
+        },
+        {
+          "word": "for",
+          "start_ms": 267600,
+          "end_ms": 267820
+        },
+        {
+          "word": "next",
+          "start_ms": 267820,
+          "end_ms": 267960
+        },
+        {
+          "word": "season's",
+          "start_ms": 268360,
+          "end_ms": 268520
+        },
+        {
+          "word": "crops",
+          "start_ms": 268520,
+          "end_ms": 268700
+        },
+        {
+          "word": "too.",
+          "start_ms": 268700,
+          "end_ms": 269120
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 11,
+      "text": "Try sprouting two or three dried beans inside a clear glass jar lined with damp kitchen paper beside a sunny window.",
+      "start_ms": 270180,
+      "end_ms": 277360,
+      "words": [
+        {
+          "word": "Try",
+          "start_ms": 270180,
+          "end_ms": 270220
+        },
+        {
+          "word": "sprouting",
+          "start_ms": 270220,
+          "end_ms": 270860
+        },
+        {
+          "word": "two",
+          "start_ms": 270860,
+          "end_ms": 271220
+        },
+        {
+          "word": "or",
+          "start_ms": 271220,
+          "end_ms": 271460
+        },
+        {
+          "word": "three",
+          "start_ms": 271460,
+          "end_ms": 271760
+        },
+        {
+          "word": "dried",
+          "start_ms": 271760,
+          "end_ms": 271980
+        },
+        {
+          "word": "beans",
+          "start_ms": 271980,
+          "end_ms": 272360
+        },
+        {
+          "word": "inside",
+          "start_ms": 272360,
+          "end_ms": 272920
+        },
+        {
+          "word": "a",
+          "start_ms": 272920,
+          "end_ms": 273100
+        },
+        {
+          "word": "clear",
+          "start_ms": 273100,
+          "end_ms": 273340
+        },
+        {
+          "word": "glass",
+          "start_ms": 273340,
+          "end_ms": 273680
+        },
+        {
+          "word": "jar",
+          "start_ms": 273680,
+          "end_ms": 274000
+        },
+        {
+          "word": "lined",
+          "start_ms": 274000,
+          "end_ms": 274560
+        },
+        {
+          "word": "with",
+          "start_ms": 274560,
+          "end_ms": 274840
+        },
+        {
+          "word": "damp",
+          "start_ms": 274840,
+          "end_ms": 275080
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 275080,
+          "end_ms": 275480
+        },
+        {
+          "word": "paper",
+          "start_ms": 275480,
+          "end_ms": 275860
+        },
+        {
+          "word": "beside",
+          "start_ms": 275860,
+          "end_ms": 276420
+        },
+        {
+          "word": "a",
+          "start_ms": 276420,
+          "end_ms": 276700
+        },
+        {
+          "word": "sunny",
+          "start_ms": 276700,
+          "end_ms": 276860
+        },
+        {
+          "word": "window.",
+          "start_ms": 276860,
+          "end_ms": 277360
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "Watching the pale root curl downward, the green hook arch upward, and the first heart-shaped leaves open day by day turns basic botany into living magic right on your windowsill.",
+      "start_ms": 278160,
+      "end_ms": 292570,
+      "words": [
+        {
+          "word": "Watching",
+          "start_ms": 278160,
+          "end_ms": 278500
+        },
+        {
+          "word": "the",
+          "start_ms": 278500,
+          "end_ms": 278760
+        },
+        {
+          "word": "pale",
+          "start_ms": 278760,
+          "end_ms": 279000
+        },
+        {
+          "word": "root",
+          "start_ms": 279000,
+          "end_ms": 279520
+        },
+        {
+          "word": "curl",
+          "start_ms": 279520,
+          "end_ms": 279880
+        },
+        {
+          "word": "downward,",
+          "start_ms": 279880,
+          "end_ms": 280780
+        },
+        {
+          "word": "the",
+          "start_ms": 281300,
+          "end_ms": 281320
+        },
+        {
+          "word": "green",
+          "start_ms": 281300,
+          "end_ms": 281560
+        },
+        {
+          "word": "hook",
+          "start_ms": 281560,
+          "end_ms": 281960
+        },
+        {
+          "word": "arch",
+          "start_ms": 281960,
+          "end_ms": 282440
+        },
+        {
+          "word": "upward,",
+          "start_ms": 282440,
+          "end_ms": 283240
+        },
+        {
+          "word": "and",
+          "start_ms": 283640,
+          "end_ms": 283700
+        },
+        {
+          "word": "the",
+          "start_ms": 283700,
+          "end_ms": 283800
+        },
+        {
+          "word": "first",
+          "start_ms": 283800,
+          "end_ms": 284100
+        },
+        {
+          "word": "heart-shaped",
+          "start_ms": 284100,
+          "end_ms": 284980
+        },
+        {
+          "word": "leaves",
+          "start_ms": 284980,
+          "end_ms": 285360
+        },
+        {
+          "word": "open",
+          "start_ms": 285360,
+          "end_ms": 286100
+        },
+        {
+          "word": "day",
+          "start_ms": 286100,
+          "end_ms": 286560
+        },
+        {
+          "word": "by",
+          "start_ms": 286560,
+          "end_ms": 286760
+        },
+        {
+          "word": "day",
+          "start_ms": 286760,
+          "end_ms": 287060
+        },
+        {
+          "word": "turns",
+          "start_ms": 287060,
+          "end_ms": 287840
+        },
+        {
+          "word": "basic",
+          "start_ms": 287840,
+          "end_ms": 288260
+        },
+        {
+          "word": "botany",
+          "start_ms": 288260,
+          "end_ms": 288940
+        },
+        {
+          "word": "into",
+          "start_ms": 288940,
+          "end_ms": 289460
+        },
+        {
+          "word": "living",
+          "start_ms": 289460,
+          "end_ms": 289920
+        },
+        {
+          "word": "magic",
+          "start_ms": 289920,
+          "end_ms": 290320
+        },
+        {
+          "word": "right",
+          "start_ms": 290320,
+          "end_ms": 291000
+        },
+        {
+          "word": "on",
+          "start_ms": 291000,
+          "end_ms": 291320
+        },
+        {
+          "word": "your",
+          "start_ms": 291320,
+          "end_ms": 291420
+        },
+        {
+          "word": "windowsill.",
+          "start_ms": 291420,
+          "end_ms": 292570
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 12,
+      "text": "Roughly two months after planting, delicate white or purple blossoms open along the vine, pollinate neatly, and swell into crisp green pods packed with shiny new beans.",
+      "start_ms": 292840,
+      "end_ms": 304720,
+      "words": [
+        {
+          "word": "Roughly",
+          "start_ms": 292840,
+          "end_ms": 293180
+        },
+        {
+          "word": "two",
+          "start_ms": 293180,
+          "end_ms": 293400
+        },
+        {
+          "word": "months",
+          "start_ms": 293400,
+          "end_ms": 293680
+        },
+        {
+          "word": "after",
+          "start_ms": 293680,
+          "end_ms": 294020
+        },
+        {
+          "word": "planting,",
+          "start_ms": 294020,
+          "end_ms": 294720
+        },
+        {
+          "word": "delicate",
+          "start_ms": 295220,
+          "end_ms": 295600
+        },
+        {
+          "word": "white",
+          "start_ms": 295600,
+          "end_ms": 295920
+        },
+        {
+          "word": "or",
+          "start_ms": 295920,
+          "end_ms": 296260
+        },
+        {
+          "word": "purple",
+          "start_ms": 296260,
+          "end_ms": 296540
+        },
+        {
+          "word": "blossoms",
+          "start_ms": 296540,
+          "end_ms": 297340
+        },
+        {
+          "word": "open",
+          "start_ms": 297340,
+          "end_ms": 297660
+        },
+        {
+          "word": "along",
+          "start_ms": 298120,
+          "end_ms": 298220
+        },
+        {
+          "word": "the",
+          "start_ms": 298220,
+          "end_ms": 298320
+        },
+        {
+          "word": "vine,",
+          "start_ms": 298320,
+          "end_ms": 298760
+        },
+        {
+          "word": "pollinate",
+          "start_ms": 299460,
+          "end_ms": 299760
+        },
+        {
+          "word": "neatly,",
+          "start_ms": 299760,
+          "end_ms": 300360
+        },
+        {
+          "word": "and",
+          "start_ms": 300740,
+          "end_ms": 300840
+        },
+        {
+          "word": "swell",
+          "start_ms": 300840,
+          "end_ms": 301140
+        },
+        {
+          "word": "into",
+          "start_ms": 301140,
+          "end_ms": 301520
+        },
+        {
+          "word": "crisp",
+          "start_ms": 301520,
+          "end_ms": 301940
+        },
+        {
+          "word": "green",
+          "start_ms": 301940,
+          "end_ms": 302420
+        },
+        {
+          "word": "pods",
+          "start_ms": 302420,
+          "end_ms": 302820
+        },
+        {
+          "word": "packed",
+          "start_ms": 302820,
+          "end_ms": 303600
+        },
+        {
+          "word": "with",
+          "start_ms": 303600,
+          "end_ms": 303960
+        },
+        {
+          "word": "shiny",
+          "start_ms": 303960,
+          "end_ms": 304260
+        },
+        {
+          "word": "new",
+          "start_ms": 304260,
+          "end_ms": 304620
+        },
+        {
+          "word": "beans.",
+          "start_ms": 304620,
+          "end_ms": 304720
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 12,
+      "text": "Leave a few pods to dry and rattle in the late-summer breeze, crack one open, and sitting right back in your palm are half a dozen polished little pebbles—quietly holding next spring's whole green forest inside.",
+      "start_ms": 305760,
+      "end_ms": 326160,
+      "words": [
+        {
+          "word": "Leave",
+          "start_ms": 305760,
+          "end_ms": 306040
+        },
+        {
+          "word": "a",
+          "start_ms": 306040,
+          "end_ms": 306280
+        },
+        {
+          "word": "few",
+          "start_ms": 306280,
+          "end_ms": 306620
+        },
+        {
+          "word": "pods",
+          "start_ms": 306620,
+          "end_ms": 307200
+        },
+        {
+          "word": "to",
+          "start_ms": 307200,
+          "end_ms": 307640
+        },
+        {
+          "word": "dry",
+          "start_ms": 307640,
+          "end_ms": 308040
+        },
+        {
+          "word": "and",
+          "start_ms": 308040,
+          "end_ms": 308740
+        },
+        {
+          "word": "rattle",
+          "start_ms": 308880,
+          "end_ms": 309180
+        },
+        {
+          "word": "in",
+          "start_ms": 309180,
+          "end_ms": 309580
+        },
+        {
+          "word": "the",
+          "start_ms": 309580,
+          "end_ms": 309720
+        },
+        {
+          "word": "late-summer",
+          "start_ms": 309720,
+          "end_ms": 310420
+        },
+        {
+          "word": "breeze,",
+          "start_ms": 310420,
+          "end_ms": 311420
+        },
+        {
+          "word": "crack",
+          "start_ms": 312220,
+          "end_ms": 312240
+        },
+        {
+          "word": "one",
+          "start_ms": 312220,
+          "end_ms": 312520
+        },
+        {
+          "word": "open,",
+          "start_ms": 312520,
+          "end_ms": 313140
+        },
+        {
+          "word": "and",
+          "start_ms": 313860,
+          "end_ms": 313980
+        },
+        {
+          "word": "sitting",
+          "start_ms": 313980,
+          "end_ms": 314320
+        },
+        {
+          "word": "right",
+          "start_ms": 314320,
+          "end_ms": 314880
+        },
+        {
+          "word": "back",
+          "start_ms": 314880,
+          "end_ms": 315260
+        },
+        {
+          "word": "in",
+          "start_ms": 315260,
+          "end_ms": 315560
+        },
+        {
+          "word": "your",
+          "start_ms": 315560,
+          "end_ms": 315700
+        },
+        {
+          "word": "palm",
+          "start_ms": 315700,
+          "end_ms": 315960
+        },
+        {
+          "word": "are",
+          "start_ms": 315960,
+          "end_ms": 316500
+        },
+        {
+          "word": "half",
+          "start_ms": 316500,
+          "end_ms": 317100
+        },
+        {
+          "word": "a",
+          "start_ms": 317100,
+          "end_ms": 317460
+        },
+        {
+          "word": "dozen",
+          "start_ms": 317460,
+          "end_ms": 317900
+        },
+        {
+          "word": "polished",
+          "start_ms": 317900,
+          "end_ms": 318800
+        },
+        {
+          "word": "little",
+          "start_ms": 318800,
+          "end_ms": 319300
+        },
+        {
+          "word": "pebbles—quietly",
+          "start_ms": 320090,
+          "end_ms": 321840
+        },
+        {
+          "word": "holding",
+          "start_ms": 321840,
+          "end_ms": 322180
+        },
+        {
+          "word": "next",
+          "start_ms": 322180,
+          "end_ms": 322880
+        },
+        {
+          "word": "spring's",
+          "start_ms": 322880,
+          "end_ms": 323860
+        },
+        {
+          "word": "whole",
+          "start_ms": 323860,
+          "end_ms": 324220
+        },
+        {
+          "word": "green",
+          "start_ms": 324220,
+          "end_ms": 325000
+        },
+        {
+          "word": "forest",
+          "start_ms": 325000,
+          "end_ms": 325500
+        },
+        {
+          "word": "inside.",
+          "start_ms": 325500,
+          "end_ms": 326160
+        }
+      ]
+    }
+  ]
+}

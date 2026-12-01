@@ -1,0 +1,4111 @@
+{
+  "article_id": "C07-27",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "785877bf6e2fe448a069ec4d23c6ac47913520e8e709c12959caa64ba3c401a7",
+  "duration_ms": 298630,
+  "input_lufs": -17.74,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 6,
+  "align_model": "base.en",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Is Seeing the Road Enough for a Self-Driving Car?",
+      "start_ms": 0,
+      "end_ms": 2550,
+      "words": [
+        {
+          "word": "Is",
+          "start_ms": 0,
+          "end_ms": 80
+        },
+        {
+          "word": "Seeing",
+          "start_ms": 80,
+          "end_ms": 300
+        },
+        {
+          "word": "the",
+          "start_ms": 300,
+          "end_ms": 520
+        },
+        {
+          "word": "Road",
+          "start_ms": 520,
+          "end_ms": 700
+        },
+        {
+          "word": "Enough",
+          "start_ms": 700,
+          "end_ms": 1060
+        },
+        {
+          "word": "for",
+          "start_ms": 1060,
+          "end_ms": 1340
+        },
+        {
+          "word": "a",
+          "start_ms": 1340,
+          "end_ms": 1440
+        },
+        {
+          "word": "Self-Driving",
+          "start_ms": 1440,
+          "end_ms": 2000
+        },
+        {
+          "word": "Car?",
+          "start_ms": 2000,
+          "end_ms": 2550
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Watch a demonstration video of a modern self-driving car gliding through sunny California streets, and its dashboard screen looks like pure science fiction: bright glowing boxes lock effortlessly onto every cyclist, traffic cone, stop sign, and lane stripe in real time.",
+      "start_ms": 3140,
+      "end_ms": 18880,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 3140,
+          "end_ms": 3180
+        },
+        {
+          "word": "a",
+          "start_ms": 3180,
+          "end_ms": 3300
+        },
+        {
+          "word": "demonstration",
+          "start_ms": 3300,
+          "end_ms": 3700
+        },
+        {
+          "word": "video",
+          "start_ms": 3700,
+          "end_ms": 4380
+        },
+        {
+          "word": "of",
+          "start_ms": 4380,
+          "end_ms": 4680
+        },
+        {
+          "word": "a",
+          "start_ms": 4680,
+          "end_ms": 4760
+        },
+        {
+          "word": "modern",
+          "start_ms": 4760,
+          "end_ms": 4960
+        },
+        {
+          "word": "self-driving",
+          "start_ms": 4960,
+          "end_ms": 5580
+        },
+        {
+          "word": "car",
+          "start_ms": 5580,
+          "end_ms": 6000
+        },
+        {
+          "word": "gliding",
+          "start_ms": 6000,
+          "end_ms": 6460
+        },
+        {
+          "word": "through",
+          "start_ms": 6460,
+          "end_ms": 6740
+        },
+        {
+          "word": "sunny",
+          "start_ms": 6740,
+          "end_ms": 7020
+        },
+        {
+          "word": "California",
+          "start_ms": 7020,
+          "end_ms": 7600
+        },
+        {
+          "word": "streets,",
+          "start_ms": 7600,
+          "end_ms": 8120
+        },
+        {
+          "word": "and",
+          "start_ms": 8460,
+          "end_ms": 8560
+        },
+        {
+          "word": "its",
+          "start_ms": 8560,
+          "end_ms": 8660
+        },
+        {
+          "word": "dashboard",
+          "start_ms": 8660,
+          "end_ms": 8940
+        },
+        {
+          "word": "screen",
+          "start_ms": 8940,
+          "end_ms": 9480
+        },
+        {
+          "word": "looks",
+          "start_ms": 9480,
+          "end_ms": 9760
+        },
+        {
+          "word": "like",
+          "start_ms": 9760,
+          "end_ms": 9980
+        },
+        {
+          "word": "pure",
+          "start_ms": 10140,
+          "end_ms": 10240
+        },
+        {
+          "word": "science",
+          "start_ms": 10240,
+          "end_ms": 10640
+        },
+        {
+          "word": "fiction:",
+          "start_ms": 10640,
+          "end_ms": 11100
+        },
+        {
+          "word": "bright",
+          "start_ms": 11740,
+          "end_ms": 11920
+        },
+        {
+          "word": "glowing",
+          "start_ms": 11920,
+          "end_ms": 12280
+        },
+        {
+          "word": "boxes",
+          "start_ms": 12280,
+          "end_ms": 13080
+        },
+        {
+          "word": "lock",
+          "start_ms": 13080,
+          "end_ms": 13460
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 13460,
+          "end_ms": 13900
+        },
+        {
+          "word": "onto",
+          "start_ms": 13900,
+          "end_ms": 14360
+        },
+        {
+          "word": "every",
+          "start_ms": 14360,
+          "end_ms": 14660
+        },
+        {
+          "word": "cyclist,",
+          "start_ms": 14660,
+          "end_ms": 15380
+        },
+        {
+          "word": "traffic",
+          "start_ms": 15900,
+          "end_ms": 16000
+        },
+        {
+          "word": "cone,",
+          "start_ms": 16000,
+          "end_ms": 16700
+        },
+        {
+          "word": "stop",
+          "start_ms": 16700,
+          "end_ms": 16780
+        },
+        {
+          "word": "sign,",
+          "start_ms": 16780,
+          "end_ms": 17380
+        },
+        {
+          "word": "and",
+          "start_ms": 17380,
+          "end_ms": 17440
+        },
+        {
+          "word": "lane",
+          "start_ms": 17440,
+          "end_ms": 17660
+        },
+        {
+          "word": "stripe",
+          "start_ms": 17660,
+          "end_ms": 17980
+        },
+        {
+          "word": "in",
+          "start_ms": 17980,
+          "end_ms": 18260
+        },
+        {
+          "word": "real",
+          "start_ms": 18260,
+          "end_ms": 18440
+        },
+        {
+          "word": "time.",
+          "start_ms": 18440,
+          "end_ms": 18880
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Seeing that crisp digital vision, many observers assume the hard work is basically finished.",
+      "start_ms": 19660,
+      "end_ms": 24240,
+      "words": [
+        {
+          "word": "Seeing",
+          "start_ms": 19660,
+          "end_ms": 19800
+        },
+        {
+          "word": "that",
+          "start_ms": 19800,
+          "end_ms": 19960
+        },
+        {
+          "word": "crisp",
+          "start_ms": 19960,
+          "end_ms": 20280
+        },
+        {
+          "word": "digital",
+          "start_ms": 20280,
+          "end_ms": 20780
+        },
+        {
+          "word": "vision,",
+          "start_ms": 20780,
+          "end_ms": 21280
+        },
+        {
+          "word": "many",
+          "start_ms": 21720,
+          "end_ms": 21900
+        },
+        {
+          "word": "observers",
+          "start_ms": 21900,
+          "end_ms": 22100
+        },
+        {
+          "word": "assume",
+          "start_ms": 22100,
+          "end_ms": 22540
+        },
+        {
+          "word": "the",
+          "start_ms": 22540,
+          "end_ms": 22700
+        },
+        {
+          "word": "hard",
+          "start_ms": 22700,
+          "end_ms": 22900
+        },
+        {
+          "word": "work",
+          "start_ms": 22900,
+          "end_ms": 23160
+        },
+        {
+          "word": "is",
+          "start_ms": 23160,
+          "end_ms": 23340
+        },
+        {
+          "word": "basically",
+          "start_ms": 23340,
+          "end_ms": 23740
+        },
+        {
+          "word": "finished.",
+          "start_ms": 23740,
+          "end_ms": 24240
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "After all, if a car sees everything around it better than a human with two eyes, what else could possibly be difficult?",
+      "start_ms": 25040,
+      "end_ms": 30960,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 25040,
+          "end_ms": 25180
+        },
+        {
+          "word": "all,",
+          "start_ms": 25180,
+          "end_ms": 25560
+        },
+        {
+          "word": "if",
+          "start_ms": 25600,
+          "end_ms": 25700
+        },
+        {
+          "word": "a",
+          "start_ms": 25700,
+          "end_ms": 25740
+        },
+        {
+          "word": "car",
+          "start_ms": 25740,
+          "end_ms": 25980
+        },
+        {
+          "word": "sees",
+          "start_ms": 25980,
+          "end_ms": 26300
+        },
+        {
+          "word": "everything",
+          "start_ms": 26300,
+          "end_ms": 26760
+        },
+        {
+          "word": "around",
+          "start_ms": 26760,
+          "end_ms": 27160
+        },
+        {
+          "word": "it",
+          "start_ms": 27160,
+          "end_ms": 27340
+        },
+        {
+          "word": "better",
+          "start_ms": 27340,
+          "end_ms": 27580
+        },
+        {
+          "word": "than",
+          "start_ms": 27580,
+          "end_ms": 27840
+        },
+        {
+          "word": "a",
+          "start_ms": 27840,
+          "end_ms": 27920
+        },
+        {
+          "word": "human",
+          "start_ms": 27920,
+          "end_ms": 28180
+        },
+        {
+          "word": "with",
+          "start_ms": 28180,
+          "end_ms": 28340
+        },
+        {
+          "word": "two",
+          "start_ms": 28340,
+          "end_ms": 28480
+        },
+        {
+          "word": "eyes,",
+          "start_ms": 28480,
+          "end_ms": 28900
+        },
+        {
+          "word": "what",
+          "start_ms": 29400,
+          "end_ms": 29420
+        },
+        {
+          "word": "else",
+          "start_ms": 29420,
+          "end_ms": 29640
+        },
+        {
+          "word": "could",
+          "start_ms": 29640,
+          "end_ms": 29840
+        },
+        {
+          "word": "possibly",
+          "start_ms": 30100,
+          "end_ms": 30260
+        },
+        {
+          "word": "be",
+          "start_ms": 30260,
+          "end_ms": 30640
+        },
+        {
+          "word": "difficult?",
+          "start_ms": 30640,
+          "end_ms": 30960
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Ask any robotics engineer building autonomous vehicles, however, and they will smile wryly: seeing the road is barely the first chapter.",
+      "start_ms": 32140,
+      "end_ms": 39480,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 32140,
+          "end_ms": 32340
+        },
+        {
+          "word": "any",
+          "start_ms": 32340,
+          "end_ms": 32600
+        },
+        {
+          "word": "robotics",
+          "start_ms": 32600,
+          "end_ms": 32960
+        },
+        {
+          "word": "engineer",
+          "start_ms": 32960,
+          "end_ms": 33420
+        },
+        {
+          "word": "building",
+          "start_ms": 33420,
+          "end_ms": 33740
+        },
+        {
+          "word": "autonomous",
+          "start_ms": 33740,
+          "end_ms": 34000
+        },
+        {
+          "word": "vehicles,",
+          "start_ms": 34000,
+          "end_ms": 34800
+        },
+        {
+          "word": "however,",
+          "start_ms": 35020,
+          "end_ms": 35120
+        },
+        {
+          "word": "and",
+          "start_ms": 35700,
+          "end_ms": 35800
+        },
+        {
+          "word": "they",
+          "start_ms": 35800,
+          "end_ms": 35900
+        },
+        {
+          "word": "will",
+          "start_ms": 35900,
+          "end_ms": 36000
+        },
+        {
+          "word": "smile",
+          "start_ms": 36000,
+          "end_ms": 36220
+        },
+        {
+          "word": "wryly:",
+          "start_ms": 36220,
+          "end_ms": 37400
+        },
+        {
+          "word": "seeing",
+          "start_ms": 37400,
+          "end_ms": 37460
+        },
+        {
+          "word": "the",
+          "start_ms": 37460,
+          "end_ms": 37640
+        },
+        {
+          "word": "road",
+          "start_ms": 37640,
+          "end_ms": 37880
+        },
+        {
+          "word": "is",
+          "start_ms": 37880,
+          "end_ms": 38100
+        },
+        {
+          "word": "barely",
+          "start_ms": 38100,
+          "end_ms": 38440
+        },
+        {
+          "word": "the",
+          "start_ms": 38440,
+          "end_ms": 38720
+        },
+        {
+          "word": "first",
+          "start_ms": 38720,
+          "end_ms": 38880
+        },
+        {
+          "word": "chapter.",
+          "start_ms": 38880,
+          "end_ms": 39480
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "The true test of driving begins after the cameras and lasers have already labelled every object in sight.",
+      "start_ms": 40020,
+      "end_ms": 45300,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40020,
+          "end_ms": 40040
+        },
+        {
+          "word": "true",
+          "start_ms": 40020,
+          "end_ms": 40180
+        },
+        {
+          "word": "test",
+          "start_ms": 40180,
+          "end_ms": 40500
+        },
+        {
+          "word": "of",
+          "start_ms": 40500,
+          "end_ms": 40760
+        },
+        {
+          "word": "driving",
+          "start_ms": 40760,
+          "end_ms": 41000
+        },
+        {
+          "word": "begins",
+          "start_ms": 41000,
+          "end_ms": 41400
+        },
+        {
+          "word": "after",
+          "start_ms": 41400,
+          "end_ms": 41820
+        },
+        {
+          "word": "the",
+          "start_ms": 41820,
+          "end_ms": 42100
+        },
+        {
+          "word": "cameras",
+          "start_ms": 42100,
+          "end_ms": 42380
+        },
+        {
+          "word": "and",
+          "start_ms": 42380,
+          "end_ms": 42620
+        },
+        {
+          "word": "lasers",
+          "start_ms": 42620,
+          "end_ms": 42920
+        },
+        {
+          "word": "have",
+          "start_ms": 42920,
+          "end_ms": 43200
+        },
+        {
+          "word": "already",
+          "start_ms": 43200,
+          "end_ms": 43560
+        },
+        {
+          "word": "labelled",
+          "start_ms": 43560,
+          "end_ms": 44000
+        },
+        {
+          "word": "every",
+          "start_ms": 44000,
+          "end_ms": 44440
+        },
+        {
+          "word": "object",
+          "start_ms": 44440,
+          "end_ms": 44780
+        },
+        {
+          "word": "in",
+          "start_ms": 44780,
+          "end_ms": 44980
+        },
+        {
+          "word": "sight.",
+          "start_ms": 44980,
+          "end_ms": 45300
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "First, even 'seeing' itself still hits nasty surprises in the messy real world.",
+      "start_ms": 46200,
+      "end_ms": 50840,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 46200,
+          "end_ms": 46520
+        },
+        {
+          "word": "even",
+          "start_ms": 46900,
+          "end_ms": 47060
+        },
+        {
+          "word": "'seeing'",
+          "start_ms": 47060,
+          "end_ms": 47660
+        },
+        {
+          "word": "itself",
+          "start_ms": 47740,
+          "end_ms": 48040
+        },
+        {
+          "word": "still",
+          "start_ms": 48040,
+          "end_ms": 48300
+        },
+        {
+          "word": "hits",
+          "start_ms": 48300,
+          "end_ms": 48560
+        },
+        {
+          "word": "nasty",
+          "start_ms": 48560,
+          "end_ms": 48800
+        },
+        {
+          "word": "surprises",
+          "start_ms": 48800,
+          "end_ms": 49540
+        },
+        {
+          "word": "in",
+          "start_ms": 49540,
+          "end_ms": 49900
+        },
+        {
+          "word": "the",
+          "start_ms": 49900,
+          "end_ms": 49980
+        },
+        {
+          "word": "messy",
+          "start_ms": 49980,
+          "end_ms": 50220
+        },
+        {
+          "word": "real",
+          "start_ms": 50220,
+          "end_ms": 50460
+        },
+        {
+          "word": "world.",
+          "start_ms": 50460,
+          "end_ms": 50840
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Cameras, radar, and spinning LiDAR lasers shine on dry, well-painted boulevards—yet heavy snow can bury lane markings completely, blinding glare from a low winter sun can wash out traffic lights, and thick mist or swirling fallen leaves can look eerily solid to laser beams.",
+      "start_ms": 51740,
+      "end_ms": 68910,
+      "words": [
+        {
+          "word": "Cameras,",
+          "start_ms": 51740,
+          "end_ms": 52420
+        },
+        {
+          "word": "radar,",
+          "start_ms": 52480,
+          "end_ms": 52980
+        },
+        {
+          "word": "and",
+          "start_ms": 53000,
+          "end_ms": 53020
+        },
+        {
+          "word": "spinning",
+          "start_ms": 53020,
+          "end_ms": 53380
+        },
+        {
+          "word": "LiDAR",
+          "start_ms": 53380,
+          "end_ms": 53960
+        },
+        {
+          "word": "lasers",
+          "start_ms": 53960,
+          "end_ms": 54240
+        },
+        {
+          "word": "shine",
+          "start_ms": 54240,
+          "end_ms": 54920
+        },
+        {
+          "word": "on",
+          "start_ms": 54920,
+          "end_ms": 55200
+        },
+        {
+          "word": "dry,",
+          "start_ms": 55200,
+          "end_ms": 55500
+        },
+        {
+          "word": "well-painted",
+          "start_ms": 56000,
+          "end_ms": 56360
+        },
+        {
+          "word": "boulevards—yet",
+          "start_ms": 56400,
+          "end_ms": 57480
+        },
+        {
+          "word": "heavy",
+          "start_ms": 57480,
+          "end_ms": 57840
+        },
+        {
+          "word": "snow",
+          "start_ms": 57840,
+          "end_ms": 58160
+        },
+        {
+          "word": "can",
+          "start_ms": 58160,
+          "end_ms": 58380
+        },
+        {
+          "word": "bury",
+          "start_ms": 58380,
+          "end_ms": 58620
+        },
+        {
+          "word": "lane",
+          "start_ms": 58620,
+          "end_ms": 58860
+        },
+        {
+          "word": "markings",
+          "start_ms": 58860,
+          "end_ms": 59080
+        },
+        {
+          "word": "completely,",
+          "start_ms": 59080,
+          "end_ms": 59680
+        },
+        {
+          "word": "blinding",
+          "start_ms": 60640,
+          "end_ms": 60660
+        },
+        {
+          "word": "glare",
+          "start_ms": 60640,
+          "end_ms": 61000
+        },
+        {
+          "word": "from",
+          "start_ms": 61000,
+          "end_ms": 61440
+        },
+        {
+          "word": "a",
+          "start_ms": 61440,
+          "end_ms": 61520
+        },
+        {
+          "word": "low",
+          "start_ms": 61520,
+          "end_ms": 61680
+        },
+        {
+          "word": "winter",
+          "start_ms": 61680,
+          "end_ms": 61900
+        },
+        {
+          "word": "sun",
+          "start_ms": 61900,
+          "end_ms": 62260
+        },
+        {
+          "word": "can",
+          "start_ms": 62260,
+          "end_ms": 62460
+        },
+        {
+          "word": "wash",
+          "start_ms": 62460,
+          "end_ms": 62680
+        },
+        {
+          "word": "out",
+          "start_ms": 62680,
+          "end_ms": 62920
+        },
+        {
+          "word": "traffic",
+          "start_ms": 62920,
+          "end_ms": 63180
+        },
+        {
+          "word": "lights,",
+          "start_ms": 63180,
+          "end_ms": 63680
+        },
+        {
+          "word": "and",
+          "start_ms": 64080,
+          "end_ms": 64180
+        },
+        {
+          "word": "thick",
+          "start_ms": 64180,
+          "end_ms": 64480
+        },
+        {
+          "word": "mist",
+          "start_ms": 64480,
+          "end_ms": 64820
+        },
+        {
+          "word": "or",
+          "start_ms": 64820,
+          "end_ms": 65180
+        },
+        {
+          "word": "swirling",
+          "start_ms": 65180,
+          "end_ms": 65760
+        },
+        {
+          "word": "fallen",
+          "start_ms": 65760,
+          "end_ms": 66120
+        },
+        {
+          "word": "leaves",
+          "start_ms": 66120,
+          "end_ms": 66480
+        },
+        {
+          "word": "can",
+          "start_ms": 66480,
+          "end_ms": 66780
+        },
+        {
+          "word": "look",
+          "start_ms": 66780,
+          "end_ms": 66920
+        },
+        {
+          "word": "eerily",
+          "start_ms": 66920,
+          "end_ms": 67440
+        },
+        {
+          "word": "solid",
+          "start_ms": 67440,
+          "end_ms": 67760
+        },
+        {
+          "word": "to",
+          "start_ms": 67760,
+          "end_ms": 68000
+        },
+        {
+          "word": "laser",
+          "start_ms": 68000,
+          "end_ms": 68160
+        },
+        {
+          "word": "beams.",
+          "start_ms": 68160,
+          "end_ms": 68910
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Human drivers handle a plastic grocery bag tumbling across a motorway in half a second because we know it is hollow and weightless; teaching software to distinguish a harmless blowing plastic bag from a solid concrete block without slamming on the brakes takes enormous real-world training.",
+      "start_ms": 69520,
+      "end_ms": 84660,
+      "words": [
+        {
+          "word": "Human",
+          "start_ms": 69520,
+          "end_ms": 69540
+        },
+        {
+          "word": "drivers",
+          "start_ms": 69520,
+          "end_ms": 69760
+        },
+        {
+          "word": "handle",
+          "start_ms": 69760,
+          "end_ms": 70200
+        },
+        {
+          "word": "a",
+          "start_ms": 70200,
+          "end_ms": 70440
+        },
+        {
+          "word": "plastic",
+          "start_ms": 70440,
+          "end_ms": 70880
+        },
+        {
+          "word": "grocery",
+          "start_ms": 70880,
+          "end_ms": 71220
+        },
+        {
+          "word": "bag",
+          "start_ms": 71220,
+          "end_ms": 71680
+        },
+        {
+          "word": "tumbling",
+          "start_ms": 71680,
+          "end_ms": 72040
+        },
+        {
+          "word": "across",
+          "start_ms": 72040,
+          "end_ms": 72380
+        },
+        {
+          "word": "a",
+          "start_ms": 72380,
+          "end_ms": 72560
+        },
+        {
+          "word": "motorway",
+          "start_ms": 72560,
+          "end_ms": 72960
+        },
+        {
+          "word": "in",
+          "start_ms": 72960,
+          "end_ms": 73140
+        },
+        {
+          "word": "half",
+          "start_ms": 73140,
+          "end_ms": 73340
+        },
+        {
+          "word": "a",
+          "start_ms": 73340,
+          "end_ms": 73500
+        },
+        {
+          "word": "second",
+          "start_ms": 73500,
+          "end_ms": 73780
+        },
+        {
+          "word": "because",
+          "start_ms": 74280,
+          "end_ms": 74400
+        },
+        {
+          "word": "we",
+          "start_ms": 74400,
+          "end_ms": 74520
+        },
+        {
+          "word": "know",
+          "start_ms": 74520,
+          "end_ms": 74700
+        },
+        {
+          "word": "it",
+          "start_ms": 74700,
+          "end_ms": 74800
+        },
+        {
+          "word": "is",
+          "start_ms": 74800,
+          "end_ms": 74920
+        },
+        {
+          "word": "hollow",
+          "start_ms": 74940,
+          "end_ms": 75160
+        },
+        {
+          "word": "and",
+          "start_ms": 75160,
+          "end_ms": 75400
+        },
+        {
+          "word": "weightless;",
+          "start_ms": 75400,
+          "end_ms": 76320
+        },
+        {
+          "word": "teaching",
+          "start_ms": 76580,
+          "end_ms": 76740
+        },
+        {
+          "word": "software",
+          "start_ms": 76740,
+          "end_ms": 77220
+        },
+        {
+          "word": "to",
+          "start_ms": 77220,
+          "end_ms": 77500
+        },
+        {
+          "word": "distinguish",
+          "start_ms": 77500,
+          "end_ms": 77820
+        },
+        {
+          "word": "a",
+          "start_ms": 77820,
+          "end_ms": 78060
+        },
+        {
+          "word": "harmless",
+          "start_ms": 78060,
+          "end_ms": 78380
+        },
+        {
+          "word": "blowing",
+          "start_ms": 78380,
+          "end_ms": 78720
+        },
+        {
+          "word": "plastic",
+          "start_ms": 78720,
+          "end_ms": 79200
+        },
+        {
+          "word": "bag",
+          "start_ms": 79200,
+          "end_ms": 79540
+        },
+        {
+          "word": "from",
+          "start_ms": 79940,
+          "end_ms": 80040
+        },
+        {
+          "word": "a",
+          "start_ms": 80040,
+          "end_ms": 80140
+        },
+        {
+          "word": "solid",
+          "start_ms": 80140,
+          "end_ms": 80460
+        },
+        {
+          "word": "concrete",
+          "start_ms": 80460,
+          "end_ms": 80740
+        },
+        {
+          "word": "block",
+          "start_ms": 80740,
+          "end_ms": 81240
+        },
+        {
+          "word": "without",
+          "start_ms": 81240,
+          "end_ms": 81540
+        },
+        {
+          "word": "slamming",
+          "start_ms": 81540,
+          "end_ms": 81980
+        },
+        {
+          "word": "on",
+          "start_ms": 81980,
+          "end_ms": 82240
+        },
+        {
+          "word": "the",
+          "start_ms": 82240,
+          "end_ms": 82320
+        },
+        {
+          "word": "brakes",
+          "start_ms": 82320,
+          "end_ms": 82520
+        },
+        {
+          "word": "takes",
+          "start_ms": 82580,
+          "end_ms": 82680
+        },
+        {
+          "word": "enormous",
+          "start_ms": 82680,
+          "end_ms": 83420
+        },
+        {
+          "word": "real-world",
+          "start_ms": 83420,
+          "end_ms": 84240
+        },
+        {
+          "word": "training.",
+          "start_ms": 84240,
+          "end_ms": 84660
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Yet the far steeper mountain is not perception—it is prediction and human social choreography.",
+      "start_ms": 85720,
+      "end_ms": 91280,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 85720,
+          "end_ms": 85760
+        },
+        {
+          "word": "the",
+          "start_ms": 85760,
+          "end_ms": 86000
+        },
+        {
+          "word": "far",
+          "start_ms": 86000,
+          "end_ms": 86200
+        },
+        {
+          "word": "steeper",
+          "start_ms": 86200,
+          "end_ms": 86700
+        },
+        {
+          "word": "mountain",
+          "start_ms": 86700,
+          "end_ms": 87040
+        },
+        {
+          "word": "is",
+          "start_ms": 87040,
+          "end_ms": 87240
+        },
+        {
+          "word": "not",
+          "start_ms": 87240,
+          "end_ms": 87400
+        },
+        {
+          "word": "perception—it",
+          "start_ms": 87400,
+          "end_ms": 88000
+        },
+        {
+          "word": "is",
+          "start_ms": 88600,
+          "end_ms": 88700
+        },
+        {
+          "word": "prediction",
+          "start_ms": 88700,
+          "end_ms": 89020
+        },
+        {
+          "word": "and",
+          "start_ms": 89020,
+          "end_ms": 89780
+        },
+        {
+          "word": "human",
+          "start_ms": 89780,
+          "end_ms": 90140
+        },
+        {
+          "word": "social",
+          "start_ms": 90140,
+          "end_ms": 90420
+        },
+        {
+          "word": "choreography.",
+          "start_ms": 90420,
+          "end_ms": 91280
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Driving through a busy city is never a solo video game against static obstacles; it is an unspoken, high-speed negotiation among unpredictable human beings.",
+      "start_ms": 92400,
+      "end_ms": 102050,
+      "words": [
+        {
+          "word": "Driving",
+          "start_ms": 92400,
+          "end_ms": 92540
+        },
+        {
+          "word": "through",
+          "start_ms": 92540,
+          "end_ms": 92840
+        },
+        {
+          "word": "a",
+          "start_ms": 92840,
+          "end_ms": 92960
+        },
+        {
+          "word": "busy",
+          "start_ms": 92960,
+          "end_ms": 93120
+        },
+        {
+          "word": "city",
+          "start_ms": 93120,
+          "end_ms": 93460
+        },
+        {
+          "word": "is",
+          "start_ms": 93460,
+          "end_ms": 93620
+        },
+        {
+          "word": "never",
+          "start_ms": 93620,
+          "end_ms": 93800
+        },
+        {
+          "word": "a",
+          "start_ms": 93800,
+          "end_ms": 93960
+        },
+        {
+          "word": "solo",
+          "start_ms": 93960,
+          "end_ms": 94240
+        },
+        {
+          "word": "video",
+          "start_ms": 94240,
+          "end_ms": 94640
+        },
+        {
+          "word": "game",
+          "start_ms": 94640,
+          "end_ms": 95020
+        },
+        {
+          "word": "against",
+          "start_ms": 95020,
+          "end_ms": 95480
+        },
+        {
+          "word": "static",
+          "start_ms": 95480,
+          "end_ms": 95940
+        },
+        {
+          "word": "obstacles;",
+          "start_ms": 95940,
+          "end_ms": 97060
+        },
+        {
+          "word": "it",
+          "start_ms": 97080,
+          "end_ms": 97180
+        },
+        {
+          "word": "is",
+          "start_ms": 97180,
+          "end_ms": 97280
+        },
+        {
+          "word": "an",
+          "start_ms": 97280,
+          "end_ms": 97380
+        },
+        {
+          "word": "unspoken,",
+          "start_ms": 97380,
+          "end_ms": 97800
+        },
+        {
+          "word": "high-speed",
+          "start_ms": 98180,
+          "end_ms": 98460
+        },
+        {
+          "word": "negotiation",
+          "start_ms": 98460,
+          "end_ms": 98860
+        },
+        {
+          "word": "among",
+          "start_ms": 98860,
+          "end_ms": 99640
+        },
+        {
+          "word": "unpredictable",
+          "start_ms": 99640,
+          "end_ms": 100180
+        },
+        {
+          "word": "human",
+          "start_ms": 100180,
+          "end_ms": 100700
+        },
+        {
+          "word": "beings.",
+          "start_ms": 100700,
+          "end_ms": 102050
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Picture an ordinary Tuesday afternoon at a narrow four-way junction.",
+      "start_ms": 102160,
+      "end_ms": 105920,
+      "words": [
+        {
+          "word": "Picture",
+          "start_ms": 102160,
+          "end_ms": 102180
+        },
+        {
+          "word": "an",
+          "start_ms": 102160,
+          "end_ms": 102360
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 102360,
+          "end_ms": 102780
+        },
+        {
+          "word": "Tuesday",
+          "start_ms": 102780,
+          "end_ms": 103020
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 103020,
+          "end_ms": 103540
+        },
+        {
+          "word": "at",
+          "start_ms": 103540,
+          "end_ms": 103980
+        },
+        {
+          "word": "a",
+          "start_ms": 103980,
+          "end_ms": 104040
+        },
+        {
+          "word": "narrow",
+          "start_ms": 104040,
+          "end_ms": 104280
+        },
+        {
+          "word": "four-way",
+          "start_ms": 104280,
+          "end_ms": 104940
+        },
+        {
+          "word": "junction.",
+          "start_ms": 104940,
+          "end_ms": 105920
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "A pedestrian stands near the kerb holding a dog leash, glancing down at her phone—is she about to step into the crosswalk, or simply waiting for her friend?",
+      "start_ms": 105920,
+      "end_ms": 113760,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 105920,
+          "end_ms": 105940
+        },
+        {
+          "word": "pedestrian",
+          "start_ms": 105940,
+          "end_ms": 106140
+        },
+        {
+          "word": "stands",
+          "start_ms": 106140,
+          "end_ms": 106720
+        },
+        {
+          "word": "near",
+          "start_ms": 106720,
+          "end_ms": 107020
+        },
+        {
+          "word": "the",
+          "start_ms": 107020,
+          "end_ms": 107140
+        },
+        {
+          "word": "kerb",
+          "start_ms": 107140,
+          "end_ms": 107360
+        },
+        {
+          "word": "holding",
+          "start_ms": 107360,
+          "end_ms": 107640
+        },
+        {
+          "word": "a",
+          "start_ms": 107640,
+          "end_ms": 107760
+        },
+        {
+          "word": "dog",
+          "start_ms": 107760,
+          "end_ms": 108000
+        },
+        {
+          "word": "leash,",
+          "start_ms": 108000,
+          "end_ms": 108480
+        },
+        {
+          "word": "glancing",
+          "start_ms": 108760,
+          "end_ms": 108980
+        },
+        {
+          "word": "down",
+          "start_ms": 108980,
+          "end_ms": 109240
+        },
+        {
+          "word": "at",
+          "start_ms": 109240,
+          "end_ms": 109400
+        },
+        {
+          "word": "her",
+          "start_ms": 109400,
+          "end_ms": 109460
+        },
+        {
+          "word": "phone—is",
+          "start_ms": 109460,
+          "end_ms": 110400
+        },
+        {
+          "word": "she",
+          "start_ms": 110400,
+          "end_ms": 110540
+        },
+        {
+          "word": "about",
+          "start_ms": 110540,
+          "end_ms": 110700
+        },
+        {
+          "word": "to",
+          "start_ms": 110700,
+          "end_ms": 110860
+        },
+        {
+          "word": "step",
+          "start_ms": 110860,
+          "end_ms": 111060
+        },
+        {
+          "word": "into",
+          "start_ms": 111060,
+          "end_ms": 111200
+        },
+        {
+          "word": "the",
+          "start_ms": 111200,
+          "end_ms": 111280
+        },
+        {
+          "word": "crosswalk,",
+          "start_ms": 111280,
+          "end_ms": 111680
+        },
+        {
+          "word": "or",
+          "start_ms": 112280,
+          "end_ms": 112300
+        },
+        {
+          "word": "simply",
+          "start_ms": 112280,
+          "end_ms": 112520
+        },
+        {
+          "word": "waiting",
+          "start_ms": 112520,
+          "end_ms": 112840
+        },
+        {
+          "word": "for",
+          "start_ms": 112940,
+          "end_ms": 113040
+        },
+        {
+          "word": "her",
+          "start_ms": 113040,
+          "end_ms": 113160
+        },
+        {
+          "word": "friend?",
+          "start_ms": 113160,
+          "end_ms": 113760
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "A delivery van double-parks with blinking hazard lights while its driver waves one gloved hand lazily out the window—meaning 'Go ahead, squeeze around me on the left!'",
+      "start_ms": 114260,
+      "end_ms": 122960,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 114260,
+          "end_ms": 114280
+        },
+        {
+          "word": "delivery",
+          "start_ms": 114260,
+          "end_ms": 114460
+        },
+        {
+          "word": "van",
+          "start_ms": 114460,
+          "end_ms": 114880
+        },
+        {
+          "word": "double-parks",
+          "start_ms": 114880,
+          "end_ms": 115740
+        },
+        {
+          "word": "with",
+          "start_ms": 115740,
+          "end_ms": 115840
+        },
+        {
+          "word": "blinking",
+          "start_ms": 115840,
+          "end_ms": 116200
+        },
+        {
+          "word": "hazard",
+          "start_ms": 116200,
+          "end_ms": 116620
+        },
+        {
+          "word": "lights",
+          "start_ms": 116620,
+          "end_ms": 116940
+        },
+        {
+          "word": "while",
+          "start_ms": 116940,
+          "end_ms": 117440
+        },
+        {
+          "word": "its",
+          "start_ms": 117440,
+          "end_ms": 117580
+        },
+        {
+          "word": "driver",
+          "start_ms": 117580,
+          "end_ms": 117840
+        },
+        {
+          "word": "waves",
+          "start_ms": 117840,
+          "end_ms": 118140
+        },
+        {
+          "word": "one",
+          "start_ms": 118140,
+          "end_ms": 118520
+        },
+        {
+          "word": "gloved",
+          "start_ms": 118520,
+          "end_ms": 118940
+        },
+        {
+          "word": "hand",
+          "start_ms": 118940,
+          "end_ms": 119200
+        },
+        {
+          "word": "lazily",
+          "start_ms": 119200,
+          "end_ms": 119880
+        },
+        {
+          "word": "out",
+          "start_ms": 119880,
+          "end_ms": 120040
+        },
+        {
+          "word": "the",
+          "start_ms": 120040,
+          "end_ms": 120180
+        },
+        {
+          "word": "window—meaning",
+          "start_ms": 120180,
+          "end_ms": 120820
+        },
+        {
+          "word": "'Go",
+          "start_ms": 121380,
+          "end_ms": 121480
+        },
+        {
+          "word": "ahead,",
+          "start_ms": 121480,
+          "end_ms": 121760
+        },
+        {
+          "word": "squeeze",
+          "start_ms": 122040,
+          "end_ms": 122080
+        },
+        {
+          "word": "around",
+          "start_ms": 122080,
+          "end_ms": 122400
+        },
+        {
+          "word": "me",
+          "start_ms": 122400,
+          "end_ms": 122560
+        },
+        {
+          "word": "on",
+          "start_ms": 122560,
+          "end_ms": 122680
+        },
+        {
+          "word": "the",
+          "start_ms": 122680,
+          "end_ms": 122800
+        },
+        {
+          "word": "left!'",
+          "start_ms": 122800,
+          "end_ms": 122960
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "A child chases a bouncing red football toward the pavement edge—human drivers instinctively tap the brake before the child even appears from behind the parked SUV, because our minds immediately connect 'rolling ball' to 'running child.'",
+      "start_ms": 123700,
+      "end_ms": 136760,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 123700,
+          "end_ms": 123800
+        },
+        {
+          "word": "child",
+          "start_ms": 123800,
+          "end_ms": 123980
+        },
+        {
+          "word": "chases",
+          "start_ms": 123980,
+          "end_ms": 124420
+        },
+        {
+          "word": "a",
+          "start_ms": 124420,
+          "end_ms": 124640
+        },
+        {
+          "word": "bouncing",
+          "start_ms": 124640,
+          "end_ms": 124960
+        },
+        {
+          "word": "red",
+          "start_ms": 124960,
+          "end_ms": 125340
+        },
+        {
+          "word": "football",
+          "start_ms": 125340,
+          "end_ms": 125640
+        },
+        {
+          "word": "toward",
+          "start_ms": 125640,
+          "end_ms": 126080
+        },
+        {
+          "word": "the",
+          "start_ms": 126080,
+          "end_ms": 126200
+        },
+        {
+          "word": "pavement",
+          "start_ms": 126260,
+          "end_ms": 126360
+        },
+        {
+          "word": "edge—human",
+          "start_ms": 126360,
+          "end_ms": 127520
+        },
+        {
+          "word": "drivers",
+          "start_ms": 127520,
+          "end_ms": 127800
+        },
+        {
+          "word": "instinctively",
+          "start_ms": 127800,
+          "end_ms": 128460
+        },
+        {
+          "word": "tap",
+          "start_ms": 128460,
+          "end_ms": 129020
+        },
+        {
+          "word": "the",
+          "start_ms": 129020,
+          "end_ms": 129260
+        },
+        {
+          "word": "brake",
+          "start_ms": 129260,
+          "end_ms": 129480
+        },
+        {
+          "word": "before",
+          "start_ms": 129480,
+          "end_ms": 129740
+        },
+        {
+          "word": "the",
+          "start_ms": 129760,
+          "end_ms": 129900
+        },
+        {
+          "word": "child",
+          "start_ms": 129900,
+          "end_ms": 130180
+        },
+        {
+          "word": "even",
+          "start_ms": 130180,
+          "end_ms": 130480
+        },
+        {
+          "word": "appears",
+          "start_ms": 130480,
+          "end_ms": 130820
+        },
+        {
+          "word": "from",
+          "start_ms": 130860,
+          "end_ms": 131300
+        },
+        {
+          "word": "behind",
+          "start_ms": 131300,
+          "end_ms": 131520
+        },
+        {
+          "word": "the",
+          "start_ms": 131520,
+          "end_ms": 131680
+        },
+        {
+          "word": "parked",
+          "start_ms": 131680,
+          "end_ms": 131920
+        },
+        {
+          "word": "SUV,",
+          "start_ms": 131920,
+          "end_ms": 132480
+        },
+        {
+          "word": "because",
+          "start_ms": 133060,
+          "end_ms": 133160
+        },
+        {
+          "word": "our",
+          "start_ms": 133160,
+          "end_ms": 133280
+        },
+        {
+          "word": "minds",
+          "start_ms": 133280,
+          "end_ms": 133580
+        },
+        {
+          "word": "immediately",
+          "start_ms": 133580,
+          "end_ms": 134020
+        },
+        {
+          "word": "connect",
+          "start_ms": 134020,
+          "end_ms": 134440
+        },
+        {
+          "word": "'rolling",
+          "start_ms": 134440,
+          "end_ms": 135020
+        },
+        {
+          "word": "ball'",
+          "start_ms": 135020,
+          "end_ms": 135660
+        },
+        {
+          "word": "to",
+          "start_ms": 135980,
+          "end_ms": 136000
+        },
+        {
+          "word": "'running",
+          "start_ms": 136000,
+          "end_ms": 136260
+        },
+        {
+          "word": "child.'",
+          "start_ms": 136260,
+          "end_ms": 136760
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Notice how much common-sense world knowledge sits behind that single split-second brake tap.",
+      "start_ms": 137920,
+      "end_ms": 142800,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 137920,
+          "end_ms": 138080
+        },
+        {
+          "word": "how",
+          "start_ms": 138080,
+          "end_ms": 138320
+        },
+        {
+          "word": "much",
+          "start_ms": 138320,
+          "end_ms": 138480
+        },
+        {
+          "word": "common-sense",
+          "start_ms": 138480,
+          "end_ms": 139220
+        },
+        {
+          "word": "world",
+          "start_ms": 139220,
+          "end_ms": 139520
+        },
+        {
+          "word": "knowledge",
+          "start_ms": 139520,
+          "end_ms": 139840
+        },
+        {
+          "word": "sits",
+          "start_ms": 139840,
+          "end_ms": 140420
+        },
+        {
+          "word": "behind",
+          "start_ms": 140420,
+          "end_ms": 140740
+        },
+        {
+          "word": "that",
+          "start_ms": 140740,
+          "end_ms": 140920
+        },
+        {
+          "word": "single",
+          "start_ms": 140920,
+          "end_ms": 141280
+        },
+        {
+          "word": "split-second",
+          "start_ms": 141280,
+          "end_ms": 142320
+        },
+        {
+          "word": "brake",
+          "start_ms": 142320,
+          "end_ms": 142540
+        },
+        {
+          "word": "tap.",
+          "start_ms": 142540,
+          "end_ms": 142800
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "An autonomous system must combine three tougher layers right on top of vision: predicting what dozens of agents might do three seconds from now, planning a smooth legal path that balances safety with not freezing timidly in the middle of an intersection, and handling social cues like a police officer's hand gesture overriding a green traffic light.",
+      "start_ms": 143680,
+      "end_ms": 163820,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 143680,
+          "end_ms": 143700
+        },
+        {
+          "word": "autonomous",
+          "start_ms": 143700,
+          "end_ms": 143900
+        },
+        {
+          "word": "system",
+          "start_ms": 143940,
+          "end_ms": 144500
+        },
+        {
+          "word": "must",
+          "start_ms": 144500,
+          "end_ms": 144900
+        },
+        {
+          "word": "combine",
+          "start_ms": 144900,
+          "end_ms": 145200
+        },
+        {
+          "word": "three",
+          "start_ms": 145200,
+          "end_ms": 145580
+        },
+        {
+          "word": "tougher",
+          "start_ms": 145580,
+          "end_ms": 145940
+        },
+        {
+          "word": "layers",
+          "start_ms": 145940,
+          "end_ms": 146320
+        },
+        {
+          "word": "right",
+          "start_ms": 146320,
+          "end_ms": 146740
+        },
+        {
+          "word": "on",
+          "start_ms": 146740,
+          "end_ms": 146940
+        },
+        {
+          "word": "top",
+          "start_ms": 146940,
+          "end_ms": 147100
+        },
+        {
+          "word": "of",
+          "start_ms": 147100,
+          "end_ms": 147240
+        },
+        {
+          "word": "vision:",
+          "start_ms": 147240,
+          "end_ms": 147580
+        },
+        {
+          "word": "predicting",
+          "start_ms": 148140,
+          "end_ms": 148400
+        },
+        {
+          "word": "what",
+          "start_ms": 148400,
+          "end_ms": 148960
+        },
+        {
+          "word": "dozens",
+          "start_ms": 148960,
+          "end_ms": 149240
+        },
+        {
+          "word": "of",
+          "start_ms": 149240,
+          "end_ms": 149540
+        },
+        {
+          "word": "agents",
+          "start_ms": 149540,
+          "end_ms": 149760
+        },
+        {
+          "word": "might",
+          "start_ms": 149760,
+          "end_ms": 150040
+        },
+        {
+          "word": "do",
+          "start_ms": 150040,
+          "end_ms": 150260
+        },
+        {
+          "word": "three",
+          "start_ms": 150260,
+          "end_ms": 150600
+        },
+        {
+          "word": "seconds",
+          "start_ms": 150600,
+          "end_ms": 150960
+        },
+        {
+          "word": "from",
+          "start_ms": 151080,
+          "end_ms": 151180
+        },
+        {
+          "word": "now,",
+          "start_ms": 151180,
+          "end_ms": 151400
+        },
+        {
+          "word": "planning",
+          "start_ms": 152000,
+          "end_ms": 152120
+        },
+        {
+          "word": "a",
+          "start_ms": 152120,
+          "end_ms": 152260
+        },
+        {
+          "word": "smooth",
+          "start_ms": 152260,
+          "end_ms": 152540
+        },
+        {
+          "word": "legal",
+          "start_ms": 152540,
+          "end_ms": 152980
+        },
+        {
+          "word": "path",
+          "start_ms": 152980,
+          "end_ms": 153500
+        },
+        {
+          "word": "that",
+          "start_ms": 153500,
+          "end_ms": 153880
+        },
+        {
+          "word": "balances",
+          "start_ms": 153980,
+          "end_ms": 154280
+        },
+        {
+          "word": "safety",
+          "start_ms": 154280,
+          "end_ms": 154740
+        },
+        {
+          "word": "with",
+          "start_ms": 154740,
+          "end_ms": 155280
+        },
+        {
+          "word": "not",
+          "start_ms": 155280,
+          "end_ms": 155460
+        },
+        {
+          "word": "freezing",
+          "start_ms": 155460,
+          "end_ms": 155900
+        },
+        {
+          "word": "timidly",
+          "start_ms": 155900,
+          "end_ms": 156560
+        },
+        {
+          "word": "in",
+          "start_ms": 156560,
+          "end_ms": 156640
+        },
+        {
+          "word": "the",
+          "start_ms": 156640,
+          "end_ms": 156680
+        },
+        {
+          "word": "middle",
+          "start_ms": 156680,
+          "end_ms": 156860
+        },
+        {
+          "word": "of",
+          "start_ms": 156860,
+          "end_ms": 157000
+        },
+        {
+          "word": "an",
+          "start_ms": 157000,
+          "end_ms": 157060
+        },
+        {
+          "word": "intersection,",
+          "start_ms": 157060,
+          "end_ms": 157510
+        },
+        {
+          "word": "and",
+          "start_ms": 158240,
+          "end_ms": 158340
+        },
+        {
+          "word": "handling",
+          "start_ms": 158340,
+          "end_ms": 158760
+        },
+        {
+          "word": "social",
+          "start_ms": 158760,
+          "end_ms": 159080
+        },
+        {
+          "word": "cues",
+          "start_ms": 159080,
+          "end_ms": 159560
+        },
+        {
+          "word": "like",
+          "start_ms": 160020,
+          "end_ms": 160120
+        },
+        {
+          "word": "a",
+          "start_ms": 160120,
+          "end_ms": 160260
+        },
+        {
+          "word": "police",
+          "start_ms": 160260,
+          "end_ms": 160480
+        },
+        {
+          "word": "officer's",
+          "start_ms": 160480,
+          "end_ms": 161000
+        },
+        {
+          "word": "hand",
+          "start_ms": 161000,
+          "end_ms": 161220
+        },
+        {
+          "word": "gesture",
+          "start_ms": 161220,
+          "end_ms": 161580
+        },
+        {
+          "word": "overriding",
+          "start_ms": 161580,
+          "end_ms": 162120
+        },
+        {
+          "word": "a",
+          "start_ms": 162120,
+          "end_ms": 162380
+        },
+        {
+          "word": "green",
+          "start_ms": 162380,
+          "end_ms": 162560
+        },
+        {
+          "word": "traffic",
+          "start_ms": 162560,
+          "end_ms": 162920
+        },
+        {
+          "word": "light.",
+          "start_ms": 162920,
+          "end_ms": 163820
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Engineers call the rarest, weirdest of these surprises 'the long tail'—or edge cases.",
+      "start_ms": 164640,
+      "end_ms": 169120,
+      "words": [
+        {
+          "word": "Engineers",
+          "start_ms": 164640,
+          "end_ms": 164660
+        },
+        {
+          "word": "call",
+          "start_ms": 164640,
+          "end_ms": 164980
+        },
+        {
+          "word": "the",
+          "start_ms": 164980,
+          "end_ms": 165120
+        },
+        {
+          "word": "rarest,",
+          "start_ms": 165120,
+          "end_ms": 165800
+        },
+        {
+          "word": "weirdest",
+          "start_ms": 165880,
+          "end_ms": 166180
+        },
+        {
+          "word": "of",
+          "start_ms": 166180,
+          "end_ms": 166340
+        },
+        {
+          "word": "these",
+          "start_ms": 166340,
+          "end_ms": 166420
+        },
+        {
+          "word": "surprises",
+          "start_ms": 166420,
+          "end_ms": 166700
+        },
+        {
+          "word": "'the",
+          "start_ms": 166700,
+          "end_ms": 167320
+        },
+        {
+          "word": "long",
+          "start_ms": 167320,
+          "end_ms": 167580
+        },
+        {
+          "word": "tail'—or",
+          "start_ms": 167580,
+          "end_ms": 168440
+        },
+        {
+          "word": "edge",
+          "start_ms": 168440,
+          "end_ms": 168740
+        },
+        {
+          "word": "cases.",
+          "start_ms": 168740,
+          "end_ms": 169120
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Ninety-nine percent of everyday driving is smooth, boring, and easy to automate.",
+      "start_ms": 170060,
+      "end_ms": 173640,
+      "words": [
+        {
+          "word": "Ninety-nine",
+          "start_ms": 170060,
+          "end_ms": 170360
+        },
+        {
+          "word": "percent",
+          "start_ms": 170360,
+          "end_ms": 170600
+        },
+        {
+          "word": "of",
+          "start_ms": 170600,
+          "end_ms": 170720
+        },
+        {
+          "word": "everyday",
+          "start_ms": 170720,
+          "end_ms": 170960
+        },
+        {
+          "word": "driving",
+          "start_ms": 170960,
+          "end_ms": 171420
+        },
+        {
+          "word": "is",
+          "start_ms": 171420,
+          "end_ms": 171640
+        },
+        {
+          "word": "smooth,",
+          "start_ms": 171640,
+          "end_ms": 172160
+        },
+        {
+          "word": "boring,",
+          "start_ms": 172420,
+          "end_ms": 172800
+        },
+        {
+          "word": "and",
+          "start_ms": 172880,
+          "end_ms": 172900
+        },
+        {
+          "word": "easy",
+          "start_ms": 172880,
+          "end_ms": 173120
+        },
+        {
+          "word": "to",
+          "start_ms": 173120,
+          "end_ms": 173320
+        },
+        {
+          "word": "automate.",
+          "start_ms": 173320,
+          "end_ms": 173640
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "The final one percent holds an infinite gallery of bizarre moments nobody can list in a manual: a sofa tumbling off a pickup truck, an overturned circus trailer, a flooded underpass hiding a deep pothole, or a flock of geese strolling stubbornly across an airport ramp.",
+      "start_ms": 174200,
+      "end_ms": 189320,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 174200,
+          "end_ms": 174220
+        },
+        {
+          "word": "final",
+          "start_ms": 174220,
+          "end_ms": 174420
+        },
+        {
+          "word": "one",
+          "start_ms": 174420,
+          "end_ms": 174740
+        },
+        {
+          "word": "percent",
+          "start_ms": 174740,
+          "end_ms": 175100
+        },
+        {
+          "word": "holds",
+          "start_ms": 175100,
+          "end_ms": 175660
+        },
+        {
+          "word": "an",
+          "start_ms": 175660,
+          "end_ms": 175840
+        },
+        {
+          "word": "infinite",
+          "start_ms": 175840,
+          "end_ms": 176240
+        },
+        {
+          "word": "gallery",
+          "start_ms": 176240,
+          "end_ms": 176660
+        },
+        {
+          "word": "of",
+          "start_ms": 176660,
+          "end_ms": 177020
+        },
+        {
+          "word": "bizarre",
+          "start_ms": 177020,
+          "end_ms": 177360
+        },
+        {
+          "word": "moments",
+          "start_ms": 177360,
+          "end_ms": 177800
+        },
+        {
+          "word": "nobody",
+          "start_ms": 177800,
+          "end_ms": 178220
+        },
+        {
+          "word": "can",
+          "start_ms": 178220,
+          "end_ms": 178520
+        },
+        {
+          "word": "list",
+          "start_ms": 178520,
+          "end_ms": 178720
+        },
+        {
+          "word": "in",
+          "start_ms": 178720,
+          "end_ms": 178840
+        },
+        {
+          "word": "a",
+          "start_ms": 178840,
+          "end_ms": 178920
+        },
+        {
+          "word": "manual:",
+          "start_ms": 178920,
+          "end_ms": 179340
+        },
+        {
+          "word": "a",
+          "start_ms": 179800,
+          "end_ms": 179900
+        },
+        {
+          "word": "sofa",
+          "start_ms": 179900,
+          "end_ms": 180060
+        },
+        {
+          "word": "tumbling",
+          "start_ms": 180060,
+          "end_ms": 180520
+        },
+        {
+          "word": "off",
+          "start_ms": 180520,
+          "end_ms": 180780
+        },
+        {
+          "word": "a",
+          "start_ms": 180780,
+          "end_ms": 180840
+        },
+        {
+          "word": "pickup",
+          "start_ms": 180840,
+          "end_ms": 181020
+        },
+        {
+          "word": "truck,",
+          "start_ms": 181020,
+          "end_ms": 181460
+        },
+        {
+          "word": "an",
+          "start_ms": 181720,
+          "end_ms": 181820
+        },
+        {
+          "word": "overturned",
+          "start_ms": 181820,
+          "end_ms": 182080
+        },
+        {
+          "word": "circus",
+          "start_ms": 182080,
+          "end_ms": 182520
+        },
+        {
+          "word": "trailer,",
+          "start_ms": 182520,
+          "end_ms": 183240
+        },
+        {
+          "word": "a",
+          "start_ms": 183340,
+          "end_ms": 183520
+        },
+        {
+          "word": "flooded",
+          "start_ms": 183620,
+          "end_ms": 183740
+        },
+        {
+          "word": "underpass",
+          "start_ms": 183740,
+          "end_ms": 184400
+        },
+        {
+          "word": "hiding",
+          "start_ms": 184400,
+          "end_ms": 184640
+        },
+        {
+          "word": "a",
+          "start_ms": 184640,
+          "end_ms": 184820
+        },
+        {
+          "word": "deep",
+          "start_ms": 184820,
+          "end_ms": 185020
+        },
+        {
+          "word": "pothole,",
+          "start_ms": 185020,
+          "end_ms": 185520
+        },
+        {
+          "word": "or",
+          "start_ms": 186080,
+          "end_ms": 186180
+        },
+        {
+          "word": "a",
+          "start_ms": 186180,
+          "end_ms": 186280
+        },
+        {
+          "word": "flock",
+          "start_ms": 186280,
+          "end_ms": 186500
+        },
+        {
+          "word": "of",
+          "start_ms": 186500,
+          "end_ms": 186700
+        },
+        {
+          "word": "geese",
+          "start_ms": 186700,
+          "end_ms": 187060
+        },
+        {
+          "word": "strolling",
+          "start_ms": 187060,
+          "end_ms": 187500
+        },
+        {
+          "word": "stubbornly",
+          "start_ms": 187500,
+          "end_ms": 188240
+        },
+        {
+          "word": "across",
+          "start_ms": 188240,
+          "end_ms": 188460
+        },
+        {
+          "word": "an",
+          "start_ms": 188460,
+          "end_ms": 188700
+        },
+        {
+          "word": "airport",
+          "start_ms": 188700,
+          "end_ms": 188880
+        },
+        {
+          "word": "ramp.",
+          "start_ms": 188880,
+          "end_ms": 189320
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Even driving 'too politely' creates surprising friction.",
+      "start_ms": 190420,
+      "end_ms": 193390,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 190420,
+          "end_ms": 190580
+        },
+        {
+          "word": "driving",
+          "start_ms": 190580,
+          "end_ms": 190780
+        },
+        {
+          "word": "'too",
+          "start_ms": 191420,
+          "end_ms": 191520
+        },
+        {
+          "word": "politely'",
+          "start_ms": 191520,
+          "end_ms": 192260
+        },
+        {
+          "word": "creates",
+          "start_ms": 192360,
+          "end_ms": 192500
+        },
+        {
+          "word": "surprising",
+          "start_ms": 192620,
+          "end_ms": 192840
+        },
+        {
+          "word": "friction.",
+          "start_ms": 192840,
+          "end_ms": 193390
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Early autonomous test vehicles obeyed every speed limit and gap rule so rigidly that impatient human drivers repeatedly cut in front of them—or rear-ended them when the self-driving car stopped abruptly for a mildly yellow light that human commuters expected it to clear.",
+      "start_ms": 194420,
+      "end_ms": 209630,
+      "words": [
+        {
+          "word": "Early",
+          "start_ms": 194420,
+          "end_ms": 194440
+        },
+        {
+          "word": "autonomous",
+          "start_ms": 194420,
+          "end_ms": 194740
+        },
+        {
+          "word": "test",
+          "start_ms": 194740,
+          "end_ms": 195080
+        },
+        {
+          "word": "vehicles",
+          "start_ms": 195080,
+          "end_ms": 195460
+        },
+        {
+          "word": "obeyed",
+          "start_ms": 195460,
+          "end_ms": 196060
+        },
+        {
+          "word": "every",
+          "start_ms": 196060,
+          "end_ms": 196320
+        },
+        {
+          "word": "speed",
+          "start_ms": 196320,
+          "end_ms": 196780
+        },
+        {
+          "word": "limit",
+          "start_ms": 196780,
+          "end_ms": 197100
+        },
+        {
+          "word": "and",
+          "start_ms": 197100,
+          "end_ms": 197320
+        },
+        {
+          "word": "gap",
+          "start_ms": 197320,
+          "end_ms": 197560
+        },
+        {
+          "word": "rule",
+          "start_ms": 197560,
+          "end_ms": 197800
+        },
+        {
+          "word": "so",
+          "start_ms": 197800,
+          "end_ms": 198020
+        },
+        {
+          "word": "rigidly",
+          "start_ms": 198020,
+          "end_ms": 198660
+        },
+        {
+          "word": "that",
+          "start_ms": 198660,
+          "end_ms": 199120
+        },
+        {
+          "word": "impatient",
+          "start_ms": 199120,
+          "end_ms": 199380
+        },
+        {
+          "word": "human",
+          "start_ms": 199380,
+          "end_ms": 200000
+        },
+        {
+          "word": "drivers",
+          "start_ms": 200000,
+          "end_ms": 200340
+        },
+        {
+          "word": "repeatedly",
+          "start_ms": 200340,
+          "end_ms": 200920
+        },
+        {
+          "word": "cut",
+          "start_ms": 200980,
+          "end_ms": 201480
+        },
+        {
+          "word": "in",
+          "start_ms": 201480,
+          "end_ms": 201620
+        },
+        {
+          "word": "front",
+          "start_ms": 201620,
+          "end_ms": 201780
+        },
+        {
+          "word": "of",
+          "start_ms": 201780,
+          "end_ms": 201900
+        },
+        {
+          "word": "them—or",
+          "start_ms": 201900,
+          "end_ms": 202640
+        },
+        {
+          "word": "rear-ended",
+          "start_ms": 202640,
+          "end_ms": 203140
+        },
+        {
+          "word": "them",
+          "start_ms": 203140,
+          "end_ms": 203340
+        },
+        {
+          "word": "when",
+          "start_ms": 203340,
+          "end_ms": 203660
+        },
+        {
+          "word": "the",
+          "start_ms": 203660,
+          "end_ms": 203760
+        },
+        {
+          "word": "self-driving",
+          "start_ms": 203760,
+          "end_ms": 204160
+        },
+        {
+          "word": "car",
+          "start_ms": 204160,
+          "end_ms": 204440
+        },
+        {
+          "word": "stopped",
+          "start_ms": 204440,
+          "end_ms": 204740
+        },
+        {
+          "word": "abruptly",
+          "start_ms": 204740,
+          "end_ms": 205240
+        },
+        {
+          "word": "for",
+          "start_ms": 205240,
+          "end_ms": 205640
+        },
+        {
+          "word": "a",
+          "start_ms": 205640,
+          "end_ms": 205720
+        },
+        {
+          "word": "mildly",
+          "start_ms": 205720,
+          "end_ms": 206040
+        },
+        {
+          "word": "yellow",
+          "start_ms": 206040,
+          "end_ms": 206520
+        },
+        {
+          "word": "light",
+          "start_ms": 206520,
+          "end_ms": 206860
+        },
+        {
+          "word": "that",
+          "start_ms": 206860,
+          "end_ms": 207200
+        },
+        {
+          "word": "human",
+          "start_ms": 207300,
+          "end_ms": 207400
+        },
+        {
+          "word": "commuters",
+          "start_ms": 207400,
+          "end_ms": 207820
+        },
+        {
+          "word": "expected",
+          "start_ms": 207820,
+          "end_ms": 208360
+        },
+        {
+          "word": "it",
+          "start_ms": 208360,
+          "end_ms": 208640
+        },
+        {
+          "word": "to",
+          "start_ms": 208640,
+          "end_ms": 208780
+        },
+        {
+          "word": "clear.",
+          "start_ms": 208780,
+          "end_ms": 209630
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Map maintenance adds another quiet layer of difficulty.",
+      "start_ms": 210360,
+      "end_ms": 212960,
+      "words": [
+        {
+          "word": "Map",
+          "start_ms": 210360,
+          "end_ms": 210380
+        },
+        {
+          "word": "maintenance",
+          "start_ms": 210380,
+          "end_ms": 210780
+        },
+        {
+          "word": "adds",
+          "start_ms": 210780,
+          "end_ms": 211100
+        },
+        {
+          "word": "another",
+          "start_ms": 211100,
+          "end_ms": 211340
+        },
+        {
+          "word": "quiet",
+          "start_ms": 211340,
+          "end_ms": 211680
+        },
+        {
+          "word": "layer",
+          "start_ms": 211680,
+          "end_ms": 211980
+        },
+        {
+          "word": "of",
+          "start_ms": 211980,
+          "end_ms": 212160
+        },
+        {
+          "word": "difficulty.",
+          "start_ms": 212160,
+          "end_ms": 212960
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 9,
+      "text": "Even after an autonomous fleet maps every kerb, stop line, and overhead traffic signal to centimetre accuracy, real cities refuse to sit still: overnight road crews repaint turning lanes, fallen tree branches block bike paths, and summer street festivals close three avenues without updating digital maps until Monday morning.",
+      "start_ms": 213480,
+      "end_ms": 233380,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 213480,
+          "end_ms": 213500
+        },
+        {
+          "word": "after",
+          "start_ms": 213780,
+          "end_ms": 213880
+        },
+        {
+          "word": "an",
+          "start_ms": 213880,
+          "end_ms": 214080
+        },
+        {
+          "word": "autonomous",
+          "start_ms": 214080,
+          "end_ms": 214460
+        },
+        {
+          "word": "fleet",
+          "start_ms": 214460,
+          "end_ms": 214860
+        },
+        {
+          "word": "maps",
+          "start_ms": 214860,
+          "end_ms": 215260
+        },
+        {
+          "word": "every",
+          "start_ms": 215260,
+          "end_ms": 215760
+        },
+        {
+          "word": "kerb,",
+          "start_ms": 215760,
+          "end_ms": 216760
+        },
+        {
+          "word": "stop",
+          "start_ms": 216860,
+          "end_ms": 216920
+        },
+        {
+          "word": "line,",
+          "start_ms": 216920,
+          "end_ms": 217500
+        },
+        {
+          "word": "and",
+          "start_ms": 217540,
+          "end_ms": 217560
+        },
+        {
+          "word": "overhead",
+          "start_ms": 217540,
+          "end_ms": 217840
+        },
+        {
+          "word": "traffic",
+          "start_ms": 217840,
+          "end_ms": 218300
+        },
+        {
+          "word": "signal",
+          "start_ms": 218300,
+          "end_ms": 218740
+        },
+        {
+          "word": "to",
+          "start_ms": 218740,
+          "end_ms": 218940
+        },
+        {
+          "word": "centimetre",
+          "start_ms": 218940,
+          "end_ms": 219680
+        },
+        {
+          "word": "accuracy,",
+          "start_ms": 219680,
+          "end_ms": 220340
+        },
+        {
+          "word": "real",
+          "start_ms": 220780,
+          "end_ms": 220940
+        },
+        {
+          "word": "cities",
+          "start_ms": 220940,
+          "end_ms": 221240
+        },
+        {
+          "word": "refuse",
+          "start_ms": 221240,
+          "end_ms": 221700
+        },
+        {
+          "word": "to",
+          "start_ms": 221720,
+          "end_ms": 222080
+        },
+        {
+          "word": "sit",
+          "start_ms": 222080,
+          "end_ms": 222220
+        },
+        {
+          "word": "still:",
+          "start_ms": 222220,
+          "end_ms": 223380
+        },
+        {
+          "word": "overnight",
+          "start_ms": 223380,
+          "end_ms": 223400
+        },
+        {
+          "word": "road",
+          "start_ms": 223380,
+          "end_ms": 223640
+        },
+        {
+          "word": "crews",
+          "start_ms": 223640,
+          "end_ms": 223960
+        },
+        {
+          "word": "repaint",
+          "start_ms": 223960,
+          "end_ms": 224580
+        },
+        {
+          "word": "turning",
+          "start_ms": 224580,
+          "end_ms": 224880
+        },
+        {
+          "word": "lanes,",
+          "start_ms": 224880,
+          "end_ms": 225420
+        },
+        {
+          "word": "fallen",
+          "start_ms": 225840,
+          "end_ms": 225980
+        },
+        {
+          "word": "tree",
+          "start_ms": 225980,
+          "end_ms": 226240
+        },
+        {
+          "word": "branches",
+          "start_ms": 226240,
+          "end_ms": 226720
+        },
+        {
+          "word": "block",
+          "start_ms": 226720,
+          "end_ms": 227100
+        },
+        {
+          "word": "bike",
+          "start_ms": 227100,
+          "end_ms": 227380
+        },
+        {
+          "word": "paths,",
+          "start_ms": 227380,
+          "end_ms": 227800
+        },
+        {
+          "word": "and",
+          "start_ms": 227800,
+          "end_ms": 228060
+        },
+        {
+          "word": "summer",
+          "start_ms": 228060,
+          "end_ms": 228520
+        },
+        {
+          "word": "street",
+          "start_ms": 228520,
+          "end_ms": 228820
+        },
+        {
+          "word": "festivals",
+          "start_ms": 228820,
+          "end_ms": 229280
+        },
+        {
+          "word": "close",
+          "start_ms": 229520,
+          "end_ms": 229620
+        },
+        {
+          "word": "three",
+          "start_ms": 229620,
+          "end_ms": 230100
+        },
+        {
+          "word": "avenues",
+          "start_ms": 230100,
+          "end_ms": 230420
+        },
+        {
+          "word": "without",
+          "start_ms": 230420,
+          "end_ms": 230920
+        },
+        {
+          "word": "updating",
+          "start_ms": 230920,
+          "end_ms": 231580
+        },
+        {
+          "word": "digital",
+          "start_ms": 231580,
+          "end_ms": 232000
+        },
+        {
+          "word": "maps",
+          "start_ms": 232000,
+          "end_ms": 232260
+        },
+        {
+          "word": "until",
+          "start_ms": 232260,
+          "end_ms": 232600
+        },
+        {
+          "word": "Monday",
+          "start_ms": 232600,
+          "end_ms": 232860
+        },
+        {
+          "word": "morning.",
+          "start_ms": 232860,
+          "end_ms": 233380
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Truly dependable self-driving cars must notice when live reality disagrees with their stored map—and trust live reality every single time.",
+      "start_ms": 234180,
+      "end_ms": 243580,
+      "words": [
+        {
+          "word": "Truly",
+          "start_ms": 234180,
+          "end_ms": 234440
+        },
+        {
+          "word": "dependable",
+          "start_ms": 234440,
+          "end_ms": 235180
+        },
+        {
+          "word": "self-driving",
+          "start_ms": 235180,
+          "end_ms": 235700
+        },
+        {
+          "word": "cars",
+          "start_ms": 235700,
+          "end_ms": 236160
+        },
+        {
+          "word": "must",
+          "start_ms": 236160,
+          "end_ms": 236720
+        },
+        {
+          "word": "notice",
+          "start_ms": 236720,
+          "end_ms": 237060
+        },
+        {
+          "word": "when",
+          "start_ms": 237060,
+          "end_ms": 237340
+        },
+        {
+          "word": "live",
+          "start_ms": 237340,
+          "end_ms": 237620
+        },
+        {
+          "word": "reality",
+          "start_ms": 237620,
+          "end_ms": 238220
+        },
+        {
+          "word": "disagrees",
+          "start_ms": 238220,
+          "end_ms": 238600
+        },
+        {
+          "word": "with",
+          "start_ms": 238600,
+          "end_ms": 239300
+        },
+        {
+          "word": "their",
+          "start_ms": 239300,
+          "end_ms": 239460
+        },
+        {
+          "word": "stored",
+          "start_ms": 239460,
+          "end_ms": 239680
+        },
+        {
+          "word": "map—and",
+          "start_ms": 239680,
+          "end_ms": 240740
+        },
+        {
+          "word": "trust",
+          "start_ms": 240740,
+          "end_ms": 241120
+        },
+        {
+          "word": "live",
+          "start_ms": 241120,
+          "end_ms": 241660
+        },
+        {
+          "word": "reality",
+          "start_ms": 241660,
+          "end_ms": 242020
+        },
+        {
+          "word": "every",
+          "start_ms": 242020,
+          "end_ms": 242620
+        },
+        {
+          "word": "single",
+          "start_ms": 242620,
+          "end_ms": 243000
+        },
+        {
+          "word": "time.",
+          "start_ms": 243000,
+          "end_ms": 243580
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "That is why many engineers view autonomy not as one giant leap, but as a patient ladder—steadily earning human trust one rainy junction and one unexpected surprise at a time.",
+      "start_ms": 244540,
+      "end_ms": 255780,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 244540,
+          "end_ms": 244700
+        },
+        {
+          "word": "is",
+          "start_ms": 244700,
+          "end_ms": 245040
+        },
+        {
+          "word": "why",
+          "start_ms": 245040,
+          "end_ms": 245220
+        },
+        {
+          "word": "many",
+          "start_ms": 245220,
+          "end_ms": 245400
+        },
+        {
+          "word": "engineers",
+          "start_ms": 245400,
+          "end_ms": 245900
+        },
+        {
+          "word": "view",
+          "start_ms": 245900,
+          "end_ms": 246160
+        },
+        {
+          "word": "autonomy",
+          "start_ms": 246160,
+          "end_ms": 246540
+        },
+        {
+          "word": "not",
+          "start_ms": 246540,
+          "end_ms": 247260
+        },
+        {
+          "word": "as",
+          "start_ms": 247340,
+          "end_ms": 247440
+        },
+        {
+          "word": "one",
+          "start_ms": 247440,
+          "end_ms": 247580
+        },
+        {
+          "word": "giant",
+          "start_ms": 247580,
+          "end_ms": 247940
+        },
+        {
+          "word": "leap,",
+          "start_ms": 247940,
+          "end_ms": 248440
+        },
+        {
+          "word": "but",
+          "start_ms": 248760,
+          "end_ms": 248860
+        },
+        {
+          "word": "as",
+          "start_ms": 248860,
+          "end_ms": 248980
+        },
+        {
+          "word": "a",
+          "start_ms": 248980,
+          "end_ms": 249040
+        },
+        {
+          "word": "patient",
+          "start_ms": 249040,
+          "end_ms": 249420
+        },
+        {
+          "word": "ladder—steadily",
+          "start_ms": 249420,
+          "end_ms": 250700
+        },
+        {
+          "word": "earning",
+          "start_ms": 250700,
+          "end_ms": 251020
+        },
+        {
+          "word": "human",
+          "start_ms": 251020,
+          "end_ms": 251440
+        },
+        {
+          "word": "trust",
+          "start_ms": 251440,
+          "end_ms": 251880
+        },
+        {
+          "word": "one",
+          "start_ms": 252000,
+          "end_ms": 252280
+        },
+        {
+          "word": "rainy",
+          "start_ms": 252280,
+          "end_ms": 252600
+        },
+        {
+          "word": "junction",
+          "start_ms": 252600,
+          "end_ms": 253040
+        },
+        {
+          "word": "and",
+          "start_ms": 253040,
+          "end_ms": 253540
+        },
+        {
+          "word": "one",
+          "start_ms": 253540,
+          "end_ms": 254000
+        },
+        {
+          "word": "unexpected",
+          "start_ms": 254000,
+          "end_ms": 254480
+        },
+        {
+          "word": "surprise",
+          "start_ms": 254480,
+          "end_ms": 255020
+        },
+        {
+          "word": "at",
+          "start_ms": 255020,
+          "end_ms": 255380
+        },
+        {
+          "word": "a",
+          "start_ms": 255380,
+          "end_ms": 255440
+        },
+        {
+          "word": "time.",
+          "start_ms": 255440,
+          "end_ms": 255780
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 11,
+      "text": "Cameras and lasers give a self-driving car crisp eyes, yet human-level driving still demands judgement, patience, and deep respect for the unpredictable world sharing the pavement.",
+      "start_ms": 256720,
+      "end_ms": 268190,
+      "words": [
+        {
+          "word": "Cameras",
+          "start_ms": 256720,
+          "end_ms": 257040
+        },
+        {
+          "word": "and",
+          "start_ms": 257040,
+          "end_ms": 257200
+        },
+        {
+          "word": "lasers",
+          "start_ms": 257200,
+          "end_ms": 257500
+        },
+        {
+          "word": "give",
+          "start_ms": 257500,
+          "end_ms": 258080
+        },
+        {
+          "word": "a",
+          "start_ms": 258080,
+          "end_ms": 258180
+        },
+        {
+          "word": "self-driving",
+          "start_ms": 258180,
+          "end_ms": 258720
+        },
+        {
+          "word": "car",
+          "start_ms": 258720,
+          "end_ms": 259080
+        },
+        {
+          "word": "crisp",
+          "start_ms": 259080,
+          "end_ms": 259480
+        },
+        {
+          "word": "eyes,",
+          "start_ms": 259480,
+          "end_ms": 260380
+        },
+        {
+          "word": "yet",
+          "start_ms": 260780,
+          "end_ms": 260820
+        },
+        {
+          "word": "human-level",
+          "start_ms": 260820,
+          "end_ms": 261460
+        },
+        {
+          "word": "driving",
+          "start_ms": 261460,
+          "end_ms": 261740
+        },
+        {
+          "word": "still",
+          "start_ms": 261740,
+          "end_ms": 262160
+        },
+        {
+          "word": "demands",
+          "start_ms": 262160,
+          "end_ms": 262500
+        },
+        {
+          "word": "judgement,",
+          "start_ms": 262500,
+          "end_ms": 263280
+        },
+        {
+          "word": "patience,",
+          "start_ms": 263540,
+          "end_ms": 264160
+        },
+        {
+          "word": "and",
+          "start_ms": 264460,
+          "end_ms": 264500
+        },
+        {
+          "word": "deep",
+          "start_ms": 264500,
+          "end_ms": 264760
+        },
+        {
+          "word": "respect",
+          "start_ms": 264760,
+          "end_ms": 265200
+        },
+        {
+          "word": "for",
+          "start_ms": 265200,
+          "end_ms": 265500
+        },
+        {
+          "word": "the",
+          "start_ms": 265500,
+          "end_ms": 265580
+        },
+        {
+          "word": "unpredictable",
+          "start_ms": 265580,
+          "end_ms": 266020
+        },
+        {
+          "word": "world",
+          "start_ms": 266020,
+          "end_ms": 266560
+        },
+        {
+          "word": "sharing",
+          "start_ms": 266560,
+          "end_ms": 266940
+        },
+        {
+          "word": "the",
+          "start_ms": 266940,
+          "end_ms": 267240
+        },
+        {
+          "word": "pavement.",
+          "start_ms": 267240,
+          "end_ms": 268190
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 12,
+      "text": "None of this means self-driving technology is failing—in fact, robotaxis already log millions of safe passenger miles in carefully mapped urban zones, and driver-assistance features save lives on highways every day.",
+      "start_ms": 268660,
+      "end_ms": 280280,
+      "words": [
+        {
+          "word": "None",
+          "start_ms": 268660,
+          "end_ms": 268700
+        },
+        {
+          "word": "of",
+          "start_ms": 268700,
+          "end_ms": 268840
+        },
+        {
+          "word": "this",
+          "start_ms": 268840,
+          "end_ms": 269000
+        },
+        {
+          "word": "means",
+          "start_ms": 269000,
+          "end_ms": 269240
+        },
+        {
+          "word": "self-driving",
+          "start_ms": 269240,
+          "end_ms": 269860
+        },
+        {
+          "word": "technology",
+          "start_ms": 269860,
+          "end_ms": 270280
+        },
+        {
+          "word": "is",
+          "start_ms": 270280,
+          "end_ms": 270620
+        },
+        {
+          "word": "failing—in",
+          "start_ms": 271540,
+          "end_ms": 271640
+        },
+        {
+          "word": "fact,",
+          "start_ms": 271640,
+          "end_ms": 272080
+        },
+        {
+          "word": "robotaxis",
+          "start_ms": 272100,
+          "end_ms": 272500
+        },
+        {
+          "word": "already",
+          "start_ms": 272500,
+          "end_ms": 272900
+        },
+        {
+          "word": "log",
+          "start_ms": 272900,
+          "end_ms": 273220
+        },
+        {
+          "word": "millions",
+          "start_ms": 273220,
+          "end_ms": 273680
+        },
+        {
+          "word": "of",
+          "start_ms": 273680,
+          "end_ms": 273940
+        },
+        {
+          "word": "safe",
+          "start_ms": 273940,
+          "end_ms": 274140
+        },
+        {
+          "word": "passenger",
+          "start_ms": 274140,
+          "end_ms": 274600
+        },
+        {
+          "word": "miles",
+          "start_ms": 274600,
+          "end_ms": 274980
+        },
+        {
+          "word": "in",
+          "start_ms": 274980,
+          "end_ms": 275260
+        },
+        {
+          "word": "carefully",
+          "start_ms": 275260,
+          "end_ms": 275560
+        },
+        {
+          "word": "mapped",
+          "start_ms": 275560,
+          "end_ms": 275900
+        },
+        {
+          "word": "urban",
+          "start_ms": 275900,
+          "end_ms": 276300
+        },
+        {
+          "word": "zones,",
+          "start_ms": 276300,
+          "end_ms": 276900
+        },
+        {
+          "word": "and",
+          "start_ms": 277180,
+          "end_ms": 277280
+        },
+        {
+          "word": "driver-assistance",
+          "start_ms": 277280,
+          "end_ms": 278000
+        },
+        {
+          "word": "features",
+          "start_ms": 278000,
+          "end_ms": 278320
+        },
+        {
+          "word": "save",
+          "start_ms": 278320,
+          "end_ms": 278760
+        },
+        {
+          "word": "lives",
+          "start_ms": 278760,
+          "end_ms": 279020
+        },
+        {
+          "word": "on",
+          "start_ms": 279020,
+          "end_ms": 279280
+        },
+        {
+          "word": "highways",
+          "start_ms": 279280,
+          "end_ms": 279520
+        },
+        {
+          "word": "every",
+          "start_ms": 279520,
+          "end_ms": 279860
+        },
+        {
+          "word": "day.",
+          "start_ms": 279860,
+          "end_ms": 280280
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 12,
+      "text": "It simply reminds us why true human-level driving takes far more than sharp digital eyes.",
+      "start_ms": 280840,
+      "end_ms": 286890,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 280840,
+          "end_ms": 280940
+        },
+        {
+          "word": "simply",
+          "start_ms": 280940,
+          "end_ms": 281140
+        },
+        {
+          "word": "reminds",
+          "start_ms": 281280,
+          "end_ms": 281640
+        },
+        {
+          "word": "us",
+          "start_ms": 281640,
+          "end_ms": 281880
+        },
+        {
+          "word": "why",
+          "start_ms": 281880,
+          "end_ms": 282060
+        },
+        {
+          "word": "true",
+          "start_ms": 282060,
+          "end_ms": 282420
+        },
+        {
+          "word": "human-level",
+          "start_ms": 282420,
+          "end_ms": 283020
+        },
+        {
+          "word": "driving",
+          "start_ms": 283460,
+          "end_ms": 283740
+        },
+        {
+          "word": "takes",
+          "start_ms": 283740,
+          "end_ms": 284120
+        },
+        {
+          "word": "far",
+          "start_ms": 284120,
+          "end_ms": 284500
+        },
+        {
+          "word": "more",
+          "start_ms": 284500,
+          "end_ms": 284880
+        },
+        {
+          "word": "than",
+          "start_ms": 284880,
+          "end_ms": 285080
+        },
+        {
+          "word": "sharp",
+          "start_ms": 285080,
+          "end_ms": 285420
+        },
+        {
+          "word": "digital",
+          "start_ms": 285420,
+          "end_ms": 285940
+        },
+        {
+          "word": "eyes.",
+          "start_ms": 285940,
+          "end_ms": 286890
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 12,
+      "text": "Safe driving is not merely seeing pixels on asphalt—it is understanding intent, reading context, and navigating the messy, unwritten grammar of sharing a road with other human beings.",
+      "start_ms": 287340,
+      "end_ms": 298260,
+      "words": [
+        {
+          "word": "Safe",
+          "start_ms": 287340,
+          "end_ms": 287360
+        },
+        {
+          "word": "driving",
+          "start_ms": 287360,
+          "end_ms": 287580
+        },
+        {
+          "word": "is",
+          "start_ms": 287580,
+          "end_ms": 287880
+        },
+        {
+          "word": "not",
+          "start_ms": 287880,
+          "end_ms": 287980
+        },
+        {
+          "word": "merely",
+          "start_ms": 287980,
+          "end_ms": 288200
+        },
+        {
+          "word": "seeing",
+          "start_ms": 288200,
+          "end_ms": 288580
+        },
+        {
+          "word": "pixels",
+          "start_ms": 288580,
+          "end_ms": 289020
+        },
+        {
+          "word": "on",
+          "start_ms": 289020,
+          "end_ms": 289320
+        },
+        {
+          "word": "asphalt—it",
+          "start_ms": 289320,
+          "end_ms": 290420
+        },
+        {
+          "word": "is",
+          "start_ms": 290420,
+          "end_ms": 290500
+        },
+        {
+          "word": "understanding",
+          "start_ms": 290500,
+          "end_ms": 290860
+        },
+        {
+          "word": "intent,",
+          "start_ms": 290860,
+          "end_ms": 291680
+        },
+        {
+          "word": "reading",
+          "start_ms": 292160,
+          "end_ms": 292220
+        },
+        {
+          "word": "context,",
+          "start_ms": 292220,
+          "end_ms": 293420
+        },
+        {
+          "word": "and",
+          "start_ms": 293420,
+          "end_ms": 293460
+        },
+        {
+          "word": "navigating",
+          "start_ms": 293460,
+          "end_ms": 293800
+        },
+        {
+          "word": "the",
+          "start_ms": 293800,
+          "end_ms": 294140
+        },
+        {
+          "word": "messy,",
+          "start_ms": 294140,
+          "end_ms": 294920
+        },
+        {
+          "word": "unwritten",
+          "start_ms": 294940,
+          "end_ms": 295260
+        },
+        {
+          "word": "grammar",
+          "start_ms": 295260,
+          "end_ms": 295620
+        },
+        {
+          "word": "of",
+          "start_ms": 295620,
+          "end_ms": 296100
+        },
+        {
+          "word": "sharing",
+          "start_ms": 296120,
+          "end_ms": 296400
+        },
+        {
+          "word": "a",
+          "start_ms": 296400,
+          "end_ms": 296640
+        },
+        {
+          "word": "road",
+          "start_ms": 296640,
+          "end_ms": 296880
+        },
+        {
+          "word": "with",
+          "start_ms": 296880,
+          "end_ms": 297180
+        },
+        {
+          "word": "other",
+          "start_ms": 297180,
+          "end_ms": 297440
+        },
+        {
+          "word": "human",
+          "start_ms": 297440,
+          "end_ms": 297680
+        },
+        {
+          "word": "beings.",
+          "start_ms": 297680,
+          "end_ms": 298260
+        }
+      ]
+    }
+  ]
+}

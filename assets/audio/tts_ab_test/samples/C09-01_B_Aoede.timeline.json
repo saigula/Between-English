@@ -1,0 +1,4147 @@
+{
+  "article_id": "C09-01",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "8220c4ac5edf4ed91ea2dea034c9bf54a8aecfa9de72637c4ac6e6cb5d3c861c",
+  "duration_ms": 221770,
+  "input_lufs": -19.47,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "voice_key": "B",
+  "voice_label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+  "tier_label": "经典叙事档 (神话与情绪张力)",
+  "title_zh": "精卫填海",
+  "align_model": "base.en",
+  "sentence_count": 61,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Jingwei and the Sea",
+      "start_ms": 100,
+      "end_ms": 1200,
+      "words": [
+        {
+          "word": "Jingwei",
+          "start_ms": 100,
+          "end_ms": 420
+        },
+        {
+          "word": "and",
+          "start_ms": 420,
+          "end_ms": 880
+        },
+        {
+          "word": "the",
+          "start_ms": 880,
+          "end_ms": 1000
+        },
+        {
+          "word": "Sea",
+          "start_ms": 1000,
+          "end_ms": 1200
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In an old Chinese book of mountains and seas, there is a bird that is described in just a few strokes.",
+      "start_ms": 2360,
+      "end_ms": 8080,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 2360,
+          "end_ms": 2460
+        },
+        {
+          "word": "an",
+          "start_ms": 2460,
+          "end_ms": 2560
+        },
+        {
+          "word": "old",
+          "start_ms": 2560,
+          "end_ms": 2720
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 2720,
+          "end_ms": 3020
+        },
+        {
+          "word": "book",
+          "start_ms": 3020,
+          "end_ms": 3520
+        },
+        {
+          "word": "of",
+          "start_ms": 3520,
+          "end_ms": 3760
+        },
+        {
+          "word": "mountains",
+          "start_ms": 3760,
+          "end_ms": 4020
+        },
+        {
+          "word": "and",
+          "start_ms": 4020,
+          "end_ms": 4460
+        },
+        {
+          "word": "seas,",
+          "start_ms": 4460,
+          "end_ms": 5110
+        },
+        {
+          "word": "there",
+          "start_ms": 5520,
+          "end_ms": 5540
+        },
+        {
+          "word": "is",
+          "start_ms": 5520,
+          "end_ms": 5640
+        },
+        {
+          "word": "a",
+          "start_ms": 5640,
+          "end_ms": 5720
+        },
+        {
+          "word": "bird",
+          "start_ms": 5720,
+          "end_ms": 5960
+        },
+        {
+          "word": "that",
+          "start_ms": 5960,
+          "end_ms": 6360
+        },
+        {
+          "word": "is",
+          "start_ms": 6360,
+          "end_ms": 6500
+        },
+        {
+          "word": "described",
+          "start_ms": 6500,
+          "end_ms": 6800
+        },
+        {
+          "word": "in",
+          "start_ms": 6800,
+          "end_ms": 7160
+        },
+        {
+          "word": "just",
+          "start_ms": 7160,
+          "end_ms": 7340
+        },
+        {
+          "word": "a",
+          "start_ms": 7340,
+          "end_ms": 7520
+        },
+        {
+          "word": "few",
+          "start_ms": 7580,
+          "end_ms": 7680
+        },
+        {
+          "word": "strokes.",
+          "start_ms": 7680,
+          "end_ms": 8080
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "It looks like a crow.",
+      "start_ms": 8820,
+      "end_ms": 9710,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 8820,
+          "end_ms": 8900
+        },
+        {
+          "word": "looks",
+          "start_ms": 8900,
+          "end_ms": 9040
+        },
+        {
+          "word": "like",
+          "start_ms": 9040,
+          "end_ms": 9280
+        },
+        {
+          "word": "a",
+          "start_ms": 9280,
+          "end_ms": 9360
+        },
+        {
+          "word": "crow.",
+          "start_ms": 9360,
+          "end_ms": 9710
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Its head has a pattern on it.",
+      "start_ms": 10280,
+      "end_ms": 11500,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 10280,
+          "end_ms": 10300
+        },
+        {
+          "word": "head",
+          "start_ms": 10420,
+          "end_ms": 10520
+        },
+        {
+          "word": "has",
+          "start_ms": 10520,
+          "end_ms": 10700
+        },
+        {
+          "word": "a",
+          "start_ms": 10700,
+          "end_ms": 10760
+        },
+        {
+          "word": "pattern",
+          "start_ms": 10760,
+          "end_ms": 11100
+        },
+        {
+          "word": "on",
+          "start_ms": 11100,
+          "end_ms": 11300
+        },
+        {
+          "word": "it.",
+          "start_ms": 11300,
+          "end_ms": 11500
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Its beak is white, and its feet are red.",
+      "start_ms": 11980,
+      "end_ms": 14100,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 11980,
+          "end_ms": 12080
+        },
+        {
+          "word": "beak",
+          "start_ms": 12080,
+          "end_ms": 12380
+        },
+        {
+          "word": "is",
+          "start_ms": 12380,
+          "end_ms": 12500
+        },
+        {
+          "word": "white,",
+          "start_ms": 12500,
+          "end_ms": 12880
+        },
+        {
+          "word": "and",
+          "start_ms": 13140,
+          "end_ms": 13180
+        },
+        {
+          "word": "its",
+          "start_ms": 13180,
+          "end_ms": 13300
+        },
+        {
+          "word": "feet",
+          "start_ms": 13300,
+          "end_ms": 13520
+        },
+        {
+          "word": "are",
+          "start_ms": 13520,
+          "end_ms": 13780
+        },
+        {
+          "word": "red.",
+          "start_ms": 13780,
+          "end_ms": 14100
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "And when it calls, the book says, it calls out its own name: \"Jingwei.",
+      "start_ms": 14700,
+      "end_ms": 19600,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 14700,
+          "end_ms": 14780
+        },
+        {
+          "word": "when",
+          "start_ms": 14780,
+          "end_ms": 14860
+        },
+        {
+          "word": "it",
+          "start_ms": 14860,
+          "end_ms": 14960
+        },
+        {
+          "word": "calls,",
+          "start_ms": 14960,
+          "end_ms": 15210
+        },
+        {
+          "word": "the",
+          "start_ms": 15700,
+          "end_ms": 15800
+        },
+        {
+          "word": "book",
+          "start_ms": 15800,
+          "end_ms": 15900
+        },
+        {
+          "word": "says,",
+          "start_ms": 15900,
+          "end_ms": 16150
+        },
+        {
+          "word": "it",
+          "start_ms": 16680,
+          "end_ms": 16720
+        },
+        {
+          "word": "calls",
+          "start_ms": 16720,
+          "end_ms": 16960
+        },
+        {
+          "word": "out",
+          "start_ms": 16960,
+          "end_ms": 17220
+        },
+        {
+          "word": "its",
+          "start_ms": 17220,
+          "end_ms": 17420
+        },
+        {
+          "word": "own",
+          "start_ms": 17420,
+          "end_ms": 17580
+        },
+        {
+          "word": "name:",
+          "start_ms": 17580,
+          "end_ms": 17860
+        },
+        {
+          "word": "\"Jingwei.",
+          "start_ms": 18460,
+          "end_ms": 19600
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 1,
+      "text": "Jingwei.\"",
+      "start_ms": 19600,
+      "end_ms": 19920,
+      "words": [
+        {
+          "word": "Jingwei.\"",
+          "start_ms": 19600,
+          "end_ms": 19920
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "The book is called the Classic of Mountains and Seas.",
+      "start_ms": 20900,
+      "end_ms": 23120,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 20900,
+          "end_ms": 20920
+        },
+        {
+          "word": "book",
+          "start_ms": 20920,
+          "end_ms": 21040
+        },
+        {
+          "word": "is",
+          "start_ms": 21040,
+          "end_ms": 21180
+        },
+        {
+          "word": "called",
+          "start_ms": 21180,
+          "end_ms": 21400
+        },
+        {
+          "word": "the",
+          "start_ms": 21400,
+          "end_ms": 21660
+        },
+        {
+          "word": "Classic",
+          "start_ms": 21820,
+          "end_ms": 22000
+        },
+        {
+          "word": "of",
+          "start_ms": 22000,
+          "end_ms": 22280
+        },
+        {
+          "word": "Mountains",
+          "start_ms": 22280,
+          "end_ms": 22440
+        },
+        {
+          "word": "and",
+          "start_ms": 22580,
+          "end_ms": 22820
+        },
+        {
+          "word": "Seas.",
+          "start_ms": 22820,
+          "end_ms": 23120
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "It is more than two thousand years old, and it is full of strange places and creatures, written down by people we no longer know.",
+      "start_ms": 23800,
+      "end_ms": 30810,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 23800,
+          "end_ms": 23820
+        },
+        {
+          "word": "is",
+          "start_ms": 23800,
+          "end_ms": 23860
+        },
+        {
+          "word": "more",
+          "start_ms": 23860,
+          "end_ms": 24040
+        },
+        {
+          "word": "than",
+          "start_ms": 24040,
+          "end_ms": 24200
+        },
+        {
+          "word": "two",
+          "start_ms": 24200,
+          "end_ms": 24380
+        },
+        {
+          "word": "thousand",
+          "start_ms": 24380,
+          "end_ms": 24700
+        },
+        {
+          "word": "years",
+          "start_ms": 24700,
+          "end_ms": 24940
+        },
+        {
+          "word": "old,",
+          "start_ms": 24940,
+          "end_ms": 25320
+        },
+        {
+          "word": "and",
+          "start_ms": 25760,
+          "end_ms": 25780
+        },
+        {
+          "word": "it",
+          "start_ms": 25760,
+          "end_ms": 25860
+        },
+        {
+          "word": "is",
+          "start_ms": 25860,
+          "end_ms": 25960
+        },
+        {
+          "word": "full",
+          "start_ms": 25960,
+          "end_ms": 26200
+        },
+        {
+          "word": "of",
+          "start_ms": 26200,
+          "end_ms": 26420
+        },
+        {
+          "word": "strange",
+          "start_ms": 26420,
+          "end_ms": 26680
+        },
+        {
+          "word": "places",
+          "start_ms": 26680,
+          "end_ms": 27340
+        },
+        {
+          "word": "and",
+          "start_ms": 27340,
+          "end_ms": 27560
+        },
+        {
+          "word": "creatures,",
+          "start_ms": 27560,
+          "end_ms": 28020
+        },
+        {
+          "word": "written",
+          "start_ms": 28460,
+          "end_ms": 28560
+        },
+        {
+          "word": "down",
+          "start_ms": 28560,
+          "end_ms": 28860
+        },
+        {
+          "word": "by",
+          "start_ms": 28860,
+          "end_ms": 29040
+        },
+        {
+          "word": "people",
+          "start_ms": 29040,
+          "end_ms": 29360
+        },
+        {
+          "word": "we",
+          "start_ms": 29360,
+          "end_ms": 29660
+        },
+        {
+          "word": "no",
+          "start_ms": 29700,
+          "end_ms": 29800
+        },
+        {
+          "word": "longer",
+          "start_ms": 29800,
+          "end_ms": 30060
+        },
+        {
+          "word": "know.",
+          "start_ms": 30060,
+          "end_ms": 30810
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "Most of its entries are short, like notes on a map.",
+      "start_ms": 31220,
+      "end_ms": 33320,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 31220,
+          "end_ms": 31240
+        },
+        {
+          "word": "of",
+          "start_ms": 31220,
+          "end_ms": 31360
+        },
+        {
+          "word": "its",
+          "start_ms": 31360,
+          "end_ms": 31460
+        },
+        {
+          "word": "entries",
+          "start_ms": 31460,
+          "end_ms": 31700
+        },
+        {
+          "word": "are",
+          "start_ms": 31700,
+          "end_ms": 31920
+        },
+        {
+          "word": "short,",
+          "start_ms": 31920,
+          "end_ms": 32380
+        },
+        {
+          "word": "like",
+          "start_ms": 32540,
+          "end_ms": 32660
+        },
+        {
+          "word": "notes",
+          "start_ms": 32660,
+          "end_ms": 32860
+        },
+        {
+          "word": "on",
+          "start_ms": 32860,
+          "end_ms": 33060
+        },
+        {
+          "word": "a",
+          "start_ms": 33060,
+          "end_ms": 33140
+        },
+        {
+          "word": "map.",
+          "start_ms": 33140,
+          "end_ms": 33320
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 2,
+      "text": "This one is short too.",
+      "start_ms": 34080,
+      "end_ms": 35100,
+      "words": [
+        {
+          "word": "This",
+          "start_ms": 34080,
+          "end_ms": 34100
+        },
+        {
+          "word": "one",
+          "start_ms": 34100,
+          "end_ms": 34280
+        },
+        {
+          "word": "is",
+          "start_ms": 34280,
+          "end_ms": 34480
+        },
+        {
+          "word": "short",
+          "start_ms": 34480,
+          "end_ms": 34680
+        },
+        {
+          "word": "too.",
+          "start_ms": 34680,
+          "end_ms": 35100
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 2,
+      "text": "But it holds a whole story, and Chinese readers have been returning to it ever since.",
+      "start_ms": 35640,
+      "end_ms": 39860,
+      "words": [
+        {
+          "word": "But",
+          "start_ms": 35640,
+          "end_ms": 35740
+        },
+        {
+          "word": "it",
+          "start_ms": 35740,
+          "end_ms": 35840
+        },
+        {
+          "word": "holds",
+          "start_ms": 35840,
+          "end_ms": 36040
+        },
+        {
+          "word": "a",
+          "start_ms": 36040,
+          "end_ms": 36320
+        },
+        {
+          "word": "whole",
+          "start_ms": 36320,
+          "end_ms": 36540
+        },
+        {
+          "word": "story,",
+          "start_ms": 36540,
+          "end_ms": 37090
+        },
+        {
+          "word": "and",
+          "start_ms": 37560,
+          "end_ms": 37660
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 37660,
+          "end_ms": 37800
+        },
+        {
+          "word": "readers",
+          "start_ms": 37800,
+          "end_ms": 38160
+        },
+        {
+          "word": "have",
+          "start_ms": 38160,
+          "end_ms": 38420
+        },
+        {
+          "word": "been",
+          "start_ms": 38420,
+          "end_ms": 38560
+        },
+        {
+          "word": "returning",
+          "start_ms": 38760,
+          "end_ms": 38860
+        },
+        {
+          "word": "to",
+          "start_ms": 38860,
+          "end_ms": 39180
+        },
+        {
+          "word": "it",
+          "start_ms": 39180,
+          "end_ms": 39300
+        },
+        {
+          "word": "ever",
+          "start_ms": 39300,
+          "end_ms": 39460
+        },
+        {
+          "word": "since.",
+          "start_ms": 39460,
+          "end_ms": 39860
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "The story says that the bird was once a girl.",
+      "start_ms": 40800,
+      "end_ms": 42920,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 40800,
+          "end_ms": 40840
+        },
+        {
+          "word": "story",
+          "start_ms": 40840,
+          "end_ms": 40980
+        },
+        {
+          "word": "says",
+          "start_ms": 40980,
+          "end_ms": 41380
+        },
+        {
+          "word": "that",
+          "start_ms": 41380,
+          "end_ms": 41640
+        },
+        {
+          "word": "the",
+          "start_ms": 41640,
+          "end_ms": 41740
+        },
+        {
+          "word": "bird",
+          "start_ms": 41740,
+          "end_ms": 41960
+        },
+        {
+          "word": "was",
+          "start_ms": 41960,
+          "end_ms": 42220
+        },
+        {
+          "word": "once",
+          "start_ms": 42220,
+          "end_ms": 42400
+        },
+        {
+          "word": "a",
+          "start_ms": 42400,
+          "end_ms": 42560
+        },
+        {
+          "word": "girl.",
+          "start_ms": 42560,
+          "end_ms": 42920
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 3,
+      "text": "She was the youngest daughter of Yan Di, the Flame Emperor, a legendary ruler from the earliest days of Chinese myth.",
+      "start_ms": 43440,
+      "end_ms": 49200,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 43440,
+          "end_ms": 43540
+        },
+        {
+          "word": "was",
+          "start_ms": 43540,
+          "end_ms": 43620
+        },
+        {
+          "word": "the",
+          "start_ms": 43620,
+          "end_ms": 43740
+        },
+        {
+          "word": "youngest",
+          "start_ms": 43740,
+          "end_ms": 43960
+        },
+        {
+          "word": "daughter",
+          "start_ms": 43960,
+          "end_ms": 44280
+        },
+        {
+          "word": "of",
+          "start_ms": 44280,
+          "end_ms": 44500
+        },
+        {
+          "word": "Yan",
+          "start_ms": 44500,
+          "end_ms": 44600
+        },
+        {
+          "word": "Di,",
+          "start_ms": 44600,
+          "end_ms": 44960
+        },
+        {
+          "word": "the",
+          "start_ms": 45360,
+          "end_ms": 45380
+        },
+        {
+          "word": "Flame",
+          "start_ms": 45460,
+          "end_ms": 45560
+        },
+        {
+          "word": "Emperor,",
+          "start_ms": 45560,
+          "end_ms": 45810
+        },
+        {
+          "word": "a",
+          "start_ms": 46440,
+          "end_ms": 46460
+        },
+        {
+          "word": "legendary",
+          "start_ms": 46440,
+          "end_ms": 46720
+        },
+        {
+          "word": "ruler",
+          "start_ms": 46720,
+          "end_ms": 47220
+        },
+        {
+          "word": "from",
+          "start_ms": 47220,
+          "end_ms": 47540
+        },
+        {
+          "word": "the",
+          "start_ms": 47540,
+          "end_ms": 47660
+        },
+        {
+          "word": "earliest",
+          "start_ms": 47660,
+          "end_ms": 48000
+        },
+        {
+          "word": "days",
+          "start_ms": 48000,
+          "end_ms": 48340
+        },
+        {
+          "word": "of",
+          "start_ms": 48340,
+          "end_ms": 48520
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 48520,
+          "end_ms": 48760
+        },
+        {
+          "word": "myth.",
+          "start_ms": 48760,
+          "end_ms": 49200
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 3,
+      "text": "Her name was Nüwa.",
+      "start_ms": 49860,
+      "end_ms": 50880,
+      "words": [
+        {
+          "word": "Her",
+          "start_ms": 49860,
+          "end_ms": 49880
+        },
+        {
+          "word": "name",
+          "start_ms": 49860,
+          "end_ms": 50140
+        },
+        {
+          "word": "was",
+          "start_ms": 50140,
+          "end_ms": 50420
+        },
+        {
+          "word": "Nüwa.",
+          "start_ms": 50420,
+          "end_ms": 50880
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 3,
+      "text": "She is not the goddess Nüwa of other famous stories, although in English the two names look the same.",
+      "start_ms": 51500,
+      "end_ms": 56080,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 51500,
+          "end_ms": 51520
+        },
+        {
+          "word": "is",
+          "start_ms": 51500,
+          "end_ms": 51620
+        },
+        {
+          "word": "not",
+          "start_ms": 51620,
+          "end_ms": 51760
+        },
+        {
+          "word": "the",
+          "start_ms": 51760,
+          "end_ms": 51880
+        },
+        {
+          "word": "goddess",
+          "start_ms": 51880,
+          "end_ms": 52080
+        },
+        {
+          "word": "Nüwa",
+          "start_ms": 52080,
+          "end_ms": 52560
+        },
+        {
+          "word": "of",
+          "start_ms": 52560,
+          "end_ms": 52700
+        },
+        {
+          "word": "other",
+          "start_ms": 52700,
+          "end_ms": 52860
+        },
+        {
+          "word": "famous",
+          "start_ms": 52860,
+          "end_ms": 53200
+        },
+        {
+          "word": "stories,",
+          "start_ms": 53200,
+          "end_ms": 53600
+        },
+        {
+          "word": "although",
+          "start_ms": 54180,
+          "end_ms": 54340
+        },
+        {
+          "word": "in",
+          "start_ms": 54340,
+          "end_ms": 54440
+        },
+        {
+          "word": "English",
+          "start_ms": 54440,
+          "end_ms": 54780
+        },
+        {
+          "word": "the",
+          "start_ms": 54780,
+          "end_ms": 55080
+        },
+        {
+          "word": "two",
+          "start_ms": 55100,
+          "end_ms": 55200
+        },
+        {
+          "word": "names",
+          "start_ms": 55200,
+          "end_ms": 55400
+        },
+        {
+          "word": "look",
+          "start_ms": 55400,
+          "end_ms": 55580
+        },
+        {
+          "word": "the",
+          "start_ms": 55620,
+          "end_ms": 55720
+        },
+        {
+          "word": "same.",
+          "start_ms": 55720,
+          "end_ms": 56080
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "One day, the girl went to play in the Eastern Sea.",
+      "start_ms": 56660,
+      "end_ms": 59100,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 56660,
+          "end_ms": 56760
+        },
+        {
+          "word": "day,",
+          "start_ms": 56760,
+          "end_ms": 57100
+        },
+        {
+          "word": "the",
+          "start_ms": 57440,
+          "end_ms": 57460
+        },
+        {
+          "word": "girl",
+          "start_ms": 57460,
+          "end_ms": 57640
+        },
+        {
+          "word": "went",
+          "start_ms": 57640,
+          "end_ms": 57800
+        },
+        {
+          "word": "to",
+          "start_ms": 57800,
+          "end_ms": 57960
+        },
+        {
+          "word": "play",
+          "start_ms": 57960,
+          "end_ms": 58140
+        },
+        {
+          "word": "in",
+          "start_ms": 58140,
+          "end_ms": 58340
+        },
+        {
+          "word": "the",
+          "start_ms": 58340,
+          "end_ms": 58420
+        },
+        {
+          "word": "Eastern",
+          "start_ms": 58420,
+          "end_ms": 58700
+        },
+        {
+          "word": "Sea.",
+          "start_ms": 58700,
+          "end_ms": 59100
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 4,
+      "text": "She went out into the water, and she did not come back.",
+      "start_ms": 59680,
+      "end_ms": 62340,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 59680,
+          "end_ms": 59780
+        },
+        {
+          "word": "went",
+          "start_ms": 59780,
+          "end_ms": 59920
+        },
+        {
+          "word": "out",
+          "start_ms": 59920,
+          "end_ms": 60120
+        },
+        {
+          "word": "into",
+          "start_ms": 60120,
+          "end_ms": 60340
+        },
+        {
+          "word": "the",
+          "start_ms": 60340,
+          "end_ms": 60460
+        },
+        {
+          "word": "water,",
+          "start_ms": 60460,
+          "end_ms": 60880
+        },
+        {
+          "word": "and",
+          "start_ms": 61320,
+          "end_ms": 61420
+        },
+        {
+          "word": "she",
+          "start_ms": 61420,
+          "end_ms": 61560
+        },
+        {
+          "word": "did",
+          "start_ms": 61560,
+          "end_ms": 61680
+        },
+        {
+          "word": "not",
+          "start_ms": 61680,
+          "end_ms": 61820
+        },
+        {
+          "word": "come",
+          "start_ms": 61820,
+          "end_ms": 62040
+        },
+        {
+          "word": "back.",
+          "start_ms": 62040,
+          "end_ms": 62340
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 4,
+      "text": "The sea took her.",
+      "start_ms": 62980,
+      "end_ms": 63980,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 62980,
+          "end_ms": 63080
+        },
+        {
+          "word": "sea",
+          "start_ms": 63080,
+          "end_ms": 63300
+        },
+        {
+          "word": "took",
+          "start_ms": 63300,
+          "end_ms": 63660
+        },
+        {
+          "word": "her.",
+          "start_ms": 63660,
+          "end_ms": 63980
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "That is almost all the book tells us about her life.",
+      "start_ms": 64820,
+      "end_ms": 66900,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 64820,
+          "end_ms": 64900
+        },
+        {
+          "word": "is",
+          "start_ms": 64900,
+          "end_ms": 65040
+        },
+        {
+          "word": "almost",
+          "start_ms": 65040,
+          "end_ms": 65160
+        },
+        {
+          "word": "all",
+          "start_ms": 65160,
+          "end_ms": 65560
+        },
+        {
+          "word": "the",
+          "start_ms": 65560,
+          "end_ms": 65700
+        },
+        {
+          "word": "book",
+          "start_ms": 65700,
+          "end_ms": 65800
+        },
+        {
+          "word": "tells",
+          "start_ms": 65800,
+          "end_ms": 66040
+        },
+        {
+          "word": "us",
+          "start_ms": 66040,
+          "end_ms": 66220
+        },
+        {
+          "word": "about",
+          "start_ms": 66220,
+          "end_ms": 66480
+        },
+        {
+          "word": "her",
+          "start_ms": 66480,
+          "end_ms": 66660
+        },
+        {
+          "word": "life.",
+          "start_ms": 66660,
+          "end_ms": 66900
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 5,
+      "text": "It does not say how old she was, or whether anyone saw it happen, or what her father did.",
+      "start_ms": 67580,
+      "end_ms": 72090,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 67580,
+          "end_ms": 67600
+        },
+        {
+          "word": "does",
+          "start_ms": 67580,
+          "end_ms": 67660
+        },
+        {
+          "word": "not",
+          "start_ms": 67660,
+          "end_ms": 67800
+        },
+        {
+          "word": "say",
+          "start_ms": 67800,
+          "end_ms": 67980
+        },
+        {
+          "word": "how",
+          "start_ms": 67980,
+          "end_ms": 68180
+        },
+        {
+          "word": "old",
+          "start_ms": 68180,
+          "end_ms": 68400
+        },
+        {
+          "word": "she",
+          "start_ms": 68400,
+          "end_ms": 68580
+        },
+        {
+          "word": "was,",
+          "start_ms": 68580,
+          "end_ms": 69030
+        },
+        {
+          "word": "or",
+          "start_ms": 69340,
+          "end_ms": 69360
+        },
+        {
+          "word": "whether",
+          "start_ms": 69340,
+          "end_ms": 69540
+        },
+        {
+          "word": "anyone",
+          "start_ms": 69540,
+          "end_ms": 69820
+        },
+        {
+          "word": "saw",
+          "start_ms": 69820,
+          "end_ms": 70100
+        },
+        {
+          "word": "it",
+          "start_ms": 70100,
+          "end_ms": 70240
+        },
+        {
+          "word": "happen,",
+          "start_ms": 70240,
+          "end_ms": 70760
+        },
+        {
+          "word": "or",
+          "start_ms": 71120,
+          "end_ms": 71220
+        },
+        {
+          "word": "what",
+          "start_ms": 71220,
+          "end_ms": 71360
+        },
+        {
+          "word": "her",
+          "start_ms": 71360,
+          "end_ms": 71500
+        },
+        {
+          "word": "father",
+          "start_ms": 71500,
+          "end_ms": 71740
+        },
+        {
+          "word": "did.",
+          "start_ms": 71740,
+          "end_ms": 72090
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 5,
+      "text": "It moves straight on to what came next.",
+      "start_ms": 72840,
+      "end_ms": 74480,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 72840,
+          "end_ms": 72860
+        },
+        {
+          "word": "moves",
+          "start_ms": 72840,
+          "end_ms": 73000
+        },
+        {
+          "word": "straight",
+          "start_ms": 73000,
+          "end_ms": 73360
+        },
+        {
+          "word": "on",
+          "start_ms": 73360,
+          "end_ms": 73660
+        },
+        {
+          "word": "to",
+          "start_ms": 73660,
+          "end_ms": 73900
+        },
+        {
+          "word": "what",
+          "start_ms": 73900,
+          "end_ms": 74020
+        },
+        {
+          "word": "came",
+          "start_ms": 74020,
+          "end_ms": 74200
+        },
+        {
+          "word": "next.",
+          "start_ms": 74200,
+          "end_ms": 74480
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 5,
+      "text": "The girl became the bird.",
+      "start_ms": 75320,
+      "end_ms": 76740,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 75320,
+          "end_ms": 75340
+        },
+        {
+          "word": "girl",
+          "start_ms": 75320,
+          "end_ms": 75540
+        },
+        {
+          "word": "became",
+          "start_ms": 75540,
+          "end_ms": 75920
+        },
+        {
+          "word": "the",
+          "start_ms": 76000,
+          "end_ms": 76400
+        },
+        {
+          "word": "bird.",
+          "start_ms": 76400,
+          "end_ms": 76740
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 5,
+      "text": "And the bird began to work.",
+      "start_ms": 77360,
+      "end_ms": 78820,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 77360,
+          "end_ms": 77420
+        },
+        {
+          "word": "the",
+          "start_ms": 77420,
+          "end_ms": 77500
+        },
+        {
+          "word": "bird",
+          "start_ms": 77500,
+          "end_ms": 77720
+        },
+        {
+          "word": "began",
+          "start_ms": 77720,
+          "end_ms": 78200
+        },
+        {
+          "word": "to",
+          "start_ms": 78200,
+          "end_ms": 78560
+        },
+        {
+          "word": "work.",
+          "start_ms": 78560,
+          "end_ms": 78820
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 6,
+      "text": "Every day, Jingwei flew to the mountains in the west and picked up a small twig or a stone in her beak.",
+      "start_ms": 79740,
+      "end_ms": 85100,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 79740,
+          "end_ms": 79840
+        },
+        {
+          "word": "day,",
+          "start_ms": 79840,
+          "end_ms": 80260
+        },
+        {
+          "word": "Jingwei",
+          "start_ms": 80620,
+          "end_ms": 80820
+        },
+        {
+          "word": "flew",
+          "start_ms": 80820,
+          "end_ms": 81120
+        },
+        {
+          "word": "to",
+          "start_ms": 81120,
+          "end_ms": 81340
+        },
+        {
+          "word": "the",
+          "start_ms": 81340,
+          "end_ms": 81420
+        },
+        {
+          "word": "mountains",
+          "start_ms": 81420,
+          "end_ms": 81660
+        },
+        {
+          "word": "in",
+          "start_ms": 81860,
+          "end_ms": 81960
+        },
+        {
+          "word": "the",
+          "start_ms": 81960,
+          "end_ms": 82060
+        },
+        {
+          "word": "west",
+          "start_ms": 82060,
+          "end_ms": 82240
+        },
+        {
+          "word": "and",
+          "start_ms": 82680,
+          "end_ms": 82780
+        },
+        {
+          "word": "picked",
+          "start_ms": 82780,
+          "end_ms": 82960
+        },
+        {
+          "word": "up",
+          "start_ms": 82960,
+          "end_ms": 83120
+        },
+        {
+          "word": "a",
+          "start_ms": 83120,
+          "end_ms": 83260
+        },
+        {
+          "word": "small",
+          "start_ms": 83260,
+          "end_ms": 83500
+        },
+        {
+          "word": "twig",
+          "start_ms": 83500,
+          "end_ms": 83960
+        },
+        {
+          "word": "or",
+          "start_ms": 83960,
+          "end_ms": 84180
+        },
+        {
+          "word": "a",
+          "start_ms": 84180,
+          "end_ms": 84260
+        },
+        {
+          "word": "stone",
+          "start_ms": 84260,
+          "end_ms": 84500
+        },
+        {
+          "word": "in",
+          "start_ms": 84500,
+          "end_ms": 84760
+        },
+        {
+          "word": "her",
+          "start_ms": 84760,
+          "end_ms": 84860
+        },
+        {
+          "word": "beak.",
+          "start_ms": 84860,
+          "end_ms": 85100
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 6,
+      "text": "Then she flew east, all the way to the sea, and dropped it into the water.",
+      "start_ms": 85840,
+      "end_ms": 89520,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 85840,
+          "end_ms": 85900
+        },
+        {
+          "word": "she",
+          "start_ms": 85900,
+          "end_ms": 86060
+        },
+        {
+          "word": "flew",
+          "start_ms": 86060,
+          "end_ms": 86220
+        },
+        {
+          "word": "east,",
+          "start_ms": 86220,
+          "end_ms": 86620
+        },
+        {
+          "word": "all",
+          "start_ms": 87080,
+          "end_ms": 87220
+        },
+        {
+          "word": "the",
+          "start_ms": 87220,
+          "end_ms": 87380
+        },
+        {
+          "word": "way",
+          "start_ms": 87380,
+          "end_ms": 87500
+        },
+        {
+          "word": "to",
+          "start_ms": 87500,
+          "end_ms": 87660
+        },
+        {
+          "word": "the",
+          "start_ms": 87660,
+          "end_ms": 87760
+        },
+        {
+          "word": "sea,",
+          "start_ms": 87760,
+          "end_ms": 88080
+        },
+        {
+          "word": "and",
+          "start_ms": 88460,
+          "end_ms": 88560
+        },
+        {
+          "word": "dropped",
+          "start_ms": 88560,
+          "end_ms": 88780
+        },
+        {
+          "word": "it",
+          "start_ms": 88780,
+          "end_ms": 88960
+        },
+        {
+          "word": "into",
+          "start_ms": 89060,
+          "end_ms": 89160
+        },
+        {
+          "word": "the",
+          "start_ms": 89160,
+          "end_ms": 89260
+        },
+        {
+          "word": "water.",
+          "start_ms": 89260,
+          "end_ms": 89520
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 6,
+      "text": "Then she went back for another.",
+      "start_ms": 90380,
+      "end_ms": 91460,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 90380,
+          "end_ms": 90400
+        },
+        {
+          "word": "she",
+          "start_ms": 90380,
+          "end_ms": 90540
+        },
+        {
+          "word": "went",
+          "start_ms": 90540,
+          "end_ms": 90660
+        },
+        {
+          "word": "back",
+          "start_ms": 90660,
+          "end_ms": 90860
+        },
+        {
+          "word": "for",
+          "start_ms": 90860,
+          "end_ms": 91080
+        },
+        {
+          "word": "another.",
+          "start_ms": 91080,
+          "end_ms": 91460
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 6,
+      "text": "She was trying to fill the Eastern Sea.",
+      "start_ms": 92200,
+      "end_ms": 95400,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 92200,
+          "end_ms": 92220
+        },
+        {
+          "word": "was",
+          "start_ms": 92200,
+          "end_ms": 92320
+        },
+        {
+          "word": "trying",
+          "start_ms": 92320,
+          "end_ms": 92560
+        },
+        {
+          "word": "to",
+          "start_ms": 92560,
+          "end_ms": 92880
+        },
+        {
+          "word": "fill",
+          "start_ms": 92880,
+          "end_ms": 93160
+        },
+        {
+          "word": "the",
+          "start_ms": 93160,
+          "end_ms": 93420
+        },
+        {
+          "word": "Eastern",
+          "start_ms": 93560,
+          "end_ms": 93780
+        },
+        {
+          "word": "Sea.",
+          "start_ms": 93780,
+          "end_ms": 95400
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 7,
+      "text": "You do not need to be good at mathematics to see the problem.",
+      "start_ms": 95400,
+      "end_ms": 97660,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 95400,
+          "end_ms": 95420
+        },
+        {
+          "word": "do",
+          "start_ms": 95400,
+          "end_ms": 95500
+        },
+        {
+          "word": "not",
+          "start_ms": 95500,
+          "end_ms": 95640
+        },
+        {
+          "word": "need",
+          "start_ms": 95640,
+          "end_ms": 95800
+        },
+        {
+          "word": "to",
+          "start_ms": 95800,
+          "end_ms": 95880
+        },
+        {
+          "word": "be",
+          "start_ms": 95880,
+          "end_ms": 95980
+        },
+        {
+          "word": "good",
+          "start_ms": 95980,
+          "end_ms": 96120
+        },
+        {
+          "word": "at",
+          "start_ms": 96120,
+          "end_ms": 96240
+        },
+        {
+          "word": "mathematics",
+          "start_ms": 96240,
+          "end_ms": 96460
+        },
+        {
+          "word": "to",
+          "start_ms": 96460,
+          "end_ms": 96980
+        },
+        {
+          "word": "see",
+          "start_ms": 96980,
+          "end_ms": 97140
+        },
+        {
+          "word": "the",
+          "start_ms": 97140,
+          "end_ms": 97260
+        },
+        {
+          "word": "problem.",
+          "start_ms": 97260,
+          "end_ms": 97660
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 7,
+      "text": "A sea is very large.",
+      "start_ms": 98160,
+      "end_ms": 99640,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 98160,
+          "end_ms": 98240
+        },
+        {
+          "word": "sea",
+          "start_ms": 98240,
+          "end_ms": 98460
+        },
+        {
+          "word": "is",
+          "start_ms": 98460,
+          "end_ms": 98800
+        },
+        {
+          "word": "very",
+          "start_ms": 98800,
+          "end_ms": 99040
+        },
+        {
+          "word": "large.",
+          "start_ms": 99040,
+          "end_ms": 99640
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 7,
+      "text": "A twig is very small.",
+      "start_ms": 99880,
+      "end_ms": 101220,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 99880,
+          "end_ms": 99940
+        },
+        {
+          "word": "twig",
+          "start_ms": 100060,
+          "end_ms": 100240
+        },
+        {
+          "word": "is",
+          "start_ms": 100240,
+          "end_ms": 100480
+        },
+        {
+          "word": "very",
+          "start_ms": 100480,
+          "end_ms": 100700
+        },
+        {
+          "word": "small.",
+          "start_ms": 100700,
+          "end_ms": 101220
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 7,
+      "text": "One bird can carry only one at a time.",
+      "start_ms": 101760,
+      "end_ms": 104140,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 101760,
+          "end_ms": 101880
+        },
+        {
+          "word": "bird",
+          "start_ms": 101880,
+          "end_ms": 102120
+        },
+        {
+          "word": "can",
+          "start_ms": 102120,
+          "end_ms": 102360
+        },
+        {
+          "word": "carry",
+          "start_ms": 102360,
+          "end_ms": 102640
+        },
+        {
+          "word": "only",
+          "start_ms": 102640,
+          "end_ms": 103000
+        },
+        {
+          "word": "one",
+          "start_ms": 103000,
+          "end_ms": 103260
+        },
+        {
+          "word": "at",
+          "start_ms": 103260,
+          "end_ms": 103460
+        },
+        {
+          "word": "a",
+          "start_ms": 103460,
+          "end_ms": 103540
+        },
+        {
+          "word": "time.",
+          "start_ms": 103540,
+          "end_ms": 104140
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 7,
+      "text": "If you stand on a beach and look out at the water, the plan makes no sense at all.",
+      "start_ms": 104620,
+      "end_ms": 108620,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 104620,
+          "end_ms": 104700
+        },
+        {
+          "word": "you",
+          "start_ms": 104700,
+          "end_ms": 104800
+        },
+        {
+          "word": "stand",
+          "start_ms": 104800,
+          "end_ms": 105000
+        },
+        {
+          "word": "on",
+          "start_ms": 105000,
+          "end_ms": 105180
+        },
+        {
+          "word": "a",
+          "start_ms": 105180,
+          "end_ms": 105260
+        },
+        {
+          "word": "beach",
+          "start_ms": 105260,
+          "end_ms": 105420
+        },
+        {
+          "word": "and",
+          "start_ms": 105420,
+          "end_ms": 105800
+        },
+        {
+          "word": "look",
+          "start_ms": 105800,
+          "end_ms": 105940
+        },
+        {
+          "word": "out",
+          "start_ms": 105940,
+          "end_ms": 106160
+        },
+        {
+          "word": "at",
+          "start_ms": 106160,
+          "end_ms": 106280
+        },
+        {
+          "word": "the",
+          "start_ms": 106280,
+          "end_ms": 106360
+        },
+        {
+          "word": "water,",
+          "start_ms": 106360,
+          "end_ms": 106760
+        },
+        {
+          "word": "the",
+          "start_ms": 107120,
+          "end_ms": 107200
+        },
+        {
+          "word": "plan",
+          "start_ms": 107280,
+          "end_ms": 107380
+        },
+        {
+          "word": "makes",
+          "start_ms": 107380,
+          "end_ms": 107740
+        },
+        {
+          "word": "no",
+          "start_ms": 107740,
+          "end_ms": 108000
+        },
+        {
+          "word": "sense",
+          "start_ms": 108000,
+          "end_ms": 108240
+        },
+        {
+          "word": "at",
+          "start_ms": 108240,
+          "end_ms": 108400
+        },
+        {
+          "word": "all.",
+          "start_ms": 108400,
+          "end_ms": 108620
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 8,
+      "text": "The old text does not argue about this.",
+      "start_ms": 109380,
+      "end_ms": 111080,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 109380,
+          "end_ms": 109440
+        },
+        {
+          "word": "old",
+          "start_ms": 109440,
+          "end_ms": 109580
+        },
+        {
+          "word": "text",
+          "start_ms": 109580,
+          "end_ms": 109860
+        },
+        {
+          "word": "does",
+          "start_ms": 109860,
+          "end_ms": 110220
+        },
+        {
+          "word": "not",
+          "start_ms": 110220,
+          "end_ms": 110360
+        },
+        {
+          "word": "argue",
+          "start_ms": 110360,
+          "end_ms": 110620
+        },
+        {
+          "word": "about",
+          "start_ms": 110620,
+          "end_ms": 110940
+        },
+        {
+          "word": "this.",
+          "start_ms": 110940,
+          "end_ms": 111080
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 8,
+      "text": "It does not tell us that Jingwei succeeded, and it does not tell us that she failed.",
+      "start_ms": 111840,
+      "end_ms": 115580,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 111840,
+          "end_ms": 111860
+        },
+        {
+          "word": "does",
+          "start_ms": 111840,
+          "end_ms": 111940
+        },
+        {
+          "word": "not",
+          "start_ms": 111940,
+          "end_ms": 112080
+        },
+        {
+          "word": "tell",
+          "start_ms": 112080,
+          "end_ms": 112280
+        },
+        {
+          "word": "us",
+          "start_ms": 112280,
+          "end_ms": 112420
+        },
+        {
+          "word": "that",
+          "start_ms": 112420,
+          "end_ms": 112560
+        },
+        {
+          "word": "Jingwei",
+          "start_ms": 112560,
+          "end_ms": 112940
+        },
+        {
+          "word": "succeeded,",
+          "start_ms": 112940,
+          "end_ms": 113290
+        },
+        {
+          "word": "and",
+          "start_ms": 114100,
+          "end_ms": 114160
+        },
+        {
+          "word": "it",
+          "start_ms": 114160,
+          "end_ms": 114240
+        },
+        {
+          "word": "does",
+          "start_ms": 114240,
+          "end_ms": 114360
+        },
+        {
+          "word": "not",
+          "start_ms": 114360,
+          "end_ms": 114500
+        },
+        {
+          "word": "tell",
+          "start_ms": 114500,
+          "end_ms": 114720
+        },
+        {
+          "word": "us",
+          "start_ms": 114720,
+          "end_ms": 114880
+        },
+        {
+          "word": "that",
+          "start_ms": 114880,
+          "end_ms": 115040
+        },
+        {
+          "word": "she",
+          "start_ms": 115040,
+          "end_ms": 115200
+        },
+        {
+          "word": "failed.",
+          "start_ms": 115200,
+          "end_ms": 115580
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 8,
+      "text": "It does not say she was brave, or angry, or sad.",
+      "start_ms": 116320,
+      "end_ms": 119030,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 116320,
+          "end_ms": 116340
+        },
+        {
+          "word": "does",
+          "start_ms": 116320,
+          "end_ms": 116420
+        },
+        {
+          "word": "not",
+          "start_ms": 116420,
+          "end_ms": 116540
+        },
+        {
+          "word": "say",
+          "start_ms": 116540,
+          "end_ms": 116780
+        },
+        {
+          "word": "she",
+          "start_ms": 116780,
+          "end_ms": 116960
+        },
+        {
+          "word": "was",
+          "start_ms": 116960,
+          "end_ms": 117100
+        },
+        {
+          "word": "brave,",
+          "start_ms": 117100,
+          "end_ms": 117820
+        },
+        {
+          "word": "or",
+          "start_ms": 117820,
+          "end_ms": 117860
+        },
+        {
+          "word": "angry,",
+          "start_ms": 117860,
+          "end_ms": 118480
+        },
+        {
+          "word": "or",
+          "start_ms": 118580,
+          "end_ms": 118680
+        },
+        {
+          "word": "sad.",
+          "start_ms": 118680,
+          "end_ms": 119030
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 8,
+      "text": "It only describes what she did, again and again, and leaves the rest to us.",
+      "start_ms": 119640,
+      "end_ms": 124420,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 119640,
+          "end_ms": 119680
+        },
+        {
+          "word": "only",
+          "start_ms": 119680,
+          "end_ms": 119940
+        },
+        {
+          "word": "describes",
+          "start_ms": 120380,
+          "end_ms": 120480
+        },
+        {
+          "word": "what",
+          "start_ms": 120480,
+          "end_ms": 120900
+        },
+        {
+          "word": "she",
+          "start_ms": 120900,
+          "end_ms": 121080
+        },
+        {
+          "word": "did,",
+          "start_ms": 121080,
+          "end_ms": 121730
+        },
+        {
+          "word": "again",
+          "start_ms": 121820,
+          "end_ms": 122100
+        },
+        {
+          "word": "and",
+          "start_ms": 122100,
+          "end_ms": 122460
+        },
+        {
+          "word": "again,",
+          "start_ms": 122460,
+          "end_ms": 122960
+        },
+        {
+          "word": "and",
+          "start_ms": 123200,
+          "end_ms": 123300
+        },
+        {
+          "word": "leaves",
+          "start_ms": 123300,
+          "end_ms": 123480
+        },
+        {
+          "word": "the",
+          "start_ms": 123480,
+          "end_ms": 123680
+        },
+        {
+          "word": "rest",
+          "start_ms": 123680,
+          "end_ms": 123800
+        },
+        {
+          "word": "to",
+          "start_ms": 123800,
+          "end_ms": 124040
+        },
+        {
+          "word": "us.",
+          "start_ms": 124040,
+          "end_ms": 124420
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 8,
+      "text": "Perhaps that is why the story has lasted.",
+      "start_ms": 125520,
+      "end_ms": 127680,
+      "words": [
+        {
+          "word": "Perhaps",
+          "start_ms": 125520,
+          "end_ms": 125680
+        },
+        {
+          "word": "that",
+          "start_ms": 125680,
+          "end_ms": 126060
+        },
+        {
+          "word": "is",
+          "start_ms": 126060,
+          "end_ms": 126260
+        },
+        {
+          "word": "why",
+          "start_ms": 126260,
+          "end_ms": 126420
+        },
+        {
+          "word": "the",
+          "start_ms": 126420,
+          "end_ms": 126580
+        },
+        {
+          "word": "story",
+          "start_ms": 126580,
+          "end_ms": 126840
+        },
+        {
+          "word": "has",
+          "start_ms": 126840,
+          "end_ms": 127080
+        },
+        {
+          "word": "lasted.",
+          "start_ms": 127080,
+          "end_ms": 127680
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 8,
+      "text": "Each reader has to decide what it means.",
+      "start_ms": 128160,
+      "end_ms": 130140,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 128160,
+          "end_ms": 128260
+        },
+        {
+          "word": "reader",
+          "start_ms": 128260,
+          "end_ms": 128560
+        },
+        {
+          "word": "has",
+          "start_ms": 128560,
+          "end_ms": 128820
+        },
+        {
+          "word": "to",
+          "start_ms": 128820,
+          "end_ms": 129020
+        },
+        {
+          "word": "decide",
+          "start_ms": 129020,
+          "end_ms": 129220
+        },
+        {
+          "word": "what",
+          "start_ms": 129260,
+          "end_ms": 129600
+        },
+        {
+          "word": "it",
+          "start_ms": 129600,
+          "end_ms": 129700
+        },
+        {
+          "word": "means.",
+          "start_ms": 129700,
+          "end_ms": 130140
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 9,
+      "text": "About sixteen hundred years ago, the poet Tao Yuanming read the same book and wrote a set of poems about it.",
+      "start_ms": 131100,
+      "end_ms": 137000,
+      "words": [
+        {
+          "word": "About",
+          "start_ms": 131100,
+          "end_ms": 131240
+        },
+        {
+          "word": "sixteen",
+          "start_ms": 131240,
+          "end_ms": 131560
+        },
+        {
+          "word": "hundred",
+          "start_ms": 131560,
+          "end_ms": 132000
+        },
+        {
+          "word": "years",
+          "start_ms": 132000,
+          "end_ms": 132220
+        },
+        {
+          "word": "ago,",
+          "start_ms": 132220,
+          "end_ms": 132820
+        },
+        {
+          "word": "the",
+          "start_ms": 133080,
+          "end_ms": 133180
+        },
+        {
+          "word": "poet",
+          "start_ms": 133180,
+          "end_ms": 133460
+        },
+        {
+          "word": "Tao",
+          "start_ms": 133460,
+          "end_ms": 133720
+        },
+        {
+          "word": "Yuanming",
+          "start_ms": 133720,
+          "end_ms": 134420
+        },
+        {
+          "word": "read",
+          "start_ms": 134420,
+          "end_ms": 134780
+        },
+        {
+          "word": "the",
+          "start_ms": 134780,
+          "end_ms": 134960
+        },
+        {
+          "word": "same",
+          "start_ms": 134960,
+          "end_ms": 135140
+        },
+        {
+          "word": "book",
+          "start_ms": 135140,
+          "end_ms": 135380
+        },
+        {
+          "word": "and",
+          "start_ms": 135380,
+          "end_ms": 135740
+        },
+        {
+          "word": "wrote",
+          "start_ms": 135740,
+          "end_ms": 135920
+        },
+        {
+          "word": "a",
+          "start_ms": 135920,
+          "end_ms": 135940
+        },
+        {
+          "word": "set",
+          "start_ms": 135920,
+          "end_ms": 136140
+        },
+        {
+          "word": "of",
+          "start_ms": 136140,
+          "end_ms": 136220
+        },
+        {
+          "word": "poems",
+          "start_ms": 136220,
+          "end_ms": 136440
+        },
+        {
+          "word": "about",
+          "start_ms": 136440,
+          "end_ms": 136820
+        },
+        {
+          "word": "it.",
+          "start_ms": 136820,
+          "end_ms": 137000
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 9,
+      "text": "In one of them he wrote that Jingwei carried tiny pieces of wood in her beak, meaning to fill the great sea, and he placed her beside other figures who refused to give up.",
+      "start_ms": 137680,
+      "end_ms": 146640,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 137680,
+          "end_ms": 137700
+        },
+        {
+          "word": "one",
+          "start_ms": 137680,
+          "end_ms": 137820
+        },
+        {
+          "word": "of",
+          "start_ms": 137820,
+          "end_ms": 137980
+        },
+        {
+          "word": "them",
+          "start_ms": 137980,
+          "end_ms": 138180
+        },
+        {
+          "word": "he",
+          "start_ms": 138180,
+          "end_ms": 138280
+        },
+        {
+          "word": "wrote",
+          "start_ms": 138280,
+          "end_ms": 138480
+        },
+        {
+          "word": "that",
+          "start_ms": 138480,
+          "end_ms": 138680
+        },
+        {
+          "word": "Jingwei",
+          "start_ms": 138680,
+          "end_ms": 139080
+        },
+        {
+          "word": "carried",
+          "start_ms": 139080,
+          "end_ms": 139420
+        },
+        {
+          "word": "tiny",
+          "start_ms": 139420,
+          "end_ms": 139900
+        },
+        {
+          "word": "pieces",
+          "start_ms": 139900,
+          "end_ms": 140340
+        },
+        {
+          "word": "of",
+          "start_ms": 140360,
+          "end_ms": 140560
+        },
+        {
+          "word": "wood",
+          "start_ms": 140560,
+          "end_ms": 140760
+        },
+        {
+          "word": "in",
+          "start_ms": 140760,
+          "end_ms": 140900
+        },
+        {
+          "word": "her",
+          "start_ms": 140900,
+          "end_ms": 141000
+        },
+        {
+          "word": "beak,",
+          "start_ms": 141000,
+          "end_ms": 141260
+        },
+        {
+          "word": "meaning",
+          "start_ms": 141880,
+          "end_ms": 141920
+        },
+        {
+          "word": "to",
+          "start_ms": 141920,
+          "end_ms": 142140
+        },
+        {
+          "word": "fill",
+          "start_ms": 142140,
+          "end_ms": 142380
+        },
+        {
+          "word": "the",
+          "start_ms": 142380,
+          "end_ms": 142620
+        },
+        {
+          "word": "great",
+          "start_ms": 142620,
+          "end_ms": 142820
+        },
+        {
+          "word": "sea,",
+          "start_ms": 142820,
+          "end_ms": 143220
+        },
+        {
+          "word": "and",
+          "start_ms": 143880,
+          "end_ms": 143980
+        },
+        {
+          "word": "he",
+          "start_ms": 143980,
+          "end_ms": 144060
+        },
+        {
+          "word": "placed",
+          "start_ms": 144060,
+          "end_ms": 144280
+        },
+        {
+          "word": "her",
+          "start_ms": 144280,
+          "end_ms": 144500
+        },
+        {
+          "word": "beside",
+          "start_ms": 144500,
+          "end_ms": 144740
+        },
+        {
+          "word": "other",
+          "start_ms": 144740,
+          "end_ms": 145060
+        },
+        {
+          "word": "figures",
+          "start_ms": 145060,
+          "end_ms": 145320
+        },
+        {
+          "word": "who",
+          "start_ms": 145320,
+          "end_ms": 145720
+        },
+        {
+          "word": "refused",
+          "start_ms": 145720,
+          "end_ms": 145940
+        },
+        {
+          "word": "to",
+          "start_ms": 145940,
+          "end_ms": 146340
+        },
+        {
+          "word": "give",
+          "start_ms": 146340,
+          "end_ms": 146440
+        },
+        {
+          "word": "up.",
+          "start_ms": 146440,
+          "end_ms": 146640
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "paragraph": 9,
+      "text": "For him, the bird was a picture of a will that does not break, even when the task is impossible.",
+      "start_ms": 147420,
+      "end_ms": 152140,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 147420,
+          "end_ms": 147520
+        },
+        {
+          "word": "him,",
+          "start_ms": 147520,
+          "end_ms": 147940
+        },
+        {
+          "word": "the",
+          "start_ms": 148040,
+          "end_ms": 148060
+        },
+        {
+          "word": "bird",
+          "start_ms": 148040,
+          "end_ms": 148280
+        },
+        {
+          "word": "was",
+          "start_ms": 148280,
+          "end_ms": 148480
+        },
+        {
+          "word": "a",
+          "start_ms": 148480,
+          "end_ms": 148580
+        },
+        {
+          "word": "picture",
+          "start_ms": 148580,
+          "end_ms": 148880
+        },
+        {
+          "word": "of",
+          "start_ms": 148880,
+          "end_ms": 149140
+        },
+        {
+          "word": "a",
+          "start_ms": 149140,
+          "end_ms": 149240
+        },
+        {
+          "word": "will",
+          "start_ms": 149240,
+          "end_ms": 149440
+        },
+        {
+          "word": "that",
+          "start_ms": 149440,
+          "end_ms": 149700
+        },
+        {
+          "word": "does",
+          "start_ms": 149740,
+          "end_ms": 149840
+        },
+        {
+          "word": "not",
+          "start_ms": 149840,
+          "end_ms": 150020
+        },
+        {
+          "word": "break,",
+          "start_ms": 150020,
+          "end_ms": 150400
+        },
+        {
+          "word": "even",
+          "start_ms": 150700,
+          "end_ms": 150920
+        },
+        {
+          "word": "when",
+          "start_ms": 150920,
+          "end_ms": 151080
+        },
+        {
+          "word": "the",
+          "start_ms": 151080,
+          "end_ms": 151180
+        },
+        {
+          "word": "task",
+          "start_ms": 151180,
+          "end_ms": 151380
+        },
+        {
+          "word": "is",
+          "start_ms": 151380,
+          "end_ms": 151600
+        },
+        {
+          "word": "impossible.",
+          "start_ms": 151600,
+          "end_ms": 152140
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "paragraph": 10,
+      "text": "Later, the story became a set phrase in Chinese: \"Jingwei fills the sea.\"",
+      "start_ms": 153280,
+      "end_ms": 157520,
+      "words": [
+        {
+          "word": "Later,",
+          "start_ms": 153280,
+          "end_ms": 153800
+        },
+        {
+          "word": "the",
+          "start_ms": 154020,
+          "end_ms": 154120
+        },
+        {
+          "word": "story",
+          "start_ms": 154120,
+          "end_ms": 154340
+        },
+        {
+          "word": "became",
+          "start_ms": 154340,
+          "end_ms": 154640
+        },
+        {
+          "word": "a",
+          "start_ms": 154640,
+          "end_ms": 154780
+        },
+        {
+          "word": "set",
+          "start_ms": 154780,
+          "end_ms": 154960
+        },
+        {
+          "word": "phrase",
+          "start_ms": 154960,
+          "end_ms": 155220
+        },
+        {
+          "word": "in",
+          "start_ms": 155220,
+          "end_ms": 155460
+        },
+        {
+          "word": "Chinese:",
+          "start_ms": 155460,
+          "end_ms": 155880
+        },
+        {
+          "word": "\"Jingwei",
+          "start_ms": 156460,
+          "end_ms": 156740
+        },
+        {
+          "word": "fills",
+          "start_ms": 156740,
+          "end_ms": 156980
+        },
+        {
+          "word": "the",
+          "start_ms": 156980,
+          "end_ms": 157300
+        },
+        {
+          "word": "sea.\"",
+          "start_ms": 157300,
+          "end_ms": 157520
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "paragraph": 10,
+      "text": "People still use it to describe someone who keeps going against enormous odds, with patience that looks almost foolish from the outside.",
+      "start_ms": 158360,
+      "end_ms": 165240,
+      "words": [
+        {
+          "word": "People",
+          "start_ms": 158360,
+          "end_ms": 158420
+        },
+        {
+          "word": "still",
+          "start_ms": 158420,
+          "end_ms": 158660
+        },
+        {
+          "word": "use",
+          "start_ms": 158660,
+          "end_ms": 158900
+        },
+        {
+          "word": "it",
+          "start_ms": 158900,
+          "end_ms": 159040
+        },
+        {
+          "word": "to",
+          "start_ms": 159040,
+          "end_ms": 159120
+        },
+        {
+          "word": "describe",
+          "start_ms": 159160,
+          "end_ms": 159360
+        },
+        {
+          "word": "someone",
+          "start_ms": 159360,
+          "end_ms": 159780
+        },
+        {
+          "word": "who",
+          "start_ms": 159780,
+          "end_ms": 160060
+        },
+        {
+          "word": "keeps",
+          "start_ms": 160060,
+          "end_ms": 160300
+        },
+        {
+          "word": "going",
+          "start_ms": 160480,
+          "end_ms": 160660
+        },
+        {
+          "word": "against",
+          "start_ms": 160660,
+          "end_ms": 160980
+        },
+        {
+          "word": "enormous",
+          "start_ms": 160980,
+          "end_ms": 161320
+        },
+        {
+          "word": "odds,",
+          "start_ms": 161320,
+          "end_ms": 162120
+        },
+        {
+          "word": "with",
+          "start_ms": 162540,
+          "end_ms": 162560
+        },
+        {
+          "word": "patience",
+          "start_ms": 162540,
+          "end_ms": 162920
+        },
+        {
+          "word": "that",
+          "start_ms": 162920,
+          "end_ms": 163240
+        },
+        {
+          "word": "looks",
+          "start_ms": 163240,
+          "end_ms": 163460
+        },
+        {
+          "word": "almost",
+          "start_ms": 163460,
+          "end_ms": 163860
+        },
+        {
+          "word": "foolish",
+          "start_ms": 163860,
+          "end_ms": 164200
+        },
+        {
+          "word": "from",
+          "start_ms": 164200,
+          "end_ms": 164540
+        },
+        {
+          "word": "the",
+          "start_ms": 164540,
+          "end_ms": 164680
+        },
+        {
+          "word": "outside.",
+          "start_ms": 164680,
+          "end_ms": 165240
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "paragraph": 10,
+      "text": "It can be praise.",
+      "start_ms": 165780,
+      "end_ms": 166390,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 165780,
+          "end_ms": 165800
+        },
+        {
+          "word": "can",
+          "start_ms": 165780,
+          "end_ms": 165920
+        },
+        {
+          "word": "be",
+          "start_ms": 165920,
+          "end_ms": 166040
+        },
+        {
+          "word": "praise.",
+          "start_ms": 166040,
+          "end_ms": 166390
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "paragraph": 10,
+      "text": "It can also be a gentle warning.",
+      "start_ms": 167000,
+      "end_ms": 168520,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 167000,
+          "end_ms": 167020
+        },
+        {
+          "word": "can",
+          "start_ms": 167000,
+          "end_ms": 167180
+        },
+        {
+          "word": "also",
+          "start_ms": 167180,
+          "end_ms": 167420
+        },
+        {
+          "word": "be",
+          "start_ms": 167420,
+          "end_ms": 167640
+        },
+        {
+          "word": "a",
+          "start_ms": 167640,
+          "end_ms": 167820
+        },
+        {
+          "word": "gentle",
+          "start_ms": 167820,
+          "end_ms": 168020
+        },
+        {
+          "word": "warning.",
+          "start_ms": 168020,
+          "end_ms": 168520
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "paragraph": 10,
+      "text": "Is she admirable, or is she wasting her life?",
+      "start_ms": 169260,
+      "end_ms": 171640,
+      "words": [
+        {
+          "word": "Is",
+          "start_ms": 169260,
+          "end_ms": 169280
+        },
+        {
+          "word": "she",
+          "start_ms": 169260,
+          "end_ms": 169420
+        },
+        {
+          "word": "admirable,",
+          "start_ms": 169420,
+          "end_ms": 170400
+        },
+        {
+          "word": "or",
+          "start_ms": 170440,
+          "end_ms": 170500
+        },
+        {
+          "word": "is",
+          "start_ms": 170500,
+          "end_ms": 170800
+        },
+        {
+          "word": "she",
+          "start_ms": 170800,
+          "end_ms": 170920
+        },
+        {
+          "word": "wasting",
+          "start_ms": 170920,
+          "end_ms": 171160
+        },
+        {
+          "word": "her",
+          "start_ms": 171160,
+          "end_ms": 171380
+        },
+        {
+          "word": "life?",
+          "start_ms": 171380,
+          "end_ms": 171640
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "paragraph": 10,
+      "text": "The phrase can carry both.",
+      "start_ms": 172220,
+      "end_ms": 173380,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 172220,
+          "end_ms": 172320
+        },
+        {
+          "word": "phrase",
+          "start_ms": 172320,
+          "end_ms": 172480
+        },
+        {
+          "word": "can",
+          "start_ms": 172480,
+          "end_ms": 172780
+        },
+        {
+          "word": "carry",
+          "start_ms": 172780,
+          "end_ms": 173040
+        },
+        {
+          "word": "both.",
+          "start_ms": 173040,
+          "end_ms": 173380
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "paragraph": 11,
+      "text": "There is a third way to read it, which is quieter.",
+      "start_ms": 174560,
+      "end_ms": 176330,
+      "words": [
+        {
+          "word": "There",
+          "start_ms": 174560,
+          "end_ms": 174600
+        },
+        {
+          "word": "is",
+          "start_ms": 174600,
+          "end_ms": 174780
+        },
+        {
+          "word": "a",
+          "start_ms": 174780,
+          "end_ms": 174880
+        },
+        {
+          "word": "third",
+          "start_ms": 174880,
+          "end_ms": 175000
+        },
+        {
+          "word": "way",
+          "start_ms": 175000,
+          "end_ms": 175240
+        },
+        {
+          "word": "to",
+          "start_ms": 175240,
+          "end_ms": 175360
+        },
+        {
+          "word": "read",
+          "start_ms": 175360,
+          "end_ms": 175500
+        },
+        {
+          "word": "it,",
+          "start_ms": 175500,
+          "end_ms": 175740
+        },
+        {
+          "word": "which",
+          "start_ms": 175920,
+          "end_ms": 175980
+        },
+        {
+          "word": "is",
+          "start_ms": 175980,
+          "end_ms": 176080
+        },
+        {
+          "word": "quieter.",
+          "start_ms": 176080,
+          "end_ms": 176330
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "paragraph": 11,
+      "text": "Some readers see in Jingwei not a hero, but a grief that has found work to do.",
+      "start_ms": 177440,
+      "end_ms": 182320,
+      "words": [
+        {
+          "word": "Some",
+          "start_ms": 177440,
+          "end_ms": 177460
+        },
+        {
+          "word": "readers",
+          "start_ms": 177440,
+          "end_ms": 177600
+        },
+        {
+          "word": "see",
+          "start_ms": 177600,
+          "end_ms": 178000
+        },
+        {
+          "word": "in",
+          "start_ms": 178000,
+          "end_ms": 178200
+        },
+        {
+          "word": "Jingwei",
+          "start_ms": 178200,
+          "end_ms": 178600
+        },
+        {
+          "word": "not",
+          "start_ms": 178600,
+          "end_ms": 178980
+        },
+        {
+          "word": "a",
+          "start_ms": 178980,
+          "end_ms": 179140
+        },
+        {
+          "word": "hero,",
+          "start_ms": 179140,
+          "end_ms": 179700
+        },
+        {
+          "word": "but",
+          "start_ms": 180080,
+          "end_ms": 180100
+        },
+        {
+          "word": "a",
+          "start_ms": 180100,
+          "end_ms": 180320
+        },
+        {
+          "word": "grief",
+          "start_ms": 180320,
+          "end_ms": 180600
+        },
+        {
+          "word": "that",
+          "start_ms": 180600,
+          "end_ms": 180900
+        },
+        {
+          "word": "has",
+          "start_ms": 180900,
+          "end_ms": 180980
+        },
+        {
+          "word": "found",
+          "start_ms": 180980,
+          "end_ms": 181260
+        },
+        {
+          "word": "work",
+          "start_ms": 181260,
+          "end_ms": 181480
+        },
+        {
+          "word": "to",
+          "start_ms": 181480,
+          "end_ms": 181720
+        },
+        {
+          "word": "do.",
+          "start_ms": 181720,
+          "end_ms": 182320
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "paragraph": 11,
+      "text": "The sea cannot be filled.",
+      "start_ms": 182580,
+      "end_ms": 183560,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 182580,
+          "end_ms": 182600
+        },
+        {
+          "word": "sea",
+          "start_ms": 182580,
+          "end_ms": 182740
+        },
+        {
+          "word": "cannot",
+          "start_ms": 182740,
+          "end_ms": 182940
+        },
+        {
+          "word": "be",
+          "start_ms": 182940,
+          "end_ms": 183200
+        },
+        {
+          "word": "filled.",
+          "start_ms": 183200,
+          "end_ms": 183560
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "paragraph": 11,
+      "text": "But the work gives the loss a shape, and a direction, and a daily time to fly.",
+      "start_ms": 184160,
+      "end_ms": 188680,
+      "words": [
+        {
+          "word": "But",
+          "start_ms": 184160,
+          "end_ms": 184260
+        },
+        {
+          "word": "the",
+          "start_ms": 184260,
+          "end_ms": 184400
+        },
+        {
+          "word": "work",
+          "start_ms": 184400,
+          "end_ms": 184600
+        },
+        {
+          "word": "gives",
+          "start_ms": 184600,
+          "end_ms": 184900
+        },
+        {
+          "word": "the",
+          "start_ms": 184900,
+          "end_ms": 185060
+        },
+        {
+          "word": "loss",
+          "start_ms": 185060,
+          "end_ms": 185280
+        },
+        {
+          "word": "a",
+          "start_ms": 185280,
+          "end_ms": 185500
+        },
+        {
+          "word": "shape,",
+          "start_ms": 185500,
+          "end_ms": 185840
+        },
+        {
+          "word": "and",
+          "start_ms": 186160,
+          "end_ms": 186260
+        },
+        {
+          "word": "a",
+          "start_ms": 186260,
+          "end_ms": 186340
+        },
+        {
+          "word": "direction,",
+          "start_ms": 186340,
+          "end_ms": 186590
+        },
+        {
+          "word": "and",
+          "start_ms": 187320,
+          "end_ms": 187420
+        },
+        {
+          "word": "a",
+          "start_ms": 187420,
+          "end_ms": 187560
+        },
+        {
+          "word": "daily",
+          "start_ms": 187560,
+          "end_ms": 187780
+        },
+        {
+          "word": "time",
+          "start_ms": 187780,
+          "end_ms": 188140
+        },
+        {
+          "word": "to",
+          "start_ms": 188140,
+          "end_ms": 188320
+        },
+        {
+          "word": "fly.",
+          "start_ms": 188320,
+          "end_ms": 188680
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "paragraph": 11,
+      "text": "Read this way, the stones are not a plan.",
+      "start_ms": 189500,
+      "end_ms": 191480,
+      "words": [
+        {
+          "word": "Read",
+          "start_ms": 189500,
+          "end_ms": 189600
+        },
+        {
+          "word": "this",
+          "start_ms": 189600,
+          "end_ms": 189840
+        },
+        {
+          "word": "way,",
+          "start_ms": 189840,
+          "end_ms": 190240
+        },
+        {
+          "word": "the",
+          "start_ms": 190340,
+          "end_ms": 190360
+        },
+        {
+          "word": "stones",
+          "start_ms": 190340,
+          "end_ms": 190560
+        },
+        {
+          "word": "are",
+          "start_ms": 190560,
+          "end_ms": 190880
+        },
+        {
+          "word": "not",
+          "start_ms": 190880,
+          "end_ms": 191020
+        },
+        {
+          "word": "a",
+          "start_ms": 191020,
+          "end_ms": 191060
+        },
+        {
+          "word": "plan.",
+          "start_ms": 191060,
+          "end_ms": 191480
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "paragraph": 11,
+      "text": "They are a kind of memory.",
+      "start_ms": 192040,
+      "end_ms": 193080,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 192040,
+          "end_ms": 192140
+        },
+        {
+          "word": "are",
+          "start_ms": 192140,
+          "end_ms": 192300
+        },
+        {
+          "word": "a",
+          "start_ms": 192300,
+          "end_ms": 192400
+        },
+        {
+          "word": "kind",
+          "start_ms": 192400,
+          "end_ms": 192600
+        },
+        {
+          "word": "of",
+          "start_ms": 192600,
+          "end_ms": 192680
+        },
+        {
+          "word": "memory.",
+          "start_ms": 192680,
+          "end_ms": 193080
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "paragraph": 12,
+      "text": "The story allows all of these readings, because it says so little.",
+      "start_ms": 194280,
+      "end_ms": 197600,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 194280,
+          "end_ms": 194340
+        },
+        {
+          "word": "story",
+          "start_ms": 194340,
+          "end_ms": 194640
+        },
+        {
+          "word": "allows",
+          "start_ms": 194640,
+          "end_ms": 194980
+        },
+        {
+          "word": "all",
+          "start_ms": 194980,
+          "end_ms": 195380
+        },
+        {
+          "word": "of",
+          "start_ms": 195380,
+          "end_ms": 195540
+        },
+        {
+          "word": "these",
+          "start_ms": 195540,
+          "end_ms": 195680
+        },
+        {
+          "word": "readings,",
+          "start_ms": 195680,
+          "end_ms": 196220
+        },
+        {
+          "word": "because",
+          "start_ms": 196380,
+          "end_ms": 196520
+        },
+        {
+          "word": "it",
+          "start_ms": 196520,
+          "end_ms": 196660
+        },
+        {
+          "word": "says",
+          "start_ms": 196660,
+          "end_ms": 196860
+        },
+        {
+          "word": "so",
+          "start_ms": 196860,
+          "end_ms": 197200
+        },
+        {
+          "word": "little.",
+          "start_ms": 197200,
+          "end_ms": 197600
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "paragraph": 12,
+      "text": "A crow-like bird, a white beak, red feet.",
+      "start_ms": 198240,
+      "end_ms": 201020,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 198240,
+          "end_ms": 198300
+        },
+        {
+          "word": "crow-like",
+          "start_ms": 198300,
+          "end_ms": 198680
+        },
+        {
+          "word": "bird,",
+          "start_ms": 198680,
+          "end_ms": 199060
+        },
+        {
+          "word": "a",
+          "start_ms": 199500,
+          "end_ms": 199600
+        },
+        {
+          "word": "white",
+          "start_ms": 199600,
+          "end_ms": 199740
+        },
+        {
+          "word": "beak,",
+          "start_ms": 199740,
+          "end_ms": 199840
+        },
+        {
+          "word": "red",
+          "start_ms": 200580,
+          "end_ms": 200700
+        },
+        {
+          "word": "feet.",
+          "start_ms": 200700,
+          "end_ms": 201020
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "paragraph": 12,
+      "text": "A girl who went into the sea.",
+      "start_ms": 201700,
+      "end_ms": 202920,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 201700,
+          "end_ms": 201800
+        },
+        {
+          "word": "girl",
+          "start_ms": 201800,
+          "end_ms": 201960
+        },
+        {
+          "word": "who",
+          "start_ms": 201960,
+          "end_ms": 202180
+        },
+        {
+          "word": "went",
+          "start_ms": 202180,
+          "end_ms": 202300
+        },
+        {
+          "word": "into",
+          "start_ms": 202300,
+          "end_ms": 202480
+        },
+        {
+          "word": "the",
+          "start_ms": 202480,
+          "end_ms": 202640
+        },
+        {
+          "word": "sea.",
+          "start_ms": 202640,
+          "end_ms": 202920
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "paragraph": 12,
+      "text": "A long line of small stones dropping into the waves.",
+      "start_ms": 203740,
+      "end_ms": 206180,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 203740,
+          "end_ms": 203780
+        },
+        {
+          "word": "long",
+          "start_ms": 203780,
+          "end_ms": 203980
+        },
+        {
+          "word": "line",
+          "start_ms": 203980,
+          "end_ms": 204360
+        },
+        {
+          "word": "of",
+          "start_ms": 204360,
+          "end_ms": 204460
+        },
+        {
+          "word": "small",
+          "start_ms": 204460,
+          "end_ms": 204700
+        },
+        {
+          "word": "stones",
+          "start_ms": 204700,
+          "end_ms": 205180
+        },
+        {
+          "word": "dropping",
+          "start_ms": 205180,
+          "end_ms": 205460
+        },
+        {
+          "word": "into",
+          "start_ms": 205460,
+          "end_ms": 205840
+        },
+        {
+          "word": "the",
+          "start_ms": 205860,
+          "end_ms": 205960
+        },
+        {
+          "word": "waves.",
+          "start_ms": 205960,
+          "end_ms": 206180
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "paragraph": 13,
+      "text": "If you ever stand on the shore of a wide sea and hear a bird calling the same short sound over and over, you might think of her.",
+      "start_ms": 207480,
+      "end_ms": 214380,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 207480,
+          "end_ms": 207540
+        },
+        {
+          "word": "you",
+          "start_ms": 207540,
+          "end_ms": 207680
+        },
+        {
+          "word": "ever",
+          "start_ms": 207680,
+          "end_ms": 207880
+        },
+        {
+          "word": "stand",
+          "start_ms": 207880,
+          "end_ms": 208160
+        },
+        {
+          "word": "on",
+          "start_ms": 208160,
+          "end_ms": 208360
+        },
+        {
+          "word": "the",
+          "start_ms": 208360,
+          "end_ms": 208460
+        },
+        {
+          "word": "shore",
+          "start_ms": 208460,
+          "end_ms": 208680
+        },
+        {
+          "word": "of",
+          "start_ms": 208680,
+          "end_ms": 208900
+        },
+        {
+          "word": "a",
+          "start_ms": 208900,
+          "end_ms": 208960
+        },
+        {
+          "word": "wide",
+          "start_ms": 208960,
+          "end_ms": 209180
+        },
+        {
+          "word": "sea",
+          "start_ms": 209180,
+          "end_ms": 209500
+        },
+        {
+          "word": "and",
+          "start_ms": 209500,
+          "end_ms": 210040
+        },
+        {
+          "word": "hear",
+          "start_ms": 210040,
+          "end_ms": 210240
+        },
+        {
+          "word": "a",
+          "start_ms": 210240,
+          "end_ms": 210360
+        },
+        {
+          "word": "bird",
+          "start_ms": 210360,
+          "end_ms": 210560
+        },
+        {
+          "word": "calling",
+          "start_ms": 210560,
+          "end_ms": 210820
+        },
+        {
+          "word": "the",
+          "start_ms": 210820,
+          "end_ms": 211100
+        },
+        {
+          "word": "same",
+          "start_ms": 211100,
+          "end_ms": 211320
+        },
+        {
+          "word": "short",
+          "start_ms": 211320,
+          "end_ms": 211640
+        },
+        {
+          "word": "sound",
+          "start_ms": 211640,
+          "end_ms": 212060
+        },
+        {
+          "word": "over",
+          "start_ms": 212060,
+          "end_ms": 212380
+        },
+        {
+          "word": "and",
+          "start_ms": 212380,
+          "end_ms": 212760
+        },
+        {
+          "word": "over,",
+          "start_ms": 212760,
+          "end_ms": 213200
+        },
+        {
+          "word": "you",
+          "start_ms": 213580,
+          "end_ms": 213680
+        },
+        {
+          "word": "might",
+          "start_ms": 213680,
+          "end_ms": 213800
+        },
+        {
+          "word": "think",
+          "start_ms": 213800,
+          "end_ms": 214000
+        },
+        {
+          "word": "of",
+          "start_ms": 214000,
+          "end_ms": 214140
+        },
+        {
+          "word": "her.",
+          "start_ms": 214140,
+          "end_ms": 214380
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "paragraph": 13,
+      "text": "In the old book, Jingwei does not explain herself.",
+      "start_ms": 214980,
+      "end_ms": 217480,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 214980,
+          "end_ms": 215040
+        },
+        {
+          "word": "the",
+          "start_ms": 215040,
+          "end_ms": 215160
+        },
+        {
+          "word": "old",
+          "start_ms": 215160,
+          "end_ms": 215280
+        },
+        {
+          "word": "book,",
+          "start_ms": 215280,
+          "end_ms": 215580
+        },
+        {
+          "word": "Jingwei",
+          "start_ms": 215920,
+          "end_ms": 216140
+        },
+        {
+          "word": "does",
+          "start_ms": 216140,
+          "end_ms": 216340
+        },
+        {
+          "word": "not",
+          "start_ms": 216340,
+          "end_ms": 216580
+        },
+        {
+          "word": "explain",
+          "start_ms": 216580,
+          "end_ms": 216920
+        },
+        {
+          "word": "herself.",
+          "start_ms": 216920,
+          "end_ms": 217480
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "paragraph": 13,
+      "text": "She simply says her name, and goes back to the mountains for another stone.",
+      "start_ms": 218040,
+      "end_ms": 221280,
+      "words": [
+        {
+          "word": "She",
+          "start_ms": 218040,
+          "end_ms": 218060
+        },
+        {
+          "word": "simply",
+          "start_ms": 218060,
+          "end_ms": 218280
+        },
+        {
+          "word": "says",
+          "start_ms": 218280,
+          "end_ms": 218620
+        },
+        {
+          "word": "her",
+          "start_ms": 218620,
+          "end_ms": 218780
+        },
+        {
+          "word": "name,",
+          "start_ms": 218780,
+          "end_ms": 219180
+        },
+        {
+          "word": "and",
+          "start_ms": 219420,
+          "end_ms": 219480
+        },
+        {
+          "word": "goes",
+          "start_ms": 219480,
+          "end_ms": 219600
+        },
+        {
+          "word": "back",
+          "start_ms": 219600,
+          "end_ms": 219820
+        },
+        {
+          "word": "to",
+          "start_ms": 219820,
+          "end_ms": 220000
+        },
+        {
+          "word": "the",
+          "start_ms": 220000,
+          "end_ms": 220080
+        },
+        {
+          "word": "mountains",
+          "start_ms": 220080,
+          "end_ms": 220300
+        },
+        {
+          "word": "for",
+          "start_ms": 220300,
+          "end_ms": 220660
+        },
+        {
+          "word": "another",
+          "start_ms": 220660,
+          "end_ms": 220840
+        },
+        {
+          "word": "stone.",
+          "start_ms": 220840,
+          "end_ms": 221280
+        }
+      ]
+    }
+  ]
+}

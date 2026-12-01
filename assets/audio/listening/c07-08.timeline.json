@@ -1,0 +1,1617 @@
+{
+  "article_id": "C07-08",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "36ce19deb2c82338fc56c3432b69a191c46154fc5d97975fd84108b0da7a79fc",
+  "duration_ms": 111840,
+  "input_lufs": -18.44,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 14,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Is an E-Book Different from a Paper Book?",
+      "start_ms": 160,
+      "end_ms": 2300,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 160,
+          "end_ms": 180
+        },
+        {
+          "word": "Is",
+          "start_ms": 160,
+          "end_ms": 380
+        },
+        {
+          "word": "an",
+          "start_ms": 380,
+          "end_ms": 480
+        },
+        {
+          "word": "E-Book",
+          "start_ms": 480,
+          "end_ms": 960
+        },
+        {
+          "word": "Different",
+          "start_ms": 960,
+          "end_ms": 1380
+        },
+        {
+          "word": "from",
+          "start_ms": 1380,
+          "end_ms": 1620
+        },
+        {
+          "word": "a",
+          "start_ms": 1620,
+          "end_ms": 1740
+        },
+        {
+          "word": "Paper",
+          "start_ms": 1740,
+          "end_ms": 1920
+        },
+        {
+          "word": "Book?",
+          "start_ms": 1920,
+          "end_ms": 2300
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "'Check out that line on page twelve,' Max says, tapping his open paperback on the café table.",
+      "start_ms": 3460,
+      "end_ms": 8390,
+      "words": [
+        {
+          "word": "'Check",
+          "start_ms": 3460,
+          "end_ms": 3520
+        },
+        {
+          "word": "out",
+          "start_ms": 3520,
+          "end_ms": 3740
+        },
+        {
+          "word": "that",
+          "start_ms": 3740,
+          "end_ms": 3900
+        },
+        {
+          "word": "line",
+          "start_ms": 3900,
+          "end_ms": 4140
+        },
+        {
+          "word": "on",
+          "start_ms": 4140,
+          "end_ms": 4300
+        },
+        {
+          "word": "page",
+          "start_ms": 4300,
+          "end_ms": 4480
+        },
+        {
+          "word": "twelve,'",
+          "start_ms": 4480,
+          "end_ms": 5520
+        },
+        {
+          "word": "Max",
+          "start_ms": 5580,
+          "end_ms": 5600
+        },
+        {
+          "word": "says,",
+          "start_ms": 5600,
+          "end_ms": 6000
+        },
+        {
+          "word": "tapping",
+          "start_ms": 6120,
+          "end_ms": 6220
+        },
+        {
+          "word": "his",
+          "start_ms": 6220,
+          "end_ms": 6440
+        },
+        {
+          "word": "open",
+          "start_ms": 6440,
+          "end_ms": 6640
+        },
+        {
+          "word": "paperback",
+          "start_ms": 6640,
+          "end_ms": 7200
+        },
+        {
+          "word": "on",
+          "start_ms": 7200,
+          "end_ms": 7580
+        },
+        {
+          "word": "the",
+          "start_ms": 7580,
+          "end_ms": 7680
+        },
+        {
+          "word": "café",
+          "start_ms": 7680,
+          "end_ms": 7840
+        },
+        {
+          "word": "table.",
+          "start_ms": 7840,
+          "end_ms": 8390
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "I glance down at the corner of my e-reader screen and laugh—mine says page nineteen.",
+      "start_ms": 9180,
+      "end_ms": 14270,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 9180,
+          "end_ms": 9200
+        },
+        {
+          "word": "glance",
+          "start_ms": 9200,
+          "end_ms": 9360
+        },
+        {
+          "word": "down",
+          "start_ms": 9360,
+          "end_ms": 9740
+        },
+        {
+          "word": "at",
+          "start_ms": 9740,
+          "end_ms": 9960
+        },
+        {
+          "word": "the",
+          "start_ms": 9960,
+          "end_ms": 10060
+        },
+        {
+          "word": "corner",
+          "start_ms": 10140,
+          "end_ms": 10260
+        },
+        {
+          "word": "of",
+          "start_ms": 10260,
+          "end_ms": 10480
+        },
+        {
+          "word": "my",
+          "start_ms": 10480,
+          "end_ms": 10600
+        },
+        {
+          "word": "e-reader",
+          "start_ms": 10600,
+          "end_ms": 10960
+        },
+        {
+          "word": "screen",
+          "start_ms": 10960,
+          "end_ms": 11340
+        },
+        {
+          "word": "and",
+          "start_ms": 11340,
+          "end_ms": 11600
+        },
+        {
+          "word": "laugh—mine",
+          "start_ms": 11600,
+          "end_ms": 12680
+        },
+        {
+          "word": "says",
+          "start_ms": 12680,
+          "end_ms": 13040
+        },
+        {
+          "word": "page",
+          "start_ms": 13040,
+          "end_ms": 13320
+        },
+        {
+          "word": "nineteen.",
+          "start_ms": 13320,
+          "end_ms": 14270
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "We are reading the exact same novel, word for word, yet our page numbers refuse to agree.",
+      "start_ms": 14920,
+      "end_ms": 20100,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 14920,
+          "end_ms": 14940
+        },
+        {
+          "word": "are",
+          "start_ms": 14920,
+          "end_ms": 15060
+        },
+        {
+          "word": "reading",
+          "start_ms": 15060,
+          "end_ms": 15280
+        },
+        {
+          "word": "the",
+          "start_ms": 15280,
+          "end_ms": 15600
+        },
+        {
+          "word": "exact",
+          "start_ms": 15600,
+          "end_ms": 15940
+        },
+        {
+          "word": "same",
+          "start_ms": 15940,
+          "end_ms": 16640
+        },
+        {
+          "word": "novel,",
+          "start_ms": 16640,
+          "end_ms": 17240
+        },
+        {
+          "word": "word",
+          "start_ms": 17300,
+          "end_ms": 17320
+        },
+        {
+          "word": "for",
+          "start_ms": 17320,
+          "end_ms": 17540
+        },
+        {
+          "word": "word,",
+          "start_ms": 17540,
+          "end_ms": 18090
+        },
+        {
+          "word": "yet",
+          "start_ms": 18220,
+          "end_ms": 18300
+        },
+        {
+          "word": "our",
+          "start_ms": 18300,
+          "end_ms": 18560
+        },
+        {
+          "word": "page",
+          "start_ms": 18560,
+          "end_ms": 18780
+        },
+        {
+          "word": "numbers",
+          "start_ms": 18780,
+          "end_ms": 19120
+        },
+        {
+          "word": "refuse",
+          "start_ms": 19120,
+          "end_ms": 19460
+        },
+        {
+          "word": "to",
+          "start_ms": 19460,
+          "end_ms": 19720
+        },
+        {
+          "word": "agree.",
+          "start_ms": 19720,
+          "end_ms": 20100
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "That small mismatch reveals the deepest difference between print and digital reading.",
+      "start_ms": 21220,
+      "end_ms": 25940,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 21220,
+          "end_ms": 21320
+        },
+        {
+          "word": "small",
+          "start_ms": 21320,
+          "end_ms": 21640
+        },
+        {
+          "word": "mismatch",
+          "start_ms": 21640,
+          "end_ms": 22120
+        },
+        {
+          "word": "reveals",
+          "start_ms": 22120,
+          "end_ms": 22660
+        },
+        {
+          "word": "the",
+          "start_ms": 22660,
+          "end_ms": 23060
+        },
+        {
+          "word": "deepest",
+          "start_ms": 23060,
+          "end_ms": 23540
+        },
+        {
+          "word": "difference",
+          "start_ms": 23540,
+          "end_ms": 23920
+        },
+        {
+          "word": "between",
+          "start_ms": 23920,
+          "end_ms": 24480
+        },
+        {
+          "word": "print",
+          "start_ms": 24480,
+          "end_ms": 24760
+        },
+        {
+          "word": "and",
+          "start_ms": 24760,
+          "end_ms": 25120
+        },
+        {
+          "word": "digital",
+          "start_ms": 25120,
+          "end_ms": 25420
+        },
+        {
+          "word": "reading.",
+          "start_ms": 25420,
+          "end_ms": 25940
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "A paper book is fixed in physical space: once ink meets paper at the printer, every line, margin, and page number stays locked forever.",
+      "start_ms": 26580,
+      "end_ms": 35390,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 26580,
+          "end_ms": 26700
+        },
+        {
+          "word": "paper",
+          "start_ms": 26720,
+          "end_ms": 26840
+        },
+        {
+          "word": "book",
+          "start_ms": 26840,
+          "end_ms": 27140
+        },
+        {
+          "word": "is",
+          "start_ms": 27140,
+          "end_ms": 27460
+        },
+        {
+          "word": "fixed",
+          "start_ms": 27460,
+          "end_ms": 27760
+        },
+        {
+          "word": "in",
+          "start_ms": 27940,
+          "end_ms": 28040
+        },
+        {
+          "word": "physical",
+          "start_ms": 28040,
+          "end_ms": 28200
+        },
+        {
+          "word": "space:",
+          "start_ms": 28200,
+          "end_ms": 28950
+        },
+        {
+          "word": "once",
+          "start_ms": 29480,
+          "end_ms": 29500
+        },
+        {
+          "word": "ink",
+          "start_ms": 29480,
+          "end_ms": 29720
+        },
+        {
+          "word": "meets",
+          "start_ms": 29720,
+          "end_ms": 30180
+        },
+        {
+          "word": "paper",
+          "start_ms": 30180,
+          "end_ms": 30600
+        },
+        {
+          "word": "at",
+          "start_ms": 30600,
+          "end_ms": 30780
+        },
+        {
+          "word": "the",
+          "start_ms": 30780,
+          "end_ms": 30860
+        },
+        {
+          "word": "printer,",
+          "start_ms": 30860,
+          "end_ms": 31460
+        },
+        {
+          "word": "every",
+          "start_ms": 31660,
+          "end_ms": 31780
+        },
+        {
+          "word": "line,",
+          "start_ms": 31780,
+          "end_ms": 32420
+        },
+        {
+          "word": "margin,",
+          "start_ms": 32580,
+          "end_ms": 33180
+        },
+        {
+          "word": "and",
+          "start_ms": 33200,
+          "end_ms": 33300
+        },
+        {
+          "word": "page",
+          "start_ms": 33300,
+          "end_ms": 33520
+        },
+        {
+          "word": "number",
+          "start_ms": 33520,
+          "end_ms": 33840
+        },
+        {
+          "word": "stays",
+          "start_ms": 33840,
+          "end_ms": 34200
+        },
+        {
+          "word": "locked",
+          "start_ms": 34200,
+          "end_ms": 34540
+        },
+        {
+          "word": "forever.",
+          "start_ms": 34540,
+          "end_ms": 35390
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "An e-book, by contrast, is fluid text—a digital file that automatically reflows across your screen whenever you bump up the font size, widen the spacing, or switch from a pocket phone to a tablet.",
+      "start_ms": 36060,
+      "end_ms": 48080,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 36060,
+          "end_ms": 36080
+        },
+        {
+          "word": "e-book,",
+          "start_ms": 36060,
+          "end_ms": 36440
+        },
+        {
+          "word": "by",
+          "start_ms": 36620,
+          "end_ms": 36640
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 36640,
+          "end_ms": 37460
+        },
+        {
+          "word": "is",
+          "start_ms": 37460,
+          "end_ms": 37560
+        },
+        {
+          "word": "fluid",
+          "start_ms": 37560,
+          "end_ms": 37920
+        },
+        {
+          "word": "text—a",
+          "start_ms": 37920,
+          "end_ms": 39020
+        },
+        {
+          "word": "digital",
+          "start_ms": 39020,
+          "end_ms": 39260
+        },
+        {
+          "word": "file",
+          "start_ms": 39260,
+          "end_ms": 39680
+        },
+        {
+          "word": "that",
+          "start_ms": 39680,
+          "end_ms": 39980
+        },
+        {
+          "word": "automatically",
+          "start_ms": 39980,
+          "end_ms": 40480
+        },
+        {
+          "word": "reflows",
+          "start_ms": 40480,
+          "end_ms": 41340
+        },
+        {
+          "word": "across",
+          "start_ms": 41340,
+          "end_ms": 41560
+        },
+        {
+          "word": "your",
+          "start_ms": 41560,
+          "end_ms": 41840
+        },
+        {
+          "word": "screen",
+          "start_ms": 41840,
+          "end_ms": 42160
+        },
+        {
+          "word": "whenever",
+          "start_ms": 42160,
+          "end_ms": 42740
+        },
+        {
+          "word": "you",
+          "start_ms": 42740,
+          "end_ms": 43000
+        },
+        {
+          "word": "bump",
+          "start_ms": 43000,
+          "end_ms": 43160
+        },
+        {
+          "word": "up",
+          "start_ms": 43160,
+          "end_ms": 43380
+        },
+        {
+          "word": "the",
+          "start_ms": 43380,
+          "end_ms": 43480
+        },
+        {
+          "word": "font",
+          "start_ms": 43520,
+          "end_ms": 43620
+        },
+        {
+          "word": "size,",
+          "start_ms": 43620,
+          "end_ms": 44270
+        },
+        {
+          "word": "widen",
+          "start_ms": 44460,
+          "end_ms": 44580
+        },
+        {
+          "word": "the",
+          "start_ms": 44580,
+          "end_ms": 44760
+        },
+        {
+          "word": "spacing,",
+          "start_ms": 44760,
+          "end_ms": 45210
+        },
+        {
+          "word": "or",
+          "start_ms": 45640,
+          "end_ms": 45740
+        },
+        {
+          "word": "switch",
+          "start_ms": 45740,
+          "end_ms": 45980
+        },
+        {
+          "word": "from",
+          "start_ms": 45980,
+          "end_ms": 46320
+        },
+        {
+          "word": "a",
+          "start_ms": 46320,
+          "end_ms": 46420
+        },
+        {
+          "word": "pocket",
+          "start_ms": 46420,
+          "end_ms": 46720
+        },
+        {
+          "word": "phone",
+          "start_ms": 46720,
+          "end_ms": 47020
+        },
+        {
+          "word": "to",
+          "start_ms": 47020,
+          "end_ms": 47300
+        },
+        {
+          "word": "a",
+          "start_ms": 47300,
+          "end_ms": 47380
+        },
+        {
+          "word": "tablet.",
+          "start_ms": 47380,
+          "end_ms": 48080
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Each format shines in different moments.",
+      "start_ms": 48720,
+      "end_ms": 51120,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 48720,
+          "end_ms": 48740
+        },
+        {
+          "word": "format",
+          "start_ms": 48720,
+          "end_ms": 49080
+        },
+        {
+          "word": "shines",
+          "start_ms": 49080,
+          "end_ms": 49440
+        },
+        {
+          "word": "in",
+          "start_ms": 49440,
+          "end_ms": 50020
+        },
+        {
+          "word": "different",
+          "start_ms": 50020,
+          "end_ms": 50220
+        },
+        {
+          "word": "moments.",
+          "start_ms": 50220,
+          "end_ms": 51120
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Slip a lightweight e-reader into your coat pocket before a long train journey, and you are carrying a hundred novels without straining your shoulder.",
+      "start_ms": 51640,
+      "end_ms": 59820,
+      "words": [
+        {
+          "word": "Slip",
+          "start_ms": 51640,
+          "end_ms": 51660
+        },
+        {
+          "word": "a",
+          "start_ms": 51660,
+          "end_ms": 51860
+        },
+        {
+          "word": "lightweight",
+          "start_ms": 51860,
+          "end_ms": 52080
+        },
+        {
+          "word": "e-reader",
+          "start_ms": 52080,
+          "end_ms": 52700
+        },
+        {
+          "word": "into",
+          "start_ms": 52700,
+          "end_ms": 53020
+        },
+        {
+          "word": "your",
+          "start_ms": 53020,
+          "end_ms": 53160
+        },
+        {
+          "word": "coat",
+          "start_ms": 53160,
+          "end_ms": 53300
+        },
+        {
+          "word": "pocket",
+          "start_ms": 53300,
+          "end_ms": 53680
+        },
+        {
+          "word": "before",
+          "start_ms": 53680,
+          "end_ms": 53960
+        },
+        {
+          "word": "a",
+          "start_ms": 53980,
+          "end_ms": 54160
+        },
+        {
+          "word": "long",
+          "start_ms": 54160,
+          "end_ms": 54360
+        },
+        {
+          "word": "train",
+          "start_ms": 54360,
+          "end_ms": 54720
+        },
+        {
+          "word": "journey,",
+          "start_ms": 54720,
+          "end_ms": 55260
+        },
+        {
+          "word": "and",
+          "start_ms": 55720,
+          "end_ms": 55740
+        },
+        {
+          "word": "you",
+          "start_ms": 55720,
+          "end_ms": 55800
+        },
+        {
+          "word": "are",
+          "start_ms": 55800,
+          "end_ms": 55920
+        },
+        {
+          "word": "carrying",
+          "start_ms": 55920,
+          "end_ms": 56240
+        },
+        {
+          "word": "a",
+          "start_ms": 56240,
+          "end_ms": 56460
+        },
+        {
+          "word": "hundred",
+          "start_ms": 56460,
+          "end_ms": 56980
+        },
+        {
+          "word": "novels",
+          "start_ms": 56980,
+          "end_ms": 57440
+        },
+        {
+          "word": "without",
+          "start_ms": 57440,
+          "end_ms": 57700
+        },
+        {
+          "word": "straining",
+          "start_ms": 57700,
+          "end_ms": 58400
+        },
+        {
+          "word": "your",
+          "start_ms": 58400,
+          "end_ms": 58520
+        },
+        {
+          "word": "shoulder.",
+          "start_ms": 58520,
+          "end_ms": 59820
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Tap an unfamiliar English word, and a built-in dictionary pops up instantly; read in a dim cabin at night, and a gentle front light illuminates the page without waking anyone beside you.",
+      "start_ms": 59820,
+      "end_ms": 70800,
+      "words": [
+        {
+          "word": "Tap",
+          "start_ms": 59820,
+          "end_ms": 59860
+        },
+        {
+          "word": "an",
+          "start_ms": 59860,
+          "end_ms": 60040
+        },
+        {
+          "word": "unfamiliar",
+          "start_ms": 60040,
+          "end_ms": 60460
+        },
+        {
+          "word": "English",
+          "start_ms": 60460,
+          "end_ms": 60940
+        },
+        {
+          "word": "word,",
+          "start_ms": 60940,
+          "end_ms": 61340
+        },
+        {
+          "word": "and",
+          "start_ms": 61640,
+          "end_ms": 61680
+        },
+        {
+          "word": "a",
+          "start_ms": 61680,
+          "end_ms": 61800
+        },
+        {
+          "word": "built-in",
+          "start_ms": 61800,
+          "end_ms": 62600
+        },
+        {
+          "word": "dictionary",
+          "start_ms": 62600,
+          "end_ms": 62620
+        },
+        {
+          "word": "pops",
+          "start_ms": 62600,
+          "end_ms": 62860
+        },
+        {
+          "word": "up",
+          "start_ms": 62860,
+          "end_ms": 63120
+        },
+        {
+          "word": "instantly;",
+          "start_ms": 63630,
+          "end_ms": 64480
+        },
+        {
+          "word": "read",
+          "start_ms": 64540,
+          "end_ms": 64640
+        },
+        {
+          "word": "in",
+          "start_ms": 64640,
+          "end_ms": 64980
+        },
+        {
+          "word": "a",
+          "start_ms": 64980,
+          "end_ms": 65100
+        },
+        {
+          "word": "dim",
+          "start_ms": 65100,
+          "end_ms": 65260
+        },
+        {
+          "word": "cabin",
+          "start_ms": 65260,
+          "end_ms": 65760
+        },
+        {
+          "word": "at",
+          "start_ms": 65760,
+          "end_ms": 66000
+        },
+        {
+          "word": "night,",
+          "start_ms": 66000,
+          "end_ms": 66340
+        },
+        {
+          "word": "and",
+          "start_ms": 66720,
+          "end_ms": 66800
+        },
+        {
+          "word": "a",
+          "start_ms": 66800,
+          "end_ms": 66980
+        },
+        {
+          "word": "gentle",
+          "start_ms": 66980,
+          "end_ms": 67340
+        },
+        {
+          "word": "front",
+          "start_ms": 67340,
+          "end_ms": 67740
+        },
+        {
+          "word": "light",
+          "start_ms": 67740,
+          "end_ms": 68040
+        },
+        {
+          "word": "illuminates",
+          "start_ms": 68040,
+          "end_ms": 68800
+        },
+        {
+          "word": "the",
+          "start_ms": 68800,
+          "end_ms": 68900
+        },
+        {
+          "word": "page",
+          "start_ms": 68900,
+          "end_ms": 69120
+        },
+        {
+          "word": "without",
+          "start_ms": 69120,
+          "end_ms": 69380
+        },
+        {
+          "word": "waking",
+          "start_ms": 69380,
+          "end_ms": 69780
+        },
+        {
+          "word": "anyone",
+          "start_ms": 69820,
+          "end_ms": 70080
+        },
+        {
+          "word": "beside",
+          "start_ms": 70080,
+          "end_ms": 70420
+        },
+        {
+          "word": "you.",
+          "start_ms": 70420,
+          "end_ms": 70800
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Yet paper holds quiet strengths that screens still struggle to copy.",
+      "start_ms": 71700,
+      "end_ms": 76000,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 71700,
+          "end_ms": 71820
+        },
+        {
+          "word": "paper",
+          "start_ms": 71820,
+          "end_ms": 72540
+        },
+        {
+          "word": "holds",
+          "start_ms": 72540,
+          "end_ms": 72900
+        },
+        {
+          "word": "quiet",
+          "start_ms": 72900,
+          "end_ms": 73320
+        },
+        {
+          "word": "strengths",
+          "start_ms": 73320,
+          "end_ms": 73760
+        },
+        {
+          "word": "that",
+          "start_ms": 73760,
+          "end_ms": 74340
+        },
+        {
+          "word": "screens",
+          "start_ms": 74340,
+          "end_ms": 74600
+        },
+        {
+          "word": "still",
+          "start_ms": 74600,
+          "end_ms": 75260
+        },
+        {
+          "word": "struggle",
+          "start_ms": 75260,
+          "end_ms": 75540
+        },
+        {
+          "word": "to",
+          "start_ms": 75540,
+          "end_ms": 75740
+        },
+        {
+          "word": "copy.",
+          "start_ms": 75740,
+          "end_ms": 76000
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Flipping back to check a map at the front, sketching a pencil note in the margin, or simply feeling how much of the book sits in your left hand versus your right gives your brain natural physical landmarks—helping many readers remember roughly where a scene happened.",
+      "start_ms": 77080,
+      "end_ms": 92180,
+      "words": [
+        {
+          "word": "Flipping",
+          "start_ms": 77080,
+          "end_ms": 77240
+        },
+        {
+          "word": "back",
+          "start_ms": 77240,
+          "end_ms": 77440
+        },
+        {
+          "word": "to",
+          "start_ms": 77440,
+          "end_ms": 77600
+        },
+        {
+          "word": "check",
+          "start_ms": 77600,
+          "end_ms": 77740
+        },
+        {
+          "word": "a",
+          "start_ms": 77740,
+          "end_ms": 77960
+        },
+        {
+          "word": "map",
+          "start_ms": 77960,
+          "end_ms": 78140
+        },
+        {
+          "word": "at",
+          "start_ms": 78140,
+          "end_ms": 78400
+        },
+        {
+          "word": "the",
+          "start_ms": 78400,
+          "end_ms": 78500
+        },
+        {
+          "word": "front,",
+          "start_ms": 78500,
+          "end_ms": 78840
+        },
+        {
+          "word": "sketching",
+          "start_ms": 79360,
+          "end_ms": 79660
+        },
+        {
+          "word": "a",
+          "start_ms": 79660,
+          "end_ms": 79740
+        },
+        {
+          "word": "pencil",
+          "start_ms": 79740,
+          "end_ms": 79940
+        },
+        {
+          "word": "note",
+          "start_ms": 79940,
+          "end_ms": 80280
+        },
+        {
+          "word": "in",
+          "start_ms": 80280,
+          "end_ms": 80540
+        },
+        {
+          "word": "the",
+          "start_ms": 80540,
+          "end_ms": 80620
+        },
+        {
+          "word": "margin,",
+          "start_ms": 80620,
+          "end_ms": 81270
+        },
+        {
+          "word": "or",
+          "start_ms": 81580,
+          "end_ms": 81680
+        },
+        {
+          "word": "simply",
+          "start_ms": 81680,
+          "end_ms": 82060
+        },
+        {
+          "word": "feeling",
+          "start_ms": 82060,
+          "end_ms": 82580
+        },
+        {
+          "word": "how",
+          "start_ms": 82580,
+          "end_ms": 82940
+        },
+        {
+          "word": "much",
+          "start_ms": 82940,
+          "end_ms": 83200
+        },
+        {
+          "word": "of",
+          "start_ms": 83200,
+          "end_ms": 83320
+        },
+        {
+          "word": "the",
+          "start_ms": 83320,
+          "end_ms": 83400
+        },
+        {
+          "word": "book",
+          "start_ms": 83400,
+          "end_ms": 83560
+        },
+        {
+          "word": "sits",
+          "start_ms": 83560,
+          "end_ms": 83900
+        },
+        {
+          "word": "in",
+          "start_ms": 83900,
+          "end_ms": 84160
+        },
+        {
+          "word": "your",
+          "start_ms": 84160,
+          "end_ms": 84320
+        },
+        {
+          "word": "left",
+          "start_ms": 84320,
+          "end_ms": 84540
+        },
+        {
+          "word": "hand",
+          "start_ms": 84540,
+          "end_ms": 84820
+        },
+        {
+          "word": "versus",
+          "start_ms": 84820,
+          "end_ms": 85140
+        },
+        {
+          "word": "your",
+          "start_ms": 85140,
+          "end_ms": 85380
+        },
+        {
+          "word": "right",
+          "start_ms": 85380,
+          "end_ms": 85680
+        },
+        {
+          "word": "gives",
+          "start_ms": 85680,
+          "end_ms": 86420
+        },
+        {
+          "word": "your",
+          "start_ms": 86420,
+          "end_ms": 86660
+        },
+        {
+          "word": "brain",
+          "start_ms": 86660,
+          "end_ms": 86980
+        },
+        {
+          "word": "natural",
+          "start_ms": 86980,
+          "end_ms": 87620
+        },
+        {
+          "word": "physical",
+          "start_ms": 87620,
+          "end_ms": 88100
+        },
+        {
+          "word": "landmarks—helping",
+          "start_ms": 88100,
+          "end_ms": 88900
+        },
+        {
+          "word": "many",
+          "start_ms": 89580,
+          "end_ms": 89780
+        },
+        {
+          "word": "readers",
+          "start_ms": 89780,
+          "end_ms": 90120
+        },
+        {
+          "word": "remember",
+          "start_ms": 90120,
+          "end_ms": 90460
+        },
+        {
+          "word": "roughly",
+          "start_ms": 90460,
+          "end_ms": 90860
+        },
+        {
+          "word": "where",
+          "start_ms": 90860,
+          "end_ms": 91300
+        },
+        {
+          "word": "a",
+          "start_ms": 91300,
+          "end_ms": 91540
+        },
+        {
+          "word": "scene",
+          "start_ms": 91540,
+          "end_ms": 91780
+        },
+        {
+          "word": "happened.",
+          "start_ms": 91780,
+          "end_ms": 92180
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "And of course, a paper book never asks for a charging cable—though it cannot enlarge tiny print when your eyes grow tired at midnight.",
+      "start_ms": 93140,
+      "end_ms": 99900,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 93140,
+          "end_ms": 93240
+        },
+        {
+          "word": "of",
+          "start_ms": 93240,
+          "end_ms": 93320
+        },
+        {
+          "word": "course,",
+          "start_ms": 93320,
+          "end_ms": 93570
+        },
+        {
+          "word": "a",
+          "start_ms": 93820,
+          "end_ms": 93840
+        },
+        {
+          "word": "paper",
+          "start_ms": 93820,
+          "end_ms": 93940
+        },
+        {
+          "word": "book",
+          "start_ms": 93940,
+          "end_ms": 94260
+        },
+        {
+          "word": "never",
+          "start_ms": 94260,
+          "end_ms": 94480
+        },
+        {
+          "word": "asks",
+          "start_ms": 94480,
+          "end_ms": 95040
+        },
+        {
+          "word": "for",
+          "start_ms": 95240,
+          "end_ms": 95340
+        },
+        {
+          "word": "a",
+          "start_ms": 95340,
+          "end_ms": 95520
+        },
+        {
+          "word": "charging",
+          "start_ms": 95520,
+          "end_ms": 95700
+        },
+        {
+          "word": "cable—though",
+          "start_ms": 95700,
+          "end_ms": 96920
+        },
+        {
+          "word": "it",
+          "start_ms": 96920,
+          "end_ms": 97120
+        },
+        {
+          "word": "cannot",
+          "start_ms": 97120,
+          "end_ms": 97380
+        },
+        {
+          "word": "enlarge",
+          "start_ms": 97380,
+          "end_ms": 97720
+        },
+        {
+          "word": "tiny",
+          "start_ms": 97720,
+          "end_ms": 98180
+        },
+        {
+          "word": "print",
+          "start_ms": 98180,
+          "end_ms": 98500
+        },
+        {
+          "word": "when",
+          "start_ms": 98500,
+          "end_ms": 98740
+        },
+        {
+          "word": "your",
+          "start_ms": 98740,
+          "end_ms": 98880
+        },
+        {
+          "word": "eyes",
+          "start_ms": 98880,
+          "end_ms": 99140
+        },
+        {
+          "word": "grow",
+          "start_ms": 99140,
+          "end_ms": 99340
+        },
+        {
+          "word": "tired",
+          "start_ms": 99340,
+          "end_ms": 99640
+        },
+        {
+          "word": "at",
+          "start_ms": 99640,
+          "end_ms": 99800
+        },
+        {
+          "word": "midnight.",
+          "start_ms": 99800,
+          "end_ms": 99900
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Fortunately, readers do not have to pick sides forever: paper for slow Sunday armchairs and favourite keepsakes, e-books for crowded commutes and instant lookups.",
+      "start_ms": 101100,
+      "end_ms": 111420,
+      "words": [
+        {
+          "word": "Fortunately,",
+          "start_ms": 101100,
+          "end_ms": 101860
+        },
+        {
+          "word": "readers",
+          "start_ms": 102040,
+          "end_ms": 102260
+        },
+        {
+          "word": "do",
+          "start_ms": 102260,
+          "end_ms": 102440
+        },
+        {
+          "word": "not",
+          "start_ms": 102440,
+          "end_ms": 102720
+        },
+        {
+          "word": "have",
+          "start_ms": 102720,
+          "end_ms": 103000
+        },
+        {
+          "word": "to",
+          "start_ms": 103000,
+          "end_ms": 103160
+        },
+        {
+          "word": "pick",
+          "start_ms": 103160,
+          "end_ms": 103340
+        },
+        {
+          "word": "sides",
+          "start_ms": 103340,
+          "end_ms": 103580
+        },
+        {
+          "word": "forever:",
+          "start_ms": 103580,
+          "end_ms": 104100
+        },
+        {
+          "word": "paper",
+          "start_ms": 104860,
+          "end_ms": 105000
+        },
+        {
+          "word": "for",
+          "start_ms": 105000,
+          "end_ms": 105400
+        },
+        {
+          "word": "slow",
+          "start_ms": 105400,
+          "end_ms": 105640
+        },
+        {
+          "word": "Sunday",
+          "start_ms": 105640,
+          "end_ms": 106000
+        },
+        {
+          "word": "armchairs",
+          "start_ms": 106000,
+          "end_ms": 106520
+        },
+        {
+          "word": "and",
+          "start_ms": 106520,
+          "end_ms": 106940
+        },
+        {
+          "word": "favourite",
+          "start_ms": 106940,
+          "end_ms": 107340
+        },
+        {
+          "word": "keepsakes,",
+          "start_ms": 107340,
+          "end_ms": 108020
+        },
+        {
+          "word": "e-books",
+          "start_ms": 108620,
+          "end_ms": 108860
+        },
+        {
+          "word": "for",
+          "start_ms": 108860,
+          "end_ms": 109460
+        },
+        {
+          "word": "crowded",
+          "start_ms": 109460,
+          "end_ms": 109800
+        },
+        {
+          "word": "commutes",
+          "start_ms": 109800,
+          "end_ms": 110280
+        },
+        {
+          "word": "and",
+          "start_ms": 110580,
+          "end_ms": 110680
+        },
+        {
+          "word": "instant",
+          "start_ms": 110680,
+          "end_ms": 110980
+        },
+        {
+          "word": "lookups.",
+          "start_ms": 110980,
+          "end_ms": 111420
+        }
+      ]
+    }
+  ]
+}

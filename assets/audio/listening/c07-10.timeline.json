@@ -1,0 +1,1582 @@
+{
+  "article_id": "C07-10",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "54fb90cae017b79222a41d96802aeee180dbb14522a325c1154d30579df6fc39",
+  "duration_ms": 105430,
+  "input_lufs": -17.44,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 14,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Can Voice Typing Get Words Wrong?",
+      "start_ms": 100,
+      "end_ms": 1860,
+      "words": [
+        {
+          "word": "Can",
+          "start_ms": 100,
+          "end_ms": 140
+        },
+        {
+          "word": "Voice",
+          "start_ms": 140,
+          "end_ms": 380
+        },
+        {
+          "word": "Typing",
+          "start_ms": 380,
+          "end_ms": 860
+        },
+        {
+          "word": "Get",
+          "start_ms": 860,
+          "end_ms": 1040
+        },
+        {
+          "word": "Words",
+          "start_ms": 1040,
+          "end_ms": 1260
+        },
+        {
+          "word": "Wrong?",
+          "start_ms": 1260,
+          "end_ms": 1860
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Your hands are dusted white with dough while baking bread, and your friend texts from the supermarket to ask if you need anything.",
+      "start_ms": 2600,
+      "end_ms": 7620,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 2600,
+          "end_ms": 2620
+        },
+        {
+          "word": "hands",
+          "start_ms": 2600,
+          "end_ms": 2780
+        },
+        {
+          "word": "are",
+          "start_ms": 2780,
+          "end_ms": 2940
+        },
+        {
+          "word": "dusted",
+          "start_ms": 2940,
+          "end_ms": 3220
+        },
+        {
+          "word": "white",
+          "start_ms": 3220,
+          "end_ms": 3420
+        },
+        {
+          "word": "with",
+          "start_ms": 3420,
+          "end_ms": 3560
+        },
+        {
+          "word": "dough",
+          "start_ms": 3560,
+          "end_ms": 3740
+        },
+        {
+          "word": "while",
+          "start_ms": 3740,
+          "end_ms": 3920
+        },
+        {
+          "word": "baking",
+          "start_ms": 3920,
+          "end_ms": 4180
+        },
+        {
+          "word": "bread,",
+          "start_ms": 4180,
+          "end_ms": 4630
+        },
+        {
+          "word": "and",
+          "start_ms": 4960,
+          "end_ms": 4980
+        },
+        {
+          "word": "your",
+          "start_ms": 4980,
+          "end_ms": 5080
+        },
+        {
+          "word": "friend",
+          "start_ms": 5080,
+          "end_ms": 5340
+        },
+        {
+          "word": "texts",
+          "start_ms": 5340,
+          "end_ms": 5600
+        },
+        {
+          "word": "from",
+          "start_ms": 5600,
+          "end_ms": 5860
+        },
+        {
+          "word": "the",
+          "start_ms": 5860,
+          "end_ms": 6000
+        },
+        {
+          "word": "supermarket",
+          "start_ms": 6000,
+          "end_ms": 6340
+        },
+        {
+          "word": "to",
+          "start_ms": 6340,
+          "end_ms": 6660
+        },
+        {
+          "word": "ask",
+          "start_ms": 6660,
+          "end_ms": 6840
+        },
+        {
+          "word": "if",
+          "start_ms": 6840,
+          "end_ms": 7060
+        },
+        {
+          "word": "you",
+          "start_ms": 7060,
+          "end_ms": 7140
+        },
+        {
+          "word": "need",
+          "start_ms": 7140,
+          "end_ms": 7320
+        },
+        {
+          "word": "anything.",
+          "start_ms": 7320,
+          "end_ms": 7620
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Too messy to type, you tap the tiny microphone icon and say clearly: 'Can you grab a bag of flour?'",
+      "start_ms": 8360,
+      "end_ms": 13680,
+      "words": [
+        {
+          "word": "Too",
+          "start_ms": 8360,
+          "end_ms": 8400
+        },
+        {
+          "word": "messy",
+          "start_ms": 8400,
+          "end_ms": 8540
+        },
+        {
+          "word": "to",
+          "start_ms": 8540,
+          "end_ms": 8800
+        },
+        {
+          "word": "type,",
+          "start_ms": 8800,
+          "end_ms": 9140
+        },
+        {
+          "word": "you",
+          "start_ms": 9520,
+          "end_ms": 9540
+        },
+        {
+          "word": "tap",
+          "start_ms": 9540,
+          "end_ms": 9700
+        },
+        {
+          "word": "the",
+          "start_ms": 9700,
+          "end_ms": 9880
+        },
+        {
+          "word": "tiny",
+          "start_ms": 9880,
+          "end_ms": 10080
+        },
+        {
+          "word": "microphone",
+          "start_ms": 10080,
+          "end_ms": 10520
+        },
+        {
+          "word": "icon",
+          "start_ms": 10520,
+          "end_ms": 10920
+        },
+        {
+          "word": "and",
+          "start_ms": 10920,
+          "end_ms": 11300
+        },
+        {
+          "word": "say",
+          "start_ms": 11300,
+          "end_ms": 11500
+        },
+        {
+          "word": "clearly:",
+          "start_ms": 11670,
+          "end_ms": 12120
+        },
+        {
+          "word": "'Can",
+          "start_ms": 12440,
+          "end_ms": 12540
+        },
+        {
+          "word": "you",
+          "start_ms": 12540,
+          "end_ms": 12680
+        },
+        {
+          "word": "grab",
+          "start_ms": 12680,
+          "end_ms": 12860
+        },
+        {
+          "word": "a",
+          "start_ms": 12860,
+          "end_ms": 13000
+        },
+        {
+          "word": "bag",
+          "start_ms": 13000,
+          "end_ms": 13120
+        },
+        {
+          "word": "of",
+          "start_ms": 13120,
+          "end_ms": 13300
+        },
+        {
+          "word": "flour?'",
+          "start_ms": 13300,
+          "end_ms": 13680
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Words flash cleanly across the screen—except the final word reads 'flower', as if you wanted a bouquet of roses to knead into your loaf.",
+      "start_ms": 14460,
+      "end_ms": 22340,
+      "words": [
+        {
+          "word": "Words",
+          "start_ms": 14460,
+          "end_ms": 14760
+        },
+        {
+          "word": "flash",
+          "start_ms": 14760,
+          "end_ms": 15040
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 15040,
+          "end_ms": 15600
+        },
+        {
+          "word": "across",
+          "start_ms": 15600,
+          "end_ms": 15800
+        },
+        {
+          "word": "the",
+          "start_ms": 15800,
+          "end_ms": 16040
+        },
+        {
+          "word": "screen—except",
+          "start_ms": 16220,
+          "end_ms": 16920
+        },
+        {
+          "word": "the",
+          "start_ms": 16920,
+          "end_ms": 17200
+        },
+        {
+          "word": "final",
+          "start_ms": 17200,
+          "end_ms": 17440
+        },
+        {
+          "word": "word",
+          "start_ms": 17440,
+          "end_ms": 17700
+        },
+        {
+          "word": "reads",
+          "start_ms": 17700,
+          "end_ms": 17960
+        },
+        {
+          "word": "'flower',",
+          "start_ms": 17960,
+          "end_ms": 18660
+        },
+        {
+          "word": "as",
+          "start_ms": 19040,
+          "end_ms": 19140
+        },
+        {
+          "word": "if",
+          "start_ms": 19140,
+          "end_ms": 19280
+        },
+        {
+          "word": "you",
+          "start_ms": 19280,
+          "end_ms": 19420
+        },
+        {
+          "word": "wanted",
+          "start_ms": 19420,
+          "end_ms": 19660
+        },
+        {
+          "word": "a",
+          "start_ms": 19660,
+          "end_ms": 19880
+        },
+        {
+          "word": "bouquet",
+          "start_ms": 19880,
+          "end_ms": 20220
+        },
+        {
+          "word": "of",
+          "start_ms": 20220,
+          "end_ms": 20460
+        },
+        {
+          "word": "roses",
+          "start_ms": 20460,
+          "end_ms": 20760
+        },
+        {
+          "word": "to",
+          "start_ms": 20760,
+          "end_ms": 21040
+        },
+        {
+          "word": "knead",
+          "start_ms": 21040,
+          "end_ms": 21340
+        },
+        {
+          "word": "into",
+          "start_ms": 21340,
+          "end_ms": 21600
+        },
+        {
+          "word": "your",
+          "start_ms": 21600,
+          "end_ms": 21740
+        },
+        {
+          "word": "loaf.",
+          "start_ms": 21740,
+          "end_ms": 22340
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "One tiny spelling slip turns a baking errand into a completely different shopping trip.",
+      "start_ms": 23020,
+      "end_ms": 26920,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 23020,
+          "end_ms": 23040
+        },
+        {
+          "word": "tiny",
+          "start_ms": 23020,
+          "end_ms": 23260
+        },
+        {
+          "word": "spelling",
+          "start_ms": 23260,
+          "end_ms": 23560
+        },
+        {
+          "word": "slip",
+          "start_ms": 23560,
+          "end_ms": 24020
+        },
+        {
+          "word": "turns",
+          "start_ms": 24200,
+          "end_ms": 24300
+        },
+        {
+          "word": "a",
+          "start_ms": 24300,
+          "end_ms": 24480
+        },
+        {
+          "word": "baking",
+          "start_ms": 24480,
+          "end_ms": 24660
+        },
+        {
+          "word": "errand",
+          "start_ms": 24660,
+          "end_ms": 25120
+        },
+        {
+          "word": "into",
+          "start_ms": 25120,
+          "end_ms": 25360
+        },
+        {
+          "word": "a",
+          "start_ms": 25360,
+          "end_ms": 25480
+        },
+        {
+          "word": "completely",
+          "start_ms": 25480,
+          "end_ms": 25840
+        },
+        {
+          "word": "different",
+          "start_ms": 25840,
+          "end_ms": 26220
+        },
+        {
+          "word": "shopping",
+          "start_ms": 26220,
+          "end_ms": 26480
+        },
+        {
+          "word": "trip.",
+          "start_ms": 26480,
+          "end_ms": 26920
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Welcome to the daily comedy of voice typing.",
+      "start_ms": 28640,
+      "end_ms": 31240,
+      "words": [
+        {
+          "word": "Welcome",
+          "start_ms": 28640,
+          "end_ms": 28660
+        },
+        {
+          "word": "to",
+          "start_ms": 28660,
+          "end_ms": 29100
+        },
+        {
+          "word": "the",
+          "start_ms": 29100,
+          "end_ms": 29200
+        },
+        {
+          "word": "daily",
+          "start_ms": 29200,
+          "end_ms": 29520
+        },
+        {
+          "word": "comedy",
+          "start_ms": 29520,
+          "end_ms": 29940
+        },
+        {
+          "word": "of",
+          "start_ms": 29940,
+          "end_ms": 30240
+        },
+        {
+          "word": "voice",
+          "start_ms": 30240,
+          "end_ms": 30440
+        },
+        {
+          "word": "typing.",
+          "start_ms": 30440,
+          "end_ms": 31240
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "To human ears in a kitchen, 'flour' and 'flower' sound completely identical—they are homophones, words that share the exact same pronunciation yet carry different meanings and spellings.",
+      "start_ms": 31680,
+      "end_ms": 41800,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 31680,
+          "end_ms": 31700
+        },
+        {
+          "word": "human",
+          "start_ms": 31680,
+          "end_ms": 31920
+        },
+        {
+          "word": "ears",
+          "start_ms": 31920,
+          "end_ms": 32220
+        },
+        {
+          "word": "in",
+          "start_ms": 32220,
+          "end_ms": 32440
+        },
+        {
+          "word": "a",
+          "start_ms": 32440,
+          "end_ms": 32500
+        },
+        {
+          "word": "kitchen,",
+          "start_ms": 32500,
+          "end_ms": 32960
+        },
+        {
+          "word": "'flour'",
+          "start_ms": 33200,
+          "end_ms": 33500
+        },
+        {
+          "word": "and",
+          "start_ms": 33600,
+          "end_ms": 33620
+        },
+        {
+          "word": "'flower'",
+          "start_ms": 33600,
+          "end_ms": 34100
+        },
+        {
+          "word": "sound",
+          "start_ms": 34100,
+          "end_ms": 34200
+        },
+        {
+          "word": "completely",
+          "start_ms": 34200,
+          "end_ms": 34520
+        },
+        {
+          "word": "identical—they",
+          "start_ms": 35660,
+          "end_ms": 35760
+        },
+        {
+          "word": "are",
+          "start_ms": 35760,
+          "end_ms": 35900
+        },
+        {
+          "word": "homophones,",
+          "start_ms": 35900,
+          "end_ms": 36250
+        },
+        {
+          "word": "words",
+          "start_ms": 36860,
+          "end_ms": 36980
+        },
+        {
+          "word": "that",
+          "start_ms": 36980,
+          "end_ms": 37220
+        },
+        {
+          "word": "share",
+          "start_ms": 37220,
+          "end_ms": 37440
+        },
+        {
+          "word": "the",
+          "start_ms": 37440,
+          "end_ms": 37680
+        },
+        {
+          "word": "exact",
+          "start_ms": 37680,
+          "end_ms": 37960
+        },
+        {
+          "word": "same",
+          "start_ms": 37960,
+          "end_ms": 38440
+        },
+        {
+          "word": "pronunciation",
+          "start_ms": 38440,
+          "end_ms": 38700
+        },
+        {
+          "word": "yet",
+          "start_ms": 38780,
+          "end_ms": 39680
+        },
+        {
+          "word": "carry",
+          "start_ms": 39860,
+          "end_ms": 39960
+        },
+        {
+          "word": "different",
+          "start_ms": 39960,
+          "end_ms": 40200
+        },
+        {
+          "word": "meanings",
+          "start_ms": 40200,
+          "end_ms": 40540
+        },
+        {
+          "word": "and",
+          "start_ms": 40540,
+          "end_ms": 40900
+        },
+        {
+          "word": "spellings.",
+          "start_ms": 40900,
+          "end_ms": 41800
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Even 'two', 'to', and 'too', or 'write' and 'right', produce nearly identical sound waves in the air.",
+      "start_ms": 42000,
+      "end_ms": 47820,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 42000,
+          "end_ms": 42140
+        },
+        {
+          "word": "'two',",
+          "start_ms": 42140,
+          "end_ms": 42740
+        },
+        {
+          "word": "'to',",
+          "start_ms": 42880,
+          "end_ms": 43160
+        },
+        {
+          "word": "and",
+          "start_ms": 43220,
+          "end_ms": 43280
+        },
+        {
+          "word": "'too',",
+          "start_ms": 43280,
+          "end_ms": 43760
+        },
+        {
+          "word": "or",
+          "start_ms": 43840,
+          "end_ms": 43900
+        },
+        {
+          "word": "'write'",
+          "start_ms": 44540,
+          "end_ms": 44660
+        },
+        {
+          "word": "and",
+          "start_ms": 44660,
+          "end_ms": 44680
+        },
+        {
+          "word": "'right',",
+          "start_ms": 44660,
+          "end_ms": 44960
+        },
+        {
+          "word": "produce",
+          "start_ms": 45320,
+          "end_ms": 45480
+        },
+        {
+          "word": "nearly",
+          "start_ms": 45480,
+          "end_ms": 45760
+        },
+        {
+          "word": "identical",
+          "start_ms": 45760,
+          "end_ms": 46260
+        },
+        {
+          "word": "sound",
+          "start_ms": 46260,
+          "end_ms": 46780
+        },
+        {
+          "word": "waves",
+          "start_ms": 46780,
+          "end_ms": 47060
+        },
+        {
+          "word": "in",
+          "start_ms": 47060,
+          "end_ms": 47400
+        },
+        {
+          "word": "the",
+          "start_ms": 47400,
+          "end_ms": 47540
+        },
+        {
+          "word": "air.",
+          "start_ms": 47540,
+          "end_ms": 47820
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "When you speak into your phone, speech-recognition software first breaks your voice into tiny sound units, then makes rapid probability guesses about which words fit together best.",
+      "start_ms": 49400,
+      "end_ms": 59220,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 49400,
+          "end_ms": 49420
+        },
+        {
+          "word": "you",
+          "start_ms": 49400,
+          "end_ms": 49540
+        },
+        {
+          "word": "speak",
+          "start_ms": 49540,
+          "end_ms": 49680
+        },
+        {
+          "word": "into",
+          "start_ms": 49680,
+          "end_ms": 49900
+        },
+        {
+          "word": "your",
+          "start_ms": 49900,
+          "end_ms": 50040
+        },
+        {
+          "word": "phone,",
+          "start_ms": 50040,
+          "end_ms": 50390
+        },
+        {
+          "word": "speech-recognition",
+          "start_ms": 50700,
+          "end_ms": 51380
+        },
+        {
+          "word": "software",
+          "start_ms": 51380,
+          "end_ms": 51720
+        },
+        {
+          "word": "first",
+          "start_ms": 51720,
+          "end_ms": 52260
+        },
+        {
+          "word": "breaks",
+          "start_ms": 52260,
+          "end_ms": 52640
+        },
+        {
+          "word": "your",
+          "start_ms": 52640,
+          "end_ms": 52780
+        },
+        {
+          "word": "voice",
+          "start_ms": 52780,
+          "end_ms": 52980
+        },
+        {
+          "word": "into",
+          "start_ms": 52980,
+          "end_ms": 53240
+        },
+        {
+          "word": "tiny",
+          "start_ms": 53460,
+          "end_ms": 53620
+        },
+        {
+          "word": "sound",
+          "start_ms": 53620,
+          "end_ms": 54180
+        },
+        {
+          "word": "units,",
+          "start_ms": 54180,
+          "end_ms": 54580
+        },
+        {
+          "word": "then",
+          "start_ms": 55180,
+          "end_ms": 55280
+        },
+        {
+          "word": "makes",
+          "start_ms": 55280,
+          "end_ms": 55480
+        },
+        {
+          "word": "rapid",
+          "start_ms": 55480,
+          "end_ms": 55860
+        },
+        {
+          "word": "probability",
+          "start_ms": 55860,
+          "end_ms": 56480
+        },
+        {
+          "word": "guesses",
+          "start_ms": 56480,
+          "end_ms": 56960
+        },
+        {
+          "word": "about",
+          "start_ms": 56960,
+          "end_ms": 57380
+        },
+        {
+          "word": "which",
+          "start_ms": 57380,
+          "end_ms": 57640
+        },
+        {
+          "word": "words",
+          "start_ms": 57640,
+          "end_ms": 57920
+        },
+        {
+          "word": "fit",
+          "start_ms": 57920,
+          "end_ms": 58240
+        },
+        {
+          "word": "together",
+          "start_ms": 58240,
+          "end_ms": 58420
+        },
+        {
+          "word": "best.",
+          "start_ms": 58420,
+          "end_ms": 59220
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Modern systems look at surrounding context—knowing that 'a bag of' usually pairs with 'flour' rather than 'flower'—yet background noise, a muffled syllable, a regional accent, or an unusual name can easily tip the guess onto the wrong track.",
+      "start_ms": 59820,
+      "end_ms": 73980,
+      "words": [
+        {
+          "word": "Modern",
+          "start_ms": 59820,
+          "end_ms": 59860
+        },
+        {
+          "word": "systems",
+          "start_ms": 59860,
+          "end_ms": 60080
+        },
+        {
+          "word": "look",
+          "start_ms": 60080,
+          "end_ms": 60460
+        },
+        {
+          "word": "at",
+          "start_ms": 60460,
+          "end_ms": 60540
+        },
+        {
+          "word": "surrounding",
+          "start_ms": 60540,
+          "end_ms": 60920
+        },
+        {
+          "word": "context—knowing",
+          "start_ms": 60920,
+          "end_ms": 62140
+        },
+        {
+          "word": "that",
+          "start_ms": 62140,
+          "end_ms": 62300
+        },
+        {
+          "word": "'a",
+          "start_ms": 62300,
+          "end_ms": 62600
+        },
+        {
+          "word": "bag",
+          "start_ms": 62600,
+          "end_ms": 62920
+        },
+        {
+          "word": "of'",
+          "start_ms": 62920,
+          "end_ms": 63420
+        },
+        {
+          "word": "usually",
+          "start_ms": 63640,
+          "end_ms": 63660
+        },
+        {
+          "word": "pairs",
+          "start_ms": 63640,
+          "end_ms": 63920
+        },
+        {
+          "word": "with",
+          "start_ms": 63920,
+          "end_ms": 64160
+        },
+        {
+          "word": "'flour'",
+          "start_ms": 64160,
+          "end_ms": 64860
+        },
+        {
+          "word": "rather",
+          "start_ms": 65060,
+          "end_ms": 65080
+        },
+        {
+          "word": "than",
+          "start_ms": 65080,
+          "end_ms": 65320
+        },
+        {
+          "word": "'flower'—yet",
+          "start_ms": 65320,
+          "end_ms": 66540
+        },
+        {
+          "word": "background",
+          "start_ms": 66540,
+          "end_ms": 67080
+        },
+        {
+          "word": "noise,",
+          "start_ms": 67080,
+          "end_ms": 67560
+        },
+        {
+          "word": "a",
+          "start_ms": 67560,
+          "end_ms": 67860
+        },
+        {
+          "word": "muffled",
+          "start_ms": 67860,
+          "end_ms": 68280
+        },
+        {
+          "word": "syllable,",
+          "start_ms": 68280,
+          "end_ms": 69020
+        },
+        {
+          "word": "a",
+          "start_ms": 69340,
+          "end_ms": 69360
+        },
+        {
+          "word": "regional",
+          "start_ms": 69340,
+          "end_ms": 69560
+        },
+        {
+          "word": "accent,",
+          "start_ms": 69560,
+          "end_ms": 70110
+        },
+        {
+          "word": "or",
+          "start_ms": 70620,
+          "end_ms": 70700
+        },
+        {
+          "word": "an",
+          "start_ms": 70700,
+          "end_ms": 70900
+        },
+        {
+          "word": "unusual",
+          "start_ms": 70900,
+          "end_ms": 71180
+        },
+        {
+          "word": "name",
+          "start_ms": 71180,
+          "end_ms": 71720
+        },
+        {
+          "word": "can",
+          "start_ms": 72180,
+          "end_ms": 72280
+        },
+        {
+          "word": "easily",
+          "start_ms": 72280,
+          "end_ms": 72520
+        },
+        {
+          "word": "tip",
+          "start_ms": 72520,
+          "end_ms": 72940
+        },
+        {
+          "word": "the",
+          "start_ms": 72940,
+          "end_ms": 73040
+        },
+        {
+          "word": "guess",
+          "start_ms": 73040,
+          "end_ms": 73220
+        },
+        {
+          "word": "onto",
+          "start_ms": 73220,
+          "end_ms": 73480
+        },
+        {
+          "word": "the",
+          "start_ms": 73480,
+          "end_ms": 73700
+        },
+        {
+          "word": "wrong",
+          "start_ms": 73700,
+          "end_ms": 73840
+        },
+        {
+          "word": "track.",
+          "start_ms": 73840,
+          "end_ms": 73980
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Voice typing is genuinely wonderful when your hands are full or when you want to capture a fast draft without staring at a tiny keyboard.",
+      "start_ms": 75380,
+      "end_ms": 81820,
+      "words": [
+        {
+          "word": "Voice",
+          "start_ms": 75380,
+          "end_ms": 75400
+        },
+        {
+          "word": "typing",
+          "start_ms": 75400,
+          "end_ms": 75620
+        },
+        {
+          "word": "is",
+          "start_ms": 75620,
+          "end_ms": 76000
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 76000,
+          "end_ms": 76420
+        },
+        {
+          "word": "wonderful",
+          "start_ms": 76420,
+          "end_ms": 76940
+        },
+        {
+          "word": "when",
+          "start_ms": 76940,
+          "end_ms": 77220
+        },
+        {
+          "word": "your",
+          "start_ms": 77220,
+          "end_ms": 77320
+        },
+        {
+          "word": "hands",
+          "start_ms": 77320,
+          "end_ms": 77520
+        },
+        {
+          "word": "are",
+          "start_ms": 77520,
+          "end_ms": 77700
+        },
+        {
+          "word": "full",
+          "start_ms": 77700,
+          "end_ms": 77900
+        },
+        {
+          "word": "or",
+          "start_ms": 77900,
+          "end_ms": 78200
+        },
+        {
+          "word": "when",
+          "start_ms": 78200,
+          "end_ms": 78440
+        },
+        {
+          "word": "you",
+          "start_ms": 78440,
+          "end_ms": 78580
+        },
+        {
+          "word": "want",
+          "start_ms": 78580,
+          "end_ms": 78720
+        },
+        {
+          "word": "to",
+          "start_ms": 78720,
+          "end_ms": 78820
+        },
+        {
+          "word": "capture",
+          "start_ms": 78820,
+          "end_ms": 79100
+        },
+        {
+          "word": "a",
+          "start_ms": 79120,
+          "end_ms": 79240
+        },
+        {
+          "word": "fast",
+          "start_ms": 79240,
+          "end_ms": 79500
+        },
+        {
+          "word": "draft",
+          "start_ms": 79500,
+          "end_ms": 79780
+        },
+        {
+          "word": "without",
+          "start_ms": 79780,
+          "end_ms": 80400
+        },
+        {
+          "word": "staring",
+          "start_ms": 80520,
+          "end_ms": 80900
+        },
+        {
+          "word": "at",
+          "start_ms": 80900,
+          "end_ms": 81200
+        },
+        {
+          "word": "a",
+          "start_ms": 81200,
+          "end_ms": 81260
+        },
+        {
+          "word": "tiny",
+          "start_ms": 81260,
+          "end_ms": 81440
+        },
+        {
+          "word": "keyboard.",
+          "start_ms": 81440,
+          "end_ms": 81820
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Just treat it like a helpful, slightly hasty assistant rather than an infallible typist.",
+      "start_ms": 82520,
+      "end_ms": 88020,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 82520,
+          "end_ms": 82660
+        },
+        {
+          "word": "treat",
+          "start_ms": 82660,
+          "end_ms": 83120
+        },
+        {
+          "word": "it",
+          "start_ms": 83120,
+          "end_ms": 83260
+        },
+        {
+          "word": "like",
+          "start_ms": 83260,
+          "end_ms": 83400
+        },
+        {
+          "word": "a",
+          "start_ms": 83400,
+          "end_ms": 83600
+        },
+        {
+          "word": "helpful,",
+          "start_ms": 83600,
+          "end_ms": 84100
+        },
+        {
+          "word": "slightly",
+          "start_ms": 84480,
+          "end_ms": 84600
+        },
+        {
+          "word": "hasty",
+          "start_ms": 85080,
+          "end_ms": 85180
+        },
+        {
+          "word": "assistant",
+          "start_ms": 85180,
+          "end_ms": 85560
+        },
+        {
+          "word": "rather",
+          "start_ms": 85620,
+          "end_ms": 86080
+        },
+        {
+          "word": "than",
+          "start_ms": 86080,
+          "end_ms": 86500
+        },
+        {
+          "word": "an",
+          "start_ms": 86500,
+          "end_ms": 86720
+        },
+        {
+          "word": "infallible",
+          "start_ms": 86740,
+          "end_ms": 87460
+        },
+        {
+          "word": "typist.",
+          "start_ms": 87460,
+          "end_ms": 88020
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "A two-second habit saves nearly every awkward mix-up: pause and scan the sentence before hitting send—especially names, numbers, and homophones.",
+      "start_ms": 88780,
+      "end_ms": 98480,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 88780,
+          "end_ms": 88880
+        },
+        {
+          "word": "two-second",
+          "start_ms": 88880,
+          "end_ms": 89480
+        },
+        {
+          "word": "habit",
+          "start_ms": 89480,
+          "end_ms": 89780
+        },
+        {
+          "word": "saves",
+          "start_ms": 89780,
+          "end_ms": 90120
+        },
+        {
+          "word": "nearly",
+          "start_ms": 90120,
+          "end_ms": 90480
+        },
+        {
+          "word": "every",
+          "start_ms": 90480,
+          "end_ms": 90940
+        },
+        {
+          "word": "awkward",
+          "start_ms": 90940,
+          "end_ms": 91320
+        },
+        {
+          "word": "mix-up:",
+          "start_ms": 91320,
+          "end_ms": 91800
+        },
+        {
+          "word": "pause",
+          "start_ms": 92400,
+          "end_ms": 92640
+        },
+        {
+          "word": "and",
+          "start_ms": 92640,
+          "end_ms": 92900
+        },
+        {
+          "word": "scan",
+          "start_ms": 92900,
+          "end_ms": 93120
+        },
+        {
+          "word": "the",
+          "start_ms": 93120,
+          "end_ms": 93280
+        },
+        {
+          "word": "sentence",
+          "start_ms": 93280,
+          "end_ms": 93540
+        },
+        {
+          "word": "before",
+          "start_ms": 93540,
+          "end_ms": 93880
+        },
+        {
+          "word": "hitting",
+          "start_ms": 93880,
+          "end_ms": 94240
+        },
+        {
+          "word": "send—especially",
+          "start_ms": 94240,
+          "end_ms": 95560
+        },
+        {
+          "word": "names,",
+          "start_ms": 95560,
+          "end_ms": 96210
+        },
+        {
+          "word": "numbers,",
+          "start_ms": 96600,
+          "end_ms": 96840
+        },
+        {
+          "word": "and",
+          "start_ms": 97040,
+          "end_ms": 97080
+        },
+        {
+          "word": "homophones.",
+          "start_ms": 97080,
+          "end_ms": 98480
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Otherwise your friend might walk through the front door proudly holding a bunch of yellow tulips while your bread dough sits waiting on the counter.",
+      "start_ms": 98480,
+      "end_ms": 104660,
+      "words": [
+        {
+          "word": "Otherwise",
+          "start_ms": 98480,
+          "end_ms": 98500
+        },
+        {
+          "word": "your",
+          "start_ms": 98480,
+          "end_ms": 98760
+        },
+        {
+          "word": "friend",
+          "start_ms": 98760,
+          "end_ms": 99020
+        },
+        {
+          "word": "might",
+          "start_ms": 99020,
+          "end_ms": 99220
+        },
+        {
+          "word": "walk",
+          "start_ms": 99220,
+          "end_ms": 99480
+        },
+        {
+          "word": "through",
+          "start_ms": 99480,
+          "end_ms": 99720
+        },
+        {
+          "word": "the",
+          "start_ms": 99720,
+          "end_ms": 99840
+        },
+        {
+          "word": "front",
+          "start_ms": 99840,
+          "end_ms": 100040
+        },
+        {
+          "word": "door",
+          "start_ms": 100040,
+          "end_ms": 100260
+        },
+        {
+          "word": "proudly",
+          "start_ms": 100260,
+          "end_ms": 100680
+        },
+        {
+          "word": "holding",
+          "start_ms": 100680,
+          "end_ms": 101140
+        },
+        {
+          "word": "a",
+          "start_ms": 101140,
+          "end_ms": 101320
+        },
+        {
+          "word": "bunch",
+          "start_ms": 101320,
+          "end_ms": 101580
+        },
+        {
+          "word": "of",
+          "start_ms": 101580,
+          "end_ms": 101700
+        },
+        {
+          "word": "yellow",
+          "start_ms": 101700,
+          "end_ms": 101960
+        },
+        {
+          "word": "tulips",
+          "start_ms": 101960,
+          "end_ms": 102420
+        },
+        {
+          "word": "while",
+          "start_ms": 102880,
+          "end_ms": 102980
+        },
+        {
+          "word": "your",
+          "start_ms": 102980,
+          "end_ms": 103160
+        },
+        {
+          "word": "bread",
+          "start_ms": 103160,
+          "end_ms": 103340
+        },
+        {
+          "word": "dough",
+          "start_ms": 103340,
+          "end_ms": 103540
+        },
+        {
+          "word": "sits",
+          "start_ms": 103540,
+          "end_ms": 103880
+        },
+        {
+          "word": "waiting",
+          "start_ms": 103880,
+          "end_ms": 104160
+        },
+        {
+          "word": "on",
+          "start_ms": 104160,
+          "end_ms": 104480
+        },
+        {
+          "word": "the",
+          "start_ms": 104480,
+          "end_ms": 104560
+        },
+        {
+          "word": "counter.",
+          "start_ms": 104560,
+          "end_ms": 104660
+        }
+      ]
+    }
+  ]
+}

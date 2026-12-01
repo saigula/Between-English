@@ -1,0 +1,3622 @@
+{
+  "article_id": "C04-11",
+  "voice_name": "Schedar",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "4afb658590ba9640cca735366b803745c7fd00b1b96586c402c1d8e060b79eed",
+  "duration_ms": 305850,
+  "input_lufs": -18.79,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 29,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "A Slow Walk Around West Lake",
+      "start_ms": 0,
+      "end_ms": 2080,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 0,
+          "end_ms": 80
+        },
+        {
+          "word": "Slow",
+          "start_ms": 80,
+          "end_ms": 320
+        },
+        {
+          "word": "Walk",
+          "start_ms": 320,
+          "end_ms": 800
+        },
+        {
+          "word": "Around",
+          "start_ms": 800,
+          "end_ms": 1340
+        },
+        {
+          "word": "West",
+          "start_ms": 1340,
+          "end_ms": 1780
+        },
+        {
+          "word": "Lake",
+          "start_ms": 1780,
+          "end_ms": 2080
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In Hangzhou, you do not have to leave the city to find calm water.",
+      "start_ms": 3320,
+      "end_ms": 7760,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 3320,
+          "end_ms": 3500
+        },
+        {
+          "word": "Hangzhou,",
+          "start_ms": 3500,
+          "end_ms": 4800
+        },
+        {
+          "word": "you",
+          "start_ms": 4840,
+          "end_ms": 4860
+        },
+        {
+          "word": "do",
+          "start_ms": 4840,
+          "end_ms": 4980
+        },
+        {
+          "word": "not",
+          "start_ms": 4980,
+          "end_ms": 5220
+        },
+        {
+          "word": "have",
+          "start_ms": 5220,
+          "end_ms": 5460
+        },
+        {
+          "word": "to",
+          "start_ms": 5460,
+          "end_ms": 5600
+        },
+        {
+          "word": "leave",
+          "start_ms": 5600,
+          "end_ms": 5820
+        },
+        {
+          "word": "the",
+          "start_ms": 5820,
+          "end_ms": 6040
+        },
+        {
+          "word": "city",
+          "start_ms": 6040,
+          "end_ms": 6400
+        },
+        {
+          "word": "to",
+          "start_ms": 6400,
+          "end_ms": 6800
+        },
+        {
+          "word": "find",
+          "start_ms": 6800,
+          "end_ms": 7060
+        },
+        {
+          "word": "calm",
+          "start_ms": 7060,
+          "end_ms": 7320
+        },
+        {
+          "word": "water.",
+          "start_ms": 7320,
+          "end_ms": 7760
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Stand on the eastern shore of West Lake, and busy avenues hum right behind your shoulders—yet the moment you turn toward the lake, glass towers vanish behind drooping willows and a wide sheet of pale water stretches toward mist-wrapped hills.",
+      "start_ms": 8600,
+      "end_ms": 25540,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 8600,
+          "end_ms": 8860
+        },
+        {
+          "word": "on",
+          "start_ms": 8860,
+          "end_ms": 9160
+        },
+        {
+          "word": "the",
+          "start_ms": 9160,
+          "end_ms": 9260
+        },
+        {
+          "word": "eastern",
+          "start_ms": 9260,
+          "end_ms": 9660
+        },
+        {
+          "word": "shore",
+          "start_ms": 9660,
+          "end_ms": 10200
+        },
+        {
+          "word": "of",
+          "start_ms": 10200,
+          "end_ms": 10520
+        },
+        {
+          "word": "West",
+          "start_ms": 10520,
+          "end_ms": 10720
+        },
+        {
+          "word": "Lake,",
+          "start_ms": 10720,
+          "end_ms": 11100
+        },
+        {
+          "word": "and",
+          "start_ms": 11620,
+          "end_ms": 11720
+        },
+        {
+          "word": "busy",
+          "start_ms": 11720,
+          "end_ms": 11920
+        },
+        {
+          "word": "avenues",
+          "start_ms": 11920,
+          "end_ms": 12400
+        },
+        {
+          "word": "hum",
+          "start_ms": 12400,
+          "end_ms": 13060
+        },
+        {
+          "word": "right",
+          "start_ms": 13060,
+          "end_ms": 13540
+        },
+        {
+          "word": "behind",
+          "start_ms": 13540,
+          "end_ms": 13920
+        },
+        {
+          "word": "your",
+          "start_ms": 13920,
+          "end_ms": 14160
+        },
+        {
+          "word": "shoulders—yet",
+          "start_ms": 14770,
+          "end_ms": 15420
+        },
+        {
+          "word": "the",
+          "start_ms": 15420,
+          "end_ms": 15680
+        },
+        {
+          "word": "moment",
+          "start_ms": 15680,
+          "end_ms": 15920
+        },
+        {
+          "word": "you",
+          "start_ms": 15920,
+          "end_ms": 16100
+        },
+        {
+          "word": "turn",
+          "start_ms": 16100,
+          "end_ms": 16360
+        },
+        {
+          "word": "toward",
+          "start_ms": 16360,
+          "end_ms": 16640
+        },
+        {
+          "word": "the",
+          "start_ms": 16680,
+          "end_ms": 16960
+        },
+        {
+          "word": "lake,",
+          "start_ms": 16960,
+          "end_ms": 17180
+        },
+        {
+          "word": "glass",
+          "start_ms": 17860,
+          "end_ms": 18000
+        },
+        {
+          "word": "towers",
+          "start_ms": 18000,
+          "end_ms": 18440
+        },
+        {
+          "word": "vanish",
+          "start_ms": 18440,
+          "end_ms": 18940
+        },
+        {
+          "word": "behind",
+          "start_ms": 18940,
+          "end_ms": 19620
+        },
+        {
+          "word": "drooping",
+          "start_ms": 19620,
+          "end_ms": 20020
+        },
+        {
+          "word": "willows",
+          "start_ms": 20020,
+          "end_ms": 20500
+        },
+        {
+          "word": "and",
+          "start_ms": 20500,
+          "end_ms": 21060
+        },
+        {
+          "word": "a",
+          "start_ms": 21060,
+          "end_ms": 21160
+        },
+        {
+          "word": "wide",
+          "start_ms": 21160,
+          "end_ms": 21380
+        },
+        {
+          "word": "sheet",
+          "start_ms": 21380,
+          "end_ms": 21860
+        },
+        {
+          "word": "of",
+          "start_ms": 21860,
+          "end_ms": 22060
+        },
+        {
+          "word": "pale",
+          "start_ms": 22200,
+          "end_ms": 22300
+        },
+        {
+          "word": "water",
+          "start_ms": 22300,
+          "end_ms": 22840
+        },
+        {
+          "word": "stretches",
+          "start_ms": 22840,
+          "end_ms": 23520
+        },
+        {
+          "word": "toward",
+          "start_ms": 23520,
+          "end_ms": 24180
+        },
+        {
+          "word": "mist-wrapped",
+          "start_ms": 24180,
+          "end_ms": 25040
+        },
+        {
+          "word": "hills.",
+          "start_ms": 25040,
+          "end_ms": 25540
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "If you keep a whole morning free and take West Lake at an unhurried walking pace, you begin to see why poets and painters have returned to its banks for over a thousand years.",
+      "start_ms": 27040,
+      "end_ms": 38570,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 27040,
+          "end_ms": 27140
+        },
+        {
+          "word": "you",
+          "start_ms": 27140,
+          "end_ms": 27280
+        },
+        {
+          "word": "keep",
+          "start_ms": 27280,
+          "end_ms": 27460
+        },
+        {
+          "word": "a",
+          "start_ms": 27460,
+          "end_ms": 27640
+        },
+        {
+          "word": "whole",
+          "start_ms": 27640,
+          "end_ms": 27840
+        },
+        {
+          "word": "morning",
+          "start_ms": 27840,
+          "end_ms": 28320
+        },
+        {
+          "word": "free",
+          "start_ms": 28320,
+          "end_ms": 28660
+        },
+        {
+          "word": "and",
+          "start_ms": 29260,
+          "end_ms": 29360
+        },
+        {
+          "word": "take",
+          "start_ms": 29360,
+          "end_ms": 29600
+        },
+        {
+          "word": "West",
+          "start_ms": 29600,
+          "end_ms": 29880
+        },
+        {
+          "word": "Lake",
+          "start_ms": 29880,
+          "end_ms": 29980
+        },
+        {
+          "word": "at",
+          "start_ms": 30200,
+          "end_ms": 30880
+        },
+        {
+          "word": "an",
+          "start_ms": 30880,
+          "end_ms": 31000
+        },
+        {
+          "word": "unhurried",
+          "start_ms": 31000,
+          "end_ms": 31620
+        },
+        {
+          "word": "walking",
+          "start_ms": 31620,
+          "end_ms": 31840
+        },
+        {
+          "word": "pace,",
+          "start_ms": 31840,
+          "end_ms": 32440
+        },
+        {
+          "word": "you",
+          "start_ms": 33080,
+          "end_ms": 33100
+        },
+        {
+          "word": "begin",
+          "start_ms": 33100,
+          "end_ms": 33320
+        },
+        {
+          "word": "to",
+          "start_ms": 33320,
+          "end_ms": 33480
+        },
+        {
+          "word": "see",
+          "start_ms": 33480,
+          "end_ms": 33700
+        },
+        {
+          "word": "why",
+          "start_ms": 33700,
+          "end_ms": 33960
+        },
+        {
+          "word": "poets",
+          "start_ms": 33960,
+          "end_ms": 34320
+        },
+        {
+          "word": "and",
+          "start_ms": 34320,
+          "end_ms": 34740
+        },
+        {
+          "word": "painters",
+          "start_ms": 34740,
+          "end_ms": 35180
+        },
+        {
+          "word": "have",
+          "start_ms": 35180,
+          "end_ms": 35660
+        },
+        {
+          "word": "returned",
+          "start_ms": 35660,
+          "end_ms": 35920
+        },
+        {
+          "word": "to",
+          "start_ms": 36000,
+          "end_ms": 36300
+        },
+        {
+          "word": "its",
+          "start_ms": 36300,
+          "end_ms": 36480
+        },
+        {
+          "word": "banks",
+          "start_ms": 36560,
+          "end_ms": 36700
+        },
+        {
+          "word": "for",
+          "start_ms": 36700,
+          "end_ms": 37180
+        },
+        {
+          "word": "over",
+          "start_ms": 37180,
+          "end_ms": 37440
+        },
+        {
+          "word": "a",
+          "start_ms": 37440,
+          "end_ms": 37540
+        },
+        {
+          "word": "thousand",
+          "start_ms": 37540,
+          "end_ms": 37920
+        },
+        {
+          "word": "years.",
+          "start_ms": 37920,
+          "end_ms": 38570
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Unlike a wild mountain lake tucked far from human life, West Lake was shaped hand in hand by nature and generations of engineers, gardeners, and storytellers.",
+      "start_ms": 39640,
+      "end_ms": 50700,
+      "words": [
+        {
+          "word": "Unlike",
+          "start_ms": 39640,
+          "end_ms": 39820
+        },
+        {
+          "word": "a",
+          "start_ms": 39820,
+          "end_ms": 40040
+        },
+        {
+          "word": "wild",
+          "start_ms": 40040,
+          "end_ms": 40320
+        },
+        {
+          "word": "mountain",
+          "start_ms": 40320,
+          "end_ms": 40700
+        },
+        {
+          "word": "lake",
+          "start_ms": 40700,
+          "end_ms": 41180
+        },
+        {
+          "word": "tucked",
+          "start_ms": 41180,
+          "end_ms": 41580
+        },
+        {
+          "word": "far",
+          "start_ms": 41580,
+          "end_ms": 41960
+        },
+        {
+          "word": "from",
+          "start_ms": 41960,
+          "end_ms": 42320
+        },
+        {
+          "word": "human",
+          "start_ms": 42320,
+          "end_ms": 42500
+        },
+        {
+          "word": "life,",
+          "start_ms": 42500,
+          "end_ms": 42960
+        },
+        {
+          "word": "West",
+          "start_ms": 43540,
+          "end_ms": 43700
+        },
+        {
+          "word": "Lake",
+          "start_ms": 43700,
+          "end_ms": 43980
+        },
+        {
+          "word": "was",
+          "start_ms": 43980,
+          "end_ms": 44220
+        },
+        {
+          "word": "shaped",
+          "start_ms": 44220,
+          "end_ms": 44540
+        },
+        {
+          "word": "hand",
+          "start_ms": 44540,
+          "end_ms": 44960
+        },
+        {
+          "word": "in",
+          "start_ms": 44960,
+          "end_ms": 45160
+        },
+        {
+          "word": "hand",
+          "start_ms": 45160,
+          "end_ms": 45480
+        },
+        {
+          "word": "by",
+          "start_ms": 45480,
+          "end_ms": 45880
+        },
+        {
+          "word": "nature",
+          "start_ms": 45900,
+          "end_ms": 46280
+        },
+        {
+          "word": "and",
+          "start_ms": 46280,
+          "end_ms": 46900
+        },
+        {
+          "word": "generations",
+          "start_ms": 46900,
+          "end_ms": 47280
+        },
+        {
+          "word": "of",
+          "start_ms": 47280,
+          "end_ms": 47800
+        },
+        {
+          "word": "engineers,",
+          "start_ms": 47800,
+          "end_ms": 48900
+        },
+        {
+          "word": "gardeners,",
+          "start_ms": 49020,
+          "end_ms": 49860
+        },
+        {
+          "word": "and",
+          "start_ms": 49860,
+          "end_ms": 49880
+        },
+        {
+          "word": "storytellers.",
+          "start_ms": 49860,
+          "end_ms": 50700
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Before you even take ten steps, look out across the centre of the lake toward Three Pools Mirroring the Moon—three slender stone lanterns standing waist-deep in the water.",
+      "start_ms": 52240,
+      "end_ms": 63780,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 52240,
+          "end_ms": 52440
+        },
+        {
+          "word": "you",
+          "start_ms": 52440,
+          "end_ms": 52660
+        },
+        {
+          "word": "even",
+          "start_ms": 52660,
+          "end_ms": 52840
+        },
+        {
+          "word": "take",
+          "start_ms": 52840,
+          "end_ms": 53080
+        },
+        {
+          "word": "ten",
+          "start_ms": 53080,
+          "end_ms": 53320
+        },
+        {
+          "word": "steps,",
+          "start_ms": 53320,
+          "end_ms": 53920
+        },
+        {
+          "word": "look",
+          "start_ms": 54380,
+          "end_ms": 54520
+        },
+        {
+          "word": "out",
+          "start_ms": 54520,
+          "end_ms": 54740
+        },
+        {
+          "word": "across",
+          "start_ms": 54740,
+          "end_ms": 55100
+        },
+        {
+          "word": "the",
+          "start_ms": 55100,
+          "end_ms": 55460
+        },
+        {
+          "word": "centre",
+          "start_ms": 55460,
+          "end_ms": 55780
+        },
+        {
+          "word": "of",
+          "start_ms": 55780,
+          "end_ms": 55980
+        },
+        {
+          "word": "the",
+          "start_ms": 55980,
+          "end_ms": 56100
+        },
+        {
+          "word": "lake",
+          "start_ms": 56100,
+          "end_ms": 56300
+        },
+        {
+          "word": "toward",
+          "start_ms": 56300,
+          "end_ms": 56800
+        },
+        {
+          "word": "Three",
+          "start_ms": 56800,
+          "end_ms": 57500
+        },
+        {
+          "word": "Pools",
+          "start_ms": 57500,
+          "end_ms": 58040
+        },
+        {
+          "word": "Mirroring",
+          "start_ms": 58040,
+          "end_ms": 58780
+        },
+        {
+          "word": "the",
+          "start_ms": 58780,
+          "end_ms": 58900
+        },
+        {
+          "word": "Moon—three",
+          "start_ms": 58900,
+          "end_ms": 60160
+        },
+        {
+          "word": "slender",
+          "start_ms": 60160,
+          "end_ms": 60500
+        },
+        {
+          "word": "stone",
+          "start_ms": 60500,
+          "end_ms": 61180
+        },
+        {
+          "word": "lanterns",
+          "start_ms": 61180,
+          "end_ms": 61820
+        },
+        {
+          "word": "standing",
+          "start_ms": 61820,
+          "end_ms": 62380
+        },
+        {
+          "word": "waist-deep",
+          "start_ms": 62380,
+          "end_ms": 63220
+        },
+        {
+          "word": "in",
+          "start_ms": 63220,
+          "end_ms": 63400
+        },
+        {
+          "word": "the",
+          "start_ms": 63400,
+          "end_ms": 63480
+        },
+        {
+          "word": "water.",
+          "start_ms": 63480,
+          "end_ms": 63780
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "On clear autumn nights, candles lit inside their hollow stone tops cast soft reflections across the dark ripples, an image so iconic that it appears on the back of China's one-yuan banknote.",
+      "start_ms": 64860,
+      "end_ms": 77200,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 64860,
+          "end_ms": 64960
+        },
+        {
+          "word": "clear",
+          "start_ms": 64960,
+          "end_ms": 65280
+        },
+        {
+          "word": "autumn",
+          "start_ms": 65280,
+          "end_ms": 65520
+        },
+        {
+          "word": "nights,",
+          "start_ms": 65520,
+          "end_ms": 66080
+        },
+        {
+          "word": "candles",
+          "start_ms": 66460,
+          "end_ms": 66700
+        },
+        {
+          "word": "lit",
+          "start_ms": 66700,
+          "end_ms": 67040
+        },
+        {
+          "word": "inside",
+          "start_ms": 67040,
+          "end_ms": 67420
+        },
+        {
+          "word": "their",
+          "start_ms": 67420,
+          "end_ms": 67680
+        },
+        {
+          "word": "hollow",
+          "start_ms": 67680,
+          "end_ms": 67880
+        },
+        {
+          "word": "stone",
+          "start_ms": 67880,
+          "end_ms": 68380
+        },
+        {
+          "word": "tops",
+          "start_ms": 68380,
+          "end_ms": 68720
+        },
+        {
+          "word": "cast",
+          "start_ms": 68720,
+          "end_ms": 69280
+        },
+        {
+          "word": "soft",
+          "start_ms": 69280,
+          "end_ms": 69780
+        },
+        {
+          "word": "reflections",
+          "start_ms": 69780,
+          "end_ms": 70460
+        },
+        {
+          "word": "across",
+          "start_ms": 70460,
+          "end_ms": 71000
+        },
+        {
+          "word": "the",
+          "start_ms": 71000,
+          "end_ms": 71280
+        },
+        {
+          "word": "dark",
+          "start_ms": 71280,
+          "end_ms": 71500
+        },
+        {
+          "word": "ripples,",
+          "start_ms": 71500,
+          "end_ms": 72040
+        },
+        {
+          "word": "an",
+          "start_ms": 72640,
+          "end_ms": 72700
+        },
+        {
+          "word": "image",
+          "start_ms": 72700,
+          "end_ms": 72960
+        },
+        {
+          "word": "so",
+          "start_ms": 72960,
+          "end_ms": 73280
+        },
+        {
+          "word": "iconic",
+          "start_ms": 73280,
+          "end_ms": 73720
+        },
+        {
+          "word": "that",
+          "start_ms": 73720,
+          "end_ms": 74220
+        },
+        {
+          "word": "it",
+          "start_ms": 74220,
+          "end_ms": 74340
+        },
+        {
+          "word": "appears",
+          "start_ms": 74340,
+          "end_ms": 74580
+        },
+        {
+          "word": "on",
+          "start_ms": 74580,
+          "end_ms": 74900
+        },
+        {
+          "word": "the",
+          "start_ms": 74900,
+          "end_ms": 75000
+        },
+        {
+          "word": "back",
+          "start_ms": 75000,
+          "end_ms": 75260
+        },
+        {
+          "word": "of",
+          "start_ms": 75260,
+          "end_ms": 75420
+        },
+        {
+          "word": "China's",
+          "start_ms": 75540,
+          "end_ms": 75960
+        },
+        {
+          "word": "one-yuan",
+          "start_ms": 75960,
+          "end_ms": 76580
+        },
+        {
+          "word": "banknote.",
+          "start_ms": 76580,
+          "end_ms": 77200
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Start walking north along the lakeside promenade.",
+      "start_ms": 78760,
+      "end_ms": 81460,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 78760,
+          "end_ms": 78960
+        },
+        {
+          "word": "walking",
+          "start_ms": 78960,
+          "end_ms": 79360
+        },
+        {
+          "word": "north",
+          "start_ms": 79380,
+          "end_ms": 79720
+        },
+        {
+          "word": "along",
+          "start_ms": 79720,
+          "end_ms": 80220
+        },
+        {
+          "word": "the",
+          "start_ms": 80220,
+          "end_ms": 80440
+        },
+        {
+          "word": "lakeside",
+          "start_ms": 80440,
+          "end_ms": 80860
+        },
+        {
+          "word": "promenade.",
+          "start_ms": 80860,
+          "end_ms": 81460
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Almost immediately, you step onto Bai Causeway—a narrow tree-lined ribbon of land slicing smoothly across the water, named in honour of the Tang-dynasty poet Bai Juyi, who served as governor of Hangzhou.",
+      "start_ms": 82380,
+      "end_ms": 96500,
+      "words": [
+        {
+          "word": "Almost",
+          "start_ms": 82380,
+          "end_ms": 82580
+        },
+        {
+          "word": "immediately,",
+          "start_ms": 82580,
+          "end_ms": 83340
+        },
+        {
+          "word": "you",
+          "start_ms": 83660,
+          "end_ms": 83700
+        },
+        {
+          "word": "step",
+          "start_ms": 83700,
+          "end_ms": 83920
+        },
+        {
+          "word": "onto",
+          "start_ms": 83920,
+          "end_ms": 84160
+        },
+        {
+          "word": "Bai",
+          "start_ms": 84160,
+          "end_ms": 84500
+        },
+        {
+          "word": "Causeway—a",
+          "start_ms": 84500,
+          "end_ms": 85960
+        },
+        {
+          "word": "narrow",
+          "start_ms": 85960,
+          "end_ms": 86180
+        },
+        {
+          "word": "tree-lined",
+          "start_ms": 86180,
+          "end_ms": 87260
+        },
+        {
+          "word": "ribbon",
+          "start_ms": 87260,
+          "end_ms": 87600
+        },
+        {
+          "word": "of",
+          "start_ms": 87600,
+          "end_ms": 87860
+        },
+        {
+          "word": "land",
+          "start_ms": 87860,
+          "end_ms": 88080
+        },
+        {
+          "word": "slicing",
+          "start_ms": 88660,
+          "end_ms": 88940
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 88940,
+          "end_ms": 89360
+        },
+        {
+          "word": "across",
+          "start_ms": 89360,
+          "end_ms": 89920
+        },
+        {
+          "word": "the",
+          "start_ms": 89920,
+          "end_ms": 90160
+        },
+        {
+          "word": "water,",
+          "start_ms": 90160,
+          "end_ms": 90560
+        },
+        {
+          "word": "named",
+          "start_ms": 91440,
+          "end_ms": 91460
+        },
+        {
+          "word": "in",
+          "start_ms": 91440,
+          "end_ms": 91600
+        },
+        {
+          "word": "honour",
+          "start_ms": 91600,
+          "end_ms": 91840
+        },
+        {
+          "word": "of",
+          "start_ms": 91840,
+          "end_ms": 92120
+        },
+        {
+          "word": "the",
+          "start_ms": 92120,
+          "end_ms": 92220
+        },
+        {
+          "word": "Tang-dynasty",
+          "start_ms": 92220,
+          "end_ms": 92980
+        },
+        {
+          "word": "poet",
+          "start_ms": 92980,
+          "end_ms": 93380
+        },
+        {
+          "word": "Bai",
+          "start_ms": 93380,
+          "end_ms": 93880
+        },
+        {
+          "word": "Juyi,",
+          "start_ms": 93880,
+          "end_ms": 94480
+        },
+        {
+          "word": "who",
+          "start_ms": 94900,
+          "end_ms": 95000
+        },
+        {
+          "word": "served",
+          "start_ms": 95000,
+          "end_ms": 95180
+        },
+        {
+          "word": "as",
+          "start_ms": 95180,
+          "end_ms": 95420
+        },
+        {
+          "word": "governor",
+          "start_ms": 95420,
+          "end_ms": 95660
+        },
+        {
+          "word": "of",
+          "start_ms": 95660,
+          "end_ms": 95980
+        },
+        {
+          "word": "Hangzhou.",
+          "start_ms": 95980,
+          "end_ms": 96500
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Willows alternate with peach trees along both edges; in spring, soft pink blossoms frame the green water like a painted scroll.",
+      "start_ms": 97860,
+      "end_ms": 106180,
+      "words": [
+        {
+          "word": "Willows",
+          "start_ms": 97860,
+          "end_ms": 98100
+        },
+        {
+          "word": "alternate",
+          "start_ms": 98100,
+          "end_ms": 98500
+        },
+        {
+          "word": "with",
+          "start_ms": 98500,
+          "end_ms": 98900
+        },
+        {
+          "word": "peach",
+          "start_ms": 98900,
+          "end_ms": 99140
+        },
+        {
+          "word": "trees",
+          "start_ms": 99240,
+          "end_ms": 99540
+        },
+        {
+          "word": "along",
+          "start_ms": 99540,
+          "end_ms": 99880
+        },
+        {
+          "word": "both",
+          "start_ms": 99880,
+          "end_ms": 100140
+        },
+        {
+          "word": "edges;",
+          "start_ms": 101340,
+          "end_ms": 101440
+        },
+        {
+          "word": "in",
+          "start_ms": 101440,
+          "end_ms": 101460
+        },
+        {
+          "word": "spring,",
+          "start_ms": 101460,
+          "end_ms": 101710
+        },
+        {
+          "word": "soft",
+          "start_ms": 102320,
+          "end_ms": 102560
+        },
+        {
+          "word": "pink",
+          "start_ms": 102560,
+          "end_ms": 102900
+        },
+        {
+          "word": "blossoms",
+          "start_ms": 102900,
+          "end_ms": 103520
+        },
+        {
+          "word": "frame",
+          "start_ms": 103520,
+          "end_ms": 103920
+        },
+        {
+          "word": "the",
+          "start_ms": 103920,
+          "end_ms": 104360
+        },
+        {
+          "word": "green",
+          "start_ms": 104360,
+          "end_ms": 104620
+        },
+        {
+          "word": "water",
+          "start_ms": 104620,
+          "end_ms": 105000
+        },
+        {
+          "word": "like",
+          "start_ms": 105000,
+          "end_ms": 105380
+        },
+        {
+          "word": "a",
+          "start_ms": 105380,
+          "end_ms": 105480
+        },
+        {
+          "word": "painted",
+          "start_ms": 105480,
+          "end_ms": 105820
+        },
+        {
+          "word": "scroll.",
+          "start_ms": 105820,
+          "end_ms": 106180
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Halfway along, you cross the famous Broken Bridge—which is not broken at all.",
+      "start_ms": 107740,
+      "end_ms": 112800,
+      "words": [
+        {
+          "word": "Halfway",
+          "start_ms": 107740,
+          "end_ms": 108000
+        },
+        {
+          "word": "along,",
+          "start_ms": 108000,
+          "end_ms": 108500
+        },
+        {
+          "word": "you",
+          "start_ms": 108780,
+          "end_ms": 108880
+        },
+        {
+          "word": "cross",
+          "start_ms": 108880,
+          "end_ms": 109060
+        },
+        {
+          "word": "the",
+          "start_ms": 109060,
+          "end_ms": 109340
+        },
+        {
+          "word": "famous",
+          "start_ms": 109460,
+          "end_ms": 109660
+        },
+        {
+          "word": "Broken",
+          "start_ms": 109660,
+          "end_ms": 110140
+        },
+        {
+          "word": "Bridge—which",
+          "start_ms": 110140,
+          "end_ms": 111500
+        },
+        {
+          "word": "is",
+          "start_ms": 111500,
+          "end_ms": 111700
+        },
+        {
+          "word": "not",
+          "start_ms": 111700,
+          "end_ms": 111920
+        },
+        {
+          "word": "broken",
+          "start_ms": 111920,
+          "end_ms": 112220
+        },
+        {
+          "word": "at",
+          "start_ms": 112220,
+          "end_ms": 112480
+        },
+        {
+          "word": "all.",
+          "start_ms": 112480,
+          "end_ms": 112800
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Its stone arch curves cleanly over the water, earning its name from winter mornings when melting snow clears from the sunny top of the arch while lingering along the shaded edges, making the bridge look split in two from afar.",
+      "start_ms": 113600,
+      "end_ms": 127430,
+      "words": [
+        {
+          "word": "Its",
+          "start_ms": 113600,
+          "end_ms": 113700
+        },
+        {
+          "word": "stone",
+          "start_ms": 113700,
+          "end_ms": 114000
+        },
+        {
+          "word": "arch",
+          "start_ms": 114000,
+          "end_ms": 114340
+        },
+        {
+          "word": "curves",
+          "start_ms": 114340,
+          "end_ms": 114780
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 114780,
+          "end_ms": 115480
+        },
+        {
+          "word": "over",
+          "start_ms": 115480,
+          "end_ms": 115720
+        },
+        {
+          "word": "the",
+          "start_ms": 115720,
+          "end_ms": 115840
+        },
+        {
+          "word": "water,",
+          "start_ms": 115840,
+          "end_ms": 116220
+        },
+        {
+          "word": "earning",
+          "start_ms": 116780,
+          "end_ms": 116920
+        },
+        {
+          "word": "its",
+          "start_ms": 116920,
+          "end_ms": 117100
+        },
+        {
+          "word": "name",
+          "start_ms": 117100,
+          "end_ms": 117340
+        },
+        {
+          "word": "from",
+          "start_ms": 117560,
+          "end_ms": 117660
+        },
+        {
+          "word": "winter",
+          "start_ms": 117660,
+          "end_ms": 117960
+        },
+        {
+          "word": "mornings",
+          "start_ms": 117960,
+          "end_ms": 118360
+        },
+        {
+          "word": "when",
+          "start_ms": 118540,
+          "end_ms": 118740
+        },
+        {
+          "word": "melting",
+          "start_ms": 118740,
+          "end_ms": 119040
+        },
+        {
+          "word": "snow",
+          "start_ms": 119040,
+          "end_ms": 119520
+        },
+        {
+          "word": "clears",
+          "start_ms": 119520,
+          "end_ms": 119980
+        },
+        {
+          "word": "from",
+          "start_ms": 119980,
+          "end_ms": 120400
+        },
+        {
+          "word": "the",
+          "start_ms": 120400,
+          "end_ms": 120520
+        },
+        {
+          "word": "sunny",
+          "start_ms": 120520,
+          "end_ms": 120800
+        },
+        {
+          "word": "top",
+          "start_ms": 120800,
+          "end_ms": 121260
+        },
+        {
+          "word": "of",
+          "start_ms": 121260,
+          "end_ms": 121380
+        },
+        {
+          "word": "the",
+          "start_ms": 121380,
+          "end_ms": 121480
+        },
+        {
+          "word": "arch",
+          "start_ms": 121480,
+          "end_ms": 121700
+        },
+        {
+          "word": "while",
+          "start_ms": 121700,
+          "end_ms": 122280
+        },
+        {
+          "word": "lingering",
+          "start_ms": 122280,
+          "end_ms": 122600
+        },
+        {
+          "word": "along",
+          "start_ms": 122600,
+          "end_ms": 123040
+        },
+        {
+          "word": "the",
+          "start_ms": 123040,
+          "end_ms": 123220
+        },
+        {
+          "word": "shaded",
+          "start_ms": 123220,
+          "end_ms": 123560
+        },
+        {
+          "word": "edges,",
+          "start_ms": 123560,
+          "end_ms": 124120
+        },
+        {
+          "word": "making",
+          "start_ms": 124680,
+          "end_ms": 124720
+        },
+        {
+          "word": "the",
+          "start_ms": 124720,
+          "end_ms": 124940
+        },
+        {
+          "word": "bridge",
+          "start_ms": 124940,
+          "end_ms": 125180
+        },
+        {
+          "word": "look",
+          "start_ms": 125180,
+          "end_ms": 125560
+        },
+        {
+          "word": "split",
+          "start_ms": 125560,
+          "end_ms": 125940
+        },
+        {
+          "word": "in",
+          "start_ms": 125940,
+          "end_ms": 126200
+        },
+        {
+          "word": "two",
+          "start_ms": 126200,
+          "end_ms": 126420
+        },
+        {
+          "word": "from",
+          "start_ms": 126420,
+          "end_ms": 126780
+        },
+        {
+          "word": "afar.",
+          "start_ms": 126780,
+          "end_ms": 127430
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 6,
+      "text": "Follow the causeway onto Solitary Hill, a quiet wooded island holding old gardens, stone pavilions, and the seal-carving society nestled up its shady slopes.",
+      "start_ms": 129060,
+      "end_ms": 140070,
+      "words": [
+        {
+          "word": "Follow",
+          "start_ms": 129060,
+          "end_ms": 129080
+        },
+        {
+          "word": "the",
+          "start_ms": 129060,
+          "end_ms": 129220
+        },
+        {
+          "word": "causeway",
+          "start_ms": 129220,
+          "end_ms": 129720
+        },
+        {
+          "word": "onto",
+          "start_ms": 129720,
+          "end_ms": 130020
+        },
+        {
+          "word": "Solitary",
+          "start_ms": 130020,
+          "end_ms": 130640
+        },
+        {
+          "word": "Hill,",
+          "start_ms": 130640,
+          "end_ms": 131260
+        },
+        {
+          "word": "a",
+          "start_ms": 131720,
+          "end_ms": 131920
+        },
+        {
+          "word": "quiet",
+          "start_ms": 132100,
+          "end_ms": 132320
+        },
+        {
+          "word": "wooded",
+          "start_ms": 132320,
+          "end_ms": 132920
+        },
+        {
+          "word": "island",
+          "start_ms": 132920,
+          "end_ms": 133200
+        },
+        {
+          "word": "holding",
+          "start_ms": 133200,
+          "end_ms": 133940
+        },
+        {
+          "word": "old",
+          "start_ms": 133940,
+          "end_ms": 134260
+        },
+        {
+          "word": "gardens,",
+          "start_ms": 134260,
+          "end_ms": 135060
+        },
+        {
+          "word": "stone",
+          "start_ms": 135280,
+          "end_ms": 135500
+        },
+        {
+          "word": "pavilions,",
+          "start_ms": 135500,
+          "end_ms": 136300
+        },
+        {
+          "word": "and",
+          "start_ms": 136640,
+          "end_ms": 136740
+        },
+        {
+          "word": "the",
+          "start_ms": 136740,
+          "end_ms": 136840
+        },
+        {
+          "word": "seal-carving",
+          "start_ms": 136840,
+          "end_ms": 137600
+        },
+        {
+          "word": "society",
+          "start_ms": 137600,
+          "end_ms": 138080
+        },
+        {
+          "word": "nestled",
+          "start_ms": 138080,
+          "end_ms": 138760
+        },
+        {
+          "word": "up",
+          "start_ms": 138760,
+          "end_ms": 138940
+        },
+        {
+          "word": "its",
+          "start_ms": 138940,
+          "end_ms": 139160
+        },
+        {
+          "word": "shady",
+          "start_ms": 139160,
+          "end_ms": 139420
+        },
+        {
+          "word": "slopes.",
+          "start_ms": 139420,
+          "end_ms": 140070
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "Here the pace slows even further.",
+      "start_ms": 140860,
+      "end_ms": 143740,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 140860,
+          "end_ms": 141080
+        },
+        {
+          "word": "the",
+          "start_ms": 141080,
+          "end_ms": 141400
+        },
+        {
+          "word": "pace",
+          "start_ms": 141400,
+          "end_ms": 141600
+        },
+        {
+          "word": "slows",
+          "start_ms": 141600,
+          "end_ms": 142100
+        },
+        {
+          "word": "even",
+          "start_ms": 142100,
+          "end_ms": 142620
+        },
+        {
+          "word": "further.",
+          "start_ms": 142620,
+          "end_ms": 143740
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Elderly locals practise tai chi beneath tall camphor trees while wooden rowboats—propelled silently by a single stern oar—slip past reed beds.",
+      "start_ms": 143740,
+      "end_ms": 155000,
+      "words": [
+        {
+          "word": "Elderly",
+          "start_ms": 143740,
+          "end_ms": 144040
+        },
+        {
+          "word": "locals",
+          "start_ms": 144040,
+          "end_ms": 144320
+        },
+        {
+          "word": "practise",
+          "start_ms": 144320,
+          "end_ms": 144940
+        },
+        {
+          "word": "tai",
+          "start_ms": 144940,
+          "end_ms": 145520
+        },
+        {
+          "word": "chi",
+          "start_ms": 145520,
+          "end_ms": 145780
+        },
+        {
+          "word": "beneath",
+          "start_ms": 145780,
+          "end_ms": 146420
+        },
+        {
+          "word": "tall",
+          "start_ms": 146420,
+          "end_ms": 146780
+        },
+        {
+          "word": "camphor",
+          "start_ms": 146780,
+          "end_ms": 147460
+        },
+        {
+          "word": "trees",
+          "start_ms": 147560,
+          "end_ms": 147740
+        },
+        {
+          "word": "while",
+          "start_ms": 148300,
+          "end_ms": 148400
+        },
+        {
+          "word": "wooden",
+          "start_ms": 148400,
+          "end_ms": 148640
+        },
+        {
+          "word": "rowboats—propelled",
+          "start_ms": 148640,
+          "end_ms": 150100
+        },
+        {
+          "word": "silently",
+          "start_ms": 150100,
+          "end_ms": 150500
+        },
+        {
+          "word": "by",
+          "start_ms": 150500,
+          "end_ms": 151280
+        },
+        {
+          "word": "a",
+          "start_ms": 151280,
+          "end_ms": 151400
+        },
+        {
+          "word": "single",
+          "start_ms": 151400,
+          "end_ms": 151780
+        },
+        {
+          "word": "stern",
+          "start_ms": 151780,
+          "end_ms": 152280
+        },
+        {
+          "word": "oar—slip",
+          "start_ms": 152280,
+          "end_ms": 153800
+        },
+        {
+          "word": "past",
+          "start_ms": 154080,
+          "end_ms": 154180
+        },
+        {
+          "word": "reed",
+          "start_ms": 154180,
+          "end_ms": 154580
+        },
+        {
+          "word": "beds.",
+          "start_ms": 154580,
+          "end_ms": 155000
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 7,
+      "text": "Along the way, you also catch the gentle soundtrack of Hangzhou life: the soft splash of paddles near the shore, the scrape of a broom clearing willow fluff from stone slabs, and quiet conversations drifting out from lakeside teahouses.",
+      "start_ms": 156260,
+      "end_ms": 173580,
+      "words": [
+        {
+          "word": "Along",
+          "start_ms": 156260,
+          "end_ms": 156400
+        },
+        {
+          "word": "the",
+          "start_ms": 156400,
+          "end_ms": 156560
+        },
+        {
+          "word": "way,",
+          "start_ms": 156560,
+          "end_ms": 156880
+        },
+        {
+          "word": "you",
+          "start_ms": 157280,
+          "end_ms": 157300
+        },
+        {
+          "word": "also",
+          "start_ms": 157280,
+          "end_ms": 157600
+        },
+        {
+          "word": "catch",
+          "start_ms": 157600,
+          "end_ms": 157880
+        },
+        {
+          "word": "the",
+          "start_ms": 157880,
+          "end_ms": 158140
+        },
+        {
+          "word": "gentle",
+          "start_ms": 158140,
+          "end_ms": 158440
+        },
+        {
+          "word": "soundtrack",
+          "start_ms": 158440,
+          "end_ms": 159160
+        },
+        {
+          "word": "of",
+          "start_ms": 159160,
+          "end_ms": 159700
+        },
+        {
+          "word": "Hangzhou",
+          "start_ms": 159920,
+          "end_ms": 160200
+        },
+        {
+          "word": "life:",
+          "start_ms": 160200,
+          "end_ms": 160540
+        },
+        {
+          "word": "the",
+          "start_ms": 161420,
+          "end_ms": 161520
+        },
+        {
+          "word": "soft",
+          "start_ms": 161520,
+          "end_ms": 161740
+        },
+        {
+          "word": "splash",
+          "start_ms": 161740,
+          "end_ms": 162360
+        },
+        {
+          "word": "of",
+          "start_ms": 162360,
+          "end_ms": 162660
+        },
+        {
+          "word": "paddles",
+          "start_ms": 162660,
+          "end_ms": 163160
+        },
+        {
+          "word": "near",
+          "start_ms": 163160,
+          "end_ms": 163360
+        },
+        {
+          "word": "the",
+          "start_ms": 163360,
+          "end_ms": 163500
+        },
+        {
+          "word": "shore,",
+          "start_ms": 163500,
+          "end_ms": 163900
+        },
+        {
+          "word": "the",
+          "start_ms": 164580,
+          "end_ms": 164680
+        },
+        {
+          "word": "scrape",
+          "start_ms": 164680,
+          "end_ms": 164880
+        },
+        {
+          "word": "of",
+          "start_ms": 164880,
+          "end_ms": 165100
+        },
+        {
+          "word": "a",
+          "start_ms": 165100,
+          "end_ms": 165180
+        },
+        {
+          "word": "broom",
+          "start_ms": 165180,
+          "end_ms": 165460
+        },
+        {
+          "word": "clearing",
+          "start_ms": 165460,
+          "end_ms": 166220
+        },
+        {
+          "word": "willow",
+          "start_ms": 166220,
+          "end_ms": 166720
+        },
+        {
+          "word": "fluff",
+          "start_ms": 166720,
+          "end_ms": 167040
+        },
+        {
+          "word": "from",
+          "start_ms": 167040,
+          "end_ms": 167420
+        },
+        {
+          "word": "stone",
+          "start_ms": 167420,
+          "end_ms": 167720
+        },
+        {
+          "word": "slabs,",
+          "start_ms": 167720,
+          "end_ms": 168470
+        },
+        {
+          "word": "and",
+          "start_ms": 169380,
+          "end_ms": 169480
+        },
+        {
+          "word": "quiet",
+          "start_ms": 169480,
+          "end_ms": 169880
+        },
+        {
+          "word": "conversations",
+          "start_ms": 169880,
+          "end_ms": 170520
+        },
+        {
+          "word": "drifting",
+          "start_ms": 170520,
+          "end_ms": 171500
+        },
+        {
+          "word": "out",
+          "start_ms": 171500,
+          "end_ms": 171980
+        },
+        {
+          "word": "from",
+          "start_ms": 171980,
+          "end_ms": 172280
+        },
+        {
+          "word": "lakeside",
+          "start_ms": 172280,
+          "end_ms": 172800
+        },
+        {
+          "word": "teahouses.",
+          "start_ms": 172800,
+          "end_ms": 173580
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Longjing green tea—grown on the terraced hills just west of the lake—steams in tall clear glasses, its pale leaves rising and sinking like tiny green dancers.",
+      "start_ms": 174680,
+      "end_ms": 186660,
+      "words": [
+        {
+          "word": "Longjing",
+          "start_ms": 174680,
+          "end_ms": 175100
+        },
+        {
+          "word": "green",
+          "start_ms": 175100,
+          "end_ms": 175400
+        },
+        {
+          "word": "tea—grown",
+          "start_ms": 176360,
+          "end_ms": 176460
+        },
+        {
+          "word": "on",
+          "start_ms": 176460,
+          "end_ms": 176800
+        },
+        {
+          "word": "the",
+          "start_ms": 176800,
+          "end_ms": 176920
+        },
+        {
+          "word": "terraced",
+          "start_ms": 176920,
+          "end_ms": 177340
+        },
+        {
+          "word": "hills",
+          "start_ms": 177340,
+          "end_ms": 177560
+        },
+        {
+          "word": "just",
+          "start_ms": 177760,
+          "end_ms": 178180
+        },
+        {
+          "word": "west",
+          "start_ms": 178180,
+          "end_ms": 178460
+        },
+        {
+          "word": "of",
+          "start_ms": 178460,
+          "end_ms": 178660
+        },
+        {
+          "word": "the",
+          "start_ms": 178660,
+          "end_ms": 178760
+        },
+        {
+          "word": "lake—steams",
+          "start_ms": 178760,
+          "end_ms": 180160
+        },
+        {
+          "word": "in",
+          "start_ms": 180160,
+          "end_ms": 180440
+        },
+        {
+          "word": "tall",
+          "start_ms": 180440,
+          "end_ms": 180780
+        },
+        {
+          "word": "clear",
+          "start_ms": 180780,
+          "end_ms": 181320
+        },
+        {
+          "word": "glasses,",
+          "start_ms": 181320,
+          "end_ms": 182040
+        },
+        {
+          "word": "its",
+          "start_ms": 182640,
+          "end_ms": 182700
+        },
+        {
+          "word": "pale",
+          "start_ms": 182780,
+          "end_ms": 182880
+        },
+        {
+          "word": "leaves",
+          "start_ms": 182880,
+          "end_ms": 183280
+        },
+        {
+          "word": "rising",
+          "start_ms": 183280,
+          "end_ms": 183820
+        },
+        {
+          "word": "and",
+          "start_ms": 183820,
+          "end_ms": 184240
+        },
+        {
+          "word": "sinking",
+          "start_ms": 184240,
+          "end_ms": 184620
+        },
+        {
+          "word": "like",
+          "start_ms": 184620,
+          "end_ms": 185240
+        },
+        {
+          "word": "tiny",
+          "start_ms": 185240,
+          "end_ms": 185620
+        },
+        {
+          "word": "green",
+          "start_ms": 185620,
+          "end_ms": 185960
+        },
+        {
+          "word": "dancers.",
+          "start_ms": 185960,
+          "end_ms": 186660
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 8,
+      "text": "Continue west, and the lake's grandest footpath opens ahead: Su Causeway, built nearly a thousand years ago from silt dredged out of the lake under the Song-dynasty poet and statesman Su Dongpo.",
+      "start_ms": 187980,
+      "end_ms": 202240,
+      "words": [
+        {
+          "word": "Continue",
+          "start_ms": 187980,
+          "end_ms": 188180
+        },
+        {
+          "word": "west,",
+          "start_ms": 188180,
+          "end_ms": 188740
+        },
+        {
+          "word": "and",
+          "start_ms": 189180,
+          "end_ms": 189260
+        },
+        {
+          "word": "the",
+          "start_ms": 189260,
+          "end_ms": 189340
+        },
+        {
+          "word": "lake's",
+          "start_ms": 189340,
+          "end_ms": 189600
+        },
+        {
+          "word": "grandest",
+          "start_ms": 189600,
+          "end_ms": 190080
+        },
+        {
+          "word": "footpath",
+          "start_ms": 190080,
+          "end_ms": 190640
+        },
+        {
+          "word": "opens",
+          "start_ms": 190960,
+          "end_ms": 191060
+        },
+        {
+          "word": "ahead:",
+          "start_ms": 191060,
+          "end_ms": 192580
+        },
+        {
+          "word": "Su",
+          "start_ms": 192580,
+          "end_ms": 192700
+        },
+        {
+          "word": "Causeway,",
+          "start_ms": 192700,
+          "end_ms": 193350
+        },
+        {
+          "word": "built",
+          "start_ms": 194040,
+          "end_ms": 194140
+        },
+        {
+          "word": "nearly",
+          "start_ms": 194140,
+          "end_ms": 194420
+        },
+        {
+          "word": "a",
+          "start_ms": 194420,
+          "end_ms": 194640
+        },
+        {
+          "word": "thousand",
+          "start_ms": 194640,
+          "end_ms": 195020
+        },
+        {
+          "word": "years",
+          "start_ms": 195020,
+          "end_ms": 195360
+        },
+        {
+          "word": "ago",
+          "start_ms": 195360,
+          "end_ms": 195680
+        },
+        {
+          "word": "from",
+          "start_ms": 196160,
+          "end_ms": 196260
+        },
+        {
+          "word": "silt",
+          "start_ms": 196260,
+          "end_ms": 196680
+        },
+        {
+          "word": "dredged",
+          "start_ms": 196680,
+          "end_ms": 197480
+        },
+        {
+          "word": "out",
+          "start_ms": 197480,
+          "end_ms": 197640
+        },
+        {
+          "word": "of",
+          "start_ms": 197640,
+          "end_ms": 197740
+        },
+        {
+          "word": "the",
+          "start_ms": 197740,
+          "end_ms": 197840
+        },
+        {
+          "word": "lake",
+          "start_ms": 197840,
+          "end_ms": 198040
+        },
+        {
+          "word": "under",
+          "start_ms": 198040,
+          "end_ms": 198680
+        },
+        {
+          "word": "the",
+          "start_ms": 198680,
+          "end_ms": 198820
+        },
+        {
+          "word": "Song-dynasty",
+          "start_ms": 198820,
+          "end_ms": 199540
+        },
+        {
+          "word": "poet",
+          "start_ms": 199540,
+          "end_ms": 199960
+        },
+        {
+          "word": "and",
+          "start_ms": 199960,
+          "end_ms": 200420
+        },
+        {
+          "word": "statesman",
+          "start_ms": 200420,
+          "end_ms": 200960
+        },
+        {
+          "word": "Su",
+          "start_ms": 200960,
+          "end_ms": 201520
+        },
+        {
+          "word": "Dongpo.",
+          "start_ms": 201520,
+          "end_ms": 202240
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 8,
+      "text": "Nearly three kilometres long, it crosses six arched stone bridges in a row, each gentle climb giving you a slightly higher angle over lotus ponds and distant pagodas.",
+      "start_ms": 203440,
+      "end_ms": 214780,
+      "words": [
+        {
+          "word": "Nearly",
+          "start_ms": 203440,
+          "end_ms": 203580
+        },
+        {
+          "word": "three",
+          "start_ms": 203580,
+          "end_ms": 203980
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 203980,
+          "end_ms": 204300
+        },
+        {
+          "word": "long,",
+          "start_ms": 204300,
+          "end_ms": 204940
+        },
+        {
+          "word": "it",
+          "start_ms": 205400,
+          "end_ms": 205500
+        },
+        {
+          "word": "crosses",
+          "start_ms": 205500,
+          "end_ms": 205740
+        },
+        {
+          "word": "six",
+          "start_ms": 205740,
+          "end_ms": 206280
+        },
+        {
+          "word": "arched",
+          "start_ms": 206280,
+          "end_ms": 206900
+        },
+        {
+          "word": "stone",
+          "start_ms": 206900,
+          "end_ms": 207260
+        },
+        {
+          "word": "bridges",
+          "start_ms": 207360,
+          "end_ms": 207620
+        },
+        {
+          "word": "in",
+          "start_ms": 207620,
+          "end_ms": 207880
+        },
+        {
+          "word": "a",
+          "start_ms": 207880,
+          "end_ms": 207960
+        },
+        {
+          "word": "row,",
+          "start_ms": 207960,
+          "end_ms": 208240
+        },
+        {
+          "word": "each",
+          "start_ms": 209000,
+          "end_ms": 209140
+        },
+        {
+          "word": "gentle",
+          "start_ms": 209140,
+          "end_ms": 209460
+        },
+        {
+          "word": "climb",
+          "start_ms": 209460,
+          "end_ms": 209920
+        },
+        {
+          "word": "giving",
+          "start_ms": 209920,
+          "end_ms": 210520
+        },
+        {
+          "word": "you",
+          "start_ms": 210520,
+          "end_ms": 210740
+        },
+        {
+          "word": "a",
+          "start_ms": 210740,
+          "end_ms": 210840
+        },
+        {
+          "word": "slightly",
+          "start_ms": 210840,
+          "end_ms": 211160
+        },
+        {
+          "word": "higher",
+          "start_ms": 211160,
+          "end_ms": 211640
+        },
+        {
+          "word": "angle",
+          "start_ms": 211640,
+          "end_ms": 212180
+        },
+        {
+          "word": "over",
+          "start_ms": 212180,
+          "end_ms": 212720
+        },
+        {
+          "word": "lotus",
+          "start_ms": 212720,
+          "end_ms": 213100
+        },
+        {
+          "word": "ponds",
+          "start_ms": 213100,
+          "end_ms": 213400
+        },
+        {
+          "word": "and",
+          "start_ms": 213400,
+          "end_ms": 213980
+        },
+        {
+          "word": "distant",
+          "start_ms": 213980,
+          "end_ms": 214320
+        },
+        {
+          "word": "pagodas.",
+          "start_ms": 214320,
+          "end_ms": 214780
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 9,
+      "text": "Notice how West Lake never shows you everything at once.",
+      "start_ms": 216380,
+      "end_ms": 219880,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 216380,
+          "end_ms": 216480
+        },
+        {
+          "word": "how",
+          "start_ms": 216480,
+          "end_ms": 216840
+        },
+        {
+          "word": "West",
+          "start_ms": 216840,
+          "end_ms": 217100
+        },
+        {
+          "word": "Lake",
+          "start_ms": 217100,
+          "end_ms": 217420
+        },
+        {
+          "word": "never",
+          "start_ms": 217420,
+          "end_ms": 217940
+        },
+        {
+          "word": "shows",
+          "start_ms": 217940,
+          "end_ms": 218260
+        },
+        {
+          "word": "you",
+          "start_ms": 218260,
+          "end_ms": 218460
+        },
+        {
+          "word": "everything",
+          "start_ms": 218460,
+          "end_ms": 218840
+        },
+        {
+          "word": "at",
+          "start_ms": 218840,
+          "end_ms": 219080
+        },
+        {
+          "word": "once.",
+          "start_ms": 219080,
+          "end_ms": 219880
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 9,
+      "text": "Instead of one bare open basin, causeways, islets, and willow screens constantly fold the view into smaller scenes—here a stone lantern rising out of the water, there a red pavilion roof peeking from a wooded hill.",
+      "start_ms": 220580,
+      "end_ms": 237760,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 220580,
+          "end_ms": 220600
+        },
+        {
+          "word": "of",
+          "start_ms": 220580,
+          "end_ms": 220740
+        },
+        {
+          "word": "one",
+          "start_ms": 220740,
+          "end_ms": 220960
+        },
+        {
+          "word": "bare",
+          "start_ms": 220960,
+          "end_ms": 221280
+        },
+        {
+          "word": "open",
+          "start_ms": 221280,
+          "end_ms": 221660
+        },
+        {
+          "word": "basin,",
+          "start_ms": 221660,
+          "end_ms": 222320
+        },
+        {
+          "word": "causeways,",
+          "start_ms": 222940,
+          "end_ms": 223940
+        },
+        {
+          "word": "islets,",
+          "start_ms": 224040,
+          "end_ms": 224820
+        },
+        {
+          "word": "and",
+          "start_ms": 224820,
+          "end_ms": 224920
+        },
+        {
+          "word": "willow",
+          "start_ms": 224920,
+          "end_ms": 225260
+        },
+        {
+          "word": "screens",
+          "start_ms": 225260,
+          "end_ms": 225620
+        },
+        {
+          "word": "constantly",
+          "start_ms": 225620,
+          "end_ms": 226580
+        },
+        {
+          "word": "fold",
+          "start_ms": 226580,
+          "end_ms": 227000
+        },
+        {
+          "word": "the",
+          "start_ms": 227000,
+          "end_ms": 227320
+        },
+        {
+          "word": "view",
+          "start_ms": 227320,
+          "end_ms": 227540
+        },
+        {
+          "word": "into",
+          "start_ms": 227540,
+          "end_ms": 227820
+        },
+        {
+          "word": "smaller",
+          "start_ms": 227820,
+          "end_ms": 228180
+        },
+        {
+          "word": "scenes—here",
+          "start_ms": 228900,
+          "end_ms": 229700
+        },
+        {
+          "word": "a",
+          "start_ms": 230120,
+          "end_ms": 230220
+        },
+        {
+          "word": "stone",
+          "start_ms": 230220,
+          "end_ms": 230480
+        },
+        {
+          "word": "lantern",
+          "start_ms": 230480,
+          "end_ms": 230800
+        },
+        {
+          "word": "rising",
+          "start_ms": 230800,
+          "end_ms": 231600
+        },
+        {
+          "word": "out",
+          "start_ms": 231600,
+          "end_ms": 231960
+        },
+        {
+          "word": "of",
+          "start_ms": 231960,
+          "end_ms": 232060
+        },
+        {
+          "word": "the",
+          "start_ms": 232060,
+          "end_ms": 232160
+        },
+        {
+          "word": "water,",
+          "start_ms": 232160,
+          "end_ms": 232520
+        },
+        {
+          "word": "there",
+          "start_ms": 233280,
+          "end_ms": 233500
+        },
+        {
+          "word": "a",
+          "start_ms": 233500,
+          "end_ms": 234080
+        },
+        {
+          "word": "red",
+          "start_ms": 234080,
+          "end_ms": 234280
+        },
+        {
+          "word": "pavilion",
+          "start_ms": 234280,
+          "end_ms": 234820
+        },
+        {
+          "word": "roof",
+          "start_ms": 234820,
+          "end_ms": 235120
+        },
+        {
+          "word": "peeking",
+          "start_ms": 235120,
+          "end_ms": 235980
+        },
+        {
+          "word": "from",
+          "start_ms": 235980,
+          "end_ms": 236380
+        },
+        {
+          "word": "a",
+          "start_ms": 236380,
+          "end_ms": 236440
+        },
+        {
+          "word": "wooded",
+          "start_ms": 236740,
+          "end_ms": 236960
+        },
+        {
+          "word": "hill.",
+          "start_ms": 236960,
+          "end_ms": 237760
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Walk fifty steps, and the frame shifts completely.",
+      "start_ms": 238140,
+      "end_ms": 241210,
+      "words": [
+        {
+          "word": "Walk",
+          "start_ms": 238140,
+          "end_ms": 238280
+        },
+        {
+          "word": "fifty",
+          "start_ms": 238280,
+          "end_ms": 238620
+        },
+        {
+          "word": "steps,",
+          "start_ms": 238620,
+          "end_ms": 238720
+        },
+        {
+          "word": "and",
+          "start_ms": 239660,
+          "end_ms": 239680
+        },
+        {
+          "word": "the",
+          "start_ms": 239660,
+          "end_ms": 239740
+        },
+        {
+          "word": "frame",
+          "start_ms": 239740,
+          "end_ms": 240040
+        },
+        {
+          "word": "shifts",
+          "start_ms": 240040,
+          "end_ms": 240460
+        },
+        {
+          "word": "completely.",
+          "start_ms": 240460,
+          "end_ms": 241210
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 10,
+      "text": "Even the weather adds its own brush to the painting.",
+      "start_ms": 242320,
+      "end_ms": 244840,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 242320,
+          "end_ms": 242440
+        },
+        {
+          "word": "the",
+          "start_ms": 242440,
+          "end_ms": 242600
+        },
+        {
+          "word": "weather",
+          "start_ms": 242600,
+          "end_ms": 242860
+        },
+        {
+          "word": "adds",
+          "start_ms": 242860,
+          "end_ms": 243420
+        },
+        {
+          "word": "its",
+          "start_ms": 243420,
+          "end_ms": 243580
+        },
+        {
+          "word": "own",
+          "start_ms": 243580,
+          "end_ms": 243820
+        },
+        {
+          "word": "brush",
+          "start_ms": 243820,
+          "end_ms": 244200
+        },
+        {
+          "word": "to",
+          "start_ms": 244200,
+          "end_ms": 244460
+        },
+        {
+          "word": "the",
+          "start_ms": 244460,
+          "end_ms": 244560
+        },
+        {
+          "word": "painting.",
+          "start_ms": 244560,
+          "end_ms": 244840
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "On bright mornings, the lake mirrors crisp blue sky and white stone arches; in fine spring drizzle, the hills dissolve into pale ink washes that look lifted straight from a Song-dynasty landscape scroll.",
+      "start_ms": 245680,
+      "end_ms": 259380,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 245680,
+          "end_ms": 245780
+        },
+        {
+          "word": "bright",
+          "start_ms": 245780,
+          "end_ms": 246040
+        },
+        {
+          "word": "mornings,",
+          "start_ms": 246040,
+          "end_ms": 246680
+        },
+        {
+          "word": "the",
+          "start_ms": 246860,
+          "end_ms": 246980
+        },
+        {
+          "word": "lake",
+          "start_ms": 247000,
+          "end_ms": 247120
+        },
+        {
+          "word": "mirrors",
+          "start_ms": 247120,
+          "end_ms": 247540
+        },
+        {
+          "word": "crisp",
+          "start_ms": 247540,
+          "end_ms": 247940
+        },
+        {
+          "word": "blue",
+          "start_ms": 247940,
+          "end_ms": 248340
+        },
+        {
+          "word": "sky",
+          "start_ms": 248340,
+          "end_ms": 248720
+        },
+        {
+          "word": "and",
+          "start_ms": 248720,
+          "end_ms": 249160
+        },
+        {
+          "word": "white",
+          "start_ms": 249160,
+          "end_ms": 249400
+        },
+        {
+          "word": "stone",
+          "start_ms": 249400,
+          "end_ms": 249800
+        },
+        {
+          "word": "arches;",
+          "start_ms": 249800,
+          "end_ms": 251180
+        },
+        {
+          "word": "in",
+          "start_ms": 251200,
+          "end_ms": 251300
+        },
+        {
+          "word": "fine",
+          "start_ms": 251300,
+          "end_ms": 251560
+        },
+        {
+          "word": "spring",
+          "start_ms": 251900,
+          "end_ms": 252000
+        },
+        {
+          "word": "drizzle,",
+          "start_ms": 252000,
+          "end_ms": 252680
+        },
+        {
+          "word": "the",
+          "start_ms": 253160,
+          "end_ms": 253260
+        },
+        {
+          "word": "hills",
+          "start_ms": 253260,
+          "end_ms": 253460
+        },
+        {
+          "word": "dissolve",
+          "start_ms": 253460,
+          "end_ms": 253920
+        },
+        {
+          "word": "into",
+          "start_ms": 253920,
+          "end_ms": 254320
+        },
+        {
+          "word": "pale",
+          "start_ms": 254320,
+          "end_ms": 254640
+        },
+        {
+          "word": "ink",
+          "start_ms": 254640,
+          "end_ms": 255080
+        },
+        {
+          "word": "washes",
+          "start_ms": 255080,
+          "end_ms": 255600
+        },
+        {
+          "word": "that",
+          "start_ms": 256120,
+          "end_ms": 256220
+        },
+        {
+          "word": "look",
+          "start_ms": 256220,
+          "end_ms": 256380
+        },
+        {
+          "word": "lifted",
+          "start_ms": 256380,
+          "end_ms": 256720
+        },
+        {
+          "word": "straight",
+          "start_ms": 256720,
+          "end_ms": 257080
+        },
+        {
+          "word": "from",
+          "start_ms": 257080,
+          "end_ms": 257460
+        },
+        {
+          "word": "a",
+          "start_ms": 257460,
+          "end_ms": 257560
+        },
+        {
+          "word": "Song-dynasty",
+          "start_ms": 257560,
+          "end_ms": 258320
+        },
+        {
+          "word": "landscape",
+          "start_ms": 258320,
+          "end_ms": 258860
+        },
+        {
+          "word": "scroll.",
+          "start_ms": 258860,
+          "end_ms": 259380
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 10,
+      "text": "Locals will tell you—with complete seriousness—that sunny West Lake is lovely, yet rainy West Lake is even better.",
+      "start_ms": 260580,
+      "end_ms": 268220,
+      "words": [
+        {
+          "word": "Locals",
+          "start_ms": 260580,
+          "end_ms": 260800
+        },
+        {
+          "word": "will",
+          "start_ms": 260800,
+          "end_ms": 260940
+        },
+        {
+          "word": "tell",
+          "start_ms": 260940,
+          "end_ms": 261180
+        },
+        {
+          "word": "you—with",
+          "start_ms": 261180,
+          "end_ms": 262000
+        },
+        {
+          "word": "complete",
+          "start_ms": 262000,
+          "end_ms": 262200
+        },
+        {
+          "word": "seriousness—that",
+          "start_ms": 263030,
+          "end_ms": 263880
+        },
+        {
+          "word": "sunny",
+          "start_ms": 263880,
+          "end_ms": 264180
+        },
+        {
+          "word": "West",
+          "start_ms": 264180,
+          "end_ms": 264520
+        },
+        {
+          "word": "Lake",
+          "start_ms": 264520,
+          "end_ms": 264820
+        },
+        {
+          "word": "is",
+          "start_ms": 264820,
+          "end_ms": 265060
+        },
+        {
+          "word": "lovely,",
+          "start_ms": 265060,
+          "end_ms": 265460
+        },
+        {
+          "word": "yet",
+          "start_ms": 266080,
+          "end_ms": 266220
+        },
+        {
+          "word": "rainy",
+          "start_ms": 266220,
+          "end_ms": 266480
+        },
+        {
+          "word": "West",
+          "start_ms": 266640,
+          "end_ms": 266860
+        },
+        {
+          "word": "Lake",
+          "start_ms": 266860,
+          "end_ms": 267160
+        },
+        {
+          "word": "is",
+          "start_ms": 267640,
+          "end_ms": 267740
+        },
+        {
+          "word": "even",
+          "start_ms": 267740,
+          "end_ms": 267960
+        },
+        {
+          "word": "better.",
+          "start_ms": 267960,
+          "end_ms": 268220
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 11,
+      "text": "Rounding the southern shore, you pass beneath the octagonal silhouette of Leifeng Pagoda perched on Sunset Hill, before the path swings back toward the busy eastern edge where you began.",
+      "start_ms": 270260,
+      "end_ms": 281400,
+      "words": [
+        {
+          "word": "Rounding",
+          "start_ms": 270260,
+          "end_ms": 270460
+        },
+        {
+          "word": "the",
+          "start_ms": 270460,
+          "end_ms": 270680
+        },
+        {
+          "word": "southern",
+          "start_ms": 270680,
+          "end_ms": 270920
+        },
+        {
+          "word": "shore,",
+          "start_ms": 270920,
+          "end_ms": 271480
+        },
+        {
+          "word": "you",
+          "start_ms": 271860,
+          "end_ms": 271880
+        },
+        {
+          "word": "pass",
+          "start_ms": 271860,
+          "end_ms": 272100
+        },
+        {
+          "word": "beneath",
+          "start_ms": 272100,
+          "end_ms": 272580
+        },
+        {
+          "word": "the",
+          "start_ms": 272580,
+          "end_ms": 272700
+        },
+        {
+          "word": "octagonal",
+          "start_ms": 272700,
+          "end_ms": 273340
+        },
+        {
+          "word": "silhouette",
+          "start_ms": 273340,
+          "end_ms": 273680
+        },
+        {
+          "word": "of",
+          "start_ms": 273680,
+          "end_ms": 274380
+        },
+        {
+          "word": "Leifeng",
+          "start_ms": 274420,
+          "end_ms": 274900
+        },
+        {
+          "word": "Pagoda",
+          "start_ms": 274900,
+          "end_ms": 275400
+        },
+        {
+          "word": "perched",
+          "start_ms": 275400,
+          "end_ms": 276060
+        },
+        {
+          "word": "on",
+          "start_ms": 276060,
+          "end_ms": 276380
+        },
+        {
+          "word": "Sunset",
+          "start_ms": 276380,
+          "end_ms": 276620
+        },
+        {
+          "word": "Hill,",
+          "start_ms": 276620,
+          "end_ms": 277200
+        },
+        {
+          "word": "before",
+          "start_ms": 277860,
+          "end_ms": 278020
+        },
+        {
+          "word": "the",
+          "start_ms": 278020,
+          "end_ms": 278160
+        },
+        {
+          "word": "path",
+          "start_ms": 278160,
+          "end_ms": 278360
+        },
+        {
+          "word": "swings",
+          "start_ms": 278360,
+          "end_ms": 278700
+        },
+        {
+          "word": "back",
+          "start_ms": 278700,
+          "end_ms": 279140
+        },
+        {
+          "word": "toward",
+          "start_ms": 279460,
+          "end_ms": 279560
+        },
+        {
+          "word": "the",
+          "start_ms": 279560,
+          "end_ms": 279760
+        },
+        {
+          "word": "busy",
+          "start_ms": 279760,
+          "end_ms": 279960
+        },
+        {
+          "word": "eastern",
+          "start_ms": 279960,
+          "end_ms": 280440
+        },
+        {
+          "word": "edge",
+          "start_ms": 280520,
+          "end_ms": 280700
+        },
+        {
+          "word": "where",
+          "start_ms": 280700,
+          "end_ms": 280900
+        },
+        {
+          "word": "you",
+          "start_ms": 280900,
+          "end_ms": 281040
+        },
+        {
+          "word": "began.",
+          "start_ms": 281040,
+          "end_ms": 281400
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 11,
+      "text": "Your feet are pleasantly tired, and your phone is barely needed.",
+      "start_ms": 282380,
+      "end_ms": 286720,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 282380,
+          "end_ms": 282480
+        },
+        {
+          "word": "feet",
+          "start_ms": 282480,
+          "end_ms": 282760
+        },
+        {
+          "word": "are",
+          "start_ms": 282760,
+          "end_ms": 283280
+        },
+        {
+          "word": "pleasantly",
+          "start_ms": 283380,
+          "end_ms": 283640
+        },
+        {
+          "word": "tired,",
+          "start_ms": 283640,
+          "end_ms": 284340
+        },
+        {
+          "word": "and",
+          "start_ms": 284860,
+          "end_ms": 284960
+        },
+        {
+          "word": "your",
+          "start_ms": 284960,
+          "end_ms": 285060
+        },
+        {
+          "word": "phone",
+          "start_ms": 285060,
+          "end_ms": 285300
+        },
+        {
+          "word": "is",
+          "start_ms": 285780,
+          "end_ms": 285880
+        },
+        {
+          "word": "barely",
+          "start_ms": 285880,
+          "end_ms": 286360
+        },
+        {
+          "word": "needed.",
+          "start_ms": 286360,
+          "end_ms": 286720
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 12,
+      "text": "Look across the water one final time toward the western hills fading into soft afternoon haze.",
+      "start_ms": 287980,
+      "end_ms": 294000,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 287980,
+          "end_ms": 288080
+        },
+        {
+          "word": "across",
+          "start_ms": 288080,
+          "end_ms": 288360
+        },
+        {
+          "word": "the",
+          "start_ms": 288360,
+          "end_ms": 288560
+        },
+        {
+          "word": "water",
+          "start_ms": 288560,
+          "end_ms": 288800
+        },
+        {
+          "word": "one",
+          "start_ms": 288800,
+          "end_ms": 289120
+        },
+        {
+          "word": "final",
+          "start_ms": 289120,
+          "end_ms": 289540
+        },
+        {
+          "word": "time",
+          "start_ms": 289540,
+          "end_ms": 289880
+        },
+        {
+          "word": "toward",
+          "start_ms": 289880,
+          "end_ms": 290420
+        },
+        {
+          "word": "the",
+          "start_ms": 290420,
+          "end_ms": 290600
+        },
+        {
+          "word": "western",
+          "start_ms": 290620,
+          "end_ms": 290940
+        },
+        {
+          "word": "hills",
+          "start_ms": 290940,
+          "end_ms": 291260
+        },
+        {
+          "word": "fading",
+          "start_ms": 291260,
+          "end_ms": 292040
+        },
+        {
+          "word": "into",
+          "start_ms": 292040,
+          "end_ms": 292400
+        },
+        {
+          "word": "soft",
+          "start_ms": 292400,
+          "end_ms": 292740
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 292740,
+          "end_ms": 293440
+        },
+        {
+          "word": "haze.",
+          "start_ms": 293440,
+          "end_ms": 294000
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 12,
+      "text": "Walking around West Lake is not about rushing from landmark to landmark; it is about letting a city slow down to the rhythm of water, bridges, and shade.",
+      "start_ms": 294500,
+      "end_ms": 305300,
+      "words": [
+        {
+          "word": "Walking",
+          "start_ms": 294500,
+          "end_ms": 294780
+        },
+        {
+          "word": "around",
+          "start_ms": 294780,
+          "end_ms": 295060
+        },
+        {
+          "word": "West",
+          "start_ms": 295060,
+          "end_ms": 295420
+        },
+        {
+          "word": "Lake",
+          "start_ms": 295420,
+          "end_ms": 295760
+        },
+        {
+          "word": "is",
+          "start_ms": 295760,
+          "end_ms": 296120
+        },
+        {
+          "word": "not",
+          "start_ms": 296240,
+          "end_ms": 296520
+        },
+        {
+          "word": "about",
+          "start_ms": 296520,
+          "end_ms": 296780
+        },
+        {
+          "word": "rushing",
+          "start_ms": 296780,
+          "end_ms": 297180
+        },
+        {
+          "word": "from",
+          "start_ms": 297180,
+          "end_ms": 297580
+        },
+        {
+          "word": "landmark",
+          "start_ms": 297580,
+          "end_ms": 297900
+        },
+        {
+          "word": "to",
+          "start_ms": 297900,
+          "end_ms": 298400
+        },
+        {
+          "word": "landmark;",
+          "start_ms": 298480,
+          "end_ms": 299280
+        },
+        {
+          "word": "it",
+          "start_ms": 299580,
+          "end_ms": 299680
+        },
+        {
+          "word": "is",
+          "start_ms": 299680,
+          "end_ms": 299760
+        },
+        {
+          "word": "about",
+          "start_ms": 299760,
+          "end_ms": 299980
+        },
+        {
+          "word": "letting",
+          "start_ms": 299980,
+          "end_ms": 300360
+        },
+        {
+          "word": "a",
+          "start_ms": 300360,
+          "end_ms": 300500
+        },
+        {
+          "word": "city",
+          "start_ms": 300500,
+          "end_ms": 300820
+        },
+        {
+          "word": "slow",
+          "start_ms": 300820,
+          "end_ms": 301340
+        },
+        {
+          "word": "down",
+          "start_ms": 301340,
+          "end_ms": 301780
+        },
+        {
+          "word": "to",
+          "start_ms": 301780,
+          "end_ms": 302160
+        },
+        {
+          "word": "the",
+          "start_ms": 302160,
+          "end_ms": 302260
+        },
+        {
+          "word": "rhythm",
+          "start_ms": 302260,
+          "end_ms": 302540
+        },
+        {
+          "word": "of",
+          "start_ms": 302540,
+          "end_ms": 302740
+        },
+        {
+          "word": "water,",
+          "start_ms": 302740,
+          "end_ms": 303540
+        },
+        {
+          "word": "bridges,",
+          "start_ms": 304180,
+          "end_ms": 304640
+        },
+        {
+          "word": "and",
+          "start_ms": 304860,
+          "end_ms": 304960
+        },
+        {
+          "word": "shade.",
+          "start_ms": 304960,
+          "end_ms": 305300
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3651 @@
+{
+  "article_id": "C07-11",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5318719590cd1a36b02aada7b460e16a943d5dbc856114ad35c3926c772da5a9",
+  "duration_ms": 263870,
+  "input_lufs": -17.78,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "An Email from Send to Inbox",
+      "start_ms": 0,
+      "end_ms": 1880,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 0,
+          "end_ms": 60
+        },
+        {
+          "word": "Email",
+          "start_ms": 60,
+          "end_ms": 300
+        },
+        {
+          "word": "from",
+          "start_ms": 300,
+          "end_ms": 740
+        },
+        {
+          "word": "Send",
+          "start_ms": 740,
+          "end_ms": 1140
+        },
+        {
+          "word": "to",
+          "start_ms": 1140,
+          "end_ms": 1560
+        },
+        {
+          "word": "Inbox",
+          "start_ms": 1560,
+          "end_ms": 1880
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "You type a quick note to a colleague in London, attach a three-page report, and click 'Send.'",
+      "start_ms": 1880,
+      "end_ms": 7480,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 1880,
+          "end_ms": 2940
+        },
+        {
+          "word": "type",
+          "start_ms": 2940,
+          "end_ms": 3120
+        },
+        {
+          "word": "a",
+          "start_ms": 3120,
+          "end_ms": 3260
+        },
+        {
+          "word": "quick",
+          "start_ms": 3260,
+          "end_ms": 3420
+        },
+        {
+          "word": "note",
+          "start_ms": 3420,
+          "end_ms": 3680
+        },
+        {
+          "word": "to",
+          "start_ms": 3680,
+          "end_ms": 3800
+        },
+        {
+          "word": "a",
+          "start_ms": 3800,
+          "end_ms": 3880
+        },
+        {
+          "word": "colleague",
+          "start_ms": 3880,
+          "end_ms": 4140
+        },
+        {
+          "word": "in",
+          "start_ms": 4140,
+          "end_ms": 4320
+        },
+        {
+          "word": "London,",
+          "start_ms": 4320,
+          "end_ms": 4740
+        },
+        {
+          "word": "attach",
+          "start_ms": 5060,
+          "end_ms": 5160
+        },
+        {
+          "word": "a",
+          "start_ms": 5160,
+          "end_ms": 5380
+        },
+        {
+          "word": "three-page",
+          "start_ms": 5380,
+          "end_ms": 5820
+        },
+        {
+          "word": "report,",
+          "start_ms": 5820,
+          "end_ms": 6340
+        },
+        {
+          "word": "and",
+          "start_ms": 6680,
+          "end_ms": 6780
+        },
+        {
+          "word": "click",
+          "start_ms": 6780,
+          "end_ms": 6980
+        },
+        {
+          "word": "'Send.'",
+          "start_ms": 6980,
+          "end_ms": 7480
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Before you can even take a sip of coffee, a soft chime pings on their desk halfway across the planet.",
+      "start_ms": 8160,
+      "end_ms": 13240,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 8160,
+          "end_ms": 8260
+        },
+        {
+          "word": "you",
+          "start_ms": 8260,
+          "end_ms": 8440
+        },
+        {
+          "word": "can",
+          "start_ms": 8440,
+          "end_ms": 8540
+        },
+        {
+          "word": "even",
+          "start_ms": 8540,
+          "end_ms": 8680
+        },
+        {
+          "word": "take",
+          "start_ms": 8680,
+          "end_ms": 8940
+        },
+        {
+          "word": "a",
+          "start_ms": 8940,
+          "end_ms": 9020
+        },
+        {
+          "word": "sip",
+          "start_ms": 9020,
+          "end_ms": 9220
+        },
+        {
+          "word": "of",
+          "start_ms": 9220,
+          "end_ms": 9340
+        },
+        {
+          "word": "coffee,",
+          "start_ms": 9340,
+          "end_ms": 9580
+        },
+        {
+          "word": "a",
+          "start_ms": 9580,
+          "end_ms": 10280
+        },
+        {
+          "word": "soft",
+          "start_ms": 10280,
+          "end_ms": 10460
+        },
+        {
+          "word": "chime",
+          "start_ms": 10460,
+          "end_ms": 11080
+        },
+        {
+          "word": "pings",
+          "start_ms": 11080,
+          "end_ms": 11560
+        },
+        {
+          "word": "on",
+          "start_ms": 11560,
+          "end_ms": 11700
+        },
+        {
+          "word": "their",
+          "start_ms": 11700,
+          "end_ms": 11800
+        },
+        {
+          "word": "desk",
+          "start_ms": 11800,
+          "end_ms": 12020
+        },
+        {
+          "word": "halfway",
+          "start_ms": 12020,
+          "end_ms": 12340
+        },
+        {
+          "word": "across",
+          "start_ms": 12340,
+          "end_ms": 12740
+        },
+        {
+          "word": "the",
+          "start_ms": 12740,
+          "end_ms": 12900
+        },
+        {
+          "word": "planet.",
+          "start_ms": 12900,
+          "end_ms": 13240
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "We treat email as effortless digital magic—yet in those three quiet seconds, your message just survived a breathtaking global obstacle course.",
+      "start_ms": 14160,
+      "end_ms": 22560,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 14160,
+          "end_ms": 14240
+        },
+        {
+          "word": "treat",
+          "start_ms": 14240,
+          "end_ms": 14420
+        },
+        {
+          "word": "email",
+          "start_ms": 14420,
+          "end_ms": 14760
+        },
+        {
+          "word": "as",
+          "start_ms": 14760,
+          "end_ms": 15120
+        },
+        {
+          "word": "effortless",
+          "start_ms": 15120,
+          "end_ms": 15940
+        },
+        {
+          "word": "digital",
+          "start_ms": 15940,
+          "end_ms": 16400
+        },
+        {
+          "word": "magic—yet",
+          "start_ms": 16530,
+          "end_ms": 17580
+        },
+        {
+          "word": "in",
+          "start_ms": 17580,
+          "end_ms": 17760
+        },
+        {
+          "word": "those",
+          "start_ms": 17760,
+          "end_ms": 17880
+        },
+        {
+          "word": "three",
+          "start_ms": 17880,
+          "end_ms": 18240
+        },
+        {
+          "word": "quiet",
+          "start_ms": 18240,
+          "end_ms": 18660
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 18660,
+          "end_ms": 19420
+        },
+        {
+          "word": "your",
+          "start_ms": 19700,
+          "end_ms": 19800
+        },
+        {
+          "word": "message",
+          "start_ms": 19800,
+          "end_ms": 20020
+        },
+        {
+          "word": "just",
+          "start_ms": 20020,
+          "end_ms": 20380
+        },
+        {
+          "word": "survived",
+          "start_ms": 20380,
+          "end_ms": 20680
+        },
+        {
+          "word": "a",
+          "start_ms": 20680,
+          "end_ms": 20960
+        },
+        {
+          "word": "breathtaking",
+          "start_ms": 20960,
+          "end_ms": 21540
+        },
+        {
+          "word": "global",
+          "start_ms": 21580,
+          "end_ms": 22040
+        },
+        {
+          "word": "obstacle",
+          "start_ms": 22040,
+          "end_ms": 22460
+        },
+        {
+          "word": "course.",
+          "start_ms": 22460,
+          "end_ms": 22560
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Think of sending an email much like posting a physical letter—except the postal workers move near the speed of light and chop every letter into hundreds of tiny numbered envelopes before mailing it.",
+      "start_ms": 24120,
+      "end_ms": 34360,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 24120,
+          "end_ms": 24220
+        },
+        {
+          "word": "of",
+          "start_ms": 24220,
+          "end_ms": 24320
+        },
+        {
+          "word": "sending",
+          "start_ms": 24320,
+          "end_ms": 24540
+        },
+        {
+          "word": "an",
+          "start_ms": 24540,
+          "end_ms": 24680
+        },
+        {
+          "word": "email",
+          "start_ms": 24680,
+          "end_ms": 24880
+        },
+        {
+          "word": "much",
+          "start_ms": 24880,
+          "end_ms": 25200
+        },
+        {
+          "word": "like",
+          "start_ms": 25200,
+          "end_ms": 25460
+        },
+        {
+          "word": "posting",
+          "start_ms": 25460,
+          "end_ms": 25720
+        },
+        {
+          "word": "a",
+          "start_ms": 25720,
+          "end_ms": 26060
+        },
+        {
+          "word": "physical",
+          "start_ms": 26060,
+          "end_ms": 26240
+        },
+        {
+          "word": "letter—except",
+          "start_ms": 26240,
+          "end_ms": 26790
+        },
+        {
+          "word": "the",
+          "start_ms": 27320,
+          "end_ms": 27340
+        },
+        {
+          "word": "postal",
+          "start_ms": 27320,
+          "end_ms": 27740
+        },
+        {
+          "word": "workers",
+          "start_ms": 27740,
+          "end_ms": 28180
+        },
+        {
+          "word": "move",
+          "start_ms": 28180,
+          "end_ms": 28500
+        },
+        {
+          "word": "near",
+          "start_ms": 28500,
+          "end_ms": 28820
+        },
+        {
+          "word": "the",
+          "start_ms": 28820,
+          "end_ms": 29020
+        },
+        {
+          "word": "speed",
+          "start_ms": 29020,
+          "end_ms": 29340
+        },
+        {
+          "word": "of",
+          "start_ms": 29340,
+          "end_ms": 29460
+        },
+        {
+          "word": "light",
+          "start_ms": 29460,
+          "end_ms": 29700
+        },
+        {
+          "word": "and",
+          "start_ms": 29700,
+          "end_ms": 30120
+        },
+        {
+          "word": "chop",
+          "start_ms": 30120,
+          "end_ms": 30420
+        },
+        {
+          "word": "every",
+          "start_ms": 30420,
+          "end_ms": 30640
+        },
+        {
+          "word": "letter",
+          "start_ms": 30640,
+          "end_ms": 31040
+        },
+        {
+          "word": "into",
+          "start_ms": 31040,
+          "end_ms": 31240
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 31240,
+          "end_ms": 31560
+        },
+        {
+          "word": "of",
+          "start_ms": 31560,
+          "end_ms": 31820
+        },
+        {
+          "word": "tiny",
+          "start_ms": 31820,
+          "end_ms": 32100
+        },
+        {
+          "word": "numbered",
+          "start_ms": 32100,
+          "end_ms": 32820
+        },
+        {
+          "word": "envelopes",
+          "start_ms": 32820,
+          "end_ms": 33560
+        },
+        {
+          "word": "before",
+          "start_ms": 33560,
+          "end_ms": 33760
+        },
+        {
+          "word": "mailing",
+          "start_ms": 33760,
+          "end_ms": 34140
+        },
+        {
+          "word": "it.",
+          "start_ms": 34140,
+          "end_ms": 34360
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Step One happens inside your own laptop or phone the instant you click Send.",
+      "start_ms": 35300,
+      "end_ms": 39220,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 35300,
+          "end_ms": 35320
+        },
+        {
+          "word": "One",
+          "start_ms": 35320,
+          "end_ms": 35580
+        },
+        {
+          "word": "happens",
+          "start_ms": 35580,
+          "end_ms": 35940
+        },
+        {
+          "word": "inside",
+          "start_ms": 35940,
+          "end_ms": 36300
+        },
+        {
+          "word": "your",
+          "start_ms": 36300,
+          "end_ms": 36680
+        },
+        {
+          "word": "own",
+          "start_ms": 36680,
+          "end_ms": 36820
+        },
+        {
+          "word": "laptop",
+          "start_ms": 36820,
+          "end_ms": 37140
+        },
+        {
+          "word": "or",
+          "start_ms": 37200,
+          "end_ms": 37440
+        },
+        {
+          "word": "phone",
+          "start_ms": 37600,
+          "end_ms": 37720
+        },
+        {
+          "word": "the",
+          "start_ms": 37720,
+          "end_ms": 38100
+        },
+        {
+          "word": "instant",
+          "start_ms": 38220,
+          "end_ms": 38400
+        },
+        {
+          "word": "you",
+          "start_ms": 38400,
+          "end_ms": 38640
+        },
+        {
+          "word": "click",
+          "start_ms": 38640,
+          "end_ms": 38780
+        },
+        {
+          "word": "Send.",
+          "start_ms": 38780,
+          "end_ms": 39220
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Your mail app wraps your words, subject line, and attachment together and hands them over to your email provider's outgoing post office—a computer called an SMTP server, short for Simple Mail Transfer Protocol.",
+      "start_ms": 39920,
+      "end_ms": 51800,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 39920,
+          "end_ms": 39940
+        },
+        {
+          "word": "mail",
+          "start_ms": 39940,
+          "end_ms": 40040
+        },
+        {
+          "word": "app",
+          "start_ms": 40040,
+          "end_ms": 40320
+        },
+        {
+          "word": "wraps",
+          "start_ms": 40320,
+          "end_ms": 40740
+        },
+        {
+          "word": "your",
+          "start_ms": 40740,
+          "end_ms": 40980
+        },
+        {
+          "word": "words,",
+          "start_ms": 40980,
+          "end_ms": 41680
+        },
+        {
+          "word": "subject",
+          "start_ms": 41700,
+          "end_ms": 41780
+        },
+        {
+          "word": "line,",
+          "start_ms": 41780,
+          "end_ms": 42360
+        },
+        {
+          "word": "and",
+          "start_ms": 42380,
+          "end_ms": 42400
+        },
+        {
+          "word": "attachment",
+          "start_ms": 42380,
+          "end_ms": 42720
+        },
+        {
+          "word": "together",
+          "start_ms": 42720,
+          "end_ms": 43180
+        },
+        {
+          "word": "and",
+          "start_ms": 43580,
+          "end_ms": 43680
+        },
+        {
+          "word": "hands",
+          "start_ms": 43680,
+          "end_ms": 43900
+        },
+        {
+          "word": "them",
+          "start_ms": 43900,
+          "end_ms": 44120
+        },
+        {
+          "word": "over",
+          "start_ms": 44120,
+          "end_ms": 44320
+        },
+        {
+          "word": "to",
+          "start_ms": 44320,
+          "end_ms": 44480
+        },
+        {
+          "word": "your",
+          "start_ms": 44480,
+          "end_ms": 44580
+        },
+        {
+          "word": "email",
+          "start_ms": 44580,
+          "end_ms": 44860
+        },
+        {
+          "word": "provider's",
+          "start_ms": 44860,
+          "end_ms": 45500
+        },
+        {
+          "word": "outgoing",
+          "start_ms": 45500,
+          "end_ms": 45940
+        },
+        {
+          "word": "post",
+          "start_ms": 45940,
+          "end_ms": 46280
+        },
+        {
+          "word": "office—a",
+          "start_ms": 46280,
+          "end_ms": 47260
+        },
+        {
+          "word": "computer",
+          "start_ms": 47320,
+          "end_ms": 47500
+        },
+        {
+          "word": "called",
+          "start_ms": 47500,
+          "end_ms": 47840
+        },
+        {
+          "word": "an",
+          "start_ms": 47840,
+          "end_ms": 47980
+        },
+        {
+          "word": "SMTP",
+          "start_ms": 47980,
+          "end_ms": 48620
+        },
+        {
+          "word": "server,",
+          "start_ms": 48620,
+          "end_ms": 49340
+        },
+        {
+          "word": "short",
+          "start_ms": 49720,
+          "end_ms": 49800
+        },
+        {
+          "word": "for",
+          "start_ms": 49800,
+          "end_ms": 50040
+        },
+        {
+          "word": "Simple",
+          "start_ms": 50040,
+          "end_ms": 50280
+        },
+        {
+          "word": "Mail",
+          "start_ms": 50280,
+          "end_ms": 50640
+        },
+        {
+          "word": "Transfer",
+          "start_ms": 50640,
+          "end_ms": 51140
+        },
+        {
+          "word": "Protocol.",
+          "start_ms": 51140,
+          "end_ms": 51800
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Just like a helpful clerk at a village counter, that server checks your login credentials to confirm you are truly you, then inspects the address written after the '@' symbol—say, 'lindenstudio.co.uk.'",
+      "start_ms": 52620,
+      "end_ms": 64520,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 52620,
+          "end_ms": 52660
+        },
+        {
+          "word": "like",
+          "start_ms": 52660,
+          "end_ms": 52840
+        },
+        {
+          "word": "a",
+          "start_ms": 52840,
+          "end_ms": 53000
+        },
+        {
+          "word": "helpful",
+          "start_ms": 53000,
+          "end_ms": 53280
+        },
+        {
+          "word": "clerk",
+          "start_ms": 53280,
+          "end_ms": 53780
+        },
+        {
+          "word": "at",
+          "start_ms": 53780,
+          "end_ms": 53980
+        },
+        {
+          "word": "a",
+          "start_ms": 53980,
+          "end_ms": 54060
+        },
+        {
+          "word": "village",
+          "start_ms": 54060,
+          "end_ms": 54240
+        },
+        {
+          "word": "counter,",
+          "start_ms": 54240,
+          "end_ms": 54690
+        },
+        {
+          "word": "that",
+          "start_ms": 55080,
+          "end_ms": 55180
+        },
+        {
+          "word": "server",
+          "start_ms": 55180,
+          "end_ms": 55460
+        },
+        {
+          "word": "checks",
+          "start_ms": 55460,
+          "end_ms": 55740
+        },
+        {
+          "word": "your",
+          "start_ms": 55740,
+          "end_ms": 55760
+        },
+        {
+          "word": "login",
+          "start_ms": 55740,
+          "end_ms": 56200
+        },
+        {
+          "word": "credentials",
+          "start_ms": 56200,
+          "end_ms": 56520
+        },
+        {
+          "word": "to",
+          "start_ms": 56520,
+          "end_ms": 56940
+        },
+        {
+          "word": "confirm",
+          "start_ms": 56940,
+          "end_ms": 57140
+        },
+        {
+          "word": "you",
+          "start_ms": 57160,
+          "end_ms": 57440
+        },
+        {
+          "word": "are",
+          "start_ms": 57440,
+          "end_ms": 57580
+        },
+        {
+          "word": "truly",
+          "start_ms": 57580,
+          "end_ms": 57980
+        },
+        {
+          "word": "you,",
+          "start_ms": 57980,
+          "end_ms": 58620
+        },
+        {
+          "word": "then",
+          "start_ms": 59060,
+          "end_ms": 59120
+        },
+        {
+          "word": "inspects",
+          "start_ms": 59120,
+          "end_ms": 59660
+        },
+        {
+          "word": "the",
+          "start_ms": 59660,
+          "end_ms": 59760
+        },
+        {
+          "word": "address",
+          "start_ms": 59760,
+          "end_ms": 60040
+        },
+        {
+          "word": "written",
+          "start_ms": 60040,
+          "end_ms": 60340
+        },
+        {
+          "word": "after",
+          "start_ms": 60340,
+          "end_ms": 60760
+        },
+        {
+          "word": "the",
+          "start_ms": 60760,
+          "end_ms": 60900
+        },
+        {
+          "word": "symbol—say,",
+          "start_ms": 61380,
+          "end_ms": 62130
+        },
+        {
+          "word": "'lindenstudio.co.uk.'",
+          "start_ms": 62580,
+          "end_ms": 64520
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Here comes Step Two: how does your server in Shanghai or Seattle know where on Earth 'lindenstudio.co.uk' actually lives?",
+      "start_ms": 65580,
+      "end_ms": 73670,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 65580,
+          "end_ms": 65600
+        },
+        {
+          "word": "comes",
+          "start_ms": 65580,
+          "end_ms": 65740
+        },
+        {
+          "word": "Step",
+          "start_ms": 65740,
+          "end_ms": 66000
+        },
+        {
+          "word": "Two:",
+          "start_ms": 66000,
+          "end_ms": 67020
+        },
+        {
+          "word": "how",
+          "start_ms": 67020,
+          "end_ms": 67040
+        },
+        {
+          "word": "does",
+          "start_ms": 67020,
+          "end_ms": 67120
+        },
+        {
+          "word": "your",
+          "start_ms": 67120,
+          "end_ms": 67240
+        },
+        {
+          "word": "server",
+          "start_ms": 67240,
+          "end_ms": 67540
+        },
+        {
+          "word": "in",
+          "start_ms": 67540,
+          "end_ms": 67780
+        },
+        {
+          "word": "Shanghai",
+          "start_ms": 67780,
+          "end_ms": 68080
+        },
+        {
+          "word": "or",
+          "start_ms": 68080,
+          "end_ms": 68680
+        },
+        {
+          "word": "Seattle",
+          "start_ms": 68700,
+          "end_ms": 69040
+        },
+        {
+          "word": "know",
+          "start_ms": 69040,
+          "end_ms": 69740
+        },
+        {
+          "word": "where",
+          "start_ms": 69740,
+          "end_ms": 69880
+        },
+        {
+          "word": "on",
+          "start_ms": 69880,
+          "end_ms": 70020
+        },
+        {
+          "word": "Earth",
+          "start_ms": 70020,
+          "end_ms": 70180
+        },
+        {
+          "word": "'lindenstudio.co.uk'",
+          "start_ms": 70180,
+          "end_ms": 72820
+        },
+        {
+          "word": "actually",
+          "start_ms": 72820,
+          "end_ms": 72840
+        },
+        {
+          "word": "lives?",
+          "start_ms": 72820,
+          "end_ms": 73670
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Computers do not understand English street names; they route traffic using numeric internet addresses called IP addresses.",
+      "start_ms": 74080,
+      "end_ms": 79740,
+      "words": [
+        {
+          "word": "Computers",
+          "start_ms": 74080,
+          "end_ms": 74260
+        },
+        {
+          "word": "do",
+          "start_ms": 74260,
+          "end_ms": 74380
+        },
+        {
+          "word": "not",
+          "start_ms": 74380,
+          "end_ms": 74460
+        },
+        {
+          "word": "understand",
+          "start_ms": 74460,
+          "end_ms": 74720
+        },
+        {
+          "word": "English",
+          "start_ms": 74720,
+          "end_ms": 75240
+        },
+        {
+          "word": "street",
+          "start_ms": 75240,
+          "end_ms": 75580
+        },
+        {
+          "word": "names;",
+          "start_ms": 75580,
+          "end_ms": 76280
+        },
+        {
+          "word": "they",
+          "start_ms": 76300,
+          "end_ms": 76400
+        },
+        {
+          "word": "route",
+          "start_ms": 76400,
+          "end_ms": 76520
+        },
+        {
+          "word": "traffic",
+          "start_ms": 76520,
+          "end_ms": 76860
+        },
+        {
+          "word": "using",
+          "start_ms": 76860,
+          "end_ms": 77160
+        },
+        {
+          "word": "numeric",
+          "start_ms": 77160,
+          "end_ms": 77540
+        },
+        {
+          "word": "internet",
+          "start_ms": 77540,
+          "end_ms": 77940
+        },
+        {
+          "word": "addresses",
+          "start_ms": 77940,
+          "end_ms": 78400
+        },
+        {
+          "word": "called",
+          "start_ms": 78400,
+          "end_ms": 78740
+        },
+        {
+          "word": "IP",
+          "start_ms": 78740,
+          "end_ms": 79160
+        },
+        {
+          "word": "addresses.",
+          "start_ms": 79160,
+          "end_ms": 79740
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "So your outgoing server makes a lightning-fast phone call to the internet's giant global phonebook—the Domain Name System, or DNS—specifically asking for the recipient's 'MX record' (Mail Exchange record), which points straight to the exact server handling incoming mail for that domain.",
+      "start_ms": 80480,
+      "end_ms": 96000,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 80480,
+          "end_ms": 80580
+        },
+        {
+          "word": "your",
+          "start_ms": 80580,
+          "end_ms": 80700
+        },
+        {
+          "word": "outgoing",
+          "start_ms": 80700,
+          "end_ms": 81020
+        },
+        {
+          "word": "server",
+          "start_ms": 81020,
+          "end_ms": 81380
+        },
+        {
+          "word": "makes",
+          "start_ms": 81380,
+          "end_ms": 81760
+        },
+        {
+          "word": "a",
+          "start_ms": 81760,
+          "end_ms": 81880
+        },
+        {
+          "word": "lightning-fast",
+          "start_ms": 81880,
+          "end_ms": 82560
+        },
+        {
+          "word": "phone",
+          "start_ms": 82560,
+          "end_ms": 82940
+        },
+        {
+          "word": "call",
+          "start_ms": 82940,
+          "end_ms": 83140
+        },
+        {
+          "word": "to",
+          "start_ms": 83140,
+          "end_ms": 83320
+        },
+        {
+          "word": "the",
+          "start_ms": 83320,
+          "end_ms": 83400
+        },
+        {
+          "word": "internet's",
+          "start_ms": 83400,
+          "end_ms": 83800
+        },
+        {
+          "word": "giant",
+          "start_ms": 83960,
+          "end_ms": 84140
+        },
+        {
+          "word": "global",
+          "start_ms": 84140,
+          "end_ms": 84400
+        },
+        {
+          "word": "phonebook—the",
+          "start_ms": 84400,
+          "end_ms": 85580
+        },
+        {
+          "word": "Domain",
+          "start_ms": 85580,
+          "end_ms": 85840
+        },
+        {
+          "word": "Name",
+          "start_ms": 85840,
+          "end_ms": 86140
+        },
+        {
+          "word": "System,",
+          "start_ms": 86140,
+          "end_ms": 86660
+        },
+        {
+          "word": "or",
+          "start_ms": 86960,
+          "end_ms": 87000
+        },
+        {
+          "word": "DNS—specifically",
+          "start_ms": 87000,
+          "end_ms": 88620
+        },
+        {
+          "word": "asking",
+          "start_ms": 88620,
+          "end_ms": 88900
+        },
+        {
+          "word": "for",
+          "start_ms": 88900,
+          "end_ms": 89140
+        },
+        {
+          "word": "the",
+          "start_ms": 89140,
+          "end_ms": 89200
+        },
+        {
+          "word": "recipient's",
+          "start_ms": 89200,
+          "end_ms": 89740
+        },
+        {
+          "word": "'MX",
+          "start_ms": 89740,
+          "end_ms": 90040
+        },
+        {
+          "word": "record'",
+          "start_ms": 90040,
+          "end_ms": 90460
+        },
+        {
+          "word": "(Mail",
+          "start_ms": 91060,
+          "end_ms": 91100
+        },
+        {
+          "word": "Exchange",
+          "start_ms": 91100,
+          "end_ms": 91360
+        },
+        {
+          "word": "record),",
+          "start_ms": 91360,
+          "end_ms": 91700
+        },
+        {
+          "word": "which",
+          "start_ms": 92440,
+          "end_ms": 92560
+        },
+        {
+          "word": "points",
+          "start_ms": 92560,
+          "end_ms": 92740
+        },
+        {
+          "word": "straight",
+          "start_ms": 92740,
+          "end_ms": 93080
+        },
+        {
+          "word": "to",
+          "start_ms": 93080,
+          "end_ms": 93300
+        },
+        {
+          "word": "the",
+          "start_ms": 93300,
+          "end_ms": 93400
+        },
+        {
+          "word": "exact",
+          "start_ms": 93400,
+          "end_ms": 93660
+        },
+        {
+          "word": "server",
+          "start_ms": 93660,
+          "end_ms": 94040
+        },
+        {
+          "word": "handling",
+          "start_ms": 94040,
+          "end_ms": 94400
+        },
+        {
+          "word": "incoming",
+          "start_ms": 94400,
+          "end_ms": 94880
+        },
+        {
+          "word": "mail",
+          "start_ms": 94880,
+          "end_ms": 95180
+        },
+        {
+          "word": "for",
+          "start_ms": 95300,
+          "end_ms": 95400
+        },
+        {
+          "word": "that",
+          "start_ms": 95400,
+          "end_ms": 95540
+        },
+        {
+          "word": "domain.",
+          "start_ms": 95540,
+          "end_ms": 96000
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Once the destination address is found, Step Three kicks in: breaking your email into tiny digital parcels called packets.",
+      "start_ms": 96980,
+      "end_ms": 103260,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 96980,
+          "end_ms": 97080
+        },
+        {
+          "word": "the",
+          "start_ms": 97080,
+          "end_ms": 97240
+        },
+        {
+          "word": "destination",
+          "start_ms": 97240,
+          "end_ms": 97580
+        },
+        {
+          "word": "address",
+          "start_ms": 97580,
+          "end_ms": 97980
+        },
+        {
+          "word": "is",
+          "start_ms": 97980,
+          "end_ms": 98200
+        },
+        {
+          "word": "found,",
+          "start_ms": 98200,
+          "end_ms": 99000
+        },
+        {
+          "word": "Step",
+          "start_ms": 99040,
+          "end_ms": 99060
+        },
+        {
+          "word": "Three",
+          "start_ms": 99040,
+          "end_ms": 99400
+        },
+        {
+          "word": "kicks",
+          "start_ms": 99400,
+          "end_ms": 99660
+        },
+        {
+          "word": "in:",
+          "start_ms": 99660,
+          "end_ms": 99880
+        },
+        {
+          "word": "breaking",
+          "start_ms": 100400,
+          "end_ms": 100500
+        },
+        {
+          "word": "your",
+          "start_ms": 100500,
+          "end_ms": 100740
+        },
+        {
+          "word": "email",
+          "start_ms": 100740,
+          "end_ms": 100960
+        },
+        {
+          "word": "into",
+          "start_ms": 100960,
+          "end_ms": 101240
+        },
+        {
+          "word": "tiny",
+          "start_ms": 101240,
+          "end_ms": 101560
+        },
+        {
+          "word": "digital",
+          "start_ms": 101560,
+          "end_ms": 102020
+        },
+        {
+          "word": "parcels",
+          "start_ms": 102020,
+          "end_ms": 102420
+        },
+        {
+          "word": "called",
+          "start_ms": 102420,
+          "end_ms": 102820
+        },
+        {
+          "word": "packets.",
+          "start_ms": 102820,
+          "end_ms": 103260
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Why chop a single letter into pieces?",
+      "start_ms": 104080,
+      "end_ms": 105900,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 104080,
+          "end_ms": 104200
+        },
+        {
+          "word": "chop",
+          "start_ms": 104200,
+          "end_ms": 104440
+        },
+        {
+          "word": "a",
+          "start_ms": 104440,
+          "end_ms": 104640
+        },
+        {
+          "word": "single",
+          "start_ms": 104640,
+          "end_ms": 104840
+        },
+        {
+          "word": "letter",
+          "start_ms": 104840,
+          "end_ms": 105180
+        },
+        {
+          "word": "into",
+          "start_ms": 105180,
+          "end_ms": 105400
+        },
+        {
+          "word": "pieces?",
+          "start_ms": 105400,
+          "end_ms": 105900
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Because internet cables are shared by millions of people simultaneously—watching videos, making calls, and loading maps.",
+      "start_ms": 106300,
+      "end_ms": 113020,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 106300,
+          "end_ms": 106440
+        },
+        {
+          "word": "internet",
+          "start_ms": 106440,
+          "end_ms": 106640
+        },
+        {
+          "word": "cables",
+          "start_ms": 106640,
+          "end_ms": 107020
+        },
+        {
+          "word": "are",
+          "start_ms": 107020,
+          "end_ms": 107320
+        },
+        {
+          "word": "shared",
+          "start_ms": 107320,
+          "end_ms": 107520
+        },
+        {
+          "word": "by",
+          "start_ms": 107520,
+          "end_ms": 107780
+        },
+        {
+          "word": "millions",
+          "start_ms": 107780,
+          "end_ms": 108080
+        },
+        {
+          "word": "of",
+          "start_ms": 108080,
+          "end_ms": 108340
+        },
+        {
+          "word": "people",
+          "start_ms": 108340,
+          "end_ms": 108500
+        },
+        {
+          "word": "simultaneously—watching",
+          "start_ms": 108500,
+          "end_ms": 110080
+        },
+        {
+          "word": "videos,",
+          "start_ms": 110080,
+          "end_ms": 110840
+        },
+        {
+          "word": "making",
+          "start_ms": 111260,
+          "end_ms": 111280
+        },
+        {
+          "word": "calls,",
+          "start_ms": 111260,
+          "end_ms": 111700
+        },
+        {
+          "word": "and",
+          "start_ms": 111700,
+          "end_ms": 112020
+        },
+        {
+          "word": "loading",
+          "start_ms": 112020,
+          "end_ms": 112220
+        },
+        {
+          "word": "maps.",
+          "start_ms": 112220,
+          "end_ms": 113020
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Sending one huge unbroken block would clog the lanes.",
+      "start_ms": 113320,
+      "end_ms": 116590,
+      "words": [
+        {
+          "word": "Sending",
+          "start_ms": 113320,
+          "end_ms": 113380
+        },
+        {
+          "word": "one",
+          "start_ms": 113380,
+          "end_ms": 113680
+        },
+        {
+          "word": "huge",
+          "start_ms": 113680,
+          "end_ms": 114020
+        },
+        {
+          "word": "unbroken",
+          "start_ms": 114020,
+          "end_ms": 114720
+        },
+        {
+          "word": "block",
+          "start_ms": 114720,
+          "end_ms": 115100
+        },
+        {
+          "word": "would",
+          "start_ms": 115100,
+          "end_ms": 115320
+        },
+        {
+          "word": "clog",
+          "start_ms": 115540,
+          "end_ms": 115740
+        },
+        {
+          "word": "the",
+          "start_ms": 115740,
+          "end_ms": 115840
+        },
+        {
+          "word": "lanes.",
+          "start_ms": 115840,
+          "end_ms": 116590
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Instead, TCP/IP software slices your message and attachment into neatly numbered packets, seals them inside protective TLS encryption so eavesdroppers along the wire see only scrambled gibberish, and launches them out into the network.",
+      "start_ms": 117160,
+      "end_ms": 131620,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 117160,
+          "end_ms": 117440
+        },
+        {
+          "word": "TCP/IP",
+          "start_ms": 117840,
+          "end_ms": 118680
+        },
+        {
+          "word": "software",
+          "start_ms": 118680,
+          "end_ms": 119020
+        },
+        {
+          "word": "slices",
+          "start_ms": 119020,
+          "end_ms": 119580
+        },
+        {
+          "word": "your",
+          "start_ms": 119580,
+          "end_ms": 120120
+        },
+        {
+          "word": "message",
+          "start_ms": 120120,
+          "end_ms": 120400
+        },
+        {
+          "word": "and",
+          "start_ms": 120400,
+          "end_ms": 120720
+        },
+        {
+          "word": "attachment",
+          "start_ms": 120720,
+          "end_ms": 121120
+        },
+        {
+          "word": "into",
+          "start_ms": 121120,
+          "end_ms": 121700
+        },
+        {
+          "word": "neatly",
+          "start_ms": 121700,
+          "end_ms": 122100
+        },
+        {
+          "word": "numbered",
+          "start_ms": 122100,
+          "end_ms": 122620
+        },
+        {
+          "word": "packets,",
+          "start_ms": 122620,
+          "end_ms": 123700
+        },
+        {
+          "word": "seals",
+          "start_ms": 123700,
+          "end_ms": 123860
+        },
+        {
+          "word": "them",
+          "start_ms": 123860,
+          "end_ms": 124140
+        },
+        {
+          "word": "inside",
+          "start_ms": 124140,
+          "end_ms": 124440
+        },
+        {
+          "word": "protective",
+          "start_ms": 124440,
+          "end_ms": 124740
+        },
+        {
+          "word": "TLS",
+          "start_ms": 124740,
+          "end_ms": 125600
+        },
+        {
+          "word": "encryption",
+          "start_ms": 125600,
+          "end_ms": 126000
+        },
+        {
+          "word": "so",
+          "start_ms": 126000,
+          "end_ms": 126620
+        },
+        {
+          "word": "eavesdroppers",
+          "start_ms": 126620,
+          "end_ms": 127320
+        },
+        {
+          "word": "along",
+          "start_ms": 127320,
+          "end_ms": 127540
+        },
+        {
+          "word": "the",
+          "start_ms": 127540,
+          "end_ms": 127720
+        },
+        {
+          "word": "wire",
+          "start_ms": 127720,
+          "end_ms": 128020
+        },
+        {
+          "word": "see",
+          "start_ms": 128020,
+          "end_ms": 128440
+        },
+        {
+          "word": "only",
+          "start_ms": 128460,
+          "end_ms": 128740
+        },
+        {
+          "word": "scrambled",
+          "start_ms": 128740,
+          "end_ms": 129200
+        },
+        {
+          "word": "gibberish,",
+          "start_ms": 129200,
+          "end_ms": 130020
+        },
+        {
+          "word": "and",
+          "start_ms": 130220,
+          "end_ms": 130320
+        },
+        {
+          "word": "launches",
+          "start_ms": 130320,
+          "end_ms": 130500
+        },
+        {
+          "word": "them",
+          "start_ms": 130500,
+          "end_ms": 130800
+        },
+        {
+          "word": "out",
+          "start_ms": 130800,
+          "end_ms": 130940
+        },
+        {
+          "word": "into",
+          "start_ms": 130940,
+          "end_ms": 131140
+        },
+        {
+          "word": "the",
+          "start_ms": 131140,
+          "end_ms": 131240
+        },
+        {
+          "word": "network.",
+          "start_ms": 131240,
+          "end_ms": 131620
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Now begins the wildest leg of the trip.",
+      "start_ms": 132540,
+      "end_ms": 134700,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 132540,
+          "end_ms": 132660
+        },
+        {
+          "word": "begins",
+          "start_ms": 132660,
+          "end_ms": 132920
+        },
+        {
+          "word": "the",
+          "start_ms": 132920,
+          "end_ms": 133160
+        },
+        {
+          "word": "wildest",
+          "start_ms": 133160,
+          "end_ms": 133660
+        },
+        {
+          "word": "leg",
+          "start_ms": 133660,
+          "end_ms": 133860
+        },
+        {
+          "word": "of",
+          "start_ms": 133860,
+          "end_ms": 133980
+        },
+        {
+          "word": "the",
+          "start_ms": 134000,
+          "end_ms": 134100
+        },
+        {
+          "word": "trip.",
+          "start_ms": 134100,
+          "end_ms": 134700
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Your numbered packets race as pulses of laser light down glass fibre-optic cables—sometimes plunging beneath the Atlantic or Pacific Ocean inside armoured undersea cables barely thicker than a garden hose.",
+      "start_ms": 135080,
+      "end_ms": 146500,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 135080,
+          "end_ms": 135160
+        },
+        {
+          "word": "numbered",
+          "start_ms": 135160,
+          "end_ms": 135380
+        },
+        {
+          "word": "packets",
+          "start_ms": 135380,
+          "end_ms": 135840
+        },
+        {
+          "word": "race",
+          "start_ms": 135840,
+          "end_ms": 136220
+        },
+        {
+          "word": "as",
+          "start_ms": 136220,
+          "end_ms": 136540
+        },
+        {
+          "word": "pulses",
+          "start_ms": 136540,
+          "end_ms": 136860
+        },
+        {
+          "word": "of",
+          "start_ms": 136860,
+          "end_ms": 137180
+        },
+        {
+          "word": "laser",
+          "start_ms": 137180,
+          "end_ms": 137440
+        },
+        {
+          "word": "light",
+          "start_ms": 137440,
+          "end_ms": 137820
+        },
+        {
+          "word": "down",
+          "start_ms": 137820,
+          "end_ms": 138080
+        },
+        {
+          "word": "glass",
+          "start_ms": 138280,
+          "end_ms": 138400
+        },
+        {
+          "word": "fibre-optic",
+          "start_ms": 138530,
+          "end_ms": 139380
+        },
+        {
+          "word": "cables—sometimes",
+          "start_ms": 139380,
+          "end_ms": 140500
+        },
+        {
+          "word": "plunging",
+          "start_ms": 140500,
+          "end_ms": 141060
+        },
+        {
+          "word": "beneath",
+          "start_ms": 141060,
+          "end_ms": 141220
+        },
+        {
+          "word": "the",
+          "start_ms": 141220,
+          "end_ms": 141480
+        },
+        {
+          "word": "Atlantic",
+          "start_ms": 141480,
+          "end_ms": 141840
+        },
+        {
+          "word": "or",
+          "start_ms": 141840,
+          "end_ms": 142100
+        },
+        {
+          "word": "Pacific",
+          "start_ms": 142100,
+          "end_ms": 142360
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 142360,
+          "end_ms": 142700
+        },
+        {
+          "word": "inside",
+          "start_ms": 142700,
+          "end_ms": 143380
+        },
+        {
+          "word": "armoured",
+          "start_ms": 143380,
+          "end_ms": 143780
+        },
+        {
+          "word": "undersea",
+          "start_ms": 143780,
+          "end_ms": 144340
+        },
+        {
+          "word": "cables",
+          "start_ms": 144340,
+          "end_ms": 144720
+        },
+        {
+          "word": "barely",
+          "start_ms": 144720,
+          "end_ms": 145100
+        },
+        {
+          "word": "thicker",
+          "start_ms": 145100,
+          "end_ms": 145560
+        },
+        {
+          "word": "than",
+          "start_ms": 145740,
+          "end_ms": 145840
+        },
+        {
+          "word": "a",
+          "start_ms": 145840,
+          "end_ms": 145920
+        },
+        {
+          "word": "garden",
+          "start_ms": 145920,
+          "end_ms": 146140
+        },
+        {
+          "word": "hose.",
+          "start_ms": 146140,
+          "end_ms": 146500
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "At dozens of internet crossroads called routers, automated traffic switches check which path is clearest right this millisecond.",
+      "start_ms": 147200,
+      "end_ms": 153760,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 147200,
+          "end_ms": 147280
+        },
+        {
+          "word": "dozens",
+          "start_ms": 147280,
+          "end_ms": 147500
+        },
+        {
+          "word": "of",
+          "start_ms": 147500,
+          "end_ms": 147780
+        },
+        {
+          "word": "internet",
+          "start_ms": 147780,
+          "end_ms": 147880
+        },
+        {
+          "word": "crossroads",
+          "start_ms": 147880,
+          "end_ms": 148520
+        },
+        {
+          "word": "called",
+          "start_ms": 148520,
+          "end_ms": 148780
+        },
+        {
+          "word": "routers,",
+          "start_ms": 148780,
+          "end_ms": 149180
+        },
+        {
+          "word": "automated",
+          "start_ms": 149940,
+          "end_ms": 150120
+        },
+        {
+          "word": "traffic",
+          "start_ms": 150120,
+          "end_ms": 150520
+        },
+        {
+          "word": "switches",
+          "start_ms": 150520,
+          "end_ms": 150860
+        },
+        {
+          "word": "check",
+          "start_ms": 150860,
+          "end_ms": 151280
+        },
+        {
+          "word": "which",
+          "start_ms": 151280,
+          "end_ms": 151540
+        },
+        {
+          "word": "path",
+          "start_ms": 151540,
+          "end_ms": 151920
+        },
+        {
+          "word": "is",
+          "start_ms": 151920,
+          "end_ms": 152140
+        },
+        {
+          "word": "clearest",
+          "start_ms": 152140,
+          "end_ms": 152540
+        },
+        {
+          "word": "right",
+          "start_ms": 152540,
+          "end_ms": 152920
+        },
+        {
+          "word": "this",
+          "start_ms": 152920,
+          "end_ms": 153220
+        },
+        {
+          "word": "millisecond.",
+          "start_ms": 153220,
+          "end_ms": 153760
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "Remarkably, Packet 14 might zip through Frankfurt while Packet 15 detours through Amsterdam, both arriving milliseconds apart.",
+      "start_ms": 154600,
+      "end_ms": 161860,
+      "words": [
+        {
+          "word": "Remarkably,",
+          "start_ms": 154600,
+          "end_ms": 155160
+        },
+        {
+          "word": "Packet",
+          "start_ms": 155480,
+          "end_ms": 155640
+        },
+        {
+          "word": "14",
+          "start_ms": 155640,
+          "end_ms": 156040
+        },
+        {
+          "word": "might",
+          "start_ms": 156040,
+          "end_ms": 156340
+        },
+        {
+          "word": "zip",
+          "start_ms": 156340,
+          "end_ms": 156540
+        },
+        {
+          "word": "through",
+          "start_ms": 156540,
+          "end_ms": 156760
+        },
+        {
+          "word": "Frankfurt",
+          "start_ms": 156760,
+          "end_ms": 157020
+        },
+        {
+          "word": "while",
+          "start_ms": 157020,
+          "end_ms": 157660
+        },
+        {
+          "word": "Packet",
+          "start_ms": 157660,
+          "end_ms": 157980
+        },
+        {
+          "word": "15",
+          "start_ms": 158080,
+          "end_ms": 158400
+        },
+        {
+          "word": "detours",
+          "start_ms": 158400,
+          "end_ms": 158980
+        },
+        {
+          "word": "through",
+          "start_ms": 158980,
+          "end_ms": 159180
+        },
+        {
+          "word": "Amsterdam,",
+          "start_ms": 159180,
+          "end_ms": 159780
+        },
+        {
+          "word": "both",
+          "start_ms": 160200,
+          "end_ms": 160340
+        },
+        {
+          "word": "arriving",
+          "start_ms": 160340,
+          "end_ms": 160600
+        },
+        {
+          "word": "milliseconds",
+          "start_ms": 160600,
+          "end_ms": 160960
+        },
+        {
+          "word": "apart.",
+          "start_ms": 160960,
+          "end_ms": 161860
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Step Four unfolds at your colleague's incoming mail server in London.",
+      "start_ms": 163200,
+      "end_ms": 166400,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 163200,
+          "end_ms": 163220
+        },
+        {
+          "word": "Four",
+          "start_ms": 163200,
+          "end_ms": 163540
+        },
+        {
+          "word": "unfolds",
+          "start_ms": 163540,
+          "end_ms": 164020
+        },
+        {
+          "word": "at",
+          "start_ms": 164020,
+          "end_ms": 164340
+        },
+        {
+          "word": "your",
+          "start_ms": 164340,
+          "end_ms": 164420
+        },
+        {
+          "word": "colleague's",
+          "start_ms": 164420,
+          "end_ms": 164960
+        },
+        {
+          "word": "incoming",
+          "start_ms": 164960,
+          "end_ms": 165200
+        },
+        {
+          "word": "mail",
+          "start_ms": 165200,
+          "end_ms": 165640
+        },
+        {
+          "word": "server",
+          "start_ms": 165640,
+          "end_ms": 165920
+        },
+        {
+          "word": "in",
+          "start_ms": 165920,
+          "end_ms": 166140
+        },
+        {
+          "word": "London.",
+          "start_ms": 166140,
+          "end_ms": 166400
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "First, the server reassembles every single numbered packet back into your exact original report—requesting an instant resend if even one tiny piece got dropped along the way.",
+      "start_ms": 167160,
+      "end_ms": 176820,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 167160,
+          "end_ms": 167660
+        },
+        {
+          "word": "the",
+          "start_ms": 167920,
+          "end_ms": 168000
+        },
+        {
+          "word": "server",
+          "start_ms": 168000,
+          "end_ms": 168260
+        },
+        {
+          "word": "reassembles",
+          "start_ms": 168260,
+          "end_ms": 169020
+        },
+        {
+          "word": "every",
+          "start_ms": 169020,
+          "end_ms": 169220
+        },
+        {
+          "word": "single",
+          "start_ms": 169220,
+          "end_ms": 169780
+        },
+        {
+          "word": "numbered",
+          "start_ms": 169780,
+          "end_ms": 170100
+        },
+        {
+          "word": "packet",
+          "start_ms": 170100,
+          "end_ms": 170400
+        },
+        {
+          "word": "back",
+          "start_ms": 170400,
+          "end_ms": 170760
+        },
+        {
+          "word": "into",
+          "start_ms": 170760,
+          "end_ms": 171000
+        },
+        {
+          "word": "your",
+          "start_ms": 171000,
+          "end_ms": 171140
+        },
+        {
+          "word": "exact",
+          "start_ms": 171140,
+          "end_ms": 171400
+        },
+        {
+          "word": "original",
+          "start_ms": 171400,
+          "end_ms": 172000
+        },
+        {
+          "word": "report—requesting",
+          "start_ms": 172000,
+          "end_ms": 173320
+        },
+        {
+          "word": "an",
+          "start_ms": 173320,
+          "end_ms": 173380
+        },
+        {
+          "word": "instant",
+          "start_ms": 173380,
+          "end_ms": 173680
+        },
+        {
+          "word": "resend",
+          "start_ms": 173680,
+          "end_ms": 174260
+        },
+        {
+          "word": "if",
+          "start_ms": 174260,
+          "end_ms": 174460
+        },
+        {
+          "word": "even",
+          "start_ms": 174460,
+          "end_ms": 174580
+        },
+        {
+          "word": "one",
+          "start_ms": 174580,
+          "end_ms": 174940
+        },
+        {
+          "word": "tiny",
+          "start_ms": 174940,
+          "end_ms": 175340
+        },
+        {
+          "word": "piece",
+          "start_ms": 175340,
+          "end_ms": 175680
+        },
+        {
+          "word": "got",
+          "start_ms": 175680,
+          "end_ms": 175920
+        },
+        {
+          "word": "dropped",
+          "start_ms": 175920,
+          "end_ms": 176180
+        },
+        {
+          "word": "along",
+          "start_ms": 176180,
+          "end_ms": 176400
+        },
+        {
+          "word": "the",
+          "start_ms": 176400,
+          "end_ms": 176540
+        },
+        {
+          "word": "way.",
+          "start_ms": 176540,
+          "end_ms": 176820
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Then your email faces the toughest bouncer on the internet: the spam and security filter.",
+      "start_ms": 177720,
+      "end_ms": 182320,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 177720,
+          "end_ms": 177940
+        },
+        {
+          "word": "your",
+          "start_ms": 177940,
+          "end_ms": 178280
+        },
+        {
+          "word": "email",
+          "start_ms": 178280,
+          "end_ms": 178500
+        },
+        {
+          "word": "faces",
+          "start_ms": 178500,
+          "end_ms": 178880
+        },
+        {
+          "word": "the",
+          "start_ms": 178880,
+          "end_ms": 179100
+        },
+        {
+          "word": "toughest",
+          "start_ms": 179100,
+          "end_ms": 179400
+        },
+        {
+          "word": "bouncer",
+          "start_ms": 179400,
+          "end_ms": 179920
+        },
+        {
+          "word": "on",
+          "start_ms": 179920,
+          "end_ms": 180020
+        },
+        {
+          "word": "the",
+          "start_ms": 180020,
+          "end_ms": 180140
+        },
+        {
+          "word": "internet:",
+          "start_ms": 180140,
+          "end_ms": 180960
+        },
+        {
+          "word": "the",
+          "start_ms": 180960,
+          "end_ms": 180980
+        },
+        {
+          "word": "spam",
+          "start_ms": 180960,
+          "end_ms": 181220
+        },
+        {
+          "word": "and",
+          "start_ms": 181220,
+          "end_ms": 181560
+        },
+        {
+          "word": "security",
+          "start_ms": 181560,
+          "end_ms": 181880
+        },
+        {
+          "word": "filter.",
+          "start_ms": 181880,
+          "end_ms": 182320
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "In fractions of a second, automated checks verify hidden digital signatures—protocols with alphabet-soup names like SPF and DKIM—to confirm the message genuinely came from your mail provider rather than a scammer faking your address, scan the attached PDF for hidden malware, and judge whether the text looks like genuine correspondence or junk advertising.",
+      "start_ms": 183160,
+      "end_ms": 203760,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 183160,
+          "end_ms": 183200
+        },
+        {
+          "word": "fractions",
+          "start_ms": 183200,
+          "end_ms": 183460
+        },
+        {
+          "word": "of",
+          "start_ms": 183460,
+          "end_ms": 183860
+        },
+        {
+          "word": "a",
+          "start_ms": 183860,
+          "end_ms": 183920
+        },
+        {
+          "word": "second,",
+          "start_ms": 183920,
+          "end_ms": 184280
+        },
+        {
+          "word": "automated",
+          "start_ms": 184720,
+          "end_ms": 185000
+        },
+        {
+          "word": "checks",
+          "start_ms": 185000,
+          "end_ms": 185280
+        },
+        {
+          "word": "verify",
+          "start_ms": 185280,
+          "end_ms": 185660
+        },
+        {
+          "word": "hidden",
+          "start_ms": 185660,
+          "end_ms": 186120
+        },
+        {
+          "word": "digital",
+          "start_ms": 186120,
+          "end_ms": 186580
+        },
+        {
+          "word": "signatures—protocols",
+          "start_ms": 187440,
+          "end_ms": 188240
+        },
+        {
+          "word": "with",
+          "start_ms": 188240,
+          "end_ms": 188320
+        },
+        {
+          "word": "alphabet-soup",
+          "start_ms": 188320,
+          "end_ms": 189020
+        },
+        {
+          "word": "names",
+          "start_ms": 189020,
+          "end_ms": 189200
+        },
+        {
+          "word": "like",
+          "start_ms": 189200,
+          "end_ms": 189520
+        },
+        {
+          "word": "SPF",
+          "start_ms": 189520,
+          "end_ms": 190200
+        },
+        {
+          "word": "and",
+          "start_ms": 190200,
+          "end_ms": 190420
+        },
+        {
+          "word": "DKIM—to",
+          "start_ms": 191600,
+          "end_ms": 191700
+        },
+        {
+          "word": "confirm",
+          "start_ms": 191700,
+          "end_ms": 191920
+        },
+        {
+          "word": "the",
+          "start_ms": 191920,
+          "end_ms": 192120
+        },
+        {
+          "word": "message",
+          "start_ms": 192120,
+          "end_ms": 192400
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 192400,
+          "end_ms": 192880
+        },
+        {
+          "word": "came",
+          "start_ms": 192880,
+          "end_ms": 193260
+        },
+        {
+          "word": "from",
+          "start_ms": 193260,
+          "end_ms": 193460
+        },
+        {
+          "word": "your",
+          "start_ms": 193460,
+          "end_ms": 193680
+        },
+        {
+          "word": "mail",
+          "start_ms": 193680,
+          "end_ms": 193940
+        },
+        {
+          "word": "provider",
+          "start_ms": 193940,
+          "end_ms": 194360
+        },
+        {
+          "word": "rather",
+          "start_ms": 194360,
+          "end_ms": 194860
+        },
+        {
+          "word": "than",
+          "start_ms": 194860,
+          "end_ms": 195100
+        },
+        {
+          "word": "a",
+          "start_ms": 195100,
+          "end_ms": 195160
+        },
+        {
+          "word": "scammer",
+          "start_ms": 195160,
+          "end_ms": 195660
+        },
+        {
+          "word": "faking",
+          "start_ms": 195820,
+          "end_ms": 195980
+        },
+        {
+          "word": "your",
+          "start_ms": 195980,
+          "end_ms": 196160
+        },
+        {
+          "word": "address,",
+          "start_ms": 196160,
+          "end_ms": 196810
+        },
+        {
+          "word": "scan",
+          "start_ms": 197300,
+          "end_ms": 197360
+        },
+        {
+          "word": "the",
+          "start_ms": 197360,
+          "end_ms": 197480
+        },
+        {
+          "word": "attached",
+          "start_ms": 197480,
+          "end_ms": 197680
+        },
+        {
+          "word": "PDF",
+          "start_ms": 197680,
+          "end_ms": 198040
+        },
+        {
+          "word": "for",
+          "start_ms": 198040,
+          "end_ms": 198420
+        },
+        {
+          "word": "hidden",
+          "start_ms": 198420,
+          "end_ms": 198580
+        },
+        {
+          "word": "malware,",
+          "start_ms": 198580,
+          "end_ms": 199080
+        },
+        {
+          "word": "and",
+          "start_ms": 199640,
+          "end_ms": 199700
+        },
+        {
+          "word": "judge",
+          "start_ms": 199700,
+          "end_ms": 199880
+        },
+        {
+          "word": "whether",
+          "start_ms": 199880,
+          "end_ms": 200180
+        },
+        {
+          "word": "the",
+          "start_ms": 200180,
+          "end_ms": 200360
+        },
+        {
+          "word": "text",
+          "start_ms": 200360,
+          "end_ms": 200560
+        },
+        {
+          "word": "looks",
+          "start_ms": 200560,
+          "end_ms": 200800
+        },
+        {
+          "word": "like",
+          "start_ms": 200800,
+          "end_ms": 201020
+        },
+        {
+          "word": "genuine",
+          "start_ms": 201020,
+          "end_ms": 201440
+        },
+        {
+          "word": "correspondence",
+          "start_ms": 201440,
+          "end_ms": 201940
+        },
+        {
+          "word": "or",
+          "start_ms": 201940,
+          "end_ms": 202720
+        },
+        {
+          "word": "junk",
+          "start_ms": 202720,
+          "end_ms": 202980
+        },
+        {
+          "word": "advertising.",
+          "start_ms": 202980,
+          "end_ms": 203760
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Passing inspection, your email finally lands inside your colleague's personal mailbox storage on the server—waiting for Step Five.",
+      "start_ms": 204740,
+      "end_ms": 211770,
+      "words": [
+        {
+          "word": "Passing",
+          "start_ms": 204740,
+          "end_ms": 204840
+        },
+        {
+          "word": "inspection,",
+          "start_ms": 204840,
+          "end_ms": 205520
+        },
+        {
+          "word": "your",
+          "start_ms": 205820,
+          "end_ms": 205840
+        },
+        {
+          "word": "email",
+          "start_ms": 205820,
+          "end_ms": 206140
+        },
+        {
+          "word": "finally",
+          "start_ms": 206140,
+          "end_ms": 206500
+        },
+        {
+          "word": "lands",
+          "start_ms": 206500,
+          "end_ms": 206920
+        },
+        {
+          "word": "inside",
+          "start_ms": 206920,
+          "end_ms": 207180
+        },
+        {
+          "word": "your",
+          "start_ms": 207180,
+          "end_ms": 207400
+        },
+        {
+          "word": "colleague's",
+          "start_ms": 207400,
+          "end_ms": 207840
+        },
+        {
+          "word": "personal",
+          "start_ms": 207960,
+          "end_ms": 208060
+        },
+        {
+          "word": "mailbox",
+          "start_ms": 208060,
+          "end_ms": 208540
+        },
+        {
+          "word": "storage",
+          "start_ms": 208540,
+          "end_ms": 209000
+        },
+        {
+          "word": "on",
+          "start_ms": 209000,
+          "end_ms": 209180
+        },
+        {
+          "word": "the",
+          "start_ms": 209180,
+          "end_ms": 209280
+        },
+        {
+          "word": "server—waiting",
+          "start_ms": 209280,
+          "end_ms": 210320
+        },
+        {
+          "word": "for",
+          "start_ms": 210320,
+          "end_ms": 210460
+        },
+        {
+          "word": "Step",
+          "start_ms": 210460,
+          "end_ms": 210620
+        },
+        {
+          "word": "Five.",
+          "start_ms": 210620,
+          "end_ms": 211770
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "Whenever their phone or laptop checks in using a modern syncing rule called IMAP, the device downloads a clean copy while keeping the master copy safely synchronised across all their screens.",
+      "start_ms": 211820,
+      "end_ms": 221800,
+      "words": [
+        {
+          "word": "Whenever",
+          "start_ms": 211820,
+          "end_ms": 211840
+        },
+        {
+          "word": "their",
+          "start_ms": 211840,
+          "end_ms": 212060
+        },
+        {
+          "word": "phone",
+          "start_ms": 212060,
+          "end_ms": 212320
+        },
+        {
+          "word": "or",
+          "start_ms": 212320,
+          "end_ms": 212460
+        },
+        {
+          "word": "laptop",
+          "start_ms": 212460,
+          "end_ms": 212700
+        },
+        {
+          "word": "checks",
+          "start_ms": 212700,
+          "end_ms": 213080
+        },
+        {
+          "word": "in",
+          "start_ms": 213080,
+          "end_ms": 213420
+        },
+        {
+          "word": "using",
+          "start_ms": 213420,
+          "end_ms": 213820
+        },
+        {
+          "word": "a",
+          "start_ms": 213820,
+          "end_ms": 214000
+        },
+        {
+          "word": "modern",
+          "start_ms": 214000,
+          "end_ms": 214280
+        },
+        {
+          "word": "syncing",
+          "start_ms": 214280,
+          "end_ms": 214720
+        },
+        {
+          "word": "rule",
+          "start_ms": 214720,
+          "end_ms": 214960
+        },
+        {
+          "word": "called",
+          "start_ms": 214960,
+          "end_ms": 215180
+        },
+        {
+          "word": "IMAP,",
+          "start_ms": 215180,
+          "end_ms": 215680
+        },
+        {
+          "word": "the",
+          "start_ms": 216100,
+          "end_ms": 216200
+        },
+        {
+          "word": "device",
+          "start_ms": 216200,
+          "end_ms": 216420
+        },
+        {
+          "word": "downloads",
+          "start_ms": 216420,
+          "end_ms": 216900
+        },
+        {
+          "word": "a",
+          "start_ms": 216900,
+          "end_ms": 217160
+        },
+        {
+          "word": "clean",
+          "start_ms": 217160,
+          "end_ms": 217340
+        },
+        {
+          "word": "copy",
+          "start_ms": 217340,
+          "end_ms": 217740
+        },
+        {
+          "word": "while",
+          "start_ms": 217740,
+          "end_ms": 218180
+        },
+        {
+          "word": "keeping",
+          "start_ms": 218180,
+          "end_ms": 218360
+        },
+        {
+          "word": "the",
+          "start_ms": 218360,
+          "end_ms": 218560
+        },
+        {
+          "word": "master",
+          "start_ms": 218560,
+          "end_ms": 218820
+        },
+        {
+          "word": "copy",
+          "start_ms": 218820,
+          "end_ms": 219220
+        },
+        {
+          "word": "safely",
+          "start_ms": 219220,
+          "end_ms": 219640
+        },
+        {
+          "word": "synchronised",
+          "start_ms": 219640,
+          "end_ms": 220460
+        },
+        {
+          "word": "across",
+          "start_ms": 220520,
+          "end_ms": 220620
+        },
+        {
+          "word": "all",
+          "start_ms": 220620,
+          "end_ms": 220980
+        },
+        {
+          "word": "their",
+          "start_ms": 220980,
+          "end_ms": 221180
+        },
+        {
+          "word": "screens.",
+          "start_ms": 221180,
+          "end_ms": 221800
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 9,
+      "text": "Read it on a subway phone, and it instantly marks itself 'read' on their office desktop too.",
+      "start_ms": 222180,
+      "end_ms": 226740,
+      "words": [
+        {
+          "word": "Read",
+          "start_ms": 222180,
+          "end_ms": 222280
+        },
+        {
+          "word": "it",
+          "start_ms": 222280,
+          "end_ms": 222420
+        },
+        {
+          "word": "on",
+          "start_ms": 222420,
+          "end_ms": 222520
+        },
+        {
+          "word": "a",
+          "start_ms": 222520,
+          "end_ms": 222640
+        },
+        {
+          "word": "subway",
+          "start_ms": 222640,
+          "end_ms": 222800
+        },
+        {
+          "word": "phone,",
+          "start_ms": 222800,
+          "end_ms": 223150
+        },
+        {
+          "word": "and",
+          "start_ms": 223720,
+          "end_ms": 223740
+        },
+        {
+          "word": "it",
+          "start_ms": 223720,
+          "end_ms": 223780
+        },
+        {
+          "word": "instantly",
+          "start_ms": 223780,
+          "end_ms": 224140
+        },
+        {
+          "word": "marks",
+          "start_ms": 224140,
+          "end_ms": 224460
+        },
+        {
+          "word": "itself",
+          "start_ms": 224460,
+          "end_ms": 224820
+        },
+        {
+          "word": "'read'",
+          "start_ms": 224820,
+          "end_ms": 225160
+        },
+        {
+          "word": "on",
+          "start_ms": 225560,
+          "end_ms": 225580
+        },
+        {
+          "word": "their",
+          "start_ms": 225560,
+          "end_ms": 225660
+        },
+        {
+          "word": "office",
+          "start_ms": 225660,
+          "end_ms": 225900
+        },
+        {
+          "word": "desktop",
+          "start_ms": 225900,
+          "end_ms": 226140
+        },
+        {
+          "word": "too.",
+          "start_ms": 226140,
+          "end_ms": 226740
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Even when something goes wrong—say, you mistyped one letter in the recipient's domain name—the system doesn't silently toss your letter into a black hole.",
+      "start_ms": 227500,
+      "end_ms": 236440,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 227500,
+          "end_ms": 227520
+        },
+        {
+          "word": "when",
+          "start_ms": 227500,
+          "end_ms": 227680
+        },
+        {
+          "word": "something",
+          "start_ms": 227680,
+          "end_ms": 228020
+        },
+        {
+          "word": "goes",
+          "start_ms": 228020,
+          "end_ms": 228180
+        },
+        {
+          "word": "wrong—say,",
+          "start_ms": 228180,
+          "end_ms": 229540
+        },
+        {
+          "word": "you",
+          "start_ms": 229540,
+          "end_ms": 229560
+        },
+        {
+          "word": "mistyped",
+          "start_ms": 230180,
+          "end_ms": 230280
+        },
+        {
+          "word": "one",
+          "start_ms": 230280,
+          "end_ms": 230420
+        },
+        {
+          "word": "letter",
+          "start_ms": 230420,
+          "end_ms": 230740
+        },
+        {
+          "word": "in",
+          "start_ms": 230740,
+          "end_ms": 231120
+        },
+        {
+          "word": "the",
+          "start_ms": 231120,
+          "end_ms": 231240
+        },
+        {
+          "word": "recipient's",
+          "start_ms": 231240,
+          "end_ms": 231860
+        },
+        {
+          "word": "domain",
+          "start_ms": 231900,
+          "end_ms": 232100
+        },
+        {
+          "word": "name—the",
+          "start_ms": 233040,
+          "end_ms": 233140
+        },
+        {
+          "word": "system",
+          "start_ms": 233140,
+          "end_ms": 233360
+        },
+        {
+          "word": "doesn't",
+          "start_ms": 233360,
+          "end_ms": 233860
+        },
+        {
+          "word": "silently",
+          "start_ms": 233860,
+          "end_ms": 234320
+        },
+        {
+          "word": "toss",
+          "start_ms": 234320,
+          "end_ms": 235000
+        },
+        {
+          "word": "your",
+          "start_ms": 235000,
+          "end_ms": 235260
+        },
+        {
+          "word": "letter",
+          "start_ms": 235260,
+          "end_ms": 235480
+        },
+        {
+          "word": "into",
+          "start_ms": 235480,
+          "end_ms": 235720
+        },
+        {
+          "word": "a",
+          "start_ms": 235720,
+          "end_ms": 235820
+        },
+        {
+          "word": "black",
+          "start_ms": 235820,
+          "end_ms": 235980
+        },
+        {
+          "word": "hole.",
+          "start_ms": 235980,
+          "end_ms": 236440
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 10,
+      "text": "The outgoing server notices nobody answers at that address and sends a polite 'bounce-back' notice right back to your inbox explaining why delivery failed.",
+      "start_ms": 237040,
+      "end_ms": 245170,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 237040,
+          "end_ms": 237140
+        },
+        {
+          "word": "outgoing",
+          "start_ms": 237140,
+          "end_ms": 237280
+        },
+        {
+          "word": "server",
+          "start_ms": 237280,
+          "end_ms": 237780
+        },
+        {
+          "word": "notices",
+          "start_ms": 237780,
+          "end_ms": 238260
+        },
+        {
+          "word": "nobody",
+          "start_ms": 238260,
+          "end_ms": 238560
+        },
+        {
+          "word": "answers",
+          "start_ms": 238560,
+          "end_ms": 239000
+        },
+        {
+          "word": "at",
+          "start_ms": 239000,
+          "end_ms": 239240
+        },
+        {
+          "word": "that",
+          "start_ms": 239240,
+          "end_ms": 239340
+        },
+        {
+          "word": "address",
+          "start_ms": 239340,
+          "end_ms": 239740
+        },
+        {
+          "word": "and",
+          "start_ms": 239780,
+          "end_ms": 240240
+        },
+        {
+          "word": "sends",
+          "start_ms": 240240,
+          "end_ms": 240420
+        },
+        {
+          "word": "a",
+          "start_ms": 240420,
+          "end_ms": 240560
+        },
+        {
+          "word": "polite",
+          "start_ms": 240560,
+          "end_ms": 240780
+        },
+        {
+          "word": "'bounce-back'",
+          "start_ms": 240780,
+          "end_ms": 241620
+        },
+        {
+          "word": "notice",
+          "start_ms": 241760,
+          "end_ms": 241900
+        },
+        {
+          "word": "right",
+          "start_ms": 241900,
+          "end_ms": 242160
+        },
+        {
+          "word": "back",
+          "start_ms": 242160,
+          "end_ms": 242460
+        },
+        {
+          "word": "to",
+          "start_ms": 242480,
+          "end_ms": 242580
+        },
+        {
+          "word": "your",
+          "start_ms": 242580,
+          "end_ms": 242660
+        },
+        {
+          "word": "inbox",
+          "start_ms": 242660,
+          "end_ms": 242940
+        },
+        {
+          "word": "explaining",
+          "start_ms": 242940,
+          "end_ms": 243760
+        },
+        {
+          "word": "why",
+          "start_ms": 243760,
+          "end_ms": 244160
+        },
+        {
+          "word": "delivery",
+          "start_ms": 244160,
+          "end_ms": 244420
+        },
+        {
+          "word": "failed.",
+          "start_ms": 244420,
+          "end_ms": 245170
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 11,
+      "text": "Next time you tap Send and groan because an attachment took five seconds instead of two, picture those laser pulses racing beneath dark oceans, dodging busy routers, passing security checks, and stitching themselves back together on another continent—all before your coffee even cools.",
+      "start_ms": 246220,
+      "end_ms": 263420,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 246220,
+          "end_ms": 246260
+        },
+        {
+          "word": "time",
+          "start_ms": 246260,
+          "end_ms": 246520
+        },
+        {
+          "word": "you",
+          "start_ms": 246520,
+          "end_ms": 246600
+        },
+        {
+          "word": "tap",
+          "start_ms": 246600,
+          "end_ms": 246780
+        },
+        {
+          "word": "Send",
+          "start_ms": 246780,
+          "end_ms": 247160
+        },
+        {
+          "word": "and",
+          "start_ms": 247160,
+          "end_ms": 247800
+        },
+        {
+          "word": "groan",
+          "start_ms": 247800,
+          "end_ms": 248240
+        },
+        {
+          "word": "because",
+          "start_ms": 248240,
+          "end_ms": 248480
+        },
+        {
+          "word": "an",
+          "start_ms": 248480,
+          "end_ms": 248660
+        },
+        {
+          "word": "attachment",
+          "start_ms": 248660,
+          "end_ms": 249000
+        },
+        {
+          "word": "took",
+          "start_ms": 249000,
+          "end_ms": 249340
+        },
+        {
+          "word": "five",
+          "start_ms": 249340,
+          "end_ms": 249700
+        },
+        {
+          "word": "seconds",
+          "start_ms": 249700,
+          "end_ms": 250160
+        },
+        {
+          "word": "instead",
+          "start_ms": 250180,
+          "end_ms": 250480
+        },
+        {
+          "word": "of",
+          "start_ms": 250540,
+          "end_ms": 250640
+        },
+        {
+          "word": "two,",
+          "start_ms": 250640,
+          "end_ms": 251490
+        },
+        {
+          "word": "picture",
+          "start_ms": 251940,
+          "end_ms": 251980
+        },
+        {
+          "word": "those",
+          "start_ms": 251980,
+          "end_ms": 252200
+        },
+        {
+          "word": "laser",
+          "start_ms": 252200,
+          "end_ms": 252500
+        },
+        {
+          "word": "pulses",
+          "start_ms": 252500,
+          "end_ms": 253040
+        },
+        {
+          "word": "racing",
+          "start_ms": 253040,
+          "end_ms": 253400
+        },
+        {
+          "word": "beneath",
+          "start_ms": 253400,
+          "end_ms": 253920
+        },
+        {
+          "word": "dark",
+          "start_ms": 253920,
+          "end_ms": 254220
+        },
+        {
+          "word": "oceans,",
+          "start_ms": 254220,
+          "end_ms": 254700
+        },
+        {
+          "word": "dodging",
+          "start_ms": 255300,
+          "end_ms": 255620
+        },
+        {
+          "word": "busy",
+          "start_ms": 255620,
+          "end_ms": 255860
+        },
+        {
+          "word": "routers,",
+          "start_ms": 255860,
+          "end_ms": 256600
+        },
+        {
+          "word": "passing",
+          "start_ms": 256720,
+          "end_ms": 256960
+        },
+        {
+          "word": "security",
+          "start_ms": 256960,
+          "end_ms": 257300
+        },
+        {
+          "word": "checks,",
+          "start_ms": 257300,
+          "end_ms": 257780
+        },
+        {
+          "word": "and",
+          "start_ms": 258260,
+          "end_ms": 258360
+        },
+        {
+          "word": "stitching",
+          "start_ms": 258360,
+          "end_ms": 258740
+        },
+        {
+          "word": "themselves",
+          "start_ms": 258820,
+          "end_ms": 259220
+        },
+        {
+          "word": "back",
+          "start_ms": 259220,
+          "end_ms": 259660
+        },
+        {
+          "word": "together",
+          "start_ms": 259660,
+          "end_ms": 260120
+        },
+        {
+          "word": "on",
+          "start_ms": 260120,
+          "end_ms": 260420
+        },
+        {
+          "word": "another",
+          "start_ms": 260420,
+          "end_ms": 260620
+        },
+        {
+          "word": "continent—all",
+          "start_ms": 261200,
+          "end_ms": 262000
+        },
+        {
+          "word": "before",
+          "start_ms": 262140,
+          "end_ms": 262240
+        },
+        {
+          "word": "your",
+          "start_ms": 262240,
+          "end_ms": 262460
+        },
+        {
+          "word": "coffee",
+          "start_ms": 262460,
+          "end_ms": 262760
+        },
+        {
+          "word": "even",
+          "start_ms": 262760,
+          "end_ms": 263100
+        },
+        {
+          "word": "cools.",
+          "start_ms": 263100,
+          "end_ms": 263420
+        }
+      ]
+    }
+  ]
+}

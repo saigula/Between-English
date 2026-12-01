@@ -1,0 +1,1989 @@
+{
+  "article_id": "C09-20",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "8b77fdcde7dc24de8e6757cc5f030548fb9d904d103ab208b8dba0903d139936",
+  "duration_ms": 146340,
+  "input_lufs": -19.68,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Player in the Big Band",
+      "start_ms": 80,
+      "end_ms": 1580,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 80,
+          "end_ms": 100
+        },
+        {
+          "word": "Player",
+          "start_ms": 100,
+          "end_ms": 440
+        },
+        {
+          "word": "in",
+          "start_ms": 440,
+          "end_ms": 900
+        },
+        {
+          "word": "the",
+          "start_ms": 900,
+          "end_ms": 1020
+        },
+        {
+          "word": "Big",
+          "start_ms": 1020,
+          "end_ms": 1240
+        },
+        {
+          "word": "Band",
+          "start_ms": 1240,
+          "end_ms": 1580
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In the ancient Chinese classic Han Feizi, a king of the state of Qi falls deeply in love with the rich, haunting sound of the yu—a large reed mouth organ played by blowing steadily through a bundle of bamboo pipes.",
+      "start_ms": 3240,
+      "end_ms": 18160,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 3240,
+          "end_ms": 3340
+        },
+        {
+          "word": "the",
+          "start_ms": 3340,
+          "end_ms": 3460
+        },
+        {
+          "word": "ancient",
+          "start_ms": 3460,
+          "end_ms": 3740
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 3740,
+          "end_ms": 4320
+        },
+        {
+          "word": "classic",
+          "start_ms": 4320,
+          "end_ms": 4780
+        },
+        {
+          "word": "Han",
+          "start_ms": 4780,
+          "end_ms": 5340
+        },
+        {
+          "word": "Feizi,",
+          "start_ms": 5340,
+          "end_ms": 5980
+        },
+        {
+          "word": "a",
+          "start_ms": 6480,
+          "end_ms": 6500
+        },
+        {
+          "word": "king",
+          "start_ms": 6480,
+          "end_ms": 6720
+        },
+        {
+          "word": "of",
+          "start_ms": 6720,
+          "end_ms": 7100
+        },
+        {
+          "word": "the",
+          "start_ms": 7100,
+          "end_ms": 7200
+        },
+        {
+          "word": "state",
+          "start_ms": 7320,
+          "end_ms": 7420
+        },
+        {
+          "word": "of",
+          "start_ms": 7420,
+          "end_ms": 7560
+        },
+        {
+          "word": "Qi",
+          "start_ms": 7680,
+          "end_ms": 7780
+        },
+        {
+          "word": "falls",
+          "start_ms": 7780,
+          "end_ms": 8320
+        },
+        {
+          "word": "deeply",
+          "start_ms": 8320,
+          "end_ms": 8740
+        },
+        {
+          "word": "in",
+          "start_ms": 8740,
+          "end_ms": 9220
+        },
+        {
+          "word": "love",
+          "start_ms": 9220,
+          "end_ms": 9460
+        },
+        {
+          "word": "with",
+          "start_ms": 9460,
+          "end_ms": 9680
+        },
+        {
+          "word": "the",
+          "start_ms": 9680,
+          "end_ms": 9800
+        },
+        {
+          "word": "rich,",
+          "start_ms": 9800,
+          "end_ms": 10400
+        },
+        {
+          "word": "haunting",
+          "start_ms": 10660,
+          "end_ms": 10780
+        },
+        {
+          "word": "sound",
+          "start_ms": 10780,
+          "end_ms": 11220
+        },
+        {
+          "word": "of",
+          "start_ms": 11220,
+          "end_ms": 11520
+        },
+        {
+          "word": "the",
+          "start_ms": 11520,
+          "end_ms": 11660
+        },
+        {
+          "word": "yu—a",
+          "start_ms": 11660,
+          "end_ms": 12640
+        },
+        {
+          "word": "large",
+          "start_ms": 12640,
+          "end_ms": 12940
+        },
+        {
+          "word": "reed",
+          "start_ms": 12940,
+          "end_ms": 13420
+        },
+        {
+          "word": "mouth",
+          "start_ms": 13420,
+          "end_ms": 13620
+        },
+        {
+          "word": "organ",
+          "start_ms": 13620,
+          "end_ms": 13900
+        },
+        {
+          "word": "played",
+          "start_ms": 13900,
+          "end_ms": 14650
+        },
+        {
+          "word": "by",
+          "start_ms": 14660,
+          "end_ms": 14940
+        },
+        {
+          "word": "blowing",
+          "start_ms": 14940,
+          "end_ms": 15240
+        },
+        {
+          "word": "steadily",
+          "start_ms": 15240,
+          "end_ms": 15880
+        },
+        {
+          "word": "through",
+          "start_ms": 15880,
+          "end_ms": 16400
+        },
+        {
+          "word": "a",
+          "start_ms": 16400,
+          "end_ms": 16540
+        },
+        {
+          "word": "bundle",
+          "start_ms": 16540,
+          "end_ms": 16880
+        },
+        {
+          "word": "of",
+          "start_ms": 16880,
+          "end_ms": 17260
+        },
+        {
+          "word": "bamboo",
+          "start_ms": 17260,
+          "end_ms": 17460
+        },
+        {
+          "word": "pipes.",
+          "start_ms": 17460,
+          "end_ms": 18160
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "King Xuan did not enjoy quiet solos; he loved grand spectacles, insisting on a royal orchestra of three hundred yu players performing together in one booming wall of sound.",
+      "start_ms": 19020,
+      "end_ms": 31040,
+      "words": [
+        {
+          "word": "King",
+          "start_ms": 19020,
+          "end_ms": 19120
+        },
+        {
+          "word": "Xuan",
+          "start_ms": 19120,
+          "end_ms": 19360
+        },
+        {
+          "word": "did",
+          "start_ms": 19360,
+          "end_ms": 19720
+        },
+        {
+          "word": "not",
+          "start_ms": 19720,
+          "end_ms": 19920
+        },
+        {
+          "word": "enjoy",
+          "start_ms": 19920,
+          "end_ms": 20280
+        },
+        {
+          "word": "quiet",
+          "start_ms": 20280,
+          "end_ms": 20620
+        },
+        {
+          "word": "solos;",
+          "start_ms": 20620,
+          "end_ms": 21840
+        },
+        {
+          "word": "he",
+          "start_ms": 21840,
+          "end_ms": 21860
+        },
+        {
+          "word": "loved",
+          "start_ms": 21860,
+          "end_ms": 22080
+        },
+        {
+          "word": "grand",
+          "start_ms": 22080,
+          "end_ms": 22320
+        },
+        {
+          "word": "spectacles,",
+          "start_ms": 22320,
+          "end_ms": 22920
+        },
+        {
+          "word": "insisting",
+          "start_ms": 23660,
+          "end_ms": 23920
+        },
+        {
+          "word": "on",
+          "start_ms": 23920,
+          "end_ms": 24480
+        },
+        {
+          "word": "a",
+          "start_ms": 24480,
+          "end_ms": 24560
+        },
+        {
+          "word": "royal",
+          "start_ms": 24560,
+          "end_ms": 24840
+        },
+        {
+          "word": "orchestra",
+          "start_ms": 24840,
+          "end_ms": 25300
+        },
+        {
+          "word": "of",
+          "start_ms": 25300,
+          "end_ms": 25820
+        },
+        {
+          "word": "three",
+          "start_ms": 26060,
+          "end_ms": 26160
+        },
+        {
+          "word": "hundred",
+          "start_ms": 26160,
+          "end_ms": 26660
+        },
+        {
+          "word": "yu",
+          "start_ms": 26660,
+          "end_ms": 26920
+        },
+        {
+          "word": "players",
+          "start_ms": 26920,
+          "end_ms": 27260
+        },
+        {
+          "word": "performing",
+          "start_ms": 27260,
+          "end_ms": 27960
+        },
+        {
+          "word": "together",
+          "start_ms": 27960,
+          "end_ms": 28420
+        },
+        {
+          "word": "in",
+          "start_ms": 28420,
+          "end_ms": 28760
+        },
+        {
+          "word": "one",
+          "start_ms": 28760,
+          "end_ms": 28960
+        },
+        {
+          "word": "booming",
+          "start_ms": 28960,
+          "end_ms": 29460
+        },
+        {
+          "word": "wall",
+          "start_ms": 29460,
+          "end_ms": 29860
+        },
+        {
+          "word": "of",
+          "start_ms": 29980,
+          "end_ms": 30040
+        },
+        {
+          "word": "sound.",
+          "start_ms": 30040,
+          "end_ms": 31040
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Word of the king's generous pay spread quickly across Qi, and a clever idler named Master Nanguo saw his golden opening.",
+      "start_ms": 31960,
+      "end_ms": 39800,
+      "words": [
+        {
+          "word": "Word",
+          "start_ms": 31960,
+          "end_ms": 32000
+        },
+        {
+          "word": "of",
+          "start_ms": 32000,
+          "end_ms": 32320
+        },
+        {
+          "word": "the",
+          "start_ms": 32320,
+          "end_ms": 32440
+        },
+        {
+          "word": "king's",
+          "start_ms": 32440,
+          "end_ms": 32800
+        },
+        {
+          "word": "generous",
+          "start_ms": 32800,
+          "end_ms": 33100
+        },
+        {
+          "word": "pay",
+          "start_ms": 33100,
+          "end_ms": 33460
+        },
+        {
+          "word": "spread",
+          "start_ms": 33460,
+          "end_ms": 33720
+        },
+        {
+          "word": "quickly",
+          "start_ms": 33720,
+          "end_ms": 34320
+        },
+        {
+          "word": "across",
+          "start_ms": 34320,
+          "end_ms": 34840
+        },
+        {
+          "word": "Qi,",
+          "start_ms": 34840,
+          "end_ms": 35280
+        },
+        {
+          "word": "and",
+          "start_ms": 35860,
+          "end_ms": 35940
+        },
+        {
+          "word": "a",
+          "start_ms": 35940,
+          "end_ms": 36040
+        },
+        {
+          "word": "clever",
+          "start_ms": 36040,
+          "end_ms": 36260
+        },
+        {
+          "word": "idler",
+          "start_ms": 36260,
+          "end_ms": 36940
+        },
+        {
+          "word": "named",
+          "start_ms": 36940,
+          "end_ms": 37300
+        },
+        {
+          "word": "Master",
+          "start_ms": 37300,
+          "end_ms": 37860
+        },
+        {
+          "word": "Nanguo",
+          "start_ms": 37880,
+          "end_ms": 38440
+        },
+        {
+          "word": "saw",
+          "start_ms": 38440,
+          "end_ms": 38900
+        },
+        {
+          "word": "his",
+          "start_ms": 38900,
+          "end_ms": 39120
+        },
+        {
+          "word": "golden",
+          "start_ms": 39120,
+          "end_ms": 39340
+        },
+        {
+          "word": "opening.",
+          "start_ms": 39340,
+          "end_ms": 39800
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "There was just one minor snag: Master Nanguo could not play a single note on the yu.",
+      "start_ms": 40640,
+      "end_ms": 46080,
+      "words": [
+        {
+          "word": "There",
+          "start_ms": 40640,
+          "end_ms": 40740
+        },
+        {
+          "word": "was",
+          "start_ms": 40740,
+          "end_ms": 40860
+        },
+        {
+          "word": "just",
+          "start_ms": 40860,
+          "end_ms": 41100
+        },
+        {
+          "word": "one",
+          "start_ms": 41100,
+          "end_ms": 41460
+        },
+        {
+          "word": "minor",
+          "start_ms": 41460,
+          "end_ms": 41840
+        },
+        {
+          "word": "snag:",
+          "start_ms": 41840,
+          "end_ms": 43280
+        },
+        {
+          "word": "Master",
+          "start_ms": 43280,
+          "end_ms": 43300
+        },
+        {
+          "word": "Nanguo",
+          "start_ms": 43280,
+          "end_ms": 43740
+        },
+        {
+          "word": "could",
+          "start_ms": 43740,
+          "end_ms": 43960
+        },
+        {
+          "word": "not",
+          "start_ms": 43960,
+          "end_ms": 44200
+        },
+        {
+          "word": "play",
+          "start_ms": 44200,
+          "end_ms": 44460
+        },
+        {
+          "word": "a",
+          "start_ms": 44460,
+          "end_ms": 44720
+        },
+        {
+          "word": "single",
+          "start_ms": 44720,
+          "end_ms": 44960
+        },
+        {
+          "word": "note",
+          "start_ms": 44960,
+          "end_ms": 45440
+        },
+        {
+          "word": "on",
+          "start_ms": 45600,
+          "end_ms": 45700
+        },
+        {
+          "word": "the",
+          "start_ms": 45700,
+          "end_ms": 45820
+        },
+        {
+          "word": "yu.",
+          "start_ms": 45820,
+          "end_ms": 46080
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Undeterred, he applied to join the royal ensemble, slipped neatly into the middle row among two hundred and ninety-nine genuine musicians, lifted his pipes to his lips, swayed his shoulders in passionate rhythm, and puffed out his cheeks without producing a whisper of sound.",
+      "start_ms": 46940,
+      "end_ms": 63260,
+      "words": [
+        {
+          "word": "Undeterred,",
+          "start_ms": 46940,
+          "end_ms": 47460
+        },
+        {
+          "word": "he",
+          "start_ms": 47820,
+          "end_ms": 47840
+        },
+        {
+          "word": "applied",
+          "start_ms": 47840,
+          "end_ms": 48040
+        },
+        {
+          "word": "to",
+          "start_ms": 48040,
+          "end_ms": 48240
+        },
+        {
+          "word": "join",
+          "start_ms": 48240,
+          "end_ms": 48460
+        },
+        {
+          "word": "the",
+          "start_ms": 48460,
+          "end_ms": 48600
+        },
+        {
+          "word": "royal",
+          "start_ms": 48600,
+          "end_ms": 48720
+        },
+        {
+          "word": "ensemble,",
+          "start_ms": 48720,
+          "end_ms": 49220
+        },
+        {
+          "word": "slipped",
+          "start_ms": 50060,
+          "end_ms": 50080
+        },
+        {
+          "word": "neatly",
+          "start_ms": 50080,
+          "end_ms": 50340
+        },
+        {
+          "word": "into",
+          "start_ms": 50340,
+          "end_ms": 50900
+        },
+        {
+          "word": "the",
+          "start_ms": 50900,
+          "end_ms": 51040
+        },
+        {
+          "word": "middle",
+          "start_ms": 51040,
+          "end_ms": 51240
+        },
+        {
+          "word": "row",
+          "start_ms": 51240,
+          "end_ms": 51500
+        },
+        {
+          "word": "among",
+          "start_ms": 51500,
+          "end_ms": 51800
+        },
+        {
+          "word": "two",
+          "start_ms": 51800,
+          "end_ms": 52160
+        },
+        {
+          "word": "hundred",
+          "start_ms": 52160,
+          "end_ms": 52560
+        },
+        {
+          "word": "and",
+          "start_ms": 52560,
+          "end_ms": 52760
+        },
+        {
+          "word": "ninety-nine",
+          "start_ms": 52760,
+          "end_ms": 53900
+        },
+        {
+          "word": "genuine",
+          "start_ms": 53900,
+          "end_ms": 53920
+        },
+        {
+          "word": "musicians,",
+          "start_ms": 53900,
+          "end_ms": 54800
+        },
+        {
+          "word": "lifted",
+          "start_ms": 55200,
+          "end_ms": 55540
+        },
+        {
+          "word": "his",
+          "start_ms": 55540,
+          "end_ms": 55800
+        },
+        {
+          "word": "pipes",
+          "start_ms": 55800,
+          "end_ms": 56040
+        },
+        {
+          "word": "to",
+          "start_ms": 56040,
+          "end_ms": 56340
+        },
+        {
+          "word": "his",
+          "start_ms": 56340,
+          "end_ms": 56440
+        },
+        {
+          "word": "lips,",
+          "start_ms": 56440,
+          "end_ms": 57190
+        },
+        {
+          "word": "swayed",
+          "start_ms": 57320,
+          "end_ms": 57500
+        },
+        {
+          "word": "his",
+          "start_ms": 57500,
+          "end_ms": 57860
+        },
+        {
+          "word": "shoulders",
+          "start_ms": 57860,
+          "end_ms": 58220
+        },
+        {
+          "word": "in",
+          "start_ms": 58220,
+          "end_ms": 58520
+        },
+        {
+          "word": "passionate",
+          "start_ms": 58680,
+          "end_ms": 58980
+        },
+        {
+          "word": "rhythm,",
+          "start_ms": 58980,
+          "end_ms": 59500
+        },
+        {
+          "word": "and",
+          "start_ms": 59940,
+          "end_ms": 59960
+        },
+        {
+          "word": "puffed",
+          "start_ms": 60000,
+          "end_ms": 60260
+        },
+        {
+          "word": "out",
+          "start_ms": 60260,
+          "end_ms": 60420
+        },
+        {
+          "word": "his",
+          "start_ms": 60420,
+          "end_ms": 60540
+        },
+        {
+          "word": "cheeks",
+          "start_ms": 60540,
+          "end_ms": 60780
+        },
+        {
+          "word": "without",
+          "start_ms": 60780,
+          "end_ms": 61280
+        },
+        {
+          "word": "producing",
+          "start_ms": 61280,
+          "end_ms": 61900
+        },
+        {
+          "word": "a",
+          "start_ms": 61900,
+          "end_ms": 62340
+        },
+        {
+          "word": "whisper",
+          "start_ms": 62340,
+          "end_ms": 62540
+        },
+        {
+          "word": "of",
+          "start_ms": 62540,
+          "end_ms": 62820
+        },
+        {
+          "word": "sound.",
+          "start_ms": 62820,
+          "end_ms": 63260
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Inside a roaring chorus of three hundred pipes, who could possibly hear one silent instrument?",
+      "start_ms": 64220,
+      "end_ms": 69260,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 64220,
+          "end_ms": 64300
+        },
+        {
+          "word": "a",
+          "start_ms": 64300,
+          "end_ms": 64580
+        },
+        {
+          "word": "roaring",
+          "start_ms": 64580,
+          "end_ms": 64860
+        },
+        {
+          "word": "chorus",
+          "start_ms": 64860,
+          "end_ms": 65240
+        },
+        {
+          "word": "of",
+          "start_ms": 65240,
+          "end_ms": 65520
+        },
+        {
+          "word": "three",
+          "start_ms": 65520,
+          "end_ms": 65700
+        },
+        {
+          "word": "hundred",
+          "start_ms": 65700,
+          "end_ms": 65980
+        },
+        {
+          "word": "pipes,",
+          "start_ms": 65980,
+          "end_ms": 66380
+        },
+        {
+          "word": "who",
+          "start_ms": 66860,
+          "end_ms": 66960
+        },
+        {
+          "word": "could",
+          "start_ms": 66960,
+          "end_ms": 67160
+        },
+        {
+          "word": "possibly",
+          "start_ms": 67160,
+          "end_ms": 67580
+        },
+        {
+          "word": "hear",
+          "start_ms": 67580,
+          "end_ms": 67940
+        },
+        {
+          "word": "one",
+          "start_ms": 67940,
+          "end_ms": 68200
+        },
+        {
+          "word": "silent",
+          "start_ms": 68200,
+          "end_ms": 68520
+        },
+        {
+          "word": "instrument?",
+          "start_ms": 68520,
+          "end_ms": 69260
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Year after year, Master Nanguo swayed earnestly, bowed proudly at the end of every banquet, and collected the exact same royal salary as the finest masters in the court.",
+      "start_ms": 70720,
+      "end_ms": 82060,
+      "words": [
+        {
+          "word": "Year",
+          "start_ms": 70720,
+          "end_ms": 70960
+        },
+        {
+          "word": "after",
+          "start_ms": 70960,
+          "end_ms": 71380
+        },
+        {
+          "word": "year,",
+          "start_ms": 71380,
+          "end_ms": 72300
+        },
+        {
+          "word": "Master",
+          "start_ms": 72340,
+          "end_ms": 72560
+        },
+        {
+          "word": "Nanguo",
+          "start_ms": 72560,
+          "end_ms": 73000
+        },
+        {
+          "word": "swayed",
+          "start_ms": 73000,
+          "end_ms": 73380
+        },
+        {
+          "word": "earnestly,",
+          "start_ms": 73380,
+          "end_ms": 74260
+        },
+        {
+          "word": "bowed",
+          "start_ms": 74580,
+          "end_ms": 74720
+        },
+        {
+          "word": "proudly",
+          "start_ms": 74720,
+          "end_ms": 75040
+        },
+        {
+          "word": "at",
+          "start_ms": 75040,
+          "end_ms": 75560
+        },
+        {
+          "word": "the",
+          "start_ms": 75560,
+          "end_ms": 75660
+        },
+        {
+          "word": "end",
+          "start_ms": 75660,
+          "end_ms": 75900
+        },
+        {
+          "word": "of",
+          "start_ms": 75900,
+          "end_ms": 76060
+        },
+        {
+          "word": "every",
+          "start_ms": 76060,
+          "end_ms": 76340
+        },
+        {
+          "word": "banquet,",
+          "start_ms": 76340,
+          "end_ms": 76840
+        },
+        {
+          "word": "and",
+          "start_ms": 77180,
+          "end_ms": 77280
+        },
+        {
+          "word": "collected",
+          "start_ms": 77280,
+          "end_ms": 77540
+        },
+        {
+          "word": "the",
+          "start_ms": 77540,
+          "end_ms": 77880
+        },
+        {
+          "word": "exact",
+          "start_ms": 77880,
+          "end_ms": 78160
+        },
+        {
+          "word": "same",
+          "start_ms": 78160,
+          "end_ms": 78600
+        },
+        {
+          "word": "royal",
+          "start_ms": 78600,
+          "end_ms": 78800
+        },
+        {
+          "word": "salary",
+          "start_ms": 78800,
+          "end_ms": 79200
+        },
+        {
+          "word": "as",
+          "start_ms": 79200,
+          "end_ms": 79720
+        },
+        {
+          "word": "the",
+          "start_ms": 79780,
+          "end_ms": 79880
+        },
+        {
+          "word": "finest",
+          "start_ms": 79880,
+          "end_ms": 80280
+        },
+        {
+          "word": "masters",
+          "start_ms": 80280,
+          "end_ms": 80680
+        },
+        {
+          "word": "in",
+          "start_ms": 80680,
+          "end_ms": 81000
+        },
+        {
+          "word": "the",
+          "start_ms": 81000,
+          "end_ms": 81060
+        },
+        {
+          "word": "court.",
+          "start_ms": 81060,
+          "end_ms": 82060
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Then King Xuan died, and his son, King Min, took the throne.",
+      "start_ms": 82460,
+      "end_ms": 86660,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 82460,
+          "end_ms": 82660
+        },
+        {
+          "word": "King",
+          "start_ms": 82660,
+          "end_ms": 83240
+        },
+        {
+          "word": "Xuan",
+          "start_ms": 83240,
+          "end_ms": 83520
+        },
+        {
+          "word": "died,",
+          "start_ms": 83520,
+          "end_ms": 84160
+        },
+        {
+          "word": "and",
+          "start_ms": 84540,
+          "end_ms": 84660
+        },
+        {
+          "word": "his",
+          "start_ms": 84660,
+          "end_ms": 84760
+        },
+        {
+          "word": "son,",
+          "start_ms": 84760,
+          "end_ms": 85060
+        },
+        {
+          "word": "King",
+          "start_ms": 85400,
+          "end_ms": 85500
+        },
+        {
+          "word": "Min,",
+          "start_ms": 85500,
+          "end_ms": 86020
+        },
+        {
+          "word": "took",
+          "start_ms": 86080,
+          "end_ms": 86160
+        },
+        {
+          "word": "the",
+          "start_ms": 86160,
+          "end_ms": 86340
+        },
+        {
+          "word": "throne.",
+          "start_ms": 86340,
+          "end_ms": 86660
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "The new king loved the yu just as much as his father—with one fatal difference in taste.",
+      "start_ms": 87640,
+      "end_ms": 93200,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 87640,
+          "end_ms": 87740
+        },
+        {
+          "word": "new",
+          "start_ms": 87740,
+          "end_ms": 87840
+        },
+        {
+          "word": "king",
+          "start_ms": 87940,
+          "end_ms": 88040
+        },
+        {
+          "word": "loved",
+          "start_ms": 88040,
+          "end_ms": 88300
+        },
+        {
+          "word": "the",
+          "start_ms": 88300,
+          "end_ms": 88520
+        },
+        {
+          "word": "yu",
+          "start_ms": 88540,
+          "end_ms": 88740
+        },
+        {
+          "word": "just",
+          "start_ms": 88740,
+          "end_ms": 89080
+        },
+        {
+          "word": "as",
+          "start_ms": 89120,
+          "end_ms": 89220
+        },
+        {
+          "word": "much",
+          "start_ms": 89220,
+          "end_ms": 89380
+        },
+        {
+          "word": "as",
+          "start_ms": 89380,
+          "end_ms": 89560
+        },
+        {
+          "word": "his",
+          "start_ms": 89560,
+          "end_ms": 89680
+        },
+        {
+          "word": "father—with",
+          "start_ms": 89680,
+          "end_ms": 90680
+        },
+        {
+          "word": "one",
+          "start_ms": 90680,
+          "end_ms": 90860
+        },
+        {
+          "word": "fatal",
+          "start_ms": 90860,
+          "end_ms": 91180
+        },
+        {
+          "word": "difference",
+          "start_ms": 91180,
+          "end_ms": 91560
+        },
+        {
+          "word": "in",
+          "start_ms": 91600,
+          "end_ms": 92060
+        },
+        {
+          "word": "taste.",
+          "start_ms": 92060,
+          "end_ms": 93200
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "He did not care for giant crowds at all.",
+      "start_ms": 93200,
+      "end_ms": 95360,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 93200,
+          "end_ms": 93220
+        },
+        {
+          "word": "did",
+          "start_ms": 93220,
+          "end_ms": 93460
+        },
+        {
+          "word": "not",
+          "start_ms": 93460,
+          "end_ms": 93640
+        },
+        {
+          "word": "care",
+          "start_ms": 93640,
+          "end_ms": 93880
+        },
+        {
+          "word": "for",
+          "start_ms": 93880,
+          "end_ms": 94080
+        },
+        {
+          "word": "giant",
+          "start_ms": 94180,
+          "end_ms": 94300
+        },
+        {
+          "word": "crowds",
+          "start_ms": 94300,
+          "end_ms": 94600
+        },
+        {
+          "word": "at",
+          "start_ms": 94600,
+          "end_ms": 95040
+        },
+        {
+          "word": "all.",
+          "start_ms": 95040,
+          "end_ms": 95360
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "He preferred listening to his musicians one by one, in crisp solo performances.",
+      "start_ms": 95920,
+      "end_ms": 100830,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 95920,
+          "end_ms": 95940
+        },
+        {
+          "word": "preferred",
+          "start_ms": 95920,
+          "end_ms": 96120
+        },
+        {
+          "word": "listening",
+          "start_ms": 96120,
+          "end_ms": 96560
+        },
+        {
+          "word": "to",
+          "start_ms": 96560,
+          "end_ms": 96760
+        },
+        {
+          "word": "his",
+          "start_ms": 96760,
+          "end_ms": 96860
+        },
+        {
+          "word": "musicians",
+          "start_ms": 96860,
+          "end_ms": 97180
+        },
+        {
+          "word": "one",
+          "start_ms": 97180,
+          "end_ms": 97800
+        },
+        {
+          "word": "by",
+          "start_ms": 97800,
+          "end_ms": 98000
+        },
+        {
+          "word": "one,",
+          "start_ms": 98000,
+          "end_ms": 98360
+        },
+        {
+          "word": "in",
+          "start_ms": 98820,
+          "end_ms": 98860
+        },
+        {
+          "word": "crisp",
+          "start_ms": 98860,
+          "end_ms": 99080
+        },
+        {
+          "word": "solo",
+          "start_ms": 99080,
+          "end_ms": 99580
+        },
+        {
+          "word": "performances.",
+          "start_ms": 99580,
+          "end_ms": 100830
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Before the very first solo audition could begin, Master Nanguo quietly packed his bags and vanished in the night.",
+      "start_ms": 101640,
+      "end_ms": 108380,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 101640,
+          "end_ms": 101720
+        },
+        {
+          "word": "the",
+          "start_ms": 101720,
+          "end_ms": 101920
+        },
+        {
+          "word": "very",
+          "start_ms": 101920,
+          "end_ms": 102100
+        },
+        {
+          "word": "first",
+          "start_ms": 102100,
+          "end_ms": 102480
+        },
+        {
+          "word": "solo",
+          "start_ms": 102480,
+          "end_ms": 102860
+        },
+        {
+          "word": "audition",
+          "start_ms": 102860,
+          "end_ms": 103300
+        },
+        {
+          "word": "could",
+          "start_ms": 103300,
+          "end_ms": 103600
+        },
+        {
+          "word": "begin,",
+          "start_ms": 103600,
+          "end_ms": 104550
+        },
+        {
+          "word": "Master",
+          "start_ms": 104780,
+          "end_ms": 104820
+        },
+        {
+          "word": "Nanguo",
+          "start_ms": 104820,
+          "end_ms": 105240
+        },
+        {
+          "word": "quietly",
+          "start_ms": 105240,
+          "end_ms": 105600
+        },
+        {
+          "word": "packed",
+          "start_ms": 105600,
+          "end_ms": 106000
+        },
+        {
+          "word": "his",
+          "start_ms": 106000,
+          "end_ms": 106220
+        },
+        {
+          "word": "bags",
+          "start_ms": 106300,
+          "end_ms": 106420
+        },
+        {
+          "word": "and",
+          "start_ms": 106420,
+          "end_ms": 106960
+        },
+        {
+          "word": "vanished",
+          "start_ms": 107100,
+          "end_ms": 107320
+        },
+        {
+          "word": "in",
+          "start_ms": 107320,
+          "end_ms": 107600
+        },
+        {
+          "word": "the",
+          "start_ms": 107600,
+          "end_ms": 107680
+        },
+        {
+          "word": "night.",
+          "start_ms": 107680,
+          "end_ms": 108380
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Nobody chased him down; nobody even had to expose him.",
+      "start_ms": 108940,
+      "end_ms": 111920,
+      "words": [
+        {
+          "word": "Nobody",
+          "start_ms": 108940,
+          "end_ms": 108960
+        },
+        {
+          "word": "chased",
+          "start_ms": 108940,
+          "end_ms": 109160
+        },
+        {
+          "word": "him",
+          "start_ms": 109160,
+          "end_ms": 109420
+        },
+        {
+          "word": "down;",
+          "start_ms": 109420,
+          "end_ms": 110180
+        },
+        {
+          "word": "nobody",
+          "start_ms": 110200,
+          "end_ms": 110460
+        },
+        {
+          "word": "even",
+          "start_ms": 110460,
+          "end_ms": 110840
+        },
+        {
+          "word": "had",
+          "start_ms": 110840,
+          "end_ms": 111080
+        },
+        {
+          "word": "to",
+          "start_ms": 111080,
+          "end_ms": 111240
+        },
+        {
+          "word": "expose",
+          "start_ms": 111240,
+          "end_ms": 111500
+        },
+        {
+          "word": "him.",
+          "start_ms": 111500,
+          "end_ms": 111920
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "The simple shift from a group performance to a solo stage stripped away his disguise all on its own.",
+      "start_ms": 112520,
+      "end_ms": 118280,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 112520,
+          "end_ms": 112620
+        },
+        {
+          "word": "simple",
+          "start_ms": 112620,
+          "end_ms": 112880
+        },
+        {
+          "word": "shift",
+          "start_ms": 112880,
+          "end_ms": 113260
+        },
+        {
+          "word": "from",
+          "start_ms": 113540,
+          "end_ms": 113640
+        },
+        {
+          "word": "a",
+          "start_ms": 113640,
+          "end_ms": 113740
+        },
+        {
+          "word": "group",
+          "start_ms": 113740,
+          "end_ms": 113900
+        },
+        {
+          "word": "performance",
+          "start_ms": 113900,
+          "end_ms": 114320
+        },
+        {
+          "word": "to",
+          "start_ms": 114320,
+          "end_ms": 114740
+        },
+        {
+          "word": "a",
+          "start_ms": 114740,
+          "end_ms": 114840
+        },
+        {
+          "word": "solo",
+          "start_ms": 114840,
+          "end_ms": 115060
+        },
+        {
+          "word": "stage",
+          "start_ms": 115060,
+          "end_ms": 115600
+        },
+        {
+          "word": "stripped",
+          "start_ms": 115600,
+          "end_ms": 116280
+        },
+        {
+          "word": "away",
+          "start_ms": 116280,
+          "end_ms": 116640
+        },
+        {
+          "word": "his",
+          "start_ms": 116640,
+          "end_ms": 116800
+        },
+        {
+          "word": "disguise",
+          "start_ms": 116800,
+          "end_ms": 117160
+        },
+        {
+          "word": "all",
+          "start_ms": 117600,
+          "end_ms": 117700
+        },
+        {
+          "word": "on",
+          "start_ms": 117700,
+          "end_ms": 117860
+        },
+        {
+          "word": "its",
+          "start_ms": 117860,
+          "end_ms": 117980
+        },
+        {
+          "word": "own.",
+          "start_ms": 117980,
+          "end_ms": 118280
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Han Feizi originally told this story to urge rulers to test officials individually rather than judging them inside a crowd.",
+      "start_ms": 120180,
+      "end_ms": 127490,
+      "words": [
+        {
+          "word": "Han",
+          "start_ms": 120180,
+          "end_ms": 120200
+        },
+        {
+          "word": "Feizi",
+          "start_ms": 120200,
+          "end_ms": 120600
+        },
+        {
+          "word": "originally",
+          "start_ms": 120600,
+          "end_ms": 120820
+        },
+        {
+          "word": "told",
+          "start_ms": 120820,
+          "end_ms": 121460
+        },
+        {
+          "word": "this",
+          "start_ms": 121460,
+          "end_ms": 121640
+        },
+        {
+          "word": "story",
+          "start_ms": 121640,
+          "end_ms": 121920
+        },
+        {
+          "word": "to",
+          "start_ms": 121920,
+          "end_ms": 122120
+        },
+        {
+          "word": "urge",
+          "start_ms": 122120,
+          "end_ms": 122440
+        },
+        {
+          "word": "rulers",
+          "start_ms": 122440,
+          "end_ms": 122720
+        },
+        {
+          "word": "to",
+          "start_ms": 122720,
+          "end_ms": 123080
+        },
+        {
+          "word": "test",
+          "start_ms": 123080,
+          "end_ms": 123340
+        },
+        {
+          "word": "officials",
+          "start_ms": 123340,
+          "end_ms": 123760
+        },
+        {
+          "word": "individually",
+          "start_ms": 123760,
+          "end_ms": 124240
+        },
+        {
+          "word": "rather",
+          "start_ms": 124240,
+          "end_ms": 125220
+        },
+        {
+          "word": "than",
+          "start_ms": 125220,
+          "end_ms": 125600
+        },
+        {
+          "word": "judging",
+          "start_ms": 125600,
+          "end_ms": 125900
+        },
+        {
+          "word": "them",
+          "start_ms": 125900,
+          "end_ms": 126120
+        },
+        {
+          "word": "inside",
+          "start_ms": 126120,
+          "end_ms": 126380
+        },
+        {
+          "word": "a",
+          "start_ms": 126380,
+          "end_ms": 126540
+        },
+        {
+          "word": "crowd.",
+          "start_ms": 126540,
+          "end_ms": 127490
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "More than two millennia later, 'making up the numbers with a silent yu' remains razor-sharp: big teams, busy meetings, and polished jargon can hide a passenger for a remarkably long time—right up until the morning the room goes quiet and asks for a solo.",
+      "start_ms": 127640,
+      "end_ms": 145960,
+      "words": [
+        {
+          "word": "More",
+          "start_ms": 127640,
+          "end_ms": 127760
+        },
+        {
+          "word": "than",
+          "start_ms": 127760,
+          "end_ms": 127920
+        },
+        {
+          "word": "two",
+          "start_ms": 127920,
+          "end_ms": 128240
+        },
+        {
+          "word": "millennia",
+          "start_ms": 128240,
+          "end_ms": 128600
+        },
+        {
+          "word": "later,",
+          "start_ms": 128600,
+          "end_ms": 129400
+        },
+        {
+          "word": "'making",
+          "start_ms": 130120,
+          "end_ms": 130320
+        },
+        {
+          "word": "up",
+          "start_ms": 130320,
+          "end_ms": 130660
+        },
+        {
+          "word": "the",
+          "start_ms": 130760,
+          "end_ms": 130860
+        },
+        {
+          "word": "numbers",
+          "start_ms": 130860,
+          "end_ms": 131200
+        },
+        {
+          "word": "with",
+          "start_ms": 131200,
+          "end_ms": 131740
+        },
+        {
+          "word": "a",
+          "start_ms": 131740,
+          "end_ms": 131860
+        },
+        {
+          "word": "silent",
+          "start_ms": 131860,
+          "end_ms": 132140
+        },
+        {
+          "word": "yu'",
+          "start_ms": 132140,
+          "end_ms": 132720
+        },
+        {
+          "word": "remains",
+          "start_ms": 133400,
+          "end_ms": 133420
+        },
+        {
+          "word": "razor-sharp:",
+          "start_ms": 133400,
+          "end_ms": 135120
+        },
+        {
+          "word": "big",
+          "start_ms": 135120,
+          "end_ms": 135220
+        },
+        {
+          "word": "teams,",
+          "start_ms": 135220,
+          "end_ms": 136040
+        },
+        {
+          "word": "busy",
+          "start_ms": 136120,
+          "end_ms": 136240
+        },
+        {
+          "word": "meetings,",
+          "start_ms": 136240,
+          "end_ms": 136880
+        },
+        {
+          "word": "and",
+          "start_ms": 137140,
+          "end_ms": 137240
+        },
+        {
+          "word": "polished",
+          "start_ms": 137240,
+          "end_ms": 137600
+        },
+        {
+          "word": "jargon",
+          "start_ms": 137600,
+          "end_ms": 137900
+        },
+        {
+          "word": "can",
+          "start_ms": 137900,
+          "end_ms": 138500
+        },
+        {
+          "word": "hide",
+          "start_ms": 138500,
+          "end_ms": 138820
+        },
+        {
+          "word": "a",
+          "start_ms": 138820,
+          "end_ms": 138940
+        },
+        {
+          "word": "passenger",
+          "start_ms": 138940,
+          "end_ms": 139260
+        },
+        {
+          "word": "for",
+          "start_ms": 139260,
+          "end_ms": 139620
+        },
+        {
+          "word": "a",
+          "start_ms": 139620,
+          "end_ms": 139800
+        },
+        {
+          "word": "remarkably",
+          "start_ms": 139800,
+          "end_ms": 140240
+        },
+        {
+          "word": "long",
+          "start_ms": 140360,
+          "end_ms": 140680
+        },
+        {
+          "word": "time—right",
+          "start_ms": 141250,
+          "end_ms": 142000
+        },
+        {
+          "word": "up",
+          "start_ms": 142000,
+          "end_ms": 142220
+        },
+        {
+          "word": "until",
+          "start_ms": 142220,
+          "end_ms": 142400
+        },
+        {
+          "word": "the",
+          "start_ms": 142400,
+          "end_ms": 142640
+        },
+        {
+          "word": "morning",
+          "start_ms": 142640,
+          "end_ms": 142920
+        },
+        {
+          "word": "the",
+          "start_ms": 142920,
+          "end_ms": 143280
+        },
+        {
+          "word": "room",
+          "start_ms": 143280,
+          "end_ms": 143480
+        },
+        {
+          "word": "goes",
+          "start_ms": 143480,
+          "end_ms": 143780
+        },
+        {
+          "word": "quiet",
+          "start_ms": 143780,
+          "end_ms": 144140
+        },
+        {
+          "word": "and",
+          "start_ms": 144140,
+          "end_ms": 144940
+        },
+        {
+          "word": "asks",
+          "start_ms": 144940,
+          "end_ms": 145140
+        },
+        {
+          "word": "for",
+          "start_ms": 145140,
+          "end_ms": 145480
+        },
+        {
+          "word": "a",
+          "start_ms": 145480,
+          "end_ms": 145540
+        },
+        {
+          "word": "solo.",
+          "start_ms": 145540,
+          "end_ms": 145960
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2314 @@
+{
+  "article_id": "C02-01",
+  "voice_name": "Puck",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "3d8b20c23ed9fa447208539bffda7c8a986895db63083584478096713034eecd",
+  "duration_ms": 131960,
+  "input_lufs": -21.0,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 37,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Two Coffees, One Name",
+      "start_ms": 80,
+      "end_ms": 2000,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 80,
+          "end_ms": 120
+        },
+        {
+          "word": "Coffees,",
+          "start_ms": 120,
+          "end_ms": 840
+        },
+        {
+          "word": "One",
+          "start_ms": 1280,
+          "end_ms": 1360
+        },
+        {
+          "word": "Name",
+          "start_ms": 1360,
+          "end_ms": 2000
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Every weekday morning at the tiny coffee shop by the bus stop, two regulars share the same name.",
+      "start_ms": 3360,
+      "end_ms": 8280,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 3360,
+          "end_ms": 3460
+        },
+        {
+          "word": "weekday",
+          "start_ms": 3740,
+          "end_ms": 3840
+        },
+        {
+          "word": "morning",
+          "start_ms": 3840,
+          "end_ms": 4200
+        },
+        {
+          "word": "at",
+          "start_ms": 4200,
+          "end_ms": 4460
+        },
+        {
+          "word": "the",
+          "start_ms": 4460,
+          "end_ms": 4560
+        },
+        {
+          "word": "tiny",
+          "start_ms": 4620,
+          "end_ms": 4780
+        },
+        {
+          "word": "coffee",
+          "start_ms": 4780,
+          "end_ms": 5060
+        },
+        {
+          "word": "shop",
+          "start_ms": 5060,
+          "end_ms": 5440
+        },
+        {
+          "word": "by",
+          "start_ms": 5440,
+          "end_ms": 5640
+        },
+        {
+          "word": "the",
+          "start_ms": 5640,
+          "end_ms": 5740
+        },
+        {
+          "word": "bus",
+          "start_ms": 5760,
+          "end_ms": 5860
+        },
+        {
+          "word": "stop,",
+          "start_ms": 5860,
+          "end_ms": 6360
+        },
+        {
+          "word": "two",
+          "start_ms": 6760,
+          "end_ms": 6820
+        },
+        {
+          "word": "regulars",
+          "start_ms": 6820,
+          "end_ms": 7120
+        },
+        {
+          "word": "share",
+          "start_ms": 7120,
+          "end_ms": 7560
+        },
+        {
+          "word": "the",
+          "start_ms": 7560,
+          "end_ms": 7760
+        },
+        {
+          "word": "same",
+          "start_ms": 7760,
+          "end_ms": 8000
+        },
+        {
+          "word": "name.",
+          "start_ms": 8000,
+          "end_ms": 8280
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "I'm Alex.",
+      "start_ms": 9220,
+      "end_ms": 10160,
+      "words": [
+        {
+          "word": "I'm",
+          "start_ms": 9220,
+          "end_ms": 9400
+        },
+        {
+          "word": "Alex.",
+          "start_ms": 9400,
+          "end_ms": 10160
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "The other Alex is the quiet guy who leans by the window while waiting for his bus.",
+      "start_ms": 10160,
+      "end_ms": 14310,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 10160,
+          "end_ms": 10180
+        },
+        {
+          "word": "other",
+          "start_ms": 10180,
+          "end_ms": 10440
+        },
+        {
+          "word": "Alex",
+          "start_ms": 10440,
+          "end_ms": 10700
+        },
+        {
+          "word": "is",
+          "start_ms": 10700,
+          "end_ms": 11040
+        },
+        {
+          "word": "the",
+          "start_ms": 11040,
+          "end_ms": 11220
+        },
+        {
+          "word": "quiet",
+          "start_ms": 11220,
+          "end_ms": 11420
+        },
+        {
+          "word": "guy",
+          "start_ms": 11420,
+          "end_ms": 11760
+        },
+        {
+          "word": "who",
+          "start_ms": 11760,
+          "end_ms": 12120
+        },
+        {
+          "word": "leans",
+          "start_ms": 12120,
+          "end_ms": 12320
+        },
+        {
+          "word": "by",
+          "start_ms": 12320,
+          "end_ms": 12600
+        },
+        {
+          "word": "the",
+          "start_ms": 12600,
+          "end_ms": 12700
+        },
+        {
+          "word": "window",
+          "start_ms": 12700,
+          "end_ms": 12900
+        },
+        {
+          "word": "while",
+          "start_ms": 12900,
+          "end_ms": 13220
+        },
+        {
+          "word": "waiting",
+          "start_ms": 13220,
+          "end_ms": 13420
+        },
+        {
+          "word": "for",
+          "start_ms": 13420,
+          "end_ms": 13640
+        },
+        {
+          "word": "his",
+          "start_ms": 13640,
+          "end_ms": 13760
+        },
+        {
+          "word": "bus.",
+          "start_ms": 13760,
+          "end_ms": 14310
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "We nod hello, and most mornings that is our whole conversation.",
+      "start_ms": 14860,
+      "end_ms": 18020,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 14860,
+          "end_ms": 14900
+        },
+        {
+          "word": "nod",
+          "start_ms": 14900,
+          "end_ms": 15140
+        },
+        {
+          "word": "hello,",
+          "start_ms": 15140,
+          "end_ms": 15740
+        },
+        {
+          "word": "and",
+          "start_ms": 16140,
+          "end_ms": 16220
+        },
+        {
+          "word": "most",
+          "start_ms": 16220,
+          "end_ms": 16420
+        },
+        {
+          "word": "mornings",
+          "start_ms": 16420,
+          "end_ms": 16720
+        },
+        {
+          "word": "that",
+          "start_ms": 16720,
+          "end_ms": 17020
+        },
+        {
+          "word": "is",
+          "start_ms": 17020,
+          "end_ms": 17180
+        },
+        {
+          "word": "our",
+          "start_ms": 17180,
+          "end_ms": 17320
+        },
+        {
+          "word": "whole",
+          "start_ms": 17320,
+          "end_ms": 17520
+        },
+        {
+          "word": "conversation.",
+          "start_ms": 17520,
+          "end_ms": 18020
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Still, we know each other's coffee orders by heart: I always take mine black with no milk and no sugar, while he always takes his with milk.",
+      "start_ms": 19000,
+      "end_ms": 26240,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 19000,
+          "end_ms": 19460
+        },
+        {
+          "word": "we",
+          "start_ms": 19460,
+          "end_ms": 19480
+        },
+        {
+          "word": "know",
+          "start_ms": 19460,
+          "end_ms": 19660
+        },
+        {
+          "word": "each",
+          "start_ms": 19660,
+          "end_ms": 19840
+        },
+        {
+          "word": "other's",
+          "start_ms": 19840,
+          "end_ms": 20220
+        },
+        {
+          "word": "coffee",
+          "start_ms": 20220,
+          "end_ms": 20480
+        },
+        {
+          "word": "orders",
+          "start_ms": 20480,
+          "end_ms": 20800
+        },
+        {
+          "word": "by",
+          "start_ms": 20800,
+          "end_ms": 21100
+        },
+        {
+          "word": "heart:",
+          "start_ms": 21100,
+          "end_ms": 21340
+        },
+        {
+          "word": "I",
+          "start_ms": 21840,
+          "end_ms": 21860
+        },
+        {
+          "word": "always",
+          "start_ms": 21860,
+          "end_ms": 22000
+        },
+        {
+          "word": "take",
+          "start_ms": 22000,
+          "end_ms": 22200
+        },
+        {
+          "word": "mine",
+          "start_ms": 22200,
+          "end_ms": 22360
+        },
+        {
+          "word": "black",
+          "start_ms": 22360,
+          "end_ms": 22680
+        },
+        {
+          "word": "with",
+          "start_ms": 22680,
+          "end_ms": 22980
+        },
+        {
+          "word": "no",
+          "start_ms": 23120,
+          "end_ms": 23240
+        },
+        {
+          "word": "milk",
+          "start_ms": 23240,
+          "end_ms": 23460
+        },
+        {
+          "word": "and",
+          "start_ms": 23460,
+          "end_ms": 23680
+        },
+        {
+          "word": "no",
+          "start_ms": 23680,
+          "end_ms": 23880
+        },
+        {
+          "word": "sugar,",
+          "start_ms": 23880,
+          "end_ms": 24360
+        },
+        {
+          "word": "while",
+          "start_ms": 24700,
+          "end_ms": 24800
+        },
+        {
+          "word": "he",
+          "start_ms": 24800,
+          "end_ms": 24960
+        },
+        {
+          "word": "always",
+          "start_ms": 24960,
+          "end_ms": 25220
+        },
+        {
+          "word": "takes",
+          "start_ms": 25220,
+          "end_ms": 25460
+        },
+        {
+          "word": "his",
+          "start_ms": 25460,
+          "end_ms": 25720
+        },
+        {
+          "word": "with",
+          "start_ms": 25720,
+          "end_ms": 25960
+        },
+        {
+          "word": "milk.",
+          "start_ms": 25960,
+          "end_ms": 26240
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "When you stand in the same short queue five days a week, you stop needing introductions.",
+      "start_ms": 27120,
+      "end_ms": 31110,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 27120,
+          "end_ms": 27140
+        },
+        {
+          "word": "you",
+          "start_ms": 27120,
+          "end_ms": 27220
+        },
+        {
+          "word": "stand",
+          "start_ms": 27220,
+          "end_ms": 27420
+        },
+        {
+          "word": "in",
+          "start_ms": 27420,
+          "end_ms": 27560
+        },
+        {
+          "word": "the",
+          "start_ms": 27560,
+          "end_ms": 27640
+        },
+        {
+          "word": "same",
+          "start_ms": 27640,
+          "end_ms": 27820
+        },
+        {
+          "word": "short",
+          "start_ms": 27820,
+          "end_ms": 28140
+        },
+        {
+          "word": "queue",
+          "start_ms": 28140,
+          "end_ms": 28460
+        },
+        {
+          "word": "five",
+          "start_ms": 28760,
+          "end_ms": 28860
+        },
+        {
+          "word": "days",
+          "start_ms": 28860,
+          "end_ms": 29140
+        },
+        {
+          "word": "a",
+          "start_ms": 29140,
+          "end_ms": 29260
+        },
+        {
+          "word": "week,",
+          "start_ms": 29260,
+          "end_ms": 29480
+        },
+        {
+          "word": "you",
+          "start_ms": 29980,
+          "end_ms": 30000
+        },
+        {
+          "word": "stop",
+          "start_ms": 30020,
+          "end_ms": 30200
+        },
+        {
+          "word": "needing",
+          "start_ms": 30200,
+          "end_ms": 30460
+        },
+        {
+          "word": "introductions.",
+          "start_ms": 30460,
+          "end_ms": 31110
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Last Friday, for no particular reason, I decided to switch things up and ordered a coffee with milk, then stepped over to grab a napkin.",
+      "start_ms": 32220,
+      "end_ms": 39280,
+      "words": [
+        {
+          "word": "Last",
+          "start_ms": 32220,
+          "end_ms": 32280
+        },
+        {
+          "word": "Friday,",
+          "start_ms": 32280,
+          "end_ms": 32820
+        },
+        {
+          "word": "for",
+          "start_ms": 33000,
+          "end_ms": 33020
+        },
+        {
+          "word": "no",
+          "start_ms": 33000,
+          "end_ms": 33160
+        },
+        {
+          "word": "particular",
+          "start_ms": 33160,
+          "end_ms": 33380
+        },
+        {
+          "word": "reason,",
+          "start_ms": 33380,
+          "end_ms": 33930
+        },
+        {
+          "word": "I",
+          "start_ms": 34620,
+          "end_ms": 34660
+        },
+        {
+          "word": "decided",
+          "start_ms": 34660,
+          "end_ms": 34900
+        },
+        {
+          "word": "to",
+          "start_ms": 34900,
+          "end_ms": 35080
+        },
+        {
+          "word": "switch",
+          "start_ms": 35080,
+          "end_ms": 35280
+        },
+        {
+          "word": "things",
+          "start_ms": 35280,
+          "end_ms": 35560
+        },
+        {
+          "word": "up",
+          "start_ms": 35560,
+          "end_ms": 35740
+        },
+        {
+          "word": "and",
+          "start_ms": 35740,
+          "end_ms": 36160
+        },
+        {
+          "word": "ordered",
+          "start_ms": 36160,
+          "end_ms": 36400
+        },
+        {
+          "word": "a",
+          "start_ms": 36400,
+          "end_ms": 36580
+        },
+        {
+          "word": "coffee",
+          "start_ms": 36580,
+          "end_ms": 36880
+        },
+        {
+          "word": "with",
+          "start_ms": 36880,
+          "end_ms": 37080
+        },
+        {
+          "word": "milk,",
+          "start_ms": 37080,
+          "end_ms": 37340
+        },
+        {
+          "word": "then",
+          "start_ms": 38020,
+          "end_ms": 38140
+        },
+        {
+          "word": "stepped",
+          "start_ms": 38140,
+          "end_ms": 38380
+        },
+        {
+          "word": "over",
+          "start_ms": 38380,
+          "end_ms": 38680
+        },
+        {
+          "word": "to",
+          "start_ms": 38680,
+          "end_ms": 38800
+        },
+        {
+          "word": "grab",
+          "start_ms": 38800,
+          "end_ms": 38940
+        },
+        {
+          "word": "a",
+          "start_ms": 38940,
+          "end_ms": 39100
+        },
+        {
+          "word": "napkin.",
+          "start_ms": 39100,
+          "end_ms": 39280
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "While my back was turned, the other Alex stepped up to the counter and, on the very same morning, asked for his black.",
+      "start_ms": 40180,
+      "end_ms": 46960,
+      "words": [
+        {
+          "word": "While",
+          "start_ms": 40180,
+          "end_ms": 40280
+        },
+        {
+          "word": "my",
+          "start_ms": 40280,
+          "end_ms": 40480
+        },
+        {
+          "word": "back",
+          "start_ms": 40480,
+          "end_ms": 40680
+        },
+        {
+          "word": "was",
+          "start_ms": 40680,
+          "end_ms": 40860
+        },
+        {
+          "word": "turned,",
+          "start_ms": 40860,
+          "end_ms": 41360
+        },
+        {
+          "word": "the",
+          "start_ms": 41680,
+          "end_ms": 41780
+        },
+        {
+          "word": "other",
+          "start_ms": 41780,
+          "end_ms": 42120
+        },
+        {
+          "word": "Alex",
+          "start_ms": 42120,
+          "end_ms": 42360
+        },
+        {
+          "word": "stepped",
+          "start_ms": 42360,
+          "end_ms": 42820
+        },
+        {
+          "word": "up",
+          "start_ms": 42820,
+          "end_ms": 43040
+        },
+        {
+          "word": "to",
+          "start_ms": 43040,
+          "end_ms": 43180
+        },
+        {
+          "word": "the",
+          "start_ms": 43180,
+          "end_ms": 43260
+        },
+        {
+          "word": "counter",
+          "start_ms": 43260,
+          "end_ms": 43460
+        },
+        {
+          "word": "and,",
+          "start_ms": 43460,
+          "end_ms": 43940
+        },
+        {
+          "word": "on",
+          "start_ms": 43940,
+          "end_ms": 43980
+        },
+        {
+          "word": "the",
+          "start_ms": 43980,
+          "end_ms": 44080
+        },
+        {
+          "word": "very",
+          "start_ms": 44080,
+          "end_ms": 44380
+        },
+        {
+          "word": "same",
+          "start_ms": 44380,
+          "end_ms": 44640
+        },
+        {
+          "word": "morning,",
+          "start_ms": 44640,
+          "end_ms": 45260
+        },
+        {
+          "word": "asked",
+          "start_ms": 45600,
+          "end_ms": 45740
+        },
+        {
+          "word": "for",
+          "start_ms": 45740,
+          "end_ms": 46040
+        },
+        {
+          "word": "his",
+          "start_ms": 46040,
+          "end_ms": 46240
+        },
+        {
+          "word": "black.",
+          "start_ms": 46240,
+          "end_ms": 46960
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "A minute later, the barista set two paper cups side by side.",
+      "start_ms": 47800,
+      "end_ms": 50640,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 47800,
+          "end_ms": 47900
+        },
+        {
+          "word": "minute",
+          "start_ms": 47900,
+          "end_ms": 48040
+        },
+        {
+          "word": "later,",
+          "start_ms": 48040,
+          "end_ms": 48390
+        },
+        {
+          "word": "the",
+          "start_ms": 48420,
+          "end_ms": 48520
+        },
+        {
+          "word": "barista",
+          "start_ms": 48560,
+          "end_ms": 48760
+        },
+        {
+          "word": "set",
+          "start_ms": 48880,
+          "end_ms": 49040
+        },
+        {
+          "word": "two",
+          "start_ms": 49040,
+          "end_ms": 49320
+        },
+        {
+          "word": "paper",
+          "start_ms": 49320,
+          "end_ms": 49540
+        },
+        {
+          "word": "cups",
+          "start_ms": 49540,
+          "end_ms": 49840
+        },
+        {
+          "word": "side",
+          "start_ms": 49840,
+          "end_ms": 50180
+        },
+        {
+          "word": "by",
+          "start_ms": 50180,
+          "end_ms": 50340
+        },
+        {
+          "word": "side.",
+          "start_ms": 50340,
+          "end_ms": 50640
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "\"Alex!\" she called out.",
+      "start_ms": 51320,
+      "end_ms": 52580,
+      "words": [
+        {
+          "word": "\"Alex!\"",
+          "start_ms": 51320,
+          "end_ms": 51880
+        },
+        {
+          "word": "she",
+          "start_ms": 52120,
+          "end_ms": 52140
+        },
+        {
+          "word": "called",
+          "start_ms": 52120,
+          "end_ms": 52280
+        },
+        {
+          "word": "out.",
+          "start_ms": 52280,
+          "end_ms": 52580
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Both cups had the same name scribbled across the front in blue marker.",
+      "start_ms": 53200,
+      "end_ms": 56240,
+      "words": [
+        {
+          "word": "Both",
+          "start_ms": 53200,
+          "end_ms": 53280
+        },
+        {
+          "word": "cups",
+          "start_ms": 53280,
+          "end_ms": 53520
+        },
+        {
+          "word": "had",
+          "start_ms": 53520,
+          "end_ms": 53780
+        },
+        {
+          "word": "the",
+          "start_ms": 53780,
+          "end_ms": 53940
+        },
+        {
+          "word": "same",
+          "start_ms": 53940,
+          "end_ms": 54200
+        },
+        {
+          "word": "name",
+          "start_ms": 54200,
+          "end_ms": 54520
+        },
+        {
+          "word": "scribbled",
+          "start_ms": 54520,
+          "end_ms": 55000
+        },
+        {
+          "word": "across",
+          "start_ms": 55080,
+          "end_ms": 55180
+        },
+        {
+          "word": "the",
+          "start_ms": 55180,
+          "end_ms": 55380
+        },
+        {
+          "word": "front",
+          "start_ms": 55380,
+          "end_ms": 55580
+        },
+        {
+          "word": "in",
+          "start_ms": 55640,
+          "end_ms": 55740
+        },
+        {
+          "word": "blue",
+          "start_ms": 55740,
+          "end_ms": 55900
+        },
+        {
+          "word": "marker.",
+          "start_ms": 55900,
+          "end_ms": 56240
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Without thinking twice, I grabbed the one closer to the door.",
+      "start_ms": 57140,
+      "end_ms": 59820,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 57140,
+          "end_ms": 57240
+        },
+        {
+          "word": "thinking",
+          "start_ms": 57240,
+          "end_ms": 57640
+        },
+        {
+          "word": "twice,",
+          "start_ms": 57640,
+          "end_ms": 58220
+        },
+        {
+          "word": "I",
+          "start_ms": 58560,
+          "end_ms": 58580
+        },
+        {
+          "word": "grabbed",
+          "start_ms": 58580,
+          "end_ms": 58700
+        },
+        {
+          "word": "the",
+          "start_ms": 58700,
+          "end_ms": 58900
+        },
+        {
+          "word": "one",
+          "start_ms": 58900,
+          "end_ms": 59020
+        },
+        {
+          "word": "closer",
+          "start_ms": 59020,
+          "end_ms": 59240
+        },
+        {
+          "word": "to",
+          "start_ms": 59240,
+          "end_ms": 59500
+        },
+        {
+          "word": "the",
+          "start_ms": 59500,
+          "end_ms": 59580
+        },
+        {
+          "word": "door.",
+          "start_ms": 59580,
+          "end_ms": 59820
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "At the small table by the window, I popped the lid off and stared.",
+      "start_ms": 60740,
+      "end_ms": 63470,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 60740,
+          "end_ms": 60760
+        },
+        {
+          "word": "the",
+          "start_ms": 60740,
+          "end_ms": 60840
+        },
+        {
+          "word": "small",
+          "start_ms": 60840,
+          "end_ms": 61000
+        },
+        {
+          "word": "table",
+          "start_ms": 61000,
+          "end_ms": 61280
+        },
+        {
+          "word": "by",
+          "start_ms": 61280,
+          "end_ms": 61440
+        },
+        {
+          "word": "the",
+          "start_ms": 61440,
+          "end_ms": 61540
+        },
+        {
+          "word": "window,",
+          "start_ms": 61540,
+          "end_ms": 61940
+        },
+        {
+          "word": "I",
+          "start_ms": 61980,
+          "end_ms": 62000
+        },
+        {
+          "word": "popped",
+          "start_ms": 62100,
+          "end_ms": 62200
+        },
+        {
+          "word": "the",
+          "start_ms": 62200,
+          "end_ms": 62460
+        },
+        {
+          "word": "lid",
+          "start_ms": 62460,
+          "end_ms": 62640
+        },
+        {
+          "word": "off",
+          "start_ms": 62640,
+          "end_ms": 62780
+        },
+        {
+          "word": "and",
+          "start_ms": 62780,
+          "end_ms": 63020
+        },
+        {
+          "word": "stared.",
+          "start_ms": 63020,
+          "end_ms": 63470
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Pitch black.",
+      "start_ms": 64380,
+      "end_ms": 65100,
+      "words": [
+        {
+          "word": "Pitch",
+          "start_ms": 64380,
+          "end_ms": 64480
+        },
+        {
+          "word": "black.",
+          "start_ms": 64480,
+          "end_ms": 65100
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "I sighed.",
+      "start_ms": 65980,
+      "end_ms": 66620,
+      "words": [
+        {
+          "word": "I",
+          "start_ms": 65980,
+          "end_ms": 66080
+        },
+        {
+          "word": "sighed.",
+          "start_ms": 66080,
+          "end_ms": 66620
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "The barista had clearly made my usual drink out of habit, forgetting what I had actually asked for.",
+      "start_ms": 67180,
+      "end_ms": 71280,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 67180,
+          "end_ms": 67200
+        },
+        {
+          "word": "barista",
+          "start_ms": 67220,
+          "end_ms": 67440
+        },
+        {
+          "word": "had",
+          "start_ms": 67440,
+          "end_ms": 67620
+        },
+        {
+          "word": "clearly",
+          "start_ms": 67620,
+          "end_ms": 67880
+        },
+        {
+          "word": "made",
+          "start_ms": 67880,
+          "end_ms": 68320
+        },
+        {
+          "word": "my",
+          "start_ms": 68320,
+          "end_ms": 68460
+        },
+        {
+          "word": "usual",
+          "start_ms": 68460,
+          "end_ms": 68680
+        },
+        {
+          "word": "drink",
+          "start_ms": 68680,
+          "end_ms": 69040
+        },
+        {
+          "word": "out",
+          "start_ms": 69040,
+          "end_ms": 69220
+        },
+        {
+          "word": "of",
+          "start_ms": 69220,
+          "end_ms": 69300
+        },
+        {
+          "word": "habit,",
+          "start_ms": 69300,
+          "end_ms": 69760
+        },
+        {
+          "word": "forgetting",
+          "start_ms": 69860,
+          "end_ms": 70080
+        },
+        {
+          "word": "what",
+          "start_ms": 70080,
+          "end_ms": 70280
+        },
+        {
+          "word": "I",
+          "start_ms": 70280,
+          "end_ms": 70400
+        },
+        {
+          "word": "had",
+          "start_ms": 70400,
+          "end_ms": 70520
+        },
+        {
+          "word": "actually",
+          "start_ms": 70520,
+          "end_ms": 70920
+        },
+        {
+          "word": "asked",
+          "start_ms": 70920,
+          "end_ms": 71180
+        },
+        {
+          "word": "for.",
+          "start_ms": 71180,
+          "end_ms": 71280
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "Just as I stood up to complain, the other Alex walked over, peering suspiciously into his cup.",
+      "start_ms": 72440,
+      "end_ms": 77120,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 72440,
+          "end_ms": 72460
+        },
+        {
+          "word": "as",
+          "start_ms": 72440,
+          "end_ms": 72620
+        },
+        {
+          "word": "I",
+          "start_ms": 72620,
+          "end_ms": 72740
+        },
+        {
+          "word": "stood",
+          "start_ms": 72740,
+          "end_ms": 72900
+        },
+        {
+          "word": "up",
+          "start_ms": 72900,
+          "end_ms": 73020
+        },
+        {
+          "word": "to",
+          "start_ms": 73020,
+          "end_ms": 73140
+        },
+        {
+          "word": "complain,",
+          "start_ms": 73140,
+          "end_ms": 73440
+        },
+        {
+          "word": "the",
+          "start_ms": 73960,
+          "end_ms": 73980
+        },
+        {
+          "word": "other",
+          "start_ms": 73960,
+          "end_ms": 74220
+        },
+        {
+          "word": "Alex",
+          "start_ms": 74220,
+          "end_ms": 74400
+        },
+        {
+          "word": "walked",
+          "start_ms": 74400,
+          "end_ms": 74740
+        },
+        {
+          "word": "over,",
+          "start_ms": 74740,
+          "end_ms": 75220
+        },
+        {
+          "word": "peering",
+          "start_ms": 75300,
+          "end_ms": 75520
+        },
+        {
+          "word": "suspiciously",
+          "start_ms": 75520,
+          "end_ms": 76380
+        },
+        {
+          "word": "into",
+          "start_ms": 76380,
+          "end_ms": 76620
+        },
+        {
+          "word": "his",
+          "start_ms": 76620,
+          "end_ms": 76800
+        },
+        {
+          "word": "cup.",
+          "start_ms": 76800,
+          "end_ms": 77120
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "\"Pale,\" he said.",
+      "start_ms": 77920,
+      "end_ms": 78800,
+      "words": [
+        {
+          "word": "\"Pale,\"",
+          "start_ms": 77920,
+          "end_ms": 78280
+        },
+        {
+          "word": "he",
+          "start_ms": 78560,
+          "end_ms": 78580
+        },
+        {
+          "word": "said.",
+          "start_ms": 78560,
+          "end_ms": 78800
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "\"She made my usual too.\"",
+      "start_ms": 79260,
+      "end_ms": 80560,
+      "words": [
+        {
+          "word": "\"She",
+          "start_ms": 79260,
+          "end_ms": 79360
+        },
+        {
+          "word": "made",
+          "start_ms": 79360,
+          "end_ms": 79500
+        },
+        {
+          "word": "my",
+          "start_ms": 79500,
+          "end_ms": 79680
+        },
+        {
+          "word": "usual",
+          "start_ms": 79680,
+          "end_ms": 79960
+        },
+        {
+          "word": "too.\"",
+          "start_ms": 79960,
+          "end_ms": 80560
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "\"Wait,\" I said.",
+      "start_ms": 80960,
+      "end_ms": 82180,
+      "words": [
+        {
+          "word": "\"Wait,\"",
+          "start_ms": 80960,
+          "end_ms": 81420
+        },
+        {
+          "word": "I",
+          "start_ms": 81760,
+          "end_ms": 81860
+        },
+        {
+          "word": "said.",
+          "start_ms": 81860,
+          "end_ms": 82180
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "\"What did you order?\"",
+      "start_ms": 82180,
+      "end_ms": 82760,
+      "words": [
+        {
+          "word": "\"What",
+          "start_ms": 82180,
+          "end_ms": 82220
+        },
+        {
+          "word": "did",
+          "start_ms": 82220,
+          "end_ms": 82320
+        },
+        {
+          "word": "you",
+          "start_ms": 82320,
+          "end_ms": 82460
+        },
+        {
+          "word": "order?\"",
+          "start_ms": 82460,
+          "end_ms": 82760
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "\"Black.",
+      "start_ms": 83260,
+      "end_ms": 83610,
+      "words": [
+        {
+          "word": "\"Black.",
+          "start_ms": 83260,
+          "end_ms": 83610
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "Just felt like a change.\"",
+      "start_ms": 84180,
+      "end_ms": 85200,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 84180,
+          "end_ms": 84280
+        },
+        {
+          "word": "felt",
+          "start_ms": 84280,
+          "end_ms": 84640
+        },
+        {
+          "word": "like",
+          "start_ms": 84640,
+          "end_ms": 84800
+        },
+        {
+          "word": "a",
+          "start_ms": 84800,
+          "end_ms": 84880
+        },
+        {
+          "word": "change.\"",
+          "start_ms": 84880,
+          "end_ms": 85200
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "We both froze.",
+      "start_ms": 86100,
+      "end_ms": 86760,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 86100,
+          "end_ms": 86200
+        },
+        {
+          "word": "both",
+          "start_ms": 86200,
+          "end_ms": 86360
+        },
+        {
+          "word": "froze.",
+          "start_ms": 86360,
+          "end_ms": 86760
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "Slowly, we turned our cups around to check the names.",
+      "start_ms": 88040,
+      "end_ms": 90260,
+      "words": [
+        {
+          "word": "Slowly,",
+          "start_ms": 88040,
+          "end_ms": 88220
+        },
+        {
+          "word": "we",
+          "start_ms": 88220,
+          "end_ms": 88300
+        },
+        {
+          "word": "turned",
+          "start_ms": 88300,
+          "end_ms": 88560
+        },
+        {
+          "word": "our",
+          "start_ms": 88560,
+          "end_ms": 88760
+        },
+        {
+          "word": "cups",
+          "start_ms": 88760,
+          "end_ms": 88880
+        },
+        {
+          "word": "around",
+          "start_ms": 88880,
+          "end_ms": 89220
+        },
+        {
+          "word": "to",
+          "start_ms": 89220,
+          "end_ms": 89420
+        },
+        {
+          "word": "check",
+          "start_ms": 89420,
+          "end_ms": 89600
+        },
+        {
+          "word": "the",
+          "start_ms": 89600,
+          "end_ms": 89780
+        },
+        {
+          "word": "names.",
+          "start_ms": 89780,
+          "end_ms": 90260
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 9,
+      "text": "\"Alex\" stared back from mine.",
+      "start_ms": 91150,
+      "end_ms": 92500,
+      "words": [
+        {
+          "word": "\"Alex\"",
+          "start_ms": 91150,
+          "end_ms": 91700
+        },
+        {
+          "word": "stared",
+          "start_ms": 91760,
+          "end_ms": 91780
+        },
+        {
+          "word": "back",
+          "start_ms": 91760,
+          "end_ms": 91980
+        },
+        {
+          "word": "from",
+          "start_ms": 92020,
+          "end_ms": 92200
+        },
+        {
+          "word": "mine.",
+          "start_ms": 92200,
+          "end_ms": 92500
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 9,
+      "text": "\"Alex\" stared back from his.",
+      "start_ms": 93260,
+      "end_ms": 95140,
+      "words": [
+        {
+          "word": "\"Alex\"",
+          "start_ms": 93260,
+          "end_ms": 93920
+        },
+        {
+          "word": "stared",
+          "start_ms": 93920,
+          "end_ms": 93960
+        },
+        {
+          "word": "back",
+          "start_ms": 93960,
+          "end_ms": 94240
+        },
+        {
+          "word": "from",
+          "start_ms": 94240,
+          "end_ms": 94440
+        },
+        {
+          "word": "his.",
+          "start_ms": 94440,
+          "end_ms": 95140
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 9,
+      "text": "The shop had done its job to the letter, and somehow we had still ended up with each other's drinks.",
+      "start_ms": 95580,
+      "end_ms": 100650,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 95580,
+          "end_ms": 95600
+        },
+        {
+          "word": "shop",
+          "start_ms": 95580,
+          "end_ms": 95740
+        },
+        {
+          "word": "had",
+          "start_ms": 95740,
+          "end_ms": 95940
+        },
+        {
+          "word": "done",
+          "start_ms": 95940,
+          "end_ms": 96180
+        },
+        {
+          "word": "its",
+          "start_ms": 96180,
+          "end_ms": 96300
+        },
+        {
+          "word": "job",
+          "start_ms": 96300,
+          "end_ms": 96540
+        },
+        {
+          "word": "to",
+          "start_ms": 96540,
+          "end_ms": 96740
+        },
+        {
+          "word": "the",
+          "start_ms": 96740,
+          "end_ms": 96860
+        },
+        {
+          "word": "letter,",
+          "start_ms": 96860,
+          "end_ms": 97180
+        },
+        {
+          "word": "and",
+          "start_ms": 97540,
+          "end_ms": 97560
+        },
+        {
+          "word": "somehow",
+          "start_ms": 97540,
+          "end_ms": 97900
+        },
+        {
+          "word": "we",
+          "start_ms": 98400,
+          "end_ms": 98500
+        },
+        {
+          "word": "had",
+          "start_ms": 98500,
+          "end_ms": 98640
+        },
+        {
+          "word": "still",
+          "start_ms": 98640,
+          "end_ms": 98920
+        },
+        {
+          "word": "ended",
+          "start_ms": 98920,
+          "end_ms": 99160
+        },
+        {
+          "word": "up",
+          "start_ms": 99160,
+          "end_ms": 99380
+        },
+        {
+          "word": "with",
+          "start_ms": 99380,
+          "end_ms": 99500
+        },
+        {
+          "word": "each",
+          "start_ms": 99500,
+          "end_ms": 99620
+        },
+        {
+          "word": "other's",
+          "start_ms": 99620,
+          "end_ms": 100100
+        },
+        {
+          "word": "drinks.",
+          "start_ms": 100100,
+          "end_ms": 100650
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 10,
+      "text": "We carried both cups back to the counter.",
+      "start_ms": 101400,
+      "end_ms": 103450,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 101400,
+          "end_ms": 101500
+        },
+        {
+          "word": "carried",
+          "start_ms": 101500,
+          "end_ms": 101680
+        },
+        {
+          "word": "both",
+          "start_ms": 101680,
+          "end_ms": 102000
+        },
+        {
+          "word": "cups",
+          "start_ms": 102000,
+          "end_ms": 102260
+        },
+        {
+          "word": "back",
+          "start_ms": 102260,
+          "end_ms": 102560
+        },
+        {
+          "word": "to",
+          "start_ms": 102560,
+          "end_ms": 102740
+        },
+        {
+          "word": "the",
+          "start_ms": 102740,
+          "end_ms": 102800
+        },
+        {
+          "word": "counter.",
+          "start_ms": 102800,
+          "end_ms": 103450
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 10,
+      "text": "The barista barely looked up before tapping the edge of one lid.",
+      "start_ms": 103720,
+      "end_ms": 106300,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 103720,
+          "end_ms": 103740
+        },
+        {
+          "word": "barista",
+          "start_ms": 103740,
+          "end_ms": 104040
+        },
+        {
+          "word": "barely",
+          "start_ms": 104040,
+          "end_ms": 104320
+        },
+        {
+          "word": "looked",
+          "start_ms": 104320,
+          "end_ms": 104660
+        },
+        {
+          "word": "up",
+          "start_ms": 104660,
+          "end_ms": 104860
+        },
+        {
+          "word": "before",
+          "start_ms": 105060,
+          "end_ms": 105160
+        },
+        {
+          "word": "tapping",
+          "start_ms": 105160,
+          "end_ms": 105460
+        },
+        {
+          "word": "the",
+          "start_ms": 105460,
+          "end_ms": 105680
+        },
+        {
+          "word": "edge",
+          "start_ms": 105680,
+          "end_ms": 105820
+        },
+        {
+          "word": "of",
+          "start_ms": 105820,
+          "end_ms": 105940
+        },
+        {
+          "word": "one",
+          "start_ms": 105940,
+          "end_ms": 106080
+        },
+        {
+          "word": "lid.",
+          "start_ms": 106080,
+          "end_ms": 106300
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 10,
+      "text": "There, right beside the drinking hole, sat a neat little blue dot.",
+      "start_ms": 106980,
+      "end_ms": 110720,
+      "words": [
+        {
+          "word": "There,",
+          "start_ms": 106980,
+          "end_ms": 107400
+        },
+        {
+          "word": "right",
+          "start_ms": 107820,
+          "end_ms": 107880
+        },
+        {
+          "word": "beside",
+          "start_ms": 107880,
+          "end_ms": 108080
+        },
+        {
+          "word": "the",
+          "start_ms": 108080,
+          "end_ms": 108300
+        },
+        {
+          "word": "drinking",
+          "start_ms": 108300,
+          "end_ms": 108460
+        },
+        {
+          "word": "hole,",
+          "start_ms": 108460,
+          "end_ms": 108940
+        },
+        {
+          "word": "sat",
+          "start_ms": 109300,
+          "end_ms": 109360
+        },
+        {
+          "word": "a",
+          "start_ms": 109360,
+          "end_ms": 109480
+        },
+        {
+          "word": "neat",
+          "start_ms": 109480,
+          "end_ms": 109660
+        },
+        {
+          "word": "little",
+          "start_ms": 109660,
+          "end_ms": 109960
+        },
+        {
+          "word": "blue",
+          "start_ms": 109960,
+          "end_ms": 110300
+        },
+        {
+          "word": "dot.",
+          "start_ms": 110300,
+          "end_ms": 110720
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 11,
+      "text": "\"Blue dot means milk,\" she said with a small smile.",
+      "start_ms": 111500,
+      "end_ms": 113960,
+      "words": [
+        {
+          "word": "\"Blue",
+          "start_ms": 111500,
+          "end_ms": 111600
+        },
+        {
+          "word": "dot",
+          "start_ms": 111600,
+          "end_ms": 111800
+        },
+        {
+          "word": "means",
+          "start_ms": 111800,
+          "end_ms": 112020
+        },
+        {
+          "word": "milk,\"",
+          "start_ms": 112020,
+          "end_ms": 112380
+        },
+        {
+          "word": "she",
+          "start_ms": 112760,
+          "end_ms": 112780
+        },
+        {
+          "word": "said",
+          "start_ms": 112780,
+          "end_ms": 112960
+        },
+        {
+          "word": "with",
+          "start_ms": 112960,
+          "end_ms": 113100
+        },
+        {
+          "word": "a",
+          "start_ms": 113100,
+          "end_ms": 113200
+        },
+        {
+          "word": "small",
+          "start_ms": 113200,
+          "end_ms": 113420
+        },
+        {
+          "word": "smile.",
+          "start_ms": 113460,
+          "end_ms": 113960
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 11,
+      "text": "\"You two were so busy reading your own names that you missed the clue.\"",
+      "start_ms": 114480,
+      "end_ms": 117420,
+      "words": [
+        {
+          "word": "\"You",
+          "start_ms": 114480,
+          "end_ms": 114500
+        },
+        {
+          "word": "two",
+          "start_ms": 114480,
+          "end_ms": 114640
+        },
+        {
+          "word": "were",
+          "start_ms": 114640,
+          "end_ms": 114800
+        },
+        {
+          "word": "so",
+          "start_ms": 114800,
+          "end_ms": 115020
+        },
+        {
+          "word": "busy",
+          "start_ms": 115020,
+          "end_ms": 115280
+        },
+        {
+          "word": "reading",
+          "start_ms": 115280,
+          "end_ms": 115580
+        },
+        {
+          "word": "your",
+          "start_ms": 115580,
+          "end_ms": 115820
+        },
+        {
+          "word": "own",
+          "start_ms": 115820,
+          "end_ms": 115940
+        },
+        {
+          "word": "names",
+          "start_ms": 115940,
+          "end_ms": 116180
+        },
+        {
+          "word": "that",
+          "start_ms": 116180,
+          "end_ms": 116700
+        },
+        {
+          "word": "you",
+          "start_ms": 116700,
+          "end_ms": 116780
+        },
+        {
+          "word": "missed",
+          "start_ms": 116780,
+          "end_ms": 116940
+        },
+        {
+          "word": "the",
+          "start_ms": 116940,
+          "end_ms": 117080
+        },
+        {
+          "word": "clue.\"",
+          "start_ms": 117080,
+          "end_ms": 117420
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 12,
+      "text": "Neither of us had taken a sip.",
+      "start_ms": 118440,
+      "end_ms": 119720,
+      "words": [
+        {
+          "word": "Neither",
+          "start_ms": 118440,
+          "end_ms": 118460
+        },
+        {
+          "word": "of",
+          "start_ms": 118440,
+          "end_ms": 118680
+        },
+        {
+          "word": "us",
+          "start_ms": 118680,
+          "end_ms": 118860
+        },
+        {
+          "word": "had",
+          "start_ms": 118860,
+          "end_ms": 119140
+        },
+        {
+          "word": "taken",
+          "start_ms": 119360,
+          "end_ms": 119480
+        },
+        {
+          "word": "a",
+          "start_ms": 119520,
+          "end_ms": 119620
+        },
+        {
+          "word": "sip.",
+          "start_ms": 119620,
+          "end_ms": 119720
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 12,
+      "text": "We traded cups, laughed at ourselves, and sat down by the window.",
+      "start_ms": 120340,
+      "end_ms": 124520,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 120340,
+          "end_ms": 120360
+        },
+        {
+          "word": "traded",
+          "start_ms": 120360,
+          "end_ms": 120720
+        },
+        {
+          "word": "cups,",
+          "start_ms": 120720,
+          "end_ms": 121460
+        },
+        {
+          "word": "laughed",
+          "start_ms": 121780,
+          "end_ms": 121860
+        },
+        {
+          "word": "at",
+          "start_ms": 121860,
+          "end_ms": 122080
+        },
+        {
+          "word": "ourselves,",
+          "start_ms": 122080,
+          "end_ms": 122420
+        },
+        {
+          "word": "and",
+          "start_ms": 122420,
+          "end_ms": 123020
+        },
+        {
+          "word": "sat",
+          "start_ms": 123020,
+          "end_ms": 123300
+        },
+        {
+          "word": "down",
+          "start_ms": 123300,
+          "end_ms": 123680
+        },
+        {
+          "word": "by",
+          "start_ms": 123680,
+          "end_ms": 123920
+        },
+        {
+          "word": "the",
+          "start_ms": 123920,
+          "end_ms": 124060
+        },
+        {
+          "word": "window.",
+          "start_ms": 124060,
+          "end_ms": 124520
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 12,
+      "text": "The bus came and went, and for the first time all year, neither Alex rushed to catch it.",
+      "start_ms": 125200,
+      "end_ms": 131540,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 125200,
+          "end_ms": 125300
+        },
+        {
+          "word": "bus",
+          "start_ms": 125300,
+          "end_ms": 125500
+        },
+        {
+          "word": "came",
+          "start_ms": 125500,
+          "end_ms": 125960
+        },
+        {
+          "word": "and",
+          "start_ms": 125960,
+          "end_ms": 126160
+        },
+        {
+          "word": "went,",
+          "start_ms": 126160,
+          "end_ms": 126480
+        },
+        {
+          "word": "and",
+          "start_ms": 126980,
+          "end_ms": 127060
+        },
+        {
+          "word": "for",
+          "start_ms": 127060,
+          "end_ms": 127240
+        },
+        {
+          "word": "the",
+          "start_ms": 127240,
+          "end_ms": 127360
+        },
+        {
+          "word": "first",
+          "start_ms": 127360,
+          "end_ms": 127720
+        },
+        {
+          "word": "time",
+          "start_ms": 127720,
+          "end_ms": 128140
+        },
+        {
+          "word": "all",
+          "start_ms": 128140,
+          "end_ms": 128560
+        },
+        {
+          "word": "year,",
+          "start_ms": 128560,
+          "end_ms": 129180
+        },
+        {
+          "word": "neither",
+          "start_ms": 129680,
+          "end_ms": 129860
+        },
+        {
+          "word": "Alex",
+          "start_ms": 129860,
+          "end_ms": 130120
+        },
+        {
+          "word": "rushed",
+          "start_ms": 130120,
+          "end_ms": 130700
+        },
+        {
+          "word": "to",
+          "start_ms": 131020,
+          "end_ms": 131120
+        },
+        {
+          "word": "catch",
+          "start_ms": 131120,
+          "end_ms": 131340
+        },
+        {
+          "word": "it.",
+          "start_ms": 131340,
+          "end_ms": 131540
+        }
+      ]
+    }
+  ]
+}

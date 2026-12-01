@@ -1,0 +1,1634 @@
+{
+  "article_id": "C09-09",
+  "voice_name": "Fenrir",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "e51330496862a805a5f06598b51556eaac3a74dd03269f4dd9a89d0101dc4c8c",
+  "duration_ms": 119440,
+  "input_lufs": -20.4,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Snake with Extra Feet",
+      "start_ms": 20,
+      "end_ms": 1760,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 20,
+          "end_ms": 60
+        },
+        {
+          "word": "Snake",
+          "start_ms": 60,
+          "end_ms": 360
+        },
+        {
+          "word": "with",
+          "start_ms": 360,
+          "end_ms": 860
+        },
+        {
+          "word": "Extra",
+          "start_ms": 860,
+          "end_ms": 1120
+        },
+        {
+          "word": "Feet",
+          "start_ms": 1120,
+          "end_ms": 1760
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In the ancient Chinese chronicle Strategies of the Warring States, a wise adviser named Chen Zhen tries to stop a victorious Chu general from pushing an already won war too far.",
+      "start_ms": 2980,
+      "end_ms": 15240,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 2980,
+          "end_ms": 3080
+        },
+        {
+          "word": "the",
+          "start_ms": 3080,
+          "end_ms": 3180
+        },
+        {
+          "word": "ancient",
+          "start_ms": 3180,
+          "end_ms": 3400
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 3400,
+          "end_ms": 3920
+        },
+        {
+          "word": "chronicle",
+          "start_ms": 3920,
+          "end_ms": 4480
+        },
+        {
+          "word": "Strategies",
+          "start_ms": 4480,
+          "end_ms": 5080
+        },
+        {
+          "word": "of",
+          "start_ms": 5080,
+          "end_ms": 5660
+        },
+        {
+          "word": "the",
+          "start_ms": 5660,
+          "end_ms": 5760
+        },
+        {
+          "word": "Warring",
+          "start_ms": 5760,
+          "end_ms": 6160
+        },
+        {
+          "word": "States,",
+          "start_ms": 6160,
+          "end_ms": 6840
+        },
+        {
+          "word": "a",
+          "start_ms": 7280,
+          "end_ms": 7300
+        },
+        {
+          "word": "wise",
+          "start_ms": 7280,
+          "end_ms": 7560
+        },
+        {
+          "word": "adviser",
+          "start_ms": 7560,
+          "end_ms": 8080
+        },
+        {
+          "word": "named",
+          "start_ms": 8080,
+          "end_ms": 8480
+        },
+        {
+          "word": "Chen",
+          "start_ms": 8480,
+          "end_ms": 8780
+        },
+        {
+          "word": "Zhen",
+          "start_ms": 8780,
+          "end_ms": 9240
+        },
+        {
+          "word": "tries",
+          "start_ms": 9240,
+          "end_ms": 9760
+        },
+        {
+          "word": "to",
+          "start_ms": 9760,
+          "end_ms": 10020
+        },
+        {
+          "word": "stop",
+          "start_ms": 10020,
+          "end_ms": 10440
+        },
+        {
+          "word": "a",
+          "start_ms": 10440,
+          "end_ms": 10720
+        },
+        {
+          "word": "victorious",
+          "start_ms": 10720,
+          "end_ms": 11220
+        },
+        {
+          "word": "Chu",
+          "start_ms": 11220,
+          "end_ms": 11640
+        },
+        {
+          "word": "general",
+          "start_ms": 11640,
+          "end_ms": 12180
+        },
+        {
+          "word": "from",
+          "start_ms": 12180,
+          "end_ms": 12720
+        },
+        {
+          "word": "pushing",
+          "start_ms": 12720,
+          "end_ms": 13080
+        },
+        {
+          "word": "an",
+          "start_ms": 13080,
+          "end_ms": 13260
+        },
+        {
+          "word": "already",
+          "start_ms": 13260,
+          "end_ms": 13580
+        },
+        {
+          "word": "won",
+          "start_ms": 13580,
+          "end_ms": 13940
+        },
+        {
+          "word": "war",
+          "start_ms": 13940,
+          "end_ms": 14440
+        },
+        {
+          "word": "too",
+          "start_ms": 14680,
+          "end_ms": 14780
+        },
+        {
+          "word": "far.",
+          "start_ms": 14780,
+          "end_ms": 15240
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Rather than lecturing him on military theory, Chen Zhen tells a quick, unforgettable drinking story.",
+      "start_ms": 16420,
+      "end_ms": 22360,
+      "words": [
+        {
+          "word": "Rather",
+          "start_ms": 16420,
+          "end_ms": 16520
+        },
+        {
+          "word": "than",
+          "start_ms": 16520,
+          "end_ms": 16820
+        },
+        {
+          "word": "lecturing",
+          "start_ms": 16820,
+          "end_ms": 17240
+        },
+        {
+          "word": "him",
+          "start_ms": 17240,
+          "end_ms": 17500
+        },
+        {
+          "word": "on",
+          "start_ms": 17500,
+          "end_ms": 17700
+        },
+        {
+          "word": "military",
+          "start_ms": 17700,
+          "end_ms": 17940
+        },
+        {
+          "word": "theory,",
+          "start_ms": 17940,
+          "end_ms": 18590
+        },
+        {
+          "word": "Chen",
+          "start_ms": 19060,
+          "end_ms": 19140
+        },
+        {
+          "word": "Zhen",
+          "start_ms": 19140,
+          "end_ms": 19520
+        },
+        {
+          "word": "tells",
+          "start_ms": 19520,
+          "end_ms": 19820
+        },
+        {
+          "word": "a",
+          "start_ms": 19820,
+          "end_ms": 20160
+        },
+        {
+          "word": "quick,",
+          "start_ms": 20160,
+          "end_ms": 20520
+        },
+        {
+          "word": "unforgettable",
+          "start_ms": 20900,
+          "end_ms": 21460
+        },
+        {
+          "word": "drinking",
+          "start_ms": 21460,
+          "end_ms": 21960
+        },
+        {
+          "word": "story.",
+          "start_ms": 21960,
+          "end_ms": 22360
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "After a household sacrifice in Chu, the master rewards his retainers with a single jug of fine wine.",
+      "start_ms": 23580,
+      "end_ms": 30560,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 23580,
+          "end_ms": 23840
+        },
+        {
+          "word": "a",
+          "start_ms": 23840,
+          "end_ms": 24000
+        },
+        {
+          "word": "household",
+          "start_ms": 24000,
+          "end_ms": 24280
+        },
+        {
+          "word": "sacrifice",
+          "start_ms": 24280,
+          "end_ms": 24900
+        },
+        {
+          "word": "in",
+          "start_ms": 24900,
+          "end_ms": 25460
+        },
+        {
+          "word": "Chu,",
+          "start_ms": 25460,
+          "end_ms": 25880
+        },
+        {
+          "word": "the",
+          "start_ms": 26360,
+          "end_ms": 26460
+        },
+        {
+          "word": "master",
+          "start_ms": 26460,
+          "end_ms": 26820
+        },
+        {
+          "word": "rewards",
+          "start_ms": 26820,
+          "end_ms": 27260
+        },
+        {
+          "word": "his",
+          "start_ms": 27260,
+          "end_ms": 27640
+        },
+        {
+          "word": "retainers",
+          "start_ms": 27640,
+          "end_ms": 28300
+        },
+        {
+          "word": "with",
+          "start_ms": 28300,
+          "end_ms": 28500
+        },
+        {
+          "word": "a",
+          "start_ms": 28500,
+          "end_ms": 28600
+        },
+        {
+          "word": "single",
+          "start_ms": 28600,
+          "end_ms": 28900
+        },
+        {
+          "word": "jug",
+          "start_ms": 28900,
+          "end_ms": 29320
+        },
+        {
+          "word": "of",
+          "start_ms": 29320,
+          "end_ms": 29760
+        },
+        {
+          "word": "fine",
+          "start_ms": 30020,
+          "end_ms": 30240
+        },
+        {
+          "word": "wine.",
+          "start_ms": 30240,
+          "end_ms": 30560
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Several hungry men stare at the jug—clearly too small to satisfy everyone, yet more than enough for one lucky drinker.",
+      "start_ms": 31540,
+      "end_ms": 39480,
+      "words": [
+        {
+          "word": "Several",
+          "start_ms": 31540,
+          "end_ms": 31740
+        },
+        {
+          "word": "hungry",
+          "start_ms": 31740,
+          "end_ms": 32080
+        },
+        {
+          "word": "men",
+          "start_ms": 32080,
+          "end_ms": 32580
+        },
+        {
+          "word": "stare",
+          "start_ms": 32580,
+          "end_ms": 32940
+        },
+        {
+          "word": "at",
+          "start_ms": 32940,
+          "end_ms": 33300
+        },
+        {
+          "word": "the",
+          "start_ms": 33300,
+          "end_ms": 33400
+        },
+        {
+          "word": "jug—clearly",
+          "start_ms": 33520,
+          "end_ms": 34500
+        },
+        {
+          "word": "too",
+          "start_ms": 34500,
+          "end_ms": 34660
+        },
+        {
+          "word": "small",
+          "start_ms": 34660,
+          "end_ms": 35060
+        },
+        {
+          "word": "to",
+          "start_ms": 35060,
+          "end_ms": 35380
+        },
+        {
+          "word": "satisfy",
+          "start_ms": 35400,
+          "end_ms": 35800
+        },
+        {
+          "word": "everyone,",
+          "start_ms": 35800,
+          "end_ms": 36360
+        },
+        {
+          "word": "yet",
+          "start_ms": 36980,
+          "end_ms": 37020
+        },
+        {
+          "word": "more",
+          "start_ms": 37020,
+          "end_ms": 37300
+        },
+        {
+          "word": "than",
+          "start_ms": 37300,
+          "end_ms": 37540
+        },
+        {
+          "word": "enough",
+          "start_ms": 37540,
+          "end_ms": 37860
+        },
+        {
+          "word": "for",
+          "start_ms": 37860,
+          "end_ms": 38340
+        },
+        {
+          "word": "one",
+          "start_ms": 38340,
+          "end_ms": 38620
+        },
+        {
+          "word": "lucky",
+          "start_ms": 38620,
+          "end_ms": 39000
+        },
+        {
+          "word": "drinker.",
+          "start_ms": 39000,
+          "end_ms": 39480
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Somebody proposes a fair game: 'Let's each draw a snake on the ground with a stick.",
+      "start_ms": 40680,
+      "end_ms": 45400,
+      "words": [
+        {
+          "word": "Somebody",
+          "start_ms": 40680,
+          "end_ms": 40720
+        },
+        {
+          "word": "proposes",
+          "start_ms": 40720,
+          "end_ms": 41080
+        },
+        {
+          "word": "a",
+          "start_ms": 41080,
+          "end_ms": 41520
+        },
+        {
+          "word": "fair",
+          "start_ms": 41600,
+          "end_ms": 41700
+        },
+        {
+          "word": "game:",
+          "start_ms": 41700,
+          "end_ms": 42160
+        },
+        {
+          "word": "'Let's",
+          "start_ms": 42760,
+          "end_ms": 43020
+        },
+        {
+          "word": "each",
+          "start_ms": 43020,
+          "end_ms": 43200
+        },
+        {
+          "word": "draw",
+          "start_ms": 43420,
+          "end_ms": 43580
+        },
+        {
+          "word": "a",
+          "start_ms": 43580,
+          "end_ms": 43840
+        },
+        {
+          "word": "snake",
+          "start_ms": 43840,
+          "end_ms": 44100
+        },
+        {
+          "word": "on",
+          "start_ms": 44100,
+          "end_ms": 44340
+        },
+        {
+          "word": "the",
+          "start_ms": 44340,
+          "end_ms": 44440
+        },
+        {
+          "word": "ground",
+          "start_ms": 44440,
+          "end_ms": 44700
+        },
+        {
+          "word": "with",
+          "start_ms": 44700,
+          "end_ms": 44980
+        },
+        {
+          "word": "a",
+          "start_ms": 44980,
+          "end_ms": 45080
+        },
+        {
+          "word": "stick.",
+          "start_ms": 45080,
+          "end_ms": 45400
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Whoever finishes first gets the whole jug!'",
+      "start_ms": 46080,
+      "end_ms": 48120,
+      "words": [
+        {
+          "word": "Whoever",
+          "start_ms": 46080,
+          "end_ms": 46140
+        },
+        {
+          "word": "finishes",
+          "start_ms": 46140,
+          "end_ms": 46500
+        },
+        {
+          "word": "first",
+          "start_ms": 46500,
+          "end_ms": 46960
+        },
+        {
+          "word": "gets",
+          "start_ms": 46960,
+          "end_ms": 47500
+        },
+        {
+          "word": "the",
+          "start_ms": 47500,
+          "end_ms": 47680
+        },
+        {
+          "word": "whole",
+          "start_ms": 47700,
+          "end_ms": 47800
+        },
+        {
+          "word": "jug!'",
+          "start_ms": 47800,
+          "end_ms": 48120
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Sticks scratch feverishly across the dirt.",
+      "start_ms": 49220,
+      "end_ms": 52400,
+      "words": [
+        {
+          "word": "Sticks",
+          "start_ms": 49220,
+          "end_ms": 49580
+        },
+        {
+          "word": "scratch",
+          "start_ms": 49580,
+          "end_ms": 49920
+        },
+        {
+          "word": "feverishly",
+          "start_ms": 49920,
+          "end_ms": 50880
+        },
+        {
+          "word": "across",
+          "start_ms": 51100,
+          "end_ms": 51200
+        },
+        {
+          "word": "the",
+          "start_ms": 51200,
+          "end_ms": 51500
+        },
+        {
+          "word": "dirt.",
+          "start_ms": 51500,
+          "end_ms": 52400
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "One quick-handed man finishes his curling serpent cleanly ahead of the rest, scoops up the wine jug in his left hand, and glances over at his sweating rivals still half-finished.",
+      "start_ms": 52660,
+      "end_ms": 63860,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 52660,
+          "end_ms": 52780
+        },
+        {
+          "word": "quick-handed",
+          "start_ms": 52780,
+          "end_ms": 53340
+        },
+        {
+          "word": "man",
+          "start_ms": 53340,
+          "end_ms": 53640
+        },
+        {
+          "word": "finishes",
+          "start_ms": 53640,
+          "end_ms": 54140
+        },
+        {
+          "word": "his",
+          "start_ms": 54140,
+          "end_ms": 54460
+        },
+        {
+          "word": "curling",
+          "start_ms": 54460,
+          "end_ms": 54920
+        },
+        {
+          "word": "serpent",
+          "start_ms": 54920,
+          "end_ms": 55220
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 55220,
+          "end_ms": 55960
+        },
+        {
+          "word": "ahead",
+          "start_ms": 55960,
+          "end_ms": 56220
+        },
+        {
+          "word": "of",
+          "start_ms": 56220,
+          "end_ms": 56300
+        },
+        {
+          "word": "the",
+          "start_ms": 56300,
+          "end_ms": 56440
+        },
+        {
+          "word": "rest,",
+          "start_ms": 56440,
+          "end_ms": 57190
+        },
+        {
+          "word": "scoops",
+          "start_ms": 57320,
+          "end_ms": 57520
+        },
+        {
+          "word": "up",
+          "start_ms": 57520,
+          "end_ms": 57660
+        },
+        {
+          "word": "the",
+          "start_ms": 57660,
+          "end_ms": 57820
+        },
+        {
+          "word": "wine",
+          "start_ms": 57820,
+          "end_ms": 58060
+        },
+        {
+          "word": "jug",
+          "start_ms": 58060,
+          "end_ms": 58260
+        },
+        {
+          "word": "in",
+          "start_ms": 58260,
+          "end_ms": 58460
+        },
+        {
+          "word": "his",
+          "start_ms": 58460,
+          "end_ms": 58560
+        },
+        {
+          "word": "left",
+          "start_ms": 58560,
+          "end_ms": 58700
+        },
+        {
+          "word": "hand,",
+          "start_ms": 58700,
+          "end_ms": 58800
+        },
+        {
+          "word": "and",
+          "start_ms": 59380,
+          "end_ms": 59480
+        },
+        {
+          "word": "glances",
+          "start_ms": 59480,
+          "end_ms": 59720
+        },
+        {
+          "word": "over",
+          "start_ms": 59720,
+          "end_ms": 60280
+        },
+        {
+          "word": "at",
+          "start_ms": 60280,
+          "end_ms": 60500
+        },
+        {
+          "word": "his",
+          "start_ms": 60520,
+          "end_ms": 60620
+        },
+        {
+          "word": "sweating",
+          "start_ms": 60620,
+          "end_ms": 60920
+        },
+        {
+          "word": "rivals",
+          "start_ms": 60920,
+          "end_ms": 61420
+        },
+        {
+          "word": "still",
+          "start_ms": 61960,
+          "end_ms": 62060
+        },
+        {
+          "word": "half-finished.",
+          "start_ms": 62060,
+          "end_ms": 63860
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Showing off, he smirks: 'I even have time to give mine feet!'",
+      "start_ms": 63860,
+      "end_ms": 66940,
+      "words": [
+        {
+          "word": "Showing",
+          "start_ms": 63860,
+          "end_ms": 64080
+        },
+        {
+          "word": "off,",
+          "start_ms": 64080,
+          "end_ms": 64320
+        },
+        {
+          "word": "he",
+          "start_ms": 64600,
+          "end_ms": 64620
+        },
+        {
+          "word": "smirks:",
+          "start_ms": 64600,
+          "end_ms": 65080
+        },
+        {
+          "word": "'I",
+          "start_ms": 65540,
+          "end_ms": 65640
+        },
+        {
+          "word": "even",
+          "start_ms": 65640,
+          "end_ms": 65820
+        },
+        {
+          "word": "have",
+          "start_ms": 65820,
+          "end_ms": 65980
+        },
+        {
+          "word": "time",
+          "start_ms": 65980,
+          "end_ms": 66140
+        },
+        {
+          "word": "to",
+          "start_ms": 66140,
+          "end_ms": 66320
+        },
+        {
+          "word": "give",
+          "start_ms": 66320,
+          "end_ms": 66420
+        },
+        {
+          "word": "mine",
+          "start_ms": 66420,
+          "end_ms": 66600
+        },
+        {
+          "word": "feet!'",
+          "start_ms": 66600,
+          "end_ms": 66940
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Before he can sketch the second claw, however, the runner-up finishes his own snake, snatches the jug straight out of the first man's hand, and declares: 'Snakes don't have feet!",
+      "start_ms": 68160,
+      "end_ms": 78220,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 68160,
+          "end_ms": 68260
+        },
+        {
+          "word": "he",
+          "start_ms": 68260,
+          "end_ms": 68600
+        },
+        {
+          "word": "can",
+          "start_ms": 68600,
+          "end_ms": 68720
+        },
+        {
+          "word": "sketch",
+          "start_ms": 68720,
+          "end_ms": 69020
+        },
+        {
+          "word": "the",
+          "start_ms": 69020,
+          "end_ms": 69300
+        },
+        {
+          "word": "second",
+          "start_ms": 69300,
+          "end_ms": 69620
+        },
+        {
+          "word": "claw,",
+          "start_ms": 69620,
+          "end_ms": 70080
+        },
+        {
+          "word": "however,",
+          "start_ms": 70220,
+          "end_ms": 70360
+        },
+        {
+          "word": "the",
+          "start_ms": 70960,
+          "end_ms": 71040
+        },
+        {
+          "word": "runner-up",
+          "start_ms": 71040,
+          "end_ms": 71440
+        },
+        {
+          "word": "finishes",
+          "start_ms": 71740,
+          "end_ms": 71880
+        },
+        {
+          "word": "his",
+          "start_ms": 71880,
+          "end_ms": 72220
+        },
+        {
+          "word": "own",
+          "start_ms": 72220,
+          "end_ms": 72460
+        },
+        {
+          "word": "snake,",
+          "start_ms": 72460,
+          "end_ms": 72840
+        },
+        {
+          "word": "snatches",
+          "start_ms": 73440,
+          "end_ms": 73880
+        },
+        {
+          "word": "the",
+          "start_ms": 73880,
+          "end_ms": 74080
+        },
+        {
+          "word": "jug",
+          "start_ms": 74080,
+          "end_ms": 74220
+        },
+        {
+          "word": "straight",
+          "start_ms": 74220,
+          "end_ms": 74600
+        },
+        {
+          "word": "out",
+          "start_ms": 74600,
+          "end_ms": 74900
+        },
+        {
+          "word": "of",
+          "start_ms": 74900,
+          "end_ms": 75000
+        },
+        {
+          "word": "the",
+          "start_ms": 75000,
+          "end_ms": 75080
+        },
+        {
+          "word": "first",
+          "start_ms": 75080,
+          "end_ms": 75280
+        },
+        {
+          "word": "man's",
+          "start_ms": 75280,
+          "end_ms": 75640
+        },
+        {
+          "word": "hand,",
+          "start_ms": 75640,
+          "end_ms": 75980
+        },
+        {
+          "word": "and",
+          "start_ms": 76200,
+          "end_ms": 76300
+        },
+        {
+          "word": "declares:",
+          "start_ms": 76300,
+          "end_ms": 76860
+        },
+        {
+          "word": "'Snakes",
+          "start_ms": 77560,
+          "end_ms": 77740
+        },
+        {
+          "word": "don't",
+          "start_ms": 77740,
+          "end_ms": 78000
+        },
+        {
+          "word": "have",
+          "start_ms": 78000,
+          "end_ms": 78120
+        },
+        {
+          "word": "feet!",
+          "start_ms": 78120,
+          "end_ms": 78220
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "How can you claim you drew a snake?'",
+      "start_ms": 78980,
+      "end_ms": 80300,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 78980,
+          "end_ms": 79080
+        },
+        {
+          "word": "can",
+          "start_ms": 79080,
+          "end_ms": 79200
+        },
+        {
+          "word": "you",
+          "start_ms": 79200,
+          "end_ms": 79300
+        },
+        {
+          "word": "claim",
+          "start_ms": 79300,
+          "end_ms": 79580
+        },
+        {
+          "word": "you",
+          "start_ms": 79580,
+          "end_ms": 79720
+        },
+        {
+          "word": "drew",
+          "start_ms": 79720,
+          "end_ms": 79860
+        },
+        {
+          "word": "a",
+          "start_ms": 79860,
+          "end_ms": 79980
+        },
+        {
+          "word": "snake?'",
+          "start_ms": 79980,
+          "end_ms": 80300
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "And with that, he drinks the wine down.",
+      "start_ms": 81180,
+      "end_ms": 83100,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 81180,
+          "end_ms": 81280
+        },
+        {
+          "word": "with",
+          "start_ms": 81280,
+          "end_ms": 81400
+        },
+        {
+          "word": "that,",
+          "start_ms": 81400,
+          "end_ms": 81660
+        },
+        {
+          "word": "he",
+          "start_ms": 82060,
+          "end_ms": 82160
+        },
+        {
+          "word": "drinks",
+          "start_ms": 82160,
+          "end_ms": 82300
+        },
+        {
+          "word": "the",
+          "start_ms": 82300,
+          "end_ms": 82560
+        },
+        {
+          "word": "wine",
+          "start_ms": 82560,
+          "end_ms": 82740
+        },
+        {
+          "word": "down.",
+          "start_ms": 82740,
+          "end_ms": 83100
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "In one flash of vanity, the clear winner ruined his own victory.",
+      "start_ms": 84300,
+      "end_ms": 88100,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 84300,
+          "end_ms": 84320
+        },
+        {
+          "word": "one",
+          "start_ms": 84300,
+          "end_ms": 84420
+        },
+        {
+          "word": "flash",
+          "start_ms": 84420,
+          "end_ms": 84800
+        },
+        {
+          "word": "of",
+          "start_ms": 84800,
+          "end_ms": 85200
+        },
+        {
+          "word": "vanity,",
+          "start_ms": 85200,
+          "end_ms": 85640
+        },
+        {
+          "word": "the",
+          "start_ms": 86000,
+          "end_ms": 86020
+        },
+        {
+          "word": "clear",
+          "start_ms": 86100,
+          "end_ms": 86260
+        },
+        {
+          "word": "winner",
+          "start_ms": 86260,
+          "end_ms": 86600
+        },
+        {
+          "word": "ruined",
+          "start_ms": 86600,
+          "end_ms": 87100
+        },
+        {
+          "word": "his",
+          "start_ms": 87100,
+          "end_ms": 87520
+        },
+        {
+          "word": "own",
+          "start_ms": 87520,
+          "end_ms": 87760
+        },
+        {
+          "word": "victory.",
+          "start_ms": 87760,
+          "end_ms": 88100
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Chen Zhen's point landed immediately: the Chu general had already defeated his enemy and won great honour; marching onward into a risky extra campaign would only be adding feet to a finished snake.",
+      "start_ms": 89300,
+      "end_ms": 101600,
+      "words": [
+        {
+          "word": "Chen",
+          "start_ms": 89300,
+          "end_ms": 89340
+        },
+        {
+          "word": "Zhen's",
+          "start_ms": 89340,
+          "end_ms": 89800
+        },
+        {
+          "word": "point",
+          "start_ms": 89800,
+          "end_ms": 89980
+        },
+        {
+          "word": "landed",
+          "start_ms": 89980,
+          "end_ms": 90420
+        },
+        {
+          "word": "immediately:",
+          "start_ms": 90420,
+          "end_ms": 90940
+        },
+        {
+          "word": "the",
+          "start_ms": 91780,
+          "end_ms": 91860
+        },
+        {
+          "word": "Chu",
+          "start_ms": 91860,
+          "end_ms": 91960
+        },
+        {
+          "word": "general",
+          "start_ms": 91960,
+          "end_ms": 92320
+        },
+        {
+          "word": "had",
+          "start_ms": 92320,
+          "end_ms": 92520
+        },
+        {
+          "word": "already",
+          "start_ms": 92520,
+          "end_ms": 92780
+        },
+        {
+          "word": "defeated",
+          "start_ms": 92780,
+          "end_ms": 93160
+        },
+        {
+          "word": "his",
+          "start_ms": 93220,
+          "end_ms": 93520
+        },
+        {
+          "word": "enemy",
+          "start_ms": 93560,
+          "end_ms": 93780
+        },
+        {
+          "word": "and",
+          "start_ms": 93780,
+          "end_ms": 94160
+        },
+        {
+          "word": "won",
+          "start_ms": 94160,
+          "end_ms": 94340
+        },
+        {
+          "word": "great",
+          "start_ms": 94340,
+          "end_ms": 94640
+        },
+        {
+          "word": "honour;",
+          "start_ms": 94640,
+          "end_ms": 96000
+        },
+        {
+          "word": "marching",
+          "start_ms": 96000,
+          "end_ms": 96040
+        },
+        {
+          "word": "onward",
+          "start_ms": 96040,
+          "end_ms": 96340
+        },
+        {
+          "word": "into",
+          "start_ms": 96340,
+          "end_ms": 96840
+        },
+        {
+          "word": "a",
+          "start_ms": 96840,
+          "end_ms": 96940
+        },
+        {
+          "word": "risky",
+          "start_ms": 96940,
+          "end_ms": 97340
+        },
+        {
+          "word": "extra",
+          "start_ms": 97400,
+          "end_ms": 97680
+        },
+        {
+          "word": "campaign",
+          "start_ms": 97680,
+          "end_ms": 98400
+        },
+        {
+          "word": "would",
+          "start_ms": 98400,
+          "end_ms": 99060
+        },
+        {
+          "word": "only",
+          "start_ms": 99060,
+          "end_ms": 99280
+        },
+        {
+          "word": "be",
+          "start_ms": 99280,
+          "end_ms": 99500
+        },
+        {
+          "word": "adding",
+          "start_ms": 99500,
+          "end_ms": 99920
+        },
+        {
+          "word": "feet",
+          "start_ms": 99920,
+          "end_ms": 100280
+        },
+        {
+          "word": "to",
+          "start_ms": 100280,
+          "end_ms": 100800
+        },
+        {
+          "word": "a",
+          "start_ms": 100800,
+          "end_ms": 100920
+        },
+        {
+          "word": "finished",
+          "start_ms": 100920,
+          "end_ms": 101180
+        },
+        {
+          "word": "snake.",
+          "start_ms": 101180,
+          "end_ms": 101600
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Centuries later, 'adding feet to a snake' still pops up everywhere—from over-edited essays and bloated speeches to products buried under gimmicks nobody asked for.",
+      "start_ms": 102780,
+      "end_ms": 113580,
+      "words": [
+        {
+          "word": "Centuries",
+          "start_ms": 102780,
+          "end_ms": 103060
+        },
+        {
+          "word": "later,",
+          "start_ms": 103060,
+          "end_ms": 103560
+        },
+        {
+          "word": "'adding",
+          "start_ms": 103880,
+          "end_ms": 104020
+        },
+        {
+          "word": "feet",
+          "start_ms": 104020,
+          "end_ms": 104260
+        },
+        {
+          "word": "to",
+          "start_ms": 104340,
+          "end_ms": 104440
+        },
+        {
+          "word": "a",
+          "start_ms": 104440,
+          "end_ms": 104560
+        },
+        {
+          "word": "snake'",
+          "start_ms": 104560,
+          "end_ms": 104920
+        },
+        {
+          "word": "still",
+          "start_ms": 105260,
+          "end_ms": 105360
+        },
+        {
+          "word": "pops",
+          "start_ms": 105360,
+          "end_ms": 105640
+        },
+        {
+          "word": "up",
+          "start_ms": 105640,
+          "end_ms": 105880
+        },
+        {
+          "word": "everywhere—from",
+          "start_ms": 105880,
+          "end_ms": 106480
+        },
+        {
+          "word": "over-edited",
+          "start_ms": 107060,
+          "end_ms": 107740
+        },
+        {
+          "word": "essays",
+          "start_ms": 107740,
+          "end_ms": 108140
+        },
+        {
+          "word": "and",
+          "start_ms": 108140,
+          "end_ms": 108660
+        },
+        {
+          "word": "bloated",
+          "start_ms": 108660,
+          "end_ms": 109000
+        },
+        {
+          "word": "speeches",
+          "start_ms": 109000,
+          "end_ms": 109420
+        },
+        {
+          "word": "to",
+          "start_ms": 109420,
+          "end_ms": 110140
+        },
+        {
+          "word": "products",
+          "start_ms": 110300,
+          "end_ms": 110540
+        },
+        {
+          "word": "buried",
+          "start_ms": 110540,
+          "end_ms": 110940
+        },
+        {
+          "word": "under",
+          "start_ms": 110940,
+          "end_ms": 111340
+        },
+        {
+          "word": "gimmicks",
+          "start_ms": 111440,
+          "end_ms": 111820
+        },
+        {
+          "word": "nobody",
+          "start_ms": 111820,
+          "end_ms": 112180
+        },
+        {
+          "word": "asked",
+          "start_ms": 112180,
+          "end_ms": 112580
+        },
+        {
+          "word": "for.",
+          "start_ms": 112580,
+          "end_ms": 113580
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Knowing when a piece of work is genuinely finished is often the hardest part of doing it well.",
+      "start_ms": 113820,
+      "end_ms": 118920,
+      "words": [
+        {
+          "word": "Knowing",
+          "start_ms": 113820,
+          "end_ms": 113900
+        },
+        {
+          "word": "when",
+          "start_ms": 113900,
+          "end_ms": 114300
+        },
+        {
+          "word": "a",
+          "start_ms": 114300,
+          "end_ms": 114560
+        },
+        {
+          "word": "piece",
+          "start_ms": 114560,
+          "end_ms": 114740
+        },
+        {
+          "word": "of",
+          "start_ms": 114740,
+          "end_ms": 114900
+        },
+        {
+          "word": "work",
+          "start_ms": 114900,
+          "end_ms": 115100
+        },
+        {
+          "word": "is",
+          "start_ms": 115100,
+          "end_ms": 115280
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 115280,
+          "end_ms": 115700
+        },
+        {
+          "word": "finished",
+          "start_ms": 115700,
+          "end_ms": 116200
+        },
+        {
+          "word": "is",
+          "start_ms": 116760,
+          "end_ms": 116860
+        },
+        {
+          "word": "often",
+          "start_ms": 116860,
+          "end_ms": 117140
+        },
+        {
+          "word": "the",
+          "start_ms": 117140,
+          "end_ms": 117360
+        },
+        {
+          "word": "hardest",
+          "start_ms": 117360,
+          "end_ms": 117660
+        },
+        {
+          "word": "part",
+          "start_ms": 117660,
+          "end_ms": 118060
+        },
+        {
+          "word": "of",
+          "start_ms": 118060,
+          "end_ms": 118440
+        },
+        {
+          "word": "doing",
+          "start_ms": 118560,
+          "end_ms": 118660
+        },
+        {
+          "word": "it",
+          "start_ms": 118660,
+          "end_ms": 118820
+        },
+        {
+          "word": "well.",
+          "start_ms": 118820,
+          "end_ms": 118920
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1655 @@
+{
+  "article_id": "C05-01",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "542c9f1f4518626f79fc566493f8cadb444596bca455646ec8a9cb749cb14216",
+  "duration_ms": 113120,
+  "input_lufs": -20.14,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "voice_key": "CAST",
+  "voice_label": "15人阵容 · Enceladus",
+  "tier_label": "C05 · D1 新音色试听",
+  "title_zh": "第一次开口说英语",
+  "align_model": "base.en",
+  "sentence_count": 18,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Speaking English for the First Time",
+      "start_ms": 280,
+      "end_ms": 2140,
+      "words": [
+        {
+          "word": "Speaking",
+          "start_ms": 280,
+          "end_ms": 320
+        },
+        {
+          "word": "English",
+          "start_ms": 320,
+          "end_ms": 760
+        },
+        {
+          "word": "for",
+          "start_ms": 760,
+          "end_ms": 1320
+        },
+        {
+          "word": "the",
+          "start_ms": 1320,
+          "end_ms": 1440
+        },
+        {
+          "word": "First",
+          "start_ms": 1440,
+          "end_ms": 1720
+        },
+        {
+          "word": "Time",
+          "start_ms": 1720,
+          "end_ms": 2140
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Remember the very first time you tried to speak English to a real person outside a classroom?",
+      "start_ms": 3560,
+      "end_ms": 8600,
+      "words": [
+        {
+          "word": "Remember",
+          "start_ms": 3560,
+          "end_ms": 3660
+        },
+        {
+          "word": "the",
+          "start_ms": 3660,
+          "end_ms": 4020
+        },
+        {
+          "word": "very",
+          "start_ms": 4020,
+          "end_ms": 4280
+        },
+        {
+          "word": "first",
+          "start_ms": 4280,
+          "end_ms": 4640
+        },
+        {
+          "word": "time",
+          "start_ms": 4640,
+          "end_ms": 4940
+        },
+        {
+          "word": "you",
+          "start_ms": 4940,
+          "end_ms": 5180
+        },
+        {
+          "word": "tried",
+          "start_ms": 5180,
+          "end_ms": 5460
+        },
+        {
+          "word": "to",
+          "start_ms": 5460,
+          "end_ms": 5560
+        },
+        {
+          "word": "speak",
+          "start_ms": 5560,
+          "end_ms": 5740
+        },
+        {
+          "word": "English",
+          "start_ms": 5900,
+          "end_ms": 6120
+        },
+        {
+          "word": "to",
+          "start_ms": 6120,
+          "end_ms": 6320
+        },
+        {
+          "word": "a",
+          "start_ms": 6320,
+          "end_ms": 6440
+        },
+        {
+          "word": "real",
+          "start_ms": 6440,
+          "end_ms": 6660
+        },
+        {
+          "word": "person",
+          "start_ms": 6660,
+          "end_ms": 7200
+        },
+        {
+          "word": "outside",
+          "start_ms": 7200,
+          "end_ms": 7580
+        },
+        {
+          "word": "a",
+          "start_ms": 7580,
+          "end_ms": 8020
+        },
+        {
+          "word": "classroom?",
+          "start_ms": 8020,
+          "end_ms": 8600
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Maybe you were ordering a coffee abroad, answering a tourist asking for directions, or greeting a new colleague online.",
+      "start_ms": 9580,
+      "end_ms": 16000,
+      "words": [
+        {
+          "word": "Maybe",
+          "start_ms": 9580,
+          "end_ms": 9740
+        },
+        {
+          "word": "you",
+          "start_ms": 9740,
+          "end_ms": 9940
+        },
+        {
+          "word": "were",
+          "start_ms": 9940,
+          "end_ms": 10060
+        },
+        {
+          "word": "ordering",
+          "start_ms": 10060,
+          "end_ms": 10400
+        },
+        {
+          "word": "a",
+          "start_ms": 10400,
+          "end_ms": 10580
+        },
+        {
+          "word": "coffee",
+          "start_ms": 10580,
+          "end_ms": 10920
+        },
+        {
+          "word": "abroad,",
+          "start_ms": 10920,
+          "end_ms": 11360
+        },
+        {
+          "word": "answering",
+          "start_ms": 12140,
+          "end_ms": 12160
+        },
+        {
+          "word": "a",
+          "start_ms": 12140,
+          "end_ms": 12340
+        },
+        {
+          "word": "tourist",
+          "start_ms": 12340,
+          "end_ms": 12560
+        },
+        {
+          "word": "asking",
+          "start_ms": 12560,
+          "end_ms": 13000
+        },
+        {
+          "word": "for",
+          "start_ms": 13000,
+          "end_ms": 13280
+        },
+        {
+          "word": "directions,",
+          "start_ms": 13280,
+          "end_ms": 13920
+        },
+        {
+          "word": "or",
+          "start_ms": 14320,
+          "end_ms": 14420
+        },
+        {
+          "word": "greeting",
+          "start_ms": 14420,
+          "end_ms": 14620
+        },
+        {
+          "word": "a",
+          "start_ms": 14620,
+          "end_ms": 14900
+        },
+        {
+          "word": "new",
+          "start_ms": 14900,
+          "end_ms": 15000
+        },
+        {
+          "word": "colleague",
+          "start_ms": 15000,
+          "end_ms": 15420
+        },
+        {
+          "word": "online.",
+          "start_ms": 15420,
+          "end_ms": 16000
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Your head knew the words—yet the moment your mouth opened, your throat went dry and half your vocabulary seemed to vanish into thin air.",
+      "start_ms": 17160,
+      "end_ms": 25680,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 17160,
+          "end_ms": 17200
+        },
+        {
+          "word": "head",
+          "start_ms": 17200,
+          "end_ms": 17520
+        },
+        {
+          "word": "knew",
+          "start_ms": 17520,
+          "end_ms": 17920
+        },
+        {
+          "word": "the",
+          "start_ms": 17920,
+          "end_ms": 18120
+        },
+        {
+          "word": "words—yet",
+          "start_ms": 18120,
+          "end_ms": 19280
+        },
+        {
+          "word": "the",
+          "start_ms": 19340,
+          "end_ms": 19440
+        },
+        {
+          "word": "moment",
+          "start_ms": 19440,
+          "end_ms": 19700
+        },
+        {
+          "word": "your",
+          "start_ms": 19700,
+          "end_ms": 19980
+        },
+        {
+          "word": "mouth",
+          "start_ms": 19980,
+          "end_ms": 20220
+        },
+        {
+          "word": "opened,",
+          "start_ms": 20220,
+          "end_ms": 20820
+        },
+        {
+          "word": "your",
+          "start_ms": 21260,
+          "end_ms": 21360
+        },
+        {
+          "word": "throat",
+          "start_ms": 21360,
+          "end_ms": 21620
+        },
+        {
+          "word": "went",
+          "start_ms": 21620,
+          "end_ms": 21860
+        },
+        {
+          "word": "dry",
+          "start_ms": 21860,
+          "end_ms": 22160
+        },
+        {
+          "word": "and",
+          "start_ms": 22160,
+          "end_ms": 22820
+        },
+        {
+          "word": "half",
+          "start_ms": 22820,
+          "end_ms": 23080
+        },
+        {
+          "word": "your",
+          "start_ms": 23080,
+          "end_ms": 23320
+        },
+        {
+          "word": "vocabulary",
+          "start_ms": 23320,
+          "end_ms": 23760
+        },
+        {
+          "word": "seemed",
+          "start_ms": 23760,
+          "end_ms": 24180
+        },
+        {
+          "word": "to",
+          "start_ms": 24180,
+          "end_ms": 24340
+        },
+        {
+          "word": "vanish",
+          "start_ms": 24340,
+          "end_ms": 24660
+        },
+        {
+          "word": "into",
+          "start_ms": 24660,
+          "end_ms": 25080
+        },
+        {
+          "word": "thin",
+          "start_ms": 25080,
+          "end_ms": 25320
+        },
+        {
+          "word": "air.",
+          "start_ms": 25320,
+          "end_ms": 25680
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "If that happened to you, breathe out—nothing is wrong with your brain.",
+      "start_ms": 26840,
+      "end_ms": 31070,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 26840,
+          "end_ms": 26940
+        },
+        {
+          "word": "that",
+          "start_ms": 26940,
+          "end_ms": 27040
+        },
+        {
+          "word": "happened",
+          "start_ms": 27040,
+          "end_ms": 27260
+        },
+        {
+          "word": "to",
+          "start_ms": 27260,
+          "end_ms": 27500
+        },
+        {
+          "word": "you,",
+          "start_ms": 27500,
+          "end_ms": 27860
+        },
+        {
+          "word": "breathe",
+          "start_ms": 28120,
+          "end_ms": 28220
+        },
+        {
+          "word": "out—nothing",
+          "start_ms": 28220,
+          "end_ms": 29580
+        },
+        {
+          "word": "is",
+          "start_ms": 29580,
+          "end_ms": 29880
+        },
+        {
+          "word": "wrong",
+          "start_ms": 29980,
+          "end_ms": 30160
+        },
+        {
+          "word": "with",
+          "start_ms": 30160,
+          "end_ms": 30380
+        },
+        {
+          "word": "your",
+          "start_ms": 30380,
+          "end_ms": 30520
+        },
+        {
+          "word": "brain.",
+          "start_ms": 30520,
+          "end_ms": 31070
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Almost every adult learner freezes at the start, not because they lack grammar rules, but because we secretly expect our first spoken sentence to sound as smooth as a news anchor.",
+      "start_ms": 31640,
+      "end_ms": 42480,
+      "words": [
+        {
+          "word": "Almost",
+          "start_ms": 31640,
+          "end_ms": 31740
+        },
+        {
+          "word": "every",
+          "start_ms": 31740,
+          "end_ms": 32060
+        },
+        {
+          "word": "adult",
+          "start_ms": 32060,
+          "end_ms": 32560
+        },
+        {
+          "word": "learner",
+          "start_ms": 32560,
+          "end_ms": 32940
+        },
+        {
+          "word": "freezes",
+          "start_ms": 32940,
+          "end_ms": 33320
+        },
+        {
+          "word": "at",
+          "start_ms": 33320,
+          "end_ms": 33700
+        },
+        {
+          "word": "the",
+          "start_ms": 33700,
+          "end_ms": 33800
+        },
+        {
+          "word": "start,",
+          "start_ms": 33800,
+          "end_ms": 34140
+        },
+        {
+          "word": "not",
+          "start_ms": 34940,
+          "end_ms": 34960
+        },
+        {
+          "word": "because",
+          "start_ms": 34960,
+          "end_ms": 35260
+        },
+        {
+          "word": "they",
+          "start_ms": 35260,
+          "end_ms": 35420
+        },
+        {
+          "word": "lack",
+          "start_ms": 35420,
+          "end_ms": 35640
+        },
+        {
+          "word": "grammar",
+          "start_ms": 35640,
+          "end_ms": 36000
+        },
+        {
+          "word": "rules,",
+          "start_ms": 36000,
+          "end_ms": 36750
+        },
+        {
+          "word": "but",
+          "start_ms": 37180,
+          "end_ms": 37280
+        },
+        {
+          "word": "because",
+          "start_ms": 37280,
+          "end_ms": 37560
+        },
+        {
+          "word": "we",
+          "start_ms": 37560,
+          "end_ms": 37740
+        },
+        {
+          "word": "secretly",
+          "start_ms": 37740,
+          "end_ms": 38140
+        },
+        {
+          "word": "expect",
+          "start_ms": 38140,
+          "end_ms": 38620
+        },
+        {
+          "word": "our",
+          "start_ms": 38620,
+          "end_ms": 38880
+        },
+        {
+          "word": "first",
+          "start_ms": 38880,
+          "end_ms": 39200
+        },
+        {
+          "word": "spoken",
+          "start_ms": 39200,
+          "end_ms": 39620
+        },
+        {
+          "word": "sentence",
+          "start_ms": 39680,
+          "end_ms": 40180
+        },
+        {
+          "word": "to",
+          "start_ms": 40580,
+          "end_ms": 40680
+        },
+        {
+          "word": "sound",
+          "start_ms": 40680,
+          "end_ms": 40880
+        },
+        {
+          "word": "as",
+          "start_ms": 40880,
+          "end_ms": 41020
+        },
+        {
+          "word": "smooth",
+          "start_ms": 41020,
+          "end_ms": 41360
+        },
+        {
+          "word": "as",
+          "start_ms": 41360,
+          "end_ms": 41840
+        },
+        {
+          "word": "a",
+          "start_ms": 41840,
+          "end_ms": 41960
+        },
+        {
+          "word": "news",
+          "start_ms": 42060,
+          "end_ms": 42160
+        },
+        {
+          "word": "anchor.",
+          "start_ms": 42160,
+          "end_ms": 42480
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Think about how strange that expectation is.",
+      "start_ms": 43880,
+      "end_ms": 45440,
+      "words": [
+        {
+          "word": "Think",
+          "start_ms": 43880,
+          "end_ms": 43960
+        },
+        {
+          "word": "about",
+          "start_ms": 43960,
+          "end_ms": 44120
+        },
+        {
+          "word": "how",
+          "start_ms": 44120,
+          "end_ms": 44260
+        },
+        {
+          "word": "strange",
+          "start_ms": 44260,
+          "end_ms": 44500
+        },
+        {
+          "word": "that",
+          "start_ms": 44500,
+          "end_ms": 44940
+        },
+        {
+          "word": "expectation",
+          "start_ms": 44940,
+          "end_ms": 45340
+        },
+        {
+          "word": "is.",
+          "start_ms": 45340,
+          "end_ms": 45440
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Nobody picks up a tennis racket for the first time and expects a championship serve.",
+      "start_ms": 46680,
+      "end_ms": 50760,
+      "words": [
+        {
+          "word": "Nobody",
+          "start_ms": 46680,
+          "end_ms": 46840
+        },
+        {
+          "word": "picks",
+          "start_ms": 46840,
+          "end_ms": 47120
+        },
+        {
+          "word": "up",
+          "start_ms": 47120,
+          "end_ms": 47320
+        },
+        {
+          "word": "a",
+          "start_ms": 47320,
+          "end_ms": 47380
+        },
+        {
+          "word": "tennis",
+          "start_ms": 47380,
+          "end_ms": 47600
+        },
+        {
+          "word": "racket",
+          "start_ms": 47600,
+          "end_ms": 47900
+        },
+        {
+          "word": "for",
+          "start_ms": 47900,
+          "end_ms": 48180
+        },
+        {
+          "word": "the",
+          "start_ms": 48180,
+          "end_ms": 48280
+        },
+        {
+          "word": "first",
+          "start_ms": 48280,
+          "end_ms": 48480
+        },
+        {
+          "word": "time",
+          "start_ms": 48480,
+          "end_ms": 48840
+        },
+        {
+          "word": "and",
+          "start_ms": 48840,
+          "end_ms": 49020
+        },
+        {
+          "word": "expects",
+          "start_ms": 49020,
+          "end_ms": 49300
+        },
+        {
+          "word": "a",
+          "start_ms": 49300,
+          "end_ms": 49600
+        },
+        {
+          "word": "championship",
+          "start_ms": 49600,
+          "end_ms": 50160
+        },
+        {
+          "word": "serve.",
+          "start_ms": 50160,
+          "end_ms": 50760
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Yet with a new language, we treat a tiny hesitation or a missing '-s' at the end of a verb like a public disaster.",
+      "start_ms": 51500,
+      "end_ms": 58010,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 51500,
+          "end_ms": 51600
+        },
+        {
+          "word": "with",
+          "start_ms": 51600,
+          "end_ms": 51740
+        },
+        {
+          "word": "a",
+          "start_ms": 51740,
+          "end_ms": 51840
+        },
+        {
+          "word": "new",
+          "start_ms": 51840,
+          "end_ms": 51980
+        },
+        {
+          "word": "language,",
+          "start_ms": 51980,
+          "end_ms": 52330
+        },
+        {
+          "word": "we",
+          "start_ms": 52840,
+          "end_ms": 52920
+        },
+        {
+          "word": "treat",
+          "start_ms": 52920,
+          "end_ms": 53120
+        },
+        {
+          "word": "a",
+          "start_ms": 53120,
+          "end_ms": 53300
+        },
+        {
+          "word": "tiny",
+          "start_ms": 53380,
+          "end_ms": 53580
+        },
+        {
+          "word": "hesitation",
+          "start_ms": 53580,
+          "end_ms": 53940
+        },
+        {
+          "word": "or",
+          "start_ms": 53940,
+          "end_ms": 54720
+        },
+        {
+          "word": "a",
+          "start_ms": 54720,
+          "end_ms": 54800
+        },
+        {
+          "word": "missing",
+          "start_ms": 54800,
+          "end_ms": 55040
+        },
+        {
+          "word": "'-s'",
+          "start_ms": 55040,
+          "end_ms": 55540
+        },
+        {
+          "word": "at",
+          "start_ms": 56040,
+          "end_ms": 56060
+        },
+        {
+          "word": "the",
+          "start_ms": 56040,
+          "end_ms": 56160
+        },
+        {
+          "word": "end",
+          "start_ms": 56160,
+          "end_ms": 56280
+        },
+        {
+          "word": "of",
+          "start_ms": 56280,
+          "end_ms": 56400
+        },
+        {
+          "word": "a",
+          "start_ms": 56400,
+          "end_ms": 56480
+        },
+        {
+          "word": "verb",
+          "start_ms": 56480,
+          "end_ms": 56760
+        },
+        {
+          "word": "like",
+          "start_ms": 56760,
+          "end_ms": 57220
+        },
+        {
+          "word": "a",
+          "start_ms": 57220,
+          "end_ms": 57360
+        },
+        {
+          "word": "public",
+          "start_ms": 57500,
+          "end_ms": 57660
+        },
+        {
+          "word": "disaster.",
+          "start_ms": 57660,
+          "end_ms": 58010
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "The truth is wonderfully freeing: the listener standing across from you is almost never grading your grammar.",
+      "start_ms": 59560,
+      "end_ms": 65360,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 59560,
+          "end_ms": 59580
+        },
+        {
+          "word": "truth",
+          "start_ms": 59600,
+          "end_ms": 59780
+        },
+        {
+          "word": "is",
+          "start_ms": 59780,
+          "end_ms": 60100
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 60100,
+          "end_ms": 60420
+        },
+        {
+          "word": "freeing:",
+          "start_ms": 60420,
+          "end_ms": 61900
+        },
+        {
+          "word": "the",
+          "start_ms": 61900,
+          "end_ms": 61920
+        },
+        {
+          "word": "listener",
+          "start_ms": 61900,
+          "end_ms": 62080
+        },
+        {
+          "word": "standing",
+          "start_ms": 62080,
+          "end_ms": 62540
+        },
+        {
+          "word": "across",
+          "start_ms": 62540,
+          "end_ms": 62920
+        },
+        {
+          "word": "from",
+          "start_ms": 62920,
+          "end_ms": 63180
+        },
+        {
+          "word": "you",
+          "start_ms": 63180,
+          "end_ms": 63300
+        },
+        {
+          "word": "is",
+          "start_ms": 63300,
+          "end_ms": 63420
+        },
+        {
+          "word": "almost",
+          "start_ms": 63420,
+          "end_ms": 63740
+        },
+        {
+          "word": "never",
+          "start_ms": 63740,
+          "end_ms": 64080
+        },
+        {
+          "word": "grading",
+          "start_ms": 64080,
+          "end_ms": 64620
+        },
+        {
+          "word": "your",
+          "start_ms": 64620,
+          "end_ms": 64940
+        },
+        {
+          "word": "grammar.",
+          "start_ms": 64940,
+          "end_ms": 65360
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "When you say 'Excuse me, where is subway?' with a warm smile, they don't reach for a red pen—they understand you immediately, point down the street, and feel glad they could help.",
+      "start_ms": 66140,
+      "end_ms": 76480,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 66140,
+          "end_ms": 66220
+        },
+        {
+          "word": "you",
+          "start_ms": 66220,
+          "end_ms": 66340
+        },
+        {
+          "word": "say",
+          "start_ms": 66340,
+          "end_ms": 66540
+        },
+        {
+          "word": "'Excuse",
+          "start_ms": 66540,
+          "end_ms": 67340
+        },
+        {
+          "word": "me,",
+          "start_ms": 67340,
+          "end_ms": 67780
+        },
+        {
+          "word": "where",
+          "start_ms": 67960,
+          "end_ms": 67980
+        },
+        {
+          "word": "is",
+          "start_ms": 67980,
+          "end_ms": 68200
+        },
+        {
+          "word": "subway?'",
+          "start_ms": 68200,
+          "end_ms": 68760
+        },
+        {
+          "word": "with",
+          "start_ms": 69240,
+          "end_ms": 69280
+        },
+        {
+          "word": "a",
+          "start_ms": 69280,
+          "end_ms": 69380
+        },
+        {
+          "word": "warm",
+          "start_ms": 69380,
+          "end_ms": 69580
+        },
+        {
+          "word": "smile,",
+          "start_ms": 69580,
+          "end_ms": 70080
+        },
+        {
+          "word": "they",
+          "start_ms": 70700,
+          "end_ms": 70740
+        },
+        {
+          "word": "don't",
+          "start_ms": 70740,
+          "end_ms": 70900
+        },
+        {
+          "word": "reach",
+          "start_ms": 70900,
+          "end_ms": 71040
+        },
+        {
+          "word": "for",
+          "start_ms": 71040,
+          "end_ms": 71260
+        },
+        {
+          "word": "a",
+          "start_ms": 71260,
+          "end_ms": 71360
+        },
+        {
+          "word": "red",
+          "start_ms": 71360,
+          "end_ms": 71500
+        },
+        {
+          "word": "pen—they",
+          "start_ms": 71500,
+          "end_ms": 72520
+        },
+        {
+          "word": "understand",
+          "start_ms": 72520,
+          "end_ms": 72680
+        },
+        {
+          "word": "you",
+          "start_ms": 72680,
+          "end_ms": 73100
+        },
+        {
+          "word": "immediately,",
+          "start_ms": 73100,
+          "end_ms": 73500
+        },
+        {
+          "word": "point",
+          "start_ms": 74180,
+          "end_ms": 74280
+        },
+        {
+          "word": "down",
+          "start_ms": 74280,
+          "end_ms": 74520
+        },
+        {
+          "word": "the",
+          "start_ms": 74520,
+          "end_ms": 74640
+        },
+        {
+          "word": "street,",
+          "start_ms": 74640,
+          "end_ms": 75020
+        },
+        {
+          "word": "and",
+          "start_ms": 75280,
+          "end_ms": 75460
+        },
+        {
+          "word": "feel",
+          "start_ms": 75520,
+          "end_ms": 75620
+        },
+        {
+          "word": "glad",
+          "start_ms": 75620,
+          "end_ms": 75940
+        },
+        {
+          "word": "they",
+          "start_ms": 75940,
+          "end_ms": 76140
+        },
+        {
+          "word": "could",
+          "start_ms": 76140,
+          "end_ms": 76240
+        },
+        {
+          "word": "help.",
+          "start_ms": 76240,
+          "end_ms": 76480
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "The easiest way to break the ice is to shrink the first step until it feels almost silly.",
+      "start_ms": 77300,
+      "end_ms": 82580,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 77300,
+          "end_ms": 77800
+        },
+        {
+          "word": "easiest",
+          "start_ms": 77900,
+          "end_ms": 78100
+        },
+        {
+          "word": "way",
+          "start_ms": 78100,
+          "end_ms": 78400
+        },
+        {
+          "word": "to",
+          "start_ms": 78400,
+          "end_ms": 78500
+        },
+        {
+          "word": "break",
+          "start_ms": 78500,
+          "end_ms": 78660
+        },
+        {
+          "word": "the",
+          "start_ms": 78660,
+          "end_ms": 78840
+        },
+        {
+          "word": "ice",
+          "start_ms": 78840,
+          "end_ms": 79000
+        },
+        {
+          "word": "is",
+          "start_ms": 79000,
+          "end_ms": 79500
+        },
+        {
+          "word": "to",
+          "start_ms": 79500,
+          "end_ms": 79620
+        },
+        {
+          "word": "shrink",
+          "start_ms": 79620,
+          "end_ms": 79900
+        },
+        {
+          "word": "the",
+          "start_ms": 79900,
+          "end_ms": 80180
+        },
+        {
+          "word": "first",
+          "start_ms": 80180,
+          "end_ms": 80440
+        },
+        {
+          "word": "step",
+          "start_ms": 80440,
+          "end_ms": 80800
+        },
+        {
+          "word": "until",
+          "start_ms": 80800,
+          "end_ms": 81260
+        },
+        {
+          "word": "it",
+          "start_ms": 81260,
+          "end_ms": 81380
+        },
+        {
+          "word": "feels",
+          "start_ms": 81380,
+          "end_ms": 81580
+        },
+        {
+          "word": "almost",
+          "start_ms": 81580,
+          "end_ms": 82080
+        },
+        {
+          "word": "silly.",
+          "start_ms": 82080,
+          "end_ms": 82580
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Say 'Good morning' to a barista.",
+      "start_ms": 83480,
+      "end_ms": 85710,
+      "words": [
+        {
+          "word": "Say",
+          "start_ms": 83480,
+          "end_ms": 83660
+        },
+        {
+          "word": "'Good",
+          "start_ms": 83660,
+          "end_ms": 84080
+        },
+        {
+          "word": "morning'",
+          "start_ms": 84080,
+          "end_ms": 84420
+        },
+        {
+          "word": "to",
+          "start_ms": 84780,
+          "end_ms": 84800
+        },
+        {
+          "word": "a",
+          "start_ms": 84780,
+          "end_ms": 84860
+        },
+        {
+          "word": "barista.",
+          "start_ms": 84860,
+          "end_ms": 85710
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Order 'One iced latte, please.'",
+      "start_ms": 86280,
+      "end_ms": 88180,
+      "words": [
+        {
+          "word": "Order",
+          "start_ms": 86280,
+          "end_ms": 86300
+        },
+        {
+          "word": "'One",
+          "start_ms": 86280,
+          "end_ms": 86780
+        },
+        {
+          "word": "iced",
+          "start_ms": 86780,
+          "end_ms": 87280
+        },
+        {
+          "word": "latte,",
+          "start_ms": 87280,
+          "end_ms": 87780
+        },
+        {
+          "word": "please.'",
+          "start_ms": 87920,
+          "end_ms": 88180
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Ask 'Could you repeat that slowly?'",
+      "start_ms": 88820,
+      "end_ms": 90700,
+      "words": [
+        {
+          "word": "Ask",
+          "start_ms": 88820,
+          "end_ms": 88960
+        },
+        {
+          "word": "'Could",
+          "start_ms": 88960,
+          "end_ms": 89600
+        },
+        {
+          "word": "you",
+          "start_ms": 89600,
+          "end_ms": 89720
+        },
+        {
+          "word": "repeat",
+          "start_ms": 89720,
+          "end_ms": 89940
+        },
+        {
+          "word": "that",
+          "start_ms": 89940,
+          "end_ms": 90180
+        },
+        {
+          "word": "slowly?'",
+          "start_ms": 90180,
+          "end_ms": 90700
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Every tiny real exchange proves to your nervous system that speaking English is safe—and surprisingly fun.",
+      "start_ms": 91540,
+      "end_ms": 97800,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 91540,
+          "end_ms": 91780
+        },
+        {
+          "word": "tiny",
+          "start_ms": 91780,
+          "end_ms": 92140
+        },
+        {
+          "word": "real",
+          "start_ms": 92140,
+          "end_ms": 92460
+        },
+        {
+          "word": "exchange",
+          "start_ms": 92460,
+          "end_ms": 92840
+        },
+        {
+          "word": "proves",
+          "start_ms": 92840,
+          "end_ms": 93340
+        },
+        {
+          "word": "to",
+          "start_ms": 93340,
+          "end_ms": 93620
+        },
+        {
+          "word": "your",
+          "start_ms": 93620,
+          "end_ms": 93700
+        },
+        {
+          "word": "nervous",
+          "start_ms": 93700,
+          "end_ms": 93940
+        },
+        {
+          "word": "system",
+          "start_ms": 93940,
+          "end_ms": 94380
+        },
+        {
+          "word": "that",
+          "start_ms": 94380,
+          "end_ms": 94760
+        },
+        {
+          "word": "speaking",
+          "start_ms": 94920,
+          "end_ms": 95020
+        },
+        {
+          "word": "English",
+          "start_ms": 95020,
+          "end_ms": 95520
+        },
+        {
+          "word": "is",
+          "start_ms": 95520,
+          "end_ms": 95740
+        },
+        {
+          "word": "safe—and",
+          "start_ms": 95740,
+          "end_ms": 96720
+        },
+        {
+          "word": "surprisingly",
+          "start_ms": 96720,
+          "end_ms": 97160
+        },
+        {
+          "word": "fun.",
+          "start_ms": 97160,
+          "end_ms": 97800
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Your very first sentence does not need to be spotless; it only needs to be brave enough to leave your lips.",
+      "start_ms": 98820,
+      "end_ms": 104100,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 98820,
+          "end_ms": 98920
+        },
+        {
+          "word": "very",
+          "start_ms": 98920,
+          "end_ms": 99100
+        },
+        {
+          "word": "first",
+          "start_ms": 99100,
+          "end_ms": 99400
+        },
+        {
+          "word": "sentence",
+          "start_ms": 99400,
+          "end_ms": 99620
+        },
+        {
+          "word": "does",
+          "start_ms": 99620,
+          "end_ms": 100040
+        },
+        {
+          "word": "not",
+          "start_ms": 100040,
+          "end_ms": 100300
+        },
+        {
+          "word": "need",
+          "start_ms": 100300,
+          "end_ms": 100560
+        },
+        {
+          "word": "to",
+          "start_ms": 100560,
+          "end_ms": 100660
+        },
+        {
+          "word": "be",
+          "start_ms": 100660,
+          "end_ms": 100760
+        },
+        {
+          "word": "spotless;",
+          "start_ms": 100760,
+          "end_ms": 101410
+        },
+        {
+          "word": "it",
+          "start_ms": 101720,
+          "end_ms": 101760
+        },
+        {
+          "word": "only",
+          "start_ms": 101840,
+          "end_ms": 101940
+        },
+        {
+          "word": "needs",
+          "start_ms": 101940,
+          "end_ms": 102300
+        },
+        {
+          "word": "to",
+          "start_ms": 102300,
+          "end_ms": 102480
+        },
+        {
+          "word": "be",
+          "start_ms": 102480,
+          "end_ms": 102560
+        },
+        {
+          "word": "brave",
+          "start_ms": 102560,
+          "end_ms": 102820
+        },
+        {
+          "word": "enough",
+          "start_ms": 102820,
+          "end_ms": 103080
+        },
+        {
+          "word": "to",
+          "start_ms": 103400,
+          "end_ms": 103500
+        },
+        {
+          "word": "leave",
+          "start_ms": 103500,
+          "end_ms": 103700
+        },
+        {
+          "word": "your",
+          "start_ms": 103700,
+          "end_ms": 103860
+        },
+        {
+          "word": "lips.",
+          "start_ms": 103860,
+          "end_ms": 104100
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Fluency never arrives before you start speaking—it grows quietly inside the messy, smiling sentences you dare to say today.",
+      "start_ms": 105080,
+      "end_ms": 112440,
+      "words": [
+        {
+          "word": "Fluency",
+          "start_ms": 105080,
+          "end_ms": 105260
+        },
+        {
+          "word": "never",
+          "start_ms": 105260,
+          "end_ms": 105480
+        },
+        {
+          "word": "arrives",
+          "start_ms": 105480,
+          "end_ms": 105880
+        },
+        {
+          "word": "before",
+          "start_ms": 105880,
+          "end_ms": 106500
+        },
+        {
+          "word": "you",
+          "start_ms": 106500,
+          "end_ms": 106820
+        },
+        {
+          "word": "start",
+          "start_ms": 106820,
+          "end_ms": 107020
+        },
+        {
+          "word": "speaking—it",
+          "start_ms": 107020,
+          "end_ms": 108200
+        },
+        {
+          "word": "grows",
+          "start_ms": 108200,
+          "end_ms": 108420
+        },
+        {
+          "word": "quietly",
+          "start_ms": 108420,
+          "end_ms": 108840
+        },
+        {
+          "word": "inside",
+          "start_ms": 108840,
+          "end_ms": 109520
+        },
+        {
+          "word": "the",
+          "start_ms": 109520,
+          "end_ms": 109760
+        },
+        {
+          "word": "messy,",
+          "start_ms": 109760,
+          "end_ms": 110320
+        },
+        {
+          "word": "smiling",
+          "start_ms": 110880,
+          "end_ms": 110900
+        },
+        {
+          "word": "sentences",
+          "start_ms": 110900,
+          "end_ms": 111280
+        },
+        {
+          "word": "you",
+          "start_ms": 111280,
+          "end_ms": 111640
+        },
+        {
+          "word": "dare",
+          "start_ms": 111640,
+          "end_ms": 111860
+        },
+        {
+          "word": "to",
+          "start_ms": 111860,
+          "end_ms": 112140
+        },
+        {
+          "word": "say",
+          "start_ms": 112140,
+          "end_ms": 112340
+        },
+        {
+          "word": "today.",
+          "start_ms": 112340,
+          "end_ms": 112440
+        }
+      ]
+    }
+  ]
+}

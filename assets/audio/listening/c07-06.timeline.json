@@ -1,0 +1,1611 @@
+{
+  "article_id": "C07-06",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "562c67d01fe3dc7dd79ab807b74813f6e4721e538defc41c742e7d45d8634d00",
+  "duration_ms": 102330,
+  "input_lufs": -17.09,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 15,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Can a Robot Vacuum Do?",
+      "start_ms": 120,
+      "end_ms": 2180,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 120,
+          "end_ms": 180
+        },
+        {
+          "word": "Can",
+          "start_ms": 180,
+          "end_ms": 460
+        },
+        {
+          "word": "a",
+          "start_ms": 460,
+          "end_ms": 580
+        },
+        {
+          "word": "Robot",
+          "start_ms": 580,
+          "end_ms": 820
+        },
+        {
+          "word": "Vacuum",
+          "start_ms": 820,
+          "end_ms": 1480
+        },
+        {
+          "word": "Do?",
+          "start_ms": 1480,
+          "end_ms": 2180
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Breakfast is over, toast crumbs speckle the wooden floor beneath the table, and a quiet white disc hums to life beside the wall.",
+      "start_ms": 3080,
+      "end_ms": 10670,
+      "words": [
+        {
+          "word": "Breakfast",
+          "start_ms": 3080,
+          "end_ms": 3200
+        },
+        {
+          "word": "is",
+          "start_ms": 3220,
+          "end_ms": 3440
+        },
+        {
+          "word": "over,",
+          "start_ms": 3440,
+          "end_ms": 3860
+        },
+        {
+          "word": "toast",
+          "start_ms": 4180,
+          "end_ms": 4300
+        },
+        {
+          "word": "crumbs",
+          "start_ms": 4300,
+          "end_ms": 4660
+        },
+        {
+          "word": "speckle",
+          "start_ms": 4660,
+          "end_ms": 5100
+        },
+        {
+          "word": "the",
+          "start_ms": 5100,
+          "end_ms": 5200
+        },
+        {
+          "word": "wooden",
+          "start_ms": 5200,
+          "end_ms": 5360
+        },
+        {
+          "word": "floor",
+          "start_ms": 5360,
+          "end_ms": 5680
+        },
+        {
+          "word": "beneath",
+          "start_ms": 5680,
+          "end_ms": 5940
+        },
+        {
+          "word": "the",
+          "start_ms": 5940,
+          "end_ms": 6140
+        },
+        {
+          "word": "table,",
+          "start_ms": 6140,
+          "end_ms": 6620
+        },
+        {
+          "word": "and",
+          "start_ms": 6920,
+          "end_ms": 7020
+        },
+        {
+          "word": "a",
+          "start_ms": 7020,
+          "end_ms": 7120
+        },
+        {
+          "word": "quiet",
+          "start_ms": 7120,
+          "end_ms": 7600
+        },
+        {
+          "word": "white",
+          "start_ms": 7600,
+          "end_ms": 8040
+        },
+        {
+          "word": "disc",
+          "start_ms": 8040,
+          "end_ms": 8560
+        },
+        {
+          "word": "hums",
+          "start_ms": 8900,
+          "end_ms": 9260
+        },
+        {
+          "word": "to",
+          "start_ms": 9260,
+          "end_ms": 9320
+        },
+        {
+          "word": "life",
+          "start_ms": 9320,
+          "end_ms": 9520
+        },
+        {
+          "word": "beside",
+          "start_ms": 9520,
+          "end_ms": 9760
+        },
+        {
+          "word": "the",
+          "start_ms": 9760,
+          "end_ms": 10020
+        },
+        {
+          "word": "wall.",
+          "start_ms": 10020,
+          "end_ms": 10670
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Backing smoothly off its charging dock, a robot vacuum glides across the floorboards, spinning tiny side brushes to sweep crumbs straight into its hidden dustbin—all while you head out the door for work.",
+      "start_ms": 11140,
+      "end_ms": 21940,
+      "words": [
+        {
+          "word": "Backing",
+          "start_ms": 11140,
+          "end_ms": 11340
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 11340,
+          "end_ms": 11580
+        },
+        {
+          "word": "off",
+          "start_ms": 11580,
+          "end_ms": 12040
+        },
+        {
+          "word": "its",
+          "start_ms": 12040,
+          "end_ms": 12220
+        },
+        {
+          "word": "charging",
+          "start_ms": 12220,
+          "end_ms": 12420
+        },
+        {
+          "word": "dock,",
+          "start_ms": 12420,
+          "end_ms": 13020
+        },
+        {
+          "word": "a",
+          "start_ms": 13060,
+          "end_ms": 13100
+        },
+        {
+          "word": "robot",
+          "start_ms": 13100,
+          "end_ms": 13320
+        },
+        {
+          "word": "vacuum",
+          "start_ms": 13320,
+          "end_ms": 13740
+        },
+        {
+          "word": "glides",
+          "start_ms": 13760,
+          "end_ms": 14220
+        },
+        {
+          "word": "across",
+          "start_ms": 14220,
+          "end_ms": 14460
+        },
+        {
+          "word": "the",
+          "start_ms": 14460,
+          "end_ms": 14680
+        },
+        {
+          "word": "floorboards,",
+          "start_ms": 14680,
+          "end_ms": 15280
+        },
+        {
+          "word": "spinning",
+          "start_ms": 15720,
+          "end_ms": 15980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 15980,
+          "end_ms": 16280
+        },
+        {
+          "word": "side",
+          "start_ms": 16280,
+          "end_ms": 16700
+        },
+        {
+          "word": "brushes",
+          "start_ms": 16700,
+          "end_ms": 16920
+        },
+        {
+          "word": "to",
+          "start_ms": 16920,
+          "end_ms": 17300
+        },
+        {
+          "word": "sweep",
+          "start_ms": 17300,
+          "end_ms": 17560
+        },
+        {
+          "word": "crumbs",
+          "start_ms": 17560,
+          "end_ms": 18020
+        },
+        {
+          "word": "straight",
+          "start_ms": 18020,
+          "end_ms": 18320
+        },
+        {
+          "word": "into",
+          "start_ms": 18320,
+          "end_ms": 18700
+        },
+        {
+          "word": "its",
+          "start_ms": 18700,
+          "end_ms": 18880
+        },
+        {
+          "word": "hidden",
+          "start_ms": 18880,
+          "end_ms": 19020
+        },
+        {
+          "word": "dustbin—all",
+          "start_ms": 19020,
+          "end_ms": 20300
+        },
+        {
+          "word": "while",
+          "start_ms": 20300,
+          "end_ms": 20480
+        },
+        {
+          "word": "you",
+          "start_ms": 20480,
+          "end_ms": 20800
+        },
+        {
+          "word": "head",
+          "start_ms": 20800,
+          "end_ms": 21060
+        },
+        {
+          "word": "out",
+          "start_ms": 21060,
+          "end_ms": 21200
+        },
+        {
+          "word": "the",
+          "start_ms": 21200,
+          "end_ms": 21340
+        },
+        {
+          "word": "door",
+          "start_ms": 21340,
+          "end_ms": 21500
+        },
+        {
+          "word": "for",
+          "start_ms": 21500,
+          "end_ms": 21680
+        },
+        {
+          "word": "work.",
+          "start_ms": 21680,
+          "end_ms": 21940
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Within seconds, it turns a quiet room into a neat grid of clean sweeps.",
+      "start_ms": 22680,
+      "end_ms": 26750,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 22680,
+          "end_ms": 22820
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 22820,
+          "end_ms": 23400
+        },
+        {
+          "word": "it",
+          "start_ms": 23460,
+          "end_ms": 23500
+        },
+        {
+          "word": "turns",
+          "start_ms": 23660,
+          "end_ms": 23760
+        },
+        {
+          "word": "a",
+          "start_ms": 23760,
+          "end_ms": 23900
+        },
+        {
+          "word": "quiet",
+          "start_ms": 23900,
+          "end_ms": 24160
+        },
+        {
+          "word": "room",
+          "start_ms": 24160,
+          "end_ms": 24520
+        },
+        {
+          "word": "into",
+          "start_ms": 24520,
+          "end_ms": 24800
+        },
+        {
+          "word": "a",
+          "start_ms": 24800,
+          "end_ms": 24960
+        },
+        {
+          "word": "neat",
+          "start_ms": 24960,
+          "end_ms": 25320
+        },
+        {
+          "word": "grid",
+          "start_ms": 25320,
+          "end_ms": 25680
+        },
+        {
+          "word": "of",
+          "start_ms": 25680,
+          "end_ms": 25880
+        },
+        {
+          "word": "clean",
+          "start_ms": 25880,
+          "end_ms": 26100
+        },
+        {
+          "word": "sweeps.",
+          "start_ms": 26100,
+          "end_ms": 26750
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Watch it approach a dining chair leg, though, and you see the real magic is not suction—it is sensing.",
+      "start_ms": 27700,
+      "end_ms": 33330,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 27700,
+          "end_ms": 27800
+        },
+        {
+          "word": "it",
+          "start_ms": 27800,
+          "end_ms": 28000
+        },
+        {
+          "word": "approach",
+          "start_ms": 28000,
+          "end_ms": 28260
+        },
+        {
+          "word": "a",
+          "start_ms": 28260,
+          "end_ms": 28420
+        },
+        {
+          "word": "dining",
+          "start_ms": 28420,
+          "end_ms": 28580
+        },
+        {
+          "word": "chair",
+          "start_ms": 28580,
+          "end_ms": 28900
+        },
+        {
+          "word": "leg,",
+          "start_ms": 28900,
+          "end_ms": 29100
+        },
+        {
+          "word": "though,",
+          "start_ms": 29340,
+          "end_ms": 29440
+        },
+        {
+          "word": "and",
+          "start_ms": 29800,
+          "end_ms": 29820
+        },
+        {
+          "word": "you",
+          "start_ms": 29800,
+          "end_ms": 29920
+        },
+        {
+          "word": "see",
+          "start_ms": 29920,
+          "end_ms": 30100
+        },
+        {
+          "word": "the",
+          "start_ms": 30100,
+          "end_ms": 30220
+        },
+        {
+          "word": "real",
+          "start_ms": 30220,
+          "end_ms": 30500
+        },
+        {
+          "word": "magic",
+          "start_ms": 30500,
+          "end_ms": 30980
+        },
+        {
+          "word": "is",
+          "start_ms": 30980,
+          "end_ms": 31260
+        },
+        {
+          "word": "not",
+          "start_ms": 31260,
+          "end_ms": 31520
+        },
+        {
+          "word": "suction—it",
+          "start_ms": 31520,
+          "end_ms": 32580
+        },
+        {
+          "word": "is",
+          "start_ms": 32580,
+          "end_ms": 32680
+        },
+        {
+          "word": "sensing.",
+          "start_ms": 32680,
+          "end_ms": 33330
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "A robot vacuum cannot 'see' a messy room the way human eyes do.",
+      "start_ms": 34060,
+      "end_ms": 37060,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 34060,
+          "end_ms": 34100
+        },
+        {
+          "word": "robot",
+          "start_ms": 34100,
+          "end_ms": 34300
+        },
+        {
+          "word": "vacuum",
+          "start_ms": 34600,
+          "end_ms": 34700
+        },
+        {
+          "word": "cannot",
+          "start_ms": 34700,
+          "end_ms": 34980
+        },
+        {
+          "word": "'see'",
+          "start_ms": 34980,
+          "end_ms": 35620
+        },
+        {
+          "word": "a",
+          "start_ms": 35620,
+          "end_ms": 35640
+        },
+        {
+          "word": "messy",
+          "start_ms": 35640,
+          "end_ms": 35800
+        },
+        {
+          "word": "room",
+          "start_ms": 35800,
+          "end_ms": 36100
+        },
+        {
+          "word": "the",
+          "start_ms": 36100,
+          "end_ms": 36260
+        },
+        {
+          "word": "way",
+          "start_ms": 36260,
+          "end_ms": 36380
+        },
+        {
+          "word": "human",
+          "start_ms": 36380,
+          "end_ms": 36640
+        },
+        {
+          "word": "eyes",
+          "start_ms": 36640,
+          "end_ms": 36880
+        },
+        {
+          "word": "do.",
+          "start_ms": 36880,
+          "end_ms": 37060
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Instead, it relies on a clever bundle of sensors packed around its low round body.",
+      "start_ms": 37620,
+      "end_ms": 41840,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 37620,
+          "end_ms": 38220
+        },
+        {
+          "word": "it",
+          "start_ms": 38600,
+          "end_ms": 38620
+        },
+        {
+          "word": "relies",
+          "start_ms": 38600,
+          "end_ms": 38800
+        },
+        {
+          "word": "on",
+          "start_ms": 38800,
+          "end_ms": 39120
+        },
+        {
+          "word": "a",
+          "start_ms": 39120,
+          "end_ms": 39200
+        },
+        {
+          "word": "clever",
+          "start_ms": 39200,
+          "end_ms": 39440
+        },
+        {
+          "word": "bundle",
+          "start_ms": 39440,
+          "end_ms": 39860
+        },
+        {
+          "word": "of",
+          "start_ms": 39860,
+          "end_ms": 40000
+        },
+        {
+          "word": "sensors",
+          "start_ms": 40000,
+          "end_ms": 40280
+        },
+        {
+          "word": "packed",
+          "start_ms": 40280,
+          "end_ms": 40640
+        },
+        {
+          "word": "around",
+          "start_ms": 40640,
+          "end_ms": 40960
+        },
+        {
+          "word": "its",
+          "start_ms": 40960,
+          "end_ms": 41140
+        },
+        {
+          "word": "low",
+          "start_ms": 41140,
+          "end_ms": 41420
+        },
+        {
+          "word": "round",
+          "start_ms": 41420,
+          "end_ms": 41700
+        },
+        {
+          "word": "body.",
+          "start_ms": 41700,
+          "end_ms": 41840
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "On the front sits a spring-loaded bumper that taps softly against unexpected obstacles and tells the machine to turn away.",
+      "start_ms": 42920,
+      "end_ms": 49380,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 42920,
+          "end_ms": 43020
+        },
+        {
+          "word": "the",
+          "start_ms": 43020,
+          "end_ms": 43100
+        },
+        {
+          "word": "front",
+          "start_ms": 43100,
+          "end_ms": 43420
+        },
+        {
+          "word": "sits",
+          "start_ms": 43420,
+          "end_ms": 43740
+        },
+        {
+          "word": "a",
+          "start_ms": 43740,
+          "end_ms": 43940
+        },
+        {
+          "word": "spring-loaded",
+          "start_ms": 43940,
+          "end_ms": 44520
+        },
+        {
+          "word": "bumper",
+          "start_ms": 44520,
+          "end_ms": 44760
+        },
+        {
+          "word": "that",
+          "start_ms": 44760,
+          "end_ms": 45060
+        },
+        {
+          "word": "taps",
+          "start_ms": 45060,
+          "end_ms": 45300
+        },
+        {
+          "word": "softly",
+          "start_ms": 45300,
+          "end_ms": 45980
+        },
+        {
+          "word": "against",
+          "start_ms": 45980,
+          "end_ms": 46220
+        },
+        {
+          "word": "unexpected",
+          "start_ms": 46220,
+          "end_ms": 46980
+        },
+        {
+          "word": "obstacles",
+          "start_ms": 46980,
+          "end_ms": 47280
+        },
+        {
+          "word": "and",
+          "start_ms": 47280,
+          "end_ms": 48060
+        },
+        {
+          "word": "tells",
+          "start_ms": 48060,
+          "end_ms": 48220
+        },
+        {
+          "word": "the",
+          "start_ms": 48220,
+          "end_ms": 48400
+        },
+        {
+          "word": "machine",
+          "start_ms": 48400,
+          "end_ms": 48620
+        },
+        {
+          "word": "to",
+          "start_ms": 48620,
+          "end_ms": 48840
+        },
+        {
+          "word": "turn",
+          "start_ms": 48840,
+          "end_ms": 49020
+        },
+        {
+          "word": "away.",
+          "start_ms": 49020,
+          "end_ms": 49380
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Underneath point downward-facing cliff sensors—tiny infrared beams that bounce off the floor.",
+      "start_ms": 50200,
+      "end_ms": 55500,
+      "words": [
+        {
+          "word": "Underneath",
+          "start_ms": 50200,
+          "end_ms": 50480
+        },
+        {
+          "word": "point",
+          "start_ms": 50700,
+          "end_ms": 50800
+        },
+        {
+          "word": "downward-facing",
+          "start_ms": 50800,
+          "end_ms": 51600
+        },
+        {
+          "word": "cliff",
+          "start_ms": 51600,
+          "end_ms": 51980
+        },
+        {
+          "word": "sensors—tiny",
+          "start_ms": 51980,
+          "end_ms": 52930
+        },
+        {
+          "word": "infrared",
+          "start_ms": 53240,
+          "end_ms": 53640
+        },
+        {
+          "word": "beams",
+          "start_ms": 53640,
+          "end_ms": 54100
+        },
+        {
+          "word": "that",
+          "start_ms": 54100,
+          "end_ms": 54360
+        },
+        {
+          "word": "bounce",
+          "start_ms": 54360,
+          "end_ms": 54660
+        },
+        {
+          "word": "off",
+          "start_ms": 54660,
+          "end_ms": 54960
+        },
+        {
+          "word": "the",
+          "start_ms": 54960,
+          "end_ms": 55100
+        },
+        {
+          "word": "floor.",
+          "start_ms": 55100,
+          "end_ms": 55500
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "The instant the beam stops bouncing back at the top of a staircase, the robot slams on the brakes and backs safely away from the drop.",
+      "start_ms": 56060,
+      "end_ms": 62700,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 56060,
+          "end_ms": 56080
+        },
+        {
+          "word": "instant",
+          "start_ms": 56080,
+          "end_ms": 56520
+        },
+        {
+          "word": "the",
+          "start_ms": 56520,
+          "end_ms": 56860
+        },
+        {
+          "word": "beam",
+          "start_ms": 56860,
+          "end_ms": 57020
+        },
+        {
+          "word": "stops",
+          "start_ms": 57020,
+          "end_ms": 57400
+        },
+        {
+          "word": "bouncing",
+          "start_ms": 57400,
+          "end_ms": 57700
+        },
+        {
+          "word": "back",
+          "start_ms": 57700,
+          "end_ms": 58120
+        },
+        {
+          "word": "at",
+          "start_ms": 58120,
+          "end_ms": 58260
+        },
+        {
+          "word": "the",
+          "start_ms": 58260,
+          "end_ms": 58320
+        },
+        {
+          "word": "top",
+          "start_ms": 58320,
+          "end_ms": 58520
+        },
+        {
+          "word": "of",
+          "start_ms": 58520,
+          "end_ms": 58640
+        },
+        {
+          "word": "a",
+          "start_ms": 58640,
+          "end_ms": 58740
+        },
+        {
+          "word": "staircase,",
+          "start_ms": 58740,
+          "end_ms": 59240
+        },
+        {
+          "word": "the",
+          "start_ms": 59640,
+          "end_ms": 59660
+        },
+        {
+          "word": "robot",
+          "start_ms": 59660,
+          "end_ms": 59840
+        },
+        {
+          "word": "slams",
+          "start_ms": 59840,
+          "end_ms": 60140
+        },
+        {
+          "word": "on",
+          "start_ms": 60140,
+          "end_ms": 60500
+        },
+        {
+          "word": "the",
+          "start_ms": 60500,
+          "end_ms": 60600
+        },
+        {
+          "word": "brakes",
+          "start_ms": 60600,
+          "end_ms": 60820
+        },
+        {
+          "word": "and",
+          "start_ms": 60820,
+          "end_ms": 61180
+        },
+        {
+          "word": "backs",
+          "start_ms": 61180,
+          "end_ms": 61380
+        },
+        {
+          "word": "safely",
+          "start_ms": 61380,
+          "end_ms": 61780
+        },
+        {
+          "word": "away",
+          "start_ms": 61780,
+          "end_ms": 62080
+        },
+        {
+          "word": "from",
+          "start_ms": 62080,
+          "end_ms": 62320
+        },
+        {
+          "word": "the",
+          "start_ms": 62320,
+          "end_ms": 62440
+        },
+        {
+          "word": "drop.",
+          "start_ms": 62440,
+          "end_ms": 62700
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Many newer models also carry a spinning laser turret on top, firing invisible light pulses to measure distances to every wall and sofa, building a neat digital floor plan so the machine cleans in tidy straight rows instead of wandering around at random.",
+      "start_ms": 63620,
+      "end_ms": 78120,
+      "words": [
+        {
+          "word": "Many",
+          "start_ms": 63620,
+          "end_ms": 63920
+        },
+        {
+          "word": "newer",
+          "start_ms": 63920,
+          "end_ms": 64160
+        },
+        {
+          "word": "models",
+          "start_ms": 64160,
+          "end_ms": 64560
+        },
+        {
+          "word": "also",
+          "start_ms": 64560,
+          "end_ms": 64820
+        },
+        {
+          "word": "carry",
+          "start_ms": 64820,
+          "end_ms": 65160
+        },
+        {
+          "word": "a",
+          "start_ms": 65160,
+          "end_ms": 65340
+        },
+        {
+          "word": "spinning",
+          "start_ms": 65340,
+          "end_ms": 65660
+        },
+        {
+          "word": "laser",
+          "start_ms": 65660,
+          "end_ms": 66040
+        },
+        {
+          "word": "turret",
+          "start_ms": 66040,
+          "end_ms": 66380
+        },
+        {
+          "word": "on",
+          "start_ms": 66380,
+          "end_ms": 66700
+        },
+        {
+          "word": "top,",
+          "start_ms": 66700,
+          "end_ms": 67480
+        },
+        {
+          "word": "firing",
+          "start_ms": 67480,
+          "end_ms": 67640
+        },
+        {
+          "word": "invisible",
+          "start_ms": 67640,
+          "end_ms": 68080
+        },
+        {
+          "word": "light",
+          "start_ms": 68080,
+          "end_ms": 68500
+        },
+        {
+          "word": "pulses",
+          "start_ms": 68500,
+          "end_ms": 68780
+        },
+        {
+          "word": "to",
+          "start_ms": 68780,
+          "end_ms": 69080
+        },
+        {
+          "word": "measure",
+          "start_ms": 69080,
+          "end_ms": 69320
+        },
+        {
+          "word": "distances",
+          "start_ms": 69680,
+          "end_ms": 69780
+        },
+        {
+          "word": "to",
+          "start_ms": 69780,
+          "end_ms": 70180
+        },
+        {
+          "word": "every",
+          "start_ms": 70340,
+          "end_ms": 70460
+        },
+        {
+          "word": "wall",
+          "start_ms": 70460,
+          "end_ms": 70820
+        },
+        {
+          "word": "and",
+          "start_ms": 70820,
+          "end_ms": 71040
+        },
+        {
+          "word": "sofa,",
+          "start_ms": 71040,
+          "end_ms": 71360
+        },
+        {
+          "word": "building",
+          "start_ms": 71960,
+          "end_ms": 72140
+        },
+        {
+          "word": "a",
+          "start_ms": 72140,
+          "end_ms": 72360
+        },
+        {
+          "word": "neat",
+          "start_ms": 72360,
+          "end_ms": 72620
+        },
+        {
+          "word": "digital",
+          "start_ms": 72620,
+          "end_ms": 72920
+        },
+        {
+          "word": "floor",
+          "start_ms": 72920,
+          "end_ms": 73260
+        },
+        {
+          "word": "plan",
+          "start_ms": 73260,
+          "end_ms": 73520
+        },
+        {
+          "word": "so",
+          "start_ms": 73740,
+          "end_ms": 73840
+        },
+        {
+          "word": "the",
+          "start_ms": 73840,
+          "end_ms": 73940
+        },
+        {
+          "word": "machine",
+          "start_ms": 73940,
+          "end_ms": 74180
+        },
+        {
+          "word": "cleans",
+          "start_ms": 74180,
+          "end_ms": 74520
+        },
+        {
+          "word": "in",
+          "start_ms": 74520,
+          "end_ms": 74820
+        },
+        {
+          "word": "tidy",
+          "start_ms": 74820,
+          "end_ms": 75140
+        },
+        {
+          "word": "straight",
+          "start_ms": 75140,
+          "end_ms": 75600
+        },
+        {
+          "word": "rows",
+          "start_ms": 75600,
+          "end_ms": 75920
+        },
+        {
+          "word": "instead",
+          "start_ms": 75920,
+          "end_ms": 76560
+        },
+        {
+          "word": "of",
+          "start_ms": 76560,
+          "end_ms": 76780
+        },
+        {
+          "word": "wandering",
+          "start_ms": 76780,
+          "end_ms": 77140
+        },
+        {
+          "word": "around",
+          "start_ms": 77140,
+          "end_ms": 77580
+        },
+        {
+          "word": "at",
+          "start_ms": 77580,
+          "end_ms": 77740
+        },
+        {
+          "word": "random.",
+          "start_ms": 77740,
+          "end_ms": 78120
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "When its battery dips low, it follows an infrared beacon straight back to its dock to recharge.",
+      "start_ms": 78880,
+      "end_ms": 83320,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 78880,
+          "end_ms": 78980
+        },
+        {
+          "word": "its",
+          "start_ms": 78980,
+          "end_ms": 79100
+        },
+        {
+          "word": "battery",
+          "start_ms": 79100,
+          "end_ms": 79400
+        },
+        {
+          "word": "dips",
+          "start_ms": 79400,
+          "end_ms": 79720
+        },
+        {
+          "word": "low,",
+          "start_ms": 79720,
+          "end_ms": 79820
+        },
+        {
+          "word": "it",
+          "start_ms": 80500,
+          "end_ms": 80520
+        },
+        {
+          "word": "follows",
+          "start_ms": 80520,
+          "end_ms": 80840
+        },
+        {
+          "word": "an",
+          "start_ms": 80840,
+          "end_ms": 81020
+        },
+        {
+          "word": "infrared",
+          "start_ms": 81020,
+          "end_ms": 81340
+        },
+        {
+          "word": "beacon",
+          "start_ms": 81340,
+          "end_ms": 81660
+        },
+        {
+          "word": "straight",
+          "start_ms": 81660,
+          "end_ms": 82100
+        },
+        {
+          "word": "back",
+          "start_ms": 82100,
+          "end_ms": 82460
+        },
+        {
+          "word": "to",
+          "start_ms": 82460,
+          "end_ms": 82660
+        },
+        {
+          "word": "its",
+          "start_ms": 82660,
+          "end_ms": 82760
+        },
+        {
+          "word": "dock",
+          "start_ms": 82760,
+          "end_ms": 82980
+        },
+        {
+          "word": "to",
+          "start_ms": 82980,
+          "end_ms": 83160
+        },
+        {
+          "word": "recharge.",
+          "start_ms": 83160,
+          "end_ms": 83320
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Still, every robot helper has honest limits.",
+      "start_ms": 84520,
+      "end_ms": 86980,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 84520,
+          "end_ms": 85140
+        },
+        {
+          "word": "every",
+          "start_ms": 85140,
+          "end_ms": 85240
+        },
+        {
+          "word": "robot",
+          "start_ms": 85240,
+          "end_ms": 85520
+        },
+        {
+          "word": "helper",
+          "start_ms": 85520,
+          "end_ms": 85760
+        },
+        {
+          "word": "has",
+          "start_ms": 85760,
+          "end_ms": 86100
+        },
+        {
+          "word": "honest",
+          "start_ms": 86100,
+          "end_ms": 86480
+        },
+        {
+          "word": "limits.",
+          "start_ms": 86480,
+          "end_ms": 86980
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "It cannot climb stairs, empty its own full dustbin forever, or untangle a phone charging cable left dangling on the rug.",
+      "start_ms": 87380,
+      "end_ms": 93760,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 87380,
+          "end_ms": 87480
+        },
+        {
+          "word": "cannot",
+          "start_ms": 87480,
+          "end_ms": 87640
+        },
+        {
+          "word": "climb",
+          "start_ms": 87640,
+          "end_ms": 87860
+        },
+        {
+          "word": "stairs,",
+          "start_ms": 87860,
+          "end_ms": 88410
+        },
+        {
+          "word": "empty",
+          "start_ms": 88680,
+          "end_ms": 88900
+        },
+        {
+          "word": "its",
+          "start_ms": 88900,
+          "end_ms": 89100
+        },
+        {
+          "word": "own",
+          "start_ms": 89100,
+          "end_ms": 89300
+        },
+        {
+          "word": "full",
+          "start_ms": 89300,
+          "end_ms": 89540
+        },
+        {
+          "word": "dustbin",
+          "start_ms": 89540,
+          "end_ms": 89960
+        },
+        {
+          "word": "forever,",
+          "start_ms": 89960,
+          "end_ms": 90520
+        },
+        {
+          "word": "or",
+          "start_ms": 90800,
+          "end_ms": 90900
+        },
+        {
+          "word": "untangle",
+          "start_ms": 90900,
+          "end_ms": 91480
+        },
+        {
+          "word": "a",
+          "start_ms": 91480,
+          "end_ms": 91700
+        },
+        {
+          "word": "phone",
+          "start_ms": 91700,
+          "end_ms": 91920
+        },
+        {
+          "word": "charging",
+          "start_ms": 91920,
+          "end_ms": 92180
+        },
+        {
+          "word": "cable",
+          "start_ms": 92180,
+          "end_ms": 92560
+        },
+        {
+          "word": "left",
+          "start_ms": 92560,
+          "end_ms": 92820
+        },
+        {
+          "word": "dangling",
+          "start_ms": 92820,
+          "end_ms": 93120
+        },
+        {
+          "word": "on",
+          "start_ms": 93120,
+          "end_ms": 93420
+        },
+        {
+          "word": "the",
+          "start_ms": 93420,
+          "end_ms": 93520
+        },
+        {
+          "word": "rug.",
+          "start_ms": 93520,
+          "end_ms": 93760
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Clear away stray socks and loose cords before you press start, and that tireless little disc turns an everyday chore into background hum.",
+      "start_ms": 94620,
+      "end_ms": 102000,
+      "words": [
+        {
+          "word": "Clear",
+          "start_ms": 94620,
+          "end_ms": 94640
+        },
+        {
+          "word": "away",
+          "start_ms": 94620,
+          "end_ms": 94920
+        },
+        {
+          "word": "stray",
+          "start_ms": 95000,
+          "end_ms": 95100
+        },
+        {
+          "word": "socks",
+          "start_ms": 95100,
+          "end_ms": 95440
+        },
+        {
+          "word": "and",
+          "start_ms": 95440,
+          "end_ms": 95780
+        },
+        {
+          "word": "loose",
+          "start_ms": 95780,
+          "end_ms": 95940
+        },
+        {
+          "word": "cords",
+          "start_ms": 95940,
+          "end_ms": 96220
+        },
+        {
+          "word": "before",
+          "start_ms": 96220,
+          "end_ms": 96580
+        },
+        {
+          "word": "you",
+          "start_ms": 96580,
+          "end_ms": 96960
+        },
+        {
+          "word": "press",
+          "start_ms": 96960,
+          "end_ms": 97180
+        },
+        {
+          "word": "start,",
+          "start_ms": 97180,
+          "end_ms": 97680
+        },
+        {
+          "word": "and",
+          "start_ms": 98040,
+          "end_ms": 98140
+        },
+        {
+          "word": "that",
+          "start_ms": 98140,
+          "end_ms": 98260
+        },
+        {
+          "word": "tireless",
+          "start_ms": 98260,
+          "end_ms": 98800
+        },
+        {
+          "word": "little",
+          "start_ms": 98800,
+          "end_ms": 99020
+        },
+        {
+          "word": "disc",
+          "start_ms": 99020,
+          "end_ms": 99400
+        },
+        {
+          "word": "turns",
+          "start_ms": 99620,
+          "end_ms": 99720
+        },
+        {
+          "word": "an",
+          "start_ms": 99720,
+          "end_ms": 99880
+        },
+        {
+          "word": "everyday",
+          "start_ms": 99880,
+          "end_ms": 100320
+        },
+        {
+          "word": "chore",
+          "start_ms": 100320,
+          "end_ms": 100700
+        },
+        {
+          "word": "into",
+          "start_ms": 100700,
+          "end_ms": 101120
+        },
+        {
+          "word": "background",
+          "start_ms": 101120,
+          "end_ms": 101420
+        },
+        {
+          "word": "hum.",
+          "start_ms": 101420,
+          "end_ms": 102000
+        }
+      ]
+    }
+  ]
+}

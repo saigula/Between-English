@@ -1,0 +1,1606 @@
+{
+  "article_id": "C04-05",
+  "voice_name": "Schedar",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "2bcee826cc0a8dd050da78290881a6de036f46dd59199e9ef904b3b7ee178d26",
+  "duration_ms": 127030,
+  "input_lufs": -19.24,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 15,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Signs in a Tokyo Station",
+      "start_ms": 100,
+      "end_ms": 1740,
+      "words": [
+        {
+          "word": "Signs",
+          "start_ms": 100,
+          "end_ms": 280
+        },
+        {
+          "word": "in",
+          "start_ms": 280,
+          "end_ms": 780
+        },
+        {
+          "word": "a",
+          "start_ms": 780,
+          "end_ms": 880
+        },
+        {
+          "word": "Tokyo",
+          "start_ms": 880,
+          "end_ms": 1140
+        },
+        {
+          "word": "Station",
+          "start_ms": 1140,
+          "end_ms": 1740
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Step off a commuter train at Tokyo Station, and you enter a miniature city stacked underground.",
+      "start_ms": 1740,
+      "end_ms": 9330,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 1740,
+          "end_ms": 3160
+        },
+        {
+          "word": "off",
+          "start_ms": 3160,
+          "end_ms": 3500
+        },
+        {
+          "word": "a",
+          "start_ms": 3500,
+          "end_ms": 3620
+        },
+        {
+          "word": "commuter",
+          "start_ms": 3620,
+          "end_ms": 4020
+        },
+        {
+          "word": "train",
+          "start_ms": 4020,
+          "end_ms": 4520
+        },
+        {
+          "word": "at",
+          "start_ms": 4520,
+          "end_ms": 4800
+        },
+        {
+          "word": "Tokyo",
+          "start_ms": 4920,
+          "end_ms": 5020
+        },
+        {
+          "word": "Station,",
+          "start_ms": 5020,
+          "end_ms": 5680
+        },
+        {
+          "word": "and",
+          "start_ms": 6500,
+          "end_ms": 6520
+        },
+        {
+          "word": "you",
+          "start_ms": 6500,
+          "end_ms": 6600
+        },
+        {
+          "word": "enter",
+          "start_ms": 6600,
+          "end_ms": 6880
+        },
+        {
+          "word": "a",
+          "start_ms": 6880,
+          "end_ms": 7060
+        },
+        {
+          "word": "miniature",
+          "start_ms": 7060,
+          "end_ms": 7360
+        },
+        {
+          "word": "city",
+          "start_ms": 7360,
+          "end_ms": 8040
+        },
+        {
+          "word": "stacked",
+          "start_ms": 8040,
+          "end_ms": 8580
+        },
+        {
+          "word": "underground.",
+          "start_ms": 8580,
+          "end_ms": 9330
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Trains glide in on dozens of tracks; thousands of commuters stride past in purposeful streams; escalators rise in every direction.",
+      "start_ms": 10480,
+      "end_ms": 19420,
+      "words": [
+        {
+          "word": "Trains",
+          "start_ms": 10480,
+          "end_ms": 10900
+        },
+        {
+          "word": "glide",
+          "start_ms": 10900,
+          "end_ms": 11100
+        },
+        {
+          "word": "in",
+          "start_ms": 11100,
+          "end_ms": 11480
+        },
+        {
+          "word": "on",
+          "start_ms": 11480,
+          "end_ms": 11740
+        },
+        {
+          "word": "dozens",
+          "start_ms": 11740,
+          "end_ms": 12100
+        },
+        {
+          "word": "of",
+          "start_ms": 12100,
+          "end_ms": 12420
+        },
+        {
+          "word": "tracks;",
+          "start_ms": 12520,
+          "end_ms": 13900
+        },
+        {
+          "word": "thousands",
+          "start_ms": 13900,
+          "end_ms": 13920
+        },
+        {
+          "word": "of",
+          "start_ms": 13900,
+          "end_ms": 14180
+        },
+        {
+          "word": "commuters",
+          "start_ms": 14180,
+          "end_ms": 14480
+        },
+        {
+          "word": "stride",
+          "start_ms": 14480,
+          "end_ms": 14900
+        },
+        {
+          "word": "past",
+          "start_ms": 14900,
+          "end_ms": 15340
+        },
+        {
+          "word": "in",
+          "start_ms": 15340,
+          "end_ms": 15640
+        },
+        {
+          "word": "purposeful",
+          "start_ms": 15640,
+          "end_ms": 16160
+        },
+        {
+          "word": "streams;",
+          "start_ms": 16160,
+          "end_ms": 17360
+        },
+        {
+          "word": "escalators",
+          "start_ms": 17360,
+          "end_ms": 17760
+        },
+        {
+          "word": "rise",
+          "start_ms": 17760,
+          "end_ms": 18060
+        },
+        {
+          "word": "in",
+          "start_ms": 18060,
+          "end_ms": 18500
+        },
+        {
+          "word": "every",
+          "start_ms": 18500,
+          "end_ms": 18820
+        },
+        {
+          "word": "direction.",
+          "start_ms": 18820,
+          "end_ms": 19420
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Your friend's text is simple: 'Meet me outside the red-brick building—Marunouchi Central Gate, ground floor.'",
+      "start_ms": 20640,
+      "end_ms": 27660,
+      "words": [
+        {
+          "word": "Your",
+          "start_ms": 20640,
+          "end_ms": 20680
+        },
+        {
+          "word": "friend's",
+          "start_ms": 20680,
+          "end_ms": 21000
+        },
+        {
+          "word": "text",
+          "start_ms": 21000,
+          "end_ms": 21160
+        },
+        {
+          "word": "is",
+          "start_ms": 21160,
+          "end_ms": 21520
+        },
+        {
+          "word": "simple:",
+          "start_ms": 21520,
+          "end_ms": 22800
+        },
+        {
+          "word": "'Meet",
+          "start_ms": 22800,
+          "end_ms": 22820
+        },
+        {
+          "word": "me",
+          "start_ms": 22800,
+          "end_ms": 23000
+        },
+        {
+          "word": "outside",
+          "start_ms": 23000,
+          "end_ms": 23360
+        },
+        {
+          "word": "the",
+          "start_ms": 23360,
+          "end_ms": 23820
+        },
+        {
+          "word": "red-brick",
+          "start_ms": 23820,
+          "end_ms": 24420
+        },
+        {
+          "word": "building—Marunouchi",
+          "start_ms": 24420,
+          "end_ms": 26020
+        },
+        {
+          "word": "Central",
+          "start_ms": 26020,
+          "end_ms": 26340
+        },
+        {
+          "word": "Gate,",
+          "start_ms": 26340,
+          "end_ms": 27340
+        },
+        {
+          "word": "ground",
+          "start_ms": 27340,
+          "end_ms": 27360
+        },
+        {
+          "word": "floor.'",
+          "start_ms": 27340,
+          "end_ms": 27660
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "If you try to guess your way out by following the biggest crowd, you will probably surface half a kilometre from where you meant to be.",
+      "start_ms": 28860,
+      "end_ms": 35890,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 28860,
+          "end_ms": 28960
+        },
+        {
+          "word": "you",
+          "start_ms": 28960,
+          "end_ms": 29040
+        },
+        {
+          "word": "try",
+          "start_ms": 29040,
+          "end_ms": 29200
+        },
+        {
+          "word": "to",
+          "start_ms": 29200,
+          "end_ms": 29340
+        },
+        {
+          "word": "guess",
+          "start_ms": 29340,
+          "end_ms": 29620
+        },
+        {
+          "word": "your",
+          "start_ms": 29620,
+          "end_ms": 29860
+        },
+        {
+          "word": "way",
+          "start_ms": 29860,
+          "end_ms": 29980
+        },
+        {
+          "word": "out",
+          "start_ms": 30040,
+          "end_ms": 30300
+        },
+        {
+          "word": "by",
+          "start_ms": 30300,
+          "end_ms": 30560
+        },
+        {
+          "word": "following",
+          "start_ms": 30560,
+          "end_ms": 30980
+        },
+        {
+          "word": "the",
+          "start_ms": 30980,
+          "end_ms": 31140
+        },
+        {
+          "word": "biggest",
+          "start_ms": 31140,
+          "end_ms": 31340
+        },
+        {
+          "word": "crowd,",
+          "start_ms": 31340,
+          "end_ms": 31840
+        },
+        {
+          "word": "you",
+          "start_ms": 32480,
+          "end_ms": 32500
+        },
+        {
+          "word": "will",
+          "start_ms": 32480,
+          "end_ms": 32640
+        },
+        {
+          "word": "probably",
+          "start_ms": 32640,
+          "end_ms": 33100
+        },
+        {
+          "word": "surface",
+          "start_ms": 33100,
+          "end_ms": 33460
+        },
+        {
+          "word": "half",
+          "start_ms": 33460,
+          "end_ms": 34000
+        },
+        {
+          "word": "a",
+          "start_ms": 34000,
+          "end_ms": 34180
+        },
+        {
+          "word": "kilometre",
+          "start_ms": 34490,
+          "end_ms": 34840
+        },
+        {
+          "word": "from",
+          "start_ms": 34840,
+          "end_ms": 34980
+        },
+        {
+          "word": "where",
+          "start_ms": 34980,
+          "end_ms": 35140
+        },
+        {
+          "word": "you",
+          "start_ms": 35140,
+          "end_ms": 35260
+        },
+        {
+          "word": "meant",
+          "start_ms": 35260,
+          "end_ms": 35400
+        },
+        {
+          "word": "to",
+          "start_ms": 35440,
+          "end_ms": 35540
+        },
+        {
+          "word": "be.",
+          "start_ms": 35540,
+          "end_ms": 35890
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Instead, look up.",
+      "start_ms": 37140,
+      "end_ms": 39760,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 37140,
+          "end_ms": 37400
+        },
+        {
+          "word": "look",
+          "start_ms": 38080,
+          "end_ms": 38100
+        },
+        {
+          "word": "up.",
+          "start_ms": 38100,
+          "end_ms": 39760
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Tokyo Station speaks through one of the clearest visual sign systems in the world—designed so even a first-time visitor who cannot read a single Japanese character can navigate with calm confidence.",
+      "start_ms": 39760,
+      "end_ms": 50630,
+      "words": [
+        {
+          "word": "Tokyo",
+          "start_ms": 39760,
+          "end_ms": 39780
+        },
+        {
+          "word": "Station",
+          "start_ms": 39760,
+          "end_ms": 40080
+        },
+        {
+          "word": "speaks",
+          "start_ms": 40080,
+          "end_ms": 40600
+        },
+        {
+          "word": "through",
+          "start_ms": 40600,
+          "end_ms": 40980
+        },
+        {
+          "word": "one",
+          "start_ms": 40980,
+          "end_ms": 41160
+        },
+        {
+          "word": "of",
+          "start_ms": 41160,
+          "end_ms": 41260
+        },
+        {
+          "word": "the",
+          "start_ms": 41260,
+          "end_ms": 41320
+        },
+        {
+          "word": "clearest",
+          "start_ms": 41320,
+          "end_ms": 41820
+        },
+        {
+          "word": "visual",
+          "start_ms": 41820,
+          "end_ms": 42160
+        },
+        {
+          "word": "sign",
+          "start_ms": 42160,
+          "end_ms": 42640
+        },
+        {
+          "word": "systems",
+          "start_ms": 42640,
+          "end_ms": 43020
+        },
+        {
+          "word": "in",
+          "start_ms": 43020,
+          "end_ms": 43420
+        },
+        {
+          "word": "the",
+          "start_ms": 43420,
+          "end_ms": 43560
+        },
+        {
+          "word": "world—designed",
+          "start_ms": 43560,
+          "end_ms": 44820
+        },
+        {
+          "word": "so",
+          "start_ms": 44820,
+          "end_ms": 45100
+        },
+        {
+          "word": "even",
+          "start_ms": 45100,
+          "end_ms": 45320
+        },
+        {
+          "word": "a",
+          "start_ms": 45320,
+          "end_ms": 45420
+        },
+        {
+          "word": "first-time",
+          "start_ms": 45420,
+          "end_ms": 45880
+        },
+        {
+          "word": "visitor",
+          "start_ms": 45880,
+          "end_ms": 46180
+        },
+        {
+          "word": "who",
+          "start_ms": 46180,
+          "end_ms": 46460
+        },
+        {
+          "word": "cannot",
+          "start_ms": 46460,
+          "end_ms": 46620
+        },
+        {
+          "word": "read",
+          "start_ms": 46620,
+          "end_ms": 46860
+        },
+        {
+          "word": "a",
+          "start_ms": 46860,
+          "end_ms": 46980
+        },
+        {
+          "word": "single",
+          "start_ms": 46980,
+          "end_ms": 47320
+        },
+        {
+          "word": "Japanese",
+          "start_ms": 47320,
+          "end_ms": 47660
+        },
+        {
+          "word": "character",
+          "start_ms": 47660,
+          "end_ms": 48320
+        },
+        {
+          "word": "can",
+          "start_ms": 48840,
+          "end_ms": 48940
+        },
+        {
+          "word": "navigate",
+          "start_ms": 48940,
+          "end_ms": 49240
+        },
+        {
+          "word": "with",
+          "start_ms": 49240,
+          "end_ms": 49640
+        },
+        {
+          "word": "calm",
+          "start_ms": 49640,
+          "end_ms": 49880
+        },
+        {
+          "word": "confidence.",
+          "start_ms": 49880,
+          "end_ms": 50630
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "First comes colour.",
+      "start_ms": 51940,
+      "end_ms": 53980,
+      "words": [
+        {
+          "word": "First",
+          "start_ms": 51940,
+          "end_ms": 52020
+        },
+        {
+          "word": "comes",
+          "start_ms": 52020,
+          "end_ms": 52580
+        },
+        {
+          "word": "colour.",
+          "start_ms": 52580,
+          "end_ms": 53980
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Every railway line carries its own signature colour and letter code—bright green for the Yamanote loop, bright orange for the Chuo line—allowing you to spot your platform from thirty paces away.",
+      "start_ms": 54020,
+      "end_ms": 66000,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 54020,
+          "end_ms": 54120
+        },
+        {
+          "word": "railway",
+          "start_ms": 54120,
+          "end_ms": 54420
+        },
+        {
+          "word": "line",
+          "start_ms": 54420,
+          "end_ms": 54860
+        },
+        {
+          "word": "carries",
+          "start_ms": 54860,
+          "end_ms": 55120
+        },
+        {
+          "word": "its",
+          "start_ms": 55120,
+          "end_ms": 55360
+        },
+        {
+          "word": "own",
+          "start_ms": 55360,
+          "end_ms": 55560
+        },
+        {
+          "word": "signature",
+          "start_ms": 55560,
+          "end_ms": 55960
+        },
+        {
+          "word": "colour",
+          "start_ms": 55960,
+          "end_ms": 56400
+        },
+        {
+          "word": "and",
+          "start_ms": 56740,
+          "end_ms": 56840
+        },
+        {
+          "word": "letter",
+          "start_ms": 56840,
+          "end_ms": 57120
+        },
+        {
+          "word": "code—bright",
+          "start_ms": 57120,
+          "end_ms": 58420
+        },
+        {
+          "word": "green",
+          "start_ms": 58420,
+          "end_ms": 58720
+        },
+        {
+          "word": "for",
+          "start_ms": 58720,
+          "end_ms": 59100
+        },
+        {
+          "word": "the",
+          "start_ms": 59100,
+          "end_ms": 59220
+        },
+        {
+          "word": "Yamanote",
+          "start_ms": 59220,
+          "end_ms": 59720
+        },
+        {
+          "word": "loop,",
+          "start_ms": 59780,
+          "end_ms": 60140
+        },
+        {
+          "word": "bright",
+          "start_ms": 60800,
+          "end_ms": 60860
+        },
+        {
+          "word": "orange",
+          "start_ms": 60860,
+          "end_ms": 61240
+        },
+        {
+          "word": "for",
+          "start_ms": 61240,
+          "end_ms": 61640
+        },
+        {
+          "word": "the",
+          "start_ms": 61640,
+          "end_ms": 61740
+        },
+        {
+          "word": "Chuo",
+          "start_ms": 61740,
+          "end_ms": 62000
+        },
+        {
+          "word": "line—allowing",
+          "start_ms": 62000,
+          "end_ms": 63500
+        },
+        {
+          "word": "you",
+          "start_ms": 63500,
+          "end_ms": 63640
+        },
+        {
+          "word": "to",
+          "start_ms": 63640,
+          "end_ms": 63740
+        },
+        {
+          "word": "spot",
+          "start_ms": 63740,
+          "end_ms": 64060
+        },
+        {
+          "word": "your",
+          "start_ms": 64060,
+          "end_ms": 64280
+        },
+        {
+          "word": "platform",
+          "start_ms": 64280,
+          "end_ms": 64620
+        },
+        {
+          "word": "from",
+          "start_ms": 64680,
+          "end_ms": 65020
+        },
+        {
+          "word": "thirty",
+          "start_ms": 65220,
+          "end_ms": 65320
+        },
+        {
+          "word": "paces",
+          "start_ms": 65320,
+          "end_ms": 65760
+        },
+        {
+          "word": "away.",
+          "start_ms": 65760,
+          "end_ms": 66000
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Next comes the golden rule of Tokyo Station's geography: the entire hub splits neatly into two sides.",
+      "start_ms": 67420,
+      "end_ms": 74780,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 67420,
+          "end_ms": 67580
+        },
+        {
+          "word": "comes",
+          "start_ms": 67580,
+          "end_ms": 68020
+        },
+        {
+          "word": "the",
+          "start_ms": 68020,
+          "end_ms": 68180
+        },
+        {
+          "word": "golden",
+          "start_ms": 68180,
+          "end_ms": 68440
+        },
+        {
+          "word": "rule",
+          "start_ms": 68440,
+          "end_ms": 68780
+        },
+        {
+          "word": "of",
+          "start_ms": 68780,
+          "end_ms": 69060
+        },
+        {
+          "word": "Tokyo",
+          "start_ms": 69060,
+          "end_ms": 69260
+        },
+        {
+          "word": "Station's",
+          "start_ms": 69260,
+          "end_ms": 69980
+        },
+        {
+          "word": "geography:",
+          "start_ms": 69980,
+          "end_ms": 70420
+        },
+        {
+          "word": "the",
+          "start_ms": 71540,
+          "end_ms": 71640
+        },
+        {
+          "word": "entire",
+          "start_ms": 71640,
+          "end_ms": 71900
+        },
+        {
+          "word": "hub",
+          "start_ms": 71900,
+          "end_ms": 72260
+        },
+        {
+          "word": "splits",
+          "start_ms": 72260,
+          "end_ms": 72760
+        },
+        {
+          "word": "neatly",
+          "start_ms": 72760,
+          "end_ms": 73160
+        },
+        {
+          "word": "into",
+          "start_ms": 73160,
+          "end_ms": 73600
+        },
+        {
+          "word": "two",
+          "start_ms": 73600,
+          "end_ms": 73780
+        },
+        {
+          "word": "sides.",
+          "start_ms": 73780,
+          "end_ms": 74780
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Marunouchi sits on the west, famous for its restored 1914 red-brick facade facing the Imperial Palace; Yaesu sits on the east, lined with modern glass towers and highway bus bays.",
+      "start_ms": 75260,
+      "end_ms": 88200,
+      "words": [
+        {
+          "word": "Marunouchi",
+          "start_ms": 75260,
+          "end_ms": 75780
+        },
+        {
+          "word": "sits",
+          "start_ms": 75780,
+          "end_ms": 76040
+        },
+        {
+          "word": "on",
+          "start_ms": 76040,
+          "end_ms": 76220
+        },
+        {
+          "word": "the",
+          "start_ms": 76220,
+          "end_ms": 76280
+        },
+        {
+          "word": "west,",
+          "start_ms": 76280,
+          "end_ms": 76760
+        },
+        {
+          "word": "famous",
+          "start_ms": 77220,
+          "end_ms": 77380
+        },
+        {
+          "word": "for",
+          "start_ms": 77380,
+          "end_ms": 77660
+        },
+        {
+          "word": "its",
+          "start_ms": 77660,
+          "end_ms": 77840
+        },
+        {
+          "word": "restored",
+          "start_ms": 77960,
+          "end_ms": 78220
+        },
+        {
+          "word": "1914",
+          "start_ms": 78220,
+          "end_ms": 79240
+        },
+        {
+          "word": "red-brick",
+          "start_ms": 79240,
+          "end_ms": 79940
+        },
+        {
+          "word": "facade",
+          "start_ms": 79940,
+          "end_ms": 80240
+        },
+        {
+          "word": "facing",
+          "start_ms": 80240,
+          "end_ms": 80980
+        },
+        {
+          "word": "the",
+          "start_ms": 80980,
+          "end_ms": 81200
+        },
+        {
+          "word": "Imperial",
+          "start_ms": 81200,
+          "end_ms": 81500
+        },
+        {
+          "word": "Palace;",
+          "start_ms": 81500,
+          "end_ms": 83080
+        },
+        {
+          "word": "Yaesu",
+          "start_ms": 83100,
+          "end_ms": 83580
+        },
+        {
+          "word": "sits",
+          "start_ms": 83580,
+          "end_ms": 83960
+        },
+        {
+          "word": "on",
+          "start_ms": 83960,
+          "end_ms": 84100
+        },
+        {
+          "word": "the",
+          "start_ms": 84100,
+          "end_ms": 84180
+        },
+        {
+          "word": "east,",
+          "start_ms": 84180,
+          "end_ms": 85020
+        },
+        {
+          "word": "lined",
+          "start_ms": 85020,
+          "end_ms": 85200
+        },
+        {
+          "word": "with",
+          "start_ms": 85200,
+          "end_ms": 85380
+        },
+        {
+          "word": "modern",
+          "start_ms": 85380,
+          "end_ms": 85720
+        },
+        {
+          "word": "glass",
+          "start_ms": 85720,
+          "end_ms": 86140
+        },
+        {
+          "word": "towers",
+          "start_ms": 86140,
+          "end_ms": 86560
+        },
+        {
+          "word": "and",
+          "start_ms": 86560,
+          "end_ms": 87260
+        },
+        {
+          "word": "highway",
+          "start_ms": 87260,
+          "end_ms": 87500
+        },
+        {
+          "word": "bus",
+          "start_ms": 87500,
+          "end_ms": 87880
+        },
+        {
+          "word": "bays.",
+          "start_ms": 87880,
+          "end_ms": 88200
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Exit signs use a crisp yellow background with bold dark arrows and bilingual English labels, separating them instantly from platform transfer boards.",
+      "start_ms": 89820,
+      "end_ms": 98360,
+      "words": [
+        {
+          "word": "Exit",
+          "start_ms": 89820,
+          "end_ms": 89840
+        },
+        {
+          "word": "signs",
+          "start_ms": 89820,
+          "end_ms": 90020
+        },
+        {
+          "word": "use",
+          "start_ms": 90020,
+          "end_ms": 90480
+        },
+        {
+          "word": "a",
+          "start_ms": 90480,
+          "end_ms": 90620
+        },
+        {
+          "word": "crisp",
+          "start_ms": 90740,
+          "end_ms": 90900
+        },
+        {
+          "word": "yellow",
+          "start_ms": 90900,
+          "end_ms": 91320
+        },
+        {
+          "word": "background",
+          "start_ms": 91320,
+          "end_ms": 91960
+        },
+        {
+          "word": "with",
+          "start_ms": 91960,
+          "end_ms": 92460
+        },
+        {
+          "word": "bold",
+          "start_ms": 92460,
+          "end_ms": 92760
+        },
+        {
+          "word": "dark",
+          "start_ms": 92760,
+          "end_ms": 93260
+        },
+        {
+          "word": "arrows",
+          "start_ms": 93260,
+          "end_ms": 93780
+        },
+        {
+          "word": "and",
+          "start_ms": 93780,
+          "end_ms": 94060
+        },
+        {
+          "word": "bilingual",
+          "start_ms": 94060,
+          "end_ms": 94340
+        },
+        {
+          "word": "English",
+          "start_ms": 94340,
+          "end_ms": 95020
+        },
+        {
+          "word": "labels,",
+          "start_ms": 95020,
+          "end_ms": 95580
+        },
+        {
+          "word": "separating",
+          "start_ms": 96120,
+          "end_ms": 96340
+        },
+        {
+          "word": "them",
+          "start_ms": 96340,
+          "end_ms": 96560
+        },
+        {
+          "word": "instantly",
+          "start_ms": 96560,
+          "end_ms": 96980
+        },
+        {
+          "word": "from",
+          "start_ms": 96980,
+          "end_ms": 97400
+        },
+        {
+          "word": "platform",
+          "start_ms": 97400,
+          "end_ms": 97640
+        },
+        {
+          "word": "transfer",
+          "start_ms": 97640,
+          "end_ms": 98180
+        },
+        {
+          "word": "boards.",
+          "start_ms": 98180,
+          "end_ms": 98360
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Follow the yellow 'Marunouchi Central Gate' arrows down the escalator, tap your IC card cleanly through the ticket barrier, and walk straight toward daylight.",
+      "start_ms": 99940,
+      "end_ms": 108660,
+      "words": [
+        {
+          "word": "Follow",
+          "start_ms": 99940,
+          "end_ms": 100000
+        },
+        {
+          "word": "the",
+          "start_ms": 100000,
+          "end_ms": 100140
+        },
+        {
+          "word": "yellow",
+          "start_ms": 100140,
+          "end_ms": 100360
+        },
+        {
+          "word": "'Marunouchi",
+          "start_ms": 100360,
+          "end_ms": 101200
+        },
+        {
+          "word": "Central",
+          "start_ms": 101200,
+          "end_ms": 101500
+        },
+        {
+          "word": "Gate'",
+          "start_ms": 101500,
+          "end_ms": 101980
+        },
+        {
+          "word": "arrows",
+          "start_ms": 102060,
+          "end_ms": 102180
+        },
+        {
+          "word": "down",
+          "start_ms": 102180,
+          "end_ms": 102500
+        },
+        {
+          "word": "the",
+          "start_ms": 102500,
+          "end_ms": 102700
+        },
+        {
+          "word": "escalator,",
+          "start_ms": 102700,
+          "end_ms": 103280
+        },
+        {
+          "word": "tap",
+          "start_ms": 104000,
+          "end_ms": 104100
+        },
+        {
+          "word": "your",
+          "start_ms": 104100,
+          "end_ms": 104280
+        },
+        {
+          "word": "IC",
+          "start_ms": 104280,
+          "end_ms": 104520
+        },
+        {
+          "word": "card",
+          "start_ms": 104520,
+          "end_ms": 105020
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 105020,
+          "end_ms": 105600
+        },
+        {
+          "word": "through",
+          "start_ms": 105600,
+          "end_ms": 105740
+        },
+        {
+          "word": "the",
+          "start_ms": 105740,
+          "end_ms": 105860
+        },
+        {
+          "word": "ticket",
+          "start_ms": 105860,
+          "end_ms": 106020
+        },
+        {
+          "word": "barrier,",
+          "start_ms": 106020,
+          "end_ms": 106470
+        },
+        {
+          "word": "and",
+          "start_ms": 106860,
+          "end_ms": 106960
+        },
+        {
+          "word": "walk",
+          "start_ms": 106960,
+          "end_ms": 107160
+        },
+        {
+          "word": "straight",
+          "start_ms": 107160,
+          "end_ms": 107540
+        },
+        {
+          "word": "toward",
+          "start_ms": 107540,
+          "end_ms": 107860
+        },
+        {
+          "word": "daylight.",
+          "start_ms": 107860,
+          "end_ms": 108660
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Outside, warm sunlight hits the famous red brick and tall domed roof overhead, and your friend waves from the wide stone plaza.",
+      "start_ms": 109640,
+      "end_ms": 117430,
+      "words": [
+        {
+          "word": "Outside,",
+          "start_ms": 109640,
+          "end_ms": 110440
+        },
+        {
+          "word": "warm",
+          "start_ms": 110440,
+          "end_ms": 110540
+        },
+        {
+          "word": "sunlight",
+          "start_ms": 110540,
+          "end_ms": 110880
+        },
+        {
+          "word": "hits",
+          "start_ms": 110880,
+          "end_ms": 111480
+        },
+        {
+          "word": "the",
+          "start_ms": 111480,
+          "end_ms": 111680
+        },
+        {
+          "word": "famous",
+          "start_ms": 111680,
+          "end_ms": 111960
+        },
+        {
+          "word": "red",
+          "start_ms": 111960,
+          "end_ms": 112300
+        },
+        {
+          "word": "brick",
+          "start_ms": 112300,
+          "end_ms": 112540
+        },
+        {
+          "word": "and",
+          "start_ms": 112540,
+          "end_ms": 112860
+        },
+        {
+          "word": "tall",
+          "start_ms": 112860,
+          "end_ms": 113140
+        },
+        {
+          "word": "domed",
+          "start_ms": 113140,
+          "end_ms": 113740
+        },
+        {
+          "word": "roof",
+          "start_ms": 113740,
+          "end_ms": 113940
+        },
+        {
+          "word": "overhead,",
+          "start_ms": 113940,
+          "end_ms": 114520
+        },
+        {
+          "word": "and",
+          "start_ms": 115140,
+          "end_ms": 115240
+        },
+        {
+          "word": "your",
+          "start_ms": 115240,
+          "end_ms": 115340
+        },
+        {
+          "word": "friend",
+          "start_ms": 115340,
+          "end_ms": 115520
+        },
+        {
+          "word": "waves",
+          "start_ms": 115520,
+          "end_ms": 115760
+        },
+        {
+          "word": "from",
+          "start_ms": 116220,
+          "end_ms": 116320
+        },
+        {
+          "word": "the",
+          "start_ms": 116320,
+          "end_ms": 116420
+        },
+        {
+          "word": "wide",
+          "start_ms": 116420,
+          "end_ms": 116660
+        },
+        {
+          "word": "stone",
+          "start_ms": 116660,
+          "end_ms": 116980
+        },
+        {
+          "word": "plaza.",
+          "start_ms": 116980,
+          "end_ms": 117430
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "What looked like an impossible underground maze five minutes ago turns out to be remarkably polite—as long as you remember to look up before you walk.",
+      "start_ms": 118480,
+      "end_ms": 126600,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 118480,
+          "end_ms": 118560
+        },
+        {
+          "word": "looked",
+          "start_ms": 118560,
+          "end_ms": 118720
+        },
+        {
+          "word": "like",
+          "start_ms": 118720,
+          "end_ms": 118940
+        },
+        {
+          "word": "an",
+          "start_ms": 118940,
+          "end_ms": 119040
+        },
+        {
+          "word": "impossible",
+          "start_ms": 119040,
+          "end_ms": 119400
+        },
+        {
+          "word": "underground",
+          "start_ms": 119400,
+          "end_ms": 119940
+        },
+        {
+          "word": "maze",
+          "start_ms": 119940,
+          "end_ms": 120420
+        },
+        {
+          "word": "five",
+          "start_ms": 120420,
+          "end_ms": 120700
+        },
+        {
+          "word": "minutes",
+          "start_ms": 120700,
+          "end_ms": 121020
+        },
+        {
+          "word": "ago",
+          "start_ms": 121020,
+          "end_ms": 121280
+        },
+        {
+          "word": "turns",
+          "start_ms": 121820,
+          "end_ms": 121920
+        },
+        {
+          "word": "out",
+          "start_ms": 121920,
+          "end_ms": 122200
+        },
+        {
+          "word": "to",
+          "start_ms": 122200,
+          "end_ms": 122340
+        },
+        {
+          "word": "be",
+          "start_ms": 122340,
+          "end_ms": 122460
+        },
+        {
+          "word": "remarkably",
+          "start_ms": 122460,
+          "end_ms": 122920
+        },
+        {
+          "word": "polite—as",
+          "start_ms": 122920,
+          "end_ms": 124360
+        },
+        {
+          "word": "long",
+          "start_ms": 124360,
+          "end_ms": 124560
+        },
+        {
+          "word": "as",
+          "start_ms": 124560,
+          "end_ms": 124720
+        },
+        {
+          "word": "you",
+          "start_ms": 124720,
+          "end_ms": 124780
+        },
+        {
+          "word": "remember",
+          "start_ms": 124780,
+          "end_ms": 124940
+        },
+        {
+          "word": "to",
+          "start_ms": 124940,
+          "end_ms": 125280
+        },
+        {
+          "word": "look",
+          "start_ms": 125280,
+          "end_ms": 125480
+        },
+        {
+          "word": "up",
+          "start_ms": 125480,
+          "end_ms": 125700
+        },
+        {
+          "word": "before",
+          "start_ms": 125700,
+          "end_ms": 126180
+        },
+        {
+          "word": "you",
+          "start_ms": 126180,
+          "end_ms": 126360
+        },
+        {
+          "word": "walk.",
+          "start_ms": 126360,
+          "end_ms": 126600
+        }
+      ]
+    }
+  ]
+}

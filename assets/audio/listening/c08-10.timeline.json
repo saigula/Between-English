@@ -1,0 +1,1605 @@
+{
+  "article_id": "C08-10",
+  "voice_name": "Callirrhoe",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "68948ff8dea86cf6655703307c27ca149b2c90143c87857086165351024357e6",
+  "duration_ms": 127780,
+  "input_lufs": -19.43,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Do Comics Use Panels?",
+      "start_ms": 0,
+      "end_ms": 2340,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 0,
+          "end_ms": 280
+        },
+        {
+          "word": "Do",
+          "start_ms": 280,
+          "end_ms": 520
+        },
+        {
+          "word": "Comics",
+          "start_ms": 520,
+          "end_ms": 920
+        },
+        {
+          "word": "Use",
+          "start_ms": 920,
+          "end_ms": 1340
+        },
+        {
+          "word": "Panels?",
+          "start_ms": 1340,
+          "end_ms": 2340
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Picture a three-frame comic strip set at a sunny street market.",
+      "start_ms": 3380,
+      "end_ms": 7380,
+      "words": [
+        {
+          "word": "Picture",
+          "start_ms": 3380,
+          "end_ms": 3660
+        },
+        {
+          "word": "a",
+          "start_ms": 3660,
+          "end_ms": 3820
+        },
+        {
+          "word": "three-frame",
+          "start_ms": 3820,
+          "end_ms": 4500
+        },
+        {
+          "word": "comic",
+          "start_ms": 4500,
+          "end_ms": 4760
+        },
+        {
+          "word": "strip",
+          "start_ms": 4760,
+          "end_ms": 5220
+        },
+        {
+          "word": "set",
+          "start_ms": 5220,
+          "end_ms": 5640
+        },
+        {
+          "word": "at",
+          "start_ms": 5640,
+          "end_ms": 5900
+        },
+        {
+          "word": "a",
+          "start_ms": 5900,
+          "end_ms": 6020
+        },
+        {
+          "word": "sunny",
+          "start_ms": 6020,
+          "end_ms": 6240
+        },
+        {
+          "word": "street",
+          "start_ms": 6240,
+          "end_ms": 6680
+        },
+        {
+          "word": "market.",
+          "start_ms": 6680,
+          "end_ms": 7380
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "In the first square box, Mara sets a single bright orange near the corner of her stall while shaking open a brown paper bag.",
+      "start_ms": 8000,
+      "end_ms": 15900,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 8000,
+          "end_ms": 8060
+        },
+        {
+          "word": "the",
+          "start_ms": 8060,
+          "end_ms": 8160
+        },
+        {
+          "word": "first",
+          "start_ms": 8160,
+          "end_ms": 8420
+        },
+        {
+          "word": "square",
+          "start_ms": 8420,
+          "end_ms": 8760
+        },
+        {
+          "word": "box,",
+          "start_ms": 8760,
+          "end_ms": 9300
+        },
+        {
+          "word": "Mara",
+          "start_ms": 9800,
+          "end_ms": 9880
+        },
+        {
+          "word": "sets",
+          "start_ms": 9880,
+          "end_ms": 10320
+        },
+        {
+          "word": "a",
+          "start_ms": 10320,
+          "end_ms": 10580
+        },
+        {
+          "word": "single",
+          "start_ms": 10580,
+          "end_ms": 10900
+        },
+        {
+          "word": "bright",
+          "start_ms": 10900,
+          "end_ms": 11460
+        },
+        {
+          "word": "orange",
+          "start_ms": 11460,
+          "end_ms": 11940
+        },
+        {
+          "word": "near",
+          "start_ms": 11940,
+          "end_ms": 12300
+        },
+        {
+          "word": "the",
+          "start_ms": 12300,
+          "end_ms": 12460
+        },
+        {
+          "word": "corner",
+          "start_ms": 12460,
+          "end_ms": 12740
+        },
+        {
+          "word": "of",
+          "start_ms": 12740,
+          "end_ms": 13040
+        },
+        {
+          "word": "her",
+          "start_ms": 13040,
+          "end_ms": 13140
+        },
+        {
+          "word": "stall",
+          "start_ms": 13140,
+          "end_ms": 13440
+        },
+        {
+          "word": "while",
+          "start_ms": 13440,
+          "end_ms": 13820
+        },
+        {
+          "word": "shaking",
+          "start_ms": 13820,
+          "end_ms": 14320
+        },
+        {
+          "word": "open",
+          "start_ms": 14320,
+          "end_ms": 14680
+        },
+        {
+          "word": "a",
+          "start_ms": 14680,
+          "end_ms": 15080
+        },
+        {
+          "word": "brown",
+          "start_ms": 15080,
+          "end_ms": 15280
+        },
+        {
+          "word": "paper",
+          "start_ms": 15280,
+          "end_ms": 15560
+        },
+        {
+          "word": "bag.",
+          "start_ms": 15560,
+          "end_ms": 15900
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "In the second box, the orange has rolled two inches closer to the drop.",
+      "start_ms": 16780,
+      "end_ms": 21720,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 16780,
+          "end_ms": 16920
+        },
+        {
+          "word": "the",
+          "start_ms": 16920,
+          "end_ms": 17000
+        },
+        {
+          "word": "second",
+          "start_ms": 17000,
+          "end_ms": 17220
+        },
+        {
+          "word": "box,",
+          "start_ms": 17220,
+          "end_ms": 17770
+        },
+        {
+          "word": "the",
+          "start_ms": 18260,
+          "end_ms": 18340
+        },
+        {
+          "word": "orange",
+          "start_ms": 18340,
+          "end_ms": 18700
+        },
+        {
+          "word": "has",
+          "start_ms": 18700,
+          "end_ms": 19020
+        },
+        {
+          "word": "rolled",
+          "start_ms": 19020,
+          "end_ms": 19280
+        },
+        {
+          "word": "two",
+          "start_ms": 19720,
+          "end_ms": 19820
+        },
+        {
+          "word": "inches",
+          "start_ms": 19820,
+          "end_ms": 20360
+        },
+        {
+          "word": "closer",
+          "start_ms": 20360,
+          "end_ms": 20800
+        },
+        {
+          "word": "to",
+          "start_ms": 20800,
+          "end_ms": 21260
+        },
+        {
+          "word": "the",
+          "start_ms": 21260,
+          "end_ms": 21360
+        },
+        {
+          "word": "drop.",
+          "start_ms": 21360,
+          "end_ms": 21720
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "In the third, Mara's hand shoots out—just a hair's breadth from catching it in mid-air.",
+      "start_ms": 22520,
+      "end_ms": 28280,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 22520,
+          "end_ms": 22640
+        },
+        {
+          "word": "the",
+          "start_ms": 22640,
+          "end_ms": 22700
+        },
+        {
+          "word": "third,",
+          "start_ms": 22700,
+          "end_ms": 23000
+        },
+        {
+          "word": "Mara's",
+          "start_ms": 23540,
+          "end_ms": 23920
+        },
+        {
+          "word": "hand",
+          "start_ms": 23920,
+          "end_ms": 24140
+        },
+        {
+          "word": "shoots",
+          "start_ms": 24140,
+          "end_ms": 24560
+        },
+        {
+          "word": "out—just",
+          "start_ms": 24560,
+          "end_ms": 25460
+        },
+        {
+          "word": "a",
+          "start_ms": 25460,
+          "end_ms": 25720
+        },
+        {
+          "word": "hair's",
+          "start_ms": 25720,
+          "end_ms": 26340
+        },
+        {
+          "word": "breadth",
+          "start_ms": 26340,
+          "end_ms": 26640
+        },
+        {
+          "word": "from",
+          "start_ms": 26640,
+          "end_ms": 27020
+        },
+        {
+          "word": "catching",
+          "start_ms": 27020,
+          "end_ms": 27280
+        },
+        {
+          "word": "it",
+          "start_ms": 27280,
+          "end_ms": 27600
+        },
+        {
+          "word": "in",
+          "start_ms": 27600,
+          "end_ms": 27760
+        },
+        {
+          "word": "mid-air.",
+          "start_ms": 27760,
+          "end_ms": 28280
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "In three tiny boxes, a quiet market morning turns into a miniature thriller.",
+      "start_ms": 29100,
+      "end_ms": 34920,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 29100,
+          "end_ms": 29200
+        },
+        {
+          "word": "three",
+          "start_ms": 29200,
+          "end_ms": 29480
+        },
+        {
+          "word": "tiny",
+          "start_ms": 29480,
+          "end_ms": 29980
+        },
+        {
+          "word": "boxes,",
+          "start_ms": 30140,
+          "end_ms": 30740
+        },
+        {
+          "word": "a",
+          "start_ms": 31300,
+          "end_ms": 31320
+        },
+        {
+          "word": "quiet",
+          "start_ms": 31460,
+          "end_ms": 31600
+        },
+        {
+          "word": "market",
+          "start_ms": 31600,
+          "end_ms": 31980
+        },
+        {
+          "word": "morning",
+          "start_ms": 31980,
+          "end_ms": 32440
+        },
+        {
+          "word": "turns",
+          "start_ms": 32440,
+          "end_ms": 32880
+        },
+        {
+          "word": "into",
+          "start_ms": 32880,
+          "end_ms": 33300
+        },
+        {
+          "word": "a",
+          "start_ms": 33300,
+          "end_ms": 33520
+        },
+        {
+          "word": "miniature",
+          "start_ms": 33520,
+          "end_ms": 33920
+        },
+        {
+          "word": "thriller.",
+          "start_ms": 33920,
+          "end_ms": 34920
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Why didn't the cartoonist just draw one big, busy painting of the market stall?",
+      "start_ms": 36100,
+      "end_ms": 40000,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 36100,
+          "end_ms": 36240
+        },
+        {
+          "word": "didn't",
+          "start_ms": 36240,
+          "end_ms": 36620
+        },
+        {
+          "word": "the",
+          "start_ms": 36620,
+          "end_ms": 36680
+        },
+        {
+          "word": "cartoonist",
+          "start_ms": 36680,
+          "end_ms": 37180
+        },
+        {
+          "word": "just",
+          "start_ms": 37180,
+          "end_ms": 37420
+        },
+        {
+          "word": "draw",
+          "start_ms": 37420,
+          "end_ms": 37680
+        },
+        {
+          "word": "one",
+          "start_ms": 37680,
+          "end_ms": 38100
+        },
+        {
+          "word": "big,",
+          "start_ms": 38100,
+          "end_ms": 38460
+        },
+        {
+          "word": "busy",
+          "start_ms": 38800,
+          "end_ms": 38920
+        },
+        {
+          "word": "painting",
+          "start_ms": 38920,
+          "end_ms": 39340
+        },
+        {
+          "word": "of",
+          "start_ms": 39340,
+          "end_ms": 39580
+        },
+        {
+          "word": "the",
+          "start_ms": 39580,
+          "end_ms": 39660
+        },
+        {
+          "word": "market",
+          "start_ms": 39660,
+          "end_ms": 39900
+        },
+        {
+          "word": "stall?",
+          "start_ms": 39900,
+          "end_ms": 40000
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Because those thin black borders—called panels—do something a single still picture never can: they turn space on a flat page into passing time.",
+      "start_ms": 40980,
+      "end_ms": 51940,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 40980,
+          "end_ms": 41260
+        },
+        {
+          "word": "those",
+          "start_ms": 41260,
+          "end_ms": 42080
+        },
+        {
+          "word": "thin",
+          "start_ms": 42080,
+          "end_ms": 42500
+        },
+        {
+          "word": "black",
+          "start_ms": 42500,
+          "end_ms": 42880
+        },
+        {
+          "word": "borders—called",
+          "start_ms": 42880,
+          "end_ms": 44040
+        },
+        {
+          "word": "panels—do",
+          "start_ms": 44040,
+          "end_ms": 45360
+        },
+        {
+          "word": "something",
+          "start_ms": 45360,
+          "end_ms": 45680
+        },
+        {
+          "word": "a",
+          "start_ms": 45680,
+          "end_ms": 45940
+        },
+        {
+          "word": "single",
+          "start_ms": 45940,
+          "end_ms": 46280
+        },
+        {
+          "word": "still",
+          "start_ms": 46280,
+          "end_ms": 46540
+        },
+        {
+          "word": "picture",
+          "start_ms": 46540,
+          "end_ms": 46880
+        },
+        {
+          "word": "never",
+          "start_ms": 46880,
+          "end_ms": 47180
+        },
+        {
+          "word": "can:",
+          "start_ms": 47180,
+          "end_ms": 47380
+        },
+        {
+          "word": "they",
+          "start_ms": 48220,
+          "end_ms": 48320
+        },
+        {
+          "word": "turn",
+          "start_ms": 48320,
+          "end_ms": 48600
+        },
+        {
+          "word": "space",
+          "start_ms": 48600,
+          "end_ms": 48960
+        },
+        {
+          "word": "on",
+          "start_ms": 48980,
+          "end_ms": 49600
+        },
+        {
+          "word": "a",
+          "start_ms": 49600,
+          "end_ms": 49720
+        },
+        {
+          "word": "flat",
+          "start_ms": 49720,
+          "end_ms": 49900
+        },
+        {
+          "word": "page",
+          "start_ms": 49900,
+          "end_ms": 50340
+        },
+        {
+          "word": "into",
+          "start_ms": 50340,
+          "end_ms": 51060
+        },
+        {
+          "word": "passing",
+          "start_ms": 51060,
+          "end_ms": 51400
+        },
+        {
+          "word": "time.",
+          "start_ms": 51400,
+          "end_ms": 51940
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "In a comic, your eyes walk from box to box the way a film camera cuts from shot to shot.",
+      "start_ms": 53020,
+      "end_ms": 59180,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 53020,
+          "end_ms": 53120
+        },
+        {
+          "word": "a",
+          "start_ms": 53120,
+          "end_ms": 53200
+        },
+        {
+          "word": "comic,",
+          "start_ms": 53200,
+          "end_ms": 53450
+        },
+        {
+          "word": "your",
+          "start_ms": 54000,
+          "end_ms": 54060
+        },
+        {
+          "word": "eyes",
+          "start_ms": 54060,
+          "end_ms": 54360
+        },
+        {
+          "word": "walk",
+          "start_ms": 54360,
+          "end_ms": 54680
+        },
+        {
+          "word": "from",
+          "start_ms": 54680,
+          "end_ms": 55000
+        },
+        {
+          "word": "box",
+          "start_ms": 55000,
+          "end_ms": 55200
+        },
+        {
+          "word": "to",
+          "start_ms": 55200,
+          "end_ms": 55520
+        },
+        {
+          "word": "box",
+          "start_ms": 55520,
+          "end_ms": 55740
+        },
+        {
+          "word": "the",
+          "start_ms": 55740,
+          "end_ms": 56400
+        },
+        {
+          "word": "way",
+          "start_ms": 56400,
+          "end_ms": 56580
+        },
+        {
+          "word": "a",
+          "start_ms": 56580,
+          "end_ms": 56700
+        },
+        {
+          "word": "film",
+          "start_ms": 56700,
+          "end_ms": 56920
+        },
+        {
+          "word": "camera",
+          "start_ms": 56920,
+          "end_ms": 57300
+        },
+        {
+          "word": "cuts",
+          "start_ms": 57300,
+          "end_ms": 57660
+        },
+        {
+          "word": "from",
+          "start_ms": 57660,
+          "end_ms": 58140
+        },
+        {
+          "word": "shot",
+          "start_ms": 58140,
+          "end_ms": 58420
+        },
+        {
+          "word": "to",
+          "start_ms": 58780,
+          "end_ms": 58880
+        },
+        {
+          "word": "shot.",
+          "start_ms": 58880,
+          "end_ms": 59180
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Even more fascinating is the narrow white strip sitting between two panels, which comic artists call the gutter.",
+      "start_ms": 60020,
+      "end_ms": 67400,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 60020,
+          "end_ms": 60140
+        },
+        {
+          "word": "more",
+          "start_ms": 60140,
+          "end_ms": 60500
+        },
+        {
+          "word": "fascinating",
+          "start_ms": 60500,
+          "end_ms": 60960
+        },
+        {
+          "word": "is",
+          "start_ms": 60960,
+          "end_ms": 61420
+        },
+        {
+          "word": "the",
+          "start_ms": 61420,
+          "end_ms": 61660
+        },
+        {
+          "word": "narrow",
+          "start_ms": 61660,
+          "end_ms": 62000
+        },
+        {
+          "word": "white",
+          "start_ms": 62000,
+          "end_ms": 62400
+        },
+        {
+          "word": "strip",
+          "start_ms": 62400,
+          "end_ms": 62800
+        },
+        {
+          "word": "sitting",
+          "start_ms": 62800,
+          "end_ms": 63280
+        },
+        {
+          "word": "between",
+          "start_ms": 63280,
+          "end_ms": 63760
+        },
+        {
+          "word": "two",
+          "start_ms": 63800,
+          "end_ms": 64200
+        },
+        {
+          "word": "panels,",
+          "start_ms": 64200,
+          "end_ms": 64600
+        },
+        {
+          "word": "which",
+          "start_ms": 65280,
+          "end_ms": 65320
+        },
+        {
+          "word": "comic",
+          "start_ms": 65320,
+          "end_ms": 65680
+        },
+        {
+          "word": "artists",
+          "start_ms": 65680,
+          "end_ms": 66160
+        },
+        {
+          "word": "call",
+          "start_ms": 66160,
+          "end_ms": 66540
+        },
+        {
+          "word": "the",
+          "start_ms": 66540,
+          "end_ms": 67000
+        },
+        {
+          "word": "gutter.",
+          "start_ms": 67000,
+          "end_ms": 67400
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Nothing is drawn inside that blank gap, yet your imagination quietly fills in the missing motion—imagining the orange tipping, rolling, and tumbling off the wooden table all on its own.",
+      "start_ms": 68340,
+      "end_ms": 80620,
+      "words": [
+        {
+          "word": "Nothing",
+          "start_ms": 68340,
+          "end_ms": 68420
+        },
+        {
+          "word": "is",
+          "start_ms": 68420,
+          "end_ms": 68660
+        },
+        {
+          "word": "drawn",
+          "start_ms": 68660,
+          "end_ms": 68960
+        },
+        {
+          "word": "inside",
+          "start_ms": 68960,
+          "end_ms": 69340
+        },
+        {
+          "word": "that",
+          "start_ms": 69340,
+          "end_ms": 69760
+        },
+        {
+          "word": "blank",
+          "start_ms": 69760,
+          "end_ms": 69960
+        },
+        {
+          "word": "gap,",
+          "start_ms": 69960,
+          "end_ms": 70400
+        },
+        {
+          "word": "yet",
+          "start_ms": 70900,
+          "end_ms": 71020
+        },
+        {
+          "word": "your",
+          "start_ms": 71020,
+          "end_ms": 71260
+        },
+        {
+          "word": "imagination",
+          "start_ms": 71260,
+          "end_ms": 71800
+        },
+        {
+          "word": "quietly",
+          "start_ms": 71800,
+          "end_ms": 72680
+        },
+        {
+          "word": "fills",
+          "start_ms": 72680,
+          "end_ms": 73200
+        },
+        {
+          "word": "in",
+          "start_ms": 73200,
+          "end_ms": 73500
+        },
+        {
+          "word": "the",
+          "start_ms": 73500,
+          "end_ms": 73620
+        },
+        {
+          "word": "missing",
+          "start_ms": 73620,
+          "end_ms": 73880
+        },
+        {
+          "word": "motion—imagining",
+          "start_ms": 73880,
+          "end_ms": 75440
+        },
+        {
+          "word": "the",
+          "start_ms": 75440,
+          "end_ms": 75700
+        },
+        {
+          "word": "orange",
+          "start_ms": 75700,
+          "end_ms": 75960
+        },
+        {
+          "word": "tipping,",
+          "start_ms": 75960,
+          "end_ms": 76610
+        },
+        {
+          "word": "rolling,",
+          "start_ms": 77220,
+          "end_ms": 77900
+        },
+        {
+          "word": "and",
+          "start_ms": 77920,
+          "end_ms": 78000
+        },
+        {
+          "word": "tumbling",
+          "start_ms": 78000,
+          "end_ms": 78480
+        },
+        {
+          "word": "off",
+          "start_ms": 78480,
+          "end_ms": 78820
+        },
+        {
+          "word": "the",
+          "start_ms": 78820,
+          "end_ms": 79000
+        },
+        {
+          "word": "wooden",
+          "start_ms": 79000,
+          "end_ms": 79180
+        },
+        {
+          "word": "table",
+          "start_ms": 79180,
+          "end_ms": 79500
+        },
+        {
+          "word": "all",
+          "start_ms": 79500,
+          "end_ms": 80020
+        },
+        {
+          "word": "on",
+          "start_ms": 80020,
+          "end_ms": 80200
+        },
+        {
+          "word": "its",
+          "start_ms": 80200,
+          "end_ms": 80320
+        },
+        {
+          "word": "own.",
+          "start_ms": 80320,
+          "end_ms": 80620
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Artists also play with panel size to control rhythm, just like a composer handles tempo.",
+      "start_ms": 82220,
+      "end_ms": 88020,
+      "words": [
+        {
+          "word": "Artists",
+          "start_ms": 82220,
+          "end_ms": 82420
+        },
+        {
+          "word": "also",
+          "start_ms": 82420,
+          "end_ms": 82900
+        },
+        {
+          "word": "play",
+          "start_ms": 82900,
+          "end_ms": 83340
+        },
+        {
+          "word": "with",
+          "start_ms": 83340,
+          "end_ms": 83520
+        },
+        {
+          "word": "panel",
+          "start_ms": 83520,
+          "end_ms": 83760
+        },
+        {
+          "word": "size",
+          "start_ms": 83760,
+          "end_ms": 84220
+        },
+        {
+          "word": "to",
+          "start_ms": 84220,
+          "end_ms": 84660
+        },
+        {
+          "word": "control",
+          "start_ms": 84660,
+          "end_ms": 84880
+        },
+        {
+          "word": "rhythm,",
+          "start_ms": 84880,
+          "end_ms": 85520
+        },
+        {
+          "word": "just",
+          "start_ms": 85980,
+          "end_ms": 86080
+        },
+        {
+          "word": "like",
+          "start_ms": 86080,
+          "end_ms": 86300
+        },
+        {
+          "word": "a",
+          "start_ms": 86300,
+          "end_ms": 86560
+        },
+        {
+          "word": "composer",
+          "start_ms": 86700,
+          "end_ms": 87040
+        },
+        {
+          "word": "handles",
+          "start_ms": 87040,
+          "end_ms": 87540
+        },
+        {
+          "word": "tempo.",
+          "start_ms": 87540,
+          "end_ms": 88020
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "A tight row of three skinny vertical boxes speeds the heartbeat up during a frantic chase or a falling orange.",
+      "start_ms": 88700,
+      "end_ms": 97020,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 88700,
+          "end_ms": 88800
+        },
+        {
+          "word": "tight",
+          "start_ms": 88800,
+          "end_ms": 89080
+        },
+        {
+          "word": "row",
+          "start_ms": 89080,
+          "end_ms": 89460
+        },
+        {
+          "word": "of",
+          "start_ms": 89580,
+          "end_ms": 89820
+        },
+        {
+          "word": "three",
+          "start_ms": 89820,
+          "end_ms": 90200
+        },
+        {
+          "word": "skinny",
+          "start_ms": 90200,
+          "end_ms": 90720
+        },
+        {
+          "word": "vertical",
+          "start_ms": 90720,
+          "end_ms": 91120
+        },
+        {
+          "word": "boxes",
+          "start_ms": 91120,
+          "end_ms": 91940
+        },
+        {
+          "word": "speeds",
+          "start_ms": 91940,
+          "end_ms": 92580
+        },
+        {
+          "word": "the",
+          "start_ms": 92580,
+          "end_ms": 92960
+        },
+        {
+          "word": "heartbeat",
+          "start_ms": 92960,
+          "end_ms": 93260
+        },
+        {
+          "word": "up",
+          "start_ms": 93260,
+          "end_ms": 93680
+        },
+        {
+          "word": "during",
+          "start_ms": 93680,
+          "end_ms": 94120
+        },
+        {
+          "word": "a",
+          "start_ms": 94120,
+          "end_ms": 94280
+        },
+        {
+          "word": "frantic",
+          "start_ms": 94280,
+          "end_ms": 94520
+        },
+        {
+          "word": "chase",
+          "start_ms": 94520,
+          "end_ms": 94960
+        },
+        {
+          "word": "or",
+          "start_ms": 94960,
+          "end_ms": 95800
+        },
+        {
+          "word": "a",
+          "start_ms": 95800,
+          "end_ms": 96160
+        },
+        {
+          "word": "falling",
+          "start_ms": 96160,
+          "end_ms": 96500
+        },
+        {
+          "word": "orange.",
+          "start_ms": 96500,
+          "end_ms": 97020
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Turn the page to one huge borderless panel stretching across both pages, and time suddenly slows to a hush—inviting your eyes to linger over a quiet valley or a sudden reveal.",
+      "start_ms": 97880,
+      "end_ms": 110840,
+      "words": [
+        {
+          "word": "Turn",
+          "start_ms": 97880,
+          "end_ms": 97960
+        },
+        {
+          "word": "the",
+          "start_ms": 97960,
+          "end_ms": 98120
+        },
+        {
+          "word": "page",
+          "start_ms": 98120,
+          "end_ms": 98320
+        },
+        {
+          "word": "to",
+          "start_ms": 98320,
+          "end_ms": 98680
+        },
+        {
+          "word": "one",
+          "start_ms": 98680,
+          "end_ms": 98960
+        },
+        {
+          "word": "huge",
+          "start_ms": 98960,
+          "end_ms": 99440
+        },
+        {
+          "word": "borderless",
+          "start_ms": 99440,
+          "end_ms": 100140
+        },
+        {
+          "word": "panel",
+          "start_ms": 100300,
+          "end_ms": 100600
+        },
+        {
+          "word": "stretching",
+          "start_ms": 100600,
+          "end_ms": 101080
+        },
+        {
+          "word": "across",
+          "start_ms": 101080,
+          "end_ms": 101640
+        },
+        {
+          "word": "both",
+          "start_ms": 101640,
+          "end_ms": 101880
+        },
+        {
+          "word": "pages,",
+          "start_ms": 101880,
+          "end_ms": 102980
+        },
+        {
+          "word": "and",
+          "start_ms": 103040,
+          "end_ms": 103060
+        },
+        {
+          "word": "time",
+          "start_ms": 103040,
+          "end_ms": 103400
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 103400,
+          "end_ms": 104220
+        },
+        {
+          "word": "slows",
+          "start_ms": 104220,
+          "end_ms": 104480
+        },
+        {
+          "word": "to",
+          "start_ms": 104480,
+          "end_ms": 104820
+        },
+        {
+          "word": "a",
+          "start_ms": 104840,
+          "end_ms": 104940
+        },
+        {
+          "word": "hush—inviting",
+          "start_ms": 104940,
+          "end_ms": 106460
+        },
+        {
+          "word": "your",
+          "start_ms": 106460,
+          "end_ms": 106660
+        },
+        {
+          "word": "eyes",
+          "start_ms": 106660,
+          "end_ms": 106960
+        },
+        {
+          "word": "to",
+          "start_ms": 106960,
+          "end_ms": 107240
+        },
+        {
+          "word": "linger",
+          "start_ms": 107240,
+          "end_ms": 107520
+        },
+        {
+          "word": "over",
+          "start_ms": 107520,
+          "end_ms": 108100
+        },
+        {
+          "word": "a",
+          "start_ms": 108100,
+          "end_ms": 108360
+        },
+        {
+          "word": "quiet",
+          "start_ms": 108560,
+          "end_ms": 108680
+        },
+        {
+          "word": "valley",
+          "start_ms": 108680,
+          "end_ms": 109040
+        },
+        {
+          "word": "or",
+          "start_ms": 109040,
+          "end_ms": 109880
+        },
+        {
+          "word": "a",
+          "start_ms": 109880,
+          "end_ms": 110180
+        },
+        {
+          "word": "sudden",
+          "start_ms": 110180,
+          "end_ms": 110400
+        },
+        {
+          "word": "reveal.",
+          "start_ms": 110400,
+          "end_ms": 110840
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Panels are never mere cages trapping drawings inside neat squares.",
+      "start_ms": 112280,
+      "end_ms": 116180,
+      "words": [
+        {
+          "word": "Panels",
+          "start_ms": 112280,
+          "end_ms": 112480
+        },
+        {
+          "word": "are",
+          "start_ms": 112480,
+          "end_ms": 112640
+        },
+        {
+          "word": "never",
+          "start_ms": 112640,
+          "end_ms": 112860
+        },
+        {
+          "word": "mere",
+          "start_ms": 112860,
+          "end_ms": 113140
+        },
+        {
+          "word": "cages",
+          "start_ms": 113140,
+          "end_ms": 113460
+        },
+        {
+          "word": "trapping",
+          "start_ms": 113460,
+          "end_ms": 114140
+        },
+        {
+          "word": "drawings",
+          "start_ms": 114140,
+          "end_ms": 114600
+        },
+        {
+          "word": "inside",
+          "start_ms": 114600,
+          "end_ms": 115380
+        },
+        {
+          "word": "neat",
+          "start_ms": 115380,
+          "end_ms": 115640
+        },
+        {
+          "word": "squares.",
+          "start_ms": 115640,
+          "end_ms": 116180
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "They are the invisible clockwork of comics—letting a few lines of ink and a handful of white gaps make a silent paper page feel completely alive.",
+      "start_ms": 116960,
+      "end_ms": 127460,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 116960,
+          "end_ms": 117060
+        },
+        {
+          "word": "are",
+          "start_ms": 117060,
+          "end_ms": 117240
+        },
+        {
+          "word": "the",
+          "start_ms": 117240,
+          "end_ms": 117400
+        },
+        {
+          "word": "invisible",
+          "start_ms": 117400,
+          "end_ms": 117780
+        },
+        {
+          "word": "clockwork",
+          "start_ms": 117780,
+          "end_ms": 118600
+        },
+        {
+          "word": "of",
+          "start_ms": 118600,
+          "end_ms": 118780
+        },
+        {
+          "word": "comics—letting",
+          "start_ms": 119140,
+          "end_ms": 119590
+        },
+        {
+          "word": "a",
+          "start_ms": 120080,
+          "end_ms": 120220
+        },
+        {
+          "word": "few",
+          "start_ms": 120220,
+          "end_ms": 120500
+        },
+        {
+          "word": "lines",
+          "start_ms": 120500,
+          "end_ms": 120820
+        },
+        {
+          "word": "of",
+          "start_ms": 120820,
+          "end_ms": 121020
+        },
+        {
+          "word": "ink",
+          "start_ms": 121020,
+          "end_ms": 121220
+        },
+        {
+          "word": "and",
+          "start_ms": 121220,
+          "end_ms": 121900
+        },
+        {
+          "word": "a",
+          "start_ms": 121900,
+          "end_ms": 122100
+        },
+        {
+          "word": "handful",
+          "start_ms": 122100,
+          "end_ms": 122480
+        },
+        {
+          "word": "of",
+          "start_ms": 122580,
+          "end_ms": 122800
+        },
+        {
+          "word": "white",
+          "start_ms": 122800,
+          "end_ms": 123000
+        },
+        {
+          "word": "gaps",
+          "start_ms": 123000,
+          "end_ms": 123420
+        },
+        {
+          "word": "make",
+          "start_ms": 124060,
+          "end_ms": 124160
+        },
+        {
+          "word": "a",
+          "start_ms": 124160,
+          "end_ms": 124440
+        },
+        {
+          "word": "silent",
+          "start_ms": 124440,
+          "end_ms": 124840
+        },
+        {
+          "word": "paper",
+          "start_ms": 124840,
+          "end_ms": 125160
+        },
+        {
+          "word": "page",
+          "start_ms": 125160,
+          "end_ms": 125640
+        },
+        {
+          "word": "feel",
+          "start_ms": 126220,
+          "end_ms": 126320
+        },
+        {
+          "word": "completely",
+          "start_ms": 126320,
+          "end_ms": 126760
+        },
+        {
+          "word": "alive.",
+          "start_ms": 126760,
+          "end_ms": 127460
+        }
+      ]
+    }
+  ]
+}

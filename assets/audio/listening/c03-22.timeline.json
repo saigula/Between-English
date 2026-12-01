@@ -1,0 +1,4240 @@
+{
+  "article_id": "C03-22",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "4feb86191263f47bc995a9f5d120a5602b973234f6d4e41f0e71a7eb757dff81",
+  "duration_ms": 301580,
+  "input_lufs": -18.29,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Does a Plane Leave the Ground?",
+      "start_ms": 80,
+      "end_ms": 1870,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 80,
+          "end_ms": 140
+        },
+        {
+          "word": "Does",
+          "start_ms": 140,
+          "end_ms": 260
+        },
+        {
+          "word": "a",
+          "start_ms": 260,
+          "end_ms": 400
+        },
+        {
+          "word": "Plane",
+          "start_ms": 400,
+          "end_ms": 620
+        },
+        {
+          "word": "Leave",
+          "start_ms": 620,
+          "end_ms": 1040
+        },
+        {
+          "word": "the",
+          "start_ms": 1040,
+          "end_ms": 1320
+        },
+        {
+          "word": "Ground?",
+          "start_ms": 1320,
+          "end_ms": 1870
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Stand beside an airport runway and watch a wide-body airliner roll into position.",
+      "start_ms": 2860,
+      "end_ms": 7950,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 2860,
+          "end_ms": 2880
+        },
+        {
+          "word": "beside",
+          "start_ms": 2860,
+          "end_ms": 3120
+        },
+        {
+          "word": "an",
+          "start_ms": 3120,
+          "end_ms": 3380
+        },
+        {
+          "word": "airport",
+          "start_ms": 3380,
+          "end_ms": 3620
+        },
+        {
+          "word": "runway",
+          "start_ms": 3620,
+          "end_ms": 4120
+        },
+        {
+          "word": "and",
+          "start_ms": 4120,
+          "end_ms": 4540
+        },
+        {
+          "word": "watch",
+          "start_ms": 4540,
+          "end_ms": 4720
+        },
+        {
+          "word": "a",
+          "start_ms": 4720,
+          "end_ms": 4980
+        },
+        {
+          "word": "wide-body",
+          "start_ms": 4980,
+          "end_ms": 5520
+        },
+        {
+          "word": "airliner",
+          "start_ms": 5520,
+          "end_ms": 6020
+        },
+        {
+          "word": "roll",
+          "start_ms": 6020,
+          "end_ms": 6440
+        },
+        {
+          "word": "into",
+          "start_ms": 6440,
+          "end_ms": 6700
+        },
+        {
+          "word": "position.",
+          "start_ms": 6700,
+          "end_ms": 7950
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Fully loaded with passengers, luggage, and fuel, a large jet can easily weigh three hundred tonnes—roughly the same as fifty adult African elephants.",
+      "start_ms": 8000,
+      "end_ms": 16980,
+      "words": [
+        {
+          "word": "Fully",
+          "start_ms": 8000,
+          "end_ms": 8020
+        },
+        {
+          "word": "loaded",
+          "start_ms": 8000,
+          "end_ms": 8320
+        },
+        {
+          "word": "with",
+          "start_ms": 8320,
+          "end_ms": 8540
+        },
+        {
+          "word": "passengers,",
+          "start_ms": 8540,
+          "end_ms": 9320
+        },
+        {
+          "word": "luggage,",
+          "start_ms": 9400,
+          "end_ms": 9720
+        },
+        {
+          "word": "and",
+          "start_ms": 9760,
+          "end_ms": 9780
+        },
+        {
+          "word": "fuel,",
+          "start_ms": 9760,
+          "end_ms": 10160
+        },
+        {
+          "word": "a",
+          "start_ms": 10560,
+          "end_ms": 10620
+        },
+        {
+          "word": "large",
+          "start_ms": 10620,
+          "end_ms": 10920
+        },
+        {
+          "word": "jet",
+          "start_ms": 10920,
+          "end_ms": 11260
+        },
+        {
+          "word": "can",
+          "start_ms": 11260,
+          "end_ms": 11480
+        },
+        {
+          "word": "easily",
+          "start_ms": 11480,
+          "end_ms": 11740
+        },
+        {
+          "word": "weigh",
+          "start_ms": 11740,
+          "end_ms": 12160
+        },
+        {
+          "word": "three",
+          "start_ms": 12160,
+          "end_ms": 12560
+        },
+        {
+          "word": "hundred",
+          "start_ms": 12560,
+          "end_ms": 13000
+        },
+        {
+          "word": "tonnes—roughly",
+          "start_ms": 13000,
+          "end_ms": 14240
+        },
+        {
+          "word": "the",
+          "start_ms": 14240,
+          "end_ms": 14360
+        },
+        {
+          "word": "same",
+          "start_ms": 14360,
+          "end_ms": 14580
+        },
+        {
+          "word": "as",
+          "start_ms": 14580,
+          "end_ms": 14780
+        },
+        {
+          "word": "fifty",
+          "start_ms": 14780,
+          "end_ms": 15180
+        },
+        {
+          "word": "adult",
+          "start_ms": 15180,
+          "end_ms": 15700
+        },
+        {
+          "word": "African",
+          "start_ms": 15700,
+          "end_ms": 16260
+        },
+        {
+          "word": "elephants.",
+          "start_ms": 16260,
+          "end_ms": 16980
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Yet less than a minute later, that metal giant tilts its nose upward and climbs effortlessly into the clouds.",
+      "start_ms": 17520,
+      "end_ms": 23820,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 17520,
+          "end_ms": 17600
+        },
+        {
+          "word": "less",
+          "start_ms": 17600,
+          "end_ms": 17820
+        },
+        {
+          "word": "than",
+          "start_ms": 17820,
+          "end_ms": 18060
+        },
+        {
+          "word": "a",
+          "start_ms": 18060,
+          "end_ms": 18140
+        },
+        {
+          "word": "minute",
+          "start_ms": 18140,
+          "end_ms": 18300
+        },
+        {
+          "word": "later,",
+          "start_ms": 18300,
+          "end_ms": 18840
+        },
+        {
+          "word": "that",
+          "start_ms": 19120,
+          "end_ms": 19180
+        },
+        {
+          "word": "metal",
+          "start_ms": 19180,
+          "end_ms": 19620
+        },
+        {
+          "word": "giant",
+          "start_ms": 19620,
+          "end_ms": 20020
+        },
+        {
+          "word": "tilts",
+          "start_ms": 20020,
+          "end_ms": 20480
+        },
+        {
+          "word": "its",
+          "start_ms": 20480,
+          "end_ms": 20540
+        },
+        {
+          "word": "nose",
+          "start_ms": 20540,
+          "end_ms": 20800
+        },
+        {
+          "word": "upward",
+          "start_ms": 20800,
+          "end_ms": 21220
+        },
+        {
+          "word": "and",
+          "start_ms": 21820,
+          "end_ms": 21920
+        },
+        {
+          "word": "climbs",
+          "start_ms": 21920,
+          "end_ms": 22120
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 22120,
+          "end_ms": 22640
+        },
+        {
+          "word": "into",
+          "start_ms": 22640,
+          "end_ms": 23200
+        },
+        {
+          "word": "the",
+          "start_ms": 23200,
+          "end_ms": 23340
+        },
+        {
+          "word": "clouds.",
+          "start_ms": 23340,
+          "end_ms": 23820
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "How on Earth does something heavier than fifty elephants float on invisible air?",
+      "start_ms": 24400,
+      "end_ms": 29180,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 24400,
+          "end_ms": 24500
+        },
+        {
+          "word": "on",
+          "start_ms": 24500,
+          "end_ms": 24660
+        },
+        {
+          "word": "Earth",
+          "start_ms": 24660,
+          "end_ms": 24920
+        },
+        {
+          "word": "does",
+          "start_ms": 24920,
+          "end_ms": 25100
+        },
+        {
+          "word": "something",
+          "start_ms": 25100,
+          "end_ms": 25300
+        },
+        {
+          "word": "heavier",
+          "start_ms": 25300,
+          "end_ms": 25780
+        },
+        {
+          "word": "than",
+          "start_ms": 25780,
+          "end_ms": 26280
+        },
+        {
+          "word": "fifty",
+          "start_ms": 26300,
+          "end_ms": 26660
+        },
+        {
+          "word": "elephants",
+          "start_ms": 26660,
+          "end_ms": 27100
+        },
+        {
+          "word": "float",
+          "start_ms": 27100,
+          "end_ms": 27960
+        },
+        {
+          "word": "on",
+          "start_ms": 27960,
+          "end_ms": 28220
+        },
+        {
+          "word": "invisible",
+          "start_ms": 28220,
+          "end_ms": 28620
+        },
+        {
+          "word": "air?",
+          "start_ms": 28620,
+          "end_ms": 29180
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "The secret begins with realising that air is not 'nothing.'",
+      "start_ms": 29800,
+      "end_ms": 33460,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 29800,
+          "end_ms": 29980
+        },
+        {
+          "word": "secret",
+          "start_ms": 30040,
+          "end_ms": 30260
+        },
+        {
+          "word": "begins",
+          "start_ms": 30260,
+          "end_ms": 30680
+        },
+        {
+          "word": "with",
+          "start_ms": 30680,
+          "end_ms": 31040
+        },
+        {
+          "word": "realising",
+          "start_ms": 31040,
+          "end_ms": 31580
+        },
+        {
+          "word": "that",
+          "start_ms": 31580,
+          "end_ms": 31840
+        },
+        {
+          "word": "air",
+          "start_ms": 31840,
+          "end_ms": 32280
+        },
+        {
+          "word": "is",
+          "start_ms": 32280,
+          "end_ms": 32780
+        },
+        {
+          "word": "not",
+          "start_ms": 32780,
+          "end_ms": 33000
+        },
+        {
+          "word": "'nothing.'",
+          "start_ms": 33000,
+          "end_ms": 33460
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Air is a real physical fluid made of trillions of gas molecules—and when you slice through it fast enough, air pushes back with astonishing strength.",
+      "start_ms": 34340,
+      "end_ms": 43720,
+      "words": [
+        {
+          "word": "Air",
+          "start_ms": 34340,
+          "end_ms": 34380
+        },
+        {
+          "word": "is",
+          "start_ms": 34380,
+          "end_ms": 34560
+        },
+        {
+          "word": "a",
+          "start_ms": 34560,
+          "end_ms": 34640
+        },
+        {
+          "word": "real",
+          "start_ms": 34640,
+          "end_ms": 34960
+        },
+        {
+          "word": "physical",
+          "start_ms": 34960,
+          "end_ms": 35640
+        },
+        {
+          "word": "fluid",
+          "start_ms": 35640,
+          "end_ms": 36100
+        },
+        {
+          "word": "made",
+          "start_ms": 36100,
+          "end_ms": 36580
+        },
+        {
+          "word": "of",
+          "start_ms": 36580,
+          "end_ms": 36780
+        },
+        {
+          "word": "trillions",
+          "start_ms": 36780,
+          "end_ms": 37200
+        },
+        {
+          "word": "of",
+          "start_ms": 37200,
+          "end_ms": 37720
+        },
+        {
+          "word": "gas",
+          "start_ms": 37720,
+          "end_ms": 37920
+        },
+        {
+          "word": "molecules—and",
+          "start_ms": 38290,
+          "end_ms": 39140
+        },
+        {
+          "word": "when",
+          "start_ms": 39140,
+          "end_ms": 39260
+        },
+        {
+          "word": "you",
+          "start_ms": 39260,
+          "end_ms": 39380
+        },
+        {
+          "word": "slice",
+          "start_ms": 39380,
+          "end_ms": 39620
+        },
+        {
+          "word": "through",
+          "start_ms": 39620,
+          "end_ms": 40000
+        },
+        {
+          "word": "it",
+          "start_ms": 40000,
+          "end_ms": 40120
+        },
+        {
+          "word": "fast",
+          "start_ms": 40120,
+          "end_ms": 40460
+        },
+        {
+          "word": "enough,",
+          "start_ms": 40460,
+          "end_ms": 41040
+        },
+        {
+          "word": "air",
+          "start_ms": 41540,
+          "end_ms": 41600
+        },
+        {
+          "word": "pushes",
+          "start_ms": 41600,
+          "end_ms": 41900
+        },
+        {
+          "word": "back",
+          "start_ms": 41900,
+          "end_ms": 42300
+        },
+        {
+          "word": "with",
+          "start_ms": 42300,
+          "end_ms": 42600
+        },
+        {
+          "word": "astonishing",
+          "start_ms": 42600,
+          "end_ms": 43040
+        },
+        {
+          "word": "strength.",
+          "start_ms": 43040,
+          "end_ms": 43720
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "You have already felt this force yourself if you have ever stuck a flat hand out of a moving car window.",
+      "start_ms": 44560,
+      "end_ms": 49340,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 44560,
+          "end_ms": 44580
+        },
+        {
+          "word": "have",
+          "start_ms": 44580,
+          "end_ms": 44700
+        },
+        {
+          "word": "already",
+          "start_ms": 44700,
+          "end_ms": 44860
+        },
+        {
+          "word": "felt",
+          "start_ms": 44860,
+          "end_ms": 45120
+        },
+        {
+          "word": "this",
+          "start_ms": 45120,
+          "end_ms": 45300
+        },
+        {
+          "word": "force",
+          "start_ms": 45300,
+          "end_ms": 45460
+        },
+        {
+          "word": "yourself",
+          "start_ms": 45460,
+          "end_ms": 45900
+        },
+        {
+          "word": "if",
+          "start_ms": 45900,
+          "end_ms": 46140
+        },
+        {
+          "word": "you",
+          "start_ms": 46200,
+          "end_ms": 46300
+        },
+        {
+          "word": "have",
+          "start_ms": 46300,
+          "end_ms": 46420
+        },
+        {
+          "word": "ever",
+          "start_ms": 46420,
+          "end_ms": 46680
+        },
+        {
+          "word": "stuck",
+          "start_ms": 46680,
+          "end_ms": 46920
+        },
+        {
+          "word": "a",
+          "start_ms": 46920,
+          "end_ms": 47120
+        },
+        {
+          "word": "flat",
+          "start_ms": 47120,
+          "end_ms": 47380
+        },
+        {
+          "word": "hand",
+          "start_ms": 47380,
+          "end_ms": 47720
+        },
+        {
+          "word": "out",
+          "start_ms": 47720,
+          "end_ms": 48040
+        },
+        {
+          "word": "of",
+          "start_ms": 48040,
+          "end_ms": 48240
+        },
+        {
+          "word": "a",
+          "start_ms": 48240,
+          "end_ms": 48340
+        },
+        {
+          "word": "moving",
+          "start_ms": 48340,
+          "end_ms": 48660
+        },
+        {
+          "word": "car",
+          "start_ms": 48660,
+          "end_ms": 48940
+        },
+        {
+          "word": "window.",
+          "start_ms": 48940,
+          "end_ms": 49340
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Hold your hand perfectly level, and wind glides past smoothly.",
+      "start_ms": 49920,
+      "end_ms": 52980,
+      "words": [
+        {
+          "word": "Hold",
+          "start_ms": 49920,
+          "end_ms": 49980
+        },
+        {
+          "word": "your",
+          "start_ms": 49980,
+          "end_ms": 50120
+        },
+        {
+          "word": "hand",
+          "start_ms": 50120,
+          "end_ms": 50300
+        },
+        {
+          "word": "perfectly",
+          "start_ms": 50300,
+          "end_ms": 50680
+        },
+        {
+          "word": "level,",
+          "start_ms": 50680,
+          "end_ms": 51130
+        },
+        {
+          "word": "and",
+          "start_ms": 51660,
+          "end_ms": 51700
+        },
+        {
+          "word": "wind",
+          "start_ms": 51700,
+          "end_ms": 51860
+        },
+        {
+          "word": "glides",
+          "start_ms": 51860,
+          "end_ms": 52320
+        },
+        {
+          "word": "past",
+          "start_ms": 52320,
+          "end_ms": 52520
+        },
+        {
+          "word": "smoothly.",
+          "start_ms": 52520,
+          "end_ms": 52980
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Tilt your thumb slightly upward, however, and the rushing air slams into the underside of your palm, deflecting downward and instantly pushing your whole arm up toward the sky.",
+      "start_ms": 53700,
+      "end_ms": 63660,
+      "words": [
+        {
+          "word": "Tilt",
+          "start_ms": 53700,
+          "end_ms": 53780
+        },
+        {
+          "word": "your",
+          "start_ms": 53780,
+          "end_ms": 53940
+        },
+        {
+          "word": "thumb",
+          "start_ms": 53940,
+          "end_ms": 54180
+        },
+        {
+          "word": "slightly",
+          "start_ms": 54180,
+          "end_ms": 54660
+        },
+        {
+          "word": "upward,",
+          "start_ms": 54660,
+          "end_ms": 55040
+        },
+        {
+          "word": "however,",
+          "start_ms": 55500,
+          "end_ms": 55920
+        },
+        {
+          "word": "and",
+          "start_ms": 56080,
+          "end_ms": 56120
+        },
+        {
+          "word": "the",
+          "start_ms": 56120,
+          "end_ms": 56240
+        },
+        {
+          "word": "rushing",
+          "start_ms": 56240,
+          "end_ms": 56480
+        },
+        {
+          "word": "air",
+          "start_ms": 56480,
+          "end_ms": 56840
+        },
+        {
+          "word": "slams",
+          "start_ms": 56840,
+          "end_ms": 57140
+        },
+        {
+          "word": "into",
+          "start_ms": 57140,
+          "end_ms": 57560
+        },
+        {
+          "word": "the",
+          "start_ms": 57560,
+          "end_ms": 57660
+        },
+        {
+          "word": "underside",
+          "start_ms": 57860,
+          "end_ms": 58300
+        },
+        {
+          "word": "of",
+          "start_ms": 58300,
+          "end_ms": 58460
+        },
+        {
+          "word": "your",
+          "start_ms": 58460,
+          "end_ms": 58560
+        },
+        {
+          "word": "palm,",
+          "start_ms": 58560,
+          "end_ms": 59160
+        },
+        {
+          "word": "deflecting",
+          "start_ms": 59400,
+          "end_ms": 59760
+        },
+        {
+          "word": "downward",
+          "start_ms": 59760,
+          "end_ms": 60060
+        },
+        {
+          "word": "and",
+          "start_ms": 60060,
+          "end_ms": 60820
+        },
+        {
+          "word": "instantly",
+          "start_ms": 60820,
+          "end_ms": 61260
+        },
+        {
+          "word": "pushing",
+          "start_ms": 61260,
+          "end_ms": 61740
+        },
+        {
+          "word": "your",
+          "start_ms": 61740,
+          "end_ms": 62000
+        },
+        {
+          "word": "whole",
+          "start_ms": 62000,
+          "end_ms": 62260
+        },
+        {
+          "word": "arm",
+          "start_ms": 62260,
+          "end_ms": 62660
+        },
+        {
+          "word": "up",
+          "start_ms": 62660,
+          "end_ms": 62980
+        },
+        {
+          "word": "toward",
+          "start_ms": 62980,
+          "end_ms": 63380
+        },
+        {
+          "word": "the",
+          "start_ms": 63380,
+          "end_ms": 63540
+        },
+        {
+          "word": "sky.",
+          "start_ms": 63540,
+          "end_ms": 63660
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "An aeroplane's wings do that exact job on a massive, finely sculpted scale.",
+      "start_ms": 65280,
+      "end_ms": 70060,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 65280,
+          "end_ms": 65300
+        },
+        {
+          "word": "aeroplane's",
+          "start_ms": 65300,
+          "end_ms": 65760
+        },
+        {
+          "word": "wings",
+          "start_ms": 65760,
+          "end_ms": 65860
+        },
+        {
+          "word": "do",
+          "start_ms": 65860,
+          "end_ms": 66140
+        },
+        {
+          "word": "that",
+          "start_ms": 66140,
+          "end_ms": 66340
+        },
+        {
+          "word": "exact",
+          "start_ms": 66340,
+          "end_ms": 66580
+        },
+        {
+          "word": "job",
+          "start_ms": 66580,
+          "end_ms": 67100
+        },
+        {
+          "word": "on",
+          "start_ms": 67100,
+          "end_ms": 67360
+        },
+        {
+          "word": "a",
+          "start_ms": 67360,
+          "end_ms": 67460
+        },
+        {
+          "word": "massive,",
+          "start_ms": 67460,
+          "end_ms": 67800
+        },
+        {
+          "word": "finely",
+          "start_ms": 68480,
+          "end_ms": 68600
+        },
+        {
+          "word": "sculpted",
+          "start_ms": 68600,
+          "end_ms": 69060
+        },
+        {
+          "word": "scale.",
+          "start_ms": 69060,
+          "end_ms": 70060
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Every flight is a constant four-way tug-of-war among four invisible forces: weight pulling the aircraft downward, lift pushing it upward, thrust from the engines driving it forward, and aerodynamic drag trying to hold it back.",
+      "start_ms": 70060,
+      "end_ms": 84000,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 70060,
+          "end_ms": 70220
+        },
+        {
+          "word": "flight",
+          "start_ms": 70220,
+          "end_ms": 70480
+        },
+        {
+          "word": "is",
+          "start_ms": 70480,
+          "end_ms": 70800
+        },
+        {
+          "word": "a",
+          "start_ms": 70800,
+          "end_ms": 70980
+        },
+        {
+          "word": "constant",
+          "start_ms": 70980,
+          "end_ms": 71460
+        },
+        {
+          "word": "four-way",
+          "start_ms": 71460,
+          "end_ms": 72380
+        },
+        {
+          "word": "tug-of-war",
+          "start_ms": 72380,
+          "end_ms": 73020
+        },
+        {
+          "word": "among",
+          "start_ms": 73020,
+          "end_ms": 73320
+        },
+        {
+          "word": "four",
+          "start_ms": 73320,
+          "end_ms": 73740
+        },
+        {
+          "word": "invisible",
+          "start_ms": 73740,
+          "end_ms": 74220
+        },
+        {
+          "word": "forces:",
+          "start_ms": 74220,
+          "end_ms": 75500
+        },
+        {
+          "word": "weight",
+          "start_ms": 75500,
+          "end_ms": 75600
+        },
+        {
+          "word": "pulling",
+          "start_ms": 75600,
+          "end_ms": 75880
+        },
+        {
+          "word": "the",
+          "start_ms": 75880,
+          "end_ms": 76060
+        },
+        {
+          "word": "aircraft",
+          "start_ms": 76060,
+          "end_ms": 76240
+        },
+        {
+          "word": "downward,",
+          "start_ms": 76240,
+          "end_ms": 76940
+        },
+        {
+          "word": "lift",
+          "start_ms": 77520,
+          "end_ms": 77720
+        },
+        {
+          "word": "pushing",
+          "start_ms": 77720,
+          "end_ms": 77960
+        },
+        {
+          "word": "it",
+          "start_ms": 77960,
+          "end_ms": 78220
+        },
+        {
+          "word": "upward,",
+          "start_ms": 78220,
+          "end_ms": 78870
+        },
+        {
+          "word": "thrust",
+          "start_ms": 79220,
+          "end_ms": 79400
+        },
+        {
+          "word": "from",
+          "start_ms": 79400,
+          "end_ms": 79660
+        },
+        {
+          "word": "the",
+          "start_ms": 79660,
+          "end_ms": 79760
+        },
+        {
+          "word": "engines",
+          "start_ms": 79760,
+          "end_ms": 80020
+        },
+        {
+          "word": "driving",
+          "start_ms": 80020,
+          "end_ms": 80440
+        },
+        {
+          "word": "it",
+          "start_ms": 80440,
+          "end_ms": 80700
+        },
+        {
+          "word": "forward,",
+          "start_ms": 80700,
+          "end_ms": 81350
+        },
+        {
+          "word": "and",
+          "start_ms": 81740,
+          "end_ms": 81920
+        },
+        {
+          "word": "aerodynamic",
+          "start_ms": 81920,
+          "end_ms": 82540
+        },
+        {
+          "word": "drag",
+          "start_ms": 82540,
+          "end_ms": 82920
+        },
+        {
+          "word": "trying",
+          "start_ms": 82920,
+          "end_ms": 83380
+        },
+        {
+          "word": "to",
+          "start_ms": 83400,
+          "end_ms": 83620
+        },
+        {
+          "word": "hold",
+          "start_ms": 83620,
+          "end_ms": 83760
+        },
+        {
+          "word": "it",
+          "start_ms": 83760,
+          "end_ms": 83900
+        },
+        {
+          "word": "back.",
+          "start_ms": 83900,
+          "end_ms": 84000
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Notice a common mix-up right away: jet engines do not directly lift the plane off the runway like a rocket.",
+      "start_ms": 85040,
+      "end_ms": 91560,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 85040,
+          "end_ms": 85140
+        },
+        {
+          "word": "a",
+          "start_ms": 85140,
+          "end_ms": 85320
+        },
+        {
+          "word": "common",
+          "start_ms": 85320,
+          "end_ms": 85560
+        },
+        {
+          "word": "mix-up",
+          "start_ms": 85560,
+          "end_ms": 85940
+        },
+        {
+          "word": "right",
+          "start_ms": 85980,
+          "end_ms": 86100
+        },
+        {
+          "word": "away:",
+          "start_ms": 86100,
+          "end_ms": 86960
+        },
+        {
+          "word": "jet",
+          "start_ms": 86960,
+          "end_ms": 87000
+        },
+        {
+          "word": "engines",
+          "start_ms": 87000,
+          "end_ms": 87360
+        },
+        {
+          "word": "do",
+          "start_ms": 87580,
+          "end_ms": 87680
+        },
+        {
+          "word": "not",
+          "start_ms": 87680,
+          "end_ms": 87940
+        },
+        {
+          "word": "directly",
+          "start_ms": 88280,
+          "end_ms": 88380
+        },
+        {
+          "word": "lift",
+          "start_ms": 88380,
+          "end_ms": 88960
+        },
+        {
+          "word": "the",
+          "start_ms": 88960,
+          "end_ms": 89240
+        },
+        {
+          "word": "plane",
+          "start_ms": 89240,
+          "end_ms": 89520
+        },
+        {
+          "word": "off",
+          "start_ms": 89520,
+          "end_ms": 89840
+        },
+        {
+          "word": "the",
+          "start_ms": 89840,
+          "end_ms": 89980
+        },
+        {
+          "word": "runway",
+          "start_ms": 89980,
+          "end_ms": 90200
+        },
+        {
+          "word": "like",
+          "start_ms": 90200,
+          "end_ms": 90700
+        },
+        {
+          "word": "a",
+          "start_ms": 90700,
+          "end_ms": 90860
+        },
+        {
+          "word": "rocket.",
+          "start_ms": 90860,
+          "end_ms": 91560
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Their main job is to generate massive forward thrust—accelerating the jet down two or three kilometres of concrete until air is roaring across the wings at roughly two hundred and fifty kilometres per hour.",
+      "start_ms": 91900,
+      "end_ms": 103580,
+      "words": [
+        {
+          "word": "Their",
+          "start_ms": 91900,
+          "end_ms": 91920
+        },
+        {
+          "word": "main",
+          "start_ms": 91900,
+          "end_ms": 92080
+        },
+        {
+          "word": "job",
+          "start_ms": 92080,
+          "end_ms": 92340
+        },
+        {
+          "word": "is",
+          "start_ms": 92340,
+          "end_ms": 92500
+        },
+        {
+          "word": "to",
+          "start_ms": 92500,
+          "end_ms": 92620
+        },
+        {
+          "word": "generate",
+          "start_ms": 92620,
+          "end_ms": 92900
+        },
+        {
+          "word": "massive",
+          "start_ms": 92900,
+          "end_ms": 93420
+        },
+        {
+          "word": "forward",
+          "start_ms": 93420,
+          "end_ms": 93960
+        },
+        {
+          "word": "thrust—accelerating",
+          "start_ms": 93960,
+          "end_ms": 95880
+        },
+        {
+          "word": "the",
+          "start_ms": 95880,
+          "end_ms": 96000
+        },
+        {
+          "word": "jet",
+          "start_ms": 96000,
+          "end_ms": 96200
+        },
+        {
+          "word": "down",
+          "start_ms": 96200,
+          "end_ms": 96520
+        },
+        {
+          "word": "two",
+          "start_ms": 96520,
+          "end_ms": 96820
+        },
+        {
+          "word": "or",
+          "start_ms": 96820,
+          "end_ms": 96980
+        },
+        {
+          "word": "three",
+          "start_ms": 96980,
+          "end_ms": 97160
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 97340,
+          "end_ms": 97500
+        },
+        {
+          "word": "of",
+          "start_ms": 97500,
+          "end_ms": 97960
+        },
+        {
+          "word": "concrete",
+          "start_ms": 97960,
+          "end_ms": 98360
+        },
+        {
+          "word": "until",
+          "start_ms": 98360,
+          "end_ms": 99000
+        },
+        {
+          "word": "air",
+          "start_ms": 99000,
+          "end_ms": 99320
+        },
+        {
+          "word": "is",
+          "start_ms": 99320,
+          "end_ms": 99560
+        },
+        {
+          "word": "roaring",
+          "start_ms": 99560,
+          "end_ms": 99840
+        },
+        {
+          "word": "across",
+          "start_ms": 99840,
+          "end_ms": 100320
+        },
+        {
+          "word": "the",
+          "start_ms": 100320,
+          "end_ms": 100540
+        },
+        {
+          "word": "wings",
+          "start_ms": 100540,
+          "end_ms": 100720
+        },
+        {
+          "word": "at",
+          "start_ms": 100720,
+          "end_ms": 100960
+        },
+        {
+          "word": "roughly",
+          "start_ms": 100960,
+          "end_ms": 101320
+        },
+        {
+          "word": "two",
+          "start_ms": 101320,
+          "end_ms": 101620
+        },
+        {
+          "word": "hundred",
+          "start_ms": 101620,
+          "end_ms": 101960
+        },
+        {
+          "word": "and",
+          "start_ms": 101960,
+          "end_ms": 102160
+        },
+        {
+          "word": "fifty",
+          "start_ms": 102160,
+          "end_ms": 102500
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 102500,
+          "end_ms": 102880
+        },
+        {
+          "word": "per",
+          "start_ms": 102880,
+          "end_ms": 103280
+        },
+        {
+          "word": "hour.",
+          "start_ms": 103280,
+          "end_ms": 103580
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "It is the wings—not the engines—that actually lift the aeroplane into the sky.",
+      "start_ms": 104200,
+      "end_ms": 108580,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 104200,
+          "end_ms": 104300
+        },
+        {
+          "word": "is",
+          "start_ms": 104300,
+          "end_ms": 104460
+        },
+        {
+          "word": "the",
+          "start_ms": 104460,
+          "end_ms": 104620
+        },
+        {
+          "word": "wings—not",
+          "start_ms": 104620,
+          "end_ms": 105580
+        },
+        {
+          "word": "the",
+          "start_ms": 105580,
+          "end_ms": 105760
+        },
+        {
+          "word": "engines—that",
+          "start_ms": 105760,
+          "end_ms": 106210
+        },
+        {
+          "word": "actually",
+          "start_ms": 106620,
+          "end_ms": 106800
+        },
+        {
+          "word": "lift",
+          "start_ms": 106800,
+          "end_ms": 107300
+        },
+        {
+          "word": "the",
+          "start_ms": 107300,
+          "end_ms": 107440
+        },
+        {
+          "word": "aeroplane",
+          "start_ms": 107440,
+          "end_ms": 107880
+        },
+        {
+          "word": "into",
+          "start_ms": 107880,
+          "end_ms": 108120
+        },
+        {
+          "word": "the",
+          "start_ms": 108120,
+          "end_ms": 108300
+        },
+        {
+          "word": "sky.",
+          "start_ms": 108300,
+          "end_ms": 108580
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "How does a wing turn forward speed into upward lift?",
+      "start_ms": 109540,
+      "end_ms": 112540,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 109540,
+          "end_ms": 109640
+        },
+        {
+          "word": "does",
+          "start_ms": 109640,
+          "end_ms": 109740
+        },
+        {
+          "word": "a",
+          "start_ms": 109740,
+          "end_ms": 109860
+        },
+        {
+          "word": "wing",
+          "start_ms": 109860,
+          "end_ms": 110040
+        },
+        {
+          "word": "turn",
+          "start_ms": 110040,
+          "end_ms": 110340
+        },
+        {
+          "word": "forward",
+          "start_ms": 110340,
+          "end_ms": 110820
+        },
+        {
+          "word": "speed",
+          "start_ms": 110820,
+          "end_ms": 111280
+        },
+        {
+          "word": "into",
+          "start_ms": 111280,
+          "end_ms": 111780
+        },
+        {
+          "word": "upward",
+          "start_ms": 112040,
+          "end_ms": 112140
+        },
+        {
+          "word": "lift?",
+          "start_ms": 112140,
+          "end_ms": 112540
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Two complementary physical effects work hand in hand.",
+      "start_ms": 113300,
+      "end_ms": 116690,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 113300,
+          "end_ms": 113420
+        },
+        {
+          "word": "complementary",
+          "start_ms": 113420,
+          "end_ms": 113920
+        },
+        {
+          "word": "physical",
+          "start_ms": 113920,
+          "end_ms": 114420
+        },
+        {
+          "word": "effects",
+          "start_ms": 114420,
+          "end_ms": 114840
+        },
+        {
+          "word": "work",
+          "start_ms": 114840,
+          "end_ms": 115160
+        },
+        {
+          "word": "hand",
+          "start_ms": 115160,
+          "end_ms": 115500
+        },
+        {
+          "word": "in",
+          "start_ms": 115500,
+          "end_ms": 115640
+        },
+        {
+          "word": "hand.",
+          "start_ms": 115640,
+          "end_ms": 116690
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "First, look at a wing sliced sideways—its teardrop cross-section, called an aerofoil, is gently curved on top and flatter underneath, tilted slightly upward into the oncoming wind at what pilots call the angle of attack.",
+      "start_ms": 117060,
+      "end_ms": 129760,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 117060,
+          "end_ms": 117220
+        },
+        {
+          "word": "look",
+          "start_ms": 117620,
+          "end_ms": 117640
+        },
+        {
+          "word": "at",
+          "start_ms": 117620,
+          "end_ms": 117720
+        },
+        {
+          "word": "a",
+          "start_ms": 117720,
+          "end_ms": 117800
+        },
+        {
+          "word": "wing",
+          "start_ms": 117800,
+          "end_ms": 117980
+        },
+        {
+          "word": "sliced",
+          "start_ms": 117980,
+          "end_ms": 118300
+        },
+        {
+          "word": "sideways—its",
+          "start_ms": 118300,
+          "end_ms": 119480
+        },
+        {
+          "word": "teardrop",
+          "start_ms": 119480,
+          "end_ms": 119880
+        },
+        {
+          "word": "cross-section,",
+          "start_ms": 119880,
+          "end_ms": 120680
+        },
+        {
+          "word": "called",
+          "start_ms": 120820,
+          "end_ms": 120900
+        },
+        {
+          "word": "an",
+          "start_ms": 120900,
+          "end_ms": 121060
+        },
+        {
+          "word": "aerofoil,",
+          "start_ms": 121060,
+          "end_ms": 121460
+        },
+        {
+          "word": "is",
+          "start_ms": 121660,
+          "end_ms": 122160
+        },
+        {
+          "word": "gently",
+          "start_ms": 122160,
+          "end_ms": 122440
+        },
+        {
+          "word": "curved",
+          "start_ms": 122440,
+          "end_ms": 122800
+        },
+        {
+          "word": "on",
+          "start_ms": 122800,
+          "end_ms": 123080
+        },
+        {
+          "word": "top",
+          "start_ms": 123080,
+          "end_ms": 123360
+        },
+        {
+          "word": "and",
+          "start_ms": 123360,
+          "end_ms": 123700
+        },
+        {
+          "word": "flatter",
+          "start_ms": 123700,
+          "end_ms": 124000
+        },
+        {
+          "word": "underneath,",
+          "start_ms": 124000,
+          "end_ms": 124850
+        },
+        {
+          "word": "tilted",
+          "start_ms": 125140,
+          "end_ms": 125160
+        },
+        {
+          "word": "slightly",
+          "start_ms": 125140,
+          "end_ms": 125580
+        },
+        {
+          "word": "upward",
+          "start_ms": 125580,
+          "end_ms": 125980
+        },
+        {
+          "word": "into",
+          "start_ms": 126000,
+          "end_ms": 126340
+        },
+        {
+          "word": "the",
+          "start_ms": 126340,
+          "end_ms": 126480
+        },
+        {
+          "word": "oncoming",
+          "start_ms": 126480,
+          "end_ms": 126980
+        },
+        {
+          "word": "wind",
+          "start_ms": 126980,
+          "end_ms": 127240
+        },
+        {
+          "word": "at",
+          "start_ms": 127240,
+          "end_ms": 127860
+        },
+        {
+          "word": "what",
+          "start_ms": 127860,
+          "end_ms": 128000
+        },
+        {
+          "word": "pilots",
+          "start_ms": 128000,
+          "end_ms": 128360
+        },
+        {
+          "word": "call",
+          "start_ms": 128360,
+          "end_ms": 128700
+        },
+        {
+          "word": "the",
+          "start_ms": 128700,
+          "end_ms": 128900
+        },
+        {
+          "word": "angle",
+          "start_ms": 128900,
+          "end_ms": 129160
+        },
+        {
+          "word": "of",
+          "start_ms": 129160,
+          "end_ms": 129440
+        },
+        {
+          "word": "attack.",
+          "start_ms": 129440,
+          "end_ms": 129760
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "As rushing air meets the curved wing, the stream flowing over the upper surface speeds up and stretches out, dropping its air pressure compared with the slower, higher-pressure air pressing beneath the wing—an effect linked to Swiss physicist Daniel Bernoulli.",
+      "start_ms": 130480,
+      "end_ms": 145680,
+      "words": [
+        {
+          "word": "As",
+          "start_ms": 130480,
+          "end_ms": 130580
+        },
+        {
+          "word": "rushing",
+          "start_ms": 130580,
+          "end_ms": 130820
+        },
+        {
+          "word": "air",
+          "start_ms": 130820,
+          "end_ms": 131220
+        },
+        {
+          "word": "meets",
+          "start_ms": 131220,
+          "end_ms": 131460
+        },
+        {
+          "word": "the",
+          "start_ms": 131460,
+          "end_ms": 131640
+        },
+        {
+          "word": "curved",
+          "start_ms": 131640,
+          "end_ms": 131860
+        },
+        {
+          "word": "wing,",
+          "start_ms": 131860,
+          "end_ms": 132460
+        },
+        {
+          "word": "the",
+          "start_ms": 132640,
+          "end_ms": 132720
+        },
+        {
+          "word": "stream",
+          "start_ms": 132720,
+          "end_ms": 132960
+        },
+        {
+          "word": "flowing",
+          "start_ms": 132960,
+          "end_ms": 133220
+        },
+        {
+          "word": "over",
+          "start_ms": 133220,
+          "end_ms": 133740
+        },
+        {
+          "word": "the",
+          "start_ms": 133740,
+          "end_ms": 134040
+        },
+        {
+          "word": "upper",
+          "start_ms": 134040,
+          "end_ms": 134260
+        },
+        {
+          "word": "surface",
+          "start_ms": 134260,
+          "end_ms": 134760
+        },
+        {
+          "word": "speeds",
+          "start_ms": 134760,
+          "end_ms": 135440
+        },
+        {
+          "word": "up",
+          "start_ms": 135440,
+          "end_ms": 135860
+        },
+        {
+          "word": "and",
+          "start_ms": 136240,
+          "end_ms": 136340
+        },
+        {
+          "word": "stretches",
+          "start_ms": 136340,
+          "end_ms": 136660
+        },
+        {
+          "word": "out,",
+          "start_ms": 136660,
+          "end_ms": 137140
+        },
+        {
+          "word": "dropping",
+          "start_ms": 137440,
+          "end_ms": 137700
+        },
+        {
+          "word": "its",
+          "start_ms": 137700,
+          "end_ms": 137840
+        },
+        {
+          "word": "air",
+          "start_ms": 137840,
+          "end_ms": 138000
+        },
+        {
+          "word": "pressure",
+          "start_ms": 138000,
+          "end_ms": 138280
+        },
+        {
+          "word": "compared",
+          "start_ms": 138280,
+          "end_ms": 138600
+        },
+        {
+          "word": "with",
+          "start_ms": 138600,
+          "end_ms": 138960
+        },
+        {
+          "word": "the",
+          "start_ms": 138960,
+          "end_ms": 139080
+        },
+        {
+          "word": "slower,",
+          "start_ms": 139080,
+          "end_ms": 139780
+        },
+        {
+          "word": "higher-pressure",
+          "start_ms": 140220,
+          "end_ms": 140640
+        },
+        {
+          "word": "air",
+          "start_ms": 140640,
+          "end_ms": 140960
+        },
+        {
+          "word": "pressing",
+          "start_ms": 140960,
+          "end_ms": 141360
+        },
+        {
+          "word": "beneath",
+          "start_ms": 141360,
+          "end_ms": 141800
+        },
+        {
+          "word": "the",
+          "start_ms": 141800,
+          "end_ms": 142100
+        },
+        {
+          "word": "wing—an",
+          "start_ms": 142900,
+          "end_ms": 143000
+        },
+        {
+          "word": "effect",
+          "start_ms": 143000,
+          "end_ms": 143240
+        },
+        {
+          "word": "linked",
+          "start_ms": 143240,
+          "end_ms": 143520
+        },
+        {
+          "word": "to",
+          "start_ms": 143520,
+          "end_ms": 143780
+        },
+        {
+          "word": "Swiss",
+          "start_ms": 143780,
+          "end_ms": 143920
+        },
+        {
+          "word": "physicist",
+          "start_ms": 143920,
+          "end_ms": 144420
+        },
+        {
+          "word": "Daniel",
+          "start_ms": 144420,
+          "end_ms": 144980
+        },
+        {
+          "word": "Bernoulli.",
+          "start_ms": 144980,
+          "end_ms": 145680
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 7,
+      "text": "Higher pressure below pushing toward lower pressure above generates steady upward suction across the entire wingspan.",
+      "start_ms": 146300,
+      "end_ms": 153040,
+      "words": [
+        {
+          "word": "Higher",
+          "start_ms": 146300,
+          "end_ms": 146360
+        },
+        {
+          "word": "pressure",
+          "start_ms": 146360,
+          "end_ms": 146620
+        },
+        {
+          "word": "below",
+          "start_ms": 146620,
+          "end_ms": 147000
+        },
+        {
+          "word": "pushing",
+          "start_ms": 147000,
+          "end_ms": 147460
+        },
+        {
+          "word": "toward",
+          "start_ms": 147460,
+          "end_ms": 147840
+        },
+        {
+          "word": "lower",
+          "start_ms": 147960,
+          "end_ms": 148380
+        },
+        {
+          "word": "pressure",
+          "start_ms": 148380,
+          "end_ms": 148740
+        },
+        {
+          "word": "above",
+          "start_ms": 148740,
+          "end_ms": 149140
+        },
+        {
+          "word": "generates",
+          "start_ms": 149140,
+          "end_ms": 149860
+        },
+        {
+          "word": "steady",
+          "start_ms": 149860,
+          "end_ms": 150540
+        },
+        {
+          "word": "upward",
+          "start_ms": 150540,
+          "end_ms": 150960
+        },
+        {
+          "word": "suction",
+          "start_ms": 151020,
+          "end_ms": 151560
+        },
+        {
+          "word": "across",
+          "start_ms": 151560,
+          "end_ms": 151860
+        },
+        {
+          "word": "the",
+          "start_ms": 151860,
+          "end_ms": 152080
+        },
+        {
+          "word": "entire",
+          "start_ms": 152080,
+          "end_ms": 152400
+        },
+        {
+          "word": "wingspan.",
+          "start_ms": 152400,
+          "end_ms": 153040
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "At the very same time, Isaac Newton's third law of motion—every action has an equal and opposite reaction—plays an equally vital role.",
+      "start_ms": 154020,
+      "end_ms": 161700,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 154020,
+          "end_ms": 154060
+        },
+        {
+          "word": "the",
+          "start_ms": 154060,
+          "end_ms": 154160
+        },
+        {
+          "word": "very",
+          "start_ms": 154160,
+          "end_ms": 154300
+        },
+        {
+          "word": "same",
+          "start_ms": 154300,
+          "end_ms": 154540
+        },
+        {
+          "word": "time,",
+          "start_ms": 154540,
+          "end_ms": 154890
+        },
+        {
+          "word": "Isaac",
+          "start_ms": 155420,
+          "end_ms": 155600
+        },
+        {
+          "word": "Newton's",
+          "start_ms": 155600,
+          "end_ms": 156000
+        },
+        {
+          "word": "third",
+          "start_ms": 156000,
+          "end_ms": 156140
+        },
+        {
+          "word": "law",
+          "start_ms": 156140,
+          "end_ms": 156460
+        },
+        {
+          "word": "of",
+          "start_ms": 156460,
+          "end_ms": 156600
+        },
+        {
+          "word": "motion—every",
+          "start_ms": 156600,
+          "end_ms": 157420
+        },
+        {
+          "word": "action",
+          "start_ms": 157420,
+          "end_ms": 157840
+        },
+        {
+          "word": "has",
+          "start_ms": 157840,
+          "end_ms": 158120
+        },
+        {
+          "word": "an",
+          "start_ms": 158120,
+          "end_ms": 158240
+        },
+        {
+          "word": "equal",
+          "start_ms": 158240,
+          "end_ms": 158560
+        },
+        {
+          "word": "and",
+          "start_ms": 158560,
+          "end_ms": 158720
+        },
+        {
+          "word": "opposite",
+          "start_ms": 158720,
+          "end_ms": 159020
+        },
+        {
+          "word": "reaction—plays",
+          "start_ms": 159020,
+          "end_ms": 160260
+        },
+        {
+          "word": "an",
+          "start_ms": 160260,
+          "end_ms": 160480
+        },
+        {
+          "word": "equally",
+          "start_ms": 160480,
+          "end_ms": 160880
+        },
+        {
+          "word": "vital",
+          "start_ms": 160880,
+          "end_ms": 161200
+        },
+        {
+          "word": "role.",
+          "start_ms": 161200,
+          "end_ms": 161700
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 8,
+      "text": "Because the wing is tilted slightly upward and curves down toward its trailing edge, it scoops tonnes of rushing air every second and throws that air forcefully downward behind the aircraft.",
+      "start_ms": 162240,
+      "end_ms": 173210,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 162240,
+          "end_ms": 162440
+        },
+        {
+          "word": "the",
+          "start_ms": 162440,
+          "end_ms": 162620
+        },
+        {
+          "word": "wing",
+          "start_ms": 162620,
+          "end_ms": 162780
+        },
+        {
+          "word": "is",
+          "start_ms": 162780,
+          "end_ms": 162920
+        },
+        {
+          "word": "tilted",
+          "start_ms": 162920,
+          "end_ms": 163100
+        },
+        {
+          "word": "slightly",
+          "start_ms": 163100,
+          "end_ms": 163540
+        },
+        {
+          "word": "upward",
+          "start_ms": 163540,
+          "end_ms": 163990
+        },
+        {
+          "word": "and",
+          "start_ms": 164520,
+          "end_ms": 164620
+        },
+        {
+          "word": "curves",
+          "start_ms": 164620,
+          "end_ms": 164800
+        },
+        {
+          "word": "down",
+          "start_ms": 164800,
+          "end_ms": 165160
+        },
+        {
+          "word": "toward",
+          "start_ms": 165160,
+          "end_ms": 165480
+        },
+        {
+          "word": "its",
+          "start_ms": 165480,
+          "end_ms": 165680
+        },
+        {
+          "word": "trailing",
+          "start_ms": 165680,
+          "end_ms": 165900
+        },
+        {
+          "word": "edge,",
+          "start_ms": 165900,
+          "end_ms": 166440
+        },
+        {
+          "word": "it",
+          "start_ms": 166740,
+          "end_ms": 166840
+        },
+        {
+          "word": "scoops",
+          "start_ms": 166840,
+          "end_ms": 167220
+        },
+        {
+          "word": "tonnes",
+          "start_ms": 167220,
+          "end_ms": 167480
+        },
+        {
+          "word": "of",
+          "start_ms": 167480,
+          "end_ms": 167900
+        },
+        {
+          "word": "rushing",
+          "start_ms": 167900,
+          "end_ms": 168180
+        },
+        {
+          "word": "air",
+          "start_ms": 168180,
+          "end_ms": 168600
+        },
+        {
+          "word": "every",
+          "start_ms": 168600,
+          "end_ms": 168900
+        },
+        {
+          "word": "second",
+          "start_ms": 168900,
+          "end_ms": 169340
+        },
+        {
+          "word": "and",
+          "start_ms": 169740,
+          "end_ms": 169840
+        },
+        {
+          "word": "throws",
+          "start_ms": 169840,
+          "end_ms": 170080
+        },
+        {
+          "word": "that",
+          "start_ms": 170080,
+          "end_ms": 170420
+        },
+        {
+          "word": "air",
+          "start_ms": 170420,
+          "end_ms": 170600
+        },
+        {
+          "word": "forcefully",
+          "start_ms": 170600,
+          "end_ms": 171180
+        },
+        {
+          "word": "downward",
+          "start_ms": 171180,
+          "end_ms": 171800
+        },
+        {
+          "word": "behind",
+          "start_ms": 171940,
+          "end_ms": 172180
+        },
+        {
+          "word": "the",
+          "start_ms": 172180,
+          "end_ms": 172360
+        },
+        {
+          "word": "aircraft.",
+          "start_ms": 172360,
+          "end_ms": 173210
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Push tonnes of air down, and the air inevitably pushes the wings straight up.",
+      "start_ms": 173520,
+      "end_ms": 176940,
+      "words": [
+        {
+          "word": "Push",
+          "start_ms": 173520,
+          "end_ms": 173540
+        },
+        {
+          "word": "tonnes",
+          "start_ms": 173520,
+          "end_ms": 173720
+        },
+        {
+          "word": "of",
+          "start_ms": 173720,
+          "end_ms": 173940
+        },
+        {
+          "word": "air",
+          "start_ms": 173940,
+          "end_ms": 174060
+        },
+        {
+          "word": "down,",
+          "start_ms": 174060,
+          "end_ms": 174520
+        },
+        {
+          "word": "and",
+          "start_ms": 174840,
+          "end_ms": 174860
+        },
+        {
+          "word": "the",
+          "start_ms": 174860,
+          "end_ms": 174940
+        },
+        {
+          "word": "air",
+          "start_ms": 174940,
+          "end_ms": 175640
+        },
+        {
+          "word": "inevitably",
+          "start_ms": 175640,
+          "end_ms": 175660
+        },
+        {
+          "word": "pushes",
+          "start_ms": 175640,
+          "end_ms": 176020
+        },
+        {
+          "word": "the",
+          "start_ms": 176020,
+          "end_ms": 176280
+        },
+        {
+          "word": "wings",
+          "start_ms": 176280,
+          "end_ms": 176460
+        },
+        {
+          "word": "straight",
+          "start_ms": 176460,
+          "end_ms": 176720
+        },
+        {
+          "word": "up.",
+          "start_ms": 176720,
+          "end_ms": 176940
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 9,
+      "text": "Look out your window during takeoff and you will also notice the back edge of the wing sliding outward and tilting down like a mechanical bird spreading its feathers.",
+      "start_ms": 177980,
+      "end_ms": 186620,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 177980,
+          "end_ms": 178040
+        },
+        {
+          "word": "out",
+          "start_ms": 178040,
+          "end_ms": 178240
+        },
+        {
+          "word": "your",
+          "start_ms": 178240,
+          "end_ms": 178400
+        },
+        {
+          "word": "window",
+          "start_ms": 178400,
+          "end_ms": 178660
+        },
+        {
+          "word": "during",
+          "start_ms": 178660,
+          "end_ms": 178940
+        },
+        {
+          "word": "takeoff",
+          "start_ms": 178940,
+          "end_ms": 179260
+        },
+        {
+          "word": "and",
+          "start_ms": 179260,
+          "end_ms": 179800
+        },
+        {
+          "word": "you",
+          "start_ms": 179800,
+          "end_ms": 179880
+        },
+        {
+          "word": "will",
+          "start_ms": 179880,
+          "end_ms": 180000
+        },
+        {
+          "word": "also",
+          "start_ms": 180000,
+          "end_ms": 180320
+        },
+        {
+          "word": "notice",
+          "start_ms": 180320,
+          "end_ms": 180680
+        },
+        {
+          "word": "the",
+          "start_ms": 180680,
+          "end_ms": 180860
+        },
+        {
+          "word": "back",
+          "start_ms": 180860,
+          "end_ms": 181240
+        },
+        {
+          "word": "edge",
+          "start_ms": 181240,
+          "end_ms": 181540
+        },
+        {
+          "word": "of",
+          "start_ms": 181540,
+          "end_ms": 181640
+        },
+        {
+          "word": "the",
+          "start_ms": 181640,
+          "end_ms": 181740
+        },
+        {
+          "word": "wing",
+          "start_ms": 181740,
+          "end_ms": 181940
+        },
+        {
+          "word": "sliding",
+          "start_ms": 181940,
+          "end_ms": 182440
+        },
+        {
+          "word": "outward",
+          "start_ms": 182440,
+          "end_ms": 183020
+        },
+        {
+          "word": "and",
+          "start_ms": 183020,
+          "end_ms": 183360
+        },
+        {
+          "word": "tilting",
+          "start_ms": 183360,
+          "end_ms": 183760
+        },
+        {
+          "word": "down",
+          "start_ms": 183760,
+          "end_ms": 184020
+        },
+        {
+          "word": "like",
+          "start_ms": 184500,
+          "end_ms": 184600
+        },
+        {
+          "word": "a",
+          "start_ms": 184600,
+          "end_ms": 184720
+        },
+        {
+          "word": "mechanical",
+          "start_ms": 184720,
+          "end_ms": 185060
+        },
+        {
+          "word": "bird",
+          "start_ms": 185060,
+          "end_ms": 185400
+        },
+        {
+          "word": "spreading",
+          "start_ms": 185400,
+          "end_ms": 185780
+        },
+        {
+          "word": "its",
+          "start_ms": 185800,
+          "end_ms": 186080
+        },
+        {
+          "word": "feathers.",
+          "start_ms": 186080,
+          "end_ms": 186620
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 9,
+      "text": "Those movable panels are called flaps.",
+      "start_ms": 187160,
+      "end_ms": 189260,
+      "words": [
+        {
+          "word": "Those",
+          "start_ms": 187160,
+          "end_ms": 187300
+        },
+        {
+          "word": "movable",
+          "start_ms": 187300,
+          "end_ms": 187640
+        },
+        {
+          "word": "panels",
+          "start_ms": 187640,
+          "end_ms": 188020
+        },
+        {
+          "word": "are",
+          "start_ms": 188020,
+          "end_ms": 188360
+        },
+        {
+          "word": "called",
+          "start_ms": 188360,
+          "end_ms": 188620
+        },
+        {
+          "word": "flaps.",
+          "start_ms": 188620,
+          "end_ms": 189260
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 9,
+      "text": "By temporarily widening the wing and deepening its curve, flaps let a heavy airliner generate enough lift at lower runway speeds—so airports don't need ten-kilometre runways—before retracting smoothly once the plane is cruising high and fast.",
+      "start_ms": 189740,
+      "end_ms": 202920,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 189740,
+          "end_ms": 189840
+        },
+        {
+          "word": "temporarily",
+          "start_ms": 189840,
+          "end_ms": 190180
+        },
+        {
+          "word": "widening",
+          "start_ms": 190180,
+          "end_ms": 190800
+        },
+        {
+          "word": "the",
+          "start_ms": 190800,
+          "end_ms": 191180
+        },
+        {
+          "word": "wing",
+          "start_ms": 191180,
+          "end_ms": 191360
+        },
+        {
+          "word": "and",
+          "start_ms": 191360,
+          "end_ms": 191600
+        },
+        {
+          "word": "deepening",
+          "start_ms": 191600,
+          "end_ms": 191840
+        },
+        {
+          "word": "its",
+          "start_ms": 191840,
+          "end_ms": 192220
+        },
+        {
+          "word": "curve,",
+          "start_ms": 192220,
+          "end_ms": 192680
+        },
+        {
+          "word": "flaps",
+          "start_ms": 193160,
+          "end_ms": 193400
+        },
+        {
+          "word": "let",
+          "start_ms": 193400,
+          "end_ms": 193540
+        },
+        {
+          "word": "a",
+          "start_ms": 193540,
+          "end_ms": 193660
+        },
+        {
+          "word": "heavy",
+          "start_ms": 193660,
+          "end_ms": 193860
+        },
+        {
+          "word": "airliner",
+          "start_ms": 193860,
+          "end_ms": 194200
+        },
+        {
+          "word": "generate",
+          "start_ms": 194200,
+          "end_ms": 194800
+        },
+        {
+          "word": "enough",
+          "start_ms": 194800,
+          "end_ms": 195300
+        },
+        {
+          "word": "lift",
+          "start_ms": 195300,
+          "end_ms": 195620
+        },
+        {
+          "word": "at",
+          "start_ms": 195620,
+          "end_ms": 195880
+        },
+        {
+          "word": "lower",
+          "start_ms": 196020,
+          "end_ms": 196260
+        },
+        {
+          "word": "runway",
+          "start_ms": 196260,
+          "end_ms": 196640
+        },
+        {
+          "word": "speeds—so",
+          "start_ms": 197660,
+          "end_ms": 197760
+        },
+        {
+          "word": "airports",
+          "start_ms": 197760,
+          "end_ms": 198020
+        },
+        {
+          "word": "don't",
+          "start_ms": 198020,
+          "end_ms": 198400
+        },
+        {
+          "word": "need",
+          "start_ms": 198400,
+          "end_ms": 198500
+        },
+        {
+          "word": "ten-kilometre",
+          "start_ms": 198660,
+          "end_ms": 199260
+        },
+        {
+          "word": "runways—before",
+          "start_ms": 199260,
+          "end_ms": 200210
+        },
+        {
+          "word": "retracting",
+          "start_ms": 200520,
+          "end_ms": 201020
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 201020,
+          "end_ms": 201260
+        },
+        {
+          "word": "once",
+          "start_ms": 201260,
+          "end_ms": 201720
+        },
+        {
+          "word": "the",
+          "start_ms": 201720,
+          "end_ms": 201860
+        },
+        {
+          "word": "plane",
+          "start_ms": 202000,
+          "end_ms": 202100
+        },
+        {
+          "word": "is",
+          "start_ms": 202100,
+          "end_ms": 202200
+        },
+        {
+          "word": "cruising",
+          "start_ms": 202200,
+          "end_ms": 202400
+        },
+        {
+          "word": "high",
+          "start_ms": 202400,
+          "end_ms": 202720
+        },
+        {
+          "word": "and",
+          "start_ms": 202720,
+          "end_ms": 202820
+        },
+        {
+          "word": "fast.",
+          "start_ms": 202820,
+          "end_ms": 202920
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Once the aircraft reaches takeoff speed, the pilot pulls gently back on the control column.",
+      "start_ms": 204080,
+      "end_ms": 208520,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 204080,
+          "end_ms": 204100
+        },
+        {
+          "word": "the",
+          "start_ms": 204080,
+          "end_ms": 204240
+        },
+        {
+          "word": "aircraft",
+          "start_ms": 204240,
+          "end_ms": 204440
+        },
+        {
+          "word": "reaches",
+          "start_ms": 204440,
+          "end_ms": 205020
+        },
+        {
+          "word": "takeoff",
+          "start_ms": 205020,
+          "end_ms": 205260
+        },
+        {
+          "word": "speed,",
+          "start_ms": 205260,
+          "end_ms": 205860
+        },
+        {
+          "word": "the",
+          "start_ms": 206240,
+          "end_ms": 206260
+        },
+        {
+          "word": "pilot",
+          "start_ms": 206240,
+          "end_ms": 206480
+        },
+        {
+          "word": "pulls",
+          "start_ms": 206480,
+          "end_ms": 206780
+        },
+        {
+          "word": "gently",
+          "start_ms": 206780,
+          "end_ms": 207180
+        },
+        {
+          "word": "back",
+          "start_ms": 207180,
+          "end_ms": 207540
+        },
+        {
+          "word": "on",
+          "start_ms": 207540,
+          "end_ms": 207720
+        },
+        {
+          "word": "the",
+          "start_ms": 207720,
+          "end_ms": 207800
+        },
+        {
+          "word": "control",
+          "start_ms": 207800,
+          "end_ms": 208060
+        },
+        {
+          "word": "column.",
+          "start_ms": 208060,
+          "end_ms": 208520
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 10,
+      "text": "Small hinged surfaces on the tail called elevators tilt upward, nudging the tail down and the nose up.",
+      "start_ms": 209080,
+      "end_ms": 214780,
+      "words": [
+        {
+          "word": "Small",
+          "start_ms": 209080,
+          "end_ms": 209300
+        },
+        {
+          "word": "hinged",
+          "start_ms": 209300,
+          "end_ms": 209600
+        },
+        {
+          "word": "surfaces",
+          "start_ms": 209600,
+          "end_ms": 210040
+        },
+        {
+          "word": "on",
+          "start_ms": 210040,
+          "end_ms": 210300
+        },
+        {
+          "word": "the",
+          "start_ms": 210300,
+          "end_ms": 210400
+        },
+        {
+          "word": "tail",
+          "start_ms": 210400,
+          "end_ms": 210600
+        },
+        {
+          "word": "called",
+          "start_ms": 210600,
+          "end_ms": 210880
+        },
+        {
+          "word": "elevators",
+          "start_ms": 210880,
+          "end_ms": 211560
+        },
+        {
+          "word": "tilt",
+          "start_ms": 211940,
+          "end_ms": 212040
+        },
+        {
+          "word": "upward,",
+          "start_ms": 212040,
+          "end_ms": 212740
+        },
+        {
+          "word": "nudging",
+          "start_ms": 213060,
+          "end_ms": 213300
+        },
+        {
+          "word": "the",
+          "start_ms": 213300,
+          "end_ms": 213420
+        },
+        {
+          "word": "tail",
+          "start_ms": 213420,
+          "end_ms": 213600
+        },
+        {
+          "word": "down",
+          "start_ms": 213600,
+          "end_ms": 213840
+        },
+        {
+          "word": "and",
+          "start_ms": 213840,
+          "end_ms": 214180
+        },
+        {
+          "word": "the",
+          "start_ms": 214180,
+          "end_ms": 214260
+        },
+        {
+          "word": "nose",
+          "start_ms": 214260,
+          "end_ms": 214480
+        },
+        {
+          "word": "up.",
+          "start_ms": 214480,
+          "end_ms": 214780
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 10,
+      "text": "That slight pitch increases the wing's angle of attack, lift surges past weight in a heartbeat, and the rubber tyres leave the tarmac.",
+      "start_ms": 215300,
+      "end_ms": 222780,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 215300,
+          "end_ms": 215400
+        },
+        {
+          "word": "slight",
+          "start_ms": 215400,
+          "end_ms": 215600
+        },
+        {
+          "word": "pitch",
+          "start_ms": 215600,
+          "end_ms": 215940
+        },
+        {
+          "word": "increases",
+          "start_ms": 215940,
+          "end_ms": 216700
+        },
+        {
+          "word": "the",
+          "start_ms": 216700,
+          "end_ms": 216860
+        },
+        {
+          "word": "wing's",
+          "start_ms": 216860,
+          "end_ms": 217200
+        },
+        {
+          "word": "angle",
+          "start_ms": 217200,
+          "end_ms": 217500
+        },
+        {
+          "word": "of",
+          "start_ms": 217500,
+          "end_ms": 217600
+        },
+        {
+          "word": "attack,",
+          "start_ms": 217600,
+          "end_ms": 218350
+        },
+        {
+          "word": "lift",
+          "start_ms": 218780,
+          "end_ms": 218800
+        },
+        {
+          "word": "surges",
+          "start_ms": 218880,
+          "end_ms": 219240
+        },
+        {
+          "word": "past",
+          "start_ms": 219240,
+          "end_ms": 219700
+        },
+        {
+          "word": "weight",
+          "start_ms": 219700,
+          "end_ms": 220020
+        },
+        {
+          "word": "in",
+          "start_ms": 220020,
+          "end_ms": 220200
+        },
+        {
+          "word": "a",
+          "start_ms": 220200,
+          "end_ms": 220260
+        },
+        {
+          "word": "heartbeat,",
+          "start_ms": 220260,
+          "end_ms": 220720
+        },
+        {
+          "word": "and",
+          "start_ms": 221060,
+          "end_ms": 221160
+        },
+        {
+          "word": "the",
+          "start_ms": 221160,
+          "end_ms": 221260
+        },
+        {
+          "word": "rubber",
+          "start_ms": 221260,
+          "end_ms": 221360
+        },
+        {
+          "word": "tyres",
+          "start_ms": 221360,
+          "end_ms": 221680
+        },
+        {
+          "word": "leave",
+          "start_ms": 221680,
+          "end_ms": 222240
+        },
+        {
+          "word": "the",
+          "start_ms": 222240,
+          "end_ms": 222420
+        },
+        {
+          "word": "tarmac.",
+          "start_ms": 222420,
+          "end_ms": 222780
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 11,
+      "text": "Weather and altitude quietly reshape that takeoff math every single day.",
+      "start_ms": 223640,
+      "end_ms": 227920,
+      "words": [
+        {
+          "word": "Weather",
+          "start_ms": 223640,
+          "end_ms": 223940
+        },
+        {
+          "word": "and",
+          "start_ms": 223940,
+          "end_ms": 224100
+        },
+        {
+          "word": "altitude",
+          "start_ms": 224100,
+          "end_ms": 224360
+        },
+        {
+          "word": "quietly",
+          "start_ms": 224360,
+          "end_ms": 224920
+        },
+        {
+          "word": "reshape",
+          "start_ms": 224920,
+          "end_ms": 225670
+        },
+        {
+          "word": "that",
+          "start_ms": 225700,
+          "end_ms": 225820
+        },
+        {
+          "word": "takeoff",
+          "start_ms": 225820,
+          "end_ms": 226100
+        },
+        {
+          "word": "math",
+          "start_ms": 226100,
+          "end_ms": 226460
+        },
+        {
+          "word": "every",
+          "start_ms": 226460,
+          "end_ms": 226860
+        },
+        {
+          "word": "single",
+          "start_ms": 226860,
+          "end_ms": 227080
+        },
+        {
+          "word": "day.",
+          "start_ms": 227080,
+          "end_ms": 227920
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 11,
+      "text": "Warm summer air—or thin air at high-altitude airports like Denver or Kunming—holds fewer air molecules per cubic metre.",
+      "start_ms": 227920,
+      "end_ms": 235120,
+      "words": [
+        {
+          "word": "Warm",
+          "start_ms": 227920,
+          "end_ms": 228020
+        },
+        {
+          "word": "summer",
+          "start_ms": 228020,
+          "end_ms": 228340
+        },
+        {
+          "word": "air—or",
+          "start_ms": 228340,
+          "end_ms": 229240
+        },
+        {
+          "word": "thin",
+          "start_ms": 229240,
+          "end_ms": 229500
+        },
+        {
+          "word": "air",
+          "start_ms": 229500,
+          "end_ms": 229780
+        },
+        {
+          "word": "at",
+          "start_ms": 229780,
+          "end_ms": 229900
+        },
+        {
+          "word": "high-altitude",
+          "start_ms": 229900,
+          "end_ms": 230420
+        },
+        {
+          "word": "airports",
+          "start_ms": 230420,
+          "end_ms": 230700
+        },
+        {
+          "word": "like",
+          "start_ms": 230700,
+          "end_ms": 231160
+        },
+        {
+          "word": "Denver",
+          "start_ms": 231160,
+          "end_ms": 231400
+        },
+        {
+          "word": "or",
+          "start_ms": 231400,
+          "end_ms": 231840
+        },
+        {
+          "word": "Kunming—holds",
+          "start_ms": 231840,
+          "end_ms": 233020
+        },
+        {
+          "word": "fewer",
+          "start_ms": 233020,
+          "end_ms": 233200
+        },
+        {
+          "word": "air",
+          "start_ms": 233200,
+          "end_ms": 233600
+        },
+        {
+          "word": "molecules",
+          "start_ms": 233600,
+          "end_ms": 233980
+        },
+        {
+          "word": "per",
+          "start_ms": 233980,
+          "end_ms": 234380
+        },
+        {
+          "word": "cubic",
+          "start_ms": 234500,
+          "end_ms": 234600
+        },
+        {
+          "word": "metre.",
+          "start_ms": 234600,
+          "end_ms": 235120
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 11,
+      "text": "With less dense air streaming across the wings, a jet must race significantly faster down a longer runway to generate the exact same upward lift, which is why high-elevation airports build some of the longest runways on Earth.",
+      "start_ms": 235660,
+      "end_ms": 249880,
+      "words": [
+        {
+          "word": "With",
+          "start_ms": 235660,
+          "end_ms": 235760
+        },
+        {
+          "word": "less",
+          "start_ms": 235760,
+          "end_ms": 236040
+        },
+        {
+          "word": "dense",
+          "start_ms": 236040,
+          "end_ms": 236320
+        },
+        {
+          "word": "air",
+          "start_ms": 236320,
+          "end_ms": 236800
+        },
+        {
+          "word": "streaming",
+          "start_ms": 236800,
+          "end_ms": 237280
+        },
+        {
+          "word": "across",
+          "start_ms": 237280,
+          "end_ms": 237760
+        },
+        {
+          "word": "the",
+          "start_ms": 237760,
+          "end_ms": 238000
+        },
+        {
+          "word": "wings,",
+          "start_ms": 238000,
+          "end_ms": 238440
+        },
+        {
+          "word": "a",
+          "start_ms": 238740,
+          "end_ms": 238840
+        },
+        {
+          "word": "jet",
+          "start_ms": 238840,
+          "end_ms": 239040
+        },
+        {
+          "word": "must",
+          "start_ms": 239040,
+          "end_ms": 239540
+        },
+        {
+          "word": "race",
+          "start_ms": 239540,
+          "end_ms": 239900
+        },
+        {
+          "word": "significantly",
+          "start_ms": 239900,
+          "end_ms": 240540
+        },
+        {
+          "word": "faster",
+          "start_ms": 240540,
+          "end_ms": 241180
+        },
+        {
+          "word": "down",
+          "start_ms": 241180,
+          "end_ms": 241620
+        },
+        {
+          "word": "a",
+          "start_ms": 241620,
+          "end_ms": 241860
+        },
+        {
+          "word": "longer",
+          "start_ms": 241860,
+          "end_ms": 242340
+        },
+        {
+          "word": "runway",
+          "start_ms": 242340,
+          "end_ms": 242640
+        },
+        {
+          "word": "to",
+          "start_ms": 243160,
+          "end_ms": 243260
+        },
+        {
+          "word": "generate",
+          "start_ms": 243260,
+          "end_ms": 243560
+        },
+        {
+          "word": "the",
+          "start_ms": 243560,
+          "end_ms": 243860
+        },
+        {
+          "word": "exact",
+          "start_ms": 243860,
+          "end_ms": 244160
+        },
+        {
+          "word": "same",
+          "start_ms": 244160,
+          "end_ms": 244660
+        },
+        {
+          "word": "upward",
+          "start_ms": 244660,
+          "end_ms": 244960
+        },
+        {
+          "word": "lift,",
+          "start_ms": 244960,
+          "end_ms": 245400
+        },
+        {
+          "word": "which",
+          "start_ms": 246020,
+          "end_ms": 246120
+        },
+        {
+          "word": "is",
+          "start_ms": 246120,
+          "end_ms": 246200
+        },
+        {
+          "word": "why",
+          "start_ms": 246200,
+          "end_ms": 246400
+        },
+        {
+          "word": "high-elevation",
+          "start_ms": 246400,
+          "end_ms": 247180
+        },
+        {
+          "word": "airports",
+          "start_ms": 247180,
+          "end_ms": 247460
+        },
+        {
+          "word": "build",
+          "start_ms": 247500,
+          "end_ms": 247860
+        },
+        {
+          "word": "some",
+          "start_ms": 247860,
+          "end_ms": 248260
+        },
+        {
+          "word": "of",
+          "start_ms": 248260,
+          "end_ms": 248380
+        },
+        {
+          "word": "the",
+          "start_ms": 248380,
+          "end_ms": 248500
+        },
+        {
+          "word": "longest",
+          "start_ms": 248500,
+          "end_ms": 248880
+        },
+        {
+          "word": "runways",
+          "start_ms": 248880,
+          "end_ms": 249380
+        },
+        {
+          "word": "on",
+          "start_ms": 249380,
+          "end_ms": 249600
+        },
+        {
+          "word": "Earth.",
+          "start_ms": 249600,
+          "end_ms": 249880
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 12,
+      "text": "Notice too why airliners almost always take off pointing into the wind rather than with the wind pushing behind them.",
+      "start_ms": 250860,
+      "end_ms": 257180,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 250860,
+          "end_ms": 251060
+        },
+        {
+          "word": "too",
+          "start_ms": 251060,
+          "end_ms": 251300
+        },
+        {
+          "word": "why",
+          "start_ms": 251300,
+          "end_ms": 251580
+        },
+        {
+          "word": "airliners",
+          "start_ms": 251580,
+          "end_ms": 252000
+        },
+        {
+          "word": "almost",
+          "start_ms": 252000,
+          "end_ms": 252420
+        },
+        {
+          "word": "always",
+          "start_ms": 252420,
+          "end_ms": 252860
+        },
+        {
+          "word": "take",
+          "start_ms": 252860,
+          "end_ms": 253160
+        },
+        {
+          "word": "off",
+          "start_ms": 253160,
+          "end_ms": 253360
+        },
+        {
+          "word": "pointing",
+          "start_ms": 253360,
+          "end_ms": 253660
+        },
+        {
+          "word": "into",
+          "start_ms": 253780,
+          "end_ms": 254280
+        },
+        {
+          "word": "the",
+          "start_ms": 254280,
+          "end_ms": 254460
+        },
+        {
+          "word": "wind",
+          "start_ms": 254460,
+          "end_ms": 254680
+        },
+        {
+          "word": "rather",
+          "start_ms": 255180,
+          "end_ms": 255300
+        },
+        {
+          "word": "than",
+          "start_ms": 255300,
+          "end_ms": 255620
+        },
+        {
+          "word": "with",
+          "start_ms": 255620,
+          "end_ms": 255920
+        },
+        {
+          "word": "the",
+          "start_ms": 255920,
+          "end_ms": 256080
+        },
+        {
+          "word": "wind",
+          "start_ms": 256080,
+          "end_ms": 256280
+        },
+        {
+          "word": "pushing",
+          "start_ms": 256280,
+          "end_ms": 256580
+        },
+        {
+          "word": "behind",
+          "start_ms": 256580,
+          "end_ms": 256920
+        },
+        {
+          "word": "them.",
+          "start_ms": 256920,
+          "end_ms": 257180
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 12,
+      "text": "A steady headwind gives the wings 'free airspeed' before the tyres even begin to roll—shortening the ground run and helping the aircraft climb cleanly into the sky.",
+      "start_ms": 258060,
+      "end_ms": 267680,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 258060,
+          "end_ms": 258080
+        },
+        {
+          "word": "steady",
+          "start_ms": 258060,
+          "end_ms": 258320
+        },
+        {
+          "word": "headwind",
+          "start_ms": 258320,
+          "end_ms": 258860
+        },
+        {
+          "word": "gives",
+          "start_ms": 258860,
+          "end_ms": 259200
+        },
+        {
+          "word": "the",
+          "start_ms": 259200,
+          "end_ms": 259420
+        },
+        {
+          "word": "wings",
+          "start_ms": 259420,
+          "end_ms": 259620
+        },
+        {
+          "word": "'free",
+          "start_ms": 259620,
+          "end_ms": 260160
+        },
+        {
+          "word": "airspeed'",
+          "start_ms": 260160,
+          "end_ms": 261140
+        },
+        {
+          "word": "before",
+          "start_ms": 261500,
+          "end_ms": 261520
+        },
+        {
+          "word": "the",
+          "start_ms": 261500,
+          "end_ms": 261780
+        },
+        {
+          "word": "tyres",
+          "start_ms": 261780,
+          "end_ms": 262040
+        },
+        {
+          "word": "even",
+          "start_ms": 262040,
+          "end_ms": 262420
+        },
+        {
+          "word": "begin",
+          "start_ms": 262420,
+          "end_ms": 262760
+        },
+        {
+          "word": "to",
+          "start_ms": 262760,
+          "end_ms": 262900
+        },
+        {
+          "word": "roll—shortening",
+          "start_ms": 262900,
+          "end_ms": 264020
+        },
+        {
+          "word": "the",
+          "start_ms": 264020,
+          "end_ms": 264160
+        },
+        {
+          "word": "ground",
+          "start_ms": 264160,
+          "end_ms": 264340
+        },
+        {
+          "word": "run",
+          "start_ms": 264340,
+          "end_ms": 264580
+        },
+        {
+          "word": "and",
+          "start_ms": 264580,
+          "end_ms": 265060
+        },
+        {
+          "word": "helping",
+          "start_ms": 265060,
+          "end_ms": 265300
+        },
+        {
+          "word": "the",
+          "start_ms": 265300,
+          "end_ms": 265520
+        },
+        {
+          "word": "aircraft",
+          "start_ms": 265520,
+          "end_ms": 265720
+        },
+        {
+          "word": "climb",
+          "start_ms": 265720,
+          "end_ms": 266200
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 266200,
+          "end_ms": 266960
+        },
+        {
+          "word": "into",
+          "start_ms": 266960,
+          "end_ms": 267220
+        },
+        {
+          "word": "the",
+          "start_ms": 267240,
+          "end_ms": 267340
+        },
+        {
+          "word": "sky.",
+          "start_ms": 267340,
+          "end_ms": 267680
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 13,
+      "text": "So the next time you feel that thrilling press back into your seat and watch the airport terminal shrink beneath your window, remember the invisible dance outside the glass: engines buying speed, sculpted wings bending tonnes of rushing air downward, and ordinary invisible atmosphere holding three hundred tonnes of metal cleanly in its palm.",
+      "start_ms": 268680,
+      "end_ms": 291400,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 268680,
+          "end_ms": 268780
+        },
+        {
+          "word": "the",
+          "start_ms": 268780,
+          "end_ms": 268900
+        },
+        {
+          "word": "next",
+          "start_ms": 268900,
+          "end_ms": 269040
+        },
+        {
+          "word": "time",
+          "start_ms": 269040,
+          "end_ms": 269300
+        },
+        {
+          "word": "you",
+          "start_ms": 269300,
+          "end_ms": 269440
+        },
+        {
+          "word": "feel",
+          "start_ms": 269440,
+          "end_ms": 269620
+        },
+        {
+          "word": "that",
+          "start_ms": 269620,
+          "end_ms": 269840
+        },
+        {
+          "word": "thrilling",
+          "start_ms": 269840,
+          "end_ms": 270220
+        },
+        {
+          "word": "press",
+          "start_ms": 270220,
+          "end_ms": 270700
+        },
+        {
+          "word": "back",
+          "start_ms": 270700,
+          "end_ms": 271100
+        },
+        {
+          "word": "into",
+          "start_ms": 271100,
+          "end_ms": 271340
+        },
+        {
+          "word": "your",
+          "start_ms": 271340,
+          "end_ms": 271540
+        },
+        {
+          "word": "seat",
+          "start_ms": 271540,
+          "end_ms": 271820
+        },
+        {
+          "word": "and",
+          "start_ms": 271820,
+          "end_ms": 272360
+        },
+        {
+          "word": "watch",
+          "start_ms": 272360,
+          "end_ms": 272540
+        },
+        {
+          "word": "the",
+          "start_ms": 272540,
+          "end_ms": 272800
+        },
+        {
+          "word": "airport",
+          "start_ms": 272800,
+          "end_ms": 273100
+        },
+        {
+          "word": "terminal",
+          "start_ms": 273100,
+          "end_ms": 273640
+        },
+        {
+          "word": "shrink",
+          "start_ms": 273640,
+          "end_ms": 274000
+        },
+        {
+          "word": "beneath",
+          "start_ms": 274000,
+          "end_ms": 274440
+        },
+        {
+          "word": "your",
+          "start_ms": 274440,
+          "end_ms": 274620
+        },
+        {
+          "word": "window,",
+          "start_ms": 274620,
+          "end_ms": 275080
+        },
+        {
+          "word": "remember",
+          "start_ms": 275600,
+          "end_ms": 275840
+        },
+        {
+          "word": "the",
+          "start_ms": 275840,
+          "end_ms": 276320
+        },
+        {
+          "word": "invisible",
+          "start_ms": 276320,
+          "end_ms": 276740
+        },
+        {
+          "word": "dance",
+          "start_ms": 276740,
+          "end_ms": 277240
+        },
+        {
+          "word": "outside",
+          "start_ms": 277240,
+          "end_ms": 277640
+        },
+        {
+          "word": "the",
+          "start_ms": 277640,
+          "end_ms": 278040
+        },
+        {
+          "word": "glass:",
+          "start_ms": 278040,
+          "end_ms": 278140
+        },
+        {
+          "word": "engines",
+          "start_ms": 279440,
+          "end_ms": 279460
+        },
+        {
+          "word": "buying",
+          "start_ms": 279440,
+          "end_ms": 279980
+        },
+        {
+          "word": "speed,",
+          "start_ms": 279980,
+          "end_ms": 281160
+        },
+        {
+          "word": "sculpted",
+          "start_ms": 281160,
+          "end_ms": 281560
+        },
+        {
+          "word": "wings",
+          "start_ms": 281560,
+          "end_ms": 281780
+        },
+        {
+          "word": "bending",
+          "start_ms": 281780,
+          "end_ms": 282480
+        },
+        {
+          "word": "tonnes",
+          "start_ms": 282480,
+          "end_ms": 282960
+        },
+        {
+          "word": "of",
+          "start_ms": 282960,
+          "end_ms": 283280
+        },
+        {
+          "word": "rushing",
+          "start_ms": 283280,
+          "end_ms": 283580
+        },
+        {
+          "word": "air",
+          "start_ms": 283780,
+          "end_ms": 284020
+        },
+        {
+          "word": "downward,",
+          "start_ms": 284020,
+          "end_ms": 284600
+        },
+        {
+          "word": "and",
+          "start_ms": 285340,
+          "end_ms": 285360
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 285340,
+          "end_ms": 285900
+        },
+        {
+          "word": "invisible",
+          "start_ms": 285900,
+          "end_ms": 286460
+        },
+        {
+          "word": "atmosphere",
+          "start_ms": 286460,
+          "end_ms": 287240
+        },
+        {
+          "word": "holding",
+          "start_ms": 287240,
+          "end_ms": 287920
+        },
+        {
+          "word": "three",
+          "start_ms": 287920,
+          "end_ms": 288380
+        },
+        {
+          "word": "hundred",
+          "start_ms": 288380,
+          "end_ms": 288960
+        },
+        {
+          "word": "tonnes",
+          "start_ms": 288960,
+          "end_ms": 289200
+        },
+        {
+          "word": "of",
+          "start_ms": 289200,
+          "end_ms": 289400
+        },
+        {
+          "word": "metal",
+          "start_ms": 289400,
+          "end_ms": 289720
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 289720,
+          "end_ms": 290280
+        },
+        {
+          "word": "in",
+          "start_ms": 290280,
+          "end_ms": 290460
+        },
+        {
+          "word": "its",
+          "start_ms": 290460,
+          "end_ms": 290600
+        },
+        {
+          "word": "palm.",
+          "start_ms": 290600,
+          "end_ms": 291400
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 13,
+      "text": "Once you picture air as an ocean with real weight and push, flying stops feeling like sorcery and becomes one of engineering's clearest triumphs.",
+      "start_ms": 292020,
+      "end_ms": 300580,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 292020,
+          "end_ms": 292040
+        },
+        {
+          "word": "you",
+          "start_ms": 292040,
+          "end_ms": 292180
+        },
+        {
+          "word": "picture",
+          "start_ms": 292180,
+          "end_ms": 292340
+        },
+        {
+          "word": "air",
+          "start_ms": 292340,
+          "end_ms": 292740
+        },
+        {
+          "word": "as",
+          "start_ms": 292740,
+          "end_ms": 293040
+        },
+        {
+          "word": "an",
+          "start_ms": 293040,
+          "end_ms": 293120
+        },
+        {
+          "word": "ocean",
+          "start_ms": 293120,
+          "end_ms": 293420
+        },
+        {
+          "word": "with",
+          "start_ms": 293940,
+          "end_ms": 294040
+        },
+        {
+          "word": "real",
+          "start_ms": 294040,
+          "end_ms": 294320
+        },
+        {
+          "word": "weight",
+          "start_ms": 294320,
+          "end_ms": 294720
+        },
+        {
+          "word": "and",
+          "start_ms": 294720,
+          "end_ms": 294980
+        },
+        {
+          "word": "push,",
+          "start_ms": 294980,
+          "end_ms": 295680
+        },
+        {
+          "word": "flying",
+          "start_ms": 296200,
+          "end_ms": 296320
+        },
+        {
+          "word": "stops",
+          "start_ms": 296320,
+          "end_ms": 296600
+        },
+        {
+          "word": "feeling",
+          "start_ms": 296600,
+          "end_ms": 297040
+        },
+        {
+          "word": "like",
+          "start_ms": 297040,
+          "end_ms": 297420
+        },
+        {
+          "word": "sorcery",
+          "start_ms": 297420,
+          "end_ms": 297760
+        },
+        {
+          "word": "and",
+          "start_ms": 298500,
+          "end_ms": 298600
+        },
+        {
+          "word": "becomes",
+          "start_ms": 298600,
+          "end_ms": 298840
+        },
+        {
+          "word": "one",
+          "start_ms": 298840,
+          "end_ms": 299120
+        },
+        {
+          "word": "of",
+          "start_ms": 299120,
+          "end_ms": 299240
+        },
+        {
+          "word": "engineering's",
+          "start_ms": 299240,
+          "end_ms": 299960
+        },
+        {
+          "word": "clearest",
+          "start_ms": 299960,
+          "end_ms": 300420
+        },
+        {
+          "word": "triumphs.",
+          "start_ms": 300420,
+          "end_ms": 300580
+        }
+      ]
+    }
+  ]
+}

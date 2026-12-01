@@ -1,0 +1,1585 @@
+{
+  "article_id": "C08-07",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "23ee4d5ebb580307594634836ff22b3e50972496eb7fa1a7ba115f6d80915fdb",
+  "duration_ms": 119760,
+  "input_lufs": -20.27,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 11,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Must a Drawing Look Like a Photo?",
+      "start_ms": 40,
+      "end_ms": 2290,
+      "words": [
+        {
+          "word": "Must",
+          "start_ms": 40,
+          "end_ms": 180
+        },
+        {
+          "word": "a",
+          "start_ms": 180,
+          "end_ms": 380
+        },
+        {
+          "word": "Drawing",
+          "start_ms": 380,
+          "end_ms": 640
+        },
+        {
+          "word": "Look",
+          "start_ms": 640,
+          "end_ms": 1260
+        },
+        {
+          "word": "Like",
+          "start_ms": 1260,
+          "end_ms": 1540
+        },
+        {
+          "word": "a",
+          "start_ms": 1540,
+          "end_ms": 1640
+        },
+        {
+          "word": "Photo?",
+          "start_ms": 1640,
+          "end_ms": 2290
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In a family snapshot on my desk, my brother leans over his bicycle's front wheel while my sister strolls past behind him.",
+      "start_ms": 3000,
+      "end_ms": 10740,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 3000,
+          "end_ms": 3040
+        },
+        {
+          "word": "a",
+          "start_ms": 3040,
+          "end_ms": 3120
+        },
+        {
+          "word": "family",
+          "start_ms": 3120,
+          "end_ms": 3380
+        },
+        {
+          "word": "snapshot",
+          "start_ms": 3380,
+          "end_ms": 3940
+        },
+        {
+          "word": "on",
+          "start_ms": 3940,
+          "end_ms": 4340
+        },
+        {
+          "word": "my",
+          "start_ms": 4340,
+          "end_ms": 4460
+        },
+        {
+          "word": "desk,",
+          "start_ms": 4460,
+          "end_ms": 5110
+        },
+        {
+          "word": "my",
+          "start_ms": 5460,
+          "end_ms": 5520
+        },
+        {
+          "word": "brother",
+          "start_ms": 5520,
+          "end_ms": 5880
+        },
+        {
+          "word": "leans",
+          "start_ms": 5880,
+          "end_ms": 6180
+        },
+        {
+          "word": "over",
+          "start_ms": 6180,
+          "end_ms": 6680
+        },
+        {
+          "word": "his",
+          "start_ms": 6680,
+          "end_ms": 6880
+        },
+        {
+          "word": "bicycle's",
+          "start_ms": 6880,
+          "end_ms": 7540
+        },
+        {
+          "word": "front",
+          "start_ms": 7540,
+          "end_ms": 7760
+        },
+        {
+          "word": "wheel",
+          "start_ms": 7760,
+          "end_ms": 8100
+        },
+        {
+          "word": "while",
+          "start_ms": 8100,
+          "end_ms": 8720
+        },
+        {
+          "word": "my",
+          "start_ms": 8720,
+          "end_ms": 8860
+        },
+        {
+          "word": "sister",
+          "start_ms": 8860,
+          "end_ms": 9200
+        },
+        {
+          "word": "strolls",
+          "start_ms": 9200,
+          "end_ms": 9860
+        },
+        {
+          "word": "past",
+          "start_ms": 9860,
+          "end_ms": 10140
+        },
+        {
+          "word": "behind",
+          "start_ms": 10140,
+          "end_ms": 10560
+        },
+        {
+          "word": "him.",
+          "start_ms": 10560,
+          "end_ms": 10740
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Every detail is faithfully frozen by the camera lens: every brick in the garden wall, every spoke on the tyre, every button on his shirt, even a stray plastic wrapper lying beside the kerb.",
+      "start_ms": 11920,
+      "end_ms": 25960,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 11920,
+          "end_ms": 12180
+        },
+        {
+          "word": "detail",
+          "start_ms": 12180,
+          "end_ms": 12580
+        },
+        {
+          "word": "is",
+          "start_ms": 12580,
+          "end_ms": 13120
+        },
+        {
+          "word": "faithfully",
+          "start_ms": 13120,
+          "end_ms": 13480
+        },
+        {
+          "word": "frozen",
+          "start_ms": 13480,
+          "end_ms": 14140
+        },
+        {
+          "word": "by",
+          "start_ms": 14140,
+          "end_ms": 14540
+        },
+        {
+          "word": "the",
+          "start_ms": 14540,
+          "end_ms": 14660
+        },
+        {
+          "word": "camera",
+          "start_ms": 14660,
+          "end_ms": 14940
+        },
+        {
+          "word": "lens:",
+          "start_ms": 14940,
+          "end_ms": 15520
+        },
+        {
+          "word": "every",
+          "start_ms": 16080,
+          "end_ms": 16320
+        },
+        {
+          "word": "brick",
+          "start_ms": 16320,
+          "end_ms": 16620
+        },
+        {
+          "word": "in",
+          "start_ms": 16620,
+          "end_ms": 16980
+        },
+        {
+          "word": "the",
+          "start_ms": 16980,
+          "end_ms": 17080
+        },
+        {
+          "word": "garden",
+          "start_ms": 17080,
+          "end_ms": 17320
+        },
+        {
+          "word": "wall,",
+          "start_ms": 17320,
+          "end_ms": 17920
+        },
+        {
+          "word": "every",
+          "start_ms": 18320,
+          "end_ms": 18560
+        },
+        {
+          "word": "spoke",
+          "start_ms": 18560,
+          "end_ms": 18880
+        },
+        {
+          "word": "on",
+          "start_ms": 18880,
+          "end_ms": 19160
+        },
+        {
+          "word": "the",
+          "start_ms": 19160,
+          "end_ms": 19280
+        },
+        {
+          "word": "tyre,",
+          "start_ms": 19280,
+          "end_ms": 19840
+        },
+        {
+          "word": "every",
+          "start_ms": 20340,
+          "end_ms": 20580
+        },
+        {
+          "word": "button",
+          "start_ms": 20580,
+          "end_ms": 20860
+        },
+        {
+          "word": "on",
+          "start_ms": 20860,
+          "end_ms": 21120
+        },
+        {
+          "word": "his",
+          "start_ms": 21120,
+          "end_ms": 21260
+        },
+        {
+          "word": "shirt,",
+          "start_ms": 21260,
+          "end_ms": 21640
+        },
+        {
+          "word": "even",
+          "start_ms": 22300,
+          "end_ms": 22500
+        },
+        {
+          "word": "a",
+          "start_ms": 22500,
+          "end_ms": 22620
+        },
+        {
+          "word": "stray",
+          "start_ms": 22620,
+          "end_ms": 22940
+        },
+        {
+          "word": "plastic",
+          "start_ms": 22940,
+          "end_ms": 23440
+        },
+        {
+          "word": "wrapper",
+          "start_ms": 23440,
+          "end_ms": 23820
+        },
+        {
+          "word": "lying",
+          "start_ms": 23820,
+          "end_ms": 24440
+        },
+        {
+          "word": "beside",
+          "start_ms": 24440,
+          "end_ms": 24800
+        },
+        {
+          "word": "the",
+          "start_ms": 24800,
+          "end_ms": 25060
+        },
+        {
+          "word": "kerb.",
+          "start_ms": 25060,
+          "end_ms": 25960
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Cameras are wonderfully loyal recorders, yet they rarely know what you actually care about most.",
+      "start_ms": 26640,
+      "end_ms": 32760,
+      "words": [
+        {
+          "word": "Cameras",
+          "start_ms": 26640,
+          "end_ms": 27060
+        },
+        {
+          "word": "are",
+          "start_ms": 27060,
+          "end_ms": 27280
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 27280,
+          "end_ms": 27920
+        },
+        {
+          "word": "loyal",
+          "start_ms": 27920,
+          "end_ms": 28540
+        },
+        {
+          "word": "recorders,",
+          "start_ms": 28540,
+          "end_ms": 29300
+        },
+        {
+          "word": "yet",
+          "start_ms": 30040,
+          "end_ms": 30140
+        },
+        {
+          "word": "they",
+          "start_ms": 30140,
+          "end_ms": 30260
+        },
+        {
+          "word": "rarely",
+          "start_ms": 30260,
+          "end_ms": 30500
+        },
+        {
+          "word": "know",
+          "start_ms": 30500,
+          "end_ms": 30920
+        },
+        {
+          "word": "what",
+          "start_ms": 30920,
+          "end_ms": 31200
+        },
+        {
+          "word": "you",
+          "start_ms": 31200,
+          "end_ms": 31380
+        },
+        {
+          "word": "actually",
+          "start_ms": 31380,
+          "end_ms": 31800
+        },
+        {
+          "word": "care",
+          "start_ms": 31800,
+          "end_ms": 32120
+        },
+        {
+          "word": "about",
+          "start_ms": 32120,
+          "end_ms": 32400
+        },
+        {
+          "word": "most.",
+          "start_ms": 32400,
+          "end_ms": 32760
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Now imagine sketching that exact same afternoon in a notebook with a single black pen.",
+      "start_ms": 34200,
+      "end_ms": 39760,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 34200,
+          "end_ms": 34240
+        },
+        {
+          "word": "imagine",
+          "start_ms": 34240,
+          "end_ms": 34960
+        },
+        {
+          "word": "sketching",
+          "start_ms": 34960,
+          "end_ms": 35680
+        },
+        {
+          "word": "that",
+          "start_ms": 35680,
+          "end_ms": 35840
+        },
+        {
+          "word": "exact",
+          "start_ms": 35840,
+          "end_ms": 36000
+        },
+        {
+          "word": "same",
+          "start_ms": 36000,
+          "end_ms": 36720
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 36720,
+          "end_ms": 37160
+        },
+        {
+          "word": "in",
+          "start_ms": 37160,
+          "end_ms": 37620
+        },
+        {
+          "word": "a",
+          "start_ms": 37620,
+          "end_ms": 37720
+        },
+        {
+          "word": "notebook",
+          "start_ms": 37720,
+          "end_ms": 38000
+        },
+        {
+          "word": "with",
+          "start_ms": 38540,
+          "end_ms": 38640
+        },
+        {
+          "word": "a",
+          "start_ms": 38640,
+          "end_ms": 38760
+        },
+        {
+          "word": "single",
+          "start_ms": 38760,
+          "end_ms": 39080
+        },
+        {
+          "word": "black",
+          "start_ms": 39080,
+          "end_ms": 39440
+        },
+        {
+          "word": "pen.",
+          "start_ms": 39440,
+          "end_ms": 39760
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "If you judge your drawing solely by whether it copies the photograph brick for brick, you will almost certainly feel discouraged—after all, a smartphone camera already does that job in a split second.",
+      "start_ms": 41280,
+      "end_ms": 52980,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 41280,
+          "end_ms": 41380
+        },
+        {
+          "word": "you",
+          "start_ms": 41380,
+          "end_ms": 41520
+        },
+        {
+          "word": "judge",
+          "start_ms": 41520,
+          "end_ms": 41760
+        },
+        {
+          "word": "your",
+          "start_ms": 41760,
+          "end_ms": 41960
+        },
+        {
+          "word": "drawing",
+          "start_ms": 41960,
+          "end_ms": 42260
+        },
+        {
+          "word": "solely",
+          "start_ms": 42260,
+          "end_ms": 42740
+        },
+        {
+          "word": "by",
+          "start_ms": 42740,
+          "end_ms": 43160
+        },
+        {
+          "word": "whether",
+          "start_ms": 43160,
+          "end_ms": 43540
+        },
+        {
+          "word": "it",
+          "start_ms": 43540,
+          "end_ms": 43680
+        },
+        {
+          "word": "copies",
+          "start_ms": 43680,
+          "end_ms": 43940
+        },
+        {
+          "word": "the",
+          "start_ms": 43940,
+          "end_ms": 44240
+        },
+        {
+          "word": "photograph",
+          "start_ms": 44240,
+          "end_ms": 44500
+        },
+        {
+          "word": "brick",
+          "start_ms": 44500,
+          "end_ms": 45240
+        },
+        {
+          "word": "for",
+          "start_ms": 45240,
+          "end_ms": 45440
+        },
+        {
+          "word": "brick,",
+          "start_ms": 45440,
+          "end_ms": 45780
+        },
+        {
+          "word": "you",
+          "start_ms": 46580,
+          "end_ms": 46740
+        },
+        {
+          "word": "will",
+          "start_ms": 46740,
+          "end_ms": 46900
+        },
+        {
+          "word": "almost",
+          "start_ms": 46900,
+          "end_ms": 47180
+        },
+        {
+          "word": "certainly",
+          "start_ms": 47180,
+          "end_ms": 47500
+        },
+        {
+          "word": "feel",
+          "start_ms": 47500,
+          "end_ms": 47840
+        },
+        {
+          "word": "discouraged—after",
+          "start_ms": 47840,
+          "end_ms": 49340
+        },
+        {
+          "word": "all,",
+          "start_ms": 49340,
+          "end_ms": 49700
+        },
+        {
+          "word": "a",
+          "start_ms": 50120,
+          "end_ms": 50140
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 50140,
+          "end_ms": 50440
+        },
+        {
+          "word": "camera",
+          "start_ms": 50440,
+          "end_ms": 50940
+        },
+        {
+          "word": "already",
+          "start_ms": 50940,
+          "end_ms": 51320
+        },
+        {
+          "word": "does",
+          "start_ms": 51320,
+          "end_ms": 51640
+        },
+        {
+          "word": "that",
+          "start_ms": 51640,
+          "end_ms": 51840
+        },
+        {
+          "word": "job",
+          "start_ms": 51840,
+          "end_ms": 52100
+        },
+        {
+          "word": "in",
+          "start_ms": 52100,
+          "end_ms": 52280
+        },
+        {
+          "word": "a",
+          "start_ms": 52280,
+          "end_ms": 52340
+        },
+        {
+          "word": "split",
+          "start_ms": 52340,
+          "end_ms": 52520
+        },
+        {
+          "word": "second.",
+          "start_ms": 52520,
+          "end_ms": 52980
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Here is the liberating truth artists learned long ago: a camera records everything in front of it equally, whereas a drawing is an act of choosing.",
+      "start_ms": 54600,
+      "end_ms": 64860,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 54600,
+          "end_ms": 54740
+        },
+        {
+          "word": "is",
+          "start_ms": 54740,
+          "end_ms": 55020
+        },
+        {
+          "word": "the",
+          "start_ms": 55020,
+          "end_ms": 55180
+        },
+        {
+          "word": "liberating",
+          "start_ms": 55180,
+          "end_ms": 55620
+        },
+        {
+          "word": "truth",
+          "start_ms": 55620,
+          "end_ms": 56120
+        },
+        {
+          "word": "artists",
+          "start_ms": 56120,
+          "end_ms": 56660
+        },
+        {
+          "word": "learned",
+          "start_ms": 56660,
+          "end_ms": 57100
+        },
+        {
+          "word": "long",
+          "start_ms": 57100,
+          "end_ms": 57460
+        },
+        {
+          "word": "ago:",
+          "start_ms": 57460,
+          "end_ms": 57960
+        },
+        {
+          "word": "a",
+          "start_ms": 58380,
+          "end_ms": 58980
+        },
+        {
+          "word": "camera",
+          "start_ms": 59160,
+          "end_ms": 59400
+        },
+        {
+          "word": "records",
+          "start_ms": 59900,
+          "end_ms": 60000
+        },
+        {
+          "word": "everything",
+          "start_ms": 60000,
+          "end_ms": 60500
+        },
+        {
+          "word": "in",
+          "start_ms": 60500,
+          "end_ms": 60800
+        },
+        {
+          "word": "front",
+          "start_ms": 60800,
+          "end_ms": 61020
+        },
+        {
+          "word": "of",
+          "start_ms": 61020,
+          "end_ms": 61160
+        },
+        {
+          "word": "it",
+          "start_ms": 61160,
+          "end_ms": 61240
+        },
+        {
+          "word": "equally,",
+          "start_ms": 61240,
+          "end_ms": 61840
+        },
+        {
+          "word": "whereas",
+          "start_ms": 62400,
+          "end_ms": 62520
+        },
+        {
+          "word": "a",
+          "start_ms": 62520,
+          "end_ms": 62640
+        },
+        {
+          "word": "drawing",
+          "start_ms": 62640,
+          "end_ms": 62900
+        },
+        {
+          "word": "is",
+          "start_ms": 62900,
+          "end_ms": 63640
+        },
+        {
+          "word": "an",
+          "start_ms": 63640,
+          "end_ms": 63740
+        },
+        {
+          "word": "act",
+          "start_ms": 63740,
+          "end_ms": 64060
+        },
+        {
+          "word": "of",
+          "start_ms": 64220,
+          "end_ms": 64320
+        },
+        {
+          "word": "choosing.",
+          "start_ms": 64320,
+          "end_ms": 64860
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "When you sketch your brother fixing his bike, you can leave out the plastic wrapper, fade the busy brick wall into two loose lines, and pour all your sharpest ink into the concentrated tilt of his head and his grease-stained hands on the wheel.",
+      "start_ms": 66140,
+      "end_ms": 80800,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 66140,
+          "end_ms": 66240
+        },
+        {
+          "word": "you",
+          "start_ms": 66240,
+          "end_ms": 66380
+        },
+        {
+          "word": "sketch",
+          "start_ms": 66380,
+          "end_ms": 66600
+        },
+        {
+          "word": "your",
+          "start_ms": 66600,
+          "end_ms": 66820
+        },
+        {
+          "word": "brother",
+          "start_ms": 66820,
+          "end_ms": 67060
+        },
+        {
+          "word": "fixing",
+          "start_ms": 67060,
+          "end_ms": 67380
+        },
+        {
+          "word": "his",
+          "start_ms": 67380,
+          "end_ms": 67640
+        },
+        {
+          "word": "bike,",
+          "start_ms": 67640,
+          "end_ms": 67740
+        },
+        {
+          "word": "you",
+          "start_ms": 68680,
+          "end_ms": 68820
+        },
+        {
+          "word": "can",
+          "start_ms": 68820,
+          "end_ms": 68920
+        },
+        {
+          "word": "leave",
+          "start_ms": 68920,
+          "end_ms": 69160
+        },
+        {
+          "word": "out",
+          "start_ms": 69160,
+          "end_ms": 69340
+        },
+        {
+          "word": "the",
+          "start_ms": 69340,
+          "end_ms": 69480
+        },
+        {
+          "word": "plastic",
+          "start_ms": 69600,
+          "end_ms": 69760
+        },
+        {
+          "word": "wrapper,",
+          "start_ms": 69760,
+          "end_ms": 70160
+        },
+        {
+          "word": "fade",
+          "start_ms": 71000,
+          "end_ms": 71100
+        },
+        {
+          "word": "the",
+          "start_ms": 71100,
+          "end_ms": 71400
+        },
+        {
+          "word": "busy",
+          "start_ms": 71400,
+          "end_ms": 71620
+        },
+        {
+          "word": "brick",
+          "start_ms": 71620,
+          "end_ms": 71940
+        },
+        {
+          "word": "wall",
+          "start_ms": 71940,
+          "end_ms": 72240
+        },
+        {
+          "word": "into",
+          "start_ms": 72240,
+          "end_ms": 72560
+        },
+        {
+          "word": "two",
+          "start_ms": 72560,
+          "end_ms": 72920
+        },
+        {
+          "word": "loose",
+          "start_ms": 72920,
+          "end_ms": 73180
+        },
+        {
+          "word": "lines,",
+          "start_ms": 73180,
+          "end_ms": 73580
+        },
+        {
+          "word": "and",
+          "start_ms": 73660,
+          "end_ms": 74460
+        },
+        {
+          "word": "pour",
+          "start_ms": 74460,
+          "end_ms": 74680
+        },
+        {
+          "word": "all",
+          "start_ms": 74680,
+          "end_ms": 75000
+        },
+        {
+          "word": "your",
+          "start_ms": 75000,
+          "end_ms": 75260
+        },
+        {
+          "word": "sharpest",
+          "start_ms": 75260,
+          "end_ms": 75800
+        },
+        {
+          "word": "ink",
+          "start_ms": 75800,
+          "end_ms": 76020
+        },
+        {
+          "word": "into",
+          "start_ms": 76340,
+          "end_ms": 76440
+        },
+        {
+          "word": "the",
+          "start_ms": 76440,
+          "end_ms": 76560
+        },
+        {
+          "word": "concentrated",
+          "start_ms": 76560,
+          "end_ms": 77120
+        },
+        {
+          "word": "tilt",
+          "start_ms": 77120,
+          "end_ms": 77740
+        },
+        {
+          "word": "of",
+          "start_ms": 77740,
+          "end_ms": 77960
+        },
+        {
+          "word": "his",
+          "start_ms": 77960,
+          "end_ms": 78100
+        },
+        {
+          "word": "head",
+          "start_ms": 78100,
+          "end_ms": 78360
+        },
+        {
+          "word": "and",
+          "start_ms": 78360,
+          "end_ms": 78940
+        },
+        {
+          "word": "his",
+          "start_ms": 78960,
+          "end_ms": 79060
+        },
+        {
+          "word": "grease-stained",
+          "start_ms": 79060,
+          "end_ms": 79800
+        },
+        {
+          "word": "hands",
+          "start_ms": 79800,
+          "end_ms": 80100
+        },
+        {
+          "word": "on",
+          "start_ms": 80100,
+          "end_ms": 80360
+        },
+        {
+          "word": "the",
+          "start_ms": 80360,
+          "end_ms": 80440
+        },
+        {
+          "word": "wheel.",
+          "start_ms": 80440,
+          "end_ms": 80800
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "A drawing can also show what a single photograph never can: a lively squiggle hinting at a spinning wheel, a slightly exaggerated grin that captures someone's personality better than a stiff posed smile, or a warm wash of yellow showing how sunny the afternoon felt rather than merely how it measured on a light meter.",
+      "start_ms": 82220,
+      "end_ms": 103560,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 82220,
+          "end_ms": 82320
+        },
+        {
+          "word": "drawing",
+          "start_ms": 82320,
+          "end_ms": 82560
+        },
+        {
+          "word": "can",
+          "start_ms": 82560,
+          "end_ms": 83180
+        },
+        {
+          "word": "also",
+          "start_ms": 83180,
+          "end_ms": 83460
+        },
+        {
+          "word": "show",
+          "start_ms": 83460,
+          "end_ms": 83820
+        },
+        {
+          "word": "what",
+          "start_ms": 83820,
+          "end_ms": 84060
+        },
+        {
+          "word": "a",
+          "start_ms": 84060,
+          "end_ms": 84120
+        },
+        {
+          "word": "single",
+          "start_ms": 84120,
+          "end_ms": 84380
+        },
+        {
+          "word": "photograph",
+          "start_ms": 84380,
+          "end_ms": 84840
+        },
+        {
+          "word": "never",
+          "start_ms": 84840,
+          "end_ms": 85220
+        },
+        {
+          "word": "can:",
+          "start_ms": 85220,
+          "end_ms": 85680
+        },
+        {
+          "word": "a",
+          "start_ms": 86580,
+          "end_ms": 86680
+        },
+        {
+          "word": "lively",
+          "start_ms": 86680,
+          "end_ms": 86920
+        },
+        {
+          "word": "squiggle",
+          "start_ms": 86920,
+          "end_ms": 87560
+        },
+        {
+          "word": "hinting",
+          "start_ms": 87560,
+          "end_ms": 88300
+        },
+        {
+          "word": "at",
+          "start_ms": 88300,
+          "end_ms": 88420
+        },
+        {
+          "word": "a",
+          "start_ms": 88420,
+          "end_ms": 88500
+        },
+        {
+          "word": "spinning",
+          "start_ms": 88500,
+          "end_ms": 88760
+        },
+        {
+          "word": "wheel,",
+          "start_ms": 88760,
+          "end_ms": 89300
+        },
+        {
+          "word": "a",
+          "start_ms": 90040,
+          "end_ms": 90140
+        },
+        {
+          "word": "slightly",
+          "start_ms": 90140,
+          "end_ms": 90440
+        },
+        {
+          "word": "exaggerated",
+          "start_ms": 90440,
+          "end_ms": 91280
+        },
+        {
+          "word": "grin",
+          "start_ms": 91280,
+          "end_ms": 91640
+        },
+        {
+          "word": "that",
+          "start_ms": 91640,
+          "end_ms": 91880
+        },
+        {
+          "word": "captures",
+          "start_ms": 91880,
+          "end_ms": 92440
+        },
+        {
+          "word": "someone's",
+          "start_ms": 92440,
+          "end_ms": 92900
+        },
+        {
+          "word": "personality",
+          "start_ms": 92900,
+          "end_ms": 93380
+        },
+        {
+          "word": "better",
+          "start_ms": 93380,
+          "end_ms": 93800
+        },
+        {
+          "word": "than",
+          "start_ms": 93800,
+          "end_ms": 94060
+        },
+        {
+          "word": "a",
+          "start_ms": 94060,
+          "end_ms": 94180
+        },
+        {
+          "word": "stiff",
+          "start_ms": 94180,
+          "end_ms": 94480
+        },
+        {
+          "word": "posed",
+          "start_ms": 94480,
+          "end_ms": 94920
+        },
+        {
+          "word": "smile,",
+          "start_ms": 94920,
+          "end_ms": 95700
+        },
+        {
+          "word": "or",
+          "start_ms": 96620,
+          "end_ms": 96720
+        },
+        {
+          "word": "a",
+          "start_ms": 96720,
+          "end_ms": 96820
+        },
+        {
+          "word": "warm",
+          "start_ms": 96820,
+          "end_ms": 97160
+        },
+        {
+          "word": "wash",
+          "start_ms": 97160,
+          "end_ms": 97620
+        },
+        {
+          "word": "of",
+          "start_ms": 97620,
+          "end_ms": 97920
+        },
+        {
+          "word": "yellow",
+          "start_ms": 97920,
+          "end_ms": 98220
+        },
+        {
+          "word": "showing",
+          "start_ms": 98220,
+          "end_ms": 98980
+        },
+        {
+          "word": "how",
+          "start_ms": 98980,
+          "end_ms": 99260
+        },
+        {
+          "word": "sunny",
+          "start_ms": 99260,
+          "end_ms": 99600
+        },
+        {
+          "word": "the",
+          "start_ms": 99600,
+          "end_ms": 99840
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 99840,
+          "end_ms": 100180
+        },
+        {
+          "word": "felt",
+          "start_ms": 100180,
+          "end_ms": 100700
+        },
+        {
+          "word": "rather",
+          "start_ms": 100700,
+          "end_ms": 101380
+        },
+        {
+          "word": "than",
+          "start_ms": 101380,
+          "end_ms": 101700
+        },
+        {
+          "word": "merely",
+          "start_ms": 101700,
+          "end_ms": 102080
+        },
+        {
+          "word": "how",
+          "start_ms": 102080,
+          "end_ms": 102380
+        },
+        {
+          "word": "it",
+          "start_ms": 102380,
+          "end_ms": 102480
+        },
+        {
+          "word": "measured",
+          "start_ms": 102480,
+          "end_ms": 102720
+        },
+        {
+          "word": "on",
+          "start_ms": 102720,
+          "end_ms": 102920
+        },
+        {
+          "word": "a",
+          "start_ms": 102920,
+          "end_ms": 103040
+        },
+        {
+          "word": "light",
+          "start_ms": 103040,
+          "end_ms": 103180
+        },
+        {
+          "word": "meter.",
+          "start_ms": 103180,
+          "end_ms": 103560
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 5,
+      "text": "Realistic drawing is a wonderful skill when you want it—just never mistake it for the only goal of art.",
+      "start_ms": 104780,
+      "end_ms": 110860,
+      "words": [
+        {
+          "word": "Realistic",
+          "start_ms": 104780,
+          "end_ms": 105240
+        },
+        {
+          "word": "drawing",
+          "start_ms": 105300,
+          "end_ms": 105520
+        },
+        {
+          "word": "is",
+          "start_ms": 105520,
+          "end_ms": 105860
+        },
+        {
+          "word": "a",
+          "start_ms": 105860,
+          "end_ms": 106000
+        },
+        {
+          "word": "wonderful",
+          "start_ms": 106000,
+          "end_ms": 106220
+        },
+        {
+          "word": "skill",
+          "start_ms": 106220,
+          "end_ms": 106800
+        },
+        {
+          "word": "when",
+          "start_ms": 106800,
+          "end_ms": 106980
+        },
+        {
+          "word": "you",
+          "start_ms": 106980,
+          "end_ms": 107100
+        },
+        {
+          "word": "want",
+          "start_ms": 107100,
+          "end_ms": 107300
+        },
+        {
+          "word": "it—just",
+          "start_ms": 107300,
+          "end_ms": 108200
+        },
+        {
+          "word": "never",
+          "start_ms": 108200,
+          "end_ms": 108680
+        },
+        {
+          "word": "mistake",
+          "start_ms": 108680,
+          "end_ms": 109080
+        },
+        {
+          "word": "it",
+          "start_ms": 109080,
+          "end_ms": 109280
+        },
+        {
+          "word": "for",
+          "start_ms": 109280,
+          "end_ms": 109400
+        },
+        {
+          "word": "the",
+          "start_ms": 109400,
+          "end_ms": 109520
+        },
+        {
+          "word": "only",
+          "start_ms": 109520,
+          "end_ms": 109780
+        },
+        {
+          "word": "goal",
+          "start_ms": 109780,
+          "end_ms": 110280
+        },
+        {
+          "word": "of",
+          "start_ms": 110280,
+          "end_ms": 110640
+        },
+        {
+          "word": "art.",
+          "start_ms": 110640,
+          "end_ms": 110860
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "A photograph shows you what the scene looked like; a good drawing shows you what caught the artist's eye and stayed in their memory.",
+      "start_ms": 111620,
+      "end_ms": 119340,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 111620,
+          "end_ms": 111720
+        },
+        {
+          "word": "photograph",
+          "start_ms": 111720,
+          "end_ms": 112060
+        },
+        {
+          "word": "shows",
+          "start_ms": 112060,
+          "end_ms": 112720
+        },
+        {
+          "word": "you",
+          "start_ms": 112720,
+          "end_ms": 112920
+        },
+        {
+          "word": "what",
+          "start_ms": 112920,
+          "end_ms": 113040
+        },
+        {
+          "word": "the",
+          "start_ms": 113040,
+          "end_ms": 113140
+        },
+        {
+          "word": "scene",
+          "start_ms": 113140,
+          "end_ms": 113400
+        },
+        {
+          "word": "looked",
+          "start_ms": 113400,
+          "end_ms": 113680
+        },
+        {
+          "word": "like;",
+          "start_ms": 113680,
+          "end_ms": 114500
+        },
+        {
+          "word": "a",
+          "start_ms": 114760,
+          "end_ms": 114860
+        },
+        {
+          "word": "good",
+          "start_ms": 114860,
+          "end_ms": 114980
+        },
+        {
+          "word": "drawing",
+          "start_ms": 114980,
+          "end_ms": 115320
+        },
+        {
+          "word": "shows",
+          "start_ms": 115320,
+          "end_ms": 116000
+        },
+        {
+          "word": "you",
+          "start_ms": 116000,
+          "end_ms": 116220
+        },
+        {
+          "word": "what",
+          "start_ms": 116220,
+          "end_ms": 116360
+        },
+        {
+          "word": "caught",
+          "start_ms": 116360,
+          "end_ms": 116580
+        },
+        {
+          "word": "the",
+          "start_ms": 116580,
+          "end_ms": 116780
+        },
+        {
+          "word": "artist's",
+          "start_ms": 116780,
+          "end_ms": 117300
+        },
+        {
+          "word": "eye",
+          "start_ms": 117300,
+          "end_ms": 117640
+        },
+        {
+          "word": "and",
+          "start_ms": 118120,
+          "end_ms": 118220
+        },
+        {
+          "word": "stayed",
+          "start_ms": 118220,
+          "end_ms": 118520
+        },
+        {
+          "word": "in",
+          "start_ms": 118520,
+          "end_ms": 118800
+        },
+        {
+          "word": "their",
+          "start_ms": 118800,
+          "end_ms": 118900
+        },
+        {
+          "word": "memory.",
+          "start_ms": 118900,
+          "end_ms": 119340
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1648 @@
+{
+  "article_id": "C07-03",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "9e5ba936a194c787795842333e3a41d163db042f1981dd5f6371e73bd560fb9a",
+  "duration_ms": 111070,
+  "input_lufs": -19.32,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 1,
+  "align_model": "base.en",
+  "sentence_count": 13,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Can Headphones Help Us Do?",
+      "start_ms": 0,
+      "end_ms": 1950,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 0,
+          "end_ms": 100
+        },
+        {
+          "word": "Can",
+          "start_ms": 100,
+          "end_ms": 320
+        },
+        {
+          "word": "Headphones",
+          "start_ms": 320,
+          "end_ms": 940
+        },
+        {
+          "word": "Help",
+          "start_ms": 1060,
+          "end_ms": 1240
+        },
+        {
+          "word": "Us",
+          "start_ms": 1240,
+          "end_ms": 1400
+        },
+        {
+          "word": "Do?",
+          "start_ms": 1400,
+          "end_ms": 1950
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Slip a pair of headphones over your ears on a packed morning train, and the world changes in half a second.",
+      "start_ms": 2720,
+      "end_ms": 8260,
+      "words": [
+        {
+          "word": "Slip",
+          "start_ms": 2720,
+          "end_ms": 2740
+        },
+        {
+          "word": "a",
+          "start_ms": 2720,
+          "end_ms": 2860
+        },
+        {
+          "word": "pair",
+          "start_ms": 2960,
+          "end_ms": 3080
+        },
+        {
+          "word": "of",
+          "start_ms": 3080,
+          "end_ms": 3220
+        },
+        {
+          "word": "headphones",
+          "start_ms": 3220,
+          "end_ms": 3760
+        },
+        {
+          "word": "over",
+          "start_ms": 3760,
+          "end_ms": 4140
+        },
+        {
+          "word": "your",
+          "start_ms": 4140,
+          "end_ms": 4280
+        },
+        {
+          "word": "ears",
+          "start_ms": 4280,
+          "end_ms": 4540
+        },
+        {
+          "word": "on",
+          "start_ms": 4540,
+          "end_ms": 4860
+        },
+        {
+          "word": "a",
+          "start_ms": 4860,
+          "end_ms": 4940
+        },
+        {
+          "word": "packed",
+          "start_ms": 4940,
+          "end_ms": 5060
+        },
+        {
+          "word": "morning",
+          "start_ms": 5060,
+          "end_ms": 5480
+        },
+        {
+          "word": "train,",
+          "start_ms": 5480,
+          "end_ms": 5830
+        },
+        {
+          "word": "and",
+          "start_ms": 6440,
+          "end_ms": 6460
+        },
+        {
+          "word": "the",
+          "start_ms": 6460,
+          "end_ms": 6560
+        },
+        {
+          "word": "world",
+          "start_ms": 6560,
+          "end_ms": 6780
+        },
+        {
+          "word": "changes",
+          "start_ms": 6780,
+          "end_ms": 7120
+        },
+        {
+          "word": "in",
+          "start_ms": 7120,
+          "end_ms": 7640
+        },
+        {
+          "word": "half",
+          "start_ms": 7640,
+          "end_ms": 7860
+        },
+        {
+          "word": "a",
+          "start_ms": 7860,
+          "end_ms": 8040
+        },
+        {
+          "word": "second.",
+          "start_ms": 8040,
+          "end_ms": 8260
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "The rattling steel tracks soften, loud announcements fade into the background, and suddenly you are standing inside a private little room made entirely of sound.",
+      "start_ms": 8880,
+      "end_ms": 18200,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 8880,
+          "end_ms": 8940
+        },
+        {
+          "word": "rattling",
+          "start_ms": 8940,
+          "end_ms": 9320
+        },
+        {
+          "word": "steel",
+          "start_ms": 9320,
+          "end_ms": 9680
+        },
+        {
+          "word": "tracks",
+          "start_ms": 9680,
+          "end_ms": 10160
+        },
+        {
+          "word": "soften,",
+          "start_ms": 10160,
+          "end_ms": 11110
+        },
+        {
+          "word": "loud",
+          "start_ms": 11160,
+          "end_ms": 11240
+        },
+        {
+          "word": "announcements",
+          "start_ms": 11240,
+          "end_ms": 11800
+        },
+        {
+          "word": "fade",
+          "start_ms": 11800,
+          "end_ms": 12260
+        },
+        {
+          "word": "into",
+          "start_ms": 12300,
+          "end_ms": 12580
+        },
+        {
+          "word": "the",
+          "start_ms": 12580,
+          "end_ms": 12680
+        },
+        {
+          "word": "background,",
+          "start_ms": 12680,
+          "end_ms": 13240
+        },
+        {
+          "word": "and",
+          "start_ms": 13500,
+          "end_ms": 13600
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 13600,
+          "end_ms": 13900
+        },
+        {
+          "word": "you",
+          "start_ms": 13900,
+          "end_ms": 14260
+        },
+        {
+          "word": "are",
+          "start_ms": 14260,
+          "end_ms": 14380
+        },
+        {
+          "word": "standing",
+          "start_ms": 14380,
+          "end_ms": 14740
+        },
+        {
+          "word": "inside",
+          "start_ms": 14740,
+          "end_ms": 15100
+        },
+        {
+          "word": "a",
+          "start_ms": 15100,
+          "end_ms": 15420
+        },
+        {
+          "word": "private",
+          "start_ms": 15680,
+          "end_ms": 15780
+        },
+        {
+          "word": "little",
+          "start_ms": 15780,
+          "end_ms": 16100
+        },
+        {
+          "word": "room",
+          "start_ms": 16100,
+          "end_ms": 16500
+        },
+        {
+          "word": "made",
+          "start_ms": 16500,
+          "end_ms": 16900
+        },
+        {
+          "word": "entirely",
+          "start_ms": 16900,
+          "end_ms": 17500
+        },
+        {
+          "word": "of",
+          "start_ms": 17500,
+          "end_ms": 17900
+        },
+        {
+          "word": "sound.",
+          "start_ms": 17900,
+          "end_ms": 18200
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Most people first buy headphones simply to enjoy favourite playlists—yet look around any modern city and you will see those two tiny speakers quietly doing half a dozen completely different jobs every single day.",
+      "start_ms": 19180,
+      "end_ms": 31680,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 19180,
+          "end_ms": 19260
+        },
+        {
+          "word": "people",
+          "start_ms": 19260,
+          "end_ms": 19520
+        },
+        {
+          "word": "first",
+          "start_ms": 19520,
+          "end_ms": 19820
+        },
+        {
+          "word": "buy",
+          "start_ms": 19820,
+          "end_ms": 20100
+        },
+        {
+          "word": "headphones",
+          "start_ms": 20100,
+          "end_ms": 20560
+        },
+        {
+          "word": "simply",
+          "start_ms": 20560,
+          "end_ms": 20960
+        },
+        {
+          "word": "to",
+          "start_ms": 20960,
+          "end_ms": 21220
+        },
+        {
+          "word": "enjoy",
+          "start_ms": 21220,
+          "end_ms": 21500
+        },
+        {
+          "word": "favourite",
+          "start_ms": 21740,
+          "end_ms": 21840
+        },
+        {
+          "word": "playlists—yet",
+          "start_ms": 21840,
+          "end_ms": 23180
+        },
+        {
+          "word": "look",
+          "start_ms": 23180,
+          "end_ms": 23560
+        },
+        {
+          "word": "around",
+          "start_ms": 23560,
+          "end_ms": 23820
+        },
+        {
+          "word": "any",
+          "start_ms": 23820,
+          "end_ms": 24140
+        },
+        {
+          "word": "modern",
+          "start_ms": 24140,
+          "end_ms": 24500
+        },
+        {
+          "word": "city",
+          "start_ms": 24500,
+          "end_ms": 24900
+        },
+        {
+          "word": "and",
+          "start_ms": 24900,
+          "end_ms": 25420
+        },
+        {
+          "word": "you",
+          "start_ms": 25420,
+          "end_ms": 25480
+        },
+        {
+          "word": "will",
+          "start_ms": 25480,
+          "end_ms": 25580
+        },
+        {
+          "word": "see",
+          "start_ms": 25580,
+          "end_ms": 25740
+        },
+        {
+          "word": "those",
+          "start_ms": 25740,
+          "end_ms": 25900
+        },
+        {
+          "word": "two",
+          "start_ms": 25900,
+          "end_ms": 26180
+        },
+        {
+          "word": "tiny",
+          "start_ms": 26180,
+          "end_ms": 26580
+        },
+        {
+          "word": "speakers",
+          "start_ms": 26580,
+          "end_ms": 27180
+        },
+        {
+          "word": "quietly",
+          "start_ms": 27180,
+          "end_ms": 27720
+        },
+        {
+          "word": "doing",
+          "start_ms": 27720,
+          "end_ms": 28240
+        },
+        {
+          "word": "half",
+          "start_ms": 28240,
+          "end_ms": 28600
+        },
+        {
+          "word": "a",
+          "start_ms": 28600,
+          "end_ms": 28760
+        },
+        {
+          "word": "dozen",
+          "start_ms": 28760,
+          "end_ms": 29020
+        },
+        {
+          "word": "completely",
+          "start_ms": 29020,
+          "end_ms": 29660
+        },
+        {
+          "word": "different",
+          "start_ms": 29660,
+          "end_ms": 29980
+        },
+        {
+          "word": "jobs",
+          "start_ms": 30100,
+          "end_ms": 30400
+        },
+        {
+          "word": "every",
+          "start_ms": 30400,
+          "end_ms": 30960
+        },
+        {
+          "word": "single",
+          "start_ms": 30960,
+          "end_ms": 31260
+        },
+        {
+          "word": "day.",
+          "start_ms": 31260,
+          "end_ms": 31680
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 3,
+      "text": "For language learners, headphones turn dead commuting minutes into golden listening studios.",
+      "start_ms": 32500,
+      "end_ms": 37300,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 32500,
+          "end_ms": 32520
+        },
+        {
+          "word": "language",
+          "start_ms": 32500,
+          "end_ms": 32740
+        },
+        {
+          "word": "learners,",
+          "start_ms": 32740,
+          "end_ms": 33340
+        },
+        {
+          "word": "headphones",
+          "start_ms": 33700,
+          "end_ms": 33960
+        },
+        {
+          "word": "turn",
+          "start_ms": 33960,
+          "end_ms": 34300
+        },
+        {
+          "word": "dead",
+          "start_ms": 34300,
+          "end_ms": 34640
+        },
+        {
+          "word": "commuting",
+          "start_ms": 34860,
+          "end_ms": 34960
+        },
+        {
+          "word": "minutes",
+          "start_ms": 34960,
+          "end_ms": 35480
+        },
+        {
+          "word": "into",
+          "start_ms": 35480,
+          "end_ms": 35740
+        },
+        {
+          "word": "golden",
+          "start_ms": 35740,
+          "end_ms": 36120
+        },
+        {
+          "word": "listening",
+          "start_ms": 36120,
+          "end_ms": 36460
+        },
+        {
+          "word": "studios.",
+          "start_ms": 36460,
+          "end_ms": 37300
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Hearing a clear English voice right beside your ear lets you catch subtle pronunciation details—the soft link between two words, the gentle rise of a question, or the quiet pause before a joke—that easily vanish across a noisy room.",
+      "start_ms": 37740,
+      "end_ms": 52180,
+      "words": [
+        {
+          "word": "Hearing",
+          "start_ms": 37740,
+          "end_ms": 37780
+        },
+        {
+          "word": "a",
+          "start_ms": 37780,
+          "end_ms": 38000
+        },
+        {
+          "word": "clear",
+          "start_ms": 38000,
+          "end_ms": 38260
+        },
+        {
+          "word": "English",
+          "start_ms": 38260,
+          "end_ms": 38620
+        },
+        {
+          "word": "voice",
+          "start_ms": 38620,
+          "end_ms": 39040
+        },
+        {
+          "word": "right",
+          "start_ms": 39040,
+          "end_ms": 39540
+        },
+        {
+          "word": "beside",
+          "start_ms": 39540,
+          "end_ms": 39800
+        },
+        {
+          "word": "your",
+          "start_ms": 39800,
+          "end_ms": 40080
+        },
+        {
+          "word": "ear",
+          "start_ms": 40080,
+          "end_ms": 40340
+        },
+        {
+          "word": "lets",
+          "start_ms": 40340,
+          "end_ms": 40840
+        },
+        {
+          "word": "you",
+          "start_ms": 40840,
+          "end_ms": 40980
+        },
+        {
+          "word": "catch",
+          "start_ms": 40980,
+          "end_ms": 41200
+        },
+        {
+          "word": "subtle",
+          "start_ms": 41200,
+          "end_ms": 41680
+        },
+        {
+          "word": "pronunciation",
+          "start_ms": 41680,
+          "end_ms": 42160
+        },
+        {
+          "word": "details—the",
+          "start_ms": 42160,
+          "end_ms": 43560
+        },
+        {
+          "word": "soft",
+          "start_ms": 43560,
+          "end_ms": 43800
+        },
+        {
+          "word": "link",
+          "start_ms": 43800,
+          "end_ms": 44200
+        },
+        {
+          "word": "between",
+          "start_ms": 44200,
+          "end_ms": 44520
+        },
+        {
+          "word": "two",
+          "start_ms": 44680,
+          "end_ms": 44860
+        },
+        {
+          "word": "words,",
+          "start_ms": 44860,
+          "end_ms": 45320
+        },
+        {
+          "word": "the",
+          "start_ms": 45780,
+          "end_ms": 45820
+        },
+        {
+          "word": "gentle",
+          "start_ms": 45820,
+          "end_ms": 46140
+        },
+        {
+          "word": "rise",
+          "start_ms": 46140,
+          "end_ms": 46620
+        },
+        {
+          "word": "of",
+          "start_ms": 46620,
+          "end_ms": 46900
+        },
+        {
+          "word": "a",
+          "start_ms": 46900,
+          "end_ms": 46960
+        },
+        {
+          "word": "question,",
+          "start_ms": 46960,
+          "end_ms": 47440
+        },
+        {
+          "word": "or",
+          "start_ms": 47800,
+          "end_ms": 47900
+        },
+        {
+          "word": "the",
+          "start_ms": 47900,
+          "end_ms": 48040
+        },
+        {
+          "word": "quiet",
+          "start_ms": 48040,
+          "end_ms": 48380
+        },
+        {
+          "word": "pause",
+          "start_ms": 48380,
+          "end_ms": 48780
+        },
+        {
+          "word": "before",
+          "start_ms": 49140,
+          "end_ms": 49240
+        },
+        {
+          "word": "a",
+          "start_ms": 49240,
+          "end_ms": 49400
+        },
+        {
+          "word": "joke—that",
+          "start_ms": 49400,
+          "end_ms": 49800
+        },
+        {
+          "word": "easily",
+          "start_ms": 50120,
+          "end_ms": 50460
+        },
+        {
+          "word": "vanish",
+          "start_ms": 50460,
+          "end_ms": 50880
+        },
+        {
+          "word": "across",
+          "start_ms": 50880,
+          "end_ms": 51300
+        },
+        {
+          "word": "a",
+          "start_ms": 51300,
+          "end_ms": 51520
+        },
+        {
+          "word": "noisy",
+          "start_ms": 51520,
+          "end_ms": 51660
+        },
+        {
+          "word": "room.",
+          "start_ms": 51660,
+          "end_ms": 52180
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 4,
+      "text": "At work or in shared study spaces, headphones act as both a focus shield and a polite social signal.",
+      "start_ms": 52940,
+      "end_ms": 59580,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 52940,
+          "end_ms": 53040
+        },
+        {
+          "word": "work",
+          "start_ms": 53040,
+          "end_ms": 53280
+        },
+        {
+          "word": "or",
+          "start_ms": 53280,
+          "end_ms": 53720
+        },
+        {
+          "word": "in",
+          "start_ms": 53720,
+          "end_ms": 53920
+        },
+        {
+          "word": "shared",
+          "start_ms": 53920,
+          "end_ms": 54160
+        },
+        {
+          "word": "study",
+          "start_ms": 54160,
+          "end_ms": 54660
+        },
+        {
+          "word": "spaces,",
+          "start_ms": 54660,
+          "end_ms": 55260
+        },
+        {
+          "word": "headphones",
+          "start_ms": 55580,
+          "end_ms": 55860
+        },
+        {
+          "word": "act",
+          "start_ms": 55860,
+          "end_ms": 56140
+        },
+        {
+          "word": "as",
+          "start_ms": 56140,
+          "end_ms": 56400
+        },
+        {
+          "word": "both",
+          "start_ms": 56400,
+          "end_ms": 56580
+        },
+        {
+          "word": "a",
+          "start_ms": 56580,
+          "end_ms": 56780
+        },
+        {
+          "word": "focus",
+          "start_ms": 56780,
+          "end_ms": 57180
+        },
+        {
+          "word": "shield",
+          "start_ms": 57180,
+          "end_ms": 57600
+        },
+        {
+          "word": "and",
+          "start_ms": 57600,
+          "end_ms": 58120
+        },
+        {
+          "word": "a",
+          "start_ms": 58120,
+          "end_ms": 58260
+        },
+        {
+          "word": "polite",
+          "start_ms": 58260,
+          "end_ms": 58420
+        },
+        {
+          "word": "social",
+          "start_ms": 58420,
+          "end_ms": 58720
+        },
+        {
+          "word": "signal.",
+          "start_ms": 58880,
+          "end_ms": 59580
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Soft instrumental tracks or gentle rain sounds help block out distracting desk chatter when you need to write, while wearing over-ear headphones tells colleagues gently without a word: 'Deep in thought right now—let's chat in twenty minutes!'",
+      "start_ms": 60080,
+      "end_ms": 72800,
+      "words": [
+        {
+          "word": "Soft",
+          "start_ms": 60080,
+          "end_ms": 60100
+        },
+        {
+          "word": "instrumental",
+          "start_ms": 60080,
+          "end_ms": 60460
+        },
+        {
+          "word": "tracks",
+          "start_ms": 60460,
+          "end_ms": 61160
+        },
+        {
+          "word": "or",
+          "start_ms": 61160,
+          "end_ms": 61580
+        },
+        {
+          "word": "gentle",
+          "start_ms": 61580,
+          "end_ms": 61860
+        },
+        {
+          "word": "rain",
+          "start_ms": 61860,
+          "end_ms": 62200
+        },
+        {
+          "word": "sounds",
+          "start_ms": 62200,
+          "end_ms": 62600
+        },
+        {
+          "word": "help",
+          "start_ms": 62600,
+          "end_ms": 63060
+        },
+        {
+          "word": "block",
+          "start_ms": 63060,
+          "end_ms": 63420
+        },
+        {
+          "word": "out",
+          "start_ms": 63420,
+          "end_ms": 63660
+        },
+        {
+          "word": "distracting",
+          "start_ms": 63660,
+          "end_ms": 64020
+        },
+        {
+          "word": "desk",
+          "start_ms": 64020,
+          "end_ms": 64640
+        },
+        {
+          "word": "chatter",
+          "start_ms": 64640,
+          "end_ms": 65060
+        },
+        {
+          "word": "when",
+          "start_ms": 65060,
+          "end_ms": 65260
+        },
+        {
+          "word": "you",
+          "start_ms": 65260,
+          "end_ms": 65360
+        },
+        {
+          "word": "need",
+          "start_ms": 65360,
+          "end_ms": 65480
+        },
+        {
+          "word": "to",
+          "start_ms": 65480,
+          "end_ms": 65580
+        },
+        {
+          "word": "write,",
+          "start_ms": 65580,
+          "end_ms": 65900
+        },
+        {
+          "word": "while",
+          "start_ms": 66340,
+          "end_ms": 66360
+        },
+        {
+          "word": "wearing",
+          "start_ms": 66360,
+          "end_ms": 66620
+        },
+        {
+          "word": "over-ear",
+          "start_ms": 66620,
+          "end_ms": 67160
+        },
+        {
+          "word": "headphones",
+          "start_ms": 67160,
+          "end_ms": 67540
+        },
+        {
+          "word": "tells",
+          "start_ms": 67540,
+          "end_ms": 67980
+        },
+        {
+          "word": "colleagues",
+          "start_ms": 67980,
+          "end_ms": 68420
+        },
+        {
+          "word": "gently",
+          "start_ms": 68420,
+          "end_ms": 68860
+        },
+        {
+          "word": "without",
+          "start_ms": 68860,
+          "end_ms": 69260
+        },
+        {
+          "word": "a",
+          "start_ms": 69260,
+          "end_ms": 69480
+        },
+        {
+          "word": "word:",
+          "start_ms": 69480,
+          "end_ms": 69820
+        },
+        {
+          "word": "'Deep",
+          "start_ms": 70180,
+          "end_ms": 70240
+        },
+        {
+          "word": "in",
+          "start_ms": 70240,
+          "end_ms": 70440
+        },
+        {
+          "word": "thought",
+          "start_ms": 70440,
+          "end_ms": 70680
+        },
+        {
+          "word": "right",
+          "start_ms": 70680,
+          "end_ms": 70940
+        },
+        {
+          "word": "now—let's",
+          "start_ms": 70940,
+          "end_ms": 71760
+        },
+        {
+          "word": "chat",
+          "start_ms": 71760,
+          "end_ms": 71980
+        },
+        {
+          "word": "in",
+          "start_ms": 71980,
+          "end_ms": 72140
+        },
+        {
+          "word": "twenty",
+          "start_ms": 72140,
+          "end_ms": 72280
+        },
+        {
+          "word": "minutes!'",
+          "start_ms": 72280,
+          "end_ms": 72800
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 5,
+      "text": "They make everyday life more considerate at home too.",
+      "start_ms": 73600,
+      "end_ms": 76160,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 73600,
+          "end_ms": 73700
+        },
+        {
+          "word": "make",
+          "start_ms": 73700,
+          "end_ms": 73860
+        },
+        {
+          "word": "everyday",
+          "start_ms": 73860,
+          "end_ms": 74120
+        },
+        {
+          "word": "life",
+          "start_ms": 74120,
+          "end_ms": 74440
+        },
+        {
+          "word": "more",
+          "start_ms": 74440,
+          "end_ms": 74720
+        },
+        {
+          "word": "considerate",
+          "start_ms": 74720,
+          "end_ms": 75300
+        },
+        {
+          "word": "at",
+          "start_ms": 75300,
+          "end_ms": 75400
+        },
+        {
+          "word": "home",
+          "start_ms": 75400,
+          "end_ms": 75620
+        },
+        {
+          "word": "too.",
+          "start_ms": 75620,
+          "end_ms": 76160
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 5,
+      "text": "One person can watch an exciting football match or take a late-night video call with overseas relatives without waking a sleeping partner or disturbing neighbours through thin apartment walls.",
+      "start_ms": 76540,
+      "end_ms": 86060,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 76540,
+          "end_ms": 76640
+        },
+        {
+          "word": "person",
+          "start_ms": 76640,
+          "end_ms": 76880
+        },
+        {
+          "word": "can",
+          "start_ms": 76880,
+          "end_ms": 77200
+        },
+        {
+          "word": "watch",
+          "start_ms": 77200,
+          "end_ms": 77460
+        },
+        {
+          "word": "an",
+          "start_ms": 77460,
+          "end_ms": 77660
+        },
+        {
+          "word": "exciting",
+          "start_ms": 77660,
+          "end_ms": 78000
+        },
+        {
+          "word": "football",
+          "start_ms": 78000,
+          "end_ms": 78260
+        },
+        {
+          "word": "match",
+          "start_ms": 78260,
+          "end_ms": 78780
+        },
+        {
+          "word": "or",
+          "start_ms": 78780,
+          "end_ms": 79220
+        },
+        {
+          "word": "take",
+          "start_ms": 79220,
+          "end_ms": 79380
+        },
+        {
+          "word": "a",
+          "start_ms": 79380,
+          "end_ms": 79480
+        },
+        {
+          "word": "late-night",
+          "start_ms": 79480,
+          "end_ms": 79780
+        },
+        {
+          "word": "video",
+          "start_ms": 79780,
+          "end_ms": 80100
+        },
+        {
+          "word": "call",
+          "start_ms": 80100,
+          "end_ms": 80440
+        },
+        {
+          "word": "with",
+          "start_ms": 80440,
+          "end_ms": 80680
+        },
+        {
+          "word": "overseas",
+          "start_ms": 80680,
+          "end_ms": 80840
+        },
+        {
+          "word": "relatives",
+          "start_ms": 80840,
+          "end_ms": 81400
+        },
+        {
+          "word": "without",
+          "start_ms": 81400,
+          "end_ms": 81960
+        },
+        {
+          "word": "waking",
+          "start_ms": 81960,
+          "end_ms": 82380
+        },
+        {
+          "word": "a",
+          "start_ms": 82380,
+          "end_ms": 82560
+        },
+        {
+          "word": "sleeping",
+          "start_ms": 82560,
+          "end_ms": 82780
+        },
+        {
+          "word": "partner",
+          "start_ms": 82780,
+          "end_ms": 83240
+        },
+        {
+          "word": "or",
+          "start_ms": 83240,
+          "end_ms": 83740
+        },
+        {
+          "word": "disturbing",
+          "start_ms": 83740,
+          "end_ms": 84120
+        },
+        {
+          "word": "neighbours",
+          "start_ms": 84120,
+          "end_ms": 84520
+        },
+        {
+          "word": "through",
+          "start_ms": 84520,
+          "end_ms": 84860
+        },
+        {
+          "word": "thin",
+          "start_ms": 84860,
+          "end_ms": 85060
+        },
+        {
+          "word": "apartment",
+          "start_ms": 85060,
+          "end_ms": 85360
+        },
+        {
+          "word": "walls.",
+          "start_ms": 85360,
+          "end_ms": 86060
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Built-in microphones also free both hands during calls so you can chop vegetables or stroll through the park while catching up with an old friend.",
+      "start_ms": 86660,
+      "end_ms": 93750,
+      "words": [
+        {
+          "word": "Built-in",
+          "start_ms": 86660,
+          "end_ms": 86940
+        },
+        {
+          "word": "microphones",
+          "start_ms": 86940,
+          "end_ms": 87220
+        },
+        {
+          "word": "also",
+          "start_ms": 87220,
+          "end_ms": 87840
+        },
+        {
+          "word": "free",
+          "start_ms": 87840,
+          "end_ms": 88080
+        },
+        {
+          "word": "both",
+          "start_ms": 88080,
+          "end_ms": 88380
+        },
+        {
+          "word": "hands",
+          "start_ms": 88380,
+          "end_ms": 88680
+        },
+        {
+          "word": "during",
+          "start_ms": 88680,
+          "end_ms": 88960
+        },
+        {
+          "word": "calls",
+          "start_ms": 88960,
+          "end_ms": 89280
+        },
+        {
+          "word": "so",
+          "start_ms": 89280,
+          "end_ms": 89800
+        },
+        {
+          "word": "you",
+          "start_ms": 89800,
+          "end_ms": 89920
+        },
+        {
+          "word": "can",
+          "start_ms": 89920,
+          "end_ms": 90040
+        },
+        {
+          "word": "chop",
+          "start_ms": 90040,
+          "end_ms": 90420
+        },
+        {
+          "word": "vegetables",
+          "start_ms": 90420,
+          "end_ms": 90760
+        },
+        {
+          "word": "or",
+          "start_ms": 90760,
+          "end_ms": 91400
+        },
+        {
+          "word": "stroll",
+          "start_ms": 91400,
+          "end_ms": 91700
+        },
+        {
+          "word": "through",
+          "start_ms": 91700,
+          "end_ms": 91960
+        },
+        {
+          "word": "the",
+          "start_ms": 91960,
+          "end_ms": 92040
+        },
+        {
+          "word": "park",
+          "start_ms": 92040,
+          "end_ms": 92260
+        },
+        {
+          "word": "while",
+          "start_ms": 92260,
+          "end_ms": 92500
+        },
+        {
+          "word": "catching",
+          "start_ms": 92500,
+          "end_ms": 92840
+        },
+        {
+          "word": "up",
+          "start_ms": 92840,
+          "end_ms": 93020
+        },
+        {
+          "word": "with",
+          "start_ms": 93020,
+          "end_ms": 93120
+        },
+        {
+          "word": "an",
+          "start_ms": 93120,
+          "end_ms": 93200
+        },
+        {
+          "word": "old",
+          "start_ms": 93200,
+          "end_ms": 93300
+        },
+        {
+          "word": "friend.",
+          "start_ms": 93300,
+          "end_ms": 93750
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 6,
+      "text": "Just remember one tiny rule to keep those helpful companions safe for life: guard your volume.",
+      "start_ms": 94620,
+      "end_ms": 100220,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 94620,
+          "end_ms": 94660
+        },
+        {
+          "word": "remember",
+          "start_ms": 94660,
+          "end_ms": 94800
+        },
+        {
+          "word": "one",
+          "start_ms": 94800,
+          "end_ms": 95340
+        },
+        {
+          "word": "tiny",
+          "start_ms": 95340,
+          "end_ms": 95720
+        },
+        {
+          "word": "rule",
+          "start_ms": 95720,
+          "end_ms": 96100
+        },
+        {
+          "word": "to",
+          "start_ms": 96100,
+          "end_ms": 96300
+        },
+        {
+          "word": "keep",
+          "start_ms": 96300,
+          "end_ms": 96440
+        },
+        {
+          "word": "those",
+          "start_ms": 96440,
+          "end_ms": 96620
+        },
+        {
+          "word": "helpful",
+          "start_ms": 96620,
+          "end_ms": 96880
+        },
+        {
+          "word": "companions",
+          "start_ms": 96880,
+          "end_ms": 97280
+        },
+        {
+          "word": "safe",
+          "start_ms": 97280,
+          "end_ms": 97780
+        },
+        {
+          "word": "for",
+          "start_ms": 97780,
+          "end_ms": 97960
+        },
+        {
+          "word": "life:",
+          "start_ms": 97960,
+          "end_ms": 98860
+        },
+        {
+          "word": "guard",
+          "start_ms": 98860,
+          "end_ms": 99000
+        },
+        {
+          "word": "your",
+          "start_ms": 99000,
+          "end_ms": 99220
+        },
+        {
+          "word": "volume.",
+          "start_ms": 99220,
+          "end_ms": 100220
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 6,
+      "text": "Doctors often suggest keeping sound at comfortable moderate levels and giving your ears regular quiet breaks—so the tiny speakers that bring the world closer never tire out the ears enjoying them.",
+      "start_ms": 100320,
+      "end_ms": 110720,
+      "words": [
+        {
+          "word": "Doctors",
+          "start_ms": 100320,
+          "end_ms": 100340
+        },
+        {
+          "word": "often",
+          "start_ms": 100340,
+          "end_ms": 100540
+        },
+        {
+          "word": "suggest",
+          "start_ms": 100540,
+          "end_ms": 100880
+        },
+        {
+          "word": "keeping",
+          "start_ms": 100880,
+          "end_ms": 101240
+        },
+        {
+          "word": "sound",
+          "start_ms": 101240,
+          "end_ms": 101640
+        },
+        {
+          "word": "at",
+          "start_ms": 101640,
+          "end_ms": 101820
+        },
+        {
+          "word": "comfortable",
+          "start_ms": 101820,
+          "end_ms": 102140
+        },
+        {
+          "word": "moderate",
+          "start_ms": 102140,
+          "end_ms": 102980
+        },
+        {
+          "word": "levels",
+          "start_ms": 103380,
+          "end_ms": 103480
+        },
+        {
+          "word": "and",
+          "start_ms": 103480,
+          "end_ms": 103940
+        },
+        {
+          "word": "giving",
+          "start_ms": 103940,
+          "end_ms": 104100
+        },
+        {
+          "word": "your",
+          "start_ms": 104100,
+          "end_ms": 104300
+        },
+        {
+          "word": "ears",
+          "start_ms": 104300,
+          "end_ms": 104540
+        },
+        {
+          "word": "regular",
+          "start_ms": 104540,
+          "end_ms": 104960
+        },
+        {
+          "word": "quiet",
+          "start_ms": 104960,
+          "end_ms": 105460
+        },
+        {
+          "word": "breaks—so",
+          "start_ms": 105460,
+          "end_ms": 106480
+        },
+        {
+          "word": "the",
+          "start_ms": 106480,
+          "end_ms": 106580
+        },
+        {
+          "word": "tiny",
+          "start_ms": 106580,
+          "end_ms": 106780
+        },
+        {
+          "word": "speakers",
+          "start_ms": 106780,
+          "end_ms": 107220
+        },
+        {
+          "word": "that",
+          "start_ms": 107220,
+          "end_ms": 107500
+        },
+        {
+          "word": "bring",
+          "start_ms": 107500,
+          "end_ms": 107680
+        },
+        {
+          "word": "the",
+          "start_ms": 107680,
+          "end_ms": 107780
+        },
+        {
+          "word": "world",
+          "start_ms": 107780,
+          "end_ms": 107920
+        },
+        {
+          "word": "closer",
+          "start_ms": 107920,
+          "end_ms": 108460
+        },
+        {
+          "word": "never",
+          "start_ms": 108460,
+          "end_ms": 108980
+        },
+        {
+          "word": "tire",
+          "start_ms": 108980,
+          "end_ms": 109280
+        },
+        {
+          "word": "out",
+          "start_ms": 109280,
+          "end_ms": 109620
+        },
+        {
+          "word": "the",
+          "start_ms": 109620,
+          "end_ms": 109760
+        },
+        {
+          "word": "ears",
+          "start_ms": 109760,
+          "end_ms": 109960
+        },
+        {
+          "word": "enjoying",
+          "start_ms": 109960,
+          "end_ms": 110320
+        },
+        {
+          "word": "them.",
+          "start_ms": 110320,
+          "end_ms": 110720
+        }
+      ]
+    }
+  ]
+}

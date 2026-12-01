@@ -1,0 +1,1912 @@
+{
+  "article_id": "C03-17",
+  "voice_name": "Iapetus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "70aa8a1eb1e0a68ca78f8ffa89f6f9b05f4586819f8d1d94ad9ce123e8b7514e",
+  "duration_ms": 128310,
+  "input_lufs": -17.54,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Does Half Price Always Mean Half the Cost?",
+      "start_ms": 100,
+      "end_ms": 3420,
+      "words": [
+        {
+          "word": "Does",
+          "start_ms": 100,
+          "end_ms": 120
+        },
+        {
+          "word": "Half",
+          "start_ms": 120,
+          "end_ms": 380
+        },
+        {
+          "word": "Price",
+          "start_ms": 380,
+          "end_ms": 800
+        },
+        {
+          "word": "Always",
+          "start_ms": 800,
+          "end_ms": 1300
+        },
+        {
+          "word": "Mean",
+          "start_ms": 1300,
+          "end_ms": 1660
+        },
+        {
+          "word": "Half",
+          "start_ms": 1660,
+          "end_ms": 2140
+        },
+        {
+          "word": "the",
+          "start_ms": 2140,
+          "end_ms": 2380
+        },
+        {
+          "word": "Cost?",
+          "start_ms": 2380,
+          "end_ms": 3420
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Few signs in a shop window trigger a faster heartbeat than giant red letters shouting '50% OFF!'",
+      "start_ms": 3420,
+      "end_ms": 8960,
+      "words": [
+        {
+          "word": "Few",
+          "start_ms": 3420,
+          "end_ms": 3460
+        },
+        {
+          "word": "signs",
+          "start_ms": 3460,
+          "end_ms": 3680
+        },
+        {
+          "word": "in",
+          "start_ms": 3680,
+          "end_ms": 4020
+        },
+        {
+          "word": "a",
+          "start_ms": 4020,
+          "end_ms": 4100
+        },
+        {
+          "word": "shop",
+          "start_ms": 4100,
+          "end_ms": 4240
+        },
+        {
+          "word": "window",
+          "start_ms": 4240,
+          "end_ms": 4460
+        },
+        {
+          "word": "trigger",
+          "start_ms": 4460,
+          "end_ms": 4840
+        },
+        {
+          "word": "a",
+          "start_ms": 4840,
+          "end_ms": 5060
+        },
+        {
+          "word": "faster",
+          "start_ms": 5060,
+          "end_ms": 5340
+        },
+        {
+          "word": "heartbeat",
+          "start_ms": 5340,
+          "end_ms": 5840
+        },
+        {
+          "word": "than",
+          "start_ms": 5840,
+          "end_ms": 6260
+        },
+        {
+          "word": "giant",
+          "start_ms": 6260,
+          "end_ms": 6760
+        },
+        {
+          "word": "red",
+          "start_ms": 6760,
+          "end_ms": 7060
+        },
+        {
+          "word": "letters",
+          "start_ms": 7060,
+          "end_ms": 7400
+        },
+        {
+          "word": "shouting",
+          "start_ms": 7400,
+          "end_ms": 7640
+        },
+        {
+          "word": "'50%",
+          "start_ms": 7640,
+          "end_ms": 8620
+        },
+        {
+          "word": "OFF!'",
+          "start_ms": 8620,
+          "end_ms": 8960
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Our brains do instant, joyful arithmetic: half price means paying half the money, right?",
+      "start_ms": 9560,
+      "end_ms": 14340,
+      "words": [
+        {
+          "word": "Our",
+          "start_ms": 9560,
+          "end_ms": 9660
+        },
+        {
+          "word": "brains",
+          "start_ms": 9660,
+          "end_ms": 9880
+        },
+        {
+          "word": "do",
+          "start_ms": 9880,
+          "end_ms": 10140
+        },
+        {
+          "word": "instant,",
+          "start_ms": 10140,
+          "end_ms": 10500
+        },
+        {
+          "word": "joyful",
+          "start_ms": 11060,
+          "end_ms": 11280
+        },
+        {
+          "word": "arithmetic:",
+          "start_ms": 11280,
+          "end_ms": 12260
+        },
+        {
+          "word": "half",
+          "start_ms": 12260,
+          "end_ms": 12360
+        },
+        {
+          "word": "price",
+          "start_ms": 12360,
+          "end_ms": 12660
+        },
+        {
+          "word": "means",
+          "start_ms": 12660,
+          "end_ms": 12900
+        },
+        {
+          "word": "paying",
+          "start_ms": 12900,
+          "end_ms": 13260
+        },
+        {
+          "word": "half",
+          "start_ms": 13260,
+          "end_ms": 13660
+        },
+        {
+          "word": "the",
+          "start_ms": 13660,
+          "end_ms": 13820
+        },
+        {
+          "word": "money,",
+          "start_ms": 13820,
+          "end_ms": 14220
+        },
+        {
+          "word": "right?",
+          "start_ms": 14220,
+          "end_ms": 14340
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Yet pause before grabbing a basket—because in modern retail, 'half off' rarely tells the whole financial story.",
+      "start_ms": 15080,
+      "end_ms": 21450,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 15080,
+          "end_ms": 15180
+        },
+        {
+          "word": "pause",
+          "start_ms": 15180,
+          "end_ms": 15400
+        },
+        {
+          "word": "before",
+          "start_ms": 15400,
+          "end_ms": 15680
+        },
+        {
+          "word": "grabbing",
+          "start_ms": 15680,
+          "end_ms": 16040
+        },
+        {
+          "word": "a",
+          "start_ms": 16040,
+          "end_ms": 16220
+        },
+        {
+          "word": "basket—because",
+          "start_ms": 16220,
+          "end_ms": 16980
+        },
+        {
+          "word": "in",
+          "start_ms": 16980,
+          "end_ms": 17500
+        },
+        {
+          "word": "modern",
+          "start_ms": 17500,
+          "end_ms": 17740
+        },
+        {
+          "word": "retail,",
+          "start_ms": 17740,
+          "end_ms": 18440
+        },
+        {
+          "word": "'half",
+          "start_ms": 18740,
+          "end_ms": 18820
+        },
+        {
+          "word": "off'",
+          "start_ms": 18820,
+          "end_ms": 19180
+        },
+        {
+          "word": "rarely",
+          "start_ms": 19540,
+          "end_ms": 19600
+        },
+        {
+          "word": "tells",
+          "start_ms": 19600,
+          "end_ms": 19940
+        },
+        {
+          "word": "the",
+          "start_ms": 19940,
+          "end_ms": 20100
+        },
+        {
+          "word": "whole",
+          "start_ms": 20100,
+          "end_ms": 20240
+        },
+        {
+          "word": "financial",
+          "start_ms": 20240,
+          "end_ms": 20600
+        },
+        {
+          "word": "story.",
+          "start_ms": 20600,
+          "end_ms": 21450
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "First, ask: half off what?",
+      "start_ms": 22140,
+      "end_ms": 23890,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 22140,
+          "end_ms": 22340
+        },
+        {
+          "word": "ask:",
+          "start_ms": 22380,
+          "end_ms": 22520
+        },
+        {
+          "word": "half",
+          "start_ms": 23060,
+          "end_ms": 23120
+        },
+        {
+          "word": "off",
+          "start_ms": 23120,
+          "end_ms": 23340
+        },
+        {
+          "word": "what?",
+          "start_ms": 23340,
+          "end_ms": 23890
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Economists call the crossed-out original number an 'anchor price.'",
+      "start_ms": 24960,
+      "end_ms": 28360,
+      "words": [
+        {
+          "word": "Economists",
+          "start_ms": 24960,
+          "end_ms": 25120
+        },
+        {
+          "word": "call",
+          "start_ms": 25120,
+          "end_ms": 25420
+        },
+        {
+          "word": "the",
+          "start_ms": 25420,
+          "end_ms": 25560
+        },
+        {
+          "word": "crossed-out",
+          "start_ms": 25560,
+          "end_ms": 26120
+        },
+        {
+          "word": "original",
+          "start_ms": 26120,
+          "end_ms": 26400
+        },
+        {
+          "word": "number",
+          "start_ms": 26420,
+          "end_ms": 27200
+        },
+        {
+          "word": "an",
+          "start_ms": 27200,
+          "end_ms": 27660
+        },
+        {
+          "word": "'anchor",
+          "start_ms": 27840,
+          "end_ms": 28100
+        },
+        {
+          "word": "price.'",
+          "start_ms": 28100,
+          "end_ms": 28360
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Some brands list an artificially inflated retail price that almost nobody ever pays, then permanently slap a bright 50% discount tag beside it.",
+      "start_ms": 29200,
+      "end_ms": 36880,
+      "words": [
+        {
+          "word": "Some",
+          "start_ms": 29200,
+          "end_ms": 29220
+        },
+        {
+          "word": "brands",
+          "start_ms": 29200,
+          "end_ms": 29420
+        },
+        {
+          "word": "list",
+          "start_ms": 29420,
+          "end_ms": 29700
+        },
+        {
+          "word": "an",
+          "start_ms": 29700,
+          "end_ms": 29900
+        },
+        {
+          "word": "artificially",
+          "start_ms": 29900,
+          "end_ms": 30200
+        },
+        {
+          "word": "inflated",
+          "start_ms": 30220,
+          "end_ms": 30900
+        },
+        {
+          "word": "retail",
+          "start_ms": 30900,
+          "end_ms": 31120
+        },
+        {
+          "word": "price",
+          "start_ms": 31120,
+          "end_ms": 31620
+        },
+        {
+          "word": "that",
+          "start_ms": 31620,
+          "end_ms": 31780
+        },
+        {
+          "word": "almost",
+          "start_ms": 31780,
+          "end_ms": 32040
+        },
+        {
+          "word": "nobody",
+          "start_ms": 32040,
+          "end_ms": 32480
+        },
+        {
+          "word": "ever",
+          "start_ms": 32480,
+          "end_ms": 32660
+        },
+        {
+          "word": "pays,",
+          "start_ms": 32660,
+          "end_ms": 33160
+        },
+        {
+          "word": "then",
+          "start_ms": 33360,
+          "end_ms": 33440
+        },
+        {
+          "word": "permanently",
+          "start_ms": 33440,
+          "end_ms": 33900
+        },
+        {
+          "word": "slap",
+          "start_ms": 33900,
+          "end_ms": 34420
+        },
+        {
+          "word": "a",
+          "start_ms": 34420,
+          "end_ms": 34560
+        },
+        {
+          "word": "bright",
+          "start_ms": 34560,
+          "end_ms": 34800
+        },
+        {
+          "word": "50%",
+          "start_ms": 34800,
+          "end_ms": 35600
+        },
+        {
+          "word": "discount",
+          "start_ms": 35600,
+          "end_ms": 36000
+        },
+        {
+          "word": "tag",
+          "start_ms": 36000,
+          "end_ms": 36320
+        },
+        {
+          "word": "beside",
+          "start_ms": 36320,
+          "end_ms": 36580
+        },
+        {
+          "word": "it.",
+          "start_ms": 36580,
+          "end_ms": 36880
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "If a jacket worth forty pounds is labelled eighty pounds and 'slashed' to forty, you didn't save half—you simply paid its true everyday value while feeling like a bargain hunter.",
+      "start_ms": 37560,
+      "end_ms": 47380,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 37560,
+          "end_ms": 37660
+        },
+        {
+          "word": "a",
+          "start_ms": 37660,
+          "end_ms": 37740
+        },
+        {
+          "word": "jacket",
+          "start_ms": 37740,
+          "end_ms": 37920
+        },
+        {
+          "word": "worth",
+          "start_ms": 37920,
+          "end_ms": 38220
+        },
+        {
+          "word": "forty",
+          "start_ms": 38220,
+          "end_ms": 38640
+        },
+        {
+          "word": "pounds",
+          "start_ms": 38640,
+          "end_ms": 39100
+        },
+        {
+          "word": "is",
+          "start_ms": 39100,
+          "end_ms": 39520
+        },
+        {
+          "word": "labelled",
+          "start_ms": 39520,
+          "end_ms": 39720
+        },
+        {
+          "word": "eighty",
+          "start_ms": 39720,
+          "end_ms": 40200
+        },
+        {
+          "word": "pounds",
+          "start_ms": 40200,
+          "end_ms": 40680
+        },
+        {
+          "word": "and",
+          "start_ms": 40680,
+          "end_ms": 41000
+        },
+        {
+          "word": "'slashed'",
+          "start_ms": 41000,
+          "end_ms": 41660
+        },
+        {
+          "word": "to",
+          "start_ms": 41840,
+          "end_ms": 41860
+        },
+        {
+          "word": "forty,",
+          "start_ms": 41840,
+          "end_ms": 42320
+        },
+        {
+          "word": "you",
+          "start_ms": 42800,
+          "end_ms": 42840
+        },
+        {
+          "word": "didn't",
+          "start_ms": 42840,
+          "end_ms": 43020
+        },
+        {
+          "word": "save",
+          "start_ms": 43020,
+          "end_ms": 43180
+        },
+        {
+          "word": "half—you",
+          "start_ms": 43880,
+          "end_ms": 43980
+        },
+        {
+          "word": "simply",
+          "start_ms": 43980,
+          "end_ms": 44180
+        },
+        {
+          "word": "paid",
+          "start_ms": 44180,
+          "end_ms": 44500
+        },
+        {
+          "word": "its",
+          "start_ms": 44500,
+          "end_ms": 44660
+        },
+        {
+          "word": "true",
+          "start_ms": 44660,
+          "end_ms": 44980
+        },
+        {
+          "word": "everyday",
+          "start_ms": 44980,
+          "end_ms": 45400
+        },
+        {
+          "word": "value",
+          "start_ms": 45400,
+          "end_ms": 45940
+        },
+        {
+          "word": "while",
+          "start_ms": 45940,
+          "end_ms": 46160
+        },
+        {
+          "word": "feeling",
+          "start_ms": 46160,
+          "end_ms": 46460
+        },
+        {
+          "word": "like",
+          "start_ms": 46460,
+          "end_ms": 46780
+        },
+        {
+          "word": "a",
+          "start_ms": 46780,
+          "end_ms": 46880
+        },
+        {
+          "word": "bargain",
+          "start_ms": 46880,
+          "end_ms": 47000
+        },
+        {
+          "word": "hunter.",
+          "start_ms": 47000,
+          "end_ms": 47380
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Second, watch the tiny print around bundle deals.",
+      "start_ms": 48540,
+      "end_ms": 51080,
+      "words": [
+        {
+          "word": "Second,",
+          "start_ms": 48540,
+          "end_ms": 48940
+        },
+        {
+          "word": "watch",
+          "start_ms": 49220,
+          "end_ms": 49240
+        },
+        {
+          "word": "the",
+          "start_ms": 49240,
+          "end_ms": 49480
+        },
+        {
+          "word": "tiny",
+          "start_ms": 49480,
+          "end_ms": 49660
+        },
+        {
+          "word": "print",
+          "start_ms": 49660,
+          "end_ms": 49940
+        },
+        {
+          "word": "around",
+          "start_ms": 49940,
+          "end_ms": 50220
+        },
+        {
+          "word": "bundle",
+          "start_ms": 50220,
+          "end_ms": 50580
+        },
+        {
+          "word": "deals.",
+          "start_ms": 50580,
+          "end_ms": 51080
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "'Buy one, get the second half price' sounds deliciously close to half off—until you actually divide the total.",
+      "start_ms": 51580,
+      "end_ms": 57340,
+      "words": [
+        {
+          "word": "'Buy",
+          "start_ms": 51580,
+          "end_ms": 51620
+        },
+        {
+          "word": "one,",
+          "start_ms": 51620,
+          "end_ms": 52080
+        },
+        {
+          "word": "get",
+          "start_ms": 52100,
+          "end_ms": 52160
+        },
+        {
+          "word": "the",
+          "start_ms": 52160,
+          "end_ms": 52260
+        },
+        {
+          "word": "second",
+          "start_ms": 52260,
+          "end_ms": 52500
+        },
+        {
+          "word": "half",
+          "start_ms": 52500,
+          "end_ms": 52760
+        },
+        {
+          "word": "price'",
+          "start_ms": 52760,
+          "end_ms": 53240
+        },
+        {
+          "word": "sounds",
+          "start_ms": 53860,
+          "end_ms": 53880
+        },
+        {
+          "word": "deliciously",
+          "start_ms": 53860,
+          "end_ms": 54420
+        },
+        {
+          "word": "close",
+          "start_ms": 54420,
+          "end_ms": 54840
+        },
+        {
+          "word": "to",
+          "start_ms": 54840,
+          "end_ms": 55120
+        },
+        {
+          "word": "half",
+          "start_ms": 55120,
+          "end_ms": 55260
+        },
+        {
+          "word": "off—until",
+          "start_ms": 55510,
+          "end_ms": 56160
+        },
+        {
+          "word": "you",
+          "start_ms": 56160,
+          "end_ms": 56340
+        },
+        {
+          "word": "actually",
+          "start_ms": 56340,
+          "end_ms": 56600
+        },
+        {
+          "word": "divide",
+          "start_ms": 56600,
+          "end_ms": 56900
+        },
+        {
+          "word": "the",
+          "start_ms": 56900,
+          "end_ms": 57080
+        },
+        {
+          "word": "total.",
+          "start_ms": 57080,
+          "end_ms": 57340
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Buying two ten-pound items for fifteen pounds works out to twenty-five percent off overall, not fifty—and only if you genuinely needed two in the first place.",
+      "start_ms": 58040,
+      "end_ms": 66600,
+      "words": [
+        {
+          "word": "Buying",
+          "start_ms": 58040,
+          "end_ms": 58260
+        },
+        {
+          "word": "two",
+          "start_ms": 58260,
+          "end_ms": 58440
+        },
+        {
+          "word": "ten-pound",
+          "start_ms": 58440,
+          "end_ms": 58960
+        },
+        {
+          "word": "items",
+          "start_ms": 58960,
+          "end_ms": 59300
+        },
+        {
+          "word": "for",
+          "start_ms": 59300,
+          "end_ms": 59540
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 59540,
+          "end_ms": 59760
+        },
+        {
+          "word": "pounds",
+          "start_ms": 59760,
+          "end_ms": 60220
+        },
+        {
+          "word": "works",
+          "start_ms": 60220,
+          "end_ms": 60680
+        },
+        {
+          "word": "out",
+          "start_ms": 60680,
+          "end_ms": 60920
+        },
+        {
+          "word": "to",
+          "start_ms": 60920,
+          "end_ms": 61100
+        },
+        {
+          "word": "twenty-five",
+          "start_ms": 61100,
+          "end_ms": 61860
+        },
+        {
+          "word": "percent",
+          "start_ms": 61860,
+          "end_ms": 62180
+        },
+        {
+          "word": "off",
+          "start_ms": 62180,
+          "end_ms": 62340
+        },
+        {
+          "word": "overall,",
+          "start_ms": 62340,
+          "end_ms": 62920
+        },
+        {
+          "word": "not",
+          "start_ms": 62980,
+          "end_ms": 63000
+        },
+        {
+          "word": "fifty—and",
+          "start_ms": 63000,
+          "end_ms": 63900
+        },
+        {
+          "word": "only",
+          "start_ms": 63900,
+          "end_ms": 64260
+        },
+        {
+          "word": "if",
+          "start_ms": 64260,
+          "end_ms": 64420
+        },
+        {
+          "word": "you",
+          "start_ms": 64420,
+          "end_ms": 64540
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 64540,
+          "end_ms": 64980
+        },
+        {
+          "word": "needed",
+          "start_ms": 64980,
+          "end_ms": 65500
+        },
+        {
+          "word": "two",
+          "start_ms": 65500,
+          "end_ms": 65820
+        },
+        {
+          "word": "in",
+          "start_ms": 65820,
+          "end_ms": 66240
+        },
+        {
+          "word": "the",
+          "start_ms": 66240,
+          "end_ms": 66340
+        },
+        {
+          "word": "first",
+          "start_ms": 66340,
+          "end_ms": 66480
+        },
+        {
+          "word": "place.",
+          "start_ms": 66480,
+          "end_ms": 66600
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Third, check the hidden costs trailing behind the sticker.",
+      "start_ms": 67960,
+      "end_ms": 70660,
+      "words": [
+        {
+          "word": "Third,",
+          "start_ms": 67960,
+          "end_ms": 68580
+        },
+        {
+          "word": "check",
+          "start_ms": 68580,
+          "end_ms": 68620
+        },
+        {
+          "word": "the",
+          "start_ms": 68620,
+          "end_ms": 68780
+        },
+        {
+          "word": "hidden",
+          "start_ms": 68780,
+          "end_ms": 68960
+        },
+        {
+          "word": "costs",
+          "start_ms": 68960,
+          "end_ms": 69260
+        },
+        {
+          "word": "trailing",
+          "start_ms": 69260,
+          "end_ms": 69740
+        },
+        {
+          "word": "behind",
+          "start_ms": 69740,
+          "end_ms": 70120
+        },
+        {
+          "word": "the",
+          "start_ms": 70120,
+          "end_ms": 70400
+        },
+        {
+          "word": "sticker.",
+          "start_ms": 70400,
+          "end_ms": 70660
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "A half-price coffee machine that locks you into expensive proprietary pods can cost far more over a single year than a full-price brewer using regular ground beans.",
+      "start_ms": 71420,
+      "end_ms": 81000,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 71420,
+          "end_ms": 71460
+        },
+        {
+          "word": "half-price",
+          "start_ms": 71460,
+          "end_ms": 71900
+        },
+        {
+          "word": "coffee",
+          "start_ms": 71900,
+          "end_ms": 72140
+        },
+        {
+          "word": "machine",
+          "start_ms": 72140,
+          "end_ms": 72560
+        },
+        {
+          "word": "that",
+          "start_ms": 72560,
+          "end_ms": 72720
+        },
+        {
+          "word": "locks",
+          "start_ms": 72720,
+          "end_ms": 72940
+        },
+        {
+          "word": "you",
+          "start_ms": 72940,
+          "end_ms": 73180
+        },
+        {
+          "word": "into",
+          "start_ms": 73180,
+          "end_ms": 73360
+        },
+        {
+          "word": "expensive",
+          "start_ms": 73360,
+          "end_ms": 73820
+        },
+        {
+          "word": "proprietary",
+          "start_ms": 73820,
+          "end_ms": 74340
+        },
+        {
+          "word": "pods",
+          "start_ms": 74340,
+          "end_ms": 74940
+        },
+        {
+          "word": "can",
+          "start_ms": 75380,
+          "end_ms": 75480
+        },
+        {
+          "word": "cost",
+          "start_ms": 75480,
+          "end_ms": 75700
+        },
+        {
+          "word": "far",
+          "start_ms": 75700,
+          "end_ms": 76060
+        },
+        {
+          "word": "more",
+          "start_ms": 76060,
+          "end_ms": 76380
+        },
+        {
+          "word": "over",
+          "start_ms": 76380,
+          "end_ms": 76640
+        },
+        {
+          "word": "a",
+          "start_ms": 76640,
+          "end_ms": 76800
+        },
+        {
+          "word": "single",
+          "start_ms": 76800,
+          "end_ms": 77020
+        },
+        {
+          "word": "year",
+          "start_ms": 77020,
+          "end_ms": 77400
+        },
+        {
+          "word": "than",
+          "start_ms": 77400,
+          "end_ms": 77820
+        },
+        {
+          "word": "a",
+          "start_ms": 77820,
+          "end_ms": 77920
+        },
+        {
+          "word": "full-price",
+          "start_ms": 77920,
+          "end_ms": 78420
+        },
+        {
+          "word": "brewer",
+          "start_ms": 78420,
+          "end_ms": 78660
+        },
+        {
+          "word": "using",
+          "start_ms": 78660,
+          "end_ms": 79100
+        },
+        {
+          "word": "regular",
+          "start_ms": 79100,
+          "end_ms": 79400
+        },
+        {
+          "word": "ground",
+          "start_ms": 79400,
+          "end_ms": 79900
+        },
+        {
+          "word": "beans.",
+          "start_ms": 79900,
+          "end_ms": 81000
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Similarly, a deeply discounted online sweater loses much of its sparkle once steep shipping fees and non-refundable return postage enter the checkout screen.",
+      "start_ms": 81320,
+      "end_ms": 89320,
+      "words": [
+        {
+          "word": "Similarly,",
+          "start_ms": 81320,
+          "end_ms": 81580
+        },
+        {
+          "word": "a",
+          "start_ms": 81700,
+          "end_ms": 81720
+        },
+        {
+          "word": "deeply",
+          "start_ms": 81700,
+          "end_ms": 81940
+        },
+        {
+          "word": "discounted",
+          "start_ms": 81940,
+          "end_ms": 82460
+        },
+        {
+          "word": "online",
+          "start_ms": 82460,
+          "end_ms": 82800
+        },
+        {
+          "word": "sweater",
+          "start_ms": 82800,
+          "end_ms": 83320
+        },
+        {
+          "word": "loses",
+          "start_ms": 83320,
+          "end_ms": 83920
+        },
+        {
+          "word": "much",
+          "start_ms": 83920,
+          "end_ms": 84240
+        },
+        {
+          "word": "of",
+          "start_ms": 84240,
+          "end_ms": 84380
+        },
+        {
+          "word": "its",
+          "start_ms": 84380,
+          "end_ms": 84460
+        },
+        {
+          "word": "sparkle",
+          "start_ms": 84460,
+          "end_ms": 84900
+        },
+        {
+          "word": "once",
+          "start_ms": 84900,
+          "end_ms": 85040
+        },
+        {
+          "word": "steep",
+          "start_ms": 85040,
+          "end_ms": 85380
+        },
+        {
+          "word": "shipping",
+          "start_ms": 85380,
+          "end_ms": 85720
+        },
+        {
+          "word": "fees",
+          "start_ms": 85720,
+          "end_ms": 86020
+        },
+        {
+          "word": "and",
+          "start_ms": 86020,
+          "end_ms": 86220
+        },
+        {
+          "word": "non-refundable",
+          "start_ms": 86220,
+          "end_ms": 87070
+        },
+        {
+          "word": "return",
+          "start_ms": 87260,
+          "end_ms": 87540
+        },
+        {
+          "word": "postage",
+          "start_ms": 87560,
+          "end_ms": 88020
+        },
+        {
+          "word": "enter",
+          "start_ms": 88020,
+          "end_ms": 88620
+        },
+        {
+          "word": "the",
+          "start_ms": 88620,
+          "end_ms": 88820
+        },
+        {
+          "word": "checkout",
+          "start_ms": 88820,
+          "end_ms": 88980
+        },
+        {
+          "word": "screen.",
+          "start_ms": 88980,
+          "end_ms": 89320
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Finally, there is the quietest trap of all: buying things you would never have bought at full price.",
+      "start_ms": 90660,
+      "end_ms": 95480,
+      "words": [
+        {
+          "word": "Finally,",
+          "start_ms": 90660,
+          "end_ms": 91000
+        },
+        {
+          "word": "there",
+          "start_ms": 91260,
+          "end_ms": 91280
+        },
+        {
+          "word": "is",
+          "start_ms": 91260,
+          "end_ms": 91420
+        },
+        {
+          "word": "the",
+          "start_ms": 91420,
+          "end_ms": 91520
+        },
+        {
+          "word": "quietest",
+          "start_ms": 91520,
+          "end_ms": 91960
+        },
+        {
+          "word": "trap",
+          "start_ms": 91960,
+          "end_ms": 92160
+        },
+        {
+          "word": "of",
+          "start_ms": 92160,
+          "end_ms": 92320
+        },
+        {
+          "word": "all:",
+          "start_ms": 92320,
+          "end_ms": 93100
+        },
+        {
+          "word": "buying",
+          "start_ms": 93100,
+          "end_ms": 93140
+        },
+        {
+          "word": "things",
+          "start_ms": 93140,
+          "end_ms": 93400
+        },
+        {
+          "word": "you",
+          "start_ms": 93400,
+          "end_ms": 93640
+        },
+        {
+          "word": "would",
+          "start_ms": 93640,
+          "end_ms": 93740
+        },
+        {
+          "word": "never",
+          "start_ms": 93740,
+          "end_ms": 94060
+        },
+        {
+          "word": "have",
+          "start_ms": 94060,
+          "end_ms": 94320
+        },
+        {
+          "word": "bought",
+          "start_ms": 94320,
+          "end_ms": 94560
+        },
+        {
+          "word": "at",
+          "start_ms": 94560,
+          "end_ms": 94940
+        },
+        {
+          "word": "full",
+          "start_ms": 94940,
+          "end_ms": 95120
+        },
+        {
+          "word": "price.",
+          "start_ms": 95120,
+          "end_ms": 95480
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "If a half-price jar of exotic sauce expires untouched at the back of your fridge, you didn't save five pounds—you spent five pounds on shelf clutter.",
+      "start_ms": 96340,
+      "end_ms": 104170,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 96340,
+          "end_ms": 96380
+        },
+        {
+          "word": "a",
+          "start_ms": 96380,
+          "end_ms": 96400
+        },
+        {
+          "word": "half-price",
+          "start_ms": 96400,
+          "end_ms": 96820
+        },
+        {
+          "word": "jar",
+          "start_ms": 96820,
+          "end_ms": 97040
+        },
+        {
+          "word": "of",
+          "start_ms": 97040,
+          "end_ms": 97220
+        },
+        {
+          "word": "exotic",
+          "start_ms": 97220,
+          "end_ms": 97340
+        },
+        {
+          "word": "sauce",
+          "start_ms": 97340,
+          "end_ms": 97780
+        },
+        {
+          "word": "expires",
+          "start_ms": 97780,
+          "end_ms": 98330
+        },
+        {
+          "word": "untouched",
+          "start_ms": 98450,
+          "end_ms": 98800
+        },
+        {
+          "word": "at",
+          "start_ms": 98800,
+          "end_ms": 99480
+        },
+        {
+          "word": "the",
+          "start_ms": 99480,
+          "end_ms": 99560
+        },
+        {
+          "word": "back",
+          "start_ms": 99560,
+          "end_ms": 99680
+        },
+        {
+          "word": "of",
+          "start_ms": 99680,
+          "end_ms": 99820
+        },
+        {
+          "word": "your",
+          "start_ms": 99820,
+          "end_ms": 99900
+        },
+        {
+          "word": "fridge,",
+          "start_ms": 99900,
+          "end_ms": 100250
+        },
+        {
+          "word": "you",
+          "start_ms": 100760,
+          "end_ms": 100780
+        },
+        {
+          "word": "didn't",
+          "start_ms": 100760,
+          "end_ms": 100940
+        },
+        {
+          "word": "save",
+          "start_ms": 100940,
+          "end_ms": 101120
+        },
+        {
+          "word": "five",
+          "start_ms": 101120,
+          "end_ms": 101380
+        },
+        {
+          "word": "pounds—you",
+          "start_ms": 101380,
+          "end_ms": 102220
+        },
+        {
+          "word": "spent",
+          "start_ms": 102220,
+          "end_ms": 102440
+        },
+        {
+          "word": "five",
+          "start_ms": 102440,
+          "end_ms": 102740
+        },
+        {
+          "word": "pounds",
+          "start_ms": 102740,
+          "end_ms": 103040
+        },
+        {
+          "word": "on",
+          "start_ms": 103040,
+          "end_ms": 103340
+        },
+        {
+          "word": "shelf",
+          "start_ms": 103340,
+          "end_ms": 103520
+        },
+        {
+          "word": "clutter.",
+          "start_ms": 103520,
+          "end_ms": 104170
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Discounts can certainly bring genuine savings when you already planned the purchase, checked unit prices per hundred grams, and counted total ownership cost.",
+      "start_ms": 105100,
+      "end_ms": 112760,
+      "words": [
+        {
+          "word": "Discounts",
+          "start_ms": 105100,
+          "end_ms": 105360
+        },
+        {
+          "word": "can",
+          "start_ms": 105360,
+          "end_ms": 105440
+        },
+        {
+          "word": "certainly",
+          "start_ms": 105440,
+          "end_ms": 105760
+        },
+        {
+          "word": "bring",
+          "start_ms": 105760,
+          "end_ms": 106060
+        },
+        {
+          "word": "genuine",
+          "start_ms": 106060,
+          "end_ms": 106420
+        },
+        {
+          "word": "savings",
+          "start_ms": 106420,
+          "end_ms": 106720
+        },
+        {
+          "word": "when",
+          "start_ms": 106720,
+          "end_ms": 107080
+        },
+        {
+          "word": "you",
+          "start_ms": 107080,
+          "end_ms": 107200
+        },
+        {
+          "word": "already",
+          "start_ms": 107200,
+          "end_ms": 107480
+        },
+        {
+          "word": "planned",
+          "start_ms": 107480,
+          "end_ms": 107820
+        },
+        {
+          "word": "the",
+          "start_ms": 107820,
+          "end_ms": 107940
+        },
+        {
+          "word": "purchase,",
+          "start_ms": 107940,
+          "end_ms": 108440
+        },
+        {
+          "word": "checked",
+          "start_ms": 108720,
+          "end_ms": 108780
+        },
+        {
+          "word": "unit",
+          "start_ms": 108780,
+          "end_ms": 109080
+        },
+        {
+          "word": "prices",
+          "start_ms": 109080,
+          "end_ms": 109440
+        },
+        {
+          "word": "per",
+          "start_ms": 109440,
+          "end_ms": 109760
+        },
+        {
+          "word": "hundred",
+          "start_ms": 109760,
+          "end_ms": 110000
+        },
+        {
+          "word": "grams,",
+          "start_ms": 110000,
+          "end_ms": 110500
+        },
+        {
+          "word": "and",
+          "start_ms": 110840,
+          "end_ms": 110940
+        },
+        {
+          "word": "counted",
+          "start_ms": 110940,
+          "end_ms": 111240
+        },
+        {
+          "word": "total",
+          "start_ms": 111240,
+          "end_ms": 111560
+        },
+        {
+          "word": "ownership",
+          "start_ms": 111560,
+          "end_ms": 111960
+        },
+        {
+          "word": "cost.",
+          "start_ms": 111960,
+          "end_ms": 112760
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Just remember one golden shopping rule: a bargain is never measured by the red percentage on the tag—it is measured by what actually leaves your wallet and gets used.",
+      "start_ms": 113240,
+      "end_ms": 123020,
+      "words": [
+        {
+          "word": "Just",
+          "start_ms": 113240,
+          "end_ms": 113260
+        },
+        {
+          "word": "remember",
+          "start_ms": 113240,
+          "end_ms": 113460
+        },
+        {
+          "word": "one",
+          "start_ms": 113460,
+          "end_ms": 113980
+        },
+        {
+          "word": "golden",
+          "start_ms": 113980,
+          "end_ms": 114540
+        },
+        {
+          "word": "shopping",
+          "start_ms": 114540,
+          "end_ms": 115000
+        },
+        {
+          "word": "rule:",
+          "start_ms": 115000,
+          "end_ms": 115680
+        },
+        {
+          "word": "a",
+          "start_ms": 116140,
+          "end_ms": 116160
+        },
+        {
+          "word": "bargain",
+          "start_ms": 116160,
+          "end_ms": 116380
+        },
+        {
+          "word": "is",
+          "start_ms": 116380,
+          "end_ms": 116740
+        },
+        {
+          "word": "never",
+          "start_ms": 116740,
+          "end_ms": 117040
+        },
+        {
+          "word": "measured",
+          "start_ms": 117040,
+          "end_ms": 117480
+        },
+        {
+          "word": "by",
+          "start_ms": 117480,
+          "end_ms": 117740
+        },
+        {
+          "word": "the",
+          "start_ms": 117740,
+          "end_ms": 117880
+        },
+        {
+          "word": "red",
+          "start_ms": 117880,
+          "end_ms": 118080
+        },
+        {
+          "word": "percentage",
+          "start_ms": 118080,
+          "end_ms": 118520
+        },
+        {
+          "word": "on",
+          "start_ms": 118520,
+          "end_ms": 118820
+        },
+        {
+          "word": "the",
+          "start_ms": 118820,
+          "end_ms": 118940
+        },
+        {
+          "word": "tag—it",
+          "start_ms": 118940,
+          "end_ms": 119700
+        },
+        {
+          "word": "is",
+          "start_ms": 119700,
+          "end_ms": 119780
+        },
+        {
+          "word": "measured",
+          "start_ms": 119780,
+          "end_ms": 120000
+        },
+        {
+          "word": "by",
+          "start_ms": 120000,
+          "end_ms": 120340
+        },
+        {
+          "word": "what",
+          "start_ms": 120340,
+          "end_ms": 120520
+        },
+        {
+          "word": "actually",
+          "start_ms": 120520,
+          "end_ms": 120960
+        },
+        {
+          "word": "leaves",
+          "start_ms": 120960,
+          "end_ms": 121480
+        },
+        {
+          "word": "your",
+          "start_ms": 121480,
+          "end_ms": 121640
+        },
+        {
+          "word": "wallet",
+          "start_ms": 121640,
+          "end_ms": 121940
+        },
+        {
+          "word": "and",
+          "start_ms": 121940,
+          "end_ms": 122300
+        },
+        {
+          "word": "gets",
+          "start_ms": 122300,
+          "end_ms": 122440
+        },
+        {
+          "word": "used.",
+          "start_ms": 122440,
+          "end_ms": 123020
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Walking away from a flashy sale you didn't need is always a hundred percent off.",
+      "start_ms": 123800,
+      "end_ms": 127940,
+      "words": [
+        {
+          "word": "Walking",
+          "start_ms": 123800,
+          "end_ms": 123980
+        },
+        {
+          "word": "away",
+          "start_ms": 124000,
+          "end_ms": 124200
+        },
+        {
+          "word": "from",
+          "start_ms": 124200,
+          "end_ms": 124420
+        },
+        {
+          "word": "a",
+          "start_ms": 124420,
+          "end_ms": 124520
+        },
+        {
+          "word": "flashy",
+          "start_ms": 124520,
+          "end_ms": 124720
+        },
+        {
+          "word": "sale",
+          "start_ms": 124720,
+          "end_ms": 125220
+        },
+        {
+          "word": "you",
+          "start_ms": 125220,
+          "end_ms": 125440
+        },
+        {
+          "word": "didn't",
+          "start_ms": 125440,
+          "end_ms": 125700
+        },
+        {
+          "word": "need",
+          "start_ms": 125700,
+          "end_ms": 125860
+        },
+        {
+          "word": "is",
+          "start_ms": 125860,
+          "end_ms": 126240
+        },
+        {
+          "word": "always",
+          "start_ms": 126240,
+          "end_ms": 126600
+        },
+        {
+          "word": "a",
+          "start_ms": 126600,
+          "end_ms": 127000
+        },
+        {
+          "word": "hundred",
+          "start_ms": 127000,
+          "end_ms": 127300
+        },
+        {
+          "word": "percent",
+          "start_ms": 127300,
+          "end_ms": 127640
+        },
+        {
+          "word": "off.",
+          "start_ms": 127640,
+          "end_ms": 127940
+        }
+      ]
+    }
+  ]
+}

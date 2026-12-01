@@ -1,0 +1,1548 @@
+{
+  "article_id": "C09-10",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "376e9fe5656c11c1f4255d1f600ce1543f239cd52b0aeda3702dbb781f86d1d9",
+  "duration_ms": 109830,
+  "input_lufs": -19.74,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 13,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Man Who Covered His Ears",
+      "start_ms": 180,
+      "end_ms": 1800,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 180,
+          "end_ms": 260
+        },
+        {
+          "word": "Man",
+          "start_ms": 260,
+          "end_ms": 500
+        },
+        {
+          "word": "Who",
+          "start_ms": 500,
+          "end_ms": 840
+        },
+        {
+          "word": "Covered",
+          "start_ms": 840,
+          "end_ms": 1180
+        },
+        {
+          "word": "His",
+          "start_ms": 1180,
+          "end_ms": 1380
+        },
+        {
+          "word": "Ears",
+          "start_ms": 1380,
+          "end_ms": 1800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In Master Lü's Spring and Autumn Annals, inside a chapter about knowing yourself, appears one of the shortest, sharpest portraits of self-deception ever written.",
+      "start_ms": 3140,
+      "end_ms": 13660,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 3140,
+          "end_ms": 3240
+        },
+        {
+          "word": "Master",
+          "start_ms": 3240,
+          "end_ms": 3440
+        },
+        {
+          "word": "Lü's",
+          "start_ms": 3440,
+          "end_ms": 4020
+        },
+        {
+          "word": "Spring",
+          "start_ms": 4020,
+          "end_ms": 4260
+        },
+        {
+          "word": "and",
+          "start_ms": 4260,
+          "end_ms": 4620
+        },
+        {
+          "word": "Autumn",
+          "start_ms": 4620,
+          "end_ms": 4880
+        },
+        {
+          "word": "Annals,",
+          "start_ms": 4880,
+          "end_ms": 5530
+        },
+        {
+          "word": "inside",
+          "start_ms": 6040,
+          "end_ms": 6060
+        },
+        {
+          "word": "a",
+          "start_ms": 6040,
+          "end_ms": 6220
+        },
+        {
+          "word": "chapter",
+          "start_ms": 6220,
+          "end_ms": 6480
+        },
+        {
+          "word": "about",
+          "start_ms": 6480,
+          "end_ms": 6760
+        },
+        {
+          "word": "knowing",
+          "start_ms": 6760,
+          "end_ms": 7040
+        },
+        {
+          "word": "yourself,",
+          "start_ms": 7040,
+          "end_ms": 7700
+        },
+        {
+          "word": "appears",
+          "start_ms": 8420,
+          "end_ms": 8520
+        },
+        {
+          "word": "one",
+          "start_ms": 8520,
+          "end_ms": 8840
+        },
+        {
+          "word": "of",
+          "start_ms": 8840,
+          "end_ms": 8940
+        },
+        {
+          "word": "the",
+          "start_ms": 8940,
+          "end_ms": 9000
+        },
+        {
+          "word": "shortest,",
+          "start_ms": 9000,
+          "end_ms": 9250
+        },
+        {
+          "word": "sharpest",
+          "start_ms": 9300,
+          "end_ms": 10380
+        },
+        {
+          "word": "portraits",
+          "start_ms": 10380,
+          "end_ms": 10620
+        },
+        {
+          "word": "of",
+          "start_ms": 10620,
+          "end_ms": 11100
+        },
+        {
+          "word": "self-deception",
+          "start_ms": 11100,
+          "end_ms": 11900
+        },
+        {
+          "word": "ever",
+          "start_ms": 11900,
+          "end_ms": 12380
+        },
+        {
+          "word": "written.",
+          "start_ms": 12380,
+          "end_ms": 13660
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "After a wealthy noble family falls from power, a thief slips into their abandoned courtyard and spots a grand bronze bell—far too heavy to hoist onto his back and carry off whole.",
+      "start_ms": 13660,
+      "end_ms": 24420,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 13660,
+          "end_ms": 13720
+        },
+        {
+          "word": "a",
+          "start_ms": 13720,
+          "end_ms": 13860
+        },
+        {
+          "word": "wealthy",
+          "start_ms": 13860,
+          "end_ms": 14120
+        },
+        {
+          "word": "noble",
+          "start_ms": 14120,
+          "end_ms": 14420
+        },
+        {
+          "word": "family",
+          "start_ms": 14420,
+          "end_ms": 14800
+        },
+        {
+          "word": "falls",
+          "start_ms": 14800,
+          "end_ms": 15220
+        },
+        {
+          "word": "from",
+          "start_ms": 15220,
+          "end_ms": 15460
+        },
+        {
+          "word": "power,",
+          "start_ms": 15460,
+          "end_ms": 15920
+        },
+        {
+          "word": "a",
+          "start_ms": 16200,
+          "end_ms": 16400
+        },
+        {
+          "word": "thief",
+          "start_ms": 16460,
+          "end_ms": 16560
+        },
+        {
+          "word": "slips",
+          "start_ms": 16560,
+          "end_ms": 17020
+        },
+        {
+          "word": "into",
+          "start_ms": 17020,
+          "end_ms": 17440
+        },
+        {
+          "word": "their",
+          "start_ms": 17440,
+          "end_ms": 17660
+        },
+        {
+          "word": "abandoned",
+          "start_ms": 17660,
+          "end_ms": 18000
+        },
+        {
+          "word": "courtyard",
+          "start_ms": 18000,
+          "end_ms": 18400
+        },
+        {
+          "word": "and",
+          "start_ms": 18400,
+          "end_ms": 19220
+        },
+        {
+          "word": "spots",
+          "start_ms": 19300,
+          "end_ms": 19400
+        },
+        {
+          "word": "a",
+          "start_ms": 19400,
+          "end_ms": 19800
+        },
+        {
+          "word": "grand",
+          "start_ms": 19800,
+          "end_ms": 20080
+        },
+        {
+          "word": "bronze",
+          "start_ms": 20080,
+          "end_ms": 20680
+        },
+        {
+          "word": "bell—far",
+          "start_ms": 20680,
+          "end_ms": 21740
+        },
+        {
+          "word": "too",
+          "start_ms": 21740,
+          "end_ms": 21960
+        },
+        {
+          "word": "heavy",
+          "start_ms": 21960,
+          "end_ms": 22200
+        },
+        {
+          "word": "to",
+          "start_ms": 22200,
+          "end_ms": 22360
+        },
+        {
+          "word": "hoist",
+          "start_ms": 22360,
+          "end_ms": 22640
+        },
+        {
+          "word": "onto",
+          "start_ms": 22640,
+          "end_ms": 22820
+        },
+        {
+          "word": "his",
+          "start_ms": 22820,
+          "end_ms": 23100
+        },
+        {
+          "word": "back",
+          "start_ms": 23100,
+          "end_ms": 23340
+        },
+        {
+          "word": "and",
+          "start_ms": 23340,
+          "end_ms": 23580
+        },
+        {
+          "word": "carry",
+          "start_ms": 23580,
+          "end_ms": 23800
+        },
+        {
+          "word": "off",
+          "start_ms": 23800,
+          "end_ms": 24040
+        },
+        {
+          "word": "whole.",
+          "start_ms": 24040,
+          "end_ms": 24420
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Determined to haul the valuable metal away in pieces, he grabs a heavy iron hammer and swings it straight down onto the bronze.",
+      "start_ms": 25240,
+      "end_ms": 32640,
+      "words": [
+        {
+          "word": "Determined",
+          "start_ms": 25240,
+          "end_ms": 25520
+        },
+        {
+          "word": "to",
+          "start_ms": 25520,
+          "end_ms": 25840
+        },
+        {
+          "word": "haul",
+          "start_ms": 25840,
+          "end_ms": 26040
+        },
+        {
+          "word": "the",
+          "start_ms": 26040,
+          "end_ms": 26280
+        },
+        {
+          "word": "valuable",
+          "start_ms": 26280,
+          "end_ms": 26600
+        },
+        {
+          "word": "metal",
+          "start_ms": 26600,
+          "end_ms": 26900
+        },
+        {
+          "word": "away",
+          "start_ms": 26900,
+          "end_ms": 27220
+        },
+        {
+          "word": "in",
+          "start_ms": 27220,
+          "end_ms": 27400
+        },
+        {
+          "word": "pieces,",
+          "start_ms": 27400,
+          "end_ms": 27620
+        },
+        {
+          "word": "he",
+          "start_ms": 27620,
+          "end_ms": 28400
+        },
+        {
+          "word": "grabs",
+          "start_ms": 28480,
+          "end_ms": 28620
+        },
+        {
+          "word": "a",
+          "start_ms": 28620,
+          "end_ms": 28640
+        },
+        {
+          "word": "heavy",
+          "start_ms": 28620,
+          "end_ms": 29200
+        },
+        {
+          "word": "iron",
+          "start_ms": 29200,
+          "end_ms": 29660
+        },
+        {
+          "word": "hammer",
+          "start_ms": 29660,
+          "end_ms": 29940
+        },
+        {
+          "word": "and",
+          "start_ms": 29940,
+          "end_ms": 30520
+        },
+        {
+          "word": "swings",
+          "start_ms": 30520,
+          "end_ms": 30780
+        },
+        {
+          "word": "it",
+          "start_ms": 30780,
+          "end_ms": 31080
+        },
+        {
+          "word": "straight",
+          "start_ms": 31080,
+          "end_ms": 31380
+        },
+        {
+          "word": "down",
+          "start_ms": 31380,
+          "end_ms": 31800
+        },
+        {
+          "word": "onto",
+          "start_ms": 31800,
+          "end_ms": 32120
+        },
+        {
+          "word": "the",
+          "start_ms": 32120,
+          "end_ms": 32340
+        },
+        {
+          "word": "bronze.",
+          "start_ms": 32340,
+          "end_ms": 32640
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Bong!",
+      "start_ms": 33480,
+      "end_ms": 34660,
+      "words": [
+        {
+          "word": "Bong!",
+          "start_ms": 33480,
+          "end_ms": 34660
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "A deep, booming clang rolls across the yard.",
+      "start_ms": 35220,
+      "end_ms": 38520,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 35220,
+          "end_ms": 35300
+        },
+        {
+          "word": "deep,",
+          "start_ms": 35300,
+          "end_ms": 35700
+        },
+        {
+          "word": "booming",
+          "start_ms": 36320,
+          "end_ms": 36360
+        },
+        {
+          "word": "clang",
+          "start_ms": 36360,
+          "end_ms": 36860
+        },
+        {
+          "word": "rolls",
+          "start_ms": 36860,
+          "end_ms": 37240
+        },
+        {
+          "word": "across",
+          "start_ms": 37240,
+          "end_ms": 37840
+        },
+        {
+          "word": "the",
+          "start_ms": 37840,
+          "end_ms": 38100
+        },
+        {
+          "word": "yard.",
+          "start_ms": 38100,
+          "end_ms": 38520
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Terrified that the thunderous ring will alert half the neighbourhood, the thief reacts instantly: he slaps both hands tightly over his own ears.",
+      "start_ms": 39320,
+      "end_ms": 47240,
+      "words": [
+        {
+          "word": "Terrified",
+          "start_ms": 39320,
+          "end_ms": 39780
+        },
+        {
+          "word": "that",
+          "start_ms": 39780,
+          "end_ms": 39960
+        },
+        {
+          "word": "the",
+          "start_ms": 39960,
+          "end_ms": 40060
+        },
+        {
+          "word": "thunderous",
+          "start_ms": 40220,
+          "end_ms": 40640
+        },
+        {
+          "word": "ring",
+          "start_ms": 40640,
+          "end_ms": 40780
+        },
+        {
+          "word": "will",
+          "start_ms": 40780,
+          "end_ms": 41000
+        },
+        {
+          "word": "alert",
+          "start_ms": 41000,
+          "end_ms": 41300
+        },
+        {
+          "word": "half",
+          "start_ms": 41300,
+          "end_ms": 41620
+        },
+        {
+          "word": "the",
+          "start_ms": 41620,
+          "end_ms": 41840
+        },
+        {
+          "word": "neighbourhood,",
+          "start_ms": 41840,
+          "end_ms": 42420
+        },
+        {
+          "word": "the",
+          "start_ms": 42660,
+          "end_ms": 42740
+        },
+        {
+          "word": "thief",
+          "start_ms": 42760,
+          "end_ms": 42860
+        },
+        {
+          "word": "reacts",
+          "start_ms": 42860,
+          "end_ms": 43280
+        },
+        {
+          "word": "instantly:",
+          "start_ms": 43280,
+          "end_ms": 44040
+        },
+        {
+          "word": "he",
+          "start_ms": 44500,
+          "end_ms": 44540
+        },
+        {
+          "word": "slaps",
+          "start_ms": 44540,
+          "end_ms": 44880
+        },
+        {
+          "word": "both",
+          "start_ms": 44880,
+          "end_ms": 45040
+        },
+        {
+          "word": "hands",
+          "start_ms": 45040,
+          "end_ms": 45320
+        },
+        {
+          "word": "tightly",
+          "start_ms": 45320,
+          "end_ms": 45680
+        },
+        {
+          "word": "over",
+          "start_ms": 45680,
+          "end_ms": 46220
+        },
+        {
+          "word": "his",
+          "start_ms": 46220,
+          "end_ms": 46380
+        },
+        {
+          "word": "own",
+          "start_ms": 46380,
+          "end_ms": 46540
+        },
+        {
+          "word": "ears.",
+          "start_ms": 46540,
+          "end_ms": 47240
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "The ancient writer pauses right there with quiet amusement.",
+      "start_ms": 48160,
+      "end_ms": 51400,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 48160,
+          "end_ms": 48180
+        },
+        {
+          "word": "ancient",
+          "start_ms": 48180,
+          "end_ms": 48400
+        },
+        {
+          "word": "writer",
+          "start_ms": 48400,
+          "end_ms": 48720
+        },
+        {
+          "word": "pauses",
+          "start_ms": 48720,
+          "end_ms": 49220
+        },
+        {
+          "word": "right",
+          "start_ms": 49220,
+          "end_ms": 49700
+        },
+        {
+          "word": "there",
+          "start_ms": 49700,
+          "end_ms": 49960
+        },
+        {
+          "word": "with",
+          "start_ms": 49960,
+          "end_ms": 50220
+        },
+        {
+          "word": "quiet",
+          "start_ms": 50220,
+          "end_ms": 50600
+        },
+        {
+          "word": "amusement.",
+          "start_ms": 50600,
+          "end_ms": 51400
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Covering his ears did, of course, soften the noise for him—which was all the comfort he wanted—while doing absolutely nothing to stop every neighbour down the street from hearing the bell ring loud and clear.",
+      "start_ms": 52080,
+      "end_ms": 63730,
+      "words": [
+        {
+          "word": "Covering",
+          "start_ms": 52080,
+          "end_ms": 52380
+        },
+        {
+          "word": "his",
+          "start_ms": 52380,
+          "end_ms": 52500
+        },
+        {
+          "word": "ears",
+          "start_ms": 52500,
+          "end_ms": 52720
+        },
+        {
+          "word": "did,",
+          "start_ms": 52720,
+          "end_ms": 53320
+        },
+        {
+          "word": "of",
+          "start_ms": 53360,
+          "end_ms": 53380
+        },
+        {
+          "word": "course,",
+          "start_ms": 53360,
+          "end_ms": 53940
+        },
+        {
+          "word": "soften",
+          "start_ms": 54040,
+          "end_ms": 54180
+        },
+        {
+          "word": "the",
+          "start_ms": 54180,
+          "end_ms": 54280
+        },
+        {
+          "word": "noise",
+          "start_ms": 54280,
+          "end_ms": 54480
+        },
+        {
+          "word": "for",
+          "start_ms": 54480,
+          "end_ms": 54740
+        },
+        {
+          "word": "him—which",
+          "start_ms": 54740,
+          "end_ms": 55620
+        },
+        {
+          "word": "was",
+          "start_ms": 55620,
+          "end_ms": 55780
+        },
+        {
+          "word": "all",
+          "start_ms": 55780,
+          "end_ms": 56040
+        },
+        {
+          "word": "the",
+          "start_ms": 56040,
+          "end_ms": 56180
+        },
+        {
+          "word": "comfort",
+          "start_ms": 56180,
+          "end_ms": 56400
+        },
+        {
+          "word": "he",
+          "start_ms": 56400,
+          "end_ms": 56600
+        },
+        {
+          "word": "wanted—while",
+          "start_ms": 57600,
+          "end_ms": 57700
+        },
+        {
+          "word": "doing",
+          "start_ms": 57700,
+          "end_ms": 57940
+        },
+        {
+          "word": "absolutely",
+          "start_ms": 57940,
+          "end_ms": 58340
+        },
+        {
+          "word": "nothing",
+          "start_ms": 58340,
+          "end_ms": 59060
+        },
+        {
+          "word": "to",
+          "start_ms": 59060,
+          "end_ms": 59380
+        },
+        {
+          "word": "stop",
+          "start_ms": 59480,
+          "end_ms": 59580
+        },
+        {
+          "word": "every",
+          "start_ms": 59580,
+          "end_ms": 59980
+        },
+        {
+          "word": "neighbour",
+          "start_ms": 59980,
+          "end_ms": 60240
+        },
+        {
+          "word": "down",
+          "start_ms": 60240,
+          "end_ms": 60560
+        },
+        {
+          "word": "the",
+          "start_ms": 60560,
+          "end_ms": 60740
+        },
+        {
+          "word": "street",
+          "start_ms": 60740,
+          "end_ms": 61000
+        },
+        {
+          "word": "from",
+          "start_ms": 61000,
+          "end_ms": 61300
+        },
+        {
+          "word": "hearing",
+          "start_ms": 61300,
+          "end_ms": 61660
+        },
+        {
+          "word": "the",
+          "start_ms": 61660,
+          "end_ms": 61860
+        },
+        {
+          "word": "bell",
+          "start_ms": 61860,
+          "end_ms": 62080
+        },
+        {
+          "word": "ring",
+          "start_ms": 62080,
+          "end_ms": 62260
+        },
+        {
+          "word": "loud",
+          "start_ms": 62260,
+          "end_ms": 62580
+        },
+        {
+          "word": "and",
+          "start_ms": 62580,
+          "end_ms": 62980
+        },
+        {
+          "word": "clear.",
+          "start_ms": 62980,
+          "end_ms": 63730
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "In that split second, his own panic convinced him that silence inside his head meant silence across the entire street.",
+      "start_ms": 64260,
+      "end_ms": 71580,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 64260,
+          "end_ms": 64280
+        },
+        {
+          "word": "that",
+          "start_ms": 64260,
+          "end_ms": 64420
+        },
+        {
+          "word": "split",
+          "start_ms": 64420,
+          "end_ms": 64720
+        },
+        {
+          "word": "second,",
+          "start_ms": 64720,
+          "end_ms": 65470
+        },
+        {
+          "word": "his",
+          "start_ms": 65720,
+          "end_ms": 65740
+        },
+        {
+          "word": "own",
+          "start_ms": 65740,
+          "end_ms": 65980
+        },
+        {
+          "word": "panic",
+          "start_ms": 65980,
+          "end_ms": 66280
+        },
+        {
+          "word": "convinced",
+          "start_ms": 66280,
+          "end_ms": 66720
+        },
+        {
+          "word": "him",
+          "start_ms": 66720,
+          "end_ms": 67120
+        },
+        {
+          "word": "that",
+          "start_ms": 67120,
+          "end_ms": 67400
+        },
+        {
+          "word": "silence",
+          "start_ms": 67400,
+          "end_ms": 67760
+        },
+        {
+          "word": "inside",
+          "start_ms": 67760,
+          "end_ms": 68260
+        },
+        {
+          "word": "his",
+          "start_ms": 68260,
+          "end_ms": 68720
+        },
+        {
+          "word": "head",
+          "start_ms": 68720,
+          "end_ms": 68980
+        },
+        {
+          "word": "meant",
+          "start_ms": 68980,
+          "end_ms": 69560
+        },
+        {
+          "word": "silence",
+          "start_ms": 69560,
+          "end_ms": 70120
+        },
+        {
+          "word": "across",
+          "start_ms": 70120,
+          "end_ms": 70540
+        },
+        {
+          "word": "the",
+          "start_ms": 70540,
+          "end_ms": 70860
+        },
+        {
+          "word": "entire",
+          "start_ms": 70860,
+          "end_ms": 70960
+        },
+        {
+          "word": "street.",
+          "start_ms": 70960,
+          "end_ms": 71580
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "We laugh because the mistake looks cartoonishly obvious when someone uses two bare hands against a giant bronze bell.",
+      "start_ms": 72720,
+      "end_ms": 78980,
+      "words": [
+        {
+          "word": "We",
+          "start_ms": 72720,
+          "end_ms": 72820
+        },
+        {
+          "word": "laugh",
+          "start_ms": 72820,
+          "end_ms": 73060
+        },
+        {
+          "word": "because",
+          "start_ms": 73060,
+          "end_ms": 73540
+        },
+        {
+          "word": "the",
+          "start_ms": 73540,
+          "end_ms": 73840
+        },
+        {
+          "word": "mistake",
+          "start_ms": 73840,
+          "end_ms": 74120
+        },
+        {
+          "word": "looks",
+          "start_ms": 74120,
+          "end_ms": 74420
+        },
+        {
+          "word": "cartoonishly",
+          "start_ms": 74420,
+          "end_ms": 75180
+        },
+        {
+          "word": "obvious",
+          "start_ms": 75180,
+          "end_ms": 75700
+        },
+        {
+          "word": "when",
+          "start_ms": 75700,
+          "end_ms": 76120
+        },
+        {
+          "word": "someone",
+          "start_ms": 76120,
+          "end_ms": 76340
+        },
+        {
+          "word": "uses",
+          "start_ms": 76340,
+          "end_ms": 76620
+        },
+        {
+          "word": "two",
+          "start_ms": 76820,
+          "end_ms": 76920
+        },
+        {
+          "word": "bare",
+          "start_ms": 76920,
+          "end_ms": 77160
+        },
+        {
+          "word": "hands",
+          "start_ms": 77160,
+          "end_ms": 77460
+        },
+        {
+          "word": "against",
+          "start_ms": 77460,
+          "end_ms": 77700
+        },
+        {
+          "word": "a",
+          "start_ms": 77700,
+          "end_ms": 77980
+        },
+        {
+          "word": "giant",
+          "start_ms": 77980,
+          "end_ms": 78300
+        },
+        {
+          "word": "bronze",
+          "start_ms": 78300,
+          "end_ms": 78540
+        },
+        {
+          "word": "bell.",
+          "start_ms": 78540,
+          "end_ms": 78980
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Yet the exact same habit hides in far subtler clothes every day: ignoring a warning light on a car dashboard, avoiding an overdue bank statement, or brushing off honest criticism from a friend because we would rather not hear it.",
+      "start_ms": 80060,
+      "end_ms": 93060,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 80060,
+          "end_ms": 80160
+        },
+        {
+          "word": "the",
+          "start_ms": 80160,
+          "end_ms": 80320
+        },
+        {
+          "word": "exact",
+          "start_ms": 80320,
+          "end_ms": 80540
+        },
+        {
+          "word": "same",
+          "start_ms": 80540,
+          "end_ms": 80900
+        },
+        {
+          "word": "habit",
+          "start_ms": 80900,
+          "end_ms": 81240
+        },
+        {
+          "word": "hides",
+          "start_ms": 81240,
+          "end_ms": 81560
+        },
+        {
+          "word": "in",
+          "start_ms": 81560,
+          "end_ms": 81820
+        },
+        {
+          "word": "far",
+          "start_ms": 81820,
+          "end_ms": 82080
+        },
+        {
+          "word": "subtler",
+          "start_ms": 82080,
+          "end_ms": 82560
+        },
+        {
+          "word": "clothes",
+          "start_ms": 82560,
+          "end_ms": 82820
+        },
+        {
+          "word": "every",
+          "start_ms": 82820,
+          "end_ms": 83220
+        },
+        {
+          "word": "day:",
+          "start_ms": 83220,
+          "end_ms": 83660
+        },
+        {
+          "word": "ignoring",
+          "start_ms": 84260,
+          "end_ms": 84480
+        },
+        {
+          "word": "a",
+          "start_ms": 84480,
+          "end_ms": 84780
+        },
+        {
+          "word": "warning",
+          "start_ms": 84780,
+          "end_ms": 85060
+        },
+        {
+          "word": "light",
+          "start_ms": 85060,
+          "end_ms": 85320
+        },
+        {
+          "word": "on",
+          "start_ms": 85320,
+          "end_ms": 85480
+        },
+        {
+          "word": "a",
+          "start_ms": 85480,
+          "end_ms": 85580
+        },
+        {
+          "word": "car",
+          "start_ms": 85580,
+          "end_ms": 85700
+        },
+        {
+          "word": "dashboard,",
+          "start_ms": 85700,
+          "end_ms": 86350
+        },
+        {
+          "word": "avoiding",
+          "start_ms": 86800,
+          "end_ms": 87120
+        },
+        {
+          "word": "an",
+          "start_ms": 87120,
+          "end_ms": 87300
+        },
+        {
+          "word": "overdue",
+          "start_ms": 87500,
+          "end_ms": 87660
+        },
+        {
+          "word": "bank",
+          "start_ms": 87660,
+          "end_ms": 87940
+        },
+        {
+          "word": "statement,",
+          "start_ms": 87940,
+          "end_ms": 88520
+        },
+        {
+          "word": "or",
+          "start_ms": 89020,
+          "end_ms": 89040
+        },
+        {
+          "word": "brushing",
+          "start_ms": 89020,
+          "end_ms": 89240
+        },
+        {
+          "word": "off",
+          "start_ms": 89240,
+          "end_ms": 89560
+        },
+        {
+          "word": "honest",
+          "start_ms": 89560,
+          "end_ms": 89900
+        },
+        {
+          "word": "criticism",
+          "start_ms": 89900,
+          "end_ms": 90420
+        },
+        {
+          "word": "from",
+          "start_ms": 90420,
+          "end_ms": 90700
+        },
+        {
+          "word": "a",
+          "start_ms": 90700,
+          "end_ms": 90780
+        },
+        {
+          "word": "friend",
+          "start_ms": 90780,
+          "end_ms": 91040
+        },
+        {
+          "word": "because",
+          "start_ms": 91040,
+          "end_ms": 91660
+        },
+        {
+          "word": "we",
+          "start_ms": 91660,
+          "end_ms": 91880
+        },
+        {
+          "word": "would",
+          "start_ms": 91880,
+          "end_ms": 92000
+        },
+        {
+          "word": "rather",
+          "start_ms": 92000,
+          "end_ms": 92220
+        },
+        {
+          "word": "not",
+          "start_ms": 92220,
+          "end_ms": 92620
+        },
+        {
+          "word": "hear",
+          "start_ms": 92620,
+          "end_ms": 92900
+        },
+        {
+          "word": "it.",
+          "start_ms": 92900,
+          "end_ms": 93060
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Two thousand years later, 'covering one's ears to steal a bell' still captures a simple, uncomfortable truth: shutting out a warning never changes the facts—it only guarantees you will be the last person in the room to hear what everyone else already knows.",
+      "start_ms": 94340,
+      "end_ms": 109300,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 94340,
+          "end_ms": 94360
+        },
+        {
+          "word": "thousand",
+          "start_ms": 94340,
+          "end_ms": 94680
+        },
+        {
+          "word": "years",
+          "start_ms": 94680,
+          "end_ms": 94880
+        },
+        {
+          "word": "later,",
+          "start_ms": 94880,
+          "end_ms": 95380
+        },
+        {
+          "word": "'covering",
+          "start_ms": 95800,
+          "end_ms": 96080
+        },
+        {
+          "word": "one's",
+          "start_ms": 96080,
+          "end_ms": 96400
+        },
+        {
+          "word": "ears",
+          "start_ms": 96400,
+          "end_ms": 96600
+        },
+        {
+          "word": "to",
+          "start_ms": 96600,
+          "end_ms": 97000
+        },
+        {
+          "word": "steal",
+          "start_ms": 97000,
+          "end_ms": 97240
+        },
+        {
+          "word": "a",
+          "start_ms": 97240,
+          "end_ms": 97560
+        },
+        {
+          "word": "bell'",
+          "start_ms": 97560,
+          "end_ms": 97920
+        },
+        {
+          "word": "still",
+          "start_ms": 98300,
+          "end_ms": 98460
+        },
+        {
+          "word": "captures",
+          "start_ms": 98460,
+          "end_ms": 98800
+        },
+        {
+          "word": "a",
+          "start_ms": 98800,
+          "end_ms": 99080
+        },
+        {
+          "word": "simple,",
+          "start_ms": 99080,
+          "end_ms": 99720
+        },
+        {
+          "word": "uncomfortable",
+          "start_ms": 99900,
+          "end_ms": 100180
+        },
+        {
+          "word": "truth:",
+          "start_ms": 100180,
+          "end_ms": 101440
+        },
+        {
+          "word": "shutting",
+          "start_ms": 101440,
+          "end_ms": 101520
+        },
+        {
+          "word": "out",
+          "start_ms": 101520,
+          "end_ms": 101780
+        },
+        {
+          "word": "a",
+          "start_ms": 101780,
+          "end_ms": 101860
+        },
+        {
+          "word": "warning",
+          "start_ms": 101860,
+          "end_ms": 102160
+        },
+        {
+          "word": "never",
+          "start_ms": 102160,
+          "end_ms": 102720
+        },
+        {
+          "word": "changes",
+          "start_ms": 102720,
+          "end_ms": 103140
+        },
+        {
+          "word": "the",
+          "start_ms": 103140,
+          "end_ms": 103360
+        },
+        {
+          "word": "facts—it",
+          "start_ms": 103360,
+          "end_ms": 104260
+        },
+        {
+          "word": "only",
+          "start_ms": 104260,
+          "end_ms": 104460
+        },
+        {
+          "word": "guarantees",
+          "start_ms": 104460,
+          "end_ms": 105060
+        },
+        {
+          "word": "you",
+          "start_ms": 105060,
+          "end_ms": 105560
+        },
+        {
+          "word": "will",
+          "start_ms": 105560,
+          "end_ms": 105680
+        },
+        {
+          "word": "be",
+          "start_ms": 105680,
+          "end_ms": 105800
+        },
+        {
+          "word": "the",
+          "start_ms": 105800,
+          "end_ms": 105900
+        },
+        {
+          "word": "last",
+          "start_ms": 105900,
+          "end_ms": 106100
+        },
+        {
+          "word": "person",
+          "start_ms": 106100,
+          "end_ms": 106400
+        },
+        {
+          "word": "in",
+          "start_ms": 106400,
+          "end_ms": 106680
+        },
+        {
+          "word": "the",
+          "start_ms": 106680,
+          "end_ms": 106760
+        },
+        {
+          "word": "room",
+          "start_ms": 106760,
+          "end_ms": 106940
+        },
+        {
+          "word": "to",
+          "start_ms": 106940,
+          "end_ms": 107480
+        },
+        {
+          "word": "hear",
+          "start_ms": 107600,
+          "end_ms": 107700
+        },
+        {
+          "word": "what",
+          "start_ms": 107700,
+          "end_ms": 107840
+        },
+        {
+          "word": "everyone",
+          "start_ms": 107840,
+          "end_ms": 108160
+        },
+        {
+          "word": "else",
+          "start_ms": 108160,
+          "end_ms": 108440
+        },
+        {
+          "word": "already",
+          "start_ms": 108440,
+          "end_ms": 109000
+        },
+        {
+          "word": "knows.",
+          "start_ms": 109000,
+          "end_ms": 109300
+        }
+      ]
+    }
+  ]
+}

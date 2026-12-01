@@ -1,0 +1,1906 @@
+{
+  "article_id": "C01-01",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "07f3a52b6034893efa716b5e2183c3ac605af945f47af197da3605a67c751b19",
+  "duration_ms": 113740,
+  "input_lufs": -18.94,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "voice_key": "B",
+  "voice_label": "音色 B · NPR/BBC 纪录片女声 (Aoede)",
+  "tier_label": "简单档 (D1-D3 · 日常叙事)",
+  "title_zh": "姚明的篮球日常",
+  "align_model": "base.en",
+  "sentence_count": 22,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Yao Ming: More Than Height",
+      "start_ms": 180,
+      "end_ms": 1960,
+      "words": [
+        {
+          "word": "Yao",
+          "start_ms": 180,
+          "end_ms": 200
+        },
+        {
+          "word": "Ming:",
+          "start_ms": 200,
+          "end_ms": 1300
+        },
+        {
+          "word": "More",
+          "start_ms": 1300,
+          "end_ms": 1440
+        },
+        {
+          "word": "Than",
+          "start_ms": 1440,
+          "end_ms": 1700
+        },
+        {
+          "word": "Height",
+          "start_ms": 1700,
+          "end_ms": 1960
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "In Houston, no Rockets player will ever wear the number eleven again.",
+      "start_ms": 3200,
+      "end_ms": 7750,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 3200,
+          "end_ms": 3300
+        },
+        {
+          "word": "Houston,",
+          "start_ms": 3300,
+          "end_ms": 3880
+        },
+        {
+          "word": "no",
+          "start_ms": 4460,
+          "end_ms": 4480
+        },
+        {
+          "word": "Rockets",
+          "start_ms": 4460,
+          "end_ms": 4840
+        },
+        {
+          "word": "player",
+          "start_ms": 4880,
+          "end_ms": 5180
+        },
+        {
+          "word": "will",
+          "start_ms": 5180,
+          "end_ms": 5440
+        },
+        {
+          "word": "ever",
+          "start_ms": 5440,
+          "end_ms": 5800
+        },
+        {
+          "word": "wear",
+          "start_ms": 5800,
+          "end_ms": 6060
+        },
+        {
+          "word": "the",
+          "start_ms": 6060,
+          "end_ms": 6260
+        },
+        {
+          "word": "number",
+          "start_ms": 6260,
+          "end_ms": 6520
+        },
+        {
+          "word": "eleven",
+          "start_ms": 6520,
+          "end_ms": 7000
+        },
+        {
+          "word": "again.",
+          "start_ms": 7000,
+          "end_ms": 7750
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "That jersey hangs above the court, retired in honour of Yao Ming.",
+      "start_ms": 8420,
+      "end_ms": 12000,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 8420,
+          "end_ms": 8440
+        },
+        {
+          "word": "jersey",
+          "start_ms": 8420,
+          "end_ms": 8640
+        },
+        {
+          "word": "hangs",
+          "start_ms": 8640,
+          "end_ms": 9140
+        },
+        {
+          "word": "above",
+          "start_ms": 9140,
+          "end_ms": 9420
+        },
+        {
+          "word": "the",
+          "start_ms": 9420,
+          "end_ms": 9580
+        },
+        {
+          "word": "court,",
+          "start_ms": 9580,
+          "end_ms": 10280
+        },
+        {
+          "word": "retired",
+          "start_ms": 10380,
+          "end_ms": 10660
+        },
+        {
+          "word": "in",
+          "start_ms": 10660,
+          "end_ms": 11060
+        },
+        {
+          "word": "honour",
+          "start_ms": 11060,
+          "end_ms": 11260
+        },
+        {
+          "word": "of",
+          "start_ms": 11260,
+          "end_ms": 11540
+        },
+        {
+          "word": "Yao",
+          "start_ms": 11540,
+          "end_ms": 11640
+        },
+        {
+          "word": "Ming.",
+          "start_ms": 11640,
+          "end_ms": 12000
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Most people remember Yao first for his height—at two metres twenty-nine, he stood out the moment he stepped onto a floor.",
+      "start_ms": 13180,
+      "end_ms": 20250,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 13180,
+          "end_ms": 13360
+        },
+        {
+          "word": "people",
+          "start_ms": 13360,
+          "end_ms": 13640
+        },
+        {
+          "word": "remember",
+          "start_ms": 13640,
+          "end_ms": 14000
+        },
+        {
+          "word": "Yao",
+          "start_ms": 14000,
+          "end_ms": 14380
+        },
+        {
+          "word": "first",
+          "start_ms": 14380,
+          "end_ms": 14700
+        },
+        {
+          "word": "for",
+          "start_ms": 14700,
+          "end_ms": 14960
+        },
+        {
+          "word": "his",
+          "start_ms": 14960,
+          "end_ms": 15140
+        },
+        {
+          "word": "height—at",
+          "start_ms": 15140,
+          "end_ms": 16200
+        },
+        {
+          "word": "two",
+          "start_ms": 16200,
+          "end_ms": 16420
+        },
+        {
+          "word": "metres",
+          "start_ms": 16420,
+          "end_ms": 16660
+        },
+        {
+          "word": "twenty-nine,",
+          "start_ms": 16660,
+          "end_ms": 17260
+        },
+        {
+          "word": "he",
+          "start_ms": 17820,
+          "end_ms": 17840
+        },
+        {
+          "word": "stood",
+          "start_ms": 17820,
+          "end_ms": 17980
+        },
+        {
+          "word": "out",
+          "start_ms": 17980,
+          "end_ms": 18180
+        },
+        {
+          "word": "the",
+          "start_ms": 18180,
+          "end_ms": 18380
+        },
+        {
+          "word": "moment",
+          "start_ms": 18380,
+          "end_ms": 18780
+        },
+        {
+          "word": "he",
+          "start_ms": 18780,
+          "end_ms": 19060
+        },
+        {
+          "word": "stepped",
+          "start_ms": 19060,
+          "end_ms": 19240
+        },
+        {
+          "word": "onto",
+          "start_ms": 19240,
+          "end_ms": 19460
+        },
+        {
+          "word": "a",
+          "start_ms": 19460,
+          "end_ms": 19700
+        },
+        {
+          "word": "floor.",
+          "start_ms": 19700,
+          "end_ms": 20250
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Yet when his coach looked back at Yao's earliest days in the NBA, height was not the first thing he talked about.",
+      "start_ms": 21100,
+      "end_ms": 26190,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 21100,
+          "end_ms": 21160
+        },
+        {
+          "word": "when",
+          "start_ms": 21160,
+          "end_ms": 21320
+        },
+        {
+          "word": "his",
+          "start_ms": 21320,
+          "end_ms": 21420
+        },
+        {
+          "word": "coach",
+          "start_ms": 21420,
+          "end_ms": 21600
+        },
+        {
+          "word": "looked",
+          "start_ms": 21600,
+          "end_ms": 21840
+        },
+        {
+          "word": "back",
+          "start_ms": 21840,
+          "end_ms": 22100
+        },
+        {
+          "word": "at",
+          "start_ms": 22100,
+          "end_ms": 22320
+        },
+        {
+          "word": "Yao's",
+          "start_ms": 22320,
+          "end_ms": 22660
+        },
+        {
+          "word": "earliest",
+          "start_ms": 22760,
+          "end_ms": 22980
+        },
+        {
+          "word": "days",
+          "start_ms": 22980,
+          "end_ms": 23360
+        },
+        {
+          "word": "in",
+          "start_ms": 23360,
+          "end_ms": 23660
+        },
+        {
+          "word": "the",
+          "start_ms": 23660,
+          "end_ms": 23720
+        },
+        {
+          "word": "NBA,",
+          "start_ms": 23720,
+          "end_ms": 24270
+        },
+        {
+          "word": "height",
+          "start_ms": 24700,
+          "end_ms": 24780
+        },
+        {
+          "word": "was",
+          "start_ms": 24780,
+          "end_ms": 25000
+        },
+        {
+          "word": "not",
+          "start_ms": 25000,
+          "end_ms": 25180
+        },
+        {
+          "word": "the",
+          "start_ms": 25180,
+          "end_ms": 25320
+        },
+        {
+          "word": "first",
+          "start_ms": 25360,
+          "end_ms": 25460
+        },
+        {
+          "word": "thing",
+          "start_ms": 25460,
+          "end_ms": 25660
+        },
+        {
+          "word": "he",
+          "start_ms": 25660,
+          "end_ms": 25740
+        },
+        {
+          "word": "talked",
+          "start_ms": 25740,
+          "end_ms": 25840
+        },
+        {
+          "word": "about.",
+          "start_ms": 25840,
+          "end_ms": 26190
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Before coming to the United States in 2002, Yao had already won a league championship in China with the Shanghai Sharks.",
+      "start_ms": 26980,
+      "end_ms": 33120,
+      "words": [
+        {
+          "word": "Before",
+          "start_ms": 26980,
+          "end_ms": 27140
+        },
+        {
+          "word": "coming",
+          "start_ms": 27140,
+          "end_ms": 27400
+        },
+        {
+          "word": "to",
+          "start_ms": 27400,
+          "end_ms": 27640
+        },
+        {
+          "word": "the",
+          "start_ms": 27640,
+          "end_ms": 27740
+        },
+        {
+          "word": "United",
+          "start_ms": 27740,
+          "end_ms": 27880
+        },
+        {
+          "word": "States",
+          "start_ms": 27880,
+          "end_ms": 28180
+        },
+        {
+          "word": "in",
+          "start_ms": 28180,
+          "end_ms": 28560
+        },
+        {
+          "word": "2002,",
+          "start_ms": 28560,
+          "end_ms": 29210
+        },
+        {
+          "word": "Yao",
+          "start_ms": 29900,
+          "end_ms": 29940
+        },
+        {
+          "word": "had",
+          "start_ms": 29940,
+          "end_ms": 30160
+        },
+        {
+          "word": "already",
+          "start_ms": 30160,
+          "end_ms": 30380
+        },
+        {
+          "word": "won",
+          "start_ms": 30380,
+          "end_ms": 30600
+        },
+        {
+          "word": "a",
+          "start_ms": 30600,
+          "end_ms": 30700
+        },
+        {
+          "word": "league",
+          "start_ms": 30700,
+          "end_ms": 30860
+        },
+        {
+          "word": "championship",
+          "start_ms": 30860,
+          "end_ms": 31300
+        },
+        {
+          "word": "in",
+          "start_ms": 31300,
+          "end_ms": 31700
+        },
+        {
+          "word": "China",
+          "start_ms": 31700,
+          "end_ms": 31920
+        },
+        {
+          "word": "with",
+          "start_ms": 31920,
+          "end_ms": 32380
+        },
+        {
+          "word": "the",
+          "start_ms": 32420,
+          "end_ms": 32520
+        },
+        {
+          "word": "Shanghai",
+          "start_ms": 32520,
+          "end_ms": 32700
+        },
+        {
+          "word": "Sharks.",
+          "start_ms": 32700,
+          "end_ms": 33120
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Still, moving to Houston meant starting over in a faster, tougher league where almost no one knew what to expect from him.",
+      "start_ms": 34040,
+      "end_ms": 41360,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 34040,
+          "end_ms": 34260
+        },
+        {
+          "word": "moving",
+          "start_ms": 34740,
+          "end_ms": 34780
+        },
+        {
+          "word": "to",
+          "start_ms": 34780,
+          "end_ms": 34960
+        },
+        {
+          "word": "Houston",
+          "start_ms": 34960,
+          "end_ms": 35200
+        },
+        {
+          "word": "meant",
+          "start_ms": 35200,
+          "end_ms": 35760
+        },
+        {
+          "word": "starting",
+          "start_ms": 35760,
+          "end_ms": 36100
+        },
+        {
+          "word": "over",
+          "start_ms": 36100,
+          "end_ms": 36460
+        },
+        {
+          "word": "in",
+          "start_ms": 36460,
+          "end_ms": 36840
+        },
+        {
+          "word": "a",
+          "start_ms": 36840,
+          "end_ms": 36960
+        },
+        {
+          "word": "faster,",
+          "start_ms": 36960,
+          "end_ms": 37440
+        },
+        {
+          "word": "tougher",
+          "start_ms": 37840,
+          "end_ms": 37940
+        },
+        {
+          "word": "league",
+          "start_ms": 37940,
+          "end_ms": 38180
+        },
+        {
+          "word": "where",
+          "start_ms": 38180,
+          "end_ms": 38820
+        },
+        {
+          "word": "almost",
+          "start_ms": 38820,
+          "end_ms": 39100
+        },
+        {
+          "word": "no",
+          "start_ms": 39100,
+          "end_ms": 39580
+        },
+        {
+          "word": "one",
+          "start_ms": 39580,
+          "end_ms": 39820
+        },
+        {
+          "word": "knew",
+          "start_ms": 39820,
+          "end_ms": 39980
+        },
+        {
+          "word": "what",
+          "start_ms": 39980,
+          "end_ms": 40140
+        },
+        {
+          "word": "to",
+          "start_ms": 40140,
+          "end_ms": 40260
+        },
+        {
+          "word": "expect",
+          "start_ms": 40260,
+          "end_ms": 40500
+        },
+        {
+          "word": "from",
+          "start_ms": 40500,
+          "end_ms": 40760
+        },
+        {
+          "word": "him.",
+          "start_ms": 40760,
+          "end_ms": 41360
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Rudy Tomjanovich, the Rockets' head coach at the time, remembered watching Yao in one of his first team practices.",
+      "start_ms": 41780,
+      "end_ms": 47010,
+      "words": [
+        {
+          "word": "Rudy",
+          "start_ms": 41780,
+          "end_ms": 41800
+        },
+        {
+          "word": "Tomjanovich,",
+          "start_ms": 41800,
+          "end_ms": 42760
+        },
+        {
+          "word": "the",
+          "start_ms": 42760,
+          "end_ms": 42820
+        },
+        {
+          "word": "Rockets'",
+          "start_ms": 42820,
+          "end_ms": 43040
+        },
+        {
+          "word": "head",
+          "start_ms": 43040,
+          "end_ms": 43320
+        },
+        {
+          "word": "coach",
+          "start_ms": 43320,
+          "end_ms": 43540
+        },
+        {
+          "word": "at",
+          "start_ms": 43540,
+          "end_ms": 43720
+        },
+        {
+          "word": "the",
+          "start_ms": 43720,
+          "end_ms": 43820
+        },
+        {
+          "word": "time,",
+          "start_ms": 43820,
+          "end_ms": 44180
+        },
+        {
+          "word": "remembered",
+          "start_ms": 44580,
+          "end_ms": 44800
+        },
+        {
+          "word": "watching",
+          "start_ms": 44800,
+          "end_ms": 45120
+        },
+        {
+          "word": "Yao",
+          "start_ms": 45120,
+          "end_ms": 45480
+        },
+        {
+          "word": "in",
+          "start_ms": 45480,
+          "end_ms": 45740
+        },
+        {
+          "word": "one",
+          "start_ms": 45740,
+          "end_ms": 45840
+        },
+        {
+          "word": "of",
+          "start_ms": 45840,
+          "end_ms": 45940
+        },
+        {
+          "word": "his",
+          "start_ms": 45940,
+          "end_ms": 46060
+        },
+        {
+          "word": "first",
+          "start_ms": 46060,
+          "end_ms": 46240
+        },
+        {
+          "word": "team",
+          "start_ms": 46240,
+          "end_ms": 46460
+        },
+        {
+          "word": "practices.",
+          "start_ms": 46460,
+          "end_ms": 47010
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Yao was playing centre, the tall player who usually works close to the basket.",
+      "start_ms": 47720,
+      "end_ms": 51330,
+      "words": [
+        {
+          "word": "Yao",
+          "start_ms": 47720,
+          "end_ms": 47840
+        },
+        {
+          "word": "was",
+          "start_ms": 47840,
+          "end_ms": 48040
+        },
+        {
+          "word": "playing",
+          "start_ms": 48040,
+          "end_ms": 48200
+        },
+        {
+          "word": "centre,",
+          "start_ms": 48200,
+          "end_ms": 48700
+        },
+        {
+          "word": "the",
+          "start_ms": 48980,
+          "end_ms": 49080
+        },
+        {
+          "word": "tall",
+          "start_ms": 49080,
+          "end_ms": 49300
+        },
+        {
+          "word": "player",
+          "start_ms": 49300,
+          "end_ms": 49560
+        },
+        {
+          "word": "who",
+          "start_ms": 49560,
+          "end_ms": 49800
+        },
+        {
+          "word": "usually",
+          "start_ms": 49800,
+          "end_ms": 50020
+        },
+        {
+          "word": "works",
+          "start_ms": 50020,
+          "end_ms": 50240
+        },
+        {
+          "word": "close",
+          "start_ms": 50240,
+          "end_ms": 50520
+        },
+        {
+          "word": "to",
+          "start_ms": 50520,
+          "end_ms": 50700
+        },
+        {
+          "word": "the",
+          "start_ms": 50700,
+          "end_ms": 50780
+        },
+        {
+          "word": "basket.",
+          "start_ms": 50780,
+          "end_ms": 51330
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Near the baseline, Yao caught the ball, turned smoothly, and rose for a jump shot.",
+      "start_ms": 51940,
+      "end_ms": 56230,
+      "words": [
+        {
+          "word": "Near",
+          "start_ms": 51940,
+          "end_ms": 51980
+        },
+        {
+          "word": "the",
+          "start_ms": 51980,
+          "end_ms": 52080
+        },
+        {
+          "word": "baseline,",
+          "start_ms": 52080,
+          "end_ms": 52330
+        },
+        {
+          "word": "Yao",
+          "start_ms": 52840,
+          "end_ms": 52880
+        },
+        {
+          "word": "caught",
+          "start_ms": 52880,
+          "end_ms": 53100
+        },
+        {
+          "word": "the",
+          "start_ms": 53100,
+          "end_ms": 53260
+        },
+        {
+          "word": "ball,",
+          "start_ms": 53260,
+          "end_ms": 53810
+        },
+        {
+          "word": "turned",
+          "start_ms": 53860,
+          "end_ms": 54000
+        },
+        {
+          "word": "smoothly,",
+          "start_ms": 54000,
+          "end_ms": 54700
+        },
+        {
+          "word": "and",
+          "start_ms": 54700,
+          "end_ms": 54760
+        },
+        {
+          "word": "rose",
+          "start_ms": 54760,
+          "end_ms": 55020
+        },
+        {
+          "word": "for",
+          "start_ms": 55020,
+          "end_ms": 55340
+        },
+        {
+          "word": "a",
+          "start_ms": 55340,
+          "end_ms": 55420
+        },
+        {
+          "word": "jump",
+          "start_ms": 55420,
+          "end_ms": 55580
+        },
+        {
+          "word": "shot.",
+          "start_ms": 55580,
+          "end_ms": 56230
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Then came a blocked shot at the other end—a hand meeting the ball on its way up.",
+      "start_ms": 56740,
+      "end_ms": 60700,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 56740,
+          "end_ms": 56780
+        },
+        {
+          "word": "came",
+          "start_ms": 56780,
+          "end_ms": 57080
+        },
+        {
+          "word": "a",
+          "start_ms": 57080,
+          "end_ms": 57400
+        },
+        {
+          "word": "blocked",
+          "start_ms": 57400,
+          "end_ms": 57560
+        },
+        {
+          "word": "shot",
+          "start_ms": 57560,
+          "end_ms": 57920
+        },
+        {
+          "word": "at",
+          "start_ms": 57920,
+          "end_ms": 58120
+        },
+        {
+          "word": "the",
+          "start_ms": 58120,
+          "end_ms": 58220
+        },
+        {
+          "word": "other",
+          "start_ms": 58220,
+          "end_ms": 58360
+        },
+        {
+          "word": "end—a",
+          "start_ms": 58360,
+          "end_ms": 58980
+        },
+        {
+          "word": "hand",
+          "start_ms": 58980,
+          "end_ms": 59280
+        },
+        {
+          "word": "meeting",
+          "start_ms": 59280,
+          "end_ms": 59580
+        },
+        {
+          "word": "the",
+          "start_ms": 59580,
+          "end_ms": 59740
+        },
+        {
+          "word": "ball",
+          "start_ms": 59740,
+          "end_ms": 59920
+        },
+        {
+          "word": "on",
+          "start_ms": 59920,
+          "end_ms": 60180
+        },
+        {
+          "word": "its",
+          "start_ms": 60180,
+          "end_ms": 60300
+        },
+        {
+          "word": "way",
+          "start_ms": 60300,
+          "end_ms": 60440
+        },
+        {
+          "word": "up.",
+          "start_ms": 60440,
+          "end_ms": 60700
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "What surprised the coach even more was a sharp cross-court pass, zipped past several defenders to a waiting teammate.",
+      "start_ms": 61580,
+      "end_ms": 68160,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 61580,
+          "end_ms": 61600
+        },
+        {
+          "word": "surprised",
+          "start_ms": 61600,
+          "end_ms": 61800
+        },
+        {
+          "word": "the",
+          "start_ms": 61800,
+          "end_ms": 62180
+        },
+        {
+          "word": "coach",
+          "start_ms": 62180,
+          "end_ms": 62340
+        },
+        {
+          "word": "even",
+          "start_ms": 62340,
+          "end_ms": 62720
+        },
+        {
+          "word": "more",
+          "start_ms": 62720,
+          "end_ms": 63000
+        },
+        {
+          "word": "was",
+          "start_ms": 63000,
+          "end_ms": 63640
+        },
+        {
+          "word": "a",
+          "start_ms": 63640,
+          "end_ms": 63840
+        },
+        {
+          "word": "sharp",
+          "start_ms": 63840,
+          "end_ms": 64120
+        },
+        {
+          "word": "cross-court",
+          "start_ms": 64120,
+          "end_ms": 64800
+        },
+        {
+          "word": "pass,",
+          "start_ms": 64800,
+          "end_ms": 65500
+        },
+        {
+          "word": "zipped",
+          "start_ms": 65660,
+          "end_ms": 65780
+        },
+        {
+          "word": "past",
+          "start_ms": 65780,
+          "end_ms": 66040
+        },
+        {
+          "word": "several",
+          "start_ms": 66040,
+          "end_ms": 66540
+        },
+        {
+          "word": "defenders",
+          "start_ms": 66540,
+          "end_ms": 66920
+        },
+        {
+          "word": "to",
+          "start_ms": 67200,
+          "end_ms": 67300
+        },
+        {
+          "word": "a",
+          "start_ms": 67300,
+          "end_ms": 67400
+        },
+        {
+          "word": "waiting",
+          "start_ms": 67400,
+          "end_ms": 67620
+        },
+        {
+          "word": "teammate.",
+          "start_ms": 67620,
+          "end_ms": 68160
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Big players were supposed to be slow.",
+      "start_ms": 69120,
+      "end_ms": 70870,
+      "words": [
+        {
+          "word": "Big",
+          "start_ms": 69120,
+          "end_ms": 69200
+        },
+        {
+          "word": "players",
+          "start_ms": 69200,
+          "end_ms": 69500
+        },
+        {
+          "word": "were",
+          "start_ms": 69500,
+          "end_ms": 69700
+        },
+        {
+          "word": "supposed",
+          "start_ms": 69700,
+          "end_ms": 69920
+        },
+        {
+          "word": "to",
+          "start_ms": 69920,
+          "end_ms": 70220
+        },
+        {
+          "word": "be",
+          "start_ms": 70220,
+          "end_ms": 70320
+        },
+        {
+          "word": "slow.",
+          "start_ms": 70320,
+          "end_ms": 70870
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Yao played with touch.",
+      "start_ms": 71360,
+      "end_ms": 72680,
+      "words": [
+        {
+          "word": "Yao",
+          "start_ms": 71360,
+          "end_ms": 71480
+        },
+        {
+          "word": "played",
+          "start_ms": 71480,
+          "end_ms": 71760
+        },
+        {
+          "word": "with",
+          "start_ms": 71760,
+          "end_ms": 71980
+        },
+        {
+          "word": "touch.",
+          "start_ms": 71980,
+          "end_ms": 72680
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "A few months later, in January 2003, that touch met its biggest test.",
+      "start_ms": 73240,
+      "end_ms": 77580,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 73240,
+          "end_ms": 73260
+        },
+        {
+          "word": "few",
+          "start_ms": 73240,
+          "end_ms": 73380
+        },
+        {
+          "word": "months",
+          "start_ms": 73380,
+          "end_ms": 73540
+        },
+        {
+          "word": "later,",
+          "start_ms": 73540,
+          "end_ms": 73940
+        },
+        {
+          "word": "in",
+          "start_ms": 74100,
+          "end_ms": 74120
+        },
+        {
+          "word": "January",
+          "start_ms": 74100,
+          "end_ms": 74260
+        },
+        {
+          "word": "2003,",
+          "start_ms": 74260,
+          "end_ms": 74660
+        },
+        {
+          "word": "that",
+          "start_ms": 75700,
+          "end_ms": 75720
+        },
+        {
+          "word": "touch",
+          "start_ms": 75700,
+          "end_ms": 76020
+        },
+        {
+          "word": "met",
+          "start_ms": 76020,
+          "end_ms": 76200
+        },
+        {
+          "word": "its",
+          "start_ms": 76200,
+          "end_ms": 76440
+        },
+        {
+          "word": "biggest",
+          "start_ms": 76440,
+          "end_ms": 76780
+        },
+        {
+          "word": "test.",
+          "start_ms": 76780,
+          "end_ms": 77580
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Houston faced the Los Angeles Lakers and their star centre, Shaquille O'Neal.",
+      "start_ms": 78240,
+      "end_ms": 82640,
+      "words": [
+        {
+          "word": "Houston",
+          "start_ms": 78240,
+          "end_ms": 78260
+        },
+        {
+          "word": "faced",
+          "start_ms": 78240,
+          "end_ms": 78520
+        },
+        {
+          "word": "the",
+          "start_ms": 78520,
+          "end_ms": 78860
+        },
+        {
+          "word": "Los",
+          "start_ms": 78860,
+          "end_ms": 79000
+        },
+        {
+          "word": "Angeles",
+          "start_ms": 79000,
+          "end_ms": 79340
+        },
+        {
+          "word": "Lakers",
+          "start_ms": 79340,
+          "end_ms": 79720
+        },
+        {
+          "word": "and",
+          "start_ms": 79720,
+          "end_ms": 80120
+        },
+        {
+          "word": "their",
+          "start_ms": 80120,
+          "end_ms": 80240
+        },
+        {
+          "word": "star",
+          "start_ms": 80240,
+          "end_ms": 80460
+        },
+        {
+          "word": "centre,",
+          "start_ms": 80460,
+          "end_ms": 81120
+        },
+        {
+          "word": "Shaquille",
+          "start_ms": 81140,
+          "end_ms": 81460
+        },
+        {
+          "word": "O'Neal.",
+          "start_ms": 81460,
+          "end_ms": 82640
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "It was a tight game that went into overtime—extra minutes played when the score is tied at the end of regulation.",
+      "start_ms": 82640,
+      "end_ms": 87680,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 82640,
+          "end_ms": 82660
+        },
+        {
+          "word": "was",
+          "start_ms": 82640,
+          "end_ms": 82740
+        },
+        {
+          "word": "a",
+          "start_ms": 82740,
+          "end_ms": 82880
+        },
+        {
+          "word": "tight",
+          "start_ms": 82880,
+          "end_ms": 83020
+        },
+        {
+          "word": "game",
+          "start_ms": 83020,
+          "end_ms": 83320
+        },
+        {
+          "word": "that",
+          "start_ms": 83320,
+          "end_ms": 83420
+        },
+        {
+          "word": "went",
+          "start_ms": 83420,
+          "end_ms": 83580
+        },
+        {
+          "word": "into",
+          "start_ms": 83580,
+          "end_ms": 83800
+        },
+        {
+          "word": "overtime—extra",
+          "start_ms": 83800,
+          "end_ms": 84940
+        },
+        {
+          "word": "minutes",
+          "start_ms": 84940,
+          "end_ms": 85340
+        },
+        {
+          "word": "played",
+          "start_ms": 85360,
+          "end_ms": 85700
+        },
+        {
+          "word": "when",
+          "start_ms": 85700,
+          "end_ms": 85920
+        },
+        {
+          "word": "the",
+          "start_ms": 85920,
+          "end_ms": 86000
+        },
+        {
+          "word": "score",
+          "start_ms": 86000,
+          "end_ms": 86180
+        },
+        {
+          "word": "is",
+          "start_ms": 86180,
+          "end_ms": 86380
+        },
+        {
+          "word": "tied",
+          "start_ms": 86380,
+          "end_ms": 86620
+        },
+        {
+          "word": "at",
+          "start_ms": 86620,
+          "end_ms": 86840
+        },
+        {
+          "word": "the",
+          "start_ms": 86840,
+          "end_ms": 86900
+        },
+        {
+          "word": "end",
+          "start_ms": 87000,
+          "end_ms": 87100
+        },
+        {
+          "word": "of",
+          "start_ms": 87100,
+          "end_ms": 87180
+        },
+        {
+          "word": "regulation.",
+          "start_ms": 87180,
+          "end_ms": 87680
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Late in overtime, Yao slipped into space near the rim.",
+      "start_ms": 88580,
+      "end_ms": 91250,
+      "words": [
+        {
+          "word": "Late",
+          "start_ms": 88580,
+          "end_ms": 88620
+        },
+        {
+          "word": "in",
+          "start_ms": 88620,
+          "end_ms": 88760
+        },
+        {
+          "word": "overtime,",
+          "start_ms": 88760,
+          "end_ms": 89110
+        },
+        {
+          "word": "Yao",
+          "start_ms": 89460,
+          "end_ms": 89540
+        },
+        {
+          "word": "slipped",
+          "start_ms": 89540,
+          "end_ms": 89760
+        },
+        {
+          "word": "into",
+          "start_ms": 89760,
+          "end_ms": 90020
+        },
+        {
+          "word": "space",
+          "start_ms": 90020,
+          "end_ms": 90260
+        },
+        {
+          "word": "near",
+          "start_ms": 90360,
+          "end_ms": 90560
+        },
+        {
+          "word": "the",
+          "start_ms": 90560,
+          "end_ms": 90700
+        },
+        {
+          "word": "rim.",
+          "start_ms": 90700,
+          "end_ms": 91250
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "His teammate Steve Francis fired a pass inside, and Yao rose up and threw down a decisive dunk.",
+      "start_ms": 91460,
+      "end_ms": 96660,
+      "words": [
+        {
+          "word": "His",
+          "start_ms": 91460,
+          "end_ms": 91480
+        },
+        {
+          "word": "teammate",
+          "start_ms": 91480,
+          "end_ms": 91760
+        },
+        {
+          "word": "Steve",
+          "start_ms": 91760,
+          "end_ms": 92120
+        },
+        {
+          "word": "Francis",
+          "start_ms": 92120,
+          "end_ms": 92380
+        },
+        {
+          "word": "fired",
+          "start_ms": 92380,
+          "end_ms": 92880
+        },
+        {
+          "word": "a",
+          "start_ms": 92880,
+          "end_ms": 93100
+        },
+        {
+          "word": "pass",
+          "start_ms": 93100,
+          "end_ms": 93280
+        },
+        {
+          "word": "inside,",
+          "start_ms": 93280,
+          "end_ms": 93820
+        },
+        {
+          "word": "and",
+          "start_ms": 94140,
+          "end_ms": 94180
+        },
+        {
+          "word": "Yao",
+          "start_ms": 94180,
+          "end_ms": 94340
+        },
+        {
+          "word": "rose",
+          "start_ms": 94340,
+          "end_ms": 94660
+        },
+        {
+          "word": "up",
+          "start_ms": 94660,
+          "end_ms": 94980
+        },
+        {
+          "word": "and",
+          "start_ms": 94980,
+          "end_ms": 95180
+        },
+        {
+          "word": "threw",
+          "start_ms": 95180,
+          "end_ms": 95340
+        },
+        {
+          "word": "down",
+          "start_ms": 95340,
+          "end_ms": 95540
+        },
+        {
+          "word": "a",
+          "start_ms": 95540,
+          "end_ms": 95720
+        },
+        {
+          "word": "decisive",
+          "start_ms": 95720,
+          "end_ms": 96160
+        },
+        {
+          "word": "dunk.",
+          "start_ms": 96160,
+          "end_ms": 96660
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "Houston won the game.",
+      "start_ms": 97680,
+      "end_ms": 98440,
+      "words": [
+        {
+          "word": "Houston",
+          "start_ms": 97680,
+          "end_ms": 97700
+        },
+        {
+          "word": "won",
+          "start_ms": 97680,
+          "end_ms": 97920
+        },
+        {
+          "word": "the",
+          "start_ms": 97920,
+          "end_ms": 98100
+        },
+        {
+          "word": "game.",
+          "start_ms": 98100,
+          "end_ms": 98440
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "It is easy to look up at a retired jersey and think of one tall player standing alone under the hoop.",
+      "start_ms": 99120,
+      "end_ms": 103820,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 99120,
+          "end_ms": 99140
+        },
+        {
+          "word": "is",
+          "start_ms": 99140,
+          "end_ms": 99220
+        },
+        {
+          "word": "easy",
+          "start_ms": 99220,
+          "end_ms": 99580
+        },
+        {
+          "word": "to",
+          "start_ms": 99580,
+          "end_ms": 99780
+        },
+        {
+          "word": "look",
+          "start_ms": 99780,
+          "end_ms": 99960
+        },
+        {
+          "word": "up",
+          "start_ms": 99960,
+          "end_ms": 100100
+        },
+        {
+          "word": "at",
+          "start_ms": 100100,
+          "end_ms": 100280
+        },
+        {
+          "word": "a",
+          "start_ms": 100280,
+          "end_ms": 100320
+        },
+        {
+          "word": "retired",
+          "start_ms": 100320,
+          "end_ms": 100540
+        },
+        {
+          "word": "jersey",
+          "start_ms": 100540,
+          "end_ms": 100880
+        },
+        {
+          "word": "and",
+          "start_ms": 100880,
+          "end_ms": 101160
+        },
+        {
+          "word": "think",
+          "start_ms": 101160,
+          "end_ms": 101320
+        },
+        {
+          "word": "of",
+          "start_ms": 101320,
+          "end_ms": 101480
+        },
+        {
+          "word": "one",
+          "start_ms": 101480,
+          "end_ms": 101760
+        },
+        {
+          "word": "tall",
+          "start_ms": 101960,
+          "end_ms": 102060
+        },
+        {
+          "word": "player",
+          "start_ms": 102060,
+          "end_ms": 102460
+        },
+        {
+          "word": "standing",
+          "start_ms": 102460,
+          "end_ms": 102860
+        },
+        {
+          "word": "alone",
+          "start_ms": 102860,
+          "end_ms": 103320
+        },
+        {
+          "word": "under",
+          "start_ms": 103320,
+          "end_ms": 103600
+        },
+        {
+          "word": "the",
+          "start_ms": 103600,
+          "end_ms": 103720
+        },
+        {
+          "word": "hoop.",
+          "start_ms": 103720,
+          "end_ms": 103820
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "Watch the game film from that night, though, and you see something better: a quick look, a well-timed pass, and a seven-foot-six centre moving in step with his team.",
+      "start_ms": 104740,
+      "end_ms": 113440,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 104740,
+          "end_ms": 104820
+        },
+        {
+          "word": "the",
+          "start_ms": 104820,
+          "end_ms": 104960
+        },
+        {
+          "word": "game",
+          "start_ms": 104960,
+          "end_ms": 105120
+        },
+        {
+          "word": "film",
+          "start_ms": 105120,
+          "end_ms": 105300
+        },
+        {
+          "word": "from",
+          "start_ms": 105300,
+          "end_ms": 105480
+        },
+        {
+          "word": "that",
+          "start_ms": 105480,
+          "end_ms": 105640
+        },
+        {
+          "word": "night,",
+          "start_ms": 105640,
+          "end_ms": 105900
+        },
+        {
+          "word": "though,",
+          "start_ms": 106040,
+          "end_ms": 106160
+        },
+        {
+          "word": "and",
+          "start_ms": 106600,
+          "end_ms": 106620
+        },
+        {
+          "word": "you",
+          "start_ms": 106600,
+          "end_ms": 106700
+        },
+        {
+          "word": "see",
+          "start_ms": 106700,
+          "end_ms": 106840
+        },
+        {
+          "word": "something",
+          "start_ms": 106840,
+          "end_ms": 107040
+        },
+        {
+          "word": "better:",
+          "start_ms": 107040,
+          "end_ms": 107390
+        },
+        {
+          "word": "a",
+          "start_ms": 108060,
+          "end_ms": 108120
+        },
+        {
+          "word": "quick",
+          "start_ms": 108200,
+          "end_ms": 108300
+        },
+        {
+          "word": "look,",
+          "start_ms": 108300,
+          "end_ms": 108550
+        },
+        {
+          "word": "a",
+          "start_ms": 108960,
+          "end_ms": 109060
+        },
+        {
+          "word": "well-timed",
+          "start_ms": 109060,
+          "end_ms": 109580
+        },
+        {
+          "word": "pass,",
+          "start_ms": 109580,
+          "end_ms": 110020
+        },
+        {
+          "word": "and",
+          "start_ms": 110380,
+          "end_ms": 110480
+        },
+        {
+          "word": "a",
+          "start_ms": 110480,
+          "end_ms": 110560
+        },
+        {
+          "word": "seven-foot-six",
+          "start_ms": 110560,
+          "end_ms": 111280
+        },
+        {
+          "word": "centre",
+          "start_ms": 111280,
+          "end_ms": 111680
+        },
+        {
+          "word": "moving",
+          "start_ms": 111680,
+          "end_ms": 111940
+        },
+        {
+          "word": "in",
+          "start_ms": 111940,
+          "end_ms": 112300
+        },
+        {
+          "word": "step",
+          "start_ms": 112300,
+          "end_ms": 112600
+        },
+        {
+          "word": "with",
+          "start_ms": 112600,
+          "end_ms": 112900
+        },
+        {
+          "word": "his",
+          "start_ms": 112900,
+          "end_ms": 113060
+        },
+        {
+          "word": "team.",
+          "start_ms": 113060,
+          "end_ms": 113440
+        }
+      ]
+    }
+  ]
+}

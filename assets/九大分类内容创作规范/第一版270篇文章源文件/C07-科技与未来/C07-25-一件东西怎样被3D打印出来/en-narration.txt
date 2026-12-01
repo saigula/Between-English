@@ -1,49 +1,23 @@
 How Is an Object 3D Printed?
 
-There is a paper card on a desk. Someone has written today's date on it so it can sit beside a tray of ink drawings. The writer wants to stand the card up. It keeps falling flat when she tries to rest it against the tray. A small holder with a groove in the top might give it a place.
+On an illustrator's desk sits a small dated index card that refuses to stand upright beside her tray of ink drawings. Every time she props it against the wooden rim, it slides flat onto the desk. What she needs is a tiny slotted plastic stand—nothing fancy, just five centimetres wide with a neat groove across the top. Twenty years ago, making one custom plastic part meant paying thousands of pounds for a steel factory mould. Today, she can print it right on her desk before lunch. That tiny shift—from mass-produced moulds to desktop creation—has quietly rewritten what one person can build at home.
 
-Imagine making that holder with a printer in a small workshop. The printer uses a strand of plastic and adds a little material at a time. Before anything moves on the machine, there has to be a picture that tells it more than what the holder looks like from the front.
+To grasp how 3D printing works, contrast it with traditional sculpture. When a woodcarver shapes a spoon or a factory mill carves a metal bracket, they start with a solid block and cut away everything they do not want—a subtractive process that leaves piles of shavings on the floor. 3D printing—officially called additive manufacturing—flips that logic completely upside down: it starts with nothing at all and builds an object up from the ground, one paper-thin slice at a time.
 
-On a screen, the holder can begin as a plain block. The block has a bottom, sides and a top. The designer gives it a shallow slot where the card will go. She can turn the model and see into the opening. From the side, the slot leans a little towards the back.
+Every printed object begins not with plastic, but with a digital blueprint. Using computer-aided design software—CAD—the illustrator draws her stand in three dimensions, specifying its exact width, height, and the narrow two-millimetre groove meant to hold the card upright. She can also download a ready-made design shared by other makers online.
 
-She can say how wide the holder should be and how high it should stand. The opening is small, so its size matters too. If it were only as wide as a thin sheet of paper, a thicker card might have no room. The paper that will go in it is already on the desk.
+Next comes the step that bridges digital geometry and physical motion: slicing. A piece of software called a slicer takes her 3D model and cuts it horizontally into hundreds of ultra-thin flat layers—often only a fifth of a millimetre thick. For every single layer, the slicer calculates the exact path the printer's nozzle must trace, along with temperature, speed, and an airy honeycomb pattern inside the solid walls so the finished stand stays light yet strong without wasting plastic.
 
-On the screen she can make the model look as large as the whole table by looking at it closely. The size she has written down stays the same. She puts the actual card down beside a ruler and checks how thick it is across the fold. She has something she can compare with the space in the model.
+Choosing the right material also shapes what a printed part can survive. Standard PLA prints smoothly with almost no odour, making it ideal for desk organisers, board-game pieces, and our illustrator's card stand—yet leave a PLA holder on a hot car dashboard in July and it can soften and warp. For outdoor brackets or heat-resistant clips, makers switch to tougher plastics like PETG or nylon, trading slightly trickier printing temperatures for real-world durability.
 
-The printer needs another kind of information. It needs to know where to move in order to make one part of the model. A program called a slicer takes the model and divides it into thin layers. You can imagine the layers sitting one on top of another, from the flat bottom to the top edge.
+Now the desktop printer wakes up. The most common home machines use a spool of thin plastic filament—often PLA, a plant-derived bioplastic—fed steadily into a heated metal nozzle hot enough to melt it into a smooth, toothpaste-like ribbon. Moving smoothly along three rails—left-right, front-back, and up-down—the nozzle traces layer number one directly onto a flat heated build plate.
 
-Look at an early layer under the slot. At that height, the outer shape of the holder is almost one block. Higher up, the plan includes a strip where there will be no plastic. Layer by layer, leaving that strip open produces a space that runs down into the holder.
+Within seconds, that warm plastic cools and hardens. The nozzle rises by a fraction of a millimetre and draws layer number two cleanly on top of layer one, fusing them together. Layer twenty. Layer eighty. Layer one hundred and fifty. Quietly, steadily, the slotted card stand rises out of thin air like a miniature building growing floor by floor.
 
-For each layer the program works out a path. It can give the machine a route round the edge before sending it across part of the inside. Some parts of a printed object can have spaces inside them, even when the outside looks solid. The plan tells the machine where to leave them.
+Even the orientation of the object on the print bed is a quiet craft decision. Because printed layers bond slightly more weakly vertically than along a continuous horizontal strand, a clever designer rotates a slim hook flat on its side before slicing—multiplying its snapping strength without adding a single extra gram of plastic.
 
-The direction in which the model stands matters. Here, the bottom of the holder sits flat. Other shapes have a piece that sticks out above open space. It may need extra material under it during the print. That is called a support. A support can be removed after the piece is made.
+Even clever shapes with overhanging arches or bridges can be printed: the slicer automatically adds fragile scaffolding called support structures underneath hanging parts, which snap off cleanly with pliers once the print cools. Beyond desktop plastic, industrial 3D printers use lasers to fuse fine nylon powder, cure liquid resin with ultraviolet light, or sinter titanium dust into complex aircraft brackets and custom medical implants that no traditional drill could ever carve.
 
-She can see what the software would do if she turned the holder on its side. The outer shape would still be the one she drew. The part printed first and the direction of the layers would change. For this model there is already a broad base that can sit flat, and she keeps that side down.
+Of course, 3D printing has real trade-offs. Printing a single bracket takes hours, whereas an injection-moulding factory can stamp out ten thousand identical plastic parts in an afternoon. Printed objects also show faint horizontal layer lines up close and are rarely as strong along the seam between layers as solid moulded parts.
 
-Beside the printer is a spool. The strand wound on it is called filament. A set of moving parts feeds it towards a small opening called a nozzle. The plastic is heated so it can be pushed through that opening. It comes out softer, in a narrow line the machine can lay down.
-
-On this kind of printer there is a flat surface under the nozzle. That is where the first layer goes. It needs to stay in place while the later ones are added. If that bottom layer moves, the following lines may reach the wrong places, even if the model on the screen looks all right.
-
-As the nozzle and the flat surface move relative to each other, lines of material go down beside earlier lines. Where they are placed matters. When the time comes for a new layer, the machine makes a small change in height. The next pass lays down material above what was there a moment earlier.
-
-You can look at the preview layer by layer and then watch a similar sequence on the machine. The preview shows lines of plastic around the base, with the first small gaps above it. On the machine, the head moves along those paths while the piece underneath gradually grows taller. This takes time even for a small part.
-
-If you stop to watch, the holder is unrecognisable at first. There is only an outline and a few lines inside it. As more layers go down, you can begin to see where the sides are going to end. The upper part of the slot is the last space to show at the top.
-
-The hot material cools and hardens. A new layer has to join the layer below it well enough to stay there. Material, temperature and the way the lines are laid all affect that join. The model showed one object. In the finished part there may still be small lines you can feel at the edges.
-
-Those lines can show where part of the shape gets a little narrower with height. The change is made in small steps. Thinner layers can make some steps less easy to see. They may also take longer to print. The workshop can choose how much detail is worth waiting for in a holder this size.
-
-When the machine stops, the holder is still on the flat surface. Once it is ready to come off, the designer can pick it up and turn it round. First she wants to see if it will sit without rocking. Then she tries to put the real card in the opening she drew.
-
-One corner goes in. The other catches. The slot in the model seemed to have room. The slot on the desk has a rough little edge and a card with a fold in it. A drawing of the shape helped the machine make a holder. Now the paper shows her what needs a change.
-
-For the next version she gives the slot more space. She also looks at how far the card leans. The first model held it at an angle that would put its weight a little past the end of the base. A test with the card on the desk helps her see how much support it needs.
-
-Every change to the model brings a change to the routes the machine will follow. The wider slot removes some of the lines that were planned for the first holder. A slightly longer base adds material somewhere else. The program makes a new set of layers, and the machine can work through them again.
-
-She tries the second holder with the card on the desk. The folded corner goes into the slot. When she lets go, the top of the card leans a little and the bottom of the holder stays flat. A taller card might still make the holder tip, so she puts this one back beside the drawings it was made for.
-
-A card on a table and a part that must hold a heavy load would ask different things of a printed object. A small stand can be tried with a single card. A part made to take a stronger force needs more checks. The way the layers join matters as well as the outside shape.
-
-Now there are two holders on the desk. They have the same colour and almost the same outline. One sits beside the tray and holds the date upright. The other lies beside it on its side. Look into the two openings. The differences that mattered were small enough to hide while both pictures were still on the screen.
+Yet for one-of-a-kind prototypes, broken appliance knobs no longer sold in shops, and a five-centimetre card stand tailored to an illustrator's exact desk, additive manufacturing shines. Forty minutes after hitting 'Print', the illustrator lifts her warm custom holder off the plate, slips her dated card neatly into the groove, and gets straight back to drawing. What once required an entire factory floor now fits neatly beside a coffee mug, turning everyday sketches into useful physical objects before the ink even dries.

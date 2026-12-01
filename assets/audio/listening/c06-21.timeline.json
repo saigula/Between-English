@@ -1,0 +1,4124 @@
+{
+  "article_id": "C06-21",
+  "voice_name": "Umbriel",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "05a0d04dd9d713c06c927c0d3bca5891ad8a0d5857a2234c241a40f230082183",
+  "duration_ms": 369050,
+  "input_lufs": -19.16,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C06",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 32,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "A Journey with Migrating Birds",
+      "start_ms": 60,
+      "end_ms": 1800,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 60,
+          "end_ms": 120
+        },
+        {
+          "word": "Journey",
+          "start_ms": 120,
+          "end_ms": 420
+        },
+        {
+          "word": "with",
+          "start_ms": 420,
+          "end_ms": 820
+        },
+        {
+          "word": "Migrating",
+          "start_ms": 820,
+          "end_ms": 1520
+        },
+        {
+          "word": "Birds",
+          "start_ms": 1520,
+          "end_ms": 1800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "On a crisp October morning, look up at a pale autumn sky and you may spot a ragged V-shaped ribbon of geese rowing steadily southward.",
+      "start_ms": 1800,
+      "end_ms": 14680,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 1800,
+          "end_ms": 4580
+        },
+        {
+          "word": "a",
+          "start_ms": 4580,
+          "end_ms": 4720
+        },
+        {
+          "word": "crisp",
+          "start_ms": 4720,
+          "end_ms": 4960
+        },
+        {
+          "word": "October",
+          "start_ms": 4960,
+          "end_ms": 5440
+        },
+        {
+          "word": "morning,",
+          "start_ms": 5440,
+          "end_ms": 5540
+        },
+        {
+          "word": "look",
+          "start_ms": 6880,
+          "end_ms": 6920
+        },
+        {
+          "word": "up",
+          "start_ms": 6920,
+          "end_ms": 7140
+        },
+        {
+          "word": "at",
+          "start_ms": 7140,
+          "end_ms": 7380
+        },
+        {
+          "word": "a",
+          "start_ms": 7380,
+          "end_ms": 7400
+        },
+        {
+          "word": "pale",
+          "start_ms": 7580,
+          "end_ms": 7720
+        },
+        {
+          "word": "autumn",
+          "start_ms": 7720,
+          "end_ms": 8180
+        },
+        {
+          "word": "sky",
+          "start_ms": 8180,
+          "end_ms": 8600
+        },
+        {
+          "word": "and",
+          "start_ms": 9480,
+          "end_ms": 9580
+        },
+        {
+          "word": "you",
+          "start_ms": 9580,
+          "end_ms": 9700
+        },
+        {
+          "word": "may",
+          "start_ms": 9700,
+          "end_ms": 9840
+        },
+        {
+          "word": "spot",
+          "start_ms": 9840,
+          "end_ms": 10160
+        },
+        {
+          "word": "a",
+          "start_ms": 10160,
+          "end_ms": 10300
+        },
+        {
+          "word": "ragged",
+          "start_ms": 10300,
+          "end_ms": 10700
+        },
+        {
+          "word": "V-shaped",
+          "start_ms": 10700,
+          "end_ms": 11460
+        },
+        {
+          "word": "ribbon",
+          "start_ms": 11460,
+          "end_ms": 11900
+        },
+        {
+          "word": "of",
+          "start_ms": 11900,
+          "end_ms": 12180
+        },
+        {
+          "word": "geese",
+          "start_ms": 12180,
+          "end_ms": 12660
+        },
+        {
+          "word": "rowing",
+          "start_ms": 12660,
+          "end_ms": 13340
+        },
+        {
+          "word": "steadily",
+          "start_ms": 13340,
+          "end_ms": 13800
+        },
+        {
+          "word": "southward.",
+          "start_ms": 13800,
+          "end_ms": 14680
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Most of us watch for ten seconds, feel a quiet shiver of approaching winter, and walk back indoors.",
+      "start_ms": 16060,
+      "end_ms": 22480,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 16060,
+          "end_ms": 16260
+        },
+        {
+          "word": "of",
+          "start_ms": 16260,
+          "end_ms": 16360
+        },
+        {
+          "word": "us",
+          "start_ms": 16360,
+          "end_ms": 16480
+        },
+        {
+          "word": "watch",
+          "start_ms": 16480,
+          "end_ms": 16740
+        },
+        {
+          "word": "for",
+          "start_ms": 16740,
+          "end_ms": 17060
+        },
+        {
+          "word": "ten",
+          "start_ms": 17060,
+          "end_ms": 17320
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 17320,
+          "end_ms": 17970
+        },
+        {
+          "word": "feel",
+          "start_ms": 18600,
+          "end_ms": 18700
+        },
+        {
+          "word": "a",
+          "start_ms": 18700,
+          "end_ms": 18820
+        },
+        {
+          "word": "quiet",
+          "start_ms": 18820,
+          "end_ms": 19300
+        },
+        {
+          "word": "shiver",
+          "start_ms": 19300,
+          "end_ms": 19780
+        },
+        {
+          "word": "of",
+          "start_ms": 19780,
+          "end_ms": 19980
+        },
+        {
+          "word": "approaching",
+          "start_ms": 19980,
+          "end_ms": 20420
+        },
+        {
+          "word": "winter,",
+          "start_ms": 20420,
+          "end_ms": 20940
+        },
+        {
+          "word": "and",
+          "start_ms": 21420,
+          "end_ms": 21520
+        },
+        {
+          "word": "walk",
+          "start_ms": 21520,
+          "end_ms": 21700
+        },
+        {
+          "word": "back",
+          "start_ms": 21700,
+          "end_ms": 21960
+        },
+        {
+          "word": "indoors.",
+          "start_ms": 21960,
+          "end_ms": 22480
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Yet for the birds overhead, that single morning is only one tiny stretch of one of the greatest endurance feats on planet Earth.",
+      "start_ms": 23900,
+      "end_ms": 32910,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 23900,
+          "end_ms": 24000
+        },
+        {
+          "word": "for",
+          "start_ms": 24000,
+          "end_ms": 24200
+        },
+        {
+          "word": "the",
+          "start_ms": 24200,
+          "end_ms": 24280
+        },
+        {
+          "word": "birds",
+          "start_ms": 24280,
+          "end_ms": 24460
+        },
+        {
+          "word": "overhead,",
+          "start_ms": 24460,
+          "end_ms": 24910
+        },
+        {
+          "word": "that",
+          "start_ms": 25980,
+          "end_ms": 26120
+        },
+        {
+          "word": "single",
+          "start_ms": 26120,
+          "end_ms": 26460
+        },
+        {
+          "word": "morning",
+          "start_ms": 26460,
+          "end_ms": 26980
+        },
+        {
+          "word": "is",
+          "start_ms": 26980,
+          "end_ms": 27300
+        },
+        {
+          "word": "only",
+          "start_ms": 27300,
+          "end_ms": 27620
+        },
+        {
+          "word": "one",
+          "start_ms": 27620,
+          "end_ms": 27980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 27980,
+          "end_ms": 28480
+        },
+        {
+          "word": "stretch",
+          "start_ms": 28480,
+          "end_ms": 29080
+        },
+        {
+          "word": "of",
+          "start_ms": 29080,
+          "end_ms": 29540
+        },
+        {
+          "word": "one",
+          "start_ms": 29540,
+          "end_ms": 29720
+        },
+        {
+          "word": "of",
+          "start_ms": 29720,
+          "end_ms": 29800
+        },
+        {
+          "word": "the",
+          "start_ms": 29800,
+          "end_ms": 29900
+        },
+        {
+          "word": "greatest",
+          "start_ms": 29980,
+          "end_ms": 30300
+        },
+        {
+          "word": "endurance",
+          "start_ms": 30300,
+          "end_ms": 30680
+        },
+        {
+          "word": "feats",
+          "start_ms": 30740,
+          "end_ms": 31240
+        },
+        {
+          "word": "on",
+          "start_ms": 31240,
+          "end_ms": 31660
+        },
+        {
+          "word": "planet",
+          "start_ms": 31660,
+          "end_ms": 31960
+        },
+        {
+          "word": "Earth.",
+          "start_ms": 31960,
+          "end_ms": 32910
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Every spring and autumn, billions of birds—warblers lighter than a AA battery, soaring cranes, sleek swallows, and tireless seabirds—cross deserts, snow-capped mountain ranges, and vast open oceans without maps, engines, or weather apps.",
+      "start_ms": 34140,
+      "end_ms": 53620,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 34140,
+          "end_ms": 34160
+        },
+        {
+          "word": "spring",
+          "start_ms": 34160,
+          "end_ms": 34580
+        },
+        {
+          "word": "and",
+          "start_ms": 34580,
+          "end_ms": 34940
+        },
+        {
+          "word": "autumn,",
+          "start_ms": 34940,
+          "end_ms": 35440
+        },
+        {
+          "word": "billions",
+          "start_ms": 36020,
+          "end_ms": 36180
+        },
+        {
+          "word": "of",
+          "start_ms": 36180,
+          "end_ms": 36500
+        },
+        {
+          "word": "birds—warblers",
+          "start_ms": 36500,
+          "end_ms": 37980
+        },
+        {
+          "word": "lighter",
+          "start_ms": 37980,
+          "end_ms": 38480
+        },
+        {
+          "word": "than",
+          "start_ms": 38480,
+          "end_ms": 38820
+        },
+        {
+          "word": "a",
+          "start_ms": 38820,
+          "end_ms": 38900
+        },
+        {
+          "word": "AA",
+          "start_ms": 38900,
+          "end_ms": 39120
+        },
+        {
+          "word": "battery,",
+          "start_ms": 39120,
+          "end_ms": 39970
+        },
+        {
+          "word": "soaring",
+          "start_ms": 40420,
+          "end_ms": 40740
+        },
+        {
+          "word": "cranes,",
+          "start_ms": 40740,
+          "end_ms": 41980
+        },
+        {
+          "word": "sleek",
+          "start_ms": 41980,
+          "end_ms": 42040
+        },
+        {
+          "word": "swallows,",
+          "start_ms": 42040,
+          "end_ms": 43140
+        },
+        {
+          "word": "and",
+          "start_ms": 43140,
+          "end_ms": 43200
+        },
+        {
+          "word": "tireless",
+          "start_ms": 43200,
+          "end_ms": 43740
+        },
+        {
+          "word": "seabirds—cross",
+          "start_ms": 44940,
+          "end_ms": 45040
+        },
+        {
+          "word": "deserts,",
+          "start_ms": 45040,
+          "end_ms": 46200
+        },
+        {
+          "word": "snow-capped",
+          "start_ms": 46200,
+          "end_ms": 46720
+        },
+        {
+          "word": "mountain",
+          "start_ms": 46720,
+          "end_ms": 47000
+        },
+        {
+          "word": "ranges,",
+          "start_ms": 47000,
+          "end_ms": 47800
+        },
+        {
+          "word": "and",
+          "start_ms": 48240,
+          "end_ms": 48340
+        },
+        {
+          "word": "vast",
+          "start_ms": 48340,
+          "end_ms": 48640
+        },
+        {
+          "word": "open",
+          "start_ms": 48640,
+          "end_ms": 49080
+        },
+        {
+          "word": "oceans",
+          "start_ms": 49080,
+          "end_ms": 49540
+        },
+        {
+          "word": "without",
+          "start_ms": 50440,
+          "end_ms": 50540
+        },
+        {
+          "word": "maps,",
+          "start_ms": 50540,
+          "end_ms": 51280
+        },
+        {
+          "word": "engines,",
+          "start_ms": 51680,
+          "end_ms": 52460
+        },
+        {
+          "word": "or",
+          "start_ms": 52840,
+          "end_ms": 52900
+        },
+        {
+          "word": "weather",
+          "start_ms": 52900,
+          "end_ms": 53140
+        },
+        {
+          "word": "apps.",
+          "start_ms": 53140,
+          "end_ms": 53620
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Why risk such an exhausting voyage twice a year?",
+      "start_ms": 55000,
+      "end_ms": 58000,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 55000,
+          "end_ms": 55220
+        },
+        {
+          "word": "risk",
+          "start_ms": 55220,
+          "end_ms": 55600
+        },
+        {
+          "word": "such",
+          "start_ms": 55600,
+          "end_ms": 55960
+        },
+        {
+          "word": "an",
+          "start_ms": 55960,
+          "end_ms": 56100
+        },
+        {
+          "word": "exhausting",
+          "start_ms": 56100,
+          "end_ms": 56560
+        },
+        {
+          "word": "voyage",
+          "start_ms": 56560,
+          "end_ms": 57080
+        },
+        {
+          "word": "twice",
+          "start_ms": 57080,
+          "end_ms": 57480
+        },
+        {
+          "word": "a",
+          "start_ms": 57480,
+          "end_ms": 57740
+        },
+        {
+          "word": "year?",
+          "start_ms": 57740,
+          "end_ms": 58000
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "The answer comes down to food and daylight.",
+      "start_ms": 59540,
+      "end_ms": 62100,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 59540,
+          "end_ms": 59640
+        },
+        {
+          "word": "answer",
+          "start_ms": 59640,
+          "end_ms": 59880
+        },
+        {
+          "word": "comes",
+          "start_ms": 59960,
+          "end_ms": 60200
+        },
+        {
+          "word": "down",
+          "start_ms": 60200,
+          "end_ms": 60440
+        },
+        {
+          "word": "to",
+          "start_ms": 60440,
+          "end_ms": 60720
+        },
+        {
+          "word": "food",
+          "start_ms": 60720,
+          "end_ms": 61120
+        },
+        {
+          "word": "and",
+          "start_ms": 61120,
+          "end_ms": 61700
+        },
+        {
+          "word": "daylight.",
+          "start_ms": 61700,
+          "end_ms": 62100
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "High northern summers burst with short, explosive abundance—clouds of mosquitoes, caterpillars, fresh berries, and twenty hours of sunshine to feed rapidly growing chicks.",
+      "start_ms": 63660,
+      "end_ms": 75960,
+      "words": [
+        {
+          "word": "High",
+          "start_ms": 63660,
+          "end_ms": 63720
+        },
+        {
+          "word": "northern",
+          "start_ms": 63720,
+          "end_ms": 64100
+        },
+        {
+          "word": "summers",
+          "start_ms": 64100,
+          "end_ms": 64480
+        },
+        {
+          "word": "burst",
+          "start_ms": 64480,
+          "end_ms": 64960
+        },
+        {
+          "word": "with",
+          "start_ms": 64960,
+          "end_ms": 65420
+        },
+        {
+          "word": "short,",
+          "start_ms": 65420,
+          "end_ms": 65920
+        },
+        {
+          "word": "explosive",
+          "start_ms": 66520,
+          "end_ms": 66840
+        },
+        {
+          "word": "abundance—clouds",
+          "start_ms": 66840,
+          "end_ms": 68500
+        },
+        {
+          "word": "of",
+          "start_ms": 68500,
+          "end_ms": 68560
+        },
+        {
+          "word": "mosquitoes,",
+          "start_ms": 68560,
+          "end_ms": 69500
+        },
+        {
+          "word": "caterpillars,",
+          "start_ms": 69680,
+          "end_ms": 70480
+        },
+        {
+          "word": "fresh",
+          "start_ms": 70900,
+          "end_ms": 71020
+        },
+        {
+          "word": "berries,",
+          "start_ms": 71020,
+          "end_ms": 71760
+        },
+        {
+          "word": "and",
+          "start_ms": 72080,
+          "end_ms": 72160
+        },
+        {
+          "word": "twenty",
+          "start_ms": 72160,
+          "end_ms": 72380
+        },
+        {
+          "word": "hours",
+          "start_ms": 72380,
+          "end_ms": 72880
+        },
+        {
+          "word": "of",
+          "start_ms": 72880,
+          "end_ms": 73080
+        },
+        {
+          "word": "sunshine",
+          "start_ms": 73080,
+          "end_ms": 73440
+        },
+        {
+          "word": "to",
+          "start_ms": 73440,
+          "end_ms": 73920
+        },
+        {
+          "word": "feed",
+          "start_ms": 74000,
+          "end_ms": 74100
+        },
+        {
+          "word": "rapidly",
+          "start_ms": 74100,
+          "end_ms": 74560
+        },
+        {
+          "word": "growing",
+          "start_ms": 74560,
+          "end_ms": 74960
+        },
+        {
+          "word": "chicks.",
+          "start_ms": 74960,
+          "end_ms": 75960
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Yet the moment autumn frost arrives, insects vanish and lakes lock under ice.",
+      "start_ms": 76780,
+      "end_ms": 82780,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 76780,
+          "end_ms": 76800
+        },
+        {
+          "word": "the",
+          "start_ms": 76800,
+          "end_ms": 76920
+        },
+        {
+          "word": "moment",
+          "start_ms": 76920,
+          "end_ms": 77100
+        },
+        {
+          "word": "autumn",
+          "start_ms": 77100,
+          "end_ms": 77460
+        },
+        {
+          "word": "frost",
+          "start_ms": 77460,
+          "end_ms": 77780
+        },
+        {
+          "word": "arrives,",
+          "start_ms": 77780,
+          "end_ms": 78580
+        },
+        {
+          "word": "insects",
+          "start_ms": 79100,
+          "end_ms": 79260
+        },
+        {
+          "word": "vanish",
+          "start_ms": 79260,
+          "end_ms": 79740
+        },
+        {
+          "word": "and",
+          "start_ms": 79740,
+          "end_ms": 80640
+        },
+        {
+          "word": "lakes",
+          "start_ms": 80640,
+          "end_ms": 80820
+        },
+        {
+          "word": "lock",
+          "start_ms": 80820,
+          "end_ms": 81300
+        },
+        {
+          "word": "under",
+          "start_ms": 81300,
+          "end_ms": 81580
+        },
+        {
+          "word": "ice.",
+          "start_ms": 81580,
+          "end_ms": 82780
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Staying put means starvation; flying south follows the sun's moving pantry.",
+      "start_ms": 83420,
+      "end_ms": 88680,
+      "words": [
+        {
+          "word": "Staying",
+          "start_ms": 83420,
+          "end_ms": 83560
+        },
+        {
+          "word": "put",
+          "start_ms": 83560,
+          "end_ms": 83740
+        },
+        {
+          "word": "means",
+          "start_ms": 83740,
+          "end_ms": 84000
+        },
+        {
+          "word": "starvation;",
+          "start_ms": 84000,
+          "end_ms": 85640
+        },
+        {
+          "word": "flying",
+          "start_ms": 85760,
+          "end_ms": 85960
+        },
+        {
+          "word": "south",
+          "start_ms": 85960,
+          "end_ms": 86300
+        },
+        {
+          "word": "follows",
+          "start_ms": 86300,
+          "end_ms": 87260
+        },
+        {
+          "word": "the",
+          "start_ms": 87260,
+          "end_ms": 87440
+        },
+        {
+          "word": "sun's",
+          "start_ms": 87440,
+          "end_ms": 87980
+        },
+        {
+          "word": "moving",
+          "start_ms": 87980,
+          "end_ms": 88320
+        },
+        {
+          "word": "pantry.",
+          "start_ms": 88400,
+          "end_ms": 88680
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Long before takeoff, a migrating bird's own body quietly rebuilds itself for aviation.",
+      "start_ms": 90900,
+      "end_ms": 96500,
+      "words": [
+        {
+          "word": "Long",
+          "start_ms": 90900,
+          "end_ms": 90920
+        },
+        {
+          "word": "before",
+          "start_ms": 90900,
+          "end_ms": 91140
+        },
+        {
+          "word": "takeoff,",
+          "start_ms": 91140,
+          "end_ms": 91740
+        },
+        {
+          "word": "a",
+          "start_ms": 92380,
+          "end_ms": 92400
+        },
+        {
+          "word": "migrating",
+          "start_ms": 92380,
+          "end_ms": 92700
+        },
+        {
+          "word": "bird's",
+          "start_ms": 92700,
+          "end_ms": 93360
+        },
+        {
+          "word": "own",
+          "start_ms": 93460,
+          "end_ms": 93580
+        },
+        {
+          "word": "body",
+          "start_ms": 93580,
+          "end_ms": 93960
+        },
+        {
+          "word": "quietly",
+          "start_ms": 93960,
+          "end_ms": 94460
+        },
+        {
+          "word": "rebuilds",
+          "start_ms": 94460,
+          "end_ms": 95340
+        },
+        {
+          "word": "itself",
+          "start_ms": 95340,
+          "end_ms": 95640
+        },
+        {
+          "word": "for",
+          "start_ms": 95640,
+          "end_ms": 95880
+        },
+        {
+          "word": "aviation.",
+          "start_ms": 95880,
+          "end_ms": 96500
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Triggered by shortening daylight hours, birds enter a feeding frenzy called hyperphagia—sometimes nearly doubling their body weight in pure, energy-dense fat within two weeks.",
+      "start_ms": 97680,
+      "end_ms": 108440,
+      "words": [
+        {
+          "word": "Triggered",
+          "start_ms": 97680,
+          "end_ms": 97940
+        },
+        {
+          "word": "by",
+          "start_ms": 97940,
+          "end_ms": 98100
+        },
+        {
+          "word": "shortening",
+          "start_ms": 98100,
+          "end_ms": 98520
+        },
+        {
+          "word": "daylight",
+          "start_ms": 98520,
+          "end_ms": 98760
+        },
+        {
+          "word": "hours,",
+          "start_ms": 98760,
+          "end_ms": 99410
+        },
+        {
+          "word": "birds",
+          "start_ms": 99800,
+          "end_ms": 100020
+        },
+        {
+          "word": "enter",
+          "start_ms": 100020,
+          "end_ms": 100320
+        },
+        {
+          "word": "a",
+          "start_ms": 100320,
+          "end_ms": 100440
+        },
+        {
+          "word": "feeding",
+          "start_ms": 100440,
+          "end_ms": 100740
+        },
+        {
+          "word": "frenzy",
+          "start_ms": 100740,
+          "end_ms": 101080
+        },
+        {
+          "word": "called",
+          "start_ms": 101080,
+          "end_ms": 101580
+        },
+        {
+          "word": "hyperphagia—sometimes",
+          "start_ms": 101580,
+          "end_ms": 102330
+        },
+        {
+          "word": "nearly",
+          "start_ms": 103680,
+          "end_ms": 104100
+        },
+        {
+          "word": "doubling",
+          "start_ms": 104100,
+          "end_ms": 104620
+        },
+        {
+          "word": "their",
+          "start_ms": 104620,
+          "end_ms": 104920
+        },
+        {
+          "word": "body",
+          "start_ms": 104920,
+          "end_ms": 105140
+        },
+        {
+          "word": "weight",
+          "start_ms": 105140,
+          "end_ms": 105500
+        },
+        {
+          "word": "in",
+          "start_ms": 105500,
+          "end_ms": 105660
+        },
+        {
+          "word": "pure,",
+          "start_ms": 105660,
+          "end_ms": 106480
+        },
+        {
+          "word": "energy-dense",
+          "start_ms": 106480,
+          "end_ms": 107000
+        },
+        {
+          "word": "fat",
+          "start_ms": 107000,
+          "end_ms": 107280
+        },
+        {
+          "word": "within",
+          "start_ms": 107280,
+          "end_ms": 107660
+        },
+        {
+          "word": "two",
+          "start_ms": 107660,
+          "end_ms": 107920
+        },
+        {
+          "word": "weeks.",
+          "start_ms": 107920,
+          "end_ms": 108440
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Astonishingly, some long-distance shorebirds even shrink parts of their digestive organs right before departure to shed dead weight while enlarging their chest flight muscles and hearts.",
+      "start_ms": 109580,
+      "end_ms": 119760,
+      "words": [
+        {
+          "word": "Astonishingly,",
+          "start_ms": 109580,
+          "end_ms": 110720
+        },
+        {
+          "word": "some",
+          "start_ms": 110720,
+          "end_ms": 110820
+        },
+        {
+          "word": "long-distance",
+          "start_ms": 110820,
+          "end_ms": 111360
+        },
+        {
+          "word": "shorebirds",
+          "start_ms": 111360,
+          "end_ms": 111880
+        },
+        {
+          "word": "even",
+          "start_ms": 111880,
+          "end_ms": 112260
+        },
+        {
+          "word": "shrink",
+          "start_ms": 112260,
+          "end_ms": 112600
+        },
+        {
+          "word": "parts",
+          "start_ms": 112600,
+          "end_ms": 112980
+        },
+        {
+          "word": "of",
+          "start_ms": 112980,
+          "end_ms": 113240
+        },
+        {
+          "word": "their",
+          "start_ms": 113240,
+          "end_ms": 113360
+        },
+        {
+          "word": "digestive",
+          "start_ms": 113360,
+          "end_ms": 113660
+        },
+        {
+          "word": "organs",
+          "start_ms": 113660,
+          "end_ms": 114160
+        },
+        {
+          "word": "right",
+          "start_ms": 114460,
+          "end_ms": 114600
+        },
+        {
+          "word": "before",
+          "start_ms": 114600,
+          "end_ms": 114920
+        },
+        {
+          "word": "departure",
+          "start_ms": 114940,
+          "end_ms": 115360
+        },
+        {
+          "word": "to",
+          "start_ms": 115360,
+          "end_ms": 115680
+        },
+        {
+          "word": "shed",
+          "start_ms": 115700,
+          "end_ms": 115920
+        },
+        {
+          "word": "dead",
+          "start_ms": 115920,
+          "end_ms": 116180
+        },
+        {
+          "word": "weight",
+          "start_ms": 116180,
+          "end_ms": 116420
+        },
+        {
+          "word": "while",
+          "start_ms": 116560,
+          "end_ms": 117260
+        },
+        {
+          "word": "enlarging",
+          "start_ms": 117260,
+          "end_ms": 117820
+        },
+        {
+          "word": "their",
+          "start_ms": 117820,
+          "end_ms": 117920
+        },
+        {
+          "word": "chest",
+          "start_ms": 117920,
+          "end_ms": 118160
+        },
+        {
+          "word": "flight",
+          "start_ms": 118260,
+          "end_ms": 118520
+        },
+        {
+          "word": "muscles",
+          "start_ms": 118520,
+          "end_ms": 118780
+        },
+        {
+          "word": "and",
+          "start_ms": 118780,
+          "end_ms": 119060
+        },
+        {
+          "word": "hearts.",
+          "start_ms": 119060,
+          "end_ms": 119760
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Take the bar-tailed godwit, a slender brown shorebird holding one of nature's most unbelievable athletic records.",
+      "start_ms": 121360,
+      "end_ms": 128240,
+      "words": [
+        {
+          "word": "Take",
+          "start_ms": 121360,
+          "end_ms": 121380
+        },
+        {
+          "word": "the",
+          "start_ms": 121360,
+          "end_ms": 121540
+        },
+        {
+          "word": "bar-tailed",
+          "start_ms": 121540,
+          "end_ms": 122240
+        },
+        {
+          "word": "godwit,",
+          "start_ms": 122240,
+          "end_ms": 122700
+        },
+        {
+          "word": "a",
+          "start_ms": 123480,
+          "end_ms": 123580
+        },
+        {
+          "word": "slender",
+          "start_ms": 123580,
+          "end_ms": 123820
+        },
+        {
+          "word": "brown",
+          "start_ms": 123820,
+          "end_ms": 124300
+        },
+        {
+          "word": "shorebird",
+          "start_ms": 124300,
+          "end_ms": 124900
+        },
+        {
+          "word": "holding",
+          "start_ms": 124900,
+          "end_ms": 125520
+        },
+        {
+          "word": "one",
+          "start_ms": 125520,
+          "end_ms": 125760
+        },
+        {
+          "word": "of",
+          "start_ms": 125760,
+          "end_ms": 125840
+        },
+        {
+          "word": "nature's",
+          "start_ms": 125840,
+          "end_ms": 126280
+        },
+        {
+          "word": "most",
+          "start_ms": 126280,
+          "end_ms": 126520
+        },
+        {
+          "word": "unbelievable",
+          "start_ms": 126660,
+          "end_ms": 127200
+        },
+        {
+          "word": "athletic",
+          "start_ms": 127200,
+          "end_ms": 127720
+        },
+        {
+          "word": "records.",
+          "start_ms": 127720,
+          "end_ms": 128240
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Every autumn, godwits launch off the muddy tidal flats of Alaska and fly non-stop across the open Pacific Ocean all the way to New Zealand—more than eleven thousand kilometres over eight to eleven straight days and nights without once landing to eat, drink, or sleep on the waves.",
+      "start_ms": 129660,
+      "end_ms": 149340,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 129660,
+          "end_ms": 129800
+        },
+        {
+          "word": "autumn,",
+          "start_ms": 129800,
+          "end_ms": 130680
+        },
+        {
+          "word": "godwits",
+          "start_ms": 130780,
+          "end_ms": 131060
+        },
+        {
+          "word": "launch",
+          "start_ms": 131060,
+          "end_ms": 131440
+        },
+        {
+          "word": "off",
+          "start_ms": 131440,
+          "end_ms": 131840
+        },
+        {
+          "word": "the",
+          "start_ms": 131840,
+          "end_ms": 132060
+        },
+        {
+          "word": "muddy",
+          "start_ms": 132060,
+          "end_ms": 132240
+        },
+        {
+          "word": "tidal",
+          "start_ms": 132240,
+          "end_ms": 132600
+        },
+        {
+          "word": "flats",
+          "start_ms": 132600,
+          "end_ms": 133000
+        },
+        {
+          "word": "of",
+          "start_ms": 133000,
+          "end_ms": 133200
+        },
+        {
+          "word": "Alaska",
+          "start_ms": 133360,
+          "end_ms": 133460
+        },
+        {
+          "word": "and",
+          "start_ms": 134140,
+          "end_ms": 134240
+        },
+        {
+          "word": "fly",
+          "start_ms": 134240,
+          "end_ms": 134520
+        },
+        {
+          "word": "non-stop",
+          "start_ms": 134520,
+          "end_ms": 135440
+        },
+        {
+          "word": "across",
+          "start_ms": 135440,
+          "end_ms": 135800
+        },
+        {
+          "word": "the",
+          "start_ms": 135800,
+          "end_ms": 136100
+        },
+        {
+          "word": "open",
+          "start_ms": 136100,
+          "end_ms": 136300
+        },
+        {
+          "word": "Pacific",
+          "start_ms": 136300,
+          "end_ms": 136640
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 136640,
+          "end_ms": 137000
+        },
+        {
+          "word": "all",
+          "start_ms": 137000,
+          "end_ms": 137500
+        },
+        {
+          "word": "the",
+          "start_ms": 137500,
+          "end_ms": 137720
+        },
+        {
+          "word": "way",
+          "start_ms": 137720,
+          "end_ms": 137920
+        },
+        {
+          "word": "to",
+          "start_ms": 137920,
+          "end_ms": 138140
+        },
+        {
+          "word": "New",
+          "start_ms": 138140,
+          "end_ms": 138320
+        },
+        {
+          "word": "Zealand—more",
+          "start_ms": 138320,
+          "end_ms": 139800
+        },
+        {
+          "word": "than",
+          "start_ms": 139800,
+          "end_ms": 139940
+        },
+        {
+          "word": "eleven",
+          "start_ms": 139940,
+          "end_ms": 140320
+        },
+        {
+          "word": "thousand",
+          "start_ms": 140320,
+          "end_ms": 141000
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 141000,
+          "end_ms": 141220
+        },
+        {
+          "word": "over",
+          "start_ms": 142100,
+          "end_ms": 142200
+        },
+        {
+          "word": "eight",
+          "start_ms": 142200,
+          "end_ms": 142520
+        },
+        {
+          "word": "to",
+          "start_ms": 142520,
+          "end_ms": 142760
+        },
+        {
+          "word": "eleven",
+          "start_ms": 142760,
+          "end_ms": 143120
+        },
+        {
+          "word": "straight",
+          "start_ms": 143120,
+          "end_ms": 143500
+        },
+        {
+          "word": "days",
+          "start_ms": 143500,
+          "end_ms": 143960
+        },
+        {
+          "word": "and",
+          "start_ms": 143960,
+          "end_ms": 144140
+        },
+        {
+          "word": "nights",
+          "start_ms": 144140,
+          "end_ms": 144340
+        },
+        {
+          "word": "without",
+          "start_ms": 144340,
+          "end_ms": 145140
+        },
+        {
+          "word": "once",
+          "start_ms": 145140,
+          "end_ms": 145580
+        },
+        {
+          "word": "landing",
+          "start_ms": 145580,
+          "end_ms": 145920
+        },
+        {
+          "word": "to",
+          "start_ms": 146240,
+          "end_ms": 146340
+        },
+        {
+          "word": "eat,",
+          "start_ms": 146340,
+          "end_ms": 147440
+        },
+        {
+          "word": "drink,",
+          "start_ms": 147480,
+          "end_ms": 147600
+        },
+        {
+          "word": "or",
+          "start_ms": 148240,
+          "end_ms": 148260
+        },
+        {
+          "word": "sleep",
+          "start_ms": 148240,
+          "end_ms": 148560
+        },
+        {
+          "word": "on",
+          "start_ms": 148560,
+          "end_ms": 148760
+        },
+        {
+          "word": "the",
+          "start_ms": 148760,
+          "end_ms": 148840
+        },
+        {
+          "word": "waves.",
+          "start_ms": 148840,
+          "end_ms": 149340
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Then there is the Arctic tern, a graceful white seabird weighing barely a hundred grams that chases eternal summer from the Arctic Circle all the way down to the pack ice of Antarctica and back every single year—logging over seventy thousand kilometres annually, enough over a thirty-year lifetime to fly to the Moon and back three times!",
+      "start_ms": 149820,
+      "end_ms": 173280,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 149820,
+          "end_ms": 149960
+        },
+        {
+          "word": "there",
+          "start_ms": 149960,
+          "end_ms": 150480
+        },
+        {
+          "word": "is",
+          "start_ms": 150480,
+          "end_ms": 150620
+        },
+        {
+          "word": "the",
+          "start_ms": 150620,
+          "end_ms": 150720
+        },
+        {
+          "word": "Arctic",
+          "start_ms": 150720,
+          "end_ms": 151140
+        },
+        {
+          "word": "tern,",
+          "start_ms": 151140,
+          "end_ms": 151820
+        },
+        {
+          "word": "a",
+          "start_ms": 152380,
+          "end_ms": 152400
+        },
+        {
+          "word": "graceful",
+          "start_ms": 152440,
+          "end_ms": 152740
+        },
+        {
+          "word": "white",
+          "start_ms": 152740,
+          "end_ms": 153200
+        },
+        {
+          "word": "seabird",
+          "start_ms": 153200,
+          "end_ms": 153820
+        },
+        {
+          "word": "weighing",
+          "start_ms": 153820,
+          "end_ms": 154100
+        },
+        {
+          "word": "barely",
+          "start_ms": 154100,
+          "end_ms": 154560
+        },
+        {
+          "word": "a",
+          "start_ms": 154560,
+          "end_ms": 154920
+        },
+        {
+          "word": "hundred",
+          "start_ms": 154920,
+          "end_ms": 155240
+        },
+        {
+          "word": "grams",
+          "start_ms": 155240,
+          "end_ms": 155580
+        },
+        {
+          "word": "that",
+          "start_ms": 156240,
+          "end_ms": 156340
+        },
+        {
+          "word": "chases",
+          "start_ms": 156340,
+          "end_ms": 156740
+        },
+        {
+          "word": "eternal",
+          "start_ms": 156740,
+          "end_ms": 157100
+        },
+        {
+          "word": "summer",
+          "start_ms": 157100,
+          "end_ms": 157680
+        },
+        {
+          "word": "from",
+          "start_ms": 157680,
+          "end_ms": 158100
+        },
+        {
+          "word": "the",
+          "start_ms": 158100,
+          "end_ms": 158200
+        },
+        {
+          "word": "Arctic",
+          "start_ms": 158200,
+          "end_ms": 158500
+        },
+        {
+          "word": "Circle",
+          "start_ms": 158680,
+          "end_ms": 158880
+        },
+        {
+          "word": "all",
+          "start_ms": 159100,
+          "end_ms": 159700
+        },
+        {
+          "word": "the",
+          "start_ms": 159700,
+          "end_ms": 159880
+        },
+        {
+          "word": "way",
+          "start_ms": 159880,
+          "end_ms": 160040
+        },
+        {
+          "word": "down",
+          "start_ms": 160040,
+          "end_ms": 160380
+        },
+        {
+          "word": "to",
+          "start_ms": 160380,
+          "end_ms": 160600
+        },
+        {
+          "word": "the",
+          "start_ms": 160600,
+          "end_ms": 160680
+        },
+        {
+          "word": "pack",
+          "start_ms": 160680,
+          "end_ms": 160920
+        },
+        {
+          "word": "ice",
+          "start_ms": 160920,
+          "end_ms": 161240
+        },
+        {
+          "word": "of",
+          "start_ms": 161240,
+          "end_ms": 161440
+        },
+        {
+          "word": "Antarctica",
+          "start_ms": 161440,
+          "end_ms": 161740
+        },
+        {
+          "word": "and",
+          "start_ms": 162500,
+          "end_ms": 162600
+        },
+        {
+          "word": "back",
+          "start_ms": 162600,
+          "end_ms": 162840
+        },
+        {
+          "word": "every",
+          "start_ms": 162840,
+          "end_ms": 163560
+        },
+        {
+          "word": "single",
+          "start_ms": 163560,
+          "end_ms": 164000
+        },
+        {
+          "word": "year—logging",
+          "start_ms": 164000,
+          "end_ms": 165680
+        },
+        {
+          "word": "over",
+          "start_ms": 165680,
+          "end_ms": 165880
+        },
+        {
+          "word": "seventy",
+          "start_ms": 165880,
+          "end_ms": 166240
+        },
+        {
+          "word": "thousand",
+          "start_ms": 166240,
+          "end_ms": 166900
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 166900,
+          "end_ms": 167240
+        },
+        {
+          "word": "annually,",
+          "start_ms": 167240,
+          "end_ms": 168720
+        },
+        {
+          "word": "enough",
+          "start_ms": 168720,
+          "end_ms": 168780
+        },
+        {
+          "word": "over",
+          "start_ms": 168780,
+          "end_ms": 169140
+        },
+        {
+          "word": "a",
+          "start_ms": 169140,
+          "end_ms": 169240
+        },
+        {
+          "word": "thirty-year",
+          "start_ms": 169240,
+          "end_ms": 169720
+        },
+        {
+          "word": "lifetime",
+          "start_ms": 169720,
+          "end_ms": 170040
+        },
+        {
+          "word": "to",
+          "start_ms": 170080,
+          "end_ms": 170680
+        },
+        {
+          "word": "fly",
+          "start_ms": 170820,
+          "end_ms": 170940
+        },
+        {
+          "word": "to",
+          "start_ms": 170940,
+          "end_ms": 171200
+        },
+        {
+          "word": "the",
+          "start_ms": 171200,
+          "end_ms": 171300
+        },
+        {
+          "word": "Moon",
+          "start_ms": 171300,
+          "end_ms": 171540
+        },
+        {
+          "word": "and",
+          "start_ms": 171540,
+          "end_ms": 171820
+        },
+        {
+          "word": "back",
+          "start_ms": 171820,
+          "end_ms": 172100
+        },
+        {
+          "word": "three",
+          "start_ms": 172100,
+          "end_ms": 172720
+        },
+        {
+          "word": "times!",
+          "start_ms": 172720,
+          "end_ms": 173280
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "How do these feathered travellers find the exact same marsh or backyard nesting box thousands of kilometres away?",
+      "start_ms": 174700,
+      "end_ms": 181380,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 174700,
+          "end_ms": 174880
+        },
+        {
+          "word": "do",
+          "start_ms": 174880,
+          "end_ms": 174980
+        },
+        {
+          "word": "these",
+          "start_ms": 174980,
+          "end_ms": 175120
+        },
+        {
+          "word": "feathered",
+          "start_ms": 175120,
+          "end_ms": 175480
+        },
+        {
+          "word": "travellers",
+          "start_ms": 175480,
+          "end_ms": 175900
+        },
+        {
+          "word": "find",
+          "start_ms": 175900,
+          "end_ms": 176280
+        },
+        {
+          "word": "the",
+          "start_ms": 176280,
+          "end_ms": 176520
+        },
+        {
+          "word": "exact",
+          "start_ms": 176520,
+          "end_ms": 176760
+        },
+        {
+          "word": "same",
+          "start_ms": 176760,
+          "end_ms": 177220
+        },
+        {
+          "word": "marsh",
+          "start_ms": 177220,
+          "end_ms": 177560
+        },
+        {
+          "word": "or",
+          "start_ms": 177820,
+          "end_ms": 178000
+        },
+        {
+          "word": "backyard",
+          "start_ms": 178000,
+          "end_ms": 178440
+        },
+        {
+          "word": "nesting",
+          "start_ms": 178440,
+          "end_ms": 178920
+        },
+        {
+          "word": "box",
+          "start_ms": 178920,
+          "end_ms": 179400
+        },
+        {
+          "word": "thousands",
+          "start_ms": 179400,
+          "end_ms": 180160
+        },
+        {
+          "word": "of",
+          "start_ms": 180160,
+          "end_ms": 180460
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 180460,
+          "end_ms": 180720
+        },
+        {
+          "word": "away?",
+          "start_ms": 180720,
+          "end_ms": 181380
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Biologists have uncovered not one single compass, but a layered backup navigation suite.",
+      "start_ms": 182640,
+      "end_ms": 187860,
+      "words": [
+        {
+          "word": "Biologists",
+          "start_ms": 182640,
+          "end_ms": 183020
+        },
+        {
+          "word": "have",
+          "start_ms": 183020,
+          "end_ms": 183360
+        },
+        {
+          "word": "uncovered",
+          "start_ms": 183360,
+          "end_ms": 183520
+        },
+        {
+          "word": "not",
+          "start_ms": 183520,
+          "end_ms": 184040
+        },
+        {
+          "word": "one",
+          "start_ms": 184040,
+          "end_ms": 184300
+        },
+        {
+          "word": "single",
+          "start_ms": 184300,
+          "end_ms": 184640
+        },
+        {
+          "word": "compass,",
+          "start_ms": 184640,
+          "end_ms": 185320
+        },
+        {
+          "word": "but",
+          "start_ms": 185760,
+          "end_ms": 185780
+        },
+        {
+          "word": "a",
+          "start_ms": 185780,
+          "end_ms": 185860
+        },
+        {
+          "word": "layered",
+          "start_ms": 185860,
+          "end_ms": 186200
+        },
+        {
+          "word": "backup",
+          "start_ms": 186200,
+          "end_ms": 186740
+        },
+        {
+          "word": "navigation",
+          "start_ms": 186740,
+          "end_ms": 187180
+        },
+        {
+          "word": "suite.",
+          "start_ms": 187180,
+          "end_ms": 187860
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "By day, birds track the sun's arc paired with an internal biological clock; by night, songbirds read rotating star patterns around the North Star; along coastlines and valleys, older birds memorise rivers, mountain ridges, and even familiar scents.",
+      "start_ms": 188660,
+      "end_ms": 205460,
+      "words": [
+        {
+          "word": "By",
+          "start_ms": 188660,
+          "end_ms": 188760
+        },
+        {
+          "word": "day,",
+          "start_ms": 188760,
+          "end_ms": 189260
+        },
+        {
+          "word": "birds",
+          "start_ms": 189640,
+          "end_ms": 189740
+        },
+        {
+          "word": "track",
+          "start_ms": 189740,
+          "end_ms": 190020
+        },
+        {
+          "word": "the",
+          "start_ms": 190020,
+          "end_ms": 190240
+        },
+        {
+          "word": "sun's",
+          "start_ms": 190240,
+          "end_ms": 190640
+        },
+        {
+          "word": "arc",
+          "start_ms": 190640,
+          "end_ms": 190780
+        },
+        {
+          "word": "paired",
+          "start_ms": 190780,
+          "end_ms": 191360
+        },
+        {
+          "word": "with",
+          "start_ms": 191360,
+          "end_ms": 191640
+        },
+        {
+          "word": "an",
+          "start_ms": 191640,
+          "end_ms": 191760
+        },
+        {
+          "word": "internal",
+          "start_ms": 191760,
+          "end_ms": 192120
+        },
+        {
+          "word": "biological",
+          "start_ms": 192120,
+          "end_ms": 192660
+        },
+        {
+          "word": "clock;",
+          "start_ms": 192660,
+          "end_ms": 194080
+        },
+        {
+          "word": "by",
+          "start_ms": 194080,
+          "end_ms": 194120
+        },
+        {
+          "word": "night,",
+          "start_ms": 194120,
+          "end_ms": 194940
+        },
+        {
+          "word": "songbirds",
+          "start_ms": 194940,
+          "end_ms": 195240
+        },
+        {
+          "word": "read",
+          "start_ms": 195240,
+          "end_ms": 195580
+        },
+        {
+          "word": "rotating",
+          "start_ms": 195580,
+          "end_ms": 196040
+        },
+        {
+          "word": "star",
+          "start_ms": 196040,
+          "end_ms": 196460
+        },
+        {
+          "word": "patterns",
+          "start_ms": 196500,
+          "end_ms": 196880
+        },
+        {
+          "word": "around",
+          "start_ms": 196880,
+          "end_ms": 197260
+        },
+        {
+          "word": "the",
+          "start_ms": 197260,
+          "end_ms": 197420
+        },
+        {
+          "word": "North",
+          "start_ms": 197420,
+          "end_ms": 197600
+        },
+        {
+          "word": "Star;",
+          "start_ms": 197600,
+          "end_ms": 198680
+        },
+        {
+          "word": "along",
+          "start_ms": 198720,
+          "end_ms": 198860
+        },
+        {
+          "word": "coastlines",
+          "start_ms": 198860,
+          "end_ms": 199480
+        },
+        {
+          "word": "and",
+          "start_ms": 199480,
+          "end_ms": 199860
+        },
+        {
+          "word": "valleys,",
+          "start_ms": 199860,
+          "end_ms": 200440
+        },
+        {
+          "word": "older",
+          "start_ms": 200820,
+          "end_ms": 200920
+        },
+        {
+          "word": "birds",
+          "start_ms": 200920,
+          "end_ms": 201180
+        },
+        {
+          "word": "memorise",
+          "start_ms": 201180,
+          "end_ms": 201920
+        },
+        {
+          "word": "rivers,",
+          "start_ms": 201920,
+          "end_ms": 202740
+        },
+        {
+          "word": "mountain",
+          "start_ms": 202740,
+          "end_ms": 202960
+        },
+        {
+          "word": "ridges,",
+          "start_ms": 202960,
+          "end_ms": 203560
+        },
+        {
+          "word": "and",
+          "start_ms": 203820,
+          "end_ms": 203920
+        },
+        {
+          "word": "even",
+          "start_ms": 203920,
+          "end_ms": 204200
+        },
+        {
+          "word": "familiar",
+          "start_ms": 204200,
+          "end_ms": 204620
+        },
+        {
+          "word": "scents.",
+          "start_ms": 204620,
+          "end_ms": 205460
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "Most astonishing of all, migrating birds possess an internal magnetic sense—tiny light-sensitive proteins inside their eyes and magnetic sensors in their beaks that let them literally perceive the tilt and pull of Earth's invisible magnetic field, even through thick clouds when neither sun nor stars are visible.",
+      "start_ms": 206320,
+      "end_ms": 225960,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 206320,
+          "end_ms": 206520
+        },
+        {
+          "word": "astonishing",
+          "start_ms": 206520,
+          "end_ms": 206880
+        },
+        {
+          "word": "of",
+          "start_ms": 206880,
+          "end_ms": 207200
+        },
+        {
+          "word": "all,",
+          "start_ms": 207240,
+          "end_ms": 207920
+        },
+        {
+          "word": "migrating",
+          "start_ms": 208060,
+          "end_ms": 208160
+        },
+        {
+          "word": "birds",
+          "start_ms": 208160,
+          "end_ms": 208480
+        },
+        {
+          "word": "possess",
+          "start_ms": 208480,
+          "end_ms": 208940
+        },
+        {
+          "word": "an",
+          "start_ms": 208940,
+          "end_ms": 209240
+        },
+        {
+          "word": "internal",
+          "start_ms": 209240,
+          "end_ms": 209580
+        },
+        {
+          "word": "magnetic",
+          "start_ms": 209580,
+          "end_ms": 210080
+        },
+        {
+          "word": "sense—tiny",
+          "start_ms": 210080,
+          "end_ms": 210930
+        },
+        {
+          "word": "light-sensitive",
+          "start_ms": 211500,
+          "end_ms": 212400
+        },
+        {
+          "word": "proteins",
+          "start_ms": 212400,
+          "end_ms": 212740
+        },
+        {
+          "word": "inside",
+          "start_ms": 212740,
+          "end_ms": 213340
+        },
+        {
+          "word": "their",
+          "start_ms": 213340,
+          "end_ms": 213800
+        },
+        {
+          "word": "eyes",
+          "start_ms": 213800,
+          "end_ms": 214100
+        },
+        {
+          "word": "and",
+          "start_ms": 214100,
+          "end_ms": 214660
+        },
+        {
+          "word": "magnetic",
+          "start_ms": 214660,
+          "end_ms": 214960
+        },
+        {
+          "word": "sensors",
+          "start_ms": 214960,
+          "end_ms": 215440
+        },
+        {
+          "word": "in",
+          "start_ms": 215440,
+          "end_ms": 215740
+        },
+        {
+          "word": "their",
+          "start_ms": 215740,
+          "end_ms": 215840
+        },
+        {
+          "word": "beaks",
+          "start_ms": 215840,
+          "end_ms": 216180
+        },
+        {
+          "word": "that",
+          "start_ms": 216620,
+          "end_ms": 216720
+        },
+        {
+          "word": "let",
+          "start_ms": 216720,
+          "end_ms": 216880
+        },
+        {
+          "word": "them",
+          "start_ms": 216880,
+          "end_ms": 217020
+        },
+        {
+          "word": "literally",
+          "start_ms": 217020,
+          "end_ms": 217380
+        },
+        {
+          "word": "perceive",
+          "start_ms": 217380,
+          "end_ms": 217940
+        },
+        {
+          "word": "the",
+          "start_ms": 217940,
+          "end_ms": 218300
+        },
+        {
+          "word": "tilt",
+          "start_ms": 218300,
+          "end_ms": 218600
+        },
+        {
+          "word": "and",
+          "start_ms": 218600,
+          "end_ms": 218980
+        },
+        {
+          "word": "pull",
+          "start_ms": 218980,
+          "end_ms": 219280
+        },
+        {
+          "word": "of",
+          "start_ms": 219280,
+          "end_ms": 219600
+        },
+        {
+          "word": "Earth's",
+          "start_ms": 219600,
+          "end_ms": 220020
+        },
+        {
+          "word": "invisible",
+          "start_ms": 220020,
+          "end_ms": 220280
+        },
+        {
+          "word": "magnetic",
+          "start_ms": 220280,
+          "end_ms": 220840
+        },
+        {
+          "word": "field,",
+          "start_ms": 220840,
+          "end_ms": 221440
+        },
+        {
+          "word": "even",
+          "start_ms": 222180,
+          "end_ms": 222360
+        },
+        {
+          "word": "through",
+          "start_ms": 222360,
+          "end_ms": 222560
+        },
+        {
+          "word": "thick",
+          "start_ms": 222560,
+          "end_ms": 222820
+        },
+        {
+          "word": "clouds",
+          "start_ms": 222820,
+          "end_ms": 223240
+        },
+        {
+          "word": "when",
+          "start_ms": 223240,
+          "end_ms": 223660
+        },
+        {
+          "word": "neither",
+          "start_ms": 223660,
+          "end_ms": 224140
+        },
+        {
+          "word": "sun",
+          "start_ms": 224140,
+          "end_ms": 224460
+        },
+        {
+          "word": "nor",
+          "start_ms": 224460,
+          "end_ms": 224920
+        },
+        {
+          "word": "stars",
+          "start_ms": 224920,
+          "end_ms": 225200
+        },
+        {
+          "word": "are",
+          "start_ms": 225200,
+          "end_ms": 225580
+        },
+        {
+          "word": "visible.",
+          "start_ms": 225580,
+          "end_ms": 225960
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 9,
+      "text": "Even flying together obeys smart physics.",
+      "start_ms": 227000,
+      "end_ms": 229500,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 227000,
+          "end_ms": 227160
+        },
+        {
+          "word": "flying",
+          "start_ms": 227160,
+          "end_ms": 227500
+        },
+        {
+          "word": "together",
+          "start_ms": 227500,
+          "end_ms": 227960
+        },
+        {
+          "word": "obeys",
+          "start_ms": 227960,
+          "end_ms": 228640
+        },
+        {
+          "word": "smart",
+          "start_ms": 228640,
+          "end_ms": 228860
+        },
+        {
+          "word": "physics.",
+          "start_ms": 228860,
+          "end_ms": 229500
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Watch large geese or cranes form that crisp V-shape: each bird flies slightly behind and beside the wingtip of the bird ahead, riding the swirling upward pocket of air—called an upwash—thrown off by its neighbour's wings.",
+      "start_ms": 230260,
+      "end_ms": 243960,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 230260,
+          "end_ms": 230460
+        },
+        {
+          "word": "large",
+          "start_ms": 230460,
+          "end_ms": 230640
+        },
+        {
+          "word": "geese",
+          "start_ms": 230640,
+          "end_ms": 231300
+        },
+        {
+          "word": "or",
+          "start_ms": 231300,
+          "end_ms": 231460
+        },
+        {
+          "word": "cranes",
+          "start_ms": 231600,
+          "end_ms": 231860
+        },
+        {
+          "word": "form",
+          "start_ms": 231860,
+          "end_ms": 232260
+        },
+        {
+          "word": "that",
+          "start_ms": 232260,
+          "end_ms": 232460
+        },
+        {
+          "word": "crisp",
+          "start_ms": 232460,
+          "end_ms": 232700
+        },
+        {
+          "word": "V-shape:",
+          "start_ms": 232700,
+          "end_ms": 233300
+        },
+        {
+          "word": "each",
+          "start_ms": 234300,
+          "end_ms": 234420
+        },
+        {
+          "word": "bird",
+          "start_ms": 234420,
+          "end_ms": 234620
+        },
+        {
+          "word": "flies",
+          "start_ms": 234620,
+          "end_ms": 234900
+        },
+        {
+          "word": "slightly",
+          "start_ms": 234900,
+          "end_ms": 235400
+        },
+        {
+          "word": "behind",
+          "start_ms": 235400,
+          "end_ms": 235840
+        },
+        {
+          "word": "and",
+          "start_ms": 235840,
+          "end_ms": 236320
+        },
+        {
+          "word": "beside",
+          "start_ms": 236320,
+          "end_ms": 236580
+        },
+        {
+          "word": "the",
+          "start_ms": 236580,
+          "end_ms": 236960
+        },
+        {
+          "word": "wingtip",
+          "start_ms": 236960,
+          "end_ms": 237340
+        },
+        {
+          "word": "of",
+          "start_ms": 237340,
+          "end_ms": 237500
+        },
+        {
+          "word": "the",
+          "start_ms": 237500,
+          "end_ms": 237580
+        },
+        {
+          "word": "bird",
+          "start_ms": 237580,
+          "end_ms": 237760
+        },
+        {
+          "word": "ahead,",
+          "start_ms": 237760,
+          "end_ms": 238220
+        },
+        {
+          "word": "riding",
+          "start_ms": 238700,
+          "end_ms": 238880
+        },
+        {
+          "word": "the",
+          "start_ms": 238880,
+          "end_ms": 239040
+        },
+        {
+          "word": "swirling",
+          "start_ms": 239040,
+          "end_ms": 239300
+        },
+        {
+          "word": "upward",
+          "start_ms": 239300,
+          "end_ms": 239740
+        },
+        {
+          "word": "pocket",
+          "start_ms": 239740,
+          "end_ms": 240220
+        },
+        {
+          "word": "of",
+          "start_ms": 240220,
+          "end_ms": 240420
+        },
+        {
+          "word": "air—called",
+          "start_ms": 240420,
+          "end_ms": 241070
+        },
+        {
+          "word": "an",
+          "start_ms": 241080,
+          "end_ms": 241400
+        },
+        {
+          "word": "upwash—thrown",
+          "start_ms": 241540,
+          "end_ms": 242640
+        },
+        {
+          "word": "off",
+          "start_ms": 242640,
+          "end_ms": 242820
+        },
+        {
+          "word": "by",
+          "start_ms": 242820,
+          "end_ms": 243100
+        },
+        {
+          "word": "its",
+          "start_ms": 243100,
+          "end_ms": 243200
+        },
+        {
+          "word": "neighbour's",
+          "start_ms": 243200,
+          "end_ms": 243640
+        },
+        {
+          "word": "wings.",
+          "start_ms": 243640,
+          "end_ms": 243960
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Taking turns at the tiring front point can save the entire flock roughly twenty percent of its flight energy.",
+      "start_ms": 245020,
+      "end_ms": 250380,
+      "words": [
+        {
+          "word": "Taking",
+          "start_ms": 245020,
+          "end_ms": 245160
+        },
+        {
+          "word": "turns",
+          "start_ms": 245160,
+          "end_ms": 245420
+        },
+        {
+          "word": "at",
+          "start_ms": 245420,
+          "end_ms": 245680
+        },
+        {
+          "word": "the",
+          "start_ms": 245680,
+          "end_ms": 245760
+        },
+        {
+          "word": "tiring",
+          "start_ms": 245860,
+          "end_ms": 246120
+        },
+        {
+          "word": "front",
+          "start_ms": 246120,
+          "end_ms": 246440
+        },
+        {
+          "word": "point",
+          "start_ms": 246440,
+          "end_ms": 246760
+        },
+        {
+          "word": "can",
+          "start_ms": 247080,
+          "end_ms": 247180
+        },
+        {
+          "word": "save",
+          "start_ms": 247180,
+          "end_ms": 247420
+        },
+        {
+          "word": "the",
+          "start_ms": 247420,
+          "end_ms": 247620
+        },
+        {
+          "word": "entire",
+          "start_ms": 247620,
+          "end_ms": 247840
+        },
+        {
+          "word": "flock",
+          "start_ms": 247840,
+          "end_ms": 248260
+        },
+        {
+          "word": "roughly",
+          "start_ms": 248260,
+          "end_ms": 248640
+        },
+        {
+          "word": "twenty",
+          "start_ms": 248640,
+          "end_ms": 249040
+        },
+        {
+          "word": "percent",
+          "start_ms": 249040,
+          "end_ms": 249540
+        },
+        {
+          "word": "of",
+          "start_ms": 249540,
+          "end_ms": 249760
+        },
+        {
+          "word": "its",
+          "start_ms": 249760,
+          "end_ms": 249840
+        },
+        {
+          "word": "flight",
+          "start_ms": 249960,
+          "end_ms": 250060
+        },
+        {
+          "word": "energy.",
+          "start_ms": 250060,
+          "end_ms": 250380
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "Yet for all their ancient brilliance, migrating birds face modern hurdles evolution never prepared them for.",
+      "start_ms": 251680,
+      "end_ms": 259290,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 251680,
+          "end_ms": 251780
+        },
+        {
+          "word": "for",
+          "start_ms": 251780,
+          "end_ms": 252020
+        },
+        {
+          "word": "all",
+          "start_ms": 252020,
+          "end_ms": 252240
+        },
+        {
+          "word": "their",
+          "start_ms": 252240,
+          "end_ms": 252400
+        },
+        {
+          "word": "ancient",
+          "start_ms": 252400,
+          "end_ms": 252780
+        },
+        {
+          "word": "brilliance,",
+          "start_ms": 252780,
+          "end_ms": 253380
+        },
+        {
+          "word": "migrating",
+          "start_ms": 254000,
+          "end_ms": 254160
+        },
+        {
+          "word": "birds",
+          "start_ms": 254160,
+          "end_ms": 254520
+        },
+        {
+          "word": "face",
+          "start_ms": 254520,
+          "end_ms": 254860
+        },
+        {
+          "word": "modern",
+          "start_ms": 254860,
+          "end_ms": 255320
+        },
+        {
+          "word": "hurdles",
+          "start_ms": 255320,
+          "end_ms": 255700
+        },
+        {
+          "word": "evolution",
+          "start_ms": 255700,
+          "end_ms": 256560
+        },
+        {
+          "word": "never",
+          "start_ms": 256560,
+          "end_ms": 257140
+        },
+        {
+          "word": "prepared",
+          "start_ms": 257140,
+          "end_ms": 257560
+        },
+        {
+          "word": "them",
+          "start_ms": 257560,
+          "end_ms": 257840
+        },
+        {
+          "word": "for.",
+          "start_ms": 257840,
+          "end_ms": 259290
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 10,
+      "text": "Tall glass skyscrapers glowing through the night confuse star-guided songbirds; coastal wetlands drained for construction wipe out vital 'refuelling stations' like the Yellow Sea mudflats where exhausted shorebirds must double their weight mid-journey; and shifting spring temperatures can cause caterpillars to hatch two weeks before arriving chicks need them.",
+      "start_ms": 259440,
+      "end_ms": 280220,
+      "words": [
+        {
+          "word": "Tall",
+          "start_ms": 259440,
+          "end_ms": 259460
+        },
+        {
+          "word": "glass",
+          "start_ms": 259460,
+          "end_ms": 259700
+        },
+        {
+          "word": "skyscrapers",
+          "start_ms": 259700,
+          "end_ms": 260700
+        },
+        {
+          "word": "glowing",
+          "start_ms": 260700,
+          "end_ms": 260900
+        },
+        {
+          "word": "through",
+          "start_ms": 260900,
+          "end_ms": 261260
+        },
+        {
+          "word": "the",
+          "start_ms": 261260,
+          "end_ms": 261400
+        },
+        {
+          "word": "night",
+          "start_ms": 261400,
+          "end_ms": 261560
+        },
+        {
+          "word": "confuse",
+          "start_ms": 261560,
+          "end_ms": 262160
+        },
+        {
+          "word": "star-guided",
+          "start_ms": 262160,
+          "end_ms": 263200
+        },
+        {
+          "word": "songbirds;",
+          "start_ms": 263200,
+          "end_ms": 264720
+        },
+        {
+          "word": "coastal",
+          "start_ms": 264720,
+          "end_ms": 264920
+        },
+        {
+          "word": "wetlands",
+          "start_ms": 264920,
+          "end_ms": 265180
+        },
+        {
+          "word": "drained",
+          "start_ms": 265180,
+          "end_ms": 265740
+        },
+        {
+          "word": "for",
+          "start_ms": 265740,
+          "end_ms": 266120
+        },
+        {
+          "word": "construction",
+          "start_ms": 266120,
+          "end_ms": 266480
+        },
+        {
+          "word": "wipe",
+          "start_ms": 266660,
+          "end_ms": 267160
+        },
+        {
+          "word": "out",
+          "start_ms": 267160,
+          "end_ms": 267400
+        },
+        {
+          "word": "vital",
+          "start_ms": 267400,
+          "end_ms": 267640
+        },
+        {
+          "word": "'refuelling",
+          "start_ms": 267640,
+          "end_ms": 268480
+        },
+        {
+          "word": "stations'",
+          "start_ms": 268480,
+          "end_ms": 269080
+        },
+        {
+          "word": "like",
+          "start_ms": 269180,
+          "end_ms": 269200
+        },
+        {
+          "word": "the",
+          "start_ms": 269180,
+          "end_ms": 269300
+        },
+        {
+          "word": "Yellow",
+          "start_ms": 269300,
+          "end_ms": 269520
+        },
+        {
+          "word": "Sea",
+          "start_ms": 269520,
+          "end_ms": 269820
+        },
+        {
+          "word": "mudflats",
+          "start_ms": 269820,
+          "end_ms": 270500
+        },
+        {
+          "word": "where",
+          "start_ms": 270900,
+          "end_ms": 271000
+        },
+        {
+          "word": "exhausted",
+          "start_ms": 271000,
+          "end_ms": 271300
+        },
+        {
+          "word": "shorebirds",
+          "start_ms": 271300,
+          "end_ms": 271940
+        },
+        {
+          "word": "must",
+          "start_ms": 271940,
+          "end_ms": 272220
+        },
+        {
+          "word": "double",
+          "start_ms": 272220,
+          "end_ms": 272540
+        },
+        {
+          "word": "their",
+          "start_ms": 272540,
+          "end_ms": 272820
+        },
+        {
+          "word": "weight",
+          "start_ms": 272820,
+          "end_ms": 273020
+        },
+        {
+          "word": "mid-journey;",
+          "start_ms": 273020,
+          "end_ms": 274640
+        },
+        {
+          "word": "and",
+          "start_ms": 274640,
+          "end_ms": 274700
+        },
+        {
+          "word": "shifting",
+          "start_ms": 274700,
+          "end_ms": 274920
+        },
+        {
+          "word": "spring",
+          "start_ms": 274920,
+          "end_ms": 275380
+        },
+        {
+          "word": "temperatures",
+          "start_ms": 275380,
+          "end_ms": 275840
+        },
+        {
+          "word": "can",
+          "start_ms": 276460,
+          "end_ms": 276560
+        },
+        {
+          "word": "cause",
+          "start_ms": 276560,
+          "end_ms": 276800
+        },
+        {
+          "word": "caterpillars",
+          "start_ms": 276800,
+          "end_ms": 277440
+        },
+        {
+          "word": "to",
+          "start_ms": 277440,
+          "end_ms": 277540
+        },
+        {
+          "word": "hatch",
+          "start_ms": 277540,
+          "end_ms": 277740
+        },
+        {
+          "word": "two",
+          "start_ms": 277740,
+          "end_ms": 278140
+        },
+        {
+          "word": "weeks",
+          "start_ms": 278140,
+          "end_ms": 278360
+        },
+        {
+          "word": "before",
+          "start_ms": 278360,
+          "end_ms": 278860
+        },
+        {
+          "word": "arriving",
+          "start_ms": 278880,
+          "end_ms": 279520
+        },
+        {
+          "word": "chicks",
+          "start_ms": 279520,
+          "end_ms": 279780
+        },
+        {
+          "word": "need",
+          "start_ms": 279780,
+          "end_ms": 280120
+        },
+        {
+          "word": "them.",
+          "start_ms": 280120,
+          "end_ms": 280220
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 11,
+      "text": "That is why protecting migration is a global relay race: dimming downtown office towers during peak spring and autumn passage nights, safeguarding coastal mudflats along international flyways, and keeping neighbourhood parks rich with native berry bushes.",
+      "start_ms": 281260,
+      "end_ms": 299990,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 281260,
+          "end_ms": 281340
+        },
+        {
+          "word": "is",
+          "start_ms": 281340,
+          "end_ms": 281660
+        },
+        {
+          "word": "why",
+          "start_ms": 281660,
+          "end_ms": 281880
+        },
+        {
+          "word": "protecting",
+          "start_ms": 281880,
+          "end_ms": 282420
+        },
+        {
+          "word": "migration",
+          "start_ms": 282420,
+          "end_ms": 282980
+        },
+        {
+          "word": "is",
+          "start_ms": 282980,
+          "end_ms": 283680
+        },
+        {
+          "word": "a",
+          "start_ms": 283680,
+          "end_ms": 283800
+        },
+        {
+          "word": "global",
+          "start_ms": 283800,
+          "end_ms": 284180
+        },
+        {
+          "word": "relay",
+          "start_ms": 284180,
+          "end_ms": 284840
+        },
+        {
+          "word": "race:",
+          "start_ms": 284840,
+          "end_ms": 286240
+        },
+        {
+          "word": "dimming",
+          "start_ms": 286240,
+          "end_ms": 286420
+        },
+        {
+          "word": "downtown",
+          "start_ms": 286420,
+          "end_ms": 286760
+        },
+        {
+          "word": "office",
+          "start_ms": 286760,
+          "end_ms": 287420
+        },
+        {
+          "word": "towers",
+          "start_ms": 287420,
+          "end_ms": 287780
+        },
+        {
+          "word": "during",
+          "start_ms": 287780,
+          "end_ms": 288320
+        },
+        {
+          "word": "peak",
+          "start_ms": 288320,
+          "end_ms": 288560
+        },
+        {
+          "word": "spring",
+          "start_ms": 288560,
+          "end_ms": 289080
+        },
+        {
+          "word": "and",
+          "start_ms": 289080,
+          "end_ms": 289420
+        },
+        {
+          "word": "autumn",
+          "start_ms": 289420,
+          "end_ms": 289700
+        },
+        {
+          "word": "passage",
+          "start_ms": 289700,
+          "end_ms": 290200
+        },
+        {
+          "word": "nights,",
+          "start_ms": 290200,
+          "end_ms": 290600
+        },
+        {
+          "word": "safeguarding",
+          "start_ms": 291380,
+          "end_ms": 292000
+        },
+        {
+          "word": "coastal",
+          "start_ms": 292000,
+          "end_ms": 292300
+        },
+        {
+          "word": "mudflats",
+          "start_ms": 293220,
+          "end_ms": 293320
+        },
+        {
+          "word": "along",
+          "start_ms": 293320,
+          "end_ms": 293720
+        },
+        {
+          "word": "international",
+          "start_ms": 293720,
+          "end_ms": 294260
+        },
+        {
+          "word": "flyways,",
+          "start_ms": 294260,
+          "end_ms": 295020
+        },
+        {
+          "word": "and",
+          "start_ms": 295940,
+          "end_ms": 296040
+        },
+        {
+          "word": "keeping",
+          "start_ms": 296040,
+          "end_ms": 296260
+        },
+        {
+          "word": "neighbourhood",
+          "start_ms": 296380,
+          "end_ms": 296720
+        },
+        {
+          "word": "parks",
+          "start_ms": 296720,
+          "end_ms": 297220
+        },
+        {
+          "word": "rich",
+          "start_ms": 297220,
+          "end_ms": 297940
+        },
+        {
+          "word": "with",
+          "start_ms": 297980,
+          "end_ms": 298320
+        },
+        {
+          "word": "native",
+          "start_ms": 298620,
+          "end_ms": 298720
+        },
+        {
+          "word": "berry",
+          "start_ms": 298720,
+          "end_ms": 299140
+        },
+        {
+          "word": "bushes.",
+          "start_ms": 299140,
+          "end_ms": 299990
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 12,
+      "text": "Even how young birds learn the route varies astonishingly across species.",
+      "start_ms": 300940,
+      "end_ms": 305560,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 300940,
+          "end_ms": 300980
+        },
+        {
+          "word": "how",
+          "start_ms": 300980,
+          "end_ms": 301340
+        },
+        {
+          "word": "young",
+          "start_ms": 301340,
+          "end_ms": 301600
+        },
+        {
+          "word": "birds",
+          "start_ms": 301600,
+          "end_ms": 302160
+        },
+        {
+          "word": "learn",
+          "start_ms": 302160,
+          "end_ms": 302480
+        },
+        {
+          "word": "the",
+          "start_ms": 302480,
+          "end_ms": 302820
+        },
+        {
+          "word": "route",
+          "start_ms": 302820,
+          "end_ms": 303120
+        },
+        {
+          "word": "varies",
+          "start_ms": 303360,
+          "end_ms": 303500
+        },
+        {
+          "word": "astonishingly",
+          "start_ms": 303500,
+          "end_ms": 304720
+        },
+        {
+          "word": "across",
+          "start_ms": 304720,
+          "end_ms": 304960
+        },
+        {
+          "word": "species.",
+          "start_ms": 304960,
+          "end_ms": 305560
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 12,
+      "text": "Young geese and cranes travel right beside their parents during their very first autumn, memorising lakes, valleys, and safe stopover marshes by watching older leaders.",
+      "start_ms": 306580,
+      "end_ms": 317300,
+      "words": [
+        {
+          "word": "Young",
+          "start_ms": 306580,
+          "end_ms": 306700
+        },
+        {
+          "word": "geese",
+          "start_ms": 306700,
+          "end_ms": 307120
+        },
+        {
+          "word": "and",
+          "start_ms": 307120,
+          "end_ms": 307320
+        },
+        {
+          "word": "cranes",
+          "start_ms": 307320,
+          "end_ms": 307800
+        },
+        {
+          "word": "travel",
+          "start_ms": 307800,
+          "end_ms": 308060
+        },
+        {
+          "word": "right",
+          "start_ms": 308060,
+          "end_ms": 308520
+        },
+        {
+          "word": "beside",
+          "start_ms": 308520,
+          "end_ms": 308760
+        },
+        {
+          "word": "their",
+          "start_ms": 308760,
+          "end_ms": 309180
+        },
+        {
+          "word": "parents",
+          "start_ms": 309180,
+          "end_ms": 309600
+        },
+        {
+          "word": "during",
+          "start_ms": 309720,
+          "end_ms": 310120
+        },
+        {
+          "word": "their",
+          "start_ms": 310120,
+          "end_ms": 310360
+        },
+        {
+          "word": "very",
+          "start_ms": 310360,
+          "end_ms": 310620
+        },
+        {
+          "word": "first",
+          "start_ms": 310620,
+          "end_ms": 311080
+        },
+        {
+          "word": "autumn,",
+          "start_ms": 311080,
+          "end_ms": 312130
+        },
+        {
+          "word": "memorising",
+          "start_ms": 312220,
+          "end_ms": 312520
+        },
+        {
+          "word": "lakes,",
+          "start_ms": 312520,
+          "end_ms": 313220
+        },
+        {
+          "word": "valleys,",
+          "start_ms": 313440,
+          "end_ms": 314060
+        },
+        {
+          "word": "and",
+          "start_ms": 314080,
+          "end_ms": 314100
+        },
+        {
+          "word": "safe",
+          "start_ms": 314100,
+          "end_ms": 314360
+        },
+        {
+          "word": "stopover",
+          "start_ms": 314360,
+          "end_ms": 315060
+        },
+        {
+          "word": "marshes",
+          "start_ms": 315060,
+          "end_ms": 315440
+        },
+        {
+          "word": "by",
+          "start_ms": 315820,
+          "end_ms": 315920
+        },
+        {
+          "word": "watching",
+          "start_ms": 315920,
+          "end_ms": 316320
+        },
+        {
+          "word": "older",
+          "start_ms": 316320,
+          "end_ms": 316700
+        },
+        {
+          "word": "leaders.",
+          "start_ms": 316700,
+          "end_ms": 317300
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 12,
+      "text": "Tiny solitary songbirds like European cuckoos or warblers, by contrast, fly completely alone at night—guided by an inherited genetic compass telling them which direction to steer and for roughly how many weeks.",
+      "start_ms": 318580,
+      "end_ms": 333020,
+      "words": [
+        {
+          "word": "Tiny",
+          "start_ms": 318580,
+          "end_ms": 318860
+        },
+        {
+          "word": "solitary",
+          "start_ms": 318860,
+          "end_ms": 319220
+        },
+        {
+          "word": "songbirds",
+          "start_ms": 319220,
+          "end_ms": 320140
+        },
+        {
+          "word": "like",
+          "start_ms": 320140,
+          "end_ms": 320520
+        },
+        {
+          "word": "European",
+          "start_ms": 320520,
+          "end_ms": 320860
+        },
+        {
+          "word": "cuckoos",
+          "start_ms": 320860,
+          "end_ms": 321600
+        },
+        {
+          "word": "or",
+          "start_ms": 321600,
+          "end_ms": 321760
+        },
+        {
+          "word": "warblers,",
+          "start_ms": 321760,
+          "end_ms": 322340
+        },
+        {
+          "word": "by",
+          "start_ms": 322540,
+          "end_ms": 322580
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 322580,
+          "end_ms": 323200
+        },
+        {
+          "word": "fly",
+          "start_ms": 323620,
+          "end_ms": 323720
+        },
+        {
+          "word": "completely",
+          "start_ms": 323720,
+          "end_ms": 324260
+        },
+        {
+          "word": "alone",
+          "start_ms": 324260,
+          "end_ms": 324880
+        },
+        {
+          "word": "at",
+          "start_ms": 324880,
+          "end_ms": 325260
+        },
+        {
+          "word": "night—guided",
+          "start_ms": 325340,
+          "end_ms": 326600
+        },
+        {
+          "word": "by",
+          "start_ms": 326600,
+          "end_ms": 326940
+        },
+        {
+          "word": "an",
+          "start_ms": 326940,
+          "end_ms": 327060
+        },
+        {
+          "word": "inherited",
+          "start_ms": 327060,
+          "end_ms": 327460
+        },
+        {
+          "word": "genetic",
+          "start_ms": 327460,
+          "end_ms": 327900
+        },
+        {
+          "word": "compass",
+          "start_ms": 327900,
+          "end_ms": 328600
+        },
+        {
+          "word": "telling",
+          "start_ms": 328600,
+          "end_ms": 329260
+        },
+        {
+          "word": "them",
+          "start_ms": 329260,
+          "end_ms": 329520
+        },
+        {
+          "word": "which",
+          "start_ms": 329520,
+          "end_ms": 329760
+        },
+        {
+          "word": "direction",
+          "start_ms": 329760,
+          "end_ms": 330220
+        },
+        {
+          "word": "to",
+          "start_ms": 330220,
+          "end_ms": 330520
+        },
+        {
+          "word": "steer",
+          "start_ms": 330520,
+          "end_ms": 330840
+        },
+        {
+          "word": "and",
+          "start_ms": 330840,
+          "end_ms": 331480
+        },
+        {
+          "word": "for",
+          "start_ms": 331480,
+          "end_ms": 331780
+        },
+        {
+          "word": "roughly",
+          "start_ms": 331980,
+          "end_ms": 332080
+        },
+        {
+          "word": "how",
+          "start_ms": 332080,
+          "end_ms": 332320
+        },
+        {
+          "word": "many",
+          "start_ms": 332320,
+          "end_ms": 332500
+        },
+        {
+          "word": "weeks.",
+          "start_ms": 332500,
+          "end_ms": 333020
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 13,
+      "text": "In recent years, feather-light GPS backpacks weighing less than a single gram have let ornithologists follow individual swallows and cuckoos live across continents, uncovering secret stopovers nobody ever knew existed.",
+      "start_ms": 334020,
+      "end_ms": 349160,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 334020,
+          "end_ms": 334120
+        },
+        {
+          "word": "recent",
+          "start_ms": 334120,
+          "end_ms": 334280
+        },
+        {
+          "word": "years,",
+          "start_ms": 334280,
+          "end_ms": 334680
+        },
+        {
+          "word": "feather-light",
+          "start_ms": 335360,
+          "end_ms": 335720
+        },
+        {
+          "word": "GPS",
+          "start_ms": 335720,
+          "end_ms": 336100
+        },
+        {
+          "word": "backpacks",
+          "start_ms": 336100,
+          "end_ms": 337100
+        },
+        {
+          "word": "weighing",
+          "start_ms": 337540,
+          "end_ms": 337640
+        },
+        {
+          "word": "less",
+          "start_ms": 337640,
+          "end_ms": 337980
+        },
+        {
+          "word": "than",
+          "start_ms": 337980,
+          "end_ms": 338240
+        },
+        {
+          "word": "a",
+          "start_ms": 338240,
+          "end_ms": 338320
+        },
+        {
+          "word": "single",
+          "start_ms": 338320,
+          "end_ms": 338680
+        },
+        {
+          "word": "gram",
+          "start_ms": 338680,
+          "end_ms": 339140
+        },
+        {
+          "word": "have",
+          "start_ms": 339140,
+          "end_ms": 339820
+        },
+        {
+          "word": "let",
+          "start_ms": 339820,
+          "end_ms": 339980
+        },
+        {
+          "word": "ornithologists",
+          "start_ms": 339980,
+          "end_ms": 340700
+        },
+        {
+          "word": "follow",
+          "start_ms": 340700,
+          "end_ms": 341280
+        },
+        {
+          "word": "individual",
+          "start_ms": 341280,
+          "end_ms": 342040
+        },
+        {
+          "word": "swallows",
+          "start_ms": 342040,
+          "end_ms": 342940
+        },
+        {
+          "word": "and",
+          "start_ms": 342940,
+          "end_ms": 343100
+        },
+        {
+          "word": "cuckoos",
+          "start_ms": 343380,
+          "end_ms": 343480
+        },
+        {
+          "word": "live",
+          "start_ms": 343480,
+          "end_ms": 343920
+        },
+        {
+          "word": "across",
+          "start_ms": 343920,
+          "end_ms": 344480
+        },
+        {
+          "word": "continents,",
+          "start_ms": 344480,
+          "end_ms": 344940
+        },
+        {
+          "word": "uncovering",
+          "start_ms": 345700,
+          "end_ms": 346180
+        },
+        {
+          "word": "secret",
+          "start_ms": 346180,
+          "end_ms": 346540
+        },
+        {
+          "word": "stopovers",
+          "start_ms": 346540,
+          "end_ms": 347360
+        },
+        {
+          "word": "nobody",
+          "start_ms": 347360,
+          "end_ms": 347860
+        },
+        {
+          "word": "ever",
+          "start_ms": 347860,
+          "end_ms": 348500
+        },
+        {
+          "word": "knew",
+          "start_ms": 348500,
+          "end_ms": 348680
+        },
+        {
+          "word": "existed.",
+          "start_ms": 348680,
+          "end_ms": 349160
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 14,
+      "text": "The next time you hear distant geese calling high above an autumn street, pause and look up.",
+      "start_ms": 350800,
+      "end_ms": 356820,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 350800,
+          "end_ms": 350900
+        },
+        {
+          "word": "next",
+          "start_ms": 350900,
+          "end_ms": 351040
+        },
+        {
+          "word": "time",
+          "start_ms": 351040,
+          "end_ms": 351320
+        },
+        {
+          "word": "you",
+          "start_ms": 351320,
+          "end_ms": 351500
+        },
+        {
+          "word": "hear",
+          "start_ms": 351500,
+          "end_ms": 351680
+        },
+        {
+          "word": "distant",
+          "start_ms": 351680,
+          "end_ms": 352180
+        },
+        {
+          "word": "geese",
+          "start_ms": 352180,
+          "end_ms": 352630
+        },
+        {
+          "word": "calling",
+          "start_ms": 352740,
+          "end_ms": 353140
+        },
+        {
+          "word": "high",
+          "start_ms": 353140,
+          "end_ms": 353740
+        },
+        {
+          "word": "above",
+          "start_ms": 353740,
+          "end_ms": 354160
+        },
+        {
+          "word": "an",
+          "start_ms": 354160,
+          "end_ms": 354340
+        },
+        {
+          "word": "autumn",
+          "start_ms": 354560,
+          "end_ms": 354720
+        },
+        {
+          "word": "street,",
+          "start_ms": 354720,
+          "end_ms": 355080
+        },
+        {
+          "word": "pause",
+          "start_ms": 355740,
+          "end_ms": 356000
+        },
+        {
+          "word": "and",
+          "start_ms": 356000,
+          "end_ms": 356400
+        },
+        {
+          "word": "look",
+          "start_ms": 356400,
+          "end_ms": 356600
+        },
+        {
+          "word": "up.",
+          "start_ms": 356600,
+          "end_ms": 356820
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 14,
+      "text": "Passing overhead are travellers guided by starlight, magnetism, and ancient memory—stitching continents together on wings barely thicker than paper.",
+      "start_ms": 357840,
+      "end_ms": 368760,
+      "words": [
+        {
+          "word": "Passing",
+          "start_ms": 357840,
+          "end_ms": 358020
+        },
+        {
+          "word": "overhead",
+          "start_ms": 358020,
+          "end_ms": 358520
+        },
+        {
+          "word": "are",
+          "start_ms": 358520,
+          "end_ms": 358880
+        },
+        {
+          "word": "travellers",
+          "start_ms": 359000,
+          "end_ms": 359300
+        },
+        {
+          "word": "guided",
+          "start_ms": 359300,
+          "end_ms": 359760
+        },
+        {
+          "word": "by",
+          "start_ms": 359760,
+          "end_ms": 360120
+        },
+        {
+          "word": "starlight,",
+          "start_ms": 360120,
+          "end_ms": 360900
+        },
+        {
+          "word": "magnetism,",
+          "start_ms": 361400,
+          "end_ms": 361820
+        },
+        {
+          "word": "and",
+          "start_ms": 362320,
+          "end_ms": 362360
+        },
+        {
+          "word": "ancient",
+          "start_ms": 362360,
+          "end_ms": 362780
+        },
+        {
+          "word": "memory—stitching",
+          "start_ms": 362780,
+          "end_ms": 364460
+        },
+        {
+          "word": "continents",
+          "start_ms": 364460,
+          "end_ms": 364900
+        },
+        {
+          "word": "together",
+          "start_ms": 364900,
+          "end_ms": 365540
+        },
+        {
+          "word": "on",
+          "start_ms": 365540,
+          "end_ms": 366200
+        },
+        {
+          "word": "wings",
+          "start_ms": 366200,
+          "end_ms": 366460
+        },
+        {
+          "word": "barely",
+          "start_ms": 366460,
+          "end_ms": 367120
+        },
+        {
+          "word": "thicker",
+          "start_ms": 367120,
+          "end_ms": 367560
+        },
+        {
+          "word": "than",
+          "start_ms": 367560,
+          "end_ms": 367960
+        },
+        {
+          "word": "paper.",
+          "start_ms": 367960,
+          "end_ms": 368760
+        }
+      ]
+    }
+  ]
+}

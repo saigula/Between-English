@@ -1,0 +1,3607 @@
+{
+  "article_id": "C07-13",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "b0d8bce1a1c759b84bb69b34405e7744ea0da73435022f1de3054e5b4e85f641",
+  "duration_ms": 252530,
+  "input_lufs": -19.18,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Does a Ticket Reach Your Phone?",
+      "start_ms": 160,
+      "end_ms": 1940,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 160,
+          "end_ms": 200
+        },
+        {
+          "word": "Does",
+          "start_ms": 200,
+          "end_ms": 400
+        },
+        {
+          "word": "a",
+          "start_ms": 400,
+          "end_ms": 560
+        },
+        {
+          "word": "Ticket",
+          "start_ms": 560,
+          "end_ms": 820
+        },
+        {
+          "word": "Reach",
+          "start_ms": 820,
+          "end_ms": 1240
+        },
+        {
+          "word": "Your",
+          "start_ms": 1240,
+          "end_ms": 1520
+        },
+        {
+          "word": "Phone?",
+          "start_ms": 1520,
+          "end_ms": 1940
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Twenty years ago, catching a train or going to a concert meant queuing at a glass ticket window, guarding a fragile strip of printed paper with your life, and patting your pockets in panic every ten minutes to make sure it hadn't fallen out.",
+      "start_ms": 2960,
+      "end_ms": 15820,
+      "words": [
+        {
+          "word": "Twenty",
+          "start_ms": 2960,
+          "end_ms": 3020
+        },
+        {
+          "word": "years",
+          "start_ms": 3020,
+          "end_ms": 3320
+        },
+        {
+          "word": "ago,",
+          "start_ms": 3320,
+          "end_ms": 3740
+        },
+        {
+          "word": "catching",
+          "start_ms": 4080,
+          "end_ms": 4240
+        },
+        {
+          "word": "a",
+          "start_ms": 4240,
+          "end_ms": 4360
+        },
+        {
+          "word": "train",
+          "start_ms": 4360,
+          "end_ms": 4640
+        },
+        {
+          "word": "or",
+          "start_ms": 4640,
+          "end_ms": 5060
+        },
+        {
+          "word": "going",
+          "start_ms": 5060,
+          "end_ms": 5280
+        },
+        {
+          "word": "to",
+          "start_ms": 5280,
+          "end_ms": 5420
+        },
+        {
+          "word": "a",
+          "start_ms": 5420,
+          "end_ms": 5520
+        },
+        {
+          "word": "concert",
+          "start_ms": 5520,
+          "end_ms": 5980
+        },
+        {
+          "word": "meant",
+          "start_ms": 5980,
+          "end_ms": 6260
+        },
+        {
+          "word": "queuing",
+          "start_ms": 6260,
+          "end_ms": 6980
+        },
+        {
+          "word": "at",
+          "start_ms": 6980,
+          "end_ms": 7100
+        },
+        {
+          "word": "a",
+          "start_ms": 7100,
+          "end_ms": 7180
+        },
+        {
+          "word": "glass",
+          "start_ms": 7180,
+          "end_ms": 7460
+        },
+        {
+          "word": "ticket",
+          "start_ms": 7460,
+          "end_ms": 7900
+        },
+        {
+          "word": "window,",
+          "start_ms": 7900,
+          "end_ms": 8520
+        },
+        {
+          "word": "guarding",
+          "start_ms": 8780,
+          "end_ms": 9040
+        },
+        {
+          "word": "a",
+          "start_ms": 9040,
+          "end_ms": 9200
+        },
+        {
+          "word": "fragile",
+          "start_ms": 9200,
+          "end_ms": 9480
+        },
+        {
+          "word": "strip",
+          "start_ms": 9480,
+          "end_ms": 10040
+        },
+        {
+          "word": "of",
+          "start_ms": 10040,
+          "end_ms": 10240
+        },
+        {
+          "word": "printed",
+          "start_ms": 10240,
+          "end_ms": 10520
+        },
+        {
+          "word": "paper",
+          "start_ms": 10520,
+          "end_ms": 10880
+        },
+        {
+          "word": "with",
+          "start_ms": 10880,
+          "end_ms": 11240
+        },
+        {
+          "word": "your",
+          "start_ms": 11240,
+          "end_ms": 11380
+        },
+        {
+          "word": "life,",
+          "start_ms": 11380,
+          "end_ms": 11620
+        },
+        {
+          "word": "and",
+          "start_ms": 11620,
+          "end_ms": 11900
+        },
+        {
+          "word": "patting",
+          "start_ms": 11900,
+          "end_ms": 12540
+        },
+        {
+          "word": "your",
+          "start_ms": 12540,
+          "end_ms": 12660
+        },
+        {
+          "word": "pockets",
+          "start_ms": 12660,
+          "end_ms": 13060
+        },
+        {
+          "word": "in",
+          "start_ms": 13080,
+          "end_ms": 13280
+        },
+        {
+          "word": "panic",
+          "start_ms": 13280,
+          "end_ms": 13500
+        },
+        {
+          "word": "every",
+          "start_ms": 13500,
+          "end_ms": 13840
+        },
+        {
+          "word": "ten",
+          "start_ms": 13840,
+          "end_ms": 14100
+        },
+        {
+          "word": "minutes",
+          "start_ms": 14100,
+          "end_ms": 14360
+        },
+        {
+          "word": "to",
+          "start_ms": 14360,
+          "end_ms": 14640
+        },
+        {
+          "word": "make",
+          "start_ms": 14640,
+          "end_ms": 14760
+        },
+        {
+          "word": "sure",
+          "start_ms": 14760,
+          "end_ms": 14980
+        },
+        {
+          "word": "it",
+          "start_ms": 14980,
+          "end_ms": 15100
+        },
+        {
+          "word": "hadn't",
+          "start_ms": 15100,
+          "end_ms": 15300
+        },
+        {
+          "word": "fallen",
+          "start_ms": 15300,
+          "end_ms": 15520
+        },
+        {
+          "word": "out.",
+          "start_ms": 15520,
+          "end_ms": 15820
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Today, you tap 'Confirm' on a bright screen, wait two seconds, and a crisp black-and-white square—a digital ticket—slides neatly into your phone.",
+      "start_ms": 16620,
+      "end_ms": 25920,
+      "words": [
+        {
+          "word": "Today,",
+          "start_ms": 16620,
+          "end_ms": 16920
+        },
+        {
+          "word": "you",
+          "start_ms": 17100,
+          "end_ms": 17200
+        },
+        {
+          "word": "tap",
+          "start_ms": 17200,
+          "end_ms": 17400
+        },
+        {
+          "word": "'Confirm'",
+          "start_ms": 17400,
+          "end_ms": 18160
+        },
+        {
+          "word": "on",
+          "start_ms": 18160,
+          "end_ms": 18220
+        },
+        {
+          "word": "a",
+          "start_ms": 18220,
+          "end_ms": 18300
+        },
+        {
+          "word": "bright",
+          "start_ms": 18300,
+          "end_ms": 18440
+        },
+        {
+          "word": "screen,",
+          "start_ms": 18440,
+          "end_ms": 18790
+        },
+        {
+          "word": "wait",
+          "start_ms": 19280,
+          "end_ms": 19400
+        },
+        {
+          "word": "two",
+          "start_ms": 19400,
+          "end_ms": 19680
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 19680,
+          "end_ms": 20280
+        },
+        {
+          "word": "and",
+          "start_ms": 20520,
+          "end_ms": 20600
+        },
+        {
+          "word": "a",
+          "start_ms": 20600,
+          "end_ms": 20700
+        },
+        {
+          "word": "crisp",
+          "start_ms": 20700,
+          "end_ms": 20880
+        },
+        {
+          "word": "black-and-white",
+          "start_ms": 20880,
+          "end_ms": 21660
+        },
+        {
+          "word": "square—a",
+          "start_ms": 21660,
+          "end_ms": 22580
+        },
+        {
+          "word": "digital",
+          "start_ms": 22580,
+          "end_ms": 22800
+        },
+        {
+          "word": "ticket—slides",
+          "start_ms": 22800,
+          "end_ms": 23840
+        },
+        {
+          "word": "neatly",
+          "start_ms": 23840,
+          "end_ms": 24080
+        },
+        {
+          "word": "into",
+          "start_ms": 24080,
+          "end_ms": 24560
+        },
+        {
+          "word": "your",
+          "start_ms": 24560,
+          "end_ms": 24720
+        },
+        {
+          "word": "phone.",
+          "start_ms": 24720,
+          "end_ms": 25920
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "That effortless two-second checkout hides an intricate, high-speed choreography across multiple computers designed to solve three surprisingly tough puzzles: never selling the exact same seat twice, moving money safely, and proving at the station gate that your ticket is genuine—not a screenshot copied from a friend.",
+      "start_ms": 26220,
+      "end_ms": 45360,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 26220,
+          "end_ms": 26240
+        },
+        {
+          "word": "effortless",
+          "start_ms": 26240,
+          "end_ms": 26920
+        },
+        {
+          "word": "two-second",
+          "start_ms": 26920,
+          "end_ms": 27620
+        },
+        {
+          "word": "checkout",
+          "start_ms": 27620,
+          "end_ms": 27960
+        },
+        {
+          "word": "hides",
+          "start_ms": 28480,
+          "end_ms": 28580
+        },
+        {
+          "word": "an",
+          "start_ms": 28580,
+          "end_ms": 28740
+        },
+        {
+          "word": "intricate,",
+          "start_ms": 28740,
+          "end_ms": 29140
+        },
+        {
+          "word": "high-speed",
+          "start_ms": 29740,
+          "end_ms": 30180
+        },
+        {
+          "word": "choreography",
+          "start_ms": 30180,
+          "end_ms": 31080
+        },
+        {
+          "word": "across",
+          "start_ms": 31300,
+          "end_ms": 31400
+        },
+        {
+          "word": "multiple",
+          "start_ms": 31400,
+          "end_ms": 31720
+        },
+        {
+          "word": "computers",
+          "start_ms": 31720,
+          "end_ms": 32300
+        },
+        {
+          "word": "designed",
+          "start_ms": 32300,
+          "end_ms": 33120
+        },
+        {
+          "word": "to",
+          "start_ms": 33120,
+          "end_ms": 33280
+        },
+        {
+          "word": "solve",
+          "start_ms": 33280,
+          "end_ms": 33500
+        },
+        {
+          "word": "three",
+          "start_ms": 33500,
+          "end_ms": 33880
+        },
+        {
+          "word": "surprisingly",
+          "start_ms": 33880,
+          "end_ms": 34580
+        },
+        {
+          "word": "tough",
+          "start_ms": 34580,
+          "end_ms": 34940
+        },
+        {
+          "word": "puzzles:",
+          "start_ms": 35310,
+          "end_ms": 36060
+        },
+        {
+          "word": "never",
+          "start_ms": 36060,
+          "end_ms": 36160
+        },
+        {
+          "word": "selling",
+          "start_ms": 36160,
+          "end_ms": 36460
+        },
+        {
+          "word": "the",
+          "start_ms": 36460,
+          "end_ms": 36680
+        },
+        {
+          "word": "exact",
+          "start_ms": 36680,
+          "end_ms": 36860
+        },
+        {
+          "word": "same",
+          "start_ms": 36860,
+          "end_ms": 37240
+        },
+        {
+          "word": "seat",
+          "start_ms": 37240,
+          "end_ms": 37520
+        },
+        {
+          "word": "twice,",
+          "start_ms": 37520,
+          "end_ms": 38270
+        },
+        {
+          "word": "moving",
+          "start_ms": 38460,
+          "end_ms": 38640
+        },
+        {
+          "word": "money",
+          "start_ms": 38640,
+          "end_ms": 38920
+        },
+        {
+          "word": "safely,",
+          "start_ms": 38920,
+          "end_ms": 39580
+        },
+        {
+          "word": "and",
+          "start_ms": 39920,
+          "end_ms": 40020
+        },
+        {
+          "word": "proving",
+          "start_ms": 40020,
+          "end_ms": 40280
+        },
+        {
+          "word": "at",
+          "start_ms": 40280,
+          "end_ms": 40480
+        },
+        {
+          "word": "the",
+          "start_ms": 40480,
+          "end_ms": 40560
+        },
+        {
+          "word": "station",
+          "start_ms": 40560,
+          "end_ms": 40820
+        },
+        {
+          "word": "gate",
+          "start_ms": 40820,
+          "end_ms": 41140
+        },
+        {
+          "word": "that",
+          "start_ms": 41140,
+          "end_ms": 41360
+        },
+        {
+          "word": "your",
+          "start_ms": 41360,
+          "end_ms": 41500
+        },
+        {
+          "word": "ticket",
+          "start_ms": 41500,
+          "end_ms": 41780
+        },
+        {
+          "word": "is",
+          "start_ms": 41780,
+          "end_ms": 42040
+        },
+        {
+          "word": "genuine—not",
+          "start_ms": 42040,
+          "end_ms": 43060
+        },
+        {
+          "word": "a",
+          "start_ms": 43060,
+          "end_ms": 43160
+        },
+        {
+          "word": "screenshot",
+          "start_ms": 43160,
+          "end_ms": 43520
+        },
+        {
+          "word": "copied",
+          "start_ms": 43520,
+          "end_ms": 44040
+        },
+        {
+          "word": "from",
+          "start_ms": 44040,
+          "end_ms": 44360
+        },
+        {
+          "word": "a",
+          "start_ms": 44360,
+          "end_ms": 44460
+        },
+        {
+          "word": "friend.",
+          "start_ms": 44460,
+          "end_ms": 45360
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 3,
+      "text": "Puzzle One begins the exact second you pick Seat 12A on the 9:15 express train.",
+      "start_ms": 45860,
+      "end_ms": 50800,
+      "words": [
+        {
+          "word": "Puzzle",
+          "start_ms": 45860,
+          "end_ms": 45880
+        },
+        {
+          "word": "One",
+          "start_ms": 45860,
+          "end_ms": 46160
+        },
+        {
+          "word": "begins",
+          "start_ms": 46160,
+          "end_ms": 46700
+        },
+        {
+          "word": "the",
+          "start_ms": 46700,
+          "end_ms": 46960
+        },
+        {
+          "word": "exact",
+          "start_ms": 46960,
+          "end_ms": 47160
+        },
+        {
+          "word": "second",
+          "start_ms": 47160,
+          "end_ms": 47640
+        },
+        {
+          "word": "you",
+          "start_ms": 47640,
+          "end_ms": 47880
+        },
+        {
+          "word": "pick",
+          "start_ms": 47880,
+          "end_ms": 48060
+        },
+        {
+          "word": "Seat",
+          "start_ms": 48060,
+          "end_ms": 48400
+        },
+        {
+          "word": "12A",
+          "start_ms": 48400,
+          "end_ms": 49020
+        },
+        {
+          "word": "on",
+          "start_ms": 49020,
+          "end_ms": 49300
+        },
+        {
+          "word": "the",
+          "start_ms": 49300,
+          "end_ms": 49400
+        },
+        {
+          "word": "9:15",
+          "start_ms": 49900,
+          "end_ms": 50000
+        },
+        {
+          "word": "express",
+          "start_ms": 50000,
+          "end_ms": 50400
+        },
+        {
+          "word": "train.",
+          "start_ms": 50400,
+          "end_ms": 50800
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Imagine five thousand travellers clicking the exact same holiday train simultaneously.",
+      "start_ms": 51360,
+      "end_ms": 55900,
+      "words": [
+        {
+          "word": "Imagine",
+          "start_ms": 51360,
+          "end_ms": 51580
+        },
+        {
+          "word": "five",
+          "start_ms": 51580,
+          "end_ms": 52180
+        },
+        {
+          "word": "thousand",
+          "start_ms": 52180,
+          "end_ms": 52580
+        },
+        {
+          "word": "travellers",
+          "start_ms": 52740,
+          "end_ms": 53120
+        },
+        {
+          "word": "clicking",
+          "start_ms": 53120,
+          "end_ms": 53500
+        },
+        {
+          "word": "the",
+          "start_ms": 53500,
+          "end_ms": 53740
+        },
+        {
+          "word": "exact",
+          "start_ms": 53740,
+          "end_ms": 54000
+        },
+        {
+          "word": "same",
+          "start_ms": 54000,
+          "end_ms": 54500
+        },
+        {
+          "word": "holiday",
+          "start_ms": 54500,
+          "end_ms": 54820
+        },
+        {
+          "word": "train",
+          "start_ms": 54820,
+          "end_ms": 55100
+        },
+        {
+          "word": "simultaneously.",
+          "start_ms": 55100,
+          "end_ms": 55900
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Without smart refereeing, two people could pay for Seat 12A at the same millisecond.",
+      "start_ms": 56980,
+      "end_ms": 61130,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 56980,
+          "end_ms": 57000
+        },
+        {
+          "word": "smart",
+          "start_ms": 57000,
+          "end_ms": 57320
+        },
+        {
+          "word": "refereeing,",
+          "start_ms": 57320,
+          "end_ms": 58100
+        },
+        {
+          "word": "two",
+          "start_ms": 58360,
+          "end_ms": 58440
+        },
+        {
+          "word": "people",
+          "start_ms": 58440,
+          "end_ms": 58780
+        },
+        {
+          "word": "could",
+          "start_ms": 58780,
+          "end_ms": 59000
+        },
+        {
+          "word": "pay",
+          "start_ms": 59000,
+          "end_ms": 59220
+        },
+        {
+          "word": "for",
+          "start_ms": 59220,
+          "end_ms": 59400
+        },
+        {
+          "word": "Seat",
+          "start_ms": 59400,
+          "end_ms": 59620
+        },
+        {
+          "word": "12A",
+          "start_ms": 59620,
+          "end_ms": 60120
+        },
+        {
+          "word": "at",
+          "start_ms": 60120,
+          "end_ms": 60280
+        },
+        {
+          "word": "the",
+          "start_ms": 60280,
+          "end_ms": 60380
+        },
+        {
+          "word": "same",
+          "start_ms": 60380,
+          "end_ms": 60580
+        },
+        {
+          "word": "millisecond.",
+          "start_ms": 60580,
+          "end_ms": 61130
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "To stop double-booking, the railway's central database places a temporary digital padlock—called an inventory hold—on Seat 12A the moment you proceed to checkout, usually for ten to fifteen minutes.",
+      "start_ms": 62000,
+      "end_ms": 72760,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 62000,
+          "end_ms": 62100
+        },
+        {
+          "word": "stop",
+          "start_ms": 62100,
+          "end_ms": 62300
+        },
+        {
+          "word": "double-booking,",
+          "start_ms": 62300,
+          "end_ms": 62800
+        },
+        {
+          "word": "the",
+          "start_ms": 63260,
+          "end_ms": 63360
+        },
+        {
+          "word": "railway's",
+          "start_ms": 63360,
+          "end_ms": 63780
+        },
+        {
+          "word": "central",
+          "start_ms": 63780,
+          "end_ms": 64020
+        },
+        {
+          "word": "database",
+          "start_ms": 64020,
+          "end_ms": 64320
+        },
+        {
+          "word": "places",
+          "start_ms": 64320,
+          "end_ms": 64920
+        },
+        {
+          "word": "a",
+          "start_ms": 64920,
+          "end_ms": 65080
+        },
+        {
+          "word": "temporary",
+          "start_ms": 65080,
+          "end_ms": 65460
+        },
+        {
+          "word": "digital",
+          "start_ms": 65460,
+          "end_ms": 66080
+        },
+        {
+          "word": "padlock—called",
+          "start_ms": 66080,
+          "end_ms": 67030
+        },
+        {
+          "word": "an",
+          "start_ms": 67380,
+          "end_ms": 67500
+        },
+        {
+          "word": "inventory",
+          "start_ms": 67500,
+          "end_ms": 67920
+        },
+        {
+          "word": "hold—on",
+          "start_ms": 67920,
+          "end_ms": 68560
+        },
+        {
+          "word": "Seat",
+          "start_ms": 68560,
+          "end_ms": 68740
+        },
+        {
+          "word": "12A",
+          "start_ms": 68740,
+          "end_ms": 69260
+        },
+        {
+          "word": "the",
+          "start_ms": 69640,
+          "end_ms": 69740
+        },
+        {
+          "word": "moment",
+          "start_ms": 69740,
+          "end_ms": 69960
+        },
+        {
+          "word": "you",
+          "start_ms": 69960,
+          "end_ms": 70100
+        },
+        {
+          "word": "proceed",
+          "start_ms": 70100,
+          "end_ms": 70280
+        },
+        {
+          "word": "to",
+          "start_ms": 70280,
+          "end_ms": 70480
+        },
+        {
+          "word": "checkout,",
+          "start_ms": 70480,
+          "end_ms": 70880
+        },
+        {
+          "word": "usually",
+          "start_ms": 71300,
+          "end_ms": 71500
+        },
+        {
+          "word": "for",
+          "start_ms": 71500,
+          "end_ms": 71760
+        },
+        {
+          "word": "ten",
+          "start_ms": 71760,
+          "end_ms": 72020
+        },
+        {
+          "word": "to",
+          "start_ms": 72020,
+          "end_ms": 72180
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 72180,
+          "end_ms": 72400
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 72400,
+          "end_ms": 72760
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "If you pay in time, the lock becomes yours; if you get distracted and close the app, the timer expires and Seat 12A silently returns to the public pool.",
+      "start_ms": 73460,
+      "end_ms": 81500,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 73460,
+          "end_ms": 73560
+        },
+        {
+          "word": "you",
+          "start_ms": 73560,
+          "end_ms": 73640
+        },
+        {
+          "word": "pay",
+          "start_ms": 73640,
+          "end_ms": 73780
+        },
+        {
+          "word": "in",
+          "start_ms": 73780,
+          "end_ms": 73920
+        },
+        {
+          "word": "time,",
+          "start_ms": 73920,
+          "end_ms": 74270
+        },
+        {
+          "word": "the",
+          "start_ms": 74420,
+          "end_ms": 74520
+        },
+        {
+          "word": "lock",
+          "start_ms": 74520,
+          "end_ms": 74640
+        },
+        {
+          "word": "becomes",
+          "start_ms": 74640,
+          "end_ms": 74940
+        },
+        {
+          "word": "yours;",
+          "start_ms": 74940,
+          "end_ms": 75740
+        },
+        {
+          "word": "if",
+          "start_ms": 75740,
+          "end_ms": 75900
+        },
+        {
+          "word": "you",
+          "start_ms": 75920,
+          "end_ms": 76020
+        },
+        {
+          "word": "get",
+          "start_ms": 76020,
+          "end_ms": 76140
+        },
+        {
+          "word": "distracted",
+          "start_ms": 76140,
+          "end_ms": 76400
+        },
+        {
+          "word": "and",
+          "start_ms": 76400,
+          "end_ms": 76860
+        },
+        {
+          "word": "close",
+          "start_ms": 76860,
+          "end_ms": 77060
+        },
+        {
+          "word": "the",
+          "start_ms": 77060,
+          "end_ms": 77260
+        },
+        {
+          "word": "app,",
+          "start_ms": 77260,
+          "end_ms": 77540
+        },
+        {
+          "word": "the",
+          "start_ms": 77920,
+          "end_ms": 77960
+        },
+        {
+          "word": "timer",
+          "start_ms": 77960,
+          "end_ms": 78180
+        },
+        {
+          "word": "expires",
+          "start_ms": 78180,
+          "end_ms": 78620
+        },
+        {
+          "word": "and",
+          "start_ms": 79160,
+          "end_ms": 79260
+        },
+        {
+          "word": "Seat",
+          "start_ms": 79260,
+          "end_ms": 79440
+        },
+        {
+          "word": "12A",
+          "start_ms": 79580,
+          "end_ms": 79860
+        },
+        {
+          "word": "silently",
+          "start_ms": 79860,
+          "end_ms": 80100
+        },
+        {
+          "word": "returns",
+          "start_ms": 80100,
+          "end_ms": 80620
+        },
+        {
+          "word": "to",
+          "start_ms": 80620,
+          "end_ms": 80860
+        },
+        {
+          "word": "the",
+          "start_ms": 80860,
+          "end_ms": 80940
+        },
+        {
+          "word": "public",
+          "start_ms": 80940,
+          "end_ms": 81140
+        },
+        {
+          "word": "pool.",
+          "start_ms": 81140,
+          "end_ms": 81500
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Next comes Puzzle Two: safe payment.",
+      "start_ms": 82600,
+      "end_ms": 85000,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 82600,
+          "end_ms": 82640
+        },
+        {
+          "word": "comes",
+          "start_ms": 82640,
+          "end_ms": 82960
+        },
+        {
+          "word": "Puzzle",
+          "start_ms": 82960,
+          "end_ms": 83180
+        },
+        {
+          "word": "Two:",
+          "start_ms": 83180,
+          "end_ms": 84160
+        },
+        {
+          "word": "safe",
+          "start_ms": 84160,
+          "end_ms": 84200
+        },
+        {
+          "word": "payment.",
+          "start_ms": 84200,
+          "end_ms": 85000
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "When you confirm payment using a bank card or mobile wallet, your phone does not email your raw bank details in plain text to the train operator.",
+      "start_ms": 85440,
+      "end_ms": 92740,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 85440,
+          "end_ms": 85460
+        },
+        {
+          "word": "you",
+          "start_ms": 85460,
+          "end_ms": 85560
+        },
+        {
+          "word": "confirm",
+          "start_ms": 85560,
+          "end_ms": 85780
+        },
+        {
+          "word": "payment",
+          "start_ms": 85780,
+          "end_ms": 86240
+        },
+        {
+          "word": "using",
+          "start_ms": 86240,
+          "end_ms": 86640
+        },
+        {
+          "word": "a",
+          "start_ms": 86640,
+          "end_ms": 86860
+        },
+        {
+          "word": "bank",
+          "start_ms": 86860,
+          "end_ms": 87000
+        },
+        {
+          "word": "card",
+          "start_ms": 87000,
+          "end_ms": 87360
+        },
+        {
+          "word": "or",
+          "start_ms": 87360,
+          "end_ms": 87580
+        },
+        {
+          "word": "mobile",
+          "start_ms": 87580,
+          "end_ms": 87780
+        },
+        {
+          "word": "wallet,",
+          "start_ms": 87780,
+          "end_ms": 88280
+        },
+        {
+          "word": "your",
+          "start_ms": 88580,
+          "end_ms": 88680
+        },
+        {
+          "word": "phone",
+          "start_ms": 88680,
+          "end_ms": 88940
+        },
+        {
+          "word": "does",
+          "start_ms": 88940,
+          "end_ms": 89140
+        },
+        {
+          "word": "not",
+          "start_ms": 89140,
+          "end_ms": 89260
+        },
+        {
+          "word": "email",
+          "start_ms": 89260,
+          "end_ms": 89580
+        },
+        {
+          "word": "your",
+          "start_ms": 89580,
+          "end_ms": 89820
+        },
+        {
+          "word": "raw",
+          "start_ms": 89820,
+          "end_ms": 90080
+        },
+        {
+          "word": "bank",
+          "start_ms": 90080,
+          "end_ms": 90380
+        },
+        {
+          "word": "details",
+          "start_ms": 90380,
+          "end_ms": 90760
+        },
+        {
+          "word": "in",
+          "start_ms": 90800,
+          "end_ms": 91160
+        },
+        {
+          "word": "plain",
+          "start_ms": 91160,
+          "end_ms": 91360
+        },
+        {
+          "word": "text",
+          "start_ms": 91360,
+          "end_ms": 91680
+        },
+        {
+          "word": "to",
+          "start_ms": 91680,
+          "end_ms": 91900
+        },
+        {
+          "word": "the",
+          "start_ms": 91900,
+          "end_ms": 91960
+        },
+        {
+          "word": "train",
+          "start_ms": 91960,
+          "end_ms": 92160
+        },
+        {
+          "word": "operator.",
+          "start_ms": 92160,
+          "end_ms": 92740
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Instead, an encrypted payment gateway verifies your identity via fingerprint, face scan, or banking code, checks that your account holds enough funds, and flashes back a tiny cryptographically signed receipt saying, 'Approved—issue the ticket!'",
+      "start_ms": 93280,
+      "end_ms": 106340,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 93280,
+          "end_ms": 93900
+        },
+        {
+          "word": "an",
+          "start_ms": 93920,
+          "end_ms": 93940
+        },
+        {
+          "word": "encrypted",
+          "start_ms": 93940,
+          "end_ms": 94260
+        },
+        {
+          "word": "payment",
+          "start_ms": 94260,
+          "end_ms": 94760
+        },
+        {
+          "word": "gateway",
+          "start_ms": 94760,
+          "end_ms": 95160
+        },
+        {
+          "word": "verifies",
+          "start_ms": 95160,
+          "end_ms": 96060
+        },
+        {
+          "word": "your",
+          "start_ms": 96060,
+          "end_ms": 96180
+        },
+        {
+          "word": "identity",
+          "start_ms": 96180,
+          "end_ms": 96460
+        },
+        {
+          "word": "via",
+          "start_ms": 96460,
+          "end_ms": 96940
+        },
+        {
+          "word": "fingerprint,",
+          "start_ms": 96940,
+          "end_ms": 97500
+        },
+        {
+          "word": "face",
+          "start_ms": 97920,
+          "end_ms": 98060
+        },
+        {
+          "word": "scan,",
+          "start_ms": 98060,
+          "end_ms": 98580
+        },
+        {
+          "word": "or",
+          "start_ms": 98580,
+          "end_ms": 98600
+        },
+        {
+          "word": "banking",
+          "start_ms": 98600,
+          "end_ms": 98800
+        },
+        {
+          "word": "code,",
+          "start_ms": 98800,
+          "end_ms": 99300
+        },
+        {
+          "word": "checks",
+          "start_ms": 99780,
+          "end_ms": 99940
+        },
+        {
+          "word": "that",
+          "start_ms": 99940,
+          "end_ms": 100080
+        },
+        {
+          "word": "your",
+          "start_ms": 100080,
+          "end_ms": 100200
+        },
+        {
+          "word": "account",
+          "start_ms": 100200,
+          "end_ms": 100420
+        },
+        {
+          "word": "holds",
+          "start_ms": 100420,
+          "end_ms": 100780
+        },
+        {
+          "word": "enough",
+          "start_ms": 100780,
+          "end_ms": 100920
+        },
+        {
+          "word": "funds,",
+          "start_ms": 100920,
+          "end_ms": 101320
+        },
+        {
+          "word": "and",
+          "start_ms": 101740,
+          "end_ms": 101840
+        },
+        {
+          "word": "flashes",
+          "start_ms": 101840,
+          "end_ms": 102040
+        },
+        {
+          "word": "back",
+          "start_ms": 102040,
+          "end_ms": 102380
+        },
+        {
+          "word": "a",
+          "start_ms": 102380,
+          "end_ms": 102520
+        },
+        {
+          "word": "tiny",
+          "start_ms": 102660,
+          "end_ms": 102760
+        },
+        {
+          "word": "cryptographically",
+          "start_ms": 102760,
+          "end_ms": 103600
+        },
+        {
+          "word": "signed",
+          "start_ms": 103600,
+          "end_ms": 103980
+        },
+        {
+          "word": "receipt",
+          "start_ms": 103980,
+          "end_ms": 104300
+        },
+        {
+          "word": "saying,",
+          "start_ms": 104300,
+          "end_ms": 104800
+        },
+        {
+          "word": "'Approved—issue",
+          "start_ms": 105460,
+          "end_ms": 105960
+        },
+        {
+          "word": "the",
+          "start_ms": 105960,
+          "end_ms": 106140
+        },
+        {
+          "word": "ticket!'",
+          "start_ms": 106140,
+          "end_ms": 106340
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Now the ticketing server generates your actual digital ticket—and here is a clever surprise: that little QR code on your screen is not just a pretty picture of your seat number.",
+      "start_ms": 107540,
+      "end_ms": 116300,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 107540,
+          "end_ms": 107620
+        },
+        {
+          "word": "the",
+          "start_ms": 107620,
+          "end_ms": 107800
+        },
+        {
+          "word": "ticketing",
+          "start_ms": 107800,
+          "end_ms": 108140
+        },
+        {
+          "word": "server",
+          "start_ms": 108140,
+          "end_ms": 108380
+        },
+        {
+          "word": "generates",
+          "start_ms": 108380,
+          "end_ms": 108900
+        },
+        {
+          "word": "your",
+          "start_ms": 108900,
+          "end_ms": 109080
+        },
+        {
+          "word": "actual",
+          "start_ms": 109080,
+          "end_ms": 109320
+        },
+        {
+          "word": "digital",
+          "start_ms": 109320,
+          "end_ms": 109760
+        },
+        {
+          "word": "ticket—and",
+          "start_ms": 109760,
+          "end_ms": 110840
+        },
+        {
+          "word": "here",
+          "start_ms": 110840,
+          "end_ms": 111000
+        },
+        {
+          "word": "is",
+          "start_ms": 111000,
+          "end_ms": 111200
+        },
+        {
+          "word": "a",
+          "start_ms": 111200,
+          "end_ms": 111280
+        },
+        {
+          "word": "clever",
+          "start_ms": 111280,
+          "end_ms": 111520
+        },
+        {
+          "word": "surprise:",
+          "start_ms": 111520,
+          "end_ms": 112100
+        },
+        {
+          "word": "that",
+          "start_ms": 112740,
+          "end_ms": 112840
+        },
+        {
+          "word": "little",
+          "start_ms": 112840,
+          "end_ms": 113020
+        },
+        {
+          "word": "QR",
+          "start_ms": 113020,
+          "end_ms": 113340
+        },
+        {
+          "word": "code",
+          "start_ms": 113340,
+          "end_ms": 113780
+        },
+        {
+          "word": "on",
+          "start_ms": 113780,
+          "end_ms": 113920
+        },
+        {
+          "word": "your",
+          "start_ms": 113920,
+          "end_ms": 114020
+        },
+        {
+          "word": "screen",
+          "start_ms": 114020,
+          "end_ms": 114340
+        },
+        {
+          "word": "is",
+          "start_ms": 114340,
+          "end_ms": 114520
+        },
+        {
+          "word": "not",
+          "start_ms": 114520,
+          "end_ms": 114660
+        },
+        {
+          "word": "just",
+          "start_ms": 114660,
+          "end_ms": 114820
+        },
+        {
+          "word": "a",
+          "start_ms": 114820,
+          "end_ms": 114960
+        },
+        {
+          "word": "pretty",
+          "start_ms": 115100,
+          "end_ms": 115200
+        },
+        {
+          "word": "picture",
+          "start_ms": 115200,
+          "end_ms": 115640
+        },
+        {
+          "word": "of",
+          "start_ms": 115640,
+          "end_ms": 115780
+        },
+        {
+          "word": "your",
+          "start_ms": 115780,
+          "end_ms": 115860
+        },
+        {
+          "word": "seat",
+          "start_ms": 115860,
+          "end_ms": 116080
+        },
+        {
+          "word": "number.",
+          "start_ms": 116080,
+          "end_ms": 116300
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Inside those black and white squares sits a compact string of encrypted data: your unique ticket ID, train number, carriage, date, and a mathematical digital signature locked with the railway company's private cryptographic key.",
+      "start_ms": 117040,
+      "end_ms": 131980,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 117040,
+          "end_ms": 117280
+        },
+        {
+          "word": "those",
+          "start_ms": 117280,
+          "end_ms": 117740
+        },
+        {
+          "word": "black",
+          "start_ms": 117740,
+          "end_ms": 118160
+        },
+        {
+          "word": "and",
+          "start_ms": 118160,
+          "end_ms": 118340
+        },
+        {
+          "word": "white",
+          "start_ms": 118340,
+          "end_ms": 118560
+        },
+        {
+          "word": "squares",
+          "start_ms": 118560,
+          "end_ms": 118900
+        },
+        {
+          "word": "sits",
+          "start_ms": 118900,
+          "end_ms": 119540
+        },
+        {
+          "word": "a",
+          "start_ms": 119540,
+          "end_ms": 119780
+        },
+        {
+          "word": "compact",
+          "start_ms": 119780,
+          "end_ms": 120120
+        },
+        {
+          "word": "string",
+          "start_ms": 120120,
+          "end_ms": 120660
+        },
+        {
+          "word": "of",
+          "start_ms": 120660,
+          "end_ms": 120840
+        },
+        {
+          "word": "encrypted",
+          "start_ms": 120840,
+          "end_ms": 121000
+        },
+        {
+          "word": "data:",
+          "start_ms": 121000,
+          "end_ms": 121640
+        },
+        {
+          "word": "your",
+          "start_ms": 122180,
+          "end_ms": 122320
+        },
+        {
+          "word": "unique",
+          "start_ms": 122320,
+          "end_ms": 122620
+        },
+        {
+          "word": "ticket",
+          "start_ms": 122620,
+          "end_ms": 122940
+        },
+        {
+          "word": "ID,",
+          "start_ms": 122940,
+          "end_ms": 123740
+        },
+        {
+          "word": "train",
+          "start_ms": 124080,
+          "end_ms": 124120
+        },
+        {
+          "word": "number,",
+          "start_ms": 124120,
+          "end_ms": 124660
+        },
+        {
+          "word": "carriage,",
+          "start_ms": 124900,
+          "end_ms": 125460
+        },
+        {
+          "word": "date,",
+          "start_ms": 125900,
+          "end_ms": 126280
+        },
+        {
+          "word": "and",
+          "start_ms": 126760,
+          "end_ms": 126860
+        },
+        {
+          "word": "a",
+          "start_ms": 126860,
+          "end_ms": 126980
+        },
+        {
+          "word": "mathematical",
+          "start_ms": 126980,
+          "end_ms": 127440
+        },
+        {
+          "word": "digital",
+          "start_ms": 127440,
+          "end_ms": 127960
+        },
+        {
+          "word": "signature",
+          "start_ms": 127960,
+          "end_ms": 128580
+        },
+        {
+          "word": "locked",
+          "start_ms": 128580,
+          "end_ms": 129100
+        },
+        {
+          "word": "with",
+          "start_ms": 129100,
+          "end_ms": 129460
+        },
+        {
+          "word": "the",
+          "start_ms": 129460,
+          "end_ms": 129560
+        },
+        {
+          "word": "railway",
+          "start_ms": 129560,
+          "end_ms": 129760
+        },
+        {
+          "word": "company's",
+          "start_ms": 129760,
+          "end_ms": 130360
+        },
+        {
+          "word": "private",
+          "start_ms": 130360,
+          "end_ms": 130740
+        },
+        {
+          "word": "cryptographic",
+          "start_ms": 130740,
+          "end_ms": 131280
+        },
+        {
+          "word": "key.",
+          "start_ms": 131280,
+          "end_ms": 131980
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Why does that cryptographic signature matter so much?",
+      "start_ms": 133080,
+      "end_ms": 135420,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 133080,
+          "end_ms": 133260
+        },
+        {
+          "word": "does",
+          "start_ms": 133260,
+          "end_ms": 133420
+        },
+        {
+          "word": "that",
+          "start_ms": 133420,
+          "end_ms": 133560
+        },
+        {
+          "word": "cryptographic",
+          "start_ms": 133560,
+          "end_ms": 133780
+        },
+        {
+          "word": "signature",
+          "start_ms": 133780,
+          "end_ms": 134460
+        },
+        {
+          "word": "matter",
+          "start_ms": 134460,
+          "end_ms": 134820
+        },
+        {
+          "word": "so",
+          "start_ms": 134820,
+          "end_ms": 135080
+        },
+        {
+          "word": "much?",
+          "start_ms": 135080,
+          "end_ms": 135420
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Because even if a crowded station briefly loses its internet connection during rush hour, the optical scanner inside the ticket gate holds the matching public key—letting it verify offline in fifty milliseconds that your QR code was genuinely minted by the railway and has not been altered by a single digit.",
+      "start_ms": 136140,
+      "end_ms": 153170,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 136140,
+          "end_ms": 136340
+        },
+        {
+          "word": "even",
+          "start_ms": 136340,
+          "end_ms": 136660
+        },
+        {
+          "word": "if",
+          "start_ms": 136660,
+          "end_ms": 136880
+        },
+        {
+          "word": "a",
+          "start_ms": 136880,
+          "end_ms": 136940
+        },
+        {
+          "word": "crowded",
+          "start_ms": 136940,
+          "end_ms": 137240
+        },
+        {
+          "word": "station",
+          "start_ms": 137240,
+          "end_ms": 137800
+        },
+        {
+          "word": "briefly",
+          "start_ms": 137800,
+          "end_ms": 138240
+        },
+        {
+          "word": "loses",
+          "start_ms": 138240,
+          "end_ms": 138800
+        },
+        {
+          "word": "its",
+          "start_ms": 138800,
+          "end_ms": 139020
+        },
+        {
+          "word": "internet",
+          "start_ms": 139020,
+          "end_ms": 139240
+        },
+        {
+          "word": "connection",
+          "start_ms": 139240,
+          "end_ms": 139520
+        },
+        {
+          "word": "during",
+          "start_ms": 139520,
+          "end_ms": 139960
+        },
+        {
+          "word": "rush",
+          "start_ms": 139960,
+          "end_ms": 140140
+        },
+        {
+          "word": "hour,",
+          "start_ms": 140140,
+          "end_ms": 140560
+        },
+        {
+          "word": "the",
+          "start_ms": 140960,
+          "end_ms": 141000
+        },
+        {
+          "word": "optical",
+          "start_ms": 141200,
+          "end_ms": 141300
+        },
+        {
+          "word": "scanner",
+          "start_ms": 141300,
+          "end_ms": 141740
+        },
+        {
+          "word": "inside",
+          "start_ms": 141740,
+          "end_ms": 142180
+        },
+        {
+          "word": "the",
+          "start_ms": 142180,
+          "end_ms": 142600
+        },
+        {
+          "word": "ticket",
+          "start_ms": 142600,
+          "end_ms": 142740
+        },
+        {
+          "word": "gate",
+          "start_ms": 142740,
+          "end_ms": 143040
+        },
+        {
+          "word": "holds",
+          "start_ms": 143040,
+          "end_ms": 143340
+        },
+        {
+          "word": "the",
+          "start_ms": 143340,
+          "end_ms": 143580
+        },
+        {
+          "word": "matching",
+          "start_ms": 143580,
+          "end_ms": 143940
+        },
+        {
+          "word": "public",
+          "start_ms": 143940,
+          "end_ms": 144400
+        },
+        {
+          "word": "key—letting",
+          "start_ms": 144400,
+          "end_ms": 145600
+        },
+        {
+          "word": "it",
+          "start_ms": 145600,
+          "end_ms": 145660
+        },
+        {
+          "word": "verify",
+          "start_ms": 145660,
+          "end_ms": 145860
+        },
+        {
+          "word": "offline",
+          "start_ms": 145860,
+          "end_ms": 146620
+        },
+        {
+          "word": "in",
+          "start_ms": 146640,
+          "end_ms": 147060
+        },
+        {
+          "word": "fifty",
+          "start_ms": 147060,
+          "end_ms": 147300
+        },
+        {
+          "word": "milliseconds",
+          "start_ms": 147300,
+          "end_ms": 147740
+        },
+        {
+          "word": "that",
+          "start_ms": 147740,
+          "end_ms": 148340
+        },
+        {
+          "word": "your",
+          "start_ms": 148340,
+          "end_ms": 148440
+        },
+        {
+          "word": "QR",
+          "start_ms": 148440,
+          "end_ms": 148640
+        },
+        {
+          "word": "code",
+          "start_ms": 148640,
+          "end_ms": 149140
+        },
+        {
+          "word": "was",
+          "start_ms": 149140,
+          "end_ms": 149300
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 149300,
+          "end_ms": 149740
+        },
+        {
+          "word": "minted",
+          "start_ms": 149740,
+          "end_ms": 150340
+        },
+        {
+          "word": "by",
+          "start_ms": 150340,
+          "end_ms": 150460
+        },
+        {
+          "word": "the",
+          "start_ms": 150460,
+          "end_ms": 150580
+        },
+        {
+          "word": "railway",
+          "start_ms": 150580,
+          "end_ms": 150760
+        },
+        {
+          "word": "and",
+          "start_ms": 150760,
+          "end_ms": 151440
+        },
+        {
+          "word": "has",
+          "start_ms": 151440,
+          "end_ms": 151560
+        },
+        {
+          "word": "not",
+          "start_ms": 151560,
+          "end_ms": 151720
+        },
+        {
+          "word": "been",
+          "start_ms": 151720,
+          "end_ms": 151860
+        },
+        {
+          "word": "altered",
+          "start_ms": 151860,
+          "end_ms": 152080
+        },
+        {
+          "word": "by",
+          "start_ms": 152080,
+          "end_ms": 152360
+        },
+        {
+          "word": "a",
+          "start_ms": 152360,
+          "end_ms": 152460
+        },
+        {
+          "word": "single",
+          "start_ms": 152460,
+          "end_ms": 152720
+        },
+        {
+          "word": "digit.",
+          "start_ms": 152720,
+          "end_ms": 153170
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Even smarter are modern 'dynamic' digital tickets used by major transit apps and concert venues.",
+      "start_ms": 154300,
+      "end_ms": 159800,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 154300,
+          "end_ms": 154460
+        },
+        {
+          "word": "smarter",
+          "start_ms": 154460,
+          "end_ms": 154740
+        },
+        {
+          "word": "are",
+          "start_ms": 154740,
+          "end_ms": 155120
+        },
+        {
+          "word": "modern",
+          "start_ms": 155120,
+          "end_ms": 155360
+        },
+        {
+          "word": "'dynamic'",
+          "start_ms": 155360,
+          "end_ms": 156420
+        },
+        {
+          "word": "digital",
+          "start_ms": 156420,
+          "end_ms": 156580
+        },
+        {
+          "word": "tickets",
+          "start_ms": 156580,
+          "end_ms": 156980
+        },
+        {
+          "word": "used",
+          "start_ms": 157040,
+          "end_ms": 157480
+        },
+        {
+          "word": "by",
+          "start_ms": 157480,
+          "end_ms": 157720
+        },
+        {
+          "word": "major",
+          "start_ms": 157720,
+          "end_ms": 157960
+        },
+        {
+          "word": "transit",
+          "start_ms": 157960,
+          "end_ms": 158260
+        },
+        {
+          "word": "apps",
+          "start_ms": 158260,
+          "end_ms": 158600
+        },
+        {
+          "word": "and",
+          "start_ms": 158600,
+          "end_ms": 158880
+        },
+        {
+          "word": "concert",
+          "start_ms": 158880,
+          "end_ms": 159120
+        },
+        {
+          "word": "venues.",
+          "start_ms": 159120,
+          "end_ms": 159800
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Instead of showing one frozen barcode that anyone could screenshot and sell to five strangers, your phone refreshes the QR code subtly every thirty or sixty seconds using a tiny time-based code—rendering yesterday's screenshot instantly useless at the turnstile.",
+      "start_ms": 160420,
+      "end_ms": 175860,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 160420,
+          "end_ms": 160580
+        },
+        {
+          "word": "of",
+          "start_ms": 160580,
+          "end_ms": 160740
+        },
+        {
+          "word": "showing",
+          "start_ms": 160740,
+          "end_ms": 160940
+        },
+        {
+          "word": "one",
+          "start_ms": 160940,
+          "end_ms": 161300
+        },
+        {
+          "word": "frozen",
+          "start_ms": 161300,
+          "end_ms": 161880
+        },
+        {
+          "word": "barcode",
+          "start_ms": 161960,
+          "end_ms": 162420
+        },
+        {
+          "word": "that",
+          "start_ms": 162420,
+          "end_ms": 162640
+        },
+        {
+          "word": "anyone",
+          "start_ms": 162640,
+          "end_ms": 162960
+        },
+        {
+          "word": "could",
+          "start_ms": 162960,
+          "end_ms": 163240
+        },
+        {
+          "word": "screenshot",
+          "start_ms": 163240,
+          "end_ms": 163560
+        },
+        {
+          "word": "and",
+          "start_ms": 163560,
+          "end_ms": 164000
+        },
+        {
+          "word": "sell",
+          "start_ms": 164000,
+          "end_ms": 164180
+        },
+        {
+          "word": "to",
+          "start_ms": 164180,
+          "end_ms": 164340
+        },
+        {
+          "word": "five",
+          "start_ms": 164340,
+          "end_ms": 164540
+        },
+        {
+          "word": "strangers,",
+          "start_ms": 164540,
+          "end_ms": 165200
+        },
+        {
+          "word": "your",
+          "start_ms": 165740,
+          "end_ms": 165760
+        },
+        {
+          "word": "phone",
+          "start_ms": 165740,
+          "end_ms": 166020
+        },
+        {
+          "word": "refreshes",
+          "start_ms": 166020,
+          "end_ms": 166780
+        },
+        {
+          "word": "the",
+          "start_ms": 166780,
+          "end_ms": 166900
+        },
+        {
+          "word": "QR",
+          "start_ms": 166900,
+          "end_ms": 167060
+        },
+        {
+          "word": "code",
+          "start_ms": 167060,
+          "end_ms": 167520
+        },
+        {
+          "word": "subtly",
+          "start_ms": 167520,
+          "end_ms": 167780
+        },
+        {
+          "word": "every",
+          "start_ms": 167780,
+          "end_ms": 168240
+        },
+        {
+          "word": "thirty",
+          "start_ms": 168240,
+          "end_ms": 168660
+        },
+        {
+          "word": "or",
+          "start_ms": 168660,
+          "end_ms": 168920
+        },
+        {
+          "word": "sixty",
+          "start_ms": 168920,
+          "end_ms": 169200
+        },
+        {
+          "word": "seconds",
+          "start_ms": 169220,
+          "end_ms": 169620
+        },
+        {
+          "word": "using",
+          "start_ms": 169620,
+          "end_ms": 170320
+        },
+        {
+          "word": "a",
+          "start_ms": 170320,
+          "end_ms": 170500
+        },
+        {
+          "word": "tiny",
+          "start_ms": 170500,
+          "end_ms": 170760
+        },
+        {
+          "word": "time-based",
+          "start_ms": 170760,
+          "end_ms": 171640
+        },
+        {
+          "word": "code—rendering",
+          "start_ms": 171640,
+          "end_ms": 172640
+        },
+        {
+          "word": "yesterday's",
+          "start_ms": 172980,
+          "end_ms": 173540
+        },
+        {
+          "word": "screenshot",
+          "start_ms": 173540,
+          "end_ms": 173840
+        },
+        {
+          "word": "instantly",
+          "start_ms": 173840,
+          "end_ms": 174480
+        },
+        {
+          "word": "useless",
+          "start_ms": 174480,
+          "end_ms": 174880
+        },
+        {
+          "word": "at",
+          "start_ms": 174880,
+          "end_ms": 175180
+        },
+        {
+          "word": "the",
+          "start_ms": 175180,
+          "end_ms": 175280
+        },
+        {
+          "word": "turnstile.",
+          "start_ms": 175280,
+          "end_ms": 175860
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 8,
+      "text": "Once issued, the server pushes your ticket straight to your app, emails a backup copy, and lets you save it directly into your phone's built-in wallet so it pops up cleanly on your lock screen even deep underground where mobile signal fades away.",
+      "start_ms": 176840,
+      "end_ms": 189420,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 176840,
+          "end_ms": 176980
+        },
+        {
+          "word": "issued,",
+          "start_ms": 176980,
+          "end_ms": 177520
+        },
+        {
+          "word": "the",
+          "start_ms": 177780,
+          "end_ms": 177880
+        },
+        {
+          "word": "server",
+          "start_ms": 177880,
+          "end_ms": 178080
+        },
+        {
+          "word": "pushes",
+          "start_ms": 178080,
+          "end_ms": 178440
+        },
+        {
+          "word": "your",
+          "start_ms": 178440,
+          "end_ms": 178680
+        },
+        {
+          "word": "ticket",
+          "start_ms": 178680,
+          "end_ms": 178900
+        },
+        {
+          "word": "straight",
+          "start_ms": 178900,
+          "end_ms": 179220
+        },
+        {
+          "word": "to",
+          "start_ms": 179220,
+          "end_ms": 179440
+        },
+        {
+          "word": "your",
+          "start_ms": 179440,
+          "end_ms": 179560
+        },
+        {
+          "word": "app,",
+          "start_ms": 179560,
+          "end_ms": 179840
+        },
+        {
+          "word": "emails",
+          "start_ms": 180220,
+          "end_ms": 180460
+        },
+        {
+          "word": "a",
+          "start_ms": 180460,
+          "end_ms": 180720
+        },
+        {
+          "word": "backup",
+          "start_ms": 180720,
+          "end_ms": 180940
+        },
+        {
+          "word": "copy,",
+          "start_ms": 180940,
+          "end_ms": 181500
+        },
+        {
+          "word": "and",
+          "start_ms": 181740,
+          "end_ms": 181840
+        },
+        {
+          "word": "lets",
+          "start_ms": 181840,
+          "end_ms": 181920
+        },
+        {
+          "word": "you",
+          "start_ms": 181920,
+          "end_ms": 182060
+        },
+        {
+          "word": "save",
+          "start_ms": 182060,
+          "end_ms": 182300
+        },
+        {
+          "word": "it",
+          "start_ms": 182300,
+          "end_ms": 182400
+        },
+        {
+          "word": "directly",
+          "start_ms": 182400,
+          "end_ms": 182680
+        },
+        {
+          "word": "into",
+          "start_ms": 182680,
+          "end_ms": 183060
+        },
+        {
+          "word": "your",
+          "start_ms": 183060,
+          "end_ms": 183200
+        },
+        {
+          "word": "phone's",
+          "start_ms": 183200,
+          "end_ms": 183580
+        },
+        {
+          "word": "built-in",
+          "start_ms": 183580,
+          "end_ms": 184000
+        },
+        {
+          "word": "wallet",
+          "start_ms": 184000,
+          "end_ms": 184220
+        },
+        {
+          "word": "so",
+          "start_ms": 184220,
+          "end_ms": 184800
+        },
+        {
+          "word": "it",
+          "start_ms": 184800,
+          "end_ms": 184920
+        },
+        {
+          "word": "pops",
+          "start_ms": 184920,
+          "end_ms": 185080
+        },
+        {
+          "word": "up",
+          "start_ms": 185080,
+          "end_ms": 185320
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 185320,
+          "end_ms": 185760
+        },
+        {
+          "word": "on",
+          "start_ms": 185760,
+          "end_ms": 185880
+        },
+        {
+          "word": "your",
+          "start_ms": 185880,
+          "end_ms": 185960
+        },
+        {
+          "word": "lock",
+          "start_ms": 185960,
+          "end_ms": 186160
+        },
+        {
+          "word": "screen",
+          "start_ms": 186160,
+          "end_ms": 186460
+        },
+        {
+          "word": "even",
+          "start_ms": 186460,
+          "end_ms": 187020
+        },
+        {
+          "word": "deep",
+          "start_ms": 187020,
+          "end_ms": 187280
+        },
+        {
+          "word": "underground",
+          "start_ms": 187280,
+          "end_ms": 187660
+        },
+        {
+          "word": "where",
+          "start_ms": 187660,
+          "end_ms": 188160
+        },
+        {
+          "word": "mobile",
+          "start_ms": 188160,
+          "end_ms": 188360
+        },
+        {
+          "word": "signal",
+          "start_ms": 188360,
+          "end_ms": 188600
+        },
+        {
+          "word": "fades",
+          "start_ms": 188600,
+          "end_ms": 188920
+        },
+        {
+          "word": "away.",
+          "start_ms": 188920,
+          "end_ms": 189420
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "On many high-speed rail networks, your ticket even links directly to your national ID card chip—meaning you don't even have to pull your phone out of your pocket to board.",
+      "start_ms": 190540,
+      "end_ms": 197740,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 190540,
+          "end_ms": 190560
+        },
+        {
+          "word": "many",
+          "start_ms": 190560,
+          "end_ms": 190700
+        },
+        {
+          "word": "high-speed",
+          "start_ms": 190700,
+          "end_ms": 191180
+        },
+        {
+          "word": "rail",
+          "start_ms": 191180,
+          "end_ms": 191420
+        },
+        {
+          "word": "networks,",
+          "start_ms": 191420,
+          "end_ms": 191980
+        },
+        {
+          "word": "your",
+          "start_ms": 192000,
+          "end_ms": 192020
+        },
+        {
+          "word": "ticket",
+          "start_ms": 192000,
+          "end_ms": 192180
+        },
+        {
+          "word": "even",
+          "start_ms": 192180,
+          "end_ms": 192440
+        },
+        {
+          "word": "links",
+          "start_ms": 192440,
+          "end_ms": 192720
+        },
+        {
+          "word": "directly",
+          "start_ms": 192720,
+          "end_ms": 192900
+        },
+        {
+          "word": "to",
+          "start_ms": 192900,
+          "end_ms": 193260
+        },
+        {
+          "word": "your",
+          "start_ms": 193260,
+          "end_ms": 193340
+        },
+        {
+          "word": "national",
+          "start_ms": 193340,
+          "end_ms": 193680
+        },
+        {
+          "word": "ID",
+          "start_ms": 193680,
+          "end_ms": 193980
+        },
+        {
+          "word": "card",
+          "start_ms": 193980,
+          "end_ms": 194320
+        },
+        {
+          "word": "chip—meaning",
+          "start_ms": 194320,
+          "end_ms": 195020
+        },
+        {
+          "word": "you",
+          "start_ms": 195300,
+          "end_ms": 195520
+        },
+        {
+          "word": "don't",
+          "start_ms": 195520,
+          "end_ms": 195740
+        },
+        {
+          "word": "even",
+          "start_ms": 195740,
+          "end_ms": 195860
+        },
+        {
+          "word": "have",
+          "start_ms": 195860,
+          "end_ms": 195980
+        },
+        {
+          "word": "to",
+          "start_ms": 195980,
+          "end_ms": 196060
+        },
+        {
+          "word": "pull",
+          "start_ms": 196060,
+          "end_ms": 196240
+        },
+        {
+          "word": "your",
+          "start_ms": 196240,
+          "end_ms": 196340
+        },
+        {
+          "word": "phone",
+          "start_ms": 196340,
+          "end_ms": 196580
+        },
+        {
+          "word": "out",
+          "start_ms": 196580,
+          "end_ms": 196740
+        },
+        {
+          "word": "of",
+          "start_ms": 196740,
+          "end_ms": 196820
+        },
+        {
+          "word": "your",
+          "start_ms": 196820,
+          "end_ms": 196920
+        },
+        {
+          "word": "pocket",
+          "start_ms": 196920,
+          "end_ms": 197260
+        },
+        {
+          "word": "to",
+          "start_ms": 197260,
+          "end_ms": 197440
+        },
+        {
+          "word": "board.",
+          "start_ms": 197440,
+          "end_ms": 197740
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 9,
+      "text": "Finally, when you hold your glowing screen above the glass reader at Platform Four, the scanner decodes the signature, checks the central ledger to confirm the ticket hasn't already been used, flips its status to 'checked in,' and swings the plastic barriers smoothly open.",
+      "start_ms": 198660,
+      "end_ms": 212920,
+      "words": [
+        {
+          "word": "Finally,",
+          "start_ms": 198660,
+          "end_ms": 199220
+        },
+        {
+          "word": "when",
+          "start_ms": 199560,
+          "end_ms": 199580
+        },
+        {
+          "word": "you",
+          "start_ms": 199580,
+          "end_ms": 199680
+        },
+        {
+          "word": "hold",
+          "start_ms": 199680,
+          "end_ms": 199840
+        },
+        {
+          "word": "your",
+          "start_ms": 199840,
+          "end_ms": 200000
+        },
+        {
+          "word": "glowing",
+          "start_ms": 200000,
+          "end_ms": 200300
+        },
+        {
+          "word": "screen",
+          "start_ms": 200300,
+          "end_ms": 200740
+        },
+        {
+          "word": "above",
+          "start_ms": 200740,
+          "end_ms": 201020
+        },
+        {
+          "word": "the",
+          "start_ms": 201020,
+          "end_ms": 201200
+        },
+        {
+          "word": "glass",
+          "start_ms": 201200,
+          "end_ms": 201360
+        },
+        {
+          "word": "reader",
+          "start_ms": 201360,
+          "end_ms": 201660
+        },
+        {
+          "word": "at",
+          "start_ms": 201660,
+          "end_ms": 201900
+        },
+        {
+          "word": "Platform",
+          "start_ms": 201900,
+          "end_ms": 202040
+        },
+        {
+          "word": "Four,",
+          "start_ms": 202040,
+          "end_ms": 202640
+        },
+        {
+          "word": "the",
+          "start_ms": 203180,
+          "end_ms": 203280
+        },
+        {
+          "word": "scanner",
+          "start_ms": 203280,
+          "end_ms": 203540
+        },
+        {
+          "word": "decodes",
+          "start_ms": 203540,
+          "end_ms": 204160
+        },
+        {
+          "word": "the",
+          "start_ms": 204160,
+          "end_ms": 204340
+        },
+        {
+          "word": "signature,",
+          "start_ms": 204340,
+          "end_ms": 204860
+        },
+        {
+          "word": "checks",
+          "start_ms": 205320,
+          "end_ms": 205460
+        },
+        {
+          "word": "the",
+          "start_ms": 205460,
+          "end_ms": 205660
+        },
+        {
+          "word": "central",
+          "start_ms": 205660,
+          "end_ms": 205960
+        },
+        {
+          "word": "ledger",
+          "start_ms": 205960,
+          "end_ms": 206180
+        },
+        {
+          "word": "to",
+          "start_ms": 206180,
+          "end_ms": 206480
+        },
+        {
+          "word": "confirm",
+          "start_ms": 206540,
+          "end_ms": 206680
+        },
+        {
+          "word": "the",
+          "start_ms": 206680,
+          "end_ms": 206940
+        },
+        {
+          "word": "ticket",
+          "start_ms": 207040,
+          "end_ms": 207140
+        },
+        {
+          "word": "hasn't",
+          "start_ms": 207140,
+          "end_ms": 207560
+        },
+        {
+          "word": "already",
+          "start_ms": 207560,
+          "end_ms": 207780
+        },
+        {
+          "word": "been",
+          "start_ms": 207780,
+          "end_ms": 207980
+        },
+        {
+          "word": "used,",
+          "start_ms": 207980,
+          "end_ms": 208380
+        },
+        {
+          "word": "flips",
+          "start_ms": 208920,
+          "end_ms": 209020
+        },
+        {
+          "word": "its",
+          "start_ms": 209020,
+          "end_ms": 209180
+        },
+        {
+          "word": "status",
+          "start_ms": 209180,
+          "end_ms": 209540
+        },
+        {
+          "word": "to",
+          "start_ms": 209540,
+          "end_ms": 209760
+        },
+        {
+          "word": "'checked",
+          "start_ms": 209760,
+          "end_ms": 209980
+        },
+        {
+          "word": "in,'",
+          "start_ms": 209980,
+          "end_ms": 210440
+        },
+        {
+          "word": "and",
+          "start_ms": 210740,
+          "end_ms": 210840
+        },
+        {
+          "word": "swings",
+          "start_ms": 210840,
+          "end_ms": 211120
+        },
+        {
+          "word": "the",
+          "start_ms": 211120,
+          "end_ms": 211380
+        },
+        {
+          "word": "plastic",
+          "start_ms": 211380,
+          "end_ms": 211660
+        },
+        {
+          "word": "barriers",
+          "start_ms": 211660,
+          "end_ms": 212060
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 212060,
+          "end_ms": 212520
+        },
+        {
+          "word": "open.",
+          "start_ms": 212520,
+          "end_ms": 212920
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 10,
+      "text": "Even refunds and seat swaps run effortlessly on that same digital backbone: tap 'Change Train' on a rainy afternoon, and the server instantly unlocks your old seat for another traveller while issuing a fresh signed QR code in under three seconds—no paper shredding, no station queues.",
+      "start_ms": 214420,
+      "end_ms": 231340,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 214420,
+          "end_ms": 214480
+        },
+        {
+          "word": "refunds",
+          "start_ms": 214480,
+          "end_ms": 214720
+        },
+        {
+          "word": "and",
+          "start_ms": 214720,
+          "end_ms": 215180
+        },
+        {
+          "word": "seat",
+          "start_ms": 215180,
+          "end_ms": 215400
+        },
+        {
+          "word": "swaps",
+          "start_ms": 215400,
+          "end_ms": 215760
+        },
+        {
+          "word": "run",
+          "start_ms": 215760,
+          "end_ms": 216060
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 216060,
+          "end_ms": 216460
+        },
+        {
+          "word": "on",
+          "start_ms": 216540,
+          "end_ms": 217000
+        },
+        {
+          "word": "that",
+          "start_ms": 217000,
+          "end_ms": 217140
+        },
+        {
+          "word": "same",
+          "start_ms": 217140,
+          "end_ms": 217360
+        },
+        {
+          "word": "digital",
+          "start_ms": 217360,
+          "end_ms": 217600
+        },
+        {
+          "word": "backbone:",
+          "start_ms": 217600,
+          "end_ms": 218260
+        },
+        {
+          "word": "tap",
+          "start_ms": 219080,
+          "end_ms": 219180
+        },
+        {
+          "word": "'Change",
+          "start_ms": 219180,
+          "end_ms": 219740
+        },
+        {
+          "word": "Train'",
+          "start_ms": 219740,
+          "end_ms": 220500
+        },
+        {
+          "word": "on",
+          "start_ms": 220580,
+          "end_ms": 220600
+        },
+        {
+          "word": "a",
+          "start_ms": 220580,
+          "end_ms": 220700
+        },
+        {
+          "word": "rainy",
+          "start_ms": 220700,
+          "end_ms": 220860
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 220860,
+          "end_ms": 221260
+        },
+        {
+          "word": "and",
+          "start_ms": 221980,
+          "end_ms": 222080
+        },
+        {
+          "word": "the",
+          "start_ms": 222080,
+          "end_ms": 222160
+        },
+        {
+          "word": "server",
+          "start_ms": 222160,
+          "end_ms": 222380
+        },
+        {
+          "word": "instantly",
+          "start_ms": 222380,
+          "end_ms": 222900
+        },
+        {
+          "word": "unlocks",
+          "start_ms": 222900,
+          "end_ms": 223320
+        },
+        {
+          "word": "your",
+          "start_ms": 223320,
+          "end_ms": 223660
+        },
+        {
+          "word": "old",
+          "start_ms": 223660,
+          "end_ms": 223820
+        },
+        {
+          "word": "seat",
+          "start_ms": 223820,
+          "end_ms": 224060
+        },
+        {
+          "word": "for",
+          "start_ms": 224060,
+          "end_ms": 224240
+        },
+        {
+          "word": "another",
+          "start_ms": 224260,
+          "end_ms": 224360
+        },
+        {
+          "word": "traveller",
+          "start_ms": 224360,
+          "end_ms": 224720
+        },
+        {
+          "word": "while",
+          "start_ms": 224720,
+          "end_ms": 225140
+        },
+        {
+          "word": "issuing",
+          "start_ms": 225140,
+          "end_ms": 225420
+        },
+        {
+          "word": "a",
+          "start_ms": 225420,
+          "end_ms": 225640
+        },
+        {
+          "word": "fresh",
+          "start_ms": 225640,
+          "end_ms": 225860
+        },
+        {
+          "word": "signed",
+          "start_ms": 225860,
+          "end_ms": 226460
+        },
+        {
+          "word": "QR",
+          "start_ms": 226460,
+          "end_ms": 226740
+        },
+        {
+          "word": "code",
+          "start_ms": 226740,
+          "end_ms": 227200
+        },
+        {
+          "word": "in",
+          "start_ms": 227200,
+          "end_ms": 227360
+        },
+        {
+          "word": "under",
+          "start_ms": 227360,
+          "end_ms": 227540
+        },
+        {
+          "word": "three",
+          "start_ms": 227540,
+          "end_ms": 227900
+        },
+        {
+          "word": "seconds—no",
+          "start_ms": 227900,
+          "end_ms": 229120
+        },
+        {
+          "word": "paper",
+          "start_ms": 229120,
+          "end_ms": 229320
+        },
+        {
+          "word": "shredding,",
+          "start_ms": 229320,
+          "end_ms": 230220
+        },
+        {
+          "word": "no",
+          "start_ms": 230340,
+          "end_ms": 230440
+        },
+        {
+          "word": "station",
+          "start_ms": 230440,
+          "end_ms": 230700
+        },
+        {
+          "word": "queues.",
+          "start_ms": 230700,
+          "end_ms": 231340
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 11,
+      "text": "Wait—one small practical habit still matters in the digital age: keep your phone battery above twenty percent before heading to the station, and save an offline copy in your wallet app!",
+      "start_ms": 231900,
+      "end_ms": 244370,
+      "words": [
+        {
+          "word": "Wait—one",
+          "start_ms": 231900,
+          "end_ms": 232640
+        },
+        {
+          "word": "small",
+          "start_ms": 232640,
+          "end_ms": 233240
+        },
+        {
+          "word": "practical",
+          "start_ms": 233240,
+          "end_ms": 234160
+        },
+        {
+          "word": "habit",
+          "start_ms": 234160,
+          "end_ms": 234620
+        },
+        {
+          "word": "still",
+          "start_ms": 234620,
+          "end_ms": 235100
+        },
+        {
+          "word": "matters",
+          "start_ms": 235100,
+          "end_ms": 235680
+        },
+        {
+          "word": "in",
+          "start_ms": 235680,
+          "end_ms": 236120
+        },
+        {
+          "word": "the",
+          "start_ms": 236120,
+          "end_ms": 236220
+        },
+        {
+          "word": "digital",
+          "start_ms": 236220,
+          "end_ms": 236420
+        },
+        {
+          "word": "age:",
+          "start_ms": 236420,
+          "end_ms": 236980
+        },
+        {
+          "word": "keep",
+          "start_ms": 237460,
+          "end_ms": 237560
+        },
+        {
+          "word": "your",
+          "start_ms": 237560,
+          "end_ms": 237700
+        },
+        {
+          "word": "phone",
+          "start_ms": 237700,
+          "end_ms": 238000
+        },
+        {
+          "word": "battery",
+          "start_ms": 238000,
+          "end_ms": 238300
+        },
+        {
+          "word": "above",
+          "start_ms": 238300,
+          "end_ms": 238780
+        },
+        {
+          "word": "twenty",
+          "start_ms": 238780,
+          "end_ms": 239140
+        },
+        {
+          "word": "percent",
+          "start_ms": 239140,
+          "end_ms": 239740
+        },
+        {
+          "word": "before",
+          "start_ms": 239740,
+          "end_ms": 240240
+        },
+        {
+          "word": "heading",
+          "start_ms": 240240,
+          "end_ms": 240560
+        },
+        {
+          "word": "to",
+          "start_ms": 240560,
+          "end_ms": 240780
+        },
+        {
+          "word": "the",
+          "start_ms": 240780,
+          "end_ms": 240880
+        },
+        {
+          "word": "station,",
+          "start_ms": 240880,
+          "end_ms": 241360
+        },
+        {
+          "word": "and",
+          "start_ms": 241780,
+          "end_ms": 242000
+        },
+        {
+          "word": "save",
+          "start_ms": 242000,
+          "end_ms": 242400
+        },
+        {
+          "word": "an",
+          "start_ms": 242460,
+          "end_ms": 242540
+        },
+        {
+          "word": "offline",
+          "start_ms": 242540,
+          "end_ms": 242780
+        },
+        {
+          "word": "copy",
+          "start_ms": 242780,
+          "end_ms": 243340
+        },
+        {
+          "word": "in",
+          "start_ms": 243340,
+          "end_ms": 243540
+        },
+        {
+          "word": "your",
+          "start_ms": 243540,
+          "end_ms": 243620
+        },
+        {
+          "word": "wallet",
+          "start_ms": 243620,
+          "end_ms": 243820
+        },
+        {
+          "word": "app!",
+          "start_ms": 243820,
+          "end_ms": 244370
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 11,
+      "text": "Technology has banished paper queues brilliantly, yet a dead screen still stops even the smartest ticket in its tracks.",
+      "start_ms": 244980,
+      "end_ms": 252040,
+      "words": [
+        {
+          "word": "Technology",
+          "start_ms": 244980,
+          "end_ms": 245000
+        },
+        {
+          "word": "has",
+          "start_ms": 244980,
+          "end_ms": 245380
+        },
+        {
+          "word": "banished",
+          "start_ms": 245380,
+          "end_ms": 245900
+        },
+        {
+          "word": "paper",
+          "start_ms": 245900,
+          "end_ms": 246300
+        },
+        {
+          "word": "queues",
+          "start_ms": 246300,
+          "end_ms": 246700
+        },
+        {
+          "word": "brilliantly,",
+          "start_ms": 246700,
+          "end_ms": 247540
+        },
+        {
+          "word": "yet",
+          "start_ms": 248020,
+          "end_ms": 248040
+        },
+        {
+          "word": "a",
+          "start_ms": 248040,
+          "end_ms": 248340
+        },
+        {
+          "word": "dead",
+          "start_ms": 248340,
+          "end_ms": 248520
+        },
+        {
+          "word": "screen",
+          "start_ms": 248520,
+          "end_ms": 248900
+        },
+        {
+          "word": "still",
+          "start_ms": 248900,
+          "end_ms": 249640
+        },
+        {
+          "word": "stops",
+          "start_ms": 249640,
+          "end_ms": 250060
+        },
+        {
+          "word": "even",
+          "start_ms": 250060,
+          "end_ms": 250340
+        },
+        {
+          "word": "the",
+          "start_ms": 250340,
+          "end_ms": 250560
+        },
+        {
+          "word": "smartest",
+          "start_ms": 250560,
+          "end_ms": 251100
+        },
+        {
+          "word": "ticket",
+          "start_ms": 251100,
+          "end_ms": 251340
+        },
+        {
+          "word": "in",
+          "start_ms": 251340,
+          "end_ms": 251620
+        },
+        {
+          "word": "its",
+          "start_ms": 251620,
+          "end_ms": 251740
+        },
+        {
+          "word": "tracks.",
+          "start_ms": 251740,
+          "end_ms": 252040
+        }
+      ]
+    }
+  ]
+}

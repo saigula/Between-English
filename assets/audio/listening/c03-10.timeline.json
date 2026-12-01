@@ -1,0 +1,1615 @@
+{
+  "article_id": "C03-10",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "983af8ed4b6886d288629bf057e8ce4028bf8d8ad14bac44fbaa7e4c3f2f7512",
+  "duration_ms": 111701,
+  "input_lufs": -17.87,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 3,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Does Toast Become Crisp?",
+      "start_ms": 160,
+      "end_ms": 2760,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 160,
+          "end_ms": 240
+        },
+        {
+          "word": "Does",
+          "start_ms": 240,
+          "end_ms": 420
+        },
+        {
+          "word": "Toast",
+          "start_ms": 420,
+          "end_ms": 900
+        },
+        {
+          "word": "Become",
+          "start_ms": 900,
+          "end_ms": 1560
+        },
+        {
+          "word": "Crisp?",
+          "start_ms": 1560,
+          "end_ms": 2760
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Pull a warm slice of toast from the toaster and snap it in half.",
+      "start_ms": 3380,
+      "end_ms": 6400,
+      "words": [
+        {
+          "word": "Pull",
+          "start_ms": 3380,
+          "end_ms": 3400
+        },
+        {
+          "word": "a",
+          "start_ms": 3400,
+          "end_ms": 3520
+        },
+        {
+          "word": "warm",
+          "start_ms": 3520,
+          "end_ms": 3860
+        },
+        {
+          "word": "slice",
+          "start_ms": 3860,
+          "end_ms": 4180
+        },
+        {
+          "word": "of",
+          "start_ms": 4180,
+          "end_ms": 4460
+        },
+        {
+          "word": "toast",
+          "start_ms": 4560,
+          "end_ms": 4780
+        },
+        {
+          "word": "from",
+          "start_ms": 4780,
+          "end_ms": 4880
+        },
+        {
+          "word": "the",
+          "start_ms": 4880,
+          "end_ms": 4980
+        },
+        {
+          "word": "toaster",
+          "start_ms": 4980,
+          "end_ms": 5380
+        },
+        {
+          "word": "and",
+          "start_ms": 5380,
+          "end_ms": 5660
+        },
+        {
+          "word": "snap",
+          "start_ms": 5660,
+          "end_ms": 6020
+        },
+        {
+          "word": "it",
+          "start_ms": 6020,
+          "end_ms": 6160
+        },
+        {
+          "word": "in",
+          "start_ms": 6160,
+          "end_ms": 6260
+        },
+        {
+          "word": "half.",
+          "start_ms": 6260,
+          "end_ms": 6400
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Crack!",
+      "start_ms": 7340,
+      "end_ms": 8140,
+      "words": [
+        {
+          "word": "Crack!",
+          "start_ms": 7340,
+          "end_ms": 8140
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Tiny golden crumbs tumble onto your plate, yet right in the middle the bread still gives softly under your thumb.",
+      "start_ms": 8140,
+      "end_ms": 13520,
+      "words": [
+        {
+          "word": "Tiny",
+          "start_ms": 8140,
+          "end_ms": 8160
+        },
+        {
+          "word": "golden",
+          "start_ms": 8140,
+          "end_ms": 8420
+        },
+        {
+          "word": "crumbs",
+          "start_ms": 8420,
+          "end_ms": 8940
+        },
+        {
+          "word": "tumble",
+          "start_ms": 8940,
+          "end_ms": 9260
+        },
+        {
+          "word": "onto",
+          "start_ms": 9280,
+          "end_ms": 9720
+        },
+        {
+          "word": "your",
+          "start_ms": 9720,
+          "end_ms": 9840
+        },
+        {
+          "word": "plate,",
+          "start_ms": 9840,
+          "end_ms": 9940
+        },
+        {
+          "word": "yet",
+          "start_ms": 10820,
+          "end_ms": 10860
+        },
+        {
+          "word": "right",
+          "start_ms": 10860,
+          "end_ms": 11100
+        },
+        {
+          "word": "in",
+          "start_ms": 11100,
+          "end_ms": 11240
+        },
+        {
+          "word": "the",
+          "start_ms": 11240,
+          "end_ms": 11300
+        },
+        {
+          "word": "middle",
+          "start_ms": 11300,
+          "end_ms": 11500
+        },
+        {
+          "word": "the",
+          "start_ms": 11500,
+          "end_ms": 11680
+        },
+        {
+          "word": "bread",
+          "start_ms": 11680,
+          "end_ms": 11940
+        },
+        {
+          "word": "still",
+          "start_ms": 11940,
+          "end_ms": 12260
+        },
+        {
+          "word": "gives",
+          "start_ms": 12260,
+          "end_ms": 12460
+        },
+        {
+          "word": "softly",
+          "start_ms": 12460,
+          "end_ms": 12820
+        },
+        {
+          "word": "under",
+          "start_ms": 12820,
+          "end_ms": 13100
+        },
+        {
+          "word": "your",
+          "start_ms": 13100,
+          "end_ms": 13240
+        },
+        {
+          "word": "thumb.",
+          "start_ms": 13240,
+          "end_ms": 13520
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Two minutes ago, that exact same slice folded limply in your hand like a sponge.",
+      "start_ms": 14380,
+      "end_ms": 19060,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 14380,
+          "end_ms": 14460
+        },
+        {
+          "word": "minutes",
+          "start_ms": 14460,
+          "end_ms": 14720
+        },
+        {
+          "word": "ago,",
+          "start_ms": 14720,
+          "end_ms": 15260
+        },
+        {
+          "word": "that",
+          "start_ms": 15300,
+          "end_ms": 15340
+        },
+        {
+          "word": "exact",
+          "start_ms": 15340,
+          "end_ms": 15600
+        },
+        {
+          "word": "same",
+          "start_ms": 15600,
+          "end_ms": 16340
+        },
+        {
+          "word": "slice",
+          "start_ms": 16340,
+          "end_ms": 16720
+        },
+        {
+          "word": "folded",
+          "start_ms": 16720,
+          "end_ms": 17200
+        },
+        {
+          "word": "limply",
+          "start_ms": 17200,
+          "end_ms": 17840
+        },
+        {
+          "word": "in",
+          "start_ms": 17840,
+          "end_ms": 18140
+        },
+        {
+          "word": "your",
+          "start_ms": 18140,
+          "end_ms": 18240
+        },
+        {
+          "word": "hand",
+          "start_ms": 18240,
+          "end_ms": 18460
+        },
+        {
+          "word": "like",
+          "start_ms": 18460,
+          "end_ms": 18820
+        },
+        {
+          "word": "a",
+          "start_ms": 18820,
+          "end_ms": 18960
+        },
+        {
+          "word": "sponge.",
+          "start_ms": 18960,
+          "end_ms": 19060
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "What changed in two minutes of heat?",
+      "start_ms": 20460,
+      "end_ms": 22080,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 20460,
+          "end_ms": 20620
+        },
+        {
+          "word": "changed",
+          "start_ms": 20620,
+          "end_ms": 20840
+        },
+        {
+          "word": "in",
+          "start_ms": 20840,
+          "end_ms": 21380
+        },
+        {
+          "word": "two",
+          "start_ms": 21480,
+          "end_ms": 21580
+        },
+        {
+          "word": "minutes",
+          "start_ms": 21580,
+          "end_ms": 21800
+        },
+        {
+          "word": "of",
+          "start_ms": 21800,
+          "end_ms": 21980
+        },
+        {
+          "word": "heat?",
+          "start_ms": 21980,
+          "end_ms": 22080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Mostly water—and where it sits.",
+      "start_ms": 23180,
+      "end_ms": 25990,
+      "words": [
+        {
+          "word": "Mostly",
+          "start_ms": 23180,
+          "end_ms": 23400
+        },
+        {
+          "word": "water—and",
+          "start_ms": 23400,
+          "end_ms": 24520
+        },
+        {
+          "word": "where",
+          "start_ms": 24520,
+          "end_ms": 24900
+        },
+        {
+          "word": "it",
+          "start_ms": 24900,
+          "end_ms": 25040
+        },
+        {
+          "word": "sits.",
+          "start_ms": 25040,
+          "end_ms": 25990
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Fresh bread feels soft because a surprising amount of moisture is trapped inside its airy starch structure, keeping the thin walls flexible so they bend instead of breaking.",
+      "start_ms": 26400,
+      "end_ms": 37260,
+      "words": [
+        {
+          "word": "Fresh",
+          "start_ms": 26400,
+          "end_ms": 26420
+        },
+        {
+          "word": "bread",
+          "start_ms": 26400,
+          "end_ms": 26720
+        },
+        {
+          "word": "feels",
+          "start_ms": 26720,
+          "end_ms": 27000
+        },
+        {
+          "word": "soft",
+          "start_ms": 27000,
+          "end_ms": 27400
+        },
+        {
+          "word": "because",
+          "start_ms": 27400,
+          "end_ms": 28040
+        },
+        {
+          "word": "a",
+          "start_ms": 28040,
+          "end_ms": 28480
+        },
+        {
+          "word": "surprising",
+          "start_ms": 28740,
+          "end_ms": 28840
+        },
+        {
+          "word": "amount",
+          "start_ms": 28840,
+          "end_ms": 29220
+        },
+        {
+          "word": "of",
+          "start_ms": 29220,
+          "end_ms": 29360
+        },
+        {
+          "word": "moisture",
+          "start_ms": 29360,
+          "end_ms": 29660
+        },
+        {
+          "word": "is",
+          "start_ms": 29660,
+          "end_ms": 30000
+        },
+        {
+          "word": "trapped",
+          "start_ms": 30000,
+          "end_ms": 30260
+        },
+        {
+          "word": "inside",
+          "start_ms": 30260,
+          "end_ms": 30900
+        },
+        {
+          "word": "its",
+          "start_ms": 30900,
+          "end_ms": 31480
+        },
+        {
+          "word": "airy",
+          "start_ms": 31640,
+          "end_ms": 31960
+        },
+        {
+          "word": "starch",
+          "start_ms": 31960,
+          "end_ms": 32160
+        },
+        {
+          "word": "structure,",
+          "start_ms": 32160,
+          "end_ms": 32840
+        },
+        {
+          "word": "keeping",
+          "start_ms": 33520,
+          "end_ms": 33540
+        },
+        {
+          "word": "the",
+          "start_ms": 33520,
+          "end_ms": 33800
+        },
+        {
+          "word": "thin",
+          "start_ms": 33800,
+          "end_ms": 34020
+        },
+        {
+          "word": "walls",
+          "start_ms": 34020,
+          "end_ms": 34380
+        },
+        {
+          "word": "flexible",
+          "start_ms": 34380,
+          "end_ms": 34860
+        },
+        {
+          "word": "so",
+          "start_ms": 34860,
+          "end_ms": 35600
+        },
+        {
+          "word": "they",
+          "start_ms": 35600,
+          "end_ms": 35940
+        },
+        {
+          "word": "bend",
+          "start_ms": 35940,
+          "end_ms": 36260
+        },
+        {
+          "word": "instead",
+          "start_ms": 36260,
+          "end_ms": 36700
+        },
+        {
+          "word": "of",
+          "start_ms": 36700,
+          "end_ms": 36840
+        },
+        {
+          "word": "breaking.",
+          "start_ms": 36840,
+          "end_ms": 37260
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "That hidden moisture is why a fresh loaf feels pillowy when you squeeze the wrapper in the bakery.",
+      "start_ms": 38040,
+      "end_ms": 43100,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 38040,
+          "end_ms": 38100
+        },
+        {
+          "word": "hidden",
+          "start_ms": 38100,
+          "end_ms": 38360
+        },
+        {
+          "word": "moisture",
+          "start_ms": 38360,
+          "end_ms": 38760
+        },
+        {
+          "word": "is",
+          "start_ms": 38760,
+          "end_ms": 39120
+        },
+        {
+          "word": "why",
+          "start_ms": 39120,
+          "end_ms": 39360
+        },
+        {
+          "word": "a",
+          "start_ms": 39360,
+          "end_ms": 39520
+        },
+        {
+          "word": "fresh",
+          "start_ms": 39520,
+          "end_ms": 39740
+        },
+        {
+          "word": "loaf",
+          "start_ms": 39740,
+          "end_ms": 39980
+        },
+        {
+          "word": "feels",
+          "start_ms": 39980,
+          "end_ms": 40380
+        },
+        {
+          "word": "pillowy",
+          "start_ms": 40590,
+          "end_ms": 41240
+        },
+        {
+          "word": "when",
+          "start_ms": 41240,
+          "end_ms": 41680
+        },
+        {
+          "word": "you",
+          "start_ms": 41680,
+          "end_ms": 41860
+        },
+        {
+          "word": "squeeze",
+          "start_ms": 41860,
+          "end_ms": 42160
+        },
+        {
+          "word": "the",
+          "start_ms": 42160,
+          "end_ms": 42340
+        },
+        {
+          "word": "wrapper",
+          "start_ms": 42340,
+          "end_ms": 42520
+        },
+        {
+          "word": "in",
+          "start_ms": 42520,
+          "end_ms": 42780
+        },
+        {
+          "word": "the",
+          "start_ms": 42780,
+          "end_ms": 42840
+        },
+        {
+          "word": "bakery.",
+          "start_ms": 42840,
+          "end_ms": 43100
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Inside a toaster, glowing metal wires radiate intense dry heat directly onto both outer faces of the slice.",
+      "start_ms": 44500,
+      "end_ms": 51420,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 44500,
+          "end_ms": 44600
+        },
+        {
+          "word": "a",
+          "start_ms": 44600,
+          "end_ms": 44820
+        },
+        {
+          "word": "toaster,",
+          "start_ms": 44820,
+          "end_ms": 45370
+        },
+        {
+          "word": "glowing",
+          "start_ms": 45800,
+          "end_ms": 45980
+        },
+        {
+          "word": "metal",
+          "start_ms": 45980,
+          "end_ms": 46220
+        },
+        {
+          "word": "wires",
+          "start_ms": 46220,
+          "end_ms": 46540
+        },
+        {
+          "word": "radiate",
+          "start_ms": 46540,
+          "end_ms": 47140
+        },
+        {
+          "word": "intense",
+          "start_ms": 47140,
+          "end_ms": 47580
+        },
+        {
+          "word": "dry",
+          "start_ms": 47620,
+          "end_ms": 48340
+        },
+        {
+          "word": "heat",
+          "start_ms": 48340,
+          "end_ms": 48780
+        },
+        {
+          "word": "directly",
+          "start_ms": 49200,
+          "end_ms": 49300
+        },
+        {
+          "word": "onto",
+          "start_ms": 49300,
+          "end_ms": 49760
+        },
+        {
+          "word": "both",
+          "start_ms": 49760,
+          "end_ms": 50080
+        },
+        {
+          "word": "outer",
+          "start_ms": 50080,
+          "end_ms": 50320
+        },
+        {
+          "word": "faces",
+          "start_ms": 50320,
+          "end_ms": 50720
+        },
+        {
+          "word": "of",
+          "start_ms": 50720,
+          "end_ms": 50960
+        },
+        {
+          "word": "the",
+          "start_ms": 50980,
+          "end_ms": 51080
+        },
+        {
+          "word": "slice.",
+          "start_ms": 51080,
+          "end_ms": 51420
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Almost immediately, water near the surface evaporates into steam and escapes into the air.",
+      "start_ms": 52260,
+      "end_ms": 57060,
+      "words": [
+        {
+          "word": "Almost",
+          "start_ms": 52260,
+          "end_ms": 52480
+        },
+        {
+          "word": "immediately,",
+          "start_ms": 52480,
+          "end_ms": 53160
+        },
+        {
+          "word": "water",
+          "start_ms": 53520,
+          "end_ms": 53740
+        },
+        {
+          "word": "near",
+          "start_ms": 53740,
+          "end_ms": 53960
+        },
+        {
+          "word": "the",
+          "start_ms": 53960,
+          "end_ms": 54120
+        },
+        {
+          "word": "surface",
+          "start_ms": 54340,
+          "end_ms": 54440
+        },
+        {
+          "word": "evaporates",
+          "start_ms": 54440,
+          "end_ms": 54990
+        },
+        {
+          "word": "into",
+          "start_ms": 55160,
+          "end_ms": 55240
+        },
+        {
+          "word": "steam",
+          "start_ms": 55240,
+          "end_ms": 55560
+        },
+        {
+          "word": "and",
+          "start_ms": 55560,
+          "end_ms": 55980
+        },
+        {
+          "word": "escapes",
+          "start_ms": 55980,
+          "end_ms": 56240
+        },
+        {
+          "word": "into",
+          "start_ms": 56240,
+          "end_ms": 56560
+        },
+        {
+          "word": "the",
+          "start_ms": 56560,
+          "end_ms": 56700
+        },
+        {
+          "word": "air.",
+          "start_ms": 56700,
+          "end_ms": 57060
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Without that moisture to keep them supple, the dried-out outer layers stiffen into a thin, brittle shell.",
+      "start_ms": 57900,
+      "end_ms": 63720,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 57900,
+          "end_ms": 58080
+        },
+        {
+          "word": "that",
+          "start_ms": 58080,
+          "end_ms": 58320
+        },
+        {
+          "word": "moisture",
+          "start_ms": 58320,
+          "end_ms": 58580
+        },
+        {
+          "word": "to",
+          "start_ms": 58580,
+          "end_ms": 58920
+        },
+        {
+          "word": "keep",
+          "start_ms": 58920,
+          "end_ms": 59120
+        },
+        {
+          "word": "them",
+          "start_ms": 59120,
+          "end_ms": 59320
+        },
+        {
+          "word": "supple,",
+          "start_ms": 59320,
+          "end_ms": 59920
+        },
+        {
+          "word": "the",
+          "start_ms": 60360,
+          "end_ms": 60380
+        },
+        {
+          "word": "dried-out",
+          "start_ms": 60360,
+          "end_ms": 60920
+        },
+        {
+          "word": "outer",
+          "start_ms": 60920,
+          "end_ms": 61020
+        },
+        {
+          "word": "layers",
+          "start_ms": 61020,
+          "end_ms": 61580
+        },
+        {
+          "word": "stiffen",
+          "start_ms": 61580,
+          "end_ms": 62200
+        },
+        {
+          "word": "into",
+          "start_ms": 62200,
+          "end_ms": 62480
+        },
+        {
+          "word": "a",
+          "start_ms": 62480,
+          "end_ms": 62600
+        },
+        {
+          "word": "thin,",
+          "start_ms": 62600,
+          "end_ms": 62840
+        },
+        {
+          "word": "brittle",
+          "start_ms": 63240,
+          "end_ms": 63380
+        },
+        {
+          "word": "shell.",
+          "start_ms": 63380,
+          "end_ms": 63720
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "Meanwhile, because bread is full of tiny air pockets that slow heat down, the centre stays insulated long enough to keep its softness—which is why good toast crunches on the outside without turning into a rock all the way through.",
+      "start_ms": 64820,
+      "end_ms": 77400,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start_ms": 64820,
+          "end_ms": 65260
+        },
+        {
+          "word": "because",
+          "start_ms": 65580,
+          "end_ms": 65880
+        },
+        {
+          "word": "bread",
+          "start_ms": 65880,
+          "end_ms": 66140
+        },
+        {
+          "word": "is",
+          "start_ms": 66140,
+          "end_ms": 66300
+        },
+        {
+          "word": "full",
+          "start_ms": 66300,
+          "end_ms": 66480
+        },
+        {
+          "word": "of",
+          "start_ms": 66480,
+          "end_ms": 66600
+        },
+        {
+          "word": "tiny",
+          "start_ms": 66600,
+          "end_ms": 66820
+        },
+        {
+          "word": "air",
+          "start_ms": 66820,
+          "end_ms": 67140
+        },
+        {
+          "word": "pockets",
+          "start_ms": 67140,
+          "end_ms": 67480
+        },
+        {
+          "word": "that",
+          "start_ms": 67480,
+          "end_ms": 67840
+        },
+        {
+          "word": "slow",
+          "start_ms": 67840,
+          "end_ms": 68140
+        },
+        {
+          "word": "heat",
+          "start_ms": 68140,
+          "end_ms": 68420
+        },
+        {
+          "word": "down,",
+          "start_ms": 68420,
+          "end_ms": 68840
+        },
+        {
+          "word": "the",
+          "start_ms": 69200,
+          "end_ms": 69300
+        },
+        {
+          "word": "centre",
+          "start_ms": 69300,
+          "end_ms": 69620
+        },
+        {
+          "word": "stays",
+          "start_ms": 69620,
+          "end_ms": 69980
+        },
+        {
+          "word": "insulated",
+          "start_ms": 69980,
+          "end_ms": 70260
+        },
+        {
+          "word": "long",
+          "start_ms": 70260,
+          "end_ms": 70740
+        },
+        {
+          "word": "enough",
+          "start_ms": 70740,
+          "end_ms": 70980
+        },
+        {
+          "word": "to",
+          "start_ms": 70980,
+          "end_ms": 71280
+        },
+        {
+          "word": "keep",
+          "start_ms": 71280,
+          "end_ms": 71480
+        },
+        {
+          "word": "its",
+          "start_ms": 71480,
+          "end_ms": 71620
+        },
+        {
+          "word": "softness—which",
+          "start_ms": 72860,
+          "end_ms": 72960
+        },
+        {
+          "word": "is",
+          "start_ms": 72960,
+          "end_ms": 73060
+        },
+        {
+          "word": "why",
+          "start_ms": 73060,
+          "end_ms": 73220
+        },
+        {
+          "word": "good",
+          "start_ms": 73220,
+          "end_ms": 73560
+        },
+        {
+          "word": "toast",
+          "start_ms": 73560,
+          "end_ms": 73820
+        },
+        {
+          "word": "crunches",
+          "start_ms": 73820,
+          "end_ms": 74420
+        },
+        {
+          "word": "on",
+          "start_ms": 74420,
+          "end_ms": 74580
+        },
+        {
+          "word": "the",
+          "start_ms": 74580,
+          "end_ms": 74660
+        },
+        {
+          "word": "outside",
+          "start_ms": 74660,
+          "end_ms": 74900
+        },
+        {
+          "word": "without",
+          "start_ms": 74900,
+          "end_ms": 75340
+        },
+        {
+          "word": "turning",
+          "start_ms": 75340,
+          "end_ms": 75900
+        },
+        {
+          "word": "into",
+          "start_ms": 75900,
+          "end_ms": 76120
+        },
+        {
+          "word": "a",
+          "start_ms": 76120,
+          "end_ms": 76260
+        },
+        {
+          "word": "rock",
+          "start_ms": 76260,
+          "end_ms": 76500
+        },
+        {
+          "word": "all",
+          "start_ms": 76500,
+          "end_ms": 76880
+        },
+        {
+          "word": "the",
+          "start_ms": 76880,
+          "end_ms": 77020
+        },
+        {
+          "word": "way",
+          "start_ms": 77020,
+          "end_ms": 77120
+        },
+        {
+          "word": "through.",
+          "start_ms": 77120,
+          "end_ms": 77400
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Heat also triggers a second transformation right on that dry surface: the Maillard reaction, a famous bit of kitchen chemistry where sugars and proteins react at high temperature to create golden-brown colour and that rich, nutty aroma you smell across the kitchen.",
+      "start_ms": 78300,
+      "end_ms": 93920,
+      "words": [
+        {
+          "word": "Heat",
+          "start_ms": 78300,
+          "end_ms": 78400
+        },
+        {
+          "word": "also",
+          "start_ms": 78400,
+          "end_ms": 78760
+        },
+        {
+          "word": "triggers",
+          "start_ms": 78760,
+          "end_ms": 79120
+        },
+        {
+          "word": "a",
+          "start_ms": 79120,
+          "end_ms": 79460
+        },
+        {
+          "word": "second",
+          "start_ms": 79460,
+          "end_ms": 79820
+        },
+        {
+          "word": "transformation",
+          "start_ms": 79820,
+          "end_ms": 80320
+        },
+        {
+          "word": "right",
+          "start_ms": 80320,
+          "end_ms": 81120
+        },
+        {
+          "word": "on",
+          "start_ms": 81120,
+          "end_ms": 81440
+        },
+        {
+          "word": "that",
+          "start_ms": 81440,
+          "end_ms": 81580
+        },
+        {
+          "word": "dry",
+          "start_ms": 81580,
+          "end_ms": 81760
+        },
+        {
+          "word": "surface:",
+          "start_ms": 81760,
+          "end_ms": 82260
+        },
+        {
+          "word": "the",
+          "start_ms": 82860,
+          "end_ms": 82980
+        },
+        {
+          "word": "Maillard",
+          "start_ms": 82980,
+          "end_ms": 83280
+        },
+        {
+          "word": "reaction,",
+          "start_ms": 83280,
+          "end_ms": 83860
+        },
+        {
+          "word": "a",
+          "start_ms": 84180,
+          "end_ms": 84280
+        },
+        {
+          "word": "famous",
+          "start_ms": 84280,
+          "end_ms": 84540
+        },
+        {
+          "word": "bit",
+          "start_ms": 84540,
+          "end_ms": 84760
+        },
+        {
+          "word": "of",
+          "start_ms": 84760,
+          "end_ms": 84860
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 84860,
+          "end_ms": 85020
+        },
+        {
+          "word": "chemistry",
+          "start_ms": 85020,
+          "end_ms": 85500
+        },
+        {
+          "word": "where",
+          "start_ms": 85500,
+          "end_ms": 86220
+        },
+        {
+          "word": "sugars",
+          "start_ms": 86220,
+          "end_ms": 86520
+        },
+        {
+          "word": "and",
+          "start_ms": 86520,
+          "end_ms": 86760
+        },
+        {
+          "word": "proteins",
+          "start_ms": 86760,
+          "end_ms": 87120
+        },
+        {
+          "word": "react",
+          "start_ms": 87140,
+          "end_ms": 87660
+        },
+        {
+          "word": "at",
+          "start_ms": 87660,
+          "end_ms": 87960
+        },
+        {
+          "word": "high",
+          "start_ms": 87960,
+          "end_ms": 88180
+        },
+        {
+          "word": "temperature",
+          "start_ms": 88180,
+          "end_ms": 88600
+        },
+        {
+          "word": "to",
+          "start_ms": 88600,
+          "end_ms": 89240
+        },
+        {
+          "word": "create",
+          "start_ms": 89380,
+          "end_ms": 89520
+        },
+        {
+          "word": "golden-brown",
+          "start_ms": 89520,
+          "end_ms": 90200
+        },
+        {
+          "word": "colour",
+          "start_ms": 90200,
+          "end_ms": 90640
+        },
+        {
+          "word": "and",
+          "start_ms": 90640,
+          "end_ms": 91140
+        },
+        {
+          "word": "that",
+          "start_ms": 91140,
+          "end_ms": 91300
+        },
+        {
+          "word": "rich,",
+          "start_ms": 91300,
+          "end_ms": 91640
+        },
+        {
+          "word": "nutty",
+          "start_ms": 92000,
+          "end_ms": 92120
+        },
+        {
+          "word": "aroma",
+          "start_ms": 92120,
+          "end_ms": 92320
+        },
+        {
+          "word": "you",
+          "start_ms": 92320,
+          "end_ms": 92680
+        },
+        {
+          "word": "smell",
+          "start_ms": 92680,
+          "end_ms": 92940
+        },
+        {
+          "word": "across",
+          "start_ms": 93140,
+          "end_ms": 93240
+        },
+        {
+          "word": "the",
+          "start_ms": 93240,
+          "end_ms": 93420
+        },
+        {
+          "word": "kitchen.",
+          "start_ms": 93420,
+          "end_ms": 93920
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Leave your toast sitting on a cold plate for ten minutes, though, and something annoying happens: steam still lingering in the warm centre creeps outward, softening the crisp crust back into rubber.",
+      "start_ms": 95000,
+      "end_ms": 106000,
+      "words": [
+        {
+          "word": "Leave",
+          "start_ms": 95000,
+          "end_ms": 95140
+        },
+        {
+          "word": "your",
+          "start_ms": 95140,
+          "end_ms": 95280
+        },
+        {
+          "word": "toast",
+          "start_ms": 95280,
+          "end_ms": 95480
+        },
+        {
+          "word": "sitting",
+          "start_ms": 95480,
+          "end_ms": 95800
+        },
+        {
+          "word": "on",
+          "start_ms": 95800,
+          "end_ms": 96000
+        },
+        {
+          "word": "a",
+          "start_ms": 96000,
+          "end_ms": 96080
+        },
+        {
+          "word": "cold",
+          "start_ms": 96080,
+          "end_ms": 96280
+        },
+        {
+          "word": "plate",
+          "start_ms": 96280,
+          "end_ms": 96560
+        },
+        {
+          "word": "for",
+          "start_ms": 96560,
+          "end_ms": 96880
+        },
+        {
+          "word": "ten",
+          "start_ms": 96880,
+          "end_ms": 97080
+        },
+        {
+          "word": "minutes,",
+          "start_ms": 97080,
+          "end_ms": 97420
+        },
+        {
+          "word": "though,",
+          "start_ms": 97660,
+          "end_ms": 97820
+        },
+        {
+          "word": "and",
+          "start_ms": 98160,
+          "end_ms": 98200
+        },
+        {
+          "word": "something",
+          "start_ms": 98200,
+          "end_ms": 98680
+        },
+        {
+          "word": "annoying",
+          "start_ms": 98680,
+          "end_ms": 99100
+        },
+        {
+          "word": "happens:",
+          "start_ms": 99100,
+          "end_ms": 99500
+        },
+        {
+          "word": "steam",
+          "start_ms": 100260,
+          "end_ms": 100320
+        },
+        {
+          "word": "still",
+          "start_ms": 100320,
+          "end_ms": 101000
+        },
+        {
+          "word": "lingering",
+          "start_ms": 101000,
+          "end_ms": 101300
+        },
+        {
+          "word": "in",
+          "start_ms": 101300,
+          "end_ms": 101640
+        },
+        {
+          "word": "the",
+          "start_ms": 101640,
+          "end_ms": 101740
+        },
+        {
+          "word": "warm",
+          "start_ms": 101740,
+          "end_ms": 101880
+        },
+        {
+          "word": "centre",
+          "start_ms": 101880,
+          "end_ms": 102260
+        },
+        {
+          "word": "creeps",
+          "start_ms": 102540,
+          "end_ms": 102640
+        },
+        {
+          "word": "outward,",
+          "start_ms": 102640,
+          "end_ms": 103340
+        },
+        {
+          "word": "softening",
+          "start_ms": 103660,
+          "end_ms": 104000
+        },
+        {
+          "word": "the",
+          "start_ms": 104000,
+          "end_ms": 104200
+        },
+        {
+          "word": "crisp",
+          "start_ms": 104200,
+          "end_ms": 104400
+        },
+        {
+          "word": "crust",
+          "start_ms": 104400,
+          "end_ms": 104780
+        },
+        {
+          "word": "back",
+          "start_ms": 104780,
+          "end_ms": 105280
+        },
+        {
+          "word": "into",
+          "start_ms": 105280,
+          "end_ms": 105580
+        },
+        {
+          "word": "rubber.",
+          "start_ms": 105580,
+          "end_ms": 106000
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Eat it warm, while the contrast between dry crunch and soft middle is still alive.",
+      "start_ms": 106700,
+      "end_ms": 111320,
+      "words": [
+        {
+          "word": "Eat",
+          "start_ms": 106700,
+          "end_ms": 106780
+        },
+        {
+          "word": "it",
+          "start_ms": 106780,
+          "end_ms": 106860
+        },
+        {
+          "word": "warm,",
+          "start_ms": 106860,
+          "end_ms": 107060
+        },
+        {
+          "word": "while",
+          "start_ms": 107540,
+          "end_ms": 107640
+        },
+        {
+          "word": "the",
+          "start_ms": 107640,
+          "end_ms": 107760
+        },
+        {
+          "word": "contrast",
+          "start_ms": 107760,
+          "end_ms": 108120
+        },
+        {
+          "word": "between",
+          "start_ms": 108120,
+          "end_ms": 108660
+        },
+        {
+          "word": "dry",
+          "start_ms": 108660,
+          "end_ms": 108920
+        },
+        {
+          "word": "crunch",
+          "start_ms": 108920,
+          "end_ms": 109160
+        },
+        {
+          "word": "and",
+          "start_ms": 109160,
+          "end_ms": 109740
+        },
+        {
+          "word": "soft",
+          "start_ms": 109740,
+          "end_ms": 109960
+        },
+        {
+          "word": "middle",
+          "start_ms": 109960,
+          "end_ms": 110220
+        },
+        {
+          "word": "is",
+          "start_ms": 110220,
+          "end_ms": 110680
+        },
+        {
+          "word": "still",
+          "start_ms": 110800,
+          "end_ms": 110900
+        },
+        {
+          "word": "alive.",
+          "start_ms": 110900,
+          "end_ms": 111320
+        }
+      ]
+    }
+  ]
+}

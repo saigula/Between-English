@@ -1,0 +1,2012 @@
+{
+  "article_id": "C02-20",
+  "voice_name": "Leda",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "8457299dd0d1f0e3ab6b69b49b88621e0abb95ae8a58d958ada28b54e78082d0",
+  "duration_ms": 137830,
+  "input_lufs": -15.44,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C02",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 19,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "The Lift That Stops on Even Floors",
+      "start_ms": 60,
+      "end_ms": 2540,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 60,
+          "end_ms": 140
+        },
+        {
+          "word": "Lift",
+          "start_ms": 140,
+          "end_ms": 380
+        },
+        {
+          "word": "That",
+          "start_ms": 380,
+          "end_ms": 720
+        },
+        {
+          "word": "Stops",
+          "start_ms": 720,
+          "end_ms": 1180
+        },
+        {
+          "word": "on",
+          "start_ms": 1180,
+          "end_ms": 1420
+        },
+        {
+          "word": "Even",
+          "start_ms": 1420,
+          "end_ms": 1860
+        },
+        {
+          "word": "Floors",
+          "start_ms": 1860,
+          "end_ms": 2540
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "When Ethan moved into apartment 7B of an old brick building, the landlord cheerfully forgot to mention one tiny quirk: the antique brass lift only stopped on even floors.",
+      "start_ms": 2540,
+      "end_ms": 15380,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 2540,
+          "end_ms": 3640
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 3640,
+          "end_ms": 3920
+        },
+        {
+          "word": "moved",
+          "start_ms": 3920,
+          "end_ms": 4320
+        },
+        {
+          "word": "into",
+          "start_ms": 4320,
+          "end_ms": 4580
+        },
+        {
+          "word": "apartment",
+          "start_ms": 4580,
+          "end_ms": 4860
+        },
+        {
+          "word": "7B",
+          "start_ms": 4860,
+          "end_ms": 5700
+        },
+        {
+          "word": "of",
+          "start_ms": 5700,
+          "end_ms": 6040
+        },
+        {
+          "word": "an",
+          "start_ms": 6040,
+          "end_ms": 6140
+        },
+        {
+          "word": "old",
+          "start_ms": 6140,
+          "end_ms": 6340
+        },
+        {
+          "word": "brick",
+          "start_ms": 6340,
+          "end_ms": 6640
+        },
+        {
+          "word": "building,",
+          "start_ms": 6640,
+          "end_ms": 7260
+        },
+        {
+          "word": "the",
+          "start_ms": 7540,
+          "end_ms": 7560
+        },
+        {
+          "word": "landlord",
+          "start_ms": 7540,
+          "end_ms": 7820
+        },
+        {
+          "word": "cheerfully",
+          "start_ms": 7820,
+          "end_ms": 8760
+        },
+        {
+          "word": "forgot",
+          "start_ms": 8760,
+          "end_ms": 9180
+        },
+        {
+          "word": "to",
+          "start_ms": 9180,
+          "end_ms": 9340
+        },
+        {
+          "word": "mention",
+          "start_ms": 9340,
+          "end_ms": 9600
+        },
+        {
+          "word": "one",
+          "start_ms": 9600,
+          "end_ms": 9980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 9980,
+          "end_ms": 10540
+        },
+        {
+          "word": "quirk:",
+          "start_ms": 10540,
+          "end_ms": 10980
+        },
+        {
+          "word": "the",
+          "start_ms": 11580,
+          "end_ms": 11680
+        },
+        {
+          "word": "antique",
+          "start_ms": 11680,
+          "end_ms": 12040
+        },
+        {
+          "word": "brass",
+          "start_ms": 12040,
+          "end_ms": 12460
+        },
+        {
+          "word": "lift",
+          "start_ms": 12460,
+          "end_ms": 13020
+        },
+        {
+          "word": "only",
+          "start_ms": 13360,
+          "end_ms": 13500
+        },
+        {
+          "word": "stopped",
+          "start_ms": 13500,
+          "end_ms": 13940
+        },
+        {
+          "word": "on",
+          "start_ms": 13940,
+          "end_ms": 14200
+        },
+        {
+          "word": "even",
+          "start_ms": 14200,
+          "end_ms": 14720
+        },
+        {
+          "word": "floors.",
+          "start_ms": 14720,
+          "end_ms": 15380
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Two, four, six, eight, ten—never an odd number.",
+      "start_ms": 15760,
+      "end_ms": 19460,
+      "words": [
+        {
+          "word": "Two,",
+          "start_ms": 15760,
+          "end_ms": 15860
+        },
+        {
+          "word": "four,",
+          "start_ms": 16260,
+          "end_ms": 16540
+        },
+        {
+          "word": "six,",
+          "start_ms": 16680,
+          "end_ms": 16880
+        },
+        {
+          "word": "eight,",
+          "start_ms": 17220,
+          "end_ms": 17380
+        },
+        {
+          "word": "ten—never",
+          "start_ms": 17580,
+          "end_ms": 18320
+        },
+        {
+          "word": "an",
+          "start_ms": 18320,
+          "end_ms": 18600
+        },
+        {
+          "word": "odd",
+          "start_ms": 18600,
+          "end_ms": 18760
+        },
+        {
+          "word": "number.",
+          "start_ms": 18760,
+          "end_ms": 19460
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "At first, the arrangement drove Ethan mad.",
+      "start_ms": 20240,
+      "end_ms": 22520,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 20240,
+          "end_ms": 20340
+        },
+        {
+          "word": "first,",
+          "start_ms": 20340,
+          "end_ms": 21040
+        },
+        {
+          "word": "the",
+          "start_ms": 21060,
+          "end_ms": 21080
+        },
+        {
+          "word": "arrangement",
+          "start_ms": 21080,
+          "end_ms": 21300
+        },
+        {
+          "word": "drove",
+          "start_ms": 21300,
+          "end_ms": 21700
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 21700,
+          "end_ms": 22040
+        },
+        {
+          "word": "mad.",
+          "start_ms": 22040,
+          "end_ms": 22520
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Carrying heavy groceries up the final flight from the sixth floor felt like a petty daily prank played by a nineteenth-century architect.",
+      "start_ms": 23040,
+      "end_ms": 30520,
+      "words": [
+        {
+          "word": "Carrying",
+          "start_ms": 23040,
+          "end_ms": 23240
+        },
+        {
+          "word": "heavy",
+          "start_ms": 23240,
+          "end_ms": 23480
+        },
+        {
+          "word": "groceries",
+          "start_ms": 23480,
+          "end_ms": 23960
+        },
+        {
+          "word": "up",
+          "start_ms": 23960,
+          "end_ms": 24280
+        },
+        {
+          "word": "the",
+          "start_ms": 24280,
+          "end_ms": 24420
+        },
+        {
+          "word": "final",
+          "start_ms": 24420,
+          "end_ms": 24740
+        },
+        {
+          "word": "flight",
+          "start_ms": 24740,
+          "end_ms": 25120
+        },
+        {
+          "word": "from",
+          "start_ms": 25120,
+          "end_ms": 25360
+        },
+        {
+          "word": "the",
+          "start_ms": 25360,
+          "end_ms": 25500
+        },
+        {
+          "word": "sixth",
+          "start_ms": 25500,
+          "end_ms": 25740
+        },
+        {
+          "word": "floor",
+          "start_ms": 25740,
+          "end_ms": 26040
+        },
+        {
+          "word": "felt",
+          "start_ms": 26560,
+          "end_ms": 26660
+        },
+        {
+          "word": "like",
+          "start_ms": 26660,
+          "end_ms": 26880
+        },
+        {
+          "word": "a",
+          "start_ms": 26880,
+          "end_ms": 26980
+        },
+        {
+          "word": "petty",
+          "start_ms": 26980,
+          "end_ms": 27300
+        },
+        {
+          "word": "daily",
+          "start_ms": 27300,
+          "end_ms": 28080
+        },
+        {
+          "word": "prank",
+          "start_ms": 28080,
+          "end_ms": 28460
+        },
+        {
+          "word": "played",
+          "start_ms": 28460,
+          "end_ms": 28860
+        },
+        {
+          "word": "by",
+          "start_ms": 28860,
+          "end_ms": 29080
+        },
+        {
+          "word": "a",
+          "start_ms": 29080,
+          "end_ms": 29160
+        },
+        {
+          "word": "nineteenth-century",
+          "start_ms": 29160,
+          "end_ms": 30000
+        },
+        {
+          "word": "architect.",
+          "start_ms": 30000,
+          "end_ms": 30520
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "When he complained to the building caretaker, Mr. Novak merely shrugged.",
+      "start_ms": 31520,
+      "end_ms": 35150,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 31520,
+          "end_ms": 31560
+        },
+        {
+          "word": "he",
+          "start_ms": 31560,
+          "end_ms": 31680
+        },
+        {
+          "word": "complained",
+          "start_ms": 31680,
+          "end_ms": 31880
+        },
+        {
+          "word": "to",
+          "start_ms": 31880,
+          "end_ms": 32260
+        },
+        {
+          "word": "the",
+          "start_ms": 32260,
+          "end_ms": 32320
+        },
+        {
+          "word": "building",
+          "start_ms": 32320,
+          "end_ms": 32500
+        },
+        {
+          "word": "caretaker,",
+          "start_ms": 32500,
+          "end_ms": 32950
+        },
+        {
+          "word": "Mr.",
+          "start_ms": 33480,
+          "end_ms": 33720
+        },
+        {
+          "word": "Novak",
+          "start_ms": 33760,
+          "end_ms": 33960
+        },
+        {
+          "word": "merely",
+          "start_ms": 33960,
+          "end_ms": 34300
+        },
+        {
+          "word": "shrugged.",
+          "start_ms": 34300,
+          "end_ms": 35150
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "'Original wiring from the 1960s, son.",
+      "start_ms": 35720,
+      "end_ms": 37780,
+      "words": [
+        {
+          "word": "'Original",
+          "start_ms": 35720,
+          "end_ms": 35740
+        },
+        {
+          "word": "wiring",
+          "start_ms": 35720,
+          "end_ms": 36040
+        },
+        {
+          "word": "from",
+          "start_ms": 36040,
+          "end_ms": 36420
+        },
+        {
+          "word": "the",
+          "start_ms": 36420,
+          "end_ms": 36580
+        },
+        {
+          "word": "1960s,",
+          "start_ms": 36580,
+          "end_ms": 37580
+        },
+        {
+          "word": "son.",
+          "start_ms": 37600,
+          "end_ms": 37780
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Saves half the stops, cuts wear and tear on the motor—and keeps odd-floor tenants in decent shape.'",
+      "start_ms": 38180,
+      "end_ms": 43140,
+      "words": [
+        {
+          "word": "Saves",
+          "start_ms": 38180,
+          "end_ms": 38320
+        },
+        {
+          "word": "half",
+          "start_ms": 38320,
+          "end_ms": 38500
+        },
+        {
+          "word": "the",
+          "start_ms": 38500,
+          "end_ms": 38700
+        },
+        {
+          "word": "stops,",
+          "start_ms": 38700,
+          "end_ms": 39020
+        },
+        {
+          "word": "cuts",
+          "start_ms": 39500,
+          "end_ms": 39520
+        },
+        {
+          "word": "wear",
+          "start_ms": 39560,
+          "end_ms": 39660
+        },
+        {
+          "word": "and",
+          "start_ms": 39660,
+          "end_ms": 39820
+        },
+        {
+          "word": "tear",
+          "start_ms": 39820,
+          "end_ms": 39980
+        },
+        {
+          "word": "on",
+          "start_ms": 39980,
+          "end_ms": 40140
+        },
+        {
+          "word": "the",
+          "start_ms": 40140,
+          "end_ms": 40220
+        },
+        {
+          "word": "motor—and",
+          "start_ms": 40220,
+          "end_ms": 40620
+        },
+        {
+          "word": "keeps",
+          "start_ms": 41020,
+          "end_ms": 41240
+        },
+        {
+          "word": "odd-floor",
+          "start_ms": 41240,
+          "end_ms": 41880
+        },
+        {
+          "word": "tenants",
+          "start_ms": 41880,
+          "end_ms": 42160
+        },
+        {
+          "word": "in",
+          "start_ms": 42160,
+          "end_ms": 42480
+        },
+        {
+          "word": "decent",
+          "start_ms": 42480,
+          "end_ms": 42700
+        },
+        {
+          "word": "shape.'",
+          "start_ms": 42700,
+          "end_ms": 43140
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Still, Ethan noticed something curious within his first month.",
+      "start_ms": 43940,
+      "end_ms": 47460,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 43940,
+          "end_ms": 44780
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 44800,
+          "end_ms": 44960
+        },
+        {
+          "word": "noticed",
+          "start_ms": 44960,
+          "end_ms": 45280
+        },
+        {
+          "word": "something",
+          "start_ms": 45280,
+          "end_ms": 45580
+        },
+        {
+          "word": "curious",
+          "start_ms": 45580,
+          "end_ms": 46160
+        },
+        {
+          "word": "within",
+          "start_ms": 46160,
+          "end_ms": 46640
+        },
+        {
+          "word": "his",
+          "start_ms": 46640,
+          "end_ms": 46900
+        },
+        {
+          "word": "first",
+          "start_ms": 46900,
+          "end_ms": 47140
+        },
+        {
+          "word": "month.",
+          "start_ms": 47140,
+          "end_ms": 47460
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Because everyone living on the seventh floor had to step out on six and climb the same narrow staircase, he kept bumping into the exact same neighbours at the landing—far more often than in his previous glossy high-rise, where doors shut cleanly on every level and nobody learned a single name.",
+      "start_ms": 48020,
+      "end_ms": 63920,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 48020,
+          "end_ms": 48200
+        },
+        {
+          "word": "everyone",
+          "start_ms": 48200,
+          "end_ms": 48660
+        },
+        {
+          "word": "living",
+          "start_ms": 48660,
+          "end_ms": 49020
+        },
+        {
+          "word": "on",
+          "start_ms": 49020,
+          "end_ms": 49240
+        },
+        {
+          "word": "the",
+          "start_ms": 49240,
+          "end_ms": 49320
+        },
+        {
+          "word": "seventh",
+          "start_ms": 49320,
+          "end_ms": 49560
+        },
+        {
+          "word": "floor",
+          "start_ms": 49560,
+          "end_ms": 49940
+        },
+        {
+          "word": "had",
+          "start_ms": 49940,
+          "end_ms": 50300
+        },
+        {
+          "word": "to",
+          "start_ms": 50300,
+          "end_ms": 50540
+        },
+        {
+          "word": "step",
+          "start_ms": 50540,
+          "end_ms": 50760
+        },
+        {
+          "word": "out",
+          "start_ms": 50760,
+          "end_ms": 50960
+        },
+        {
+          "word": "on",
+          "start_ms": 50960,
+          "end_ms": 51100
+        },
+        {
+          "word": "six",
+          "start_ms": 51100,
+          "end_ms": 51320
+        },
+        {
+          "word": "and",
+          "start_ms": 51320,
+          "end_ms": 51660
+        },
+        {
+          "word": "climb",
+          "start_ms": 51660,
+          "end_ms": 51920
+        },
+        {
+          "word": "the",
+          "start_ms": 51920,
+          "end_ms": 52180
+        },
+        {
+          "word": "same",
+          "start_ms": 52180,
+          "end_ms": 52340
+        },
+        {
+          "word": "narrow",
+          "start_ms": 52340,
+          "end_ms": 52620
+        },
+        {
+          "word": "staircase,",
+          "start_ms": 52620,
+          "end_ms": 53270
+        },
+        {
+          "word": "he",
+          "start_ms": 53700,
+          "end_ms": 53760
+        },
+        {
+          "word": "kept",
+          "start_ms": 53760,
+          "end_ms": 53940
+        },
+        {
+          "word": "bumping",
+          "start_ms": 54120,
+          "end_ms": 54340
+        },
+        {
+          "word": "into",
+          "start_ms": 54340,
+          "end_ms": 54520
+        },
+        {
+          "word": "the",
+          "start_ms": 54520,
+          "end_ms": 54660
+        },
+        {
+          "word": "exact",
+          "start_ms": 54660,
+          "end_ms": 55020
+        },
+        {
+          "word": "same",
+          "start_ms": 55020,
+          "end_ms": 55480
+        },
+        {
+          "word": "neighbours",
+          "start_ms": 55480,
+          "end_ms": 55900
+        },
+        {
+          "word": "at",
+          "start_ms": 55900,
+          "end_ms": 56180
+        },
+        {
+          "word": "the",
+          "start_ms": 56180,
+          "end_ms": 56260
+        },
+        {
+          "word": "landing—far",
+          "start_ms": 56570,
+          "end_ms": 57320
+        },
+        {
+          "word": "more",
+          "start_ms": 57320,
+          "end_ms": 57500
+        },
+        {
+          "word": "often",
+          "start_ms": 57500,
+          "end_ms": 57800
+        },
+        {
+          "word": "than",
+          "start_ms": 57860,
+          "end_ms": 58040
+        },
+        {
+          "word": "in",
+          "start_ms": 58040,
+          "end_ms": 58260
+        },
+        {
+          "word": "his",
+          "start_ms": 58260,
+          "end_ms": 58400
+        },
+        {
+          "word": "previous",
+          "start_ms": 58400,
+          "end_ms": 58720
+        },
+        {
+          "word": "glossy",
+          "start_ms": 58720,
+          "end_ms": 59120
+        },
+        {
+          "word": "high-rise,",
+          "start_ms": 59120,
+          "end_ms": 59870
+        },
+        {
+          "word": "where",
+          "start_ms": 60240,
+          "end_ms": 60260
+        },
+        {
+          "word": "doors",
+          "start_ms": 60260,
+          "end_ms": 60440
+        },
+        {
+          "word": "shut",
+          "start_ms": 60440,
+          "end_ms": 60800
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 60800,
+          "end_ms": 61260
+        },
+        {
+          "word": "on",
+          "start_ms": 61260,
+          "end_ms": 61420
+        },
+        {
+          "word": "every",
+          "start_ms": 61420,
+          "end_ms": 61560
+        },
+        {
+          "word": "level",
+          "start_ms": 61560,
+          "end_ms": 61900
+        },
+        {
+          "word": "and",
+          "start_ms": 61900,
+          "end_ms": 62360
+        },
+        {
+          "word": "nobody",
+          "start_ms": 62360,
+          "end_ms": 62640
+        },
+        {
+          "word": "learned",
+          "start_ms": 62640,
+          "end_ms": 63040
+        },
+        {
+          "word": "a",
+          "start_ms": 63040,
+          "end_ms": 63200
+        },
+        {
+          "word": "single",
+          "start_ms": 63200,
+          "end_ms": 63400
+        },
+        {
+          "word": "name.",
+          "start_ms": 63400,
+          "end_ms": 63920
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "On Tuesday evening, he helped Mei from 7A carry a potted lemon tree up the thirteen steps; by Friday, she left two homemade dumplings wrapped in foil on his doormat.",
+      "start_ms": 64840,
+      "end_ms": 74440,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 64840,
+          "end_ms": 64940
+        },
+        {
+          "word": "Tuesday",
+          "start_ms": 64940,
+          "end_ms": 65120
+        },
+        {
+          "word": "evening,",
+          "start_ms": 65120,
+          "end_ms": 65570
+        },
+        {
+          "word": "he",
+          "start_ms": 66000,
+          "end_ms": 66020
+        },
+        {
+          "word": "helped",
+          "start_ms": 66020,
+          "end_ms": 66220
+        },
+        {
+          "word": "Mei",
+          "start_ms": 66220,
+          "end_ms": 66480
+        },
+        {
+          "word": "from",
+          "start_ms": 66480,
+          "end_ms": 66780
+        },
+        {
+          "word": "7A",
+          "start_ms": 66780,
+          "end_ms": 67200
+        },
+        {
+          "word": "carry",
+          "start_ms": 67200,
+          "end_ms": 67560
+        },
+        {
+          "word": "a",
+          "start_ms": 67560,
+          "end_ms": 67760
+        },
+        {
+          "word": "potted",
+          "start_ms": 67760,
+          "end_ms": 68120
+        },
+        {
+          "word": "lemon",
+          "start_ms": 68120,
+          "end_ms": 68360
+        },
+        {
+          "word": "tree",
+          "start_ms": 68360,
+          "end_ms": 68700
+        },
+        {
+          "word": "up",
+          "start_ms": 68700,
+          "end_ms": 68940
+        },
+        {
+          "word": "the",
+          "start_ms": 68940,
+          "end_ms": 69080
+        },
+        {
+          "word": "thirteen",
+          "start_ms": 69160,
+          "end_ms": 69300
+        },
+        {
+          "word": "steps;",
+          "start_ms": 69360,
+          "end_ms": 70100
+        },
+        {
+          "word": "by",
+          "start_ms": 70160,
+          "end_ms": 70260
+        },
+        {
+          "word": "Friday,",
+          "start_ms": 70260,
+          "end_ms": 70780
+        },
+        {
+          "word": "she",
+          "start_ms": 71080,
+          "end_ms": 71180
+        },
+        {
+          "word": "left",
+          "start_ms": 71180,
+          "end_ms": 71300
+        },
+        {
+          "word": "two",
+          "start_ms": 71300,
+          "end_ms": 71680
+        },
+        {
+          "word": "homemade",
+          "start_ms": 71680,
+          "end_ms": 72140
+        },
+        {
+          "word": "dumplings",
+          "start_ms": 72140,
+          "end_ms": 72620
+        },
+        {
+          "word": "wrapped",
+          "start_ms": 72620,
+          "end_ms": 72920
+        },
+        {
+          "word": "in",
+          "start_ms": 72920,
+          "end_ms": 73160
+        },
+        {
+          "word": "foil",
+          "start_ms": 73160,
+          "end_ms": 73380
+        },
+        {
+          "word": "on",
+          "start_ms": 73380,
+          "end_ms": 73660
+        },
+        {
+          "word": "his",
+          "start_ms": 73660,
+          "end_ms": 73780
+        },
+        {
+          "word": "doormat.",
+          "start_ms": 73780,
+          "end_ms": 74440
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "A week later, retired violin teacher Mr. Grant on 7C held the sixth-floor lift door open while Ethan raced down with a leaking umbrella, and ended up lending him a spare.",
+      "start_ms": 74680,
+      "end_ms": 83800,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 74680,
+          "end_ms": 74780
+        },
+        {
+          "word": "week",
+          "start_ms": 74780,
+          "end_ms": 74880
+        },
+        {
+          "word": "later,",
+          "start_ms": 74880,
+          "end_ms": 75130
+        },
+        {
+          "word": "retired",
+          "start_ms": 75620,
+          "end_ms": 76020
+        },
+        {
+          "word": "violin",
+          "start_ms": 76020,
+          "end_ms": 76180
+        },
+        {
+          "word": "teacher",
+          "start_ms": 76180,
+          "end_ms": 76620
+        },
+        {
+          "word": "Mr.",
+          "start_ms": 76620,
+          "end_ms": 77220
+        },
+        {
+          "word": "Grant",
+          "start_ms": 77220,
+          "end_ms": 77340
+        },
+        {
+          "word": "on",
+          "start_ms": 77340,
+          "end_ms": 77600
+        },
+        {
+          "word": "7C",
+          "start_ms": 77600,
+          "end_ms": 78100
+        },
+        {
+          "word": "held",
+          "start_ms": 78100,
+          "end_ms": 78640
+        },
+        {
+          "word": "the",
+          "start_ms": 78720,
+          "end_ms": 78820
+        },
+        {
+          "word": "sixth-floor",
+          "start_ms": 78820,
+          "end_ms": 79220
+        },
+        {
+          "word": "lift",
+          "start_ms": 79220,
+          "end_ms": 79460
+        },
+        {
+          "word": "door",
+          "start_ms": 79460,
+          "end_ms": 79640
+        },
+        {
+          "word": "open",
+          "start_ms": 79640,
+          "end_ms": 79940
+        },
+        {
+          "word": "while",
+          "start_ms": 79940,
+          "end_ms": 80180
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 80180,
+          "end_ms": 80420
+        },
+        {
+          "word": "raced",
+          "start_ms": 80420,
+          "end_ms": 80700
+        },
+        {
+          "word": "down",
+          "start_ms": 80700,
+          "end_ms": 81040
+        },
+        {
+          "word": "with",
+          "start_ms": 81040,
+          "end_ms": 81220
+        },
+        {
+          "word": "a",
+          "start_ms": 81220,
+          "end_ms": 81320
+        },
+        {
+          "word": "leaking",
+          "start_ms": 81420,
+          "end_ms": 81520
+        },
+        {
+          "word": "umbrella,",
+          "start_ms": 81520,
+          "end_ms": 82120
+        },
+        {
+          "word": "and",
+          "start_ms": 82340,
+          "end_ms": 82360
+        },
+        {
+          "word": "ended",
+          "start_ms": 82340,
+          "end_ms": 82640
+        },
+        {
+          "word": "up",
+          "start_ms": 82640,
+          "end_ms": 82760
+        },
+        {
+          "word": "lending",
+          "start_ms": 82760,
+          "end_ms": 82960
+        },
+        {
+          "word": "him",
+          "start_ms": 82960,
+          "end_ms": 83200
+        },
+        {
+          "word": "a",
+          "start_ms": 83200,
+          "end_ms": 83300
+        },
+        {
+          "word": "spare.",
+          "start_ms": 83300,
+          "end_ms": 83800
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Even the sixth-floor landing itself had quietly turned into a tiny community noticeboard.",
+      "start_ms": 84720,
+      "end_ms": 89110,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 84720,
+          "end_ms": 84780
+        },
+        {
+          "word": "the",
+          "start_ms": 84780,
+          "end_ms": 84960
+        },
+        {
+          "word": "sixth-floor",
+          "start_ms": 84960,
+          "end_ms": 85460
+        },
+        {
+          "word": "landing",
+          "start_ms": 85460,
+          "end_ms": 85780
+        },
+        {
+          "word": "itself",
+          "start_ms": 85780,
+          "end_ms": 86320
+        },
+        {
+          "word": "had",
+          "start_ms": 86320,
+          "end_ms": 86620
+        },
+        {
+          "word": "quietly",
+          "start_ms": 86800,
+          "end_ms": 86900
+        },
+        {
+          "word": "turned",
+          "start_ms": 86900,
+          "end_ms": 87320
+        },
+        {
+          "word": "into",
+          "start_ms": 87320,
+          "end_ms": 87560
+        },
+        {
+          "word": "a",
+          "start_ms": 87560,
+          "end_ms": 87660
+        },
+        {
+          "word": "tiny",
+          "start_ms": 87660,
+          "end_ms": 87920
+        },
+        {
+          "word": "community",
+          "start_ms": 87920,
+          "end_ms": 88260
+        },
+        {
+          "word": "noticeboard.",
+          "start_ms": 88260,
+          "end_ms": 89110
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Someone had placed a wicker basket of free paperback novels beneath the window; someone else taped up a neat card reading 'Anyone need fresh rosemary?",
+      "start_ms": 89800,
+      "end_ms": 97340,
+      "words": [
+        {
+          "word": "Someone",
+          "start_ms": 89800,
+          "end_ms": 89920
+        },
+        {
+          "word": "had",
+          "start_ms": 89920,
+          "end_ms": 90120
+        },
+        {
+          "word": "placed",
+          "start_ms": 90120,
+          "end_ms": 90280
+        },
+        {
+          "word": "a",
+          "start_ms": 90280,
+          "end_ms": 90500
+        },
+        {
+          "word": "wicker",
+          "start_ms": 90500,
+          "end_ms": 90680
+        },
+        {
+          "word": "basket",
+          "start_ms": 90840,
+          "end_ms": 90960
+        },
+        {
+          "word": "of",
+          "start_ms": 90960,
+          "end_ms": 91180
+        },
+        {
+          "word": "free",
+          "start_ms": 91180,
+          "end_ms": 91380
+        },
+        {
+          "word": "paperback",
+          "start_ms": 91380,
+          "end_ms": 91680
+        },
+        {
+          "word": "novels",
+          "start_ms": 91680,
+          "end_ms": 92180
+        },
+        {
+          "word": "beneath",
+          "start_ms": 92180,
+          "end_ms": 92500
+        },
+        {
+          "word": "the",
+          "start_ms": 92500,
+          "end_ms": 92680
+        },
+        {
+          "word": "window;",
+          "start_ms": 92680,
+          "end_ms": 93480
+        },
+        {
+          "word": "someone",
+          "start_ms": 93540,
+          "end_ms": 93660
+        },
+        {
+          "word": "else",
+          "start_ms": 93660,
+          "end_ms": 93860
+        },
+        {
+          "word": "taped",
+          "start_ms": 93860,
+          "end_ms": 94100
+        },
+        {
+          "word": "up",
+          "start_ms": 94100,
+          "end_ms": 94280
+        },
+        {
+          "word": "a",
+          "start_ms": 94280,
+          "end_ms": 94400
+        },
+        {
+          "word": "neat",
+          "start_ms": 94400,
+          "end_ms": 94540
+        },
+        {
+          "word": "card",
+          "start_ms": 94540,
+          "end_ms": 94900
+        },
+        {
+          "word": "reading",
+          "start_ms": 94900,
+          "end_ms": 95280
+        },
+        {
+          "word": "'Anyone",
+          "start_ms": 95280,
+          "end_ms": 95960
+        },
+        {
+          "word": "need",
+          "start_ms": 95960,
+          "end_ms": 96220
+        },
+        {
+          "word": "fresh",
+          "start_ms": 96220,
+          "end_ms": 96440
+        },
+        {
+          "word": "rosemary?",
+          "start_ms": 96440,
+          "end_ms": 97340
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Knock on 7D!'",
+      "start_ms": 97400,
+      "end_ms": 98020,
+      "words": [
+        {
+          "word": "Knock",
+          "start_ms": 97400,
+          "end_ms": 97460
+        },
+        {
+          "word": "on",
+          "start_ms": 97460,
+          "end_ms": 97660
+        },
+        {
+          "word": "7D!'",
+          "start_ms": 97660,
+          "end_ms": 98020
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Six months later, the building committee announced a surprise proposal: an engineering firm could finally modernise the lift so it stopped on every single floor.",
+      "start_ms": 99320,
+      "end_ms": 107380,
+      "words": [
+        {
+          "word": "Six",
+          "start_ms": 99320,
+          "end_ms": 99420
+        },
+        {
+          "word": "months",
+          "start_ms": 99420,
+          "end_ms": 99660
+        },
+        {
+          "word": "later,",
+          "start_ms": 99660,
+          "end_ms": 100160
+        },
+        {
+          "word": "the",
+          "start_ms": 100300,
+          "end_ms": 100320
+        },
+        {
+          "word": "building",
+          "start_ms": 100300,
+          "end_ms": 100480
+        },
+        {
+          "word": "committee",
+          "start_ms": 100480,
+          "end_ms": 100820
+        },
+        {
+          "word": "announced",
+          "start_ms": 100820,
+          "end_ms": 101120
+        },
+        {
+          "word": "a",
+          "start_ms": 101120,
+          "end_ms": 101380
+        },
+        {
+          "word": "surprise",
+          "start_ms": 101380,
+          "end_ms": 101680
+        },
+        {
+          "word": "proposal:",
+          "start_ms": 101680,
+          "end_ms": 102430
+        },
+        {
+          "word": "an",
+          "start_ms": 103060,
+          "end_ms": 103080
+        },
+        {
+          "word": "engineering",
+          "start_ms": 103060,
+          "end_ms": 103380
+        },
+        {
+          "word": "firm",
+          "start_ms": 103380,
+          "end_ms": 103840
+        },
+        {
+          "word": "could",
+          "start_ms": 103840,
+          "end_ms": 104000
+        },
+        {
+          "word": "finally",
+          "start_ms": 104220,
+          "end_ms": 104340
+        },
+        {
+          "word": "modernise",
+          "start_ms": 104340,
+          "end_ms": 105140
+        },
+        {
+          "word": "the",
+          "start_ms": 105180,
+          "end_ms": 105320
+        },
+        {
+          "word": "lift",
+          "start_ms": 105320,
+          "end_ms": 105500
+        },
+        {
+          "word": "so",
+          "start_ms": 105780,
+          "end_ms": 105880
+        },
+        {
+          "word": "it",
+          "start_ms": 105880,
+          "end_ms": 106020
+        },
+        {
+          "word": "stopped",
+          "start_ms": 106020,
+          "end_ms": 106220
+        },
+        {
+          "word": "on",
+          "start_ms": 106220,
+          "end_ms": 106460
+        },
+        {
+          "word": "every",
+          "start_ms": 106460,
+          "end_ms": 106800
+        },
+        {
+          "word": "single",
+          "start_ms": 106800,
+          "end_ms": 107220
+        },
+        {
+          "word": "floor.",
+          "start_ms": 107220,
+          "end_ms": 107380
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Expecting cheers, Ethan was stunned when the seventh-floor residents voted nearly unanimously to keep things just as they were—asking only for a sturdy handrail and brighter stair lights.",
+      "start_ms": 108580,
+      "end_ms": 119300,
+      "words": [
+        {
+          "word": "Expecting",
+          "start_ms": 108580,
+          "end_ms": 108900
+        },
+        {
+          "word": "cheers,",
+          "start_ms": 108900,
+          "end_ms": 109780
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 109780,
+          "end_ms": 109820
+        },
+        {
+          "word": "was",
+          "start_ms": 109820,
+          "end_ms": 110040
+        },
+        {
+          "word": "stunned",
+          "start_ms": 110040,
+          "end_ms": 110380
+        },
+        {
+          "word": "when",
+          "start_ms": 110380,
+          "end_ms": 110760
+        },
+        {
+          "word": "the",
+          "start_ms": 110760,
+          "end_ms": 110860
+        },
+        {
+          "word": "seventh-floor",
+          "start_ms": 110860,
+          "end_ms": 111400
+        },
+        {
+          "word": "residents",
+          "start_ms": 111400,
+          "end_ms": 111680
+        },
+        {
+          "word": "voted",
+          "start_ms": 111680,
+          "end_ms": 112100
+        },
+        {
+          "word": "nearly",
+          "start_ms": 112100,
+          "end_ms": 112440
+        },
+        {
+          "word": "unanimously",
+          "start_ms": 112440,
+          "end_ms": 113060
+        },
+        {
+          "word": "to",
+          "start_ms": 113060,
+          "end_ms": 113660
+        },
+        {
+          "word": "keep",
+          "start_ms": 113740,
+          "end_ms": 113840
+        },
+        {
+          "word": "things",
+          "start_ms": 113840,
+          "end_ms": 114040
+        },
+        {
+          "word": "just",
+          "start_ms": 114040,
+          "end_ms": 114480
+        },
+        {
+          "word": "as",
+          "start_ms": 114480,
+          "end_ms": 114740
+        },
+        {
+          "word": "they",
+          "start_ms": 114780,
+          "end_ms": 114880
+        },
+        {
+          "word": "were—asking",
+          "start_ms": 114880,
+          "end_ms": 115730
+        },
+        {
+          "word": "only",
+          "start_ms": 115940,
+          "end_ms": 116360
+        },
+        {
+          "word": "for",
+          "start_ms": 116360,
+          "end_ms": 116560
+        },
+        {
+          "word": "a",
+          "start_ms": 116560,
+          "end_ms": 116700
+        },
+        {
+          "word": "sturdy",
+          "start_ms": 116700,
+          "end_ms": 116920
+        },
+        {
+          "word": "handrail",
+          "start_ms": 116920,
+          "end_ms": 117480
+        },
+        {
+          "word": "and",
+          "start_ms": 117480,
+          "end_ms": 117900
+        },
+        {
+          "word": "brighter",
+          "start_ms": 117900,
+          "end_ms": 118180
+        },
+        {
+          "word": "stair",
+          "start_ms": 118180,
+          "end_ms": 118500
+        },
+        {
+          "word": "lights.",
+          "start_ms": 118500,
+          "end_ms": 119300
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Walking up those thirteen familiar steps that night, Ethan finally understood the quiet secret of his eccentric building.",
+      "start_ms": 119760,
+      "end_ms": 127070,
+      "words": [
+        {
+          "word": "Walking",
+          "start_ms": 119760,
+          "end_ms": 119860
+        },
+        {
+          "word": "up",
+          "start_ms": 119860,
+          "end_ms": 120060
+        },
+        {
+          "word": "those",
+          "start_ms": 120060,
+          "end_ms": 120220
+        },
+        {
+          "word": "thirteen",
+          "start_ms": 120220,
+          "end_ms": 120820
+        },
+        {
+          "word": "familiar",
+          "start_ms": 120820,
+          "end_ms": 121340
+        },
+        {
+          "word": "steps",
+          "start_ms": 121340,
+          "end_ms": 121980
+        },
+        {
+          "word": "that",
+          "start_ms": 121980,
+          "end_ms": 122160
+        },
+        {
+          "word": "night,",
+          "start_ms": 122160,
+          "end_ms": 122580
+        },
+        {
+          "word": "Ethan",
+          "start_ms": 123160,
+          "end_ms": 123400
+        },
+        {
+          "word": "finally",
+          "start_ms": 123400,
+          "end_ms": 123780
+        },
+        {
+          "word": "understood",
+          "start_ms": 123780,
+          "end_ms": 124380
+        },
+        {
+          "word": "the",
+          "start_ms": 124380,
+          "end_ms": 124680
+        },
+        {
+          "word": "quiet",
+          "start_ms": 124680,
+          "end_ms": 125020
+        },
+        {
+          "word": "secret",
+          "start_ms": 125020,
+          "end_ms": 125440
+        },
+        {
+          "word": "of",
+          "start_ms": 125440,
+          "end_ms": 125780
+        },
+        {
+          "word": "his",
+          "start_ms": 125780,
+          "end_ms": 125920
+        },
+        {
+          "word": "eccentric",
+          "start_ms": 125920,
+          "end_ms": 126220
+        },
+        {
+          "word": "building.",
+          "start_ms": 126220,
+          "end_ms": 127070
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 7,
+      "text": "Efficiency saves you thirty seconds; a slight detour, shared every evening with the same small group of people, turns an apartment block into a neighbourhood.",
+      "start_ms": 128060,
+      "end_ms": 137500,
+      "words": [
+        {
+          "word": "Efficiency",
+          "start_ms": 128060,
+          "end_ms": 128080
+        },
+        {
+          "word": "saves",
+          "start_ms": 128060,
+          "end_ms": 128700
+        },
+        {
+          "word": "you",
+          "start_ms": 128700,
+          "end_ms": 128840
+        },
+        {
+          "word": "thirty",
+          "start_ms": 128840,
+          "end_ms": 129100
+        },
+        {
+          "word": "seconds;",
+          "start_ms": 129100,
+          "end_ms": 130100
+        },
+        {
+          "word": "a",
+          "start_ms": 130220,
+          "end_ms": 130320
+        },
+        {
+          "word": "slight",
+          "start_ms": 130320,
+          "end_ms": 130620
+        },
+        {
+          "word": "detour,",
+          "start_ms": 130620,
+          "end_ms": 131220
+        },
+        {
+          "word": "shared",
+          "start_ms": 131540,
+          "end_ms": 131680
+        },
+        {
+          "word": "every",
+          "start_ms": 131680,
+          "end_ms": 131980
+        },
+        {
+          "word": "evening",
+          "start_ms": 131980,
+          "end_ms": 132580
+        },
+        {
+          "word": "with",
+          "start_ms": 132580,
+          "end_ms": 132780
+        },
+        {
+          "word": "the",
+          "start_ms": 132780,
+          "end_ms": 132880
+        },
+        {
+          "word": "same",
+          "start_ms": 132940,
+          "end_ms": 133180
+        },
+        {
+          "word": "small",
+          "start_ms": 133180,
+          "end_ms": 133680
+        },
+        {
+          "word": "group",
+          "start_ms": 133680,
+          "end_ms": 133940
+        },
+        {
+          "word": "of",
+          "start_ms": 133940,
+          "end_ms": 134060
+        },
+        {
+          "word": "people,",
+          "start_ms": 134060,
+          "end_ms": 134520
+        },
+        {
+          "word": "turns",
+          "start_ms": 135160,
+          "end_ms": 135200
+        },
+        {
+          "word": "an",
+          "start_ms": 135200,
+          "end_ms": 135400
+        },
+        {
+          "word": "apartment",
+          "start_ms": 135500,
+          "end_ms": 135600
+        },
+        {
+          "word": "block",
+          "start_ms": 135600,
+          "end_ms": 136100
+        },
+        {
+          "word": "into",
+          "start_ms": 136100,
+          "end_ms": 136800
+        },
+        {
+          "word": "a",
+          "start_ms": 136800,
+          "end_ms": 137000
+        },
+        {
+          "word": "neighbourhood.",
+          "start_ms": 137000,
+          "end_ms": 137500
+        }
+      ]
+    }
+  ]
+}

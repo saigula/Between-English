@@ -1,0 +1,1786 @@
+{
+  "article_id": "C07-07",
+  "voice_name": "Orus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "211258e250580b5cf5040a78f755bd27593c8cc8857ea2e3878a878c5a6756d4",
+  "duration_ms": 120070,
+  "input_lufs": -17.46,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C07",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 15,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Where Does an Electric Car Charge?",
+      "start_ms": 40,
+      "end_ms": 1790,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 40,
+          "end_ms": 140
+        },
+        {
+          "word": "Does",
+          "start_ms": 140,
+          "end_ms": 320
+        },
+        {
+          "word": "an",
+          "start_ms": 320,
+          "end_ms": 480
+        },
+        {
+          "word": "Electric",
+          "start_ms": 480,
+          "end_ms": 740
+        },
+        {
+          "word": "Car",
+          "start_ms": 740,
+          "end_ms": 1140
+        },
+        {
+          "word": "Charge?",
+          "start_ms": 1140,
+          "end_ms": 1790
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Anyone who grew up driving petrol cars carries one deeply ingrained habit: when the fuel gauge drops near empty, you make a special detour to a roadside petrol station, stand beside a humming pump for five minutes, and drive away full.",
+      "start_ms": 2620,
+      "end_ms": 14970,
+      "words": [
+        {
+          "word": "Anyone",
+          "start_ms": 2620,
+          "end_ms": 2680
+        },
+        {
+          "word": "who",
+          "start_ms": 2680,
+          "end_ms": 2840
+        },
+        {
+          "word": "grew",
+          "start_ms": 2840,
+          "end_ms": 2980
+        },
+        {
+          "word": "up",
+          "start_ms": 2980,
+          "end_ms": 3160
+        },
+        {
+          "word": "driving",
+          "start_ms": 3160,
+          "end_ms": 3500
+        },
+        {
+          "word": "petrol",
+          "start_ms": 3500,
+          "end_ms": 3880
+        },
+        {
+          "word": "cars",
+          "start_ms": 3880,
+          "end_ms": 4340
+        },
+        {
+          "word": "carries",
+          "start_ms": 4340,
+          "end_ms": 4640
+        },
+        {
+          "word": "one",
+          "start_ms": 4640,
+          "end_ms": 4960
+        },
+        {
+          "word": "deeply",
+          "start_ms": 4960,
+          "end_ms": 5400
+        },
+        {
+          "word": "ingrained",
+          "start_ms": 5420,
+          "end_ms": 5640
+        },
+        {
+          "word": "habit:",
+          "start_ms": 5640,
+          "end_ms": 6240
+        },
+        {
+          "word": "when",
+          "start_ms": 6680,
+          "end_ms": 6700
+        },
+        {
+          "word": "the",
+          "start_ms": 6700,
+          "end_ms": 6780
+        },
+        {
+          "word": "fuel",
+          "start_ms": 6780,
+          "end_ms": 6920
+        },
+        {
+          "word": "gauge",
+          "start_ms": 6920,
+          "end_ms": 7120
+        },
+        {
+          "word": "drops",
+          "start_ms": 7120,
+          "end_ms": 7520
+        },
+        {
+          "word": "near",
+          "start_ms": 7520,
+          "end_ms": 7680
+        },
+        {
+          "word": "empty,",
+          "start_ms": 7680,
+          "end_ms": 8180
+        },
+        {
+          "word": "you",
+          "start_ms": 8340,
+          "end_ms": 8380
+        },
+        {
+          "word": "make",
+          "start_ms": 8380,
+          "end_ms": 8500
+        },
+        {
+          "word": "a",
+          "start_ms": 8500,
+          "end_ms": 8580
+        },
+        {
+          "word": "special",
+          "start_ms": 8580,
+          "end_ms": 8960
+        },
+        {
+          "word": "detour",
+          "start_ms": 8960,
+          "end_ms": 9700
+        },
+        {
+          "word": "to",
+          "start_ms": 9700,
+          "end_ms": 9880
+        },
+        {
+          "word": "a",
+          "start_ms": 9880,
+          "end_ms": 9980
+        },
+        {
+          "word": "roadside",
+          "start_ms": 9980,
+          "end_ms": 10240
+        },
+        {
+          "word": "petrol",
+          "start_ms": 10240,
+          "end_ms": 10680
+        },
+        {
+          "word": "station,",
+          "start_ms": 10680,
+          "end_ms": 11160
+        },
+        {
+          "word": "stand",
+          "start_ms": 11500,
+          "end_ms": 11640
+        },
+        {
+          "word": "beside",
+          "start_ms": 11640,
+          "end_ms": 12020
+        },
+        {
+          "word": "a",
+          "start_ms": 12020,
+          "end_ms": 12220
+        },
+        {
+          "word": "humming",
+          "start_ms": 12220,
+          "end_ms": 12500
+        },
+        {
+          "word": "pump",
+          "start_ms": 12500,
+          "end_ms": 12840
+        },
+        {
+          "word": "for",
+          "start_ms": 12840,
+          "end_ms": 13160
+        },
+        {
+          "word": "five",
+          "start_ms": 13160,
+          "end_ms": 13420
+        },
+        {
+          "word": "minutes,",
+          "start_ms": 13420,
+          "end_ms": 13860
+        },
+        {
+          "word": "and",
+          "start_ms": 14080,
+          "end_ms": 14180
+        },
+        {
+          "word": "drive",
+          "start_ms": 14180,
+          "end_ms": 14360
+        },
+        {
+          "word": "away",
+          "start_ms": 14360,
+          "end_ms": 14520
+        },
+        {
+          "word": "full.",
+          "start_ms": 14520,
+          "end_ms": 14970
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Switch to an electric car, however, and the whole mental map of 'refuelling' flips upside down.",
+      "start_ms": 15720,
+      "end_ms": 20360,
+      "words": [
+        {
+          "word": "Switch",
+          "start_ms": 15720,
+          "end_ms": 15740
+        },
+        {
+          "word": "to",
+          "start_ms": 15740,
+          "end_ms": 15940
+        },
+        {
+          "word": "an",
+          "start_ms": 15940,
+          "end_ms": 16020
+        },
+        {
+          "word": "electric",
+          "start_ms": 16020,
+          "end_ms": 16260
+        },
+        {
+          "word": "car,",
+          "start_ms": 16260,
+          "end_ms": 16760
+        },
+        {
+          "word": "however,",
+          "start_ms": 16820,
+          "end_ms": 17300
+        },
+        {
+          "word": "and",
+          "start_ms": 17300,
+          "end_ms": 17320
+        },
+        {
+          "word": "the",
+          "start_ms": 17320,
+          "end_ms": 17460
+        },
+        {
+          "word": "whole",
+          "start_ms": 17460,
+          "end_ms": 17620
+        },
+        {
+          "word": "mental",
+          "start_ms": 17620,
+          "end_ms": 17980
+        },
+        {
+          "word": "map",
+          "start_ms": 17980,
+          "end_ms": 18460
+        },
+        {
+          "word": "of",
+          "start_ms": 18460,
+          "end_ms": 18620
+        },
+        {
+          "word": "'refuelling'",
+          "start_ms": 18620,
+          "end_ms": 19620
+        },
+        {
+          "word": "flips",
+          "start_ms": 19820,
+          "end_ms": 19840
+        },
+        {
+          "word": "upside",
+          "start_ms": 19820,
+          "end_ms": 20000
+        },
+        {
+          "word": "down.",
+          "start_ms": 20000,
+          "end_ms": 20360
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "With an electric car, you rarely make a dedicated trip solely to top up the battery.",
+      "start_ms": 21360,
+      "end_ms": 26270,
+      "words": [
+        {
+          "word": "With",
+          "start_ms": 21360,
+          "end_ms": 21460
+        },
+        {
+          "word": "an",
+          "start_ms": 21460,
+          "end_ms": 21540
+        },
+        {
+          "word": "electric",
+          "start_ms": 21540,
+          "end_ms": 21760
+        },
+        {
+          "word": "car,",
+          "start_ms": 21760,
+          "end_ms": 22240
+        },
+        {
+          "word": "you",
+          "start_ms": 22280,
+          "end_ms": 22420
+        },
+        {
+          "word": "rarely",
+          "start_ms": 22420,
+          "end_ms": 22640
+        },
+        {
+          "word": "make",
+          "start_ms": 22640,
+          "end_ms": 23040
+        },
+        {
+          "word": "a",
+          "start_ms": 23040,
+          "end_ms": 23100
+        },
+        {
+          "word": "dedicated",
+          "start_ms": 23100,
+          "end_ms": 23440
+        },
+        {
+          "word": "trip",
+          "start_ms": 23440,
+          "end_ms": 23960
+        },
+        {
+          "word": "solely",
+          "start_ms": 23960,
+          "end_ms": 24340
+        },
+        {
+          "word": "to",
+          "start_ms": 24340,
+          "end_ms": 24360
+        },
+        {
+          "word": "top",
+          "start_ms": 24340,
+          "end_ms": 25100
+        },
+        {
+          "word": "up",
+          "start_ms": 25100,
+          "end_ms": 25320
+        },
+        {
+          "word": "the",
+          "start_ms": 25320,
+          "end_ms": 25420
+        },
+        {
+          "word": "battery.",
+          "start_ms": 25420,
+          "end_ms": 26270
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Instead, charging quietly happens wherever the car is already sitting still—mostly in three everyday places.",
+      "start_ms": 26400,
+      "end_ms": 32620,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 26400,
+          "end_ms": 26760
+        },
+        {
+          "word": "charging",
+          "start_ms": 27000,
+          "end_ms": 27160
+        },
+        {
+          "word": "quietly",
+          "start_ms": 27160,
+          "end_ms": 27440
+        },
+        {
+          "word": "happens",
+          "start_ms": 27440,
+          "end_ms": 28060
+        },
+        {
+          "word": "wherever",
+          "start_ms": 28060,
+          "end_ms": 28380
+        },
+        {
+          "word": "the",
+          "start_ms": 28380,
+          "end_ms": 28640
+        },
+        {
+          "word": "car",
+          "start_ms": 28640,
+          "end_ms": 28820
+        },
+        {
+          "word": "is",
+          "start_ms": 28820,
+          "end_ms": 29060
+        },
+        {
+          "word": "already",
+          "start_ms": 29060,
+          "end_ms": 29360
+        },
+        {
+          "word": "sitting",
+          "start_ms": 29360,
+          "end_ms": 29820
+        },
+        {
+          "word": "still—mostly",
+          "start_ms": 29820,
+          "end_ms": 30840
+        },
+        {
+          "word": "in",
+          "start_ms": 30840,
+          "end_ms": 31220
+        },
+        {
+          "word": "three",
+          "start_ms": 31220,
+          "end_ms": 31480
+        },
+        {
+          "word": "everyday",
+          "start_ms": 31480,
+          "end_ms": 31920
+        },
+        {
+          "word": "places.",
+          "start_ms": 31920,
+          "end_ms": 32620
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Place Number One—and by far the most convenient—is right at home.",
+      "start_ms": 33420,
+      "end_ms": 36930,
+      "words": [
+        {
+          "word": "Place",
+          "start_ms": 33420,
+          "end_ms": 33540
+        },
+        {
+          "word": "Number",
+          "start_ms": 33540,
+          "end_ms": 33660
+        },
+        {
+          "word": "One—and",
+          "start_ms": 33660,
+          "end_ms": 34460
+        },
+        {
+          "word": "by",
+          "start_ms": 34460,
+          "end_ms": 34580
+        },
+        {
+          "word": "far",
+          "start_ms": 34580,
+          "end_ms": 34780
+        },
+        {
+          "word": "the",
+          "start_ms": 34780,
+          "end_ms": 34960
+        },
+        {
+          "word": "most",
+          "start_ms": 34960,
+          "end_ms": 35100
+        },
+        {
+          "word": "convenient—is",
+          "start_ms": 35100,
+          "end_ms": 36100
+        },
+        {
+          "word": "right",
+          "start_ms": 36100,
+          "end_ms": 36320
+        },
+        {
+          "word": "at",
+          "start_ms": 36320,
+          "end_ms": 36480
+        },
+        {
+          "word": "home.",
+          "start_ms": 36480,
+          "end_ms": 36930
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Plugging into a dedicated wall-mounted home charger in a garage or private parking bay works just like charging your smartphone on a bedside table.",
+      "start_ms": 37460,
+      "end_ms": 44920,
+      "words": [
+        {
+          "word": "Plugging",
+          "start_ms": 37460,
+          "end_ms": 37600
+        },
+        {
+          "word": "into",
+          "start_ms": 37600,
+          "end_ms": 37780
+        },
+        {
+          "word": "a",
+          "start_ms": 37780,
+          "end_ms": 37880
+        },
+        {
+          "word": "dedicated",
+          "start_ms": 37880,
+          "end_ms": 38200
+        },
+        {
+          "word": "wall-mounted",
+          "start_ms": 38200,
+          "end_ms": 39080
+        },
+        {
+          "word": "home",
+          "start_ms": 39080,
+          "end_ms": 39340
+        },
+        {
+          "word": "charger",
+          "start_ms": 39340,
+          "end_ms": 39720
+        },
+        {
+          "word": "in",
+          "start_ms": 39720,
+          "end_ms": 40060
+        },
+        {
+          "word": "a",
+          "start_ms": 40060,
+          "end_ms": 40140
+        },
+        {
+          "word": "garage",
+          "start_ms": 40140,
+          "end_ms": 40400
+        },
+        {
+          "word": "or",
+          "start_ms": 40400,
+          "end_ms": 40840
+        },
+        {
+          "word": "private",
+          "start_ms": 40840,
+          "end_ms": 41260
+        },
+        {
+          "word": "parking",
+          "start_ms": 41260,
+          "end_ms": 41580
+        },
+        {
+          "word": "bay",
+          "start_ms": 41580,
+          "end_ms": 41920
+        },
+        {
+          "word": "works",
+          "start_ms": 41920,
+          "end_ms": 42360
+        },
+        {
+          "word": "just",
+          "start_ms": 42360,
+          "end_ms": 42740
+        },
+        {
+          "word": "like",
+          "start_ms": 42740,
+          "end_ms": 42920
+        },
+        {
+          "word": "charging",
+          "start_ms": 42920,
+          "end_ms": 43300
+        },
+        {
+          "word": "your",
+          "start_ms": 43300,
+          "end_ms": 43520
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 43520,
+          "end_ms": 43800
+        },
+        {
+          "word": "on",
+          "start_ms": 43800,
+          "end_ms": 44160
+        },
+        {
+          "word": "a",
+          "start_ms": 44160,
+          "end_ms": 44220
+        },
+        {
+          "word": "bedside",
+          "start_ms": 44220,
+          "end_ms": 44560
+        },
+        {
+          "word": "table.",
+          "start_ms": 44560,
+          "end_ms": 44920
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "You come home at seven in the evening, click the cable in—taking ten seconds—and wake up at seven the next morning to a full battery, often charged at cheaper overnight off-peak electricity rates.",
+      "start_ms": 45500,
+      "end_ms": 55040,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 45500,
+          "end_ms": 45520
+        },
+        {
+          "word": "come",
+          "start_ms": 45520,
+          "end_ms": 45640
+        },
+        {
+          "word": "home",
+          "start_ms": 45640,
+          "end_ms": 45820
+        },
+        {
+          "word": "at",
+          "start_ms": 45820,
+          "end_ms": 45940
+        },
+        {
+          "word": "seven",
+          "start_ms": 45940,
+          "end_ms": 46240
+        },
+        {
+          "word": "in",
+          "start_ms": 46240,
+          "end_ms": 46400
+        },
+        {
+          "word": "the",
+          "start_ms": 46400,
+          "end_ms": 46460
+        },
+        {
+          "word": "evening,",
+          "start_ms": 46460,
+          "end_ms": 46860
+        },
+        {
+          "word": "click",
+          "start_ms": 47240,
+          "end_ms": 47320
+        },
+        {
+          "word": "the",
+          "start_ms": 47320,
+          "end_ms": 47460
+        },
+        {
+          "word": "cable",
+          "start_ms": 47560,
+          "end_ms": 47660
+        },
+        {
+          "word": "in—taking",
+          "start_ms": 47660,
+          "end_ms": 48360
+        },
+        {
+          "word": "ten",
+          "start_ms": 48360,
+          "end_ms": 48700
+        },
+        {
+          "word": "seconds—and",
+          "start_ms": 48700,
+          "end_ms": 49660
+        },
+        {
+          "word": "wake",
+          "start_ms": 49660,
+          "end_ms": 49800
+        },
+        {
+          "word": "up",
+          "start_ms": 49800,
+          "end_ms": 50000
+        },
+        {
+          "word": "at",
+          "start_ms": 50000,
+          "end_ms": 50120
+        },
+        {
+          "word": "seven",
+          "start_ms": 50180,
+          "end_ms": 50400
+        },
+        {
+          "word": "the",
+          "start_ms": 50400,
+          "end_ms": 51180
+        },
+        {
+          "word": "next",
+          "start_ms": 51180,
+          "end_ms": 51200
+        },
+        {
+          "word": "morning",
+          "start_ms": 51180,
+          "end_ms": 51200
+        },
+        {
+          "word": "to",
+          "start_ms": 51180,
+          "end_ms": 51200
+        },
+        {
+          "word": "a",
+          "start_ms": 51180,
+          "end_ms": 51240
+        },
+        {
+          "word": "full",
+          "start_ms": 51320,
+          "end_ms": 51420
+        },
+        {
+          "word": "battery,",
+          "start_ms": 51420,
+          "end_ms": 51720
+        },
+        {
+          "word": "often",
+          "start_ms": 52300,
+          "end_ms": 52420
+        },
+        {
+          "word": "charged",
+          "start_ms": 52420,
+          "end_ms": 52720
+        },
+        {
+          "word": "at",
+          "start_ms": 52720,
+          "end_ms": 53000
+        },
+        {
+          "word": "cheaper",
+          "start_ms": 53000,
+          "end_ms": 53340
+        },
+        {
+          "word": "overnight",
+          "start_ms": 53340,
+          "end_ms": 53800
+        },
+        {
+          "word": "off-peak",
+          "start_ms": 53800,
+          "end_ms": 54320
+        },
+        {
+          "word": "electricity",
+          "start_ms": 54600,
+          "end_ms": 54700
+        },
+        {
+          "word": "rates.",
+          "start_ms": 54700,
+          "end_ms": 55040
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "What if you live in an apartment building without a private garage?",
+      "start_ms": 56340,
+      "end_ms": 58460,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 56340,
+          "end_ms": 56400
+        },
+        {
+          "word": "if",
+          "start_ms": 56400,
+          "end_ms": 56480
+        },
+        {
+          "word": "you",
+          "start_ms": 56480,
+          "end_ms": 56560
+        },
+        {
+          "word": "live",
+          "start_ms": 56560,
+          "end_ms": 56680
+        },
+        {
+          "word": "in",
+          "start_ms": 56680,
+          "end_ms": 56840
+        },
+        {
+          "word": "an",
+          "start_ms": 56840,
+          "end_ms": 56860
+        },
+        {
+          "word": "apartment",
+          "start_ms": 56840,
+          "end_ms": 57020
+        },
+        {
+          "word": "building",
+          "start_ms": 57020,
+          "end_ms": 57480
+        },
+        {
+          "word": "without",
+          "start_ms": 57520,
+          "end_ms": 57700
+        },
+        {
+          "word": "a",
+          "start_ms": 57700,
+          "end_ms": 57860
+        },
+        {
+          "word": "private",
+          "start_ms": 57860,
+          "end_ms": 58060
+        },
+        {
+          "word": "garage?",
+          "start_ms": 58060,
+          "end_ms": 58460
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "That brings in Place Number Two: 'destination charging' tucked into everyday stops.",
+      "start_ms": 59100,
+      "end_ms": 64080,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 59100,
+          "end_ms": 59200
+        },
+        {
+          "word": "brings",
+          "start_ms": 59200,
+          "end_ms": 59540
+        },
+        {
+          "word": "in",
+          "start_ms": 59540,
+          "end_ms": 59700
+        },
+        {
+          "word": "Place",
+          "start_ms": 59700,
+          "end_ms": 59960
+        },
+        {
+          "word": "Number",
+          "start_ms": 59960,
+          "end_ms": 60160
+        },
+        {
+          "word": "Two:",
+          "start_ms": 60160,
+          "end_ms": 60560
+        },
+        {
+          "word": "'destination",
+          "start_ms": 61160,
+          "end_ms": 61500
+        },
+        {
+          "word": "charging'",
+          "start_ms": 61500,
+          "end_ms": 62480
+        },
+        {
+          "word": "tucked",
+          "start_ms": 62500,
+          "end_ms": 62540
+        },
+        {
+          "word": "into",
+          "start_ms": 62540,
+          "end_ms": 62820
+        },
+        {
+          "word": "everyday",
+          "start_ms": 62820,
+          "end_ms": 63180
+        },
+        {
+          "word": "stops.",
+          "start_ms": 63180,
+          "end_ms": 64080
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Office car parks, supermarket basements, shopping malls, cinemas, and even converted streetlamp posts now house neat rows of medium-speed chargers.",
+      "start_ms": 64600,
+      "end_ms": 72560,
+      "words": [
+        {
+          "word": "Office",
+          "start_ms": 64600,
+          "end_ms": 64620
+        },
+        {
+          "word": "car",
+          "start_ms": 64600,
+          "end_ms": 64820
+        },
+        {
+          "word": "parks,",
+          "start_ms": 64820,
+          "end_ms": 65370
+        },
+        {
+          "word": "supermarket",
+          "start_ms": 65480,
+          "end_ms": 65720
+        },
+        {
+          "word": "basements,",
+          "start_ms": 65720,
+          "end_ms": 66440
+        },
+        {
+          "word": "shopping",
+          "start_ms": 66620,
+          "end_ms": 66840
+        },
+        {
+          "word": "malls,",
+          "start_ms": 66840,
+          "end_ms": 67420
+        },
+        {
+          "word": "cinemas,",
+          "start_ms": 67420,
+          "end_ms": 67960
+        },
+        {
+          "word": "and",
+          "start_ms": 68140,
+          "end_ms": 68220
+        },
+        {
+          "word": "even",
+          "start_ms": 68220,
+          "end_ms": 68540
+        },
+        {
+          "word": "converted",
+          "start_ms": 68540,
+          "end_ms": 68880
+        },
+        {
+          "word": "streetlamp",
+          "start_ms": 68880,
+          "end_ms": 69620
+        },
+        {
+          "word": "posts",
+          "start_ms": 69620,
+          "end_ms": 69880
+        },
+        {
+          "word": "now",
+          "start_ms": 69880,
+          "end_ms": 70280
+        },
+        {
+          "word": "house",
+          "start_ms": 70280,
+          "end_ms": 70560
+        },
+        {
+          "word": "neat",
+          "start_ms": 70560,
+          "end_ms": 70900
+        },
+        {
+          "word": "rows",
+          "start_ms": 70900,
+          "end_ms": 71200
+        },
+        {
+          "word": "of",
+          "start_ms": 71200,
+          "end_ms": 71460
+        },
+        {
+          "word": "medium-speed",
+          "start_ms": 71460,
+          "end_ms": 72060
+        },
+        {
+          "word": "chargers.",
+          "start_ms": 72060,
+          "end_ms": 72560
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "While you work a morning shift or spend an hour buying weekly groceries, your car quietly adds a hundred kilometres of fresh range.",
+      "start_ms": 73200,
+      "end_ms": 79360,
+      "words": [
+        {
+          "word": "While",
+          "start_ms": 73200,
+          "end_ms": 73300
+        },
+        {
+          "word": "you",
+          "start_ms": 73300,
+          "end_ms": 73420
+        },
+        {
+          "word": "work",
+          "start_ms": 73420,
+          "end_ms": 73600
+        },
+        {
+          "word": "a",
+          "start_ms": 73600,
+          "end_ms": 73720
+        },
+        {
+          "word": "morning",
+          "start_ms": 73720,
+          "end_ms": 73880
+        },
+        {
+          "word": "shift",
+          "start_ms": 73880,
+          "end_ms": 74260
+        },
+        {
+          "word": "or",
+          "start_ms": 74260,
+          "end_ms": 74540
+        },
+        {
+          "word": "spend",
+          "start_ms": 74760,
+          "end_ms": 74860
+        },
+        {
+          "word": "an",
+          "start_ms": 74860,
+          "end_ms": 75000
+        },
+        {
+          "word": "hour",
+          "start_ms": 75000,
+          "end_ms": 75200
+        },
+        {
+          "word": "buying",
+          "start_ms": 75200,
+          "end_ms": 75460
+        },
+        {
+          "word": "weekly",
+          "start_ms": 75460,
+          "end_ms": 75660
+        },
+        {
+          "word": "groceries,",
+          "start_ms": 75660,
+          "end_ms": 76160
+        },
+        {
+          "word": "your",
+          "start_ms": 76620,
+          "end_ms": 76640
+        },
+        {
+          "word": "car",
+          "start_ms": 76700,
+          "end_ms": 76900
+        },
+        {
+          "word": "quietly",
+          "start_ms": 76900,
+          "end_ms": 77280
+        },
+        {
+          "word": "adds",
+          "start_ms": 77280,
+          "end_ms": 77740
+        },
+        {
+          "word": "a",
+          "start_ms": 77740,
+          "end_ms": 77880
+        },
+        {
+          "word": "hundred",
+          "start_ms": 77880,
+          "end_ms": 78280
+        },
+        {
+          "word": "kilometres",
+          "start_ms": 78280,
+          "end_ms": 78540
+        },
+        {
+          "word": "of",
+          "start_ms": 78540,
+          "end_ms": 78960
+        },
+        {
+          "word": "fresh",
+          "start_ms": 78960,
+          "end_ms": 79180
+        },
+        {
+          "word": "range.",
+          "start_ms": 79180,
+          "end_ms": 79360
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Place Number Three handles long road trips across highways: high-power direct-current fast-charging hubs—and in some cities, automated battery-swap stations.",
+      "start_ms": 80540,
+      "end_ms": 88880,
+      "words": [
+        {
+          "word": "Place",
+          "start_ms": 80540,
+          "end_ms": 80640
+        },
+        {
+          "word": "Number",
+          "start_ms": 80640,
+          "end_ms": 80780
+        },
+        {
+          "word": "Three",
+          "start_ms": 80780,
+          "end_ms": 81140
+        },
+        {
+          "word": "handles",
+          "start_ms": 81140,
+          "end_ms": 81600
+        },
+        {
+          "word": "long",
+          "start_ms": 81600,
+          "end_ms": 81920
+        },
+        {
+          "word": "road",
+          "start_ms": 81920,
+          "end_ms": 82180
+        },
+        {
+          "word": "trips",
+          "start_ms": 82180,
+          "end_ms": 82380
+        },
+        {
+          "word": "across",
+          "start_ms": 82380,
+          "end_ms": 82680
+        },
+        {
+          "word": "highways:",
+          "start_ms": 82680,
+          "end_ms": 83220
+        },
+        {
+          "word": "high-power",
+          "start_ms": 83800,
+          "end_ms": 84260
+        },
+        {
+          "word": "direct-current",
+          "start_ms": 84260,
+          "end_ms": 85080
+        },
+        {
+          "word": "fast-charging",
+          "start_ms": 85080,
+          "end_ms": 85900
+        },
+        {
+          "word": "hubs—and",
+          "start_ms": 85900,
+          "end_ms": 86700
+        },
+        {
+          "word": "in",
+          "start_ms": 86700,
+          "end_ms": 86860
+        },
+        {
+          "word": "some",
+          "start_ms": 86860,
+          "end_ms": 87040
+        },
+        {
+          "word": "cities,",
+          "start_ms": 87040,
+          "end_ms": 87500
+        },
+        {
+          "word": "automated",
+          "start_ms": 87660,
+          "end_ms": 87980
+        },
+        {
+          "word": "battery-swap",
+          "start_ms": 87980,
+          "end_ms": 88680
+        },
+        {
+          "word": "stations.",
+          "start_ms": 88680,
+          "end_ms": 88880
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Pull into a motorway service area, plug in a thick liquid-cooled cable, stretch your legs and grab a coffee, and twenty to thirty minutes later your battery jumps swiftly from twenty percent back up to eighty percent—ready for another few hours on the open road.",
+      "start_ms": 89840,
+      "end_ms": 102690,
+      "words": [
+        {
+          "word": "Pull",
+          "start_ms": 89840,
+          "end_ms": 89940
+        },
+        {
+          "word": "into",
+          "start_ms": 89940,
+          "end_ms": 90100
+        },
+        {
+          "word": "a",
+          "start_ms": 90100,
+          "end_ms": 90220
+        },
+        {
+          "word": "motorway",
+          "start_ms": 90220,
+          "end_ms": 90540
+        },
+        {
+          "word": "service",
+          "start_ms": 90540,
+          "end_ms": 90720
+        },
+        {
+          "word": "area,",
+          "start_ms": 90720,
+          "end_ms": 91170
+        },
+        {
+          "word": "plug",
+          "start_ms": 91520,
+          "end_ms": 91620
+        },
+        {
+          "word": "in",
+          "start_ms": 91620,
+          "end_ms": 91780
+        },
+        {
+          "word": "a",
+          "start_ms": 91780,
+          "end_ms": 91900
+        },
+        {
+          "word": "thick",
+          "start_ms": 92080,
+          "end_ms": 92180
+        },
+        {
+          "word": "liquid-cooled",
+          "start_ms": 92180,
+          "end_ms": 93100
+        },
+        {
+          "word": "cable,",
+          "start_ms": 93100,
+          "end_ms": 93500
+        },
+        {
+          "word": "stretch",
+          "start_ms": 93840,
+          "end_ms": 93940
+        },
+        {
+          "word": "your",
+          "start_ms": 93940,
+          "end_ms": 94080
+        },
+        {
+          "word": "legs",
+          "start_ms": 94080,
+          "end_ms": 94280
+        },
+        {
+          "word": "and",
+          "start_ms": 94280,
+          "end_ms": 94560
+        },
+        {
+          "word": "grab",
+          "start_ms": 94560,
+          "end_ms": 94800
+        },
+        {
+          "word": "a",
+          "start_ms": 94800,
+          "end_ms": 95280
+        },
+        {
+          "word": "coffee,",
+          "start_ms": 95280,
+          "end_ms": 95400
+        },
+        {
+          "word": "and",
+          "start_ms": 95560,
+          "end_ms": 95660
+        },
+        {
+          "word": "twenty",
+          "start_ms": 95660,
+          "end_ms": 95960
+        },
+        {
+          "word": "to",
+          "start_ms": 95960,
+          "end_ms": 96200
+        },
+        {
+          "word": "thirty",
+          "start_ms": 96200,
+          "end_ms": 96440
+        },
+        {
+          "word": "minutes",
+          "start_ms": 96440,
+          "end_ms": 96700
+        },
+        {
+          "word": "later",
+          "start_ms": 96700,
+          "end_ms": 96980
+        },
+        {
+          "word": "your",
+          "start_ms": 96980,
+          "end_ms": 97240
+        },
+        {
+          "word": "battery",
+          "start_ms": 97240,
+          "end_ms": 97540
+        },
+        {
+          "word": "jumps",
+          "start_ms": 97540,
+          "end_ms": 97860
+        },
+        {
+          "word": "swiftly",
+          "start_ms": 97860,
+          "end_ms": 98220
+        },
+        {
+          "word": "from",
+          "start_ms": 98220,
+          "end_ms": 98600
+        },
+        {
+          "word": "twenty",
+          "start_ms": 98600,
+          "end_ms": 98880
+        },
+        {
+          "word": "percent",
+          "start_ms": 98880,
+          "end_ms": 99260
+        },
+        {
+          "word": "back",
+          "start_ms": 99260,
+          "end_ms": 99500
+        },
+        {
+          "word": "up",
+          "start_ms": 99500,
+          "end_ms": 99700
+        },
+        {
+          "word": "to",
+          "start_ms": 99700,
+          "end_ms": 99860
+        },
+        {
+          "word": "eighty",
+          "start_ms": 99980,
+          "end_ms": 100080
+        },
+        {
+          "word": "percent—ready",
+          "start_ms": 100510,
+          "end_ms": 100960
+        },
+        {
+          "word": "for",
+          "start_ms": 100960,
+          "end_ms": 101140
+        },
+        {
+          "word": "another",
+          "start_ms": 101140,
+          "end_ms": 101320
+        },
+        {
+          "word": "few",
+          "start_ms": 101320,
+          "end_ms": 101580
+        },
+        {
+          "word": "hours",
+          "start_ms": 101580,
+          "end_ms": 101860
+        },
+        {
+          "word": "on",
+          "start_ms": 101860,
+          "end_ms": 102040
+        },
+        {
+          "word": "the",
+          "start_ms": 102040,
+          "end_ms": 102120
+        },
+        {
+          "word": "open",
+          "start_ms": 102120,
+          "end_ms": 102240
+        },
+        {
+          "word": "road.",
+          "start_ms": 102240,
+          "end_ms": 102690
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Once drivers adjust to that simple rhythm—slow overnight top-ups at home or work, brisk fast charges on highway journeys—something funny happens: standing in cold wind holding a smelly petrol nozzle suddenly feels remarkably old-fashioned.",
+      "start_ms": 103300,
+      "end_ms": 119090,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 103300,
+          "end_ms": 103320
+        },
+        {
+          "word": "drivers",
+          "start_ms": 103300,
+          "end_ms": 103560
+        },
+        {
+          "word": "adjust",
+          "start_ms": 103560,
+          "end_ms": 104060
+        },
+        {
+          "word": "to",
+          "start_ms": 104060,
+          "end_ms": 104420
+        },
+        {
+          "word": "that",
+          "start_ms": 104420,
+          "end_ms": 104540
+        },
+        {
+          "word": "simple",
+          "start_ms": 104540,
+          "end_ms": 104860
+        },
+        {
+          "word": "rhythm—slow",
+          "start_ms": 105130,
+          "end_ms": 106180
+        },
+        {
+          "word": "overnight",
+          "start_ms": 106180,
+          "end_ms": 106780
+        },
+        {
+          "word": "top-ups",
+          "start_ms": 106780,
+          "end_ms": 107400
+        },
+        {
+          "word": "at",
+          "start_ms": 107400,
+          "end_ms": 107580
+        },
+        {
+          "word": "home",
+          "start_ms": 107580,
+          "end_ms": 107820
+        },
+        {
+          "word": "or",
+          "start_ms": 107820,
+          "end_ms": 108080
+        },
+        {
+          "word": "work,",
+          "start_ms": 108080,
+          "end_ms": 108500
+        },
+        {
+          "word": "brisk",
+          "start_ms": 108940,
+          "end_ms": 109040
+        },
+        {
+          "word": "fast",
+          "start_ms": 109040,
+          "end_ms": 109440
+        },
+        {
+          "word": "charges",
+          "start_ms": 109440,
+          "end_ms": 109860
+        },
+        {
+          "word": "on",
+          "start_ms": 109860,
+          "end_ms": 110220
+        },
+        {
+          "word": "highway",
+          "start_ms": 110220,
+          "end_ms": 110460
+        },
+        {
+          "word": "journeys—something",
+          "start_ms": 110460,
+          "end_ms": 111840
+        },
+        {
+          "word": "funny",
+          "start_ms": 111860,
+          "end_ms": 112160
+        },
+        {
+          "word": "happens:",
+          "start_ms": 112160,
+          "end_ms": 112840
+        },
+        {
+          "word": "standing",
+          "start_ms": 113360,
+          "end_ms": 113640
+        },
+        {
+          "word": "in",
+          "start_ms": 113640,
+          "end_ms": 113820
+        },
+        {
+          "word": "cold",
+          "start_ms": 113820,
+          "end_ms": 114160
+        },
+        {
+          "word": "wind",
+          "start_ms": 114160,
+          "end_ms": 114620
+        },
+        {
+          "word": "holding",
+          "start_ms": 114620,
+          "end_ms": 115180
+        },
+        {
+          "word": "a",
+          "start_ms": 115180,
+          "end_ms": 115360
+        },
+        {
+          "word": "smelly",
+          "start_ms": 115360,
+          "end_ms": 115780
+        },
+        {
+          "word": "petrol",
+          "start_ms": 115780,
+          "end_ms": 116160
+        },
+        {
+          "word": "nozzle",
+          "start_ms": 116160,
+          "end_ms": 116480
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 116480,
+          "end_ms": 117300
+        },
+        {
+          "word": "feels",
+          "start_ms": 117300,
+          "end_ms": 117700
+        },
+        {
+          "word": "remarkably",
+          "start_ms": 117700,
+          "end_ms": 118440
+        },
+        {
+          "word": "old-fashioned.",
+          "start_ms": 118440,
+          "end_ms": 119090
+        }
+      ]
+    }
+  ]
+}

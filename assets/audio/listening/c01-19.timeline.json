@@ -1,0 +1,2142 @@
+{
+  "article_id": "C01-19",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "5eedab61a9e0556322ee36dee20ebeff798a2e8f8e2221aa94063fc494be2890",
+  "duration_ms": 143300,
+  "input_lufs": -17.99,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Steve Jobs Introduces a Phone",
+      "start_ms": 220,
+      "end_ms": 2060,
+      "words": [
+        {
+          "word": "Steve",
+          "start_ms": 220,
+          "end_ms": 260
+        },
+        {
+          "word": "Jobs",
+          "start_ms": 260,
+          "end_ms": 560
+        },
+        {
+          "word": "Introduces",
+          "start_ms": 560,
+          "end_ms": 1500
+        },
+        {
+          "word": "a",
+          "start_ms": 1500,
+          "end_ms": 1700
+        },
+        {
+          "word": "Phone",
+          "start_ms": 1700,
+          "end_ms": 2060
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "On 9 January 2007, Steve Jobs walked onto a darkened stage in San Francisco wearing his trademark black turtleneck and blue jeans.",
+      "start_ms": 2980,
+      "end_ms": 11820,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 2980,
+          "end_ms": 3100
+        },
+        {
+          "word": "9",
+          "start_ms": 3100,
+          "end_ms": 3540
+        },
+        {
+          "word": "January",
+          "start_ms": 3540,
+          "end_ms": 4020
+        },
+        {
+          "word": "2007,",
+          "start_ms": 4020,
+          "end_ms": 5220
+        },
+        {
+          "word": "Steve",
+          "start_ms": 5600,
+          "end_ms": 5660
+        },
+        {
+          "word": "Jobs",
+          "start_ms": 5660,
+          "end_ms": 6060
+        },
+        {
+          "word": "walked",
+          "start_ms": 6060,
+          "end_ms": 6400
+        },
+        {
+          "word": "onto",
+          "start_ms": 6400,
+          "end_ms": 6680
+        },
+        {
+          "word": "a",
+          "start_ms": 6680,
+          "end_ms": 6980
+        },
+        {
+          "word": "darkened",
+          "start_ms": 6980,
+          "end_ms": 7240
+        },
+        {
+          "word": "stage",
+          "start_ms": 7240,
+          "end_ms": 7800
+        },
+        {
+          "word": "in",
+          "start_ms": 7800,
+          "end_ms": 8080
+        },
+        {
+          "word": "San",
+          "start_ms": 8080,
+          "end_ms": 8260
+        },
+        {
+          "word": "Francisco",
+          "start_ms": 8260,
+          "end_ms": 8740
+        },
+        {
+          "word": "wearing",
+          "start_ms": 8740,
+          "end_ms": 9260
+        },
+        {
+          "word": "his",
+          "start_ms": 9260,
+          "end_ms": 9500
+        },
+        {
+          "word": "trademark",
+          "start_ms": 9500,
+          "end_ms": 9920
+        },
+        {
+          "word": "black",
+          "start_ms": 9920,
+          "end_ms": 10440
+        },
+        {
+          "word": "turtleneck",
+          "start_ms": 10440,
+          "end_ms": 10880
+        },
+        {
+          "word": "and",
+          "start_ms": 10880,
+          "end_ms": 11200
+        },
+        {
+          "word": "blue",
+          "start_ms": 11200,
+          "end_ms": 11400
+        },
+        {
+          "word": "jeans.",
+          "start_ms": 11400,
+          "end_ms": 11820
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "The Macworld audience expected an announcement, yet nobody quite knew how dramatically the next hour would reshape daily life around the globe.",
+      "start_ms": 12460,
+      "end_ms": 20720,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 12460,
+          "end_ms": 12560
+        },
+        {
+          "word": "Macworld",
+          "start_ms": 12560,
+          "end_ms": 12980
+        },
+        {
+          "word": "audience",
+          "start_ms": 12980,
+          "end_ms": 13300
+        },
+        {
+          "word": "expected",
+          "start_ms": 13300,
+          "end_ms": 13840
+        },
+        {
+          "word": "an",
+          "start_ms": 13840,
+          "end_ms": 14120
+        },
+        {
+          "word": "announcement,",
+          "start_ms": 14120,
+          "end_ms": 15170
+        },
+        {
+          "word": "yet",
+          "start_ms": 15260,
+          "end_ms": 15340
+        },
+        {
+          "word": "nobody",
+          "start_ms": 15340,
+          "end_ms": 15880
+        },
+        {
+          "word": "quite",
+          "start_ms": 15880,
+          "end_ms": 16280
+        },
+        {
+          "word": "knew",
+          "start_ms": 16280,
+          "end_ms": 16540
+        },
+        {
+          "word": "how",
+          "start_ms": 16540,
+          "end_ms": 16780
+        },
+        {
+          "word": "dramatically",
+          "start_ms": 16780,
+          "end_ms": 17320
+        },
+        {
+          "word": "the",
+          "start_ms": 17320,
+          "end_ms": 17720
+        },
+        {
+          "word": "next",
+          "start_ms": 17720,
+          "end_ms": 17880
+        },
+        {
+          "word": "hour",
+          "start_ms": 17880,
+          "end_ms": 18300
+        },
+        {
+          "word": "would",
+          "start_ms": 18300,
+          "end_ms": 18640
+        },
+        {
+          "word": "reshape",
+          "start_ms": 18640,
+          "end_ms": 19200
+        },
+        {
+          "word": "daily",
+          "start_ms": 19200,
+          "end_ms": 19400
+        },
+        {
+          "word": "life",
+          "start_ms": 19400,
+          "end_ms": 19920
+        },
+        {
+          "word": "around",
+          "start_ms": 19920,
+          "end_ms": 20220
+        },
+        {
+          "word": "the",
+          "start_ms": 20220,
+          "end_ms": 20420
+        },
+        {
+          "word": "globe.",
+          "start_ms": 20420,
+          "end_ms": 20720
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Jobs was a master of pacing.",
+      "start_ms": 21660,
+      "end_ms": 23300,
+      "words": [
+        {
+          "word": "Jobs",
+          "start_ms": 21660,
+          "end_ms": 21800
+        },
+        {
+          "word": "was",
+          "start_ms": 21800,
+          "end_ms": 22080
+        },
+        {
+          "word": "a",
+          "start_ms": 22080,
+          "end_ms": 22260
+        },
+        {
+          "word": "master",
+          "start_ms": 22260,
+          "end_ms": 22600
+        },
+        {
+          "word": "of",
+          "start_ms": 22600,
+          "end_ms": 22920
+        },
+        {
+          "word": "pacing.",
+          "start_ms": 22920,
+          "end_ms": 23300
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "He opened by telling the crowd Apple was about to unveil three revolutionary products: a widescreen iPod with touch controls, a revolutionary mobile phone, and a breakthrough internet communicator.",
+      "start_ms": 23980,
+      "end_ms": 34870,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 23980,
+          "end_ms": 24060
+        },
+        {
+          "word": "opened",
+          "start_ms": 24060,
+          "end_ms": 24220
+        },
+        {
+          "word": "by",
+          "start_ms": 24260,
+          "end_ms": 24440
+        },
+        {
+          "word": "telling",
+          "start_ms": 24440,
+          "end_ms": 24660
+        },
+        {
+          "word": "the",
+          "start_ms": 24660,
+          "end_ms": 24860
+        },
+        {
+          "word": "crowd",
+          "start_ms": 24860,
+          "end_ms": 25040
+        },
+        {
+          "word": "Apple",
+          "start_ms": 25040,
+          "end_ms": 25520
+        },
+        {
+          "word": "was",
+          "start_ms": 25560,
+          "end_ms": 25760
+        },
+        {
+          "word": "about",
+          "start_ms": 25760,
+          "end_ms": 25960
+        },
+        {
+          "word": "to",
+          "start_ms": 25960,
+          "end_ms": 26100
+        },
+        {
+          "word": "unveil",
+          "start_ms": 26160,
+          "end_ms": 26340
+        },
+        {
+          "word": "three",
+          "start_ms": 26340,
+          "end_ms": 26900
+        },
+        {
+          "word": "revolutionary",
+          "start_ms": 26900,
+          "end_ms": 27600
+        },
+        {
+          "word": "products:",
+          "start_ms": 27600,
+          "end_ms": 28380
+        },
+        {
+          "word": "a",
+          "start_ms": 28980,
+          "end_ms": 29080
+        },
+        {
+          "word": "widescreen",
+          "start_ms": 29080,
+          "end_ms": 29620
+        },
+        {
+          "word": "iPod",
+          "start_ms": 29620,
+          "end_ms": 29880
+        },
+        {
+          "word": "with",
+          "start_ms": 30020,
+          "end_ms": 30280
+        },
+        {
+          "word": "touch",
+          "start_ms": 30280,
+          "end_ms": 30420
+        },
+        {
+          "word": "controls,",
+          "start_ms": 30420,
+          "end_ms": 31020
+        },
+        {
+          "word": "a",
+          "start_ms": 31360,
+          "end_ms": 31380
+        },
+        {
+          "word": "revolutionary",
+          "start_ms": 31360,
+          "end_ms": 31800
+        },
+        {
+          "word": "mobile",
+          "start_ms": 31800,
+          "end_ms": 32300
+        },
+        {
+          "word": "phone,",
+          "start_ms": 32300,
+          "end_ms": 33040
+        },
+        {
+          "word": "and",
+          "start_ms": 33040,
+          "end_ms": 33100
+        },
+        {
+          "word": "a",
+          "start_ms": 33100,
+          "end_ms": 33160
+        },
+        {
+          "word": "breakthrough",
+          "start_ms": 33160,
+          "end_ms": 33500
+        },
+        {
+          "word": "internet",
+          "start_ms": 33500,
+          "end_ms": 34020
+        },
+        {
+          "word": "communicator.",
+          "start_ms": 34020,
+          "end_ms": 34870
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "He repeated the three items faster and faster—while the crowd cheered—before pausing with a grin.",
+      "start_ms": 35420,
+      "end_ms": 40200,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 35420,
+          "end_ms": 35440
+        },
+        {
+          "word": "repeated",
+          "start_ms": 35440,
+          "end_ms": 35660
+        },
+        {
+          "word": "the",
+          "start_ms": 35660,
+          "end_ms": 35980
+        },
+        {
+          "word": "three",
+          "start_ms": 35980,
+          "end_ms": 36140
+        },
+        {
+          "word": "items",
+          "start_ms": 36140,
+          "end_ms": 36400
+        },
+        {
+          "word": "faster",
+          "start_ms": 36400,
+          "end_ms": 36740
+        },
+        {
+          "word": "and",
+          "start_ms": 36740,
+          "end_ms": 37140
+        },
+        {
+          "word": "faster—while",
+          "start_ms": 37140,
+          "end_ms": 37940
+        },
+        {
+          "word": "the",
+          "start_ms": 38040,
+          "end_ms": 38180
+        },
+        {
+          "word": "crowd",
+          "start_ms": 38180,
+          "end_ms": 38320
+        },
+        {
+          "word": "cheered—before",
+          "start_ms": 38320,
+          "end_ms": 39140
+        },
+        {
+          "word": "pausing",
+          "start_ms": 39180,
+          "end_ms": 39680
+        },
+        {
+          "word": "with",
+          "start_ms": 39680,
+          "end_ms": 39860
+        },
+        {
+          "word": "a",
+          "start_ms": 39860,
+          "end_ms": 39940
+        },
+        {
+          "word": "grin.",
+          "start_ms": 39940,
+          "end_ms": 40200
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "'Are you getting it?' he asked.",
+      "start_ms": 40780,
+      "end_ms": 41900,
+      "words": [
+        {
+          "word": "'Are",
+          "start_ms": 40780,
+          "end_ms": 40880
+        },
+        {
+          "word": "you",
+          "start_ms": 40880,
+          "end_ms": 40980
+        },
+        {
+          "word": "getting",
+          "start_ms": 40980,
+          "end_ms": 41160
+        },
+        {
+          "word": "it?'",
+          "start_ms": 41160,
+          "end_ms": 41400
+        },
+        {
+          "word": "he",
+          "start_ms": 41640,
+          "end_ms": 41660
+        },
+        {
+          "word": "asked.",
+          "start_ms": 41660,
+          "end_ms": 41900
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "'These are not three separate devices.",
+      "start_ms": 42560,
+      "end_ms": 44360,
+      "words": [
+        {
+          "word": "'These",
+          "start_ms": 42560,
+          "end_ms": 42660
+        },
+        {
+          "word": "are",
+          "start_ms": 42660,
+          "end_ms": 42780
+        },
+        {
+          "word": "not",
+          "start_ms": 42780,
+          "end_ms": 42900
+        },
+        {
+          "word": "three",
+          "start_ms": 42900,
+          "end_ms": 43240
+        },
+        {
+          "word": "separate",
+          "start_ms": 43240,
+          "end_ms": 43640
+        },
+        {
+          "word": "devices.",
+          "start_ms": 43640,
+          "end_ms": 44360
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "This is one device.'",
+      "start_ms": 44840,
+      "end_ms": 46320,
+      "words": [
+        {
+          "word": "This",
+          "start_ms": 44840,
+          "end_ms": 44940
+        },
+        {
+          "word": "is",
+          "start_ms": 44940,
+          "end_ms": 45300
+        },
+        {
+          "word": "one",
+          "start_ms": 45300,
+          "end_ms": 45640
+        },
+        {
+          "word": "device.'",
+          "start_ms": 45640,
+          "end_ms": 46320
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "To understand why that moment stunned the room, picture phones in early 2007.",
+      "start_ms": 47160,
+      "end_ms": 51420,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 47160,
+          "end_ms": 47260
+        },
+        {
+          "word": "understand",
+          "start_ms": 47260,
+          "end_ms": 47500
+        },
+        {
+          "word": "why",
+          "start_ms": 47500,
+          "end_ms": 47900
+        },
+        {
+          "word": "that",
+          "start_ms": 47900,
+          "end_ms": 48100
+        },
+        {
+          "word": "moment",
+          "start_ms": 48100,
+          "end_ms": 48400
+        },
+        {
+          "word": "stunned",
+          "start_ms": 48640,
+          "end_ms": 48740
+        },
+        {
+          "word": "the",
+          "start_ms": 48740,
+          "end_ms": 49040
+        },
+        {
+          "word": "room,",
+          "start_ms": 49040,
+          "end_ms": 49440
+        },
+        {
+          "word": "picture",
+          "start_ms": 49740,
+          "end_ms": 49900
+        },
+        {
+          "word": "phones",
+          "start_ms": 49900,
+          "end_ms": 50180
+        },
+        {
+          "word": "in",
+          "start_ms": 50180,
+          "end_ms": 50380
+        },
+        {
+          "word": "early",
+          "start_ms": 50380,
+          "end_ms": 50560
+        },
+        {
+          "word": "2007.",
+          "start_ms": 50560,
+          "end_ms": 51420
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "Most 'smartphones' packed tiny screens above cramped rows of fixed plastic buttons.",
+      "start_ms": 52280,
+      "end_ms": 57890,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 52280,
+          "end_ms": 52600
+        },
+        {
+          "word": "'smartphones'",
+          "start_ms": 52600,
+          "end_ms": 53500
+        },
+        {
+          "word": "packed",
+          "start_ms": 53800,
+          "end_ms": 53840
+        },
+        {
+          "word": "tiny",
+          "start_ms": 53840,
+          "end_ms": 54260
+        },
+        {
+          "word": "screens",
+          "start_ms": 54260,
+          "end_ms": 54700
+        },
+        {
+          "word": "above",
+          "start_ms": 54700,
+          "end_ms": 55020
+        },
+        {
+          "word": "cramped",
+          "start_ms": 55020,
+          "end_ms": 55400
+        },
+        {
+          "word": "rows",
+          "start_ms": 55400,
+          "end_ms": 55820
+        },
+        {
+          "word": "of",
+          "start_ms": 55820,
+          "end_ms": 56100
+        },
+        {
+          "word": "fixed",
+          "start_ms": 56100,
+          "end_ms": 56420
+        },
+        {
+          "word": "plastic",
+          "start_ms": 56420,
+          "end_ms": 56840
+        },
+        {
+          "word": "buttons.",
+          "start_ms": 56840,
+          "end_ms": 57890
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Whether you were reading email, browsing photos, or dialling a number, those rigid keys stayed locked in place.",
+      "start_ms": 58100,
+      "end_ms": 63520,
+      "words": [
+        {
+          "word": "Whether",
+          "start_ms": 58100,
+          "end_ms": 58140
+        },
+        {
+          "word": "you",
+          "start_ms": 58140,
+          "end_ms": 58380
+        },
+        {
+          "word": "were",
+          "start_ms": 58380,
+          "end_ms": 58500
+        },
+        {
+          "word": "reading",
+          "start_ms": 58500,
+          "end_ms": 58760
+        },
+        {
+          "word": "email,",
+          "start_ms": 58760,
+          "end_ms": 59360
+        },
+        {
+          "word": "browsing",
+          "start_ms": 59680,
+          "end_ms": 59860
+        },
+        {
+          "word": "photos,",
+          "start_ms": 59860,
+          "end_ms": 60600
+        },
+        {
+          "word": "or",
+          "start_ms": 60600,
+          "end_ms": 60640
+        },
+        {
+          "word": "dialling",
+          "start_ms": 60640,
+          "end_ms": 61060
+        },
+        {
+          "word": "a",
+          "start_ms": 61060,
+          "end_ms": 61120
+        },
+        {
+          "word": "number,",
+          "start_ms": 61120,
+          "end_ms": 61480
+        },
+        {
+          "word": "those",
+          "start_ms": 61780,
+          "end_ms": 61900
+        },
+        {
+          "word": "rigid",
+          "start_ms": 61900,
+          "end_ms": 62120
+        },
+        {
+          "word": "keys",
+          "start_ms": 62120,
+          "end_ms": 62520
+        },
+        {
+          "word": "stayed",
+          "start_ms": 62520,
+          "end_ms": 62840
+        },
+        {
+          "word": "locked",
+          "start_ms": 62840,
+          "end_ms": 63200
+        },
+        {
+          "word": "in",
+          "start_ms": 63200,
+          "end_ms": 63400
+        },
+        {
+          "word": "place.",
+          "start_ms": 63400,
+          "end_ms": 63520
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Jobs tossed out the plastic keyboard and the little plastic stylus too.",
+      "start_ms": 64840,
+      "end_ms": 68160,
+      "words": [
+        {
+          "word": "Jobs",
+          "start_ms": 64840,
+          "end_ms": 65040
+        },
+        {
+          "word": "tossed",
+          "start_ms": 65040,
+          "end_ms": 65240
+        },
+        {
+          "word": "out",
+          "start_ms": 65240,
+          "end_ms": 65560
+        },
+        {
+          "word": "the",
+          "start_ms": 65560,
+          "end_ms": 65680
+        },
+        {
+          "word": "plastic",
+          "start_ms": 65680,
+          "end_ms": 65920
+        },
+        {
+          "word": "keyboard",
+          "start_ms": 65920,
+          "end_ms": 66300
+        },
+        {
+          "word": "and",
+          "start_ms": 66300,
+          "end_ms": 66660
+        },
+        {
+          "word": "the",
+          "start_ms": 66660,
+          "end_ms": 66800
+        },
+        {
+          "word": "little",
+          "start_ms": 66800,
+          "end_ms": 66980
+        },
+        {
+          "word": "plastic",
+          "start_ms": 66980,
+          "end_ms": 67300
+        },
+        {
+          "word": "stylus",
+          "start_ms": 67300,
+          "end_ms": 67900
+        },
+        {
+          "word": "too.",
+          "start_ms": 67900,
+          "end_ms": 68160
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "'Who wants a stylus?' he joked.",
+      "start_ms": 68820,
+      "end_ms": 70180,
+      "words": [
+        {
+          "word": "'Who",
+          "start_ms": 68820,
+          "end_ms": 68920
+        },
+        {
+          "word": "wants",
+          "start_ms": 68920,
+          "end_ms": 69060
+        },
+        {
+          "word": "a",
+          "start_ms": 69060,
+          "end_ms": 69220
+        },
+        {
+          "word": "stylus?'",
+          "start_ms": 69220,
+          "end_ms": 69760
+        },
+        {
+          "word": "he",
+          "start_ms": 69860,
+          "end_ms": 69880
+        },
+        {
+          "word": "joked.",
+          "start_ms": 69880,
+          "end_ms": 70180
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "'You have to get them and put them away, and you lose them.",
+      "start_ms": 70620,
+      "end_ms": 72960,
+      "words": [
+        {
+          "word": "'You",
+          "start_ms": 70620,
+          "end_ms": 70660
+        },
+        {
+          "word": "have",
+          "start_ms": 70660,
+          "end_ms": 70740
+        },
+        {
+          "word": "to",
+          "start_ms": 70740,
+          "end_ms": 70860
+        },
+        {
+          "word": "get",
+          "start_ms": 70860,
+          "end_ms": 71080
+        },
+        {
+          "word": "them",
+          "start_ms": 71080,
+          "end_ms": 71360
+        },
+        {
+          "word": "and",
+          "start_ms": 71360,
+          "end_ms": 71520
+        },
+        {
+          "word": "put",
+          "start_ms": 71520,
+          "end_ms": 71740
+        },
+        {
+          "word": "them",
+          "start_ms": 71740,
+          "end_ms": 71880
+        },
+        {
+          "word": "away,",
+          "start_ms": 71880,
+          "end_ms": 72120
+        },
+        {
+          "word": "and",
+          "start_ms": 72120,
+          "end_ms": 72460
+        },
+        {
+          "word": "you",
+          "start_ms": 72460,
+          "end_ms": 72640
+        },
+        {
+          "word": "lose",
+          "start_ms": 72640,
+          "end_ms": 72780
+        },
+        {
+          "word": "them.",
+          "start_ms": 72780,
+          "end_ms": 72960
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "Yuck.",
+      "start_ms": 73400,
+      "end_ms": 73600,
+      "words": [
+        {
+          "word": "Yuck.",
+          "start_ms": 73400,
+          "end_ms": 73600
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 4,
+      "text": "Nobody wants a stylus.'",
+      "start_ms": 74000,
+      "end_ms": 74800,
+      "words": [
+        {
+          "word": "Nobody",
+          "start_ms": 74000,
+          "end_ms": 74100
+        },
+        {
+          "word": "wants",
+          "start_ms": 74100,
+          "end_ms": 74300
+        },
+        {
+          "word": "a",
+          "start_ms": 74300,
+          "end_ms": 74440
+        },
+        {
+          "word": "stylus.'",
+          "start_ms": 74440,
+          "end_ms": 74800
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 4,
+      "text": "Instead, the iPhone turned its entire face into glass controlled directly by human fingers—pinching to zoom a photograph, flicking smoothly down a contact list, and calling up a software keyboard only when needed.",
+      "start_ms": 75520,
+      "end_ms": 87820,
+      "words": [
+        {
+          "word": "Instead,",
+          "start_ms": 75520,
+          "end_ms": 76200
+        },
+        {
+          "word": "the",
+          "start_ms": 76200,
+          "end_ms": 76220
+        },
+        {
+          "word": "iPhone",
+          "start_ms": 76220,
+          "end_ms": 76460
+        },
+        {
+          "word": "turned",
+          "start_ms": 76460,
+          "end_ms": 76820
+        },
+        {
+          "word": "its",
+          "start_ms": 76820,
+          "end_ms": 77080
+        },
+        {
+          "word": "entire",
+          "start_ms": 77080,
+          "end_ms": 77200
+        },
+        {
+          "word": "face",
+          "start_ms": 77200,
+          "end_ms": 77780
+        },
+        {
+          "word": "into",
+          "start_ms": 77780,
+          "end_ms": 78080
+        },
+        {
+          "word": "glass",
+          "start_ms": 78080,
+          "end_ms": 78400
+        },
+        {
+          "word": "controlled",
+          "start_ms": 78400,
+          "end_ms": 78900
+        },
+        {
+          "word": "directly",
+          "start_ms": 78900,
+          "end_ms": 79400
+        },
+        {
+          "word": "by",
+          "start_ms": 79400,
+          "end_ms": 79800
+        },
+        {
+          "word": "human",
+          "start_ms": 79920,
+          "end_ms": 80060
+        },
+        {
+          "word": "fingers—pinching",
+          "start_ms": 80060,
+          "end_ms": 81400
+        },
+        {
+          "word": "to",
+          "start_ms": 81400,
+          "end_ms": 81560
+        },
+        {
+          "word": "zoom",
+          "start_ms": 81560,
+          "end_ms": 81760
+        },
+        {
+          "word": "a",
+          "start_ms": 81760,
+          "end_ms": 81900
+        },
+        {
+          "word": "photograph,",
+          "start_ms": 81900,
+          "end_ms": 82580
+        },
+        {
+          "word": "flicking",
+          "start_ms": 82960,
+          "end_ms": 83100
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 83100,
+          "end_ms": 83440
+        },
+        {
+          "word": "down",
+          "start_ms": 83440,
+          "end_ms": 83860
+        },
+        {
+          "word": "a",
+          "start_ms": 83860,
+          "end_ms": 83940
+        },
+        {
+          "word": "contact",
+          "start_ms": 83940,
+          "end_ms": 84140
+        },
+        {
+          "word": "list,",
+          "start_ms": 84140,
+          "end_ms": 84700
+        },
+        {
+          "word": "and",
+          "start_ms": 85040,
+          "end_ms": 85140
+        },
+        {
+          "word": "calling",
+          "start_ms": 85140,
+          "end_ms": 85380
+        },
+        {
+          "word": "up",
+          "start_ms": 85380,
+          "end_ms": 85560
+        },
+        {
+          "word": "a",
+          "start_ms": 85560,
+          "end_ms": 85640
+        },
+        {
+          "word": "software",
+          "start_ms": 85640,
+          "end_ms": 85980
+        },
+        {
+          "word": "keyboard",
+          "start_ms": 85980,
+          "end_ms": 86420
+        },
+        {
+          "word": "only",
+          "start_ms": 86420,
+          "end_ms": 87000
+        },
+        {
+          "word": "when",
+          "start_ms": 87000,
+          "end_ms": 87220
+        },
+        {
+          "word": "needed.",
+          "start_ms": 87220,
+          "end_ms": 87820
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "Behind the curtain, engineers were sweating through the whole demo: early prototype units were still buggy, so Jobs followed a strict, rehearsed sequence to keep the phone from crashing live on stage—quietly swapping among several handsets hidden behind the lectern.",
+      "start_ms": 88600,
+      "end_ms": 101340,
+      "words": [
+        {
+          "word": "Behind",
+          "start_ms": 88600,
+          "end_ms": 88660
+        },
+        {
+          "word": "the",
+          "start_ms": 88660,
+          "end_ms": 88800
+        },
+        {
+          "word": "curtain,",
+          "start_ms": 88800,
+          "end_ms": 89150
+        },
+        {
+          "word": "engineers",
+          "start_ms": 89280,
+          "end_ms": 89560
+        },
+        {
+          "word": "were",
+          "start_ms": 89560,
+          "end_ms": 89780
+        },
+        {
+          "word": "sweating",
+          "start_ms": 89780,
+          "end_ms": 90080
+        },
+        {
+          "word": "through",
+          "start_ms": 90080,
+          "end_ms": 90420
+        },
+        {
+          "word": "the",
+          "start_ms": 90420,
+          "end_ms": 90560
+        },
+        {
+          "word": "whole",
+          "start_ms": 90560,
+          "end_ms": 90700
+        },
+        {
+          "word": "demo:",
+          "start_ms": 90700,
+          "end_ms": 91140
+        },
+        {
+          "word": "early",
+          "start_ms": 91520,
+          "end_ms": 91680
+        },
+        {
+          "word": "prototype",
+          "start_ms": 91680,
+          "end_ms": 91960
+        },
+        {
+          "word": "units",
+          "start_ms": 91960,
+          "end_ms": 92380
+        },
+        {
+          "word": "were",
+          "start_ms": 92380,
+          "end_ms": 92640
+        },
+        {
+          "word": "still",
+          "start_ms": 92640,
+          "end_ms": 92860
+        },
+        {
+          "word": "buggy,",
+          "start_ms": 92860,
+          "end_ms": 93300
+        },
+        {
+          "word": "so",
+          "start_ms": 93300,
+          "end_ms": 93480
+        },
+        {
+          "word": "Jobs",
+          "start_ms": 93480,
+          "end_ms": 93800
+        },
+        {
+          "word": "followed",
+          "start_ms": 93800,
+          "end_ms": 94200
+        },
+        {
+          "word": "a",
+          "start_ms": 94200,
+          "end_ms": 94380
+        },
+        {
+          "word": "strict,",
+          "start_ms": 94380,
+          "end_ms": 94600
+        },
+        {
+          "word": "rehearsed",
+          "start_ms": 94900,
+          "end_ms": 95500
+        },
+        {
+          "word": "sequence",
+          "start_ms": 95500,
+          "end_ms": 95860
+        },
+        {
+          "word": "to",
+          "start_ms": 95860,
+          "end_ms": 96100
+        },
+        {
+          "word": "keep",
+          "start_ms": 96140,
+          "end_ms": 96240
+        },
+        {
+          "word": "the",
+          "start_ms": 96240,
+          "end_ms": 96380
+        },
+        {
+          "word": "phone",
+          "start_ms": 96380,
+          "end_ms": 96560
+        },
+        {
+          "word": "from",
+          "start_ms": 96560,
+          "end_ms": 96740
+        },
+        {
+          "word": "crashing",
+          "start_ms": 96740,
+          "end_ms": 97120
+        },
+        {
+          "word": "live",
+          "start_ms": 97120,
+          "end_ms": 97380
+        },
+        {
+          "word": "on",
+          "start_ms": 97380,
+          "end_ms": 97580
+        },
+        {
+          "word": "stage—quietly",
+          "start_ms": 97980,
+          "end_ms": 98780
+        },
+        {
+          "word": "swapping",
+          "start_ms": 98780,
+          "end_ms": 98960
+        },
+        {
+          "word": "among",
+          "start_ms": 98960,
+          "end_ms": 99340
+        },
+        {
+          "word": "several",
+          "start_ms": 99340,
+          "end_ms": 99640
+        },
+        {
+          "word": "handsets",
+          "start_ms": 99640,
+          "end_ms": 100220
+        },
+        {
+          "word": "hidden",
+          "start_ms": 100220,
+          "end_ms": 100440
+        },
+        {
+          "word": "behind",
+          "start_ms": 100440,
+          "end_ms": 100760
+        },
+        {
+          "word": "the",
+          "start_ms": 100760,
+          "end_ms": 100900
+        },
+        {
+          "word": "lectern.",
+          "start_ms": 100900,
+          "end_ms": 101340
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "Yet the presentation went off without a hitch, even including a cheeky live prank call to a nearby Starbucks for four thousand lattes.",
+      "start_ms": 102000,
+      "end_ms": 108840,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 102000,
+          "end_ms": 102100
+        },
+        {
+          "word": "the",
+          "start_ms": 102100,
+          "end_ms": 102260
+        },
+        {
+          "word": "presentation",
+          "start_ms": 102260,
+          "end_ms": 102560
+        },
+        {
+          "word": "went",
+          "start_ms": 102560,
+          "end_ms": 103080
+        },
+        {
+          "word": "off",
+          "start_ms": 103080,
+          "end_ms": 103240
+        },
+        {
+          "word": "without",
+          "start_ms": 103240,
+          "end_ms": 103400
+        },
+        {
+          "word": "a",
+          "start_ms": 103400,
+          "end_ms": 103620
+        },
+        {
+          "word": "hitch,",
+          "start_ms": 103620,
+          "end_ms": 103940
+        },
+        {
+          "word": "even",
+          "start_ms": 104280,
+          "end_ms": 104480
+        },
+        {
+          "word": "including",
+          "start_ms": 104480,
+          "end_ms": 104700
+        },
+        {
+          "word": "a",
+          "start_ms": 104700,
+          "end_ms": 105020
+        },
+        {
+          "word": "cheeky",
+          "start_ms": 105020,
+          "end_ms": 105460
+        },
+        {
+          "word": "live",
+          "start_ms": 105460,
+          "end_ms": 105780
+        },
+        {
+          "word": "prank",
+          "start_ms": 105780,
+          "end_ms": 106100
+        },
+        {
+          "word": "call",
+          "start_ms": 106100,
+          "end_ms": 106380
+        },
+        {
+          "word": "to",
+          "start_ms": 106500,
+          "end_ms": 106600
+        },
+        {
+          "word": "a",
+          "start_ms": 106600,
+          "end_ms": 106700
+        },
+        {
+          "word": "nearby",
+          "start_ms": 106700,
+          "end_ms": 106840
+        },
+        {
+          "word": "Starbucks",
+          "start_ms": 106840,
+          "end_ms": 107260
+        },
+        {
+          "word": "for",
+          "start_ms": 107260,
+          "end_ms": 107620
+        },
+        {
+          "word": "four",
+          "start_ms": 107800,
+          "end_ms": 107900
+        },
+        {
+          "word": "thousand",
+          "start_ms": 107900,
+          "end_ms": 108420
+        },
+        {
+          "word": "lattes.",
+          "start_ms": 108420,
+          "end_ms": 108840
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 6,
+      "text": "Rival executives laughed off the glass rectangle at first, doubting anyone would type on a flat screen or pay such a steep price.",
+      "start_ms": 109900,
+      "end_ms": 116140,
+      "words": [
+        {
+          "word": "Rival",
+          "start_ms": 109900,
+          "end_ms": 110100
+        },
+        {
+          "word": "executives",
+          "start_ms": 110100,
+          "end_ms": 110320
+        },
+        {
+          "word": "laughed",
+          "start_ms": 110320,
+          "end_ms": 110840
+        },
+        {
+          "word": "off",
+          "start_ms": 110840,
+          "end_ms": 111180
+        },
+        {
+          "word": "the",
+          "start_ms": 111180,
+          "end_ms": 111320
+        },
+        {
+          "word": "glass",
+          "start_ms": 111320,
+          "end_ms": 111480
+        },
+        {
+          "word": "rectangle",
+          "start_ms": 111480,
+          "end_ms": 111840
+        },
+        {
+          "word": "at",
+          "start_ms": 111880,
+          "end_ms": 112200
+        },
+        {
+          "word": "first,",
+          "start_ms": 112200,
+          "end_ms": 112300
+        },
+        {
+          "word": "doubting",
+          "start_ms": 112880,
+          "end_ms": 113100
+        },
+        {
+          "word": "anyone",
+          "start_ms": 113100,
+          "end_ms": 113320
+        },
+        {
+          "word": "would",
+          "start_ms": 113320,
+          "end_ms": 113580
+        },
+        {
+          "word": "type",
+          "start_ms": 113580,
+          "end_ms": 113780
+        },
+        {
+          "word": "on",
+          "start_ms": 113780,
+          "end_ms": 113960
+        },
+        {
+          "word": "a",
+          "start_ms": 113960,
+          "end_ms": 114020
+        },
+        {
+          "word": "flat",
+          "start_ms": 114020,
+          "end_ms": 114180
+        },
+        {
+          "word": "screen",
+          "start_ms": 114180,
+          "end_ms": 114500
+        },
+        {
+          "word": "or",
+          "start_ms": 114500,
+          "end_ms": 114800
+        },
+        {
+          "word": "pay",
+          "start_ms": 114800,
+          "end_ms": 115040
+        },
+        {
+          "word": "such",
+          "start_ms": 115040,
+          "end_ms": 115240
+        },
+        {
+          "word": "a",
+          "start_ms": 115240,
+          "end_ms": 115360
+        },
+        {
+          "word": "steep",
+          "start_ms": 115360,
+          "end_ms": 115540
+        },
+        {
+          "word": "price.",
+          "start_ms": 115540,
+          "end_ms": 116140
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "Within five years, almost every phone maker on Earth had redesigned its lineup to match.",
+      "start_ms": 116640,
+      "end_ms": 121460,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 116640,
+          "end_ms": 116740
+        },
+        {
+          "word": "five",
+          "start_ms": 116740,
+          "end_ms": 117140
+        },
+        {
+          "word": "years,",
+          "start_ms": 117140,
+          "end_ms": 117980
+        },
+        {
+          "word": "almost",
+          "start_ms": 117980,
+          "end_ms": 118180
+        },
+        {
+          "word": "every",
+          "start_ms": 118180,
+          "end_ms": 118580
+        },
+        {
+          "word": "phone",
+          "start_ms": 118580,
+          "end_ms": 118960
+        },
+        {
+          "word": "maker",
+          "start_ms": 118960,
+          "end_ms": 119200
+        },
+        {
+          "word": "on",
+          "start_ms": 119200,
+          "end_ms": 119480
+        },
+        {
+          "word": "Earth",
+          "start_ms": 119480,
+          "end_ms": 119680
+        },
+        {
+          "word": "had",
+          "start_ms": 119680,
+          "end_ms": 120000
+        },
+        {
+          "word": "redesigned",
+          "start_ms": 120000,
+          "end_ms": 120420
+        },
+        {
+          "word": "its",
+          "start_ms": 120420,
+          "end_ms": 120740
+        },
+        {
+          "word": "lineup",
+          "start_ms": 120740,
+          "end_ms": 120940
+        },
+        {
+          "word": "to",
+          "start_ms": 120940,
+          "end_ms": 121200
+        },
+        {
+          "word": "match.",
+          "start_ms": 121200,
+          "end_ms": 121460
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 7,
+      "text": "That first iPhone lacked many features we take for granted today—there was no App Store yet, no copy-and-paste, and no front camera.",
+      "start_ms": 122560,
+      "end_ms": 129980,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 122560,
+          "end_ms": 122600
+        },
+        {
+          "word": "first",
+          "start_ms": 122600,
+          "end_ms": 122800
+        },
+        {
+          "word": "iPhone",
+          "start_ms": 122800,
+          "end_ms": 123140
+        },
+        {
+          "word": "lacked",
+          "start_ms": 123140,
+          "end_ms": 123840
+        },
+        {
+          "word": "many",
+          "start_ms": 123840,
+          "end_ms": 124160
+        },
+        {
+          "word": "features",
+          "start_ms": 124160,
+          "end_ms": 124600
+        },
+        {
+          "word": "we",
+          "start_ms": 124660,
+          "end_ms": 124860
+        },
+        {
+          "word": "take",
+          "start_ms": 124860,
+          "end_ms": 125040
+        },
+        {
+          "word": "for",
+          "start_ms": 125040,
+          "end_ms": 125200
+        },
+        {
+          "word": "granted",
+          "start_ms": 125200,
+          "end_ms": 125400
+        },
+        {
+          "word": "today—there",
+          "start_ms": 125400,
+          "end_ms": 126320
+        },
+        {
+          "word": "was",
+          "start_ms": 126320,
+          "end_ms": 126460
+        },
+        {
+          "word": "no",
+          "start_ms": 126460,
+          "end_ms": 126620
+        },
+        {
+          "word": "App",
+          "start_ms": 126620,
+          "end_ms": 126820
+        },
+        {
+          "word": "Store",
+          "start_ms": 126820,
+          "end_ms": 127080
+        },
+        {
+          "word": "yet,",
+          "start_ms": 127080,
+          "end_ms": 127580
+        },
+        {
+          "word": "no",
+          "start_ms": 127800,
+          "end_ms": 127920
+        },
+        {
+          "word": "copy-and-paste,",
+          "start_ms": 127920,
+          "end_ms": 128700
+        },
+        {
+          "word": "and",
+          "start_ms": 128700,
+          "end_ms": 129100
+        },
+        {
+          "word": "no",
+          "start_ms": 129100,
+          "end_ms": 129360
+        },
+        {
+          "word": "front",
+          "start_ms": 129360,
+          "end_ms": 129540
+        },
+        {
+          "word": "camera.",
+          "start_ms": 129540,
+          "end_ms": 129980
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 7,
+      "text": "Still, in one carefully staged afternoon, Jobs convinced the world that a phone did not have to be a tiny calculator with buttons; it could be a pocket computer shaped by touch.",
+      "start_ms": 131100,
+      "end_ms": 142720,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 131100,
+          "end_ms": 131400
+        },
+        {
+          "word": "in",
+          "start_ms": 131600,
+          "end_ms": 131620
+        },
+        {
+          "word": "one",
+          "start_ms": 131620,
+          "end_ms": 131840
+        },
+        {
+          "word": "carefully",
+          "start_ms": 131840,
+          "end_ms": 132540
+        },
+        {
+          "word": "staged",
+          "start_ms": 132580,
+          "end_ms": 133200
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 133200,
+          "end_ms": 134680
+        },
+        {
+          "word": "Jobs",
+          "start_ms": 134680,
+          "end_ms": 134720
+        },
+        {
+          "word": "convinced",
+          "start_ms": 134720,
+          "end_ms": 135000
+        },
+        {
+          "word": "the",
+          "start_ms": 135000,
+          "end_ms": 135340
+        },
+        {
+          "word": "world",
+          "start_ms": 135340,
+          "end_ms": 135560
+        },
+        {
+          "word": "that",
+          "start_ms": 135560,
+          "end_ms": 135900
+        },
+        {
+          "word": "a",
+          "start_ms": 135900,
+          "end_ms": 135980
+        },
+        {
+          "word": "phone",
+          "start_ms": 135980,
+          "end_ms": 136280
+        },
+        {
+          "word": "did",
+          "start_ms": 136280,
+          "end_ms": 136540
+        },
+        {
+          "word": "not",
+          "start_ms": 136540,
+          "end_ms": 136680
+        },
+        {
+          "word": "have",
+          "start_ms": 136680,
+          "end_ms": 136900
+        },
+        {
+          "word": "to",
+          "start_ms": 136900,
+          "end_ms": 137080
+        },
+        {
+          "word": "be",
+          "start_ms": 137080,
+          "end_ms": 137280
+        },
+        {
+          "word": "a",
+          "start_ms": 137280,
+          "end_ms": 137460
+        },
+        {
+          "word": "tiny",
+          "start_ms": 137460,
+          "end_ms": 138010
+        },
+        {
+          "word": "calculator",
+          "start_ms": 138040,
+          "end_ms": 138700
+        },
+        {
+          "word": "with",
+          "start_ms": 138700,
+          "end_ms": 139060
+        },
+        {
+          "word": "buttons;",
+          "start_ms": 139060,
+          "end_ms": 140220
+        },
+        {
+          "word": "it",
+          "start_ms": 140220,
+          "end_ms": 140320
+        },
+        {
+          "word": "could",
+          "start_ms": 140320,
+          "end_ms": 140420
+        },
+        {
+          "word": "be",
+          "start_ms": 140420,
+          "end_ms": 140560
+        },
+        {
+          "word": "a",
+          "start_ms": 140560,
+          "end_ms": 140640
+        },
+        {
+          "word": "pocket",
+          "start_ms": 140640,
+          "end_ms": 140920
+        },
+        {
+          "word": "computer",
+          "start_ms": 140920,
+          "end_ms": 141340
+        },
+        {
+          "word": "shaped",
+          "start_ms": 141340,
+          "end_ms": 142040
+        },
+        {
+          "word": "by",
+          "start_ms": 142040,
+          "end_ms": 142600
+        },
+        {
+          "word": "touch.",
+          "start_ms": 142600,
+          "end_ms": 142720
+        }
+      ]
+    }
+  ]
+}

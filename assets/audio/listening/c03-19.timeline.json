@@ -1,0 +1,1899 @@
+{
+  "article_id": "C03-19",
+  "voice_name": "Iapetus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "966295c504a0be21081eb8b53f65359fc41a76973fd40e3d68ff7a5d1906fd7a",
+  "duration_ms": 127540,
+  "input_lufs": -17.16,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 22,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Does the Average Describe Most People?",
+      "start_ms": 80,
+      "end_ms": 2380,
+      "words": [
+        {
+          "word": "Does",
+          "start_ms": 80,
+          "end_ms": 180
+        },
+        {
+          "word": "the",
+          "start_ms": 180,
+          "end_ms": 320
+        },
+        {
+          "word": "Average",
+          "start_ms": 320,
+          "end_ms": 680
+        },
+        {
+          "word": "Describe",
+          "start_ms": 680,
+          "end_ms": 1360
+        },
+        {
+          "word": "Most",
+          "start_ms": 1360,
+          "end_ms": 1840
+        },
+        {
+          "word": "People?",
+          "start_ms": 1840,
+          "end_ms": 2380
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Five customers visit the same customer-service desk over the course of an afternoon, and each jots down how long they waited.",
+      "start_ms": 3600,
+      "end_ms": 9820,
+      "words": [
+        {
+          "word": "Five",
+          "start_ms": 3600,
+          "end_ms": 3680
+        },
+        {
+          "word": "customers",
+          "start_ms": 3680,
+          "end_ms": 4000
+        },
+        {
+          "word": "visit",
+          "start_ms": 4000,
+          "end_ms": 4480
+        },
+        {
+          "word": "the",
+          "start_ms": 4480,
+          "end_ms": 4760
+        },
+        {
+          "word": "same",
+          "start_ms": 4760,
+          "end_ms": 5040
+        },
+        {
+          "word": "customer-service",
+          "start_ms": 5040,
+          "end_ms": 5840
+        },
+        {
+          "word": "desk",
+          "start_ms": 5860,
+          "end_ms": 6120
+        },
+        {
+          "word": "over",
+          "start_ms": 6120,
+          "end_ms": 6360
+        },
+        {
+          "word": "the",
+          "start_ms": 6360,
+          "end_ms": 6520
+        },
+        {
+          "word": "course",
+          "start_ms": 6520,
+          "end_ms": 6720
+        },
+        {
+          "word": "of",
+          "start_ms": 6720,
+          "end_ms": 6900
+        },
+        {
+          "word": "an",
+          "start_ms": 6900,
+          "end_ms": 7000
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 7000,
+          "end_ms": 7500
+        },
+        {
+          "word": "and",
+          "start_ms": 7780,
+          "end_ms": 7800
+        },
+        {
+          "word": "each",
+          "start_ms": 7800,
+          "end_ms": 8100
+        },
+        {
+          "word": "jots",
+          "start_ms": 8100,
+          "end_ms": 8520
+        },
+        {
+          "word": "down",
+          "start_ms": 8520,
+          "end_ms": 8800
+        },
+        {
+          "word": "how",
+          "start_ms": 8800,
+          "end_ms": 9080
+        },
+        {
+          "word": "long",
+          "start_ms": 9080,
+          "end_ms": 9300
+        },
+        {
+          "word": "they",
+          "start_ms": 9300,
+          "end_ms": 9460
+        },
+        {
+          "word": "waited.",
+          "start_ms": 9460,
+          "end_ms": 9820
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Two waited ten minutes.",
+      "start_ms": 10500,
+      "end_ms": 11520,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 10500,
+          "end_ms": 10600
+        },
+        {
+          "word": "waited",
+          "start_ms": 10600,
+          "end_ms": 10820
+        },
+        {
+          "word": "ten",
+          "start_ms": 10820,
+          "end_ms": 11160
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 11160,
+          "end_ms": 11520
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Two waited fifteen.",
+      "start_ms": 12000,
+      "end_ms": 12720,
+      "words": [
+        {
+          "word": "Two",
+          "start_ms": 12000,
+          "end_ms": 12020
+        },
+        {
+          "word": "waited",
+          "start_ms": 12020,
+          "end_ms": 12220
+        },
+        {
+          "word": "fifteen.",
+          "start_ms": 12220,
+          "end_ms": 12720
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "The fifth customer got stuck behind a complicated billing error and waited seventy minutes.",
+      "start_ms": 13220,
+      "end_ms": 18020,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 13220,
+          "end_ms": 13360
+        },
+        {
+          "word": "fifth",
+          "start_ms": 13420,
+          "end_ms": 13520
+        },
+        {
+          "word": "customer",
+          "start_ms": 13520,
+          "end_ms": 13840
+        },
+        {
+          "word": "got",
+          "start_ms": 13840,
+          "end_ms": 14200
+        },
+        {
+          "word": "stuck",
+          "start_ms": 14200,
+          "end_ms": 14480
+        },
+        {
+          "word": "behind",
+          "start_ms": 14480,
+          "end_ms": 14840
+        },
+        {
+          "word": "a",
+          "start_ms": 14840,
+          "end_ms": 15000
+        },
+        {
+          "word": "complicated",
+          "start_ms": 15000,
+          "end_ms": 15420
+        },
+        {
+          "word": "billing",
+          "start_ms": 15420,
+          "end_ms": 15940
+        },
+        {
+          "word": "error",
+          "start_ms": 15940,
+          "end_ms": 16280
+        },
+        {
+          "word": "and",
+          "start_ms": 16280,
+          "end_ms": 16780
+        },
+        {
+          "word": "waited",
+          "start_ms": 16780,
+          "end_ms": 17000
+        },
+        {
+          "word": "seventy",
+          "start_ms": 17000,
+          "end_ms": 17640
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 17640,
+          "end_ms": 18020
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "At closing time, the manager adds the five numbers up—one hundred and twenty minutes—and divides by five.",
+      "start_ms": 19220,
+      "end_ms": 24200,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 19220,
+          "end_ms": 19320
+        },
+        {
+          "word": "closing",
+          "start_ms": 19320,
+          "end_ms": 19500
+        },
+        {
+          "word": "time,",
+          "start_ms": 19500,
+          "end_ms": 19950
+        },
+        {
+          "word": "the",
+          "start_ms": 20120,
+          "end_ms": 20140
+        },
+        {
+          "word": "manager",
+          "start_ms": 20120,
+          "end_ms": 20360
+        },
+        {
+          "word": "adds",
+          "start_ms": 20360,
+          "end_ms": 20780
+        },
+        {
+          "word": "the",
+          "start_ms": 20780,
+          "end_ms": 20980
+        },
+        {
+          "word": "five",
+          "start_ms": 20980,
+          "end_ms": 21240
+        },
+        {
+          "word": "numbers",
+          "start_ms": 21240,
+          "end_ms": 21500
+        },
+        {
+          "word": "up—one",
+          "start_ms": 21500,
+          "end_ms": 22160
+        },
+        {
+          "word": "hundred",
+          "start_ms": 22160,
+          "end_ms": 22380
+        },
+        {
+          "word": "and",
+          "start_ms": 22380,
+          "end_ms": 22500
+        },
+        {
+          "word": "twenty",
+          "start_ms": 22500,
+          "end_ms": 22640
+        },
+        {
+          "word": "minutes—and",
+          "start_ms": 23360,
+          "end_ms": 23460
+        },
+        {
+          "word": "divides",
+          "start_ms": 23460,
+          "end_ms": 23640
+        },
+        {
+          "word": "by",
+          "start_ms": 23640,
+          "end_ms": 23920
+        },
+        {
+          "word": "five.",
+          "start_ms": 23920,
+          "end_ms": 24200
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "The official daily report announces an average wait of twenty-four minutes.",
+      "start_ms": 24920,
+      "end_ms": 28740,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 24920,
+          "end_ms": 25000
+        },
+        {
+          "word": "official",
+          "start_ms": 25000,
+          "end_ms": 25240
+        },
+        {
+          "word": "daily",
+          "start_ms": 25240,
+          "end_ms": 25500
+        },
+        {
+          "word": "report",
+          "start_ms": 25780,
+          "end_ms": 25880
+        },
+        {
+          "word": "announces",
+          "start_ms": 25880,
+          "end_ms": 26400
+        },
+        {
+          "word": "an",
+          "start_ms": 26400,
+          "end_ms": 26700
+        },
+        {
+          "word": "average",
+          "start_ms": 26700,
+          "end_ms": 27020
+        },
+        {
+          "word": "wait",
+          "start_ms": 27020,
+          "end_ms": 27400
+        },
+        {
+          "word": "of",
+          "start_ms": 27400,
+          "end_ms": 27620
+        },
+        {
+          "word": "twenty-four",
+          "start_ms": 27860,
+          "end_ms": 28300
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 28300,
+          "end_ms": 28740
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Pause and look at that figure.",
+      "start_ms": 30020,
+      "end_ms": 31640,
+      "words": [
+        {
+          "word": "Pause",
+          "start_ms": 30020,
+          "end_ms": 30200
+        },
+        {
+          "word": "and",
+          "start_ms": 30200,
+          "end_ms": 30440
+        },
+        {
+          "word": "look",
+          "start_ms": 30440,
+          "end_ms": 30780
+        },
+        {
+          "word": "at",
+          "start_ms": 30780,
+          "end_ms": 30900
+        },
+        {
+          "word": "that",
+          "start_ms": 30900,
+          "end_ms": 31040
+        },
+        {
+          "word": "figure.",
+          "start_ms": 31040,
+          "end_ms": 31640
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Not a single customer waited anything close to twenty-four minutes.",
+      "start_ms": 32120,
+      "end_ms": 35180,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 32120,
+          "end_ms": 32160
+        },
+        {
+          "word": "a",
+          "start_ms": 32160,
+          "end_ms": 32260
+        },
+        {
+          "word": "single",
+          "start_ms": 32260,
+          "end_ms": 32520
+        },
+        {
+          "word": "customer",
+          "start_ms": 32520,
+          "end_ms": 32940
+        },
+        {
+          "word": "waited",
+          "start_ms": 32940,
+          "end_ms": 33260
+        },
+        {
+          "word": "anything",
+          "start_ms": 33260,
+          "end_ms": 33720
+        },
+        {
+          "word": "close",
+          "start_ms": 33720,
+          "end_ms": 34240
+        },
+        {
+          "word": "to",
+          "start_ms": 34240,
+          "end_ms": 34520
+        },
+        {
+          "word": "twenty-four",
+          "start_ms": 34620,
+          "end_ms": 34940
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 34940,
+          "end_ms": 35180
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 2,
+      "text": "Four out of five were helped in fifteen minutes or less, while one unlucky person waited nearly an hour and a quarter.",
+      "start_ms": 36220,
+      "end_ms": 42200,
+      "words": [
+        {
+          "word": "Four",
+          "start_ms": 36220,
+          "end_ms": 36340
+        },
+        {
+          "word": "out",
+          "start_ms": 36340,
+          "end_ms": 36560
+        },
+        {
+          "word": "of",
+          "start_ms": 36560,
+          "end_ms": 36640
+        },
+        {
+          "word": "five",
+          "start_ms": 36640,
+          "end_ms": 36920
+        },
+        {
+          "word": "were",
+          "start_ms": 36920,
+          "end_ms": 37100
+        },
+        {
+          "word": "helped",
+          "start_ms": 37100,
+          "end_ms": 37260
+        },
+        {
+          "word": "in",
+          "start_ms": 37260,
+          "end_ms": 37440
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 37440,
+          "end_ms": 37680
+        },
+        {
+          "word": "minutes",
+          "start_ms": 37680,
+          "end_ms": 38080
+        },
+        {
+          "word": "or",
+          "start_ms": 38080,
+          "end_ms": 38260
+        },
+        {
+          "word": "less,",
+          "start_ms": 38260,
+          "end_ms": 38700
+        },
+        {
+          "word": "while",
+          "start_ms": 39000,
+          "end_ms": 39020
+        },
+        {
+          "word": "one",
+          "start_ms": 39020,
+          "end_ms": 39280
+        },
+        {
+          "word": "unlucky",
+          "start_ms": 39280,
+          "end_ms": 39660
+        },
+        {
+          "word": "person",
+          "start_ms": 39660,
+          "end_ms": 40160
+        },
+        {
+          "word": "waited",
+          "start_ms": 40160,
+          "end_ms": 40580
+        },
+        {
+          "word": "nearly",
+          "start_ms": 40580,
+          "end_ms": 40920
+        },
+        {
+          "word": "an",
+          "start_ms": 40920,
+          "end_ms": 41220
+        },
+        {
+          "word": "hour",
+          "start_ms": 41220,
+          "end_ms": 41540
+        },
+        {
+          "word": "and",
+          "start_ms": 41540,
+          "end_ms": 41700
+        },
+        {
+          "word": "a",
+          "start_ms": 41700,
+          "end_ms": 41760
+        },
+        {
+          "word": "quarter.",
+          "start_ms": 41760,
+          "end_ms": 42200
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "That little trap happens every day in news headlines, salary surveys, and delivery estimates.",
+      "start_ms": 43260,
+      "end_ms": 48520,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 43260,
+          "end_ms": 43360
+        },
+        {
+          "word": "little",
+          "start_ms": 43360,
+          "end_ms": 43560
+        },
+        {
+          "word": "trap",
+          "start_ms": 43560,
+          "end_ms": 43820
+        },
+        {
+          "word": "happens",
+          "start_ms": 43820,
+          "end_ms": 44260
+        },
+        {
+          "word": "every",
+          "start_ms": 44260,
+          "end_ms": 44580
+        },
+        {
+          "word": "day",
+          "start_ms": 44580,
+          "end_ms": 44980
+        },
+        {
+          "word": "in",
+          "start_ms": 44980,
+          "end_ms": 45120
+        },
+        {
+          "word": "news",
+          "start_ms": 45120,
+          "end_ms": 45320
+        },
+        {
+          "word": "headlines,",
+          "start_ms": 45320,
+          "end_ms": 45970
+        },
+        {
+          "word": "salary",
+          "start_ms": 46280,
+          "end_ms": 46500
+        },
+        {
+          "word": "surveys,",
+          "start_ms": 46500,
+          "end_ms": 47440
+        },
+        {
+          "word": "and",
+          "start_ms": 47440,
+          "end_ms": 47480
+        },
+        {
+          "word": "delivery",
+          "start_ms": 47480,
+          "end_ms": 47800
+        },
+        {
+          "word": "estimates.",
+          "start_ms": 47800,
+          "end_ms": 48520
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "What most people casually call 'the average' is the arithmetic mean—the total divided by the count.",
+      "start_ms": 49220,
+      "end_ms": 54360,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 49220,
+          "end_ms": 49320
+        },
+        {
+          "word": "most",
+          "start_ms": 49320,
+          "end_ms": 49520
+        },
+        {
+          "word": "people",
+          "start_ms": 49520,
+          "end_ms": 49760
+        },
+        {
+          "word": "casually",
+          "start_ms": 49760,
+          "end_ms": 50120
+        },
+        {
+          "word": "call",
+          "start_ms": 50120,
+          "end_ms": 50440
+        },
+        {
+          "word": "'the",
+          "start_ms": 50440,
+          "end_ms": 50660
+        },
+        {
+          "word": "average'",
+          "start_ms": 50660,
+          "end_ms": 51060
+        },
+        {
+          "word": "is",
+          "start_ms": 51560,
+          "end_ms": 51580
+        },
+        {
+          "word": "the",
+          "start_ms": 51580,
+          "end_ms": 51720
+        },
+        {
+          "word": "arithmetic",
+          "start_ms": 51720,
+          "end_ms": 52040
+        },
+        {
+          "word": "mean—the",
+          "start_ms": 52040,
+          "end_ms": 53080
+        },
+        {
+          "word": "total",
+          "start_ms": 53080,
+          "end_ms": 53340
+        },
+        {
+          "word": "divided",
+          "start_ms": 53340,
+          "end_ms": 53720
+        },
+        {
+          "word": "by",
+          "start_ms": 53720,
+          "end_ms": 54020
+        },
+        {
+          "word": "the",
+          "start_ms": 54020,
+          "end_ms": 54100
+        },
+        {
+          "word": "count.",
+          "start_ms": 54100,
+          "end_ms": 54360
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 3,
+      "text": "The mean is wonderfully useful when all the numbers cluster close together, yet it has one glaring weakness: it is easily hijacked by a single extreme outlier.",
+      "start_ms": 55380,
+      "end_ms": 64300,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 55380,
+          "end_ms": 55480
+        },
+        {
+          "word": "mean",
+          "start_ms": 55480,
+          "end_ms": 55640
+        },
+        {
+          "word": "is",
+          "start_ms": 55640,
+          "end_ms": 55800
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 55800,
+          "end_ms": 56160
+        },
+        {
+          "word": "useful",
+          "start_ms": 56160,
+          "end_ms": 56680
+        },
+        {
+          "word": "when",
+          "start_ms": 56680,
+          "end_ms": 56980
+        },
+        {
+          "word": "all",
+          "start_ms": 56980,
+          "end_ms": 57160
+        },
+        {
+          "word": "the",
+          "start_ms": 57160,
+          "end_ms": 57280
+        },
+        {
+          "word": "numbers",
+          "start_ms": 57280,
+          "end_ms": 57500
+        },
+        {
+          "word": "cluster",
+          "start_ms": 57500,
+          "end_ms": 57760
+        },
+        {
+          "word": "close",
+          "start_ms": 57760,
+          "end_ms": 58180
+        },
+        {
+          "word": "together,",
+          "start_ms": 58180,
+          "end_ms": 58720
+        },
+        {
+          "word": "yet",
+          "start_ms": 59260,
+          "end_ms": 59280
+        },
+        {
+          "word": "it",
+          "start_ms": 59280,
+          "end_ms": 59360
+        },
+        {
+          "word": "has",
+          "start_ms": 59360,
+          "end_ms": 59520
+        },
+        {
+          "word": "one",
+          "start_ms": 59520,
+          "end_ms": 59680
+        },
+        {
+          "word": "glaring",
+          "start_ms": 59680,
+          "end_ms": 60040
+        },
+        {
+          "word": "weakness:",
+          "start_ms": 60040,
+          "end_ms": 61140
+        },
+        {
+          "word": "it",
+          "start_ms": 61140,
+          "end_ms": 61160
+        },
+        {
+          "word": "is",
+          "start_ms": 61140,
+          "end_ms": 61240
+        },
+        {
+          "word": "easily",
+          "start_ms": 61240,
+          "end_ms": 61640
+        },
+        {
+          "word": "hijacked",
+          "start_ms": 61640,
+          "end_ms": 62180
+        },
+        {
+          "word": "by",
+          "start_ms": 62180,
+          "end_ms": 62620
+        },
+        {
+          "word": "a",
+          "start_ms": 62620,
+          "end_ms": 62740
+        },
+        {
+          "word": "single",
+          "start_ms": 62740,
+          "end_ms": 63080
+        },
+        {
+          "word": "extreme",
+          "start_ms": 63080,
+          "end_ms": 63460
+        },
+        {
+          "word": "outlier.",
+          "start_ms": 63460,
+          "end_ms": 64300
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Imagine nine ordinary friends sitting in a café, each earning a modest salary, when a billionaire suddenly walks in to order an espresso.",
+      "start_ms": 65420,
+      "end_ms": 73000,
+      "words": [
+        {
+          "word": "Imagine",
+          "start_ms": 65420,
+          "end_ms": 65620
+        },
+        {
+          "word": "nine",
+          "start_ms": 65620,
+          "end_ms": 65920
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 65920,
+          "end_ms": 66240
+        },
+        {
+          "word": "friends",
+          "start_ms": 66240,
+          "end_ms": 66780
+        },
+        {
+          "word": "sitting",
+          "start_ms": 66780,
+          "end_ms": 67160
+        },
+        {
+          "word": "in",
+          "start_ms": 67160,
+          "end_ms": 67360
+        },
+        {
+          "word": "a",
+          "start_ms": 67360,
+          "end_ms": 67420
+        },
+        {
+          "word": "café,",
+          "start_ms": 67420,
+          "end_ms": 67900
+        },
+        {
+          "word": "each",
+          "start_ms": 68160,
+          "end_ms": 68340
+        },
+        {
+          "word": "earning",
+          "start_ms": 68340,
+          "end_ms": 68620
+        },
+        {
+          "word": "a",
+          "start_ms": 68620,
+          "end_ms": 68840
+        },
+        {
+          "word": "modest",
+          "start_ms": 68840,
+          "end_ms": 69100
+        },
+        {
+          "word": "salary,",
+          "start_ms": 69100,
+          "end_ms": 69720
+        },
+        {
+          "word": "when",
+          "start_ms": 70100,
+          "end_ms": 70240
+        },
+        {
+          "word": "a",
+          "start_ms": 70240,
+          "end_ms": 70480
+        },
+        {
+          "word": "billionaire",
+          "start_ms": 70480,
+          "end_ms": 70920
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 70920,
+          "end_ms": 71440
+        },
+        {
+          "word": "walks",
+          "start_ms": 71440,
+          "end_ms": 71780
+        },
+        {
+          "word": "in",
+          "start_ms": 71780,
+          "end_ms": 72020
+        },
+        {
+          "word": "to",
+          "start_ms": 72020,
+          "end_ms": 72140
+        },
+        {
+          "word": "order",
+          "start_ms": 72140,
+          "end_ms": 72340
+        },
+        {
+          "word": "an",
+          "start_ms": 72340,
+          "end_ms": 72500
+        },
+        {
+          "word": "espresso.",
+          "start_ms": 72500,
+          "end_ms": 73000
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Overnight, the 'average income' in that room skyrockets into the hundreds of millions—even though not one of the nine friends can suddenly afford a yacht.",
+      "start_ms": 73740,
+      "end_ms": 81820,
+      "words": [
+        {
+          "word": "Overnight,",
+          "start_ms": 73740,
+          "end_ms": 74180
+        },
+        {
+          "word": "the",
+          "start_ms": 74540,
+          "end_ms": 74560
+        },
+        {
+          "word": "'average",
+          "start_ms": 74560,
+          "end_ms": 74960
+        },
+        {
+          "word": "income'",
+          "start_ms": 74960,
+          "end_ms": 75560
+        },
+        {
+          "word": "in",
+          "start_ms": 75740,
+          "end_ms": 75760
+        },
+        {
+          "word": "that",
+          "start_ms": 75740,
+          "end_ms": 75860
+        },
+        {
+          "word": "room",
+          "start_ms": 75860,
+          "end_ms": 76080
+        },
+        {
+          "word": "skyrockets",
+          "start_ms": 76080,
+          "end_ms": 77200
+        },
+        {
+          "word": "into",
+          "start_ms": 77200,
+          "end_ms": 77360
+        },
+        {
+          "word": "the",
+          "start_ms": 77360,
+          "end_ms": 77540
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 77540,
+          "end_ms": 77840
+        },
+        {
+          "word": "of",
+          "start_ms": 77840,
+          "end_ms": 78040
+        },
+        {
+          "word": "millions—even",
+          "start_ms": 78040,
+          "end_ms": 79000
+        },
+        {
+          "word": "though",
+          "start_ms": 79000,
+          "end_ms": 79180
+        },
+        {
+          "word": "not",
+          "start_ms": 79180,
+          "end_ms": 79460
+        },
+        {
+          "word": "one",
+          "start_ms": 79460,
+          "end_ms": 79760
+        },
+        {
+          "word": "of",
+          "start_ms": 79760,
+          "end_ms": 79860
+        },
+        {
+          "word": "the",
+          "start_ms": 79860,
+          "end_ms": 79980
+        },
+        {
+          "word": "nine",
+          "start_ms": 79980,
+          "end_ms": 80140
+        },
+        {
+          "word": "friends",
+          "start_ms": 80140,
+          "end_ms": 80440
+        },
+        {
+          "word": "can",
+          "start_ms": 80440,
+          "end_ms": 80700
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 80700,
+          "end_ms": 81000
+        },
+        {
+          "word": "afford",
+          "start_ms": 81000,
+          "end_ms": 81220
+        },
+        {
+          "word": "a",
+          "start_ms": 81220,
+          "end_ms": 81500
+        },
+        {
+          "word": "yacht.",
+          "start_ms": 81500,
+          "end_ms": 81820
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Statisticians dodge this distortion by looking at a second number alongside the mean: the median.",
+      "start_ms": 83120,
+      "end_ms": 89210,
+      "words": [
+        {
+          "word": "Statisticians",
+          "start_ms": 83120,
+          "end_ms": 83800
+        },
+        {
+          "word": "dodge",
+          "start_ms": 83800,
+          "end_ms": 84140
+        },
+        {
+          "word": "this",
+          "start_ms": 84140,
+          "end_ms": 84540
+        },
+        {
+          "word": "distortion",
+          "start_ms": 84540,
+          "end_ms": 84920
+        },
+        {
+          "word": "by",
+          "start_ms": 84920,
+          "end_ms": 85340
+        },
+        {
+          "word": "looking",
+          "start_ms": 85340,
+          "end_ms": 85600
+        },
+        {
+          "word": "at",
+          "start_ms": 85660,
+          "end_ms": 85780
+        },
+        {
+          "word": "a",
+          "start_ms": 85780,
+          "end_ms": 85820
+        },
+        {
+          "word": "second",
+          "start_ms": 85820,
+          "end_ms": 86180
+        },
+        {
+          "word": "number",
+          "start_ms": 86180,
+          "end_ms": 86560
+        },
+        {
+          "word": "alongside",
+          "start_ms": 86560,
+          "end_ms": 87020
+        },
+        {
+          "word": "the",
+          "start_ms": 87020,
+          "end_ms": 87360
+        },
+        {
+          "word": "mean:",
+          "start_ms": 87360,
+          "end_ms": 88240
+        },
+        {
+          "word": "the",
+          "start_ms": 88240,
+          "end_ms": 88260
+        },
+        {
+          "word": "median.",
+          "start_ms": 88260,
+          "end_ms": 89210
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Line up all the values from smallest to largest and pick the one sitting dead in the middle.",
+      "start_ms": 89760,
+      "end_ms": 93760,
+      "words": [
+        {
+          "word": "Line",
+          "start_ms": 89760,
+          "end_ms": 89840
+        },
+        {
+          "word": "up",
+          "start_ms": 89840,
+          "end_ms": 89980
+        },
+        {
+          "word": "all",
+          "start_ms": 89980,
+          "end_ms": 90120
+        },
+        {
+          "word": "the",
+          "start_ms": 90120,
+          "end_ms": 90220
+        },
+        {
+          "word": "values",
+          "start_ms": 90220,
+          "end_ms": 90520
+        },
+        {
+          "word": "from",
+          "start_ms": 90520,
+          "end_ms": 90860
+        },
+        {
+          "word": "smallest",
+          "start_ms": 90860,
+          "end_ms": 91220
+        },
+        {
+          "word": "to",
+          "start_ms": 91220,
+          "end_ms": 91500
+        },
+        {
+          "word": "largest",
+          "start_ms": 91500,
+          "end_ms": 91740
+        },
+        {
+          "word": "and",
+          "start_ms": 91820,
+          "end_ms": 92220
+        },
+        {
+          "word": "pick",
+          "start_ms": 92280,
+          "end_ms": 92380
+        },
+        {
+          "word": "the",
+          "start_ms": 92380,
+          "end_ms": 92520
+        },
+        {
+          "word": "one",
+          "start_ms": 92520,
+          "end_ms": 92680
+        },
+        {
+          "word": "sitting",
+          "start_ms": 92680,
+          "end_ms": 92900
+        },
+        {
+          "word": "dead",
+          "start_ms": 92900,
+          "end_ms": 93280
+        },
+        {
+          "word": "in",
+          "start_ms": 93280,
+          "end_ms": 93420
+        },
+        {
+          "word": "the",
+          "start_ms": 93420,
+          "end_ms": 93500
+        },
+        {
+          "word": "middle.",
+          "start_ms": 93500,
+          "end_ms": 93760
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "For our five service-desk customers—ten, ten, fifteen, fifteen, seventy—the median wait is fifteen minutes.",
+      "start_ms": 94420,
+      "end_ms": 100700,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 94420,
+          "end_ms": 94520
+        },
+        {
+          "word": "our",
+          "start_ms": 94520,
+          "end_ms": 94640
+        },
+        {
+          "word": "five",
+          "start_ms": 94640,
+          "end_ms": 94840
+        },
+        {
+          "word": "service-desk",
+          "start_ms": 94840,
+          "end_ms": 95480
+        },
+        {
+          "word": "customers—ten,",
+          "start_ms": 95480,
+          "end_ms": 95980
+        },
+        {
+          "word": "ten,",
+          "start_ms": 96760,
+          "end_ms": 97460
+        },
+        {
+          "word": "fifteen,",
+          "start_ms": 97460,
+          "end_ms": 97640
+        },
+        {
+          "word": "fifteen,",
+          "start_ms": 97640,
+          "end_ms": 97780
+        },
+        {
+          "word": "seventy—the",
+          "start_ms": 98010,
+          "end_ms": 98860
+        },
+        {
+          "word": "median",
+          "start_ms": 98860,
+          "end_ms": 99080
+        },
+        {
+          "word": "wait",
+          "start_ms": 99080,
+          "end_ms": 99400
+        },
+        {
+          "word": "is",
+          "start_ms": 99400,
+          "end_ms": 99740
+        },
+        {
+          "word": "fifteen",
+          "start_ms": 99740,
+          "end_ms": 100040
+        },
+        {
+          "word": "minutes.",
+          "start_ms": 100040,
+          "end_ms": 100700
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "That tells a newcomer far more honestly what to expect.",
+      "start_ms": 101140,
+      "end_ms": 103580,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 101140,
+          "end_ms": 101180
+        },
+        {
+          "word": "tells",
+          "start_ms": 101180,
+          "end_ms": 101360
+        },
+        {
+          "word": "a",
+          "start_ms": 101360,
+          "end_ms": 101500
+        },
+        {
+          "word": "newcomer",
+          "start_ms": 101500,
+          "end_ms": 101640
+        },
+        {
+          "word": "far",
+          "start_ms": 101640,
+          "end_ms": 102160
+        },
+        {
+          "word": "more",
+          "start_ms": 102160,
+          "end_ms": 102380
+        },
+        {
+          "word": "honestly",
+          "start_ms": 102380,
+          "end_ms": 102740
+        },
+        {
+          "word": "what",
+          "start_ms": 102740,
+          "end_ms": 103060
+        },
+        {
+          "word": "to",
+          "start_ms": 103060,
+          "end_ms": 103180
+        },
+        {
+          "word": "expect.",
+          "start_ms": 103180,
+          "end_ms": 103580
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "Of course, the median is not perfect either; it quietly hides that one terrible seventy-minute wait, which the manager genuinely needs to investigate.",
+      "start_ms": 104460,
+      "end_ms": 112380,
+      "words": [
+        {
+          "word": "Of",
+          "start_ms": 104460,
+          "end_ms": 104560
+        },
+        {
+          "word": "course,",
+          "start_ms": 104560,
+          "end_ms": 104960
+        },
+        {
+          "word": "the",
+          "start_ms": 104980,
+          "end_ms": 105000
+        },
+        {
+          "word": "median",
+          "start_ms": 105000,
+          "end_ms": 105240
+        },
+        {
+          "word": "is",
+          "start_ms": 105240,
+          "end_ms": 105500
+        },
+        {
+          "word": "not",
+          "start_ms": 105500,
+          "end_ms": 105760
+        },
+        {
+          "word": "perfect",
+          "start_ms": 105760,
+          "end_ms": 105960
+        },
+        {
+          "word": "either;",
+          "start_ms": 105960,
+          "end_ms": 106860
+        },
+        {
+          "word": "it",
+          "start_ms": 106860,
+          "end_ms": 106960
+        },
+        {
+          "word": "quietly",
+          "start_ms": 106960,
+          "end_ms": 107160
+        },
+        {
+          "word": "hides",
+          "start_ms": 107160,
+          "end_ms": 107760
+        },
+        {
+          "word": "that",
+          "start_ms": 107760,
+          "end_ms": 107980
+        },
+        {
+          "word": "one",
+          "start_ms": 107980,
+          "end_ms": 108180
+        },
+        {
+          "word": "terrible",
+          "start_ms": 108180,
+          "end_ms": 108640
+        },
+        {
+          "word": "seventy-minute",
+          "start_ms": 108640,
+          "end_ms": 109460
+        },
+        {
+          "word": "wait,",
+          "start_ms": 109460,
+          "end_ms": 109760
+        },
+        {
+          "word": "which",
+          "start_ms": 110220,
+          "end_ms": 110240
+        },
+        {
+          "word": "the",
+          "start_ms": 110220,
+          "end_ms": 110360
+        },
+        {
+          "word": "manager",
+          "start_ms": 110360,
+          "end_ms": 110660
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 110660,
+          "end_ms": 111080
+        },
+        {
+          "word": "needs",
+          "start_ms": 111080,
+          "end_ms": 111660
+        },
+        {
+          "word": "to",
+          "start_ms": 111660,
+          "end_ms": 111860
+        },
+        {
+          "word": "investigate.",
+          "start_ms": 111860,
+          "end_ms": 112380
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 6,
+      "text": "Good data thinking rarely relies on a single headline number.",
+      "start_ms": 113440,
+      "end_ms": 116650,
+      "words": [
+        {
+          "word": "Good",
+          "start_ms": 113440,
+          "end_ms": 113500
+        },
+        {
+          "word": "data",
+          "start_ms": 113500,
+          "end_ms": 113700
+        },
+        {
+          "word": "thinking",
+          "start_ms": 113700,
+          "end_ms": 113980
+        },
+        {
+          "word": "rarely",
+          "start_ms": 113980,
+          "end_ms": 114440
+        },
+        {
+          "word": "relies",
+          "start_ms": 114440,
+          "end_ms": 115000
+        },
+        {
+          "word": "on",
+          "start_ms": 115000,
+          "end_ms": 115180
+        },
+        {
+          "word": "a",
+          "start_ms": 115180,
+          "end_ms": 115260
+        },
+        {
+          "word": "single",
+          "start_ms": 115260,
+          "end_ms": 115560
+        },
+        {
+          "word": "headline",
+          "start_ms": 115560,
+          "end_ms": 115900
+        },
+        {
+          "word": "number.",
+          "start_ms": 115900,
+          "end_ms": 116650
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "The next time you hear an 'average' salary, wait time, or house price, ask two sharp follow-up questions: what is the median, and how wide is the spread?",
+      "start_ms": 117080,
+      "end_ms": 127220,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 117080,
+          "end_ms": 117100
+        },
+        {
+          "word": "next",
+          "start_ms": 117080,
+          "end_ms": 117220
+        },
+        {
+          "word": "time",
+          "start_ms": 117220,
+          "end_ms": 117460
+        },
+        {
+          "word": "you",
+          "start_ms": 117460,
+          "end_ms": 117600
+        },
+        {
+          "word": "hear",
+          "start_ms": 117600,
+          "end_ms": 117800
+        },
+        {
+          "word": "an",
+          "start_ms": 117800,
+          "end_ms": 118020
+        },
+        {
+          "word": "'average'",
+          "start_ms": 118020,
+          "end_ms": 118900
+        },
+        {
+          "word": "salary,",
+          "start_ms": 118900,
+          "end_ms": 119450
+        },
+        {
+          "word": "wait",
+          "start_ms": 119520,
+          "end_ms": 119640
+        },
+        {
+          "word": "time,",
+          "start_ms": 119640,
+          "end_ms": 120300
+        },
+        {
+          "word": "or",
+          "start_ms": 120300,
+          "end_ms": 120360
+        },
+        {
+          "word": "house",
+          "start_ms": 120360,
+          "end_ms": 120620
+        },
+        {
+          "word": "price,",
+          "start_ms": 120620,
+          "end_ms": 121140
+        },
+        {
+          "word": "ask",
+          "start_ms": 121560,
+          "end_ms": 121760
+        },
+        {
+          "word": "two",
+          "start_ms": 121760,
+          "end_ms": 122020
+        },
+        {
+          "word": "sharp",
+          "start_ms": 122020,
+          "end_ms": 122420
+        },
+        {
+          "word": "follow-up",
+          "start_ms": 122420,
+          "end_ms": 123040
+        },
+        {
+          "word": "questions:",
+          "start_ms": 123040,
+          "end_ms": 124000
+        },
+        {
+          "word": "what",
+          "start_ms": 124040,
+          "end_ms": 124060
+        },
+        {
+          "word": "is",
+          "start_ms": 124060,
+          "end_ms": 124180
+        },
+        {
+          "word": "the",
+          "start_ms": 124180,
+          "end_ms": 124320
+        },
+        {
+          "word": "median,",
+          "start_ms": 124320,
+          "end_ms": 124970
+        },
+        {
+          "word": "and",
+          "start_ms": 125320,
+          "end_ms": 125440
+        },
+        {
+          "word": "how",
+          "start_ms": 125440,
+          "end_ms": 125740
+        },
+        {
+          "word": "wide",
+          "start_ms": 125740,
+          "end_ms": 126140
+        },
+        {
+          "word": "is",
+          "start_ms": 126140,
+          "end_ms": 126480
+        },
+        {
+          "word": "the",
+          "start_ms": 126480,
+          "end_ms": 126620
+        },
+        {
+          "word": "spread?",
+          "start_ms": 126620,
+          "end_ms": 127220
+        }
+      ]
+    }
+  ]
+}

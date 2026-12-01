@@ -1,0 +1,1541 @@
+{
+  "article_id": "C04-04",
+  "voice_name": "Zephyr",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "445381ed3b24a2dc5323e5f245c4a8746276d537f13bf147ef3b8c043b7dd374",
+  "duration_ms": 122710,
+  "input_lufs": -22.03,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "align_model": "base.en",
+  "sentence_count": 13,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Shanghai on Two Sides of the River",
+      "start_ms": 60,
+      "end_ms": 2380,
+      "words": [
+        {
+          "word": "Shanghai",
+          "start_ms": 60,
+          "end_ms": 480
+        },
+        {
+          "word": "on",
+          "start_ms": 480,
+          "end_ms": 1200
+        },
+        {
+          "word": "Two",
+          "start_ms": 1200,
+          "end_ms": 1460
+        },
+        {
+          "word": "Sides",
+          "start_ms": 1460,
+          "end_ms": 1920
+        },
+        {
+          "word": "of",
+          "start_ms": 1920,
+          "end_ms": 2060
+        },
+        {
+          "word": "the",
+          "start_ms": 2060,
+          "end_ms": 2160
+        },
+        {
+          "word": "River",
+          "start_ms": 2160,
+          "end_ms": 2380
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Stand on the broad stone promenade beside Shanghai's Huangpu River, and you are standing directly between two different centuries.",
+      "start_ms": 3880,
+      "end_ms": 12460,
+      "words": [
+        {
+          "word": "Stand",
+          "start_ms": 3880,
+          "end_ms": 3980
+        },
+        {
+          "word": "on",
+          "start_ms": 3980,
+          "end_ms": 4300
+        },
+        {
+          "word": "the",
+          "start_ms": 4300,
+          "end_ms": 4420
+        },
+        {
+          "word": "broad",
+          "start_ms": 4420,
+          "end_ms": 4700
+        },
+        {
+          "word": "stone",
+          "start_ms": 4700,
+          "end_ms": 5200
+        },
+        {
+          "word": "promenade",
+          "start_ms": 5200,
+          "end_ms": 5840
+        },
+        {
+          "word": "beside",
+          "start_ms": 5840,
+          "end_ms": 6040
+        },
+        {
+          "word": "Shanghai's",
+          "start_ms": 6040,
+          "end_ms": 6960
+        },
+        {
+          "word": "Huangpu",
+          "start_ms": 6960,
+          "end_ms": 7400
+        },
+        {
+          "word": "River,",
+          "start_ms": 7400,
+          "end_ms": 7920
+        },
+        {
+          "word": "and",
+          "start_ms": 8500,
+          "end_ms": 8600
+        },
+        {
+          "word": "you",
+          "start_ms": 8600,
+          "end_ms": 8740
+        },
+        {
+          "word": "are",
+          "start_ms": 8740,
+          "end_ms": 8880
+        },
+        {
+          "word": "standing",
+          "start_ms": 8880,
+          "end_ms": 9140
+        },
+        {
+          "word": "directly",
+          "start_ms": 9140,
+          "end_ms": 9740
+        },
+        {
+          "word": "between",
+          "start_ms": 9740,
+          "end_ms": 10220
+        },
+        {
+          "word": "two",
+          "start_ms": 10220,
+          "end_ms": 10780
+        },
+        {
+          "word": "different",
+          "start_ms": 10780,
+          "end_ms": 11260
+        },
+        {
+          "word": "centuries.",
+          "start_ms": 11260,
+          "end_ms": 12460
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Behind your back rises the Bund—a grand sweep of early twentieth-century granite banks, clock towers, and arched doorways built when Shanghai grew into a major trading port.",
+      "start_ms": 12960,
+      "end_ms": 24500,
+      "words": [
+        {
+          "word": "Behind",
+          "start_ms": 12960,
+          "end_ms": 13040
+        },
+        {
+          "word": "your",
+          "start_ms": 13040,
+          "end_ms": 13400
+        },
+        {
+          "word": "back",
+          "start_ms": 13400,
+          "end_ms": 13660
+        },
+        {
+          "word": "rises",
+          "start_ms": 13660,
+          "end_ms": 14060
+        },
+        {
+          "word": "the",
+          "start_ms": 14060,
+          "end_ms": 14320
+        },
+        {
+          "word": "Bund—a",
+          "start_ms": 14320,
+          "end_ms": 15380
+        },
+        {
+          "word": "grand",
+          "start_ms": 15560,
+          "end_ms": 15660
+        },
+        {
+          "word": "sweep",
+          "start_ms": 15660,
+          "end_ms": 16140
+        },
+        {
+          "word": "of",
+          "start_ms": 16140,
+          "end_ms": 16380
+        },
+        {
+          "word": "early",
+          "start_ms": 16380,
+          "end_ms": 16720
+        },
+        {
+          "word": "twentieth-century",
+          "start_ms": 16720,
+          "end_ms": 17660
+        },
+        {
+          "word": "granite",
+          "start_ms": 17660,
+          "end_ms": 17920
+        },
+        {
+          "word": "banks,",
+          "start_ms": 17920,
+          "end_ms": 18380
+        },
+        {
+          "word": "clock",
+          "start_ms": 18980,
+          "end_ms": 19080
+        },
+        {
+          "word": "towers,",
+          "start_ms": 19080,
+          "end_ms": 20040
+        },
+        {
+          "word": "and",
+          "start_ms": 20040,
+          "end_ms": 20080
+        },
+        {
+          "word": "arched",
+          "start_ms": 20080,
+          "end_ms": 20500
+        },
+        {
+          "word": "doorways",
+          "start_ms": 20500,
+          "end_ms": 21000
+        },
+        {
+          "word": "built",
+          "start_ms": 21700,
+          "end_ms": 21800
+        },
+        {
+          "word": "when",
+          "start_ms": 21800,
+          "end_ms": 22060
+        },
+        {
+          "word": "Shanghai",
+          "start_ms": 22060,
+          "end_ms": 22400
+        },
+        {
+          "word": "grew",
+          "start_ms": 22400,
+          "end_ms": 22840
+        },
+        {
+          "word": "into",
+          "start_ms": 22840,
+          "end_ms": 23100
+        },
+        {
+          "word": "a",
+          "start_ms": 23100,
+          "end_ms": 23260
+        },
+        {
+          "word": "major",
+          "start_ms": 23260,
+          "end_ms": 23520
+        },
+        {
+          "word": "trading",
+          "start_ms": 23520,
+          "end_ms": 24000
+        },
+        {
+          "word": "port.",
+          "start_ms": 24000,
+          "end_ms": 24500
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Across the brown, busy water rises Lujiazui: glass-and-steel skyscrapers piercing the clouds, led by the unmistakable pink spheres of the Oriental Pearl Tower.",
+      "start_ms": 25460,
+      "end_ms": 36660,
+      "words": [
+        {
+          "word": "Across",
+          "start_ms": 25460,
+          "end_ms": 25660
+        },
+        {
+          "word": "the",
+          "start_ms": 25680,
+          "end_ms": 26020
+        },
+        {
+          "word": "brown,",
+          "start_ms": 26020,
+          "end_ms": 26620
+        },
+        {
+          "word": "busy",
+          "start_ms": 26840,
+          "end_ms": 27060
+        },
+        {
+          "word": "water",
+          "start_ms": 27060,
+          "end_ms": 27420
+        },
+        {
+          "word": "rises",
+          "start_ms": 27420,
+          "end_ms": 28140
+        },
+        {
+          "word": "Lujiazui:",
+          "start_ms": 28140,
+          "end_ms": 29040
+        },
+        {
+          "word": "glass-and-steel",
+          "start_ms": 29980,
+          "end_ms": 30440
+        },
+        {
+          "word": "skyscrapers",
+          "start_ms": 30440,
+          "end_ms": 31260
+        },
+        {
+          "word": "piercing",
+          "start_ms": 31480,
+          "end_ms": 31580
+        },
+        {
+          "word": "the",
+          "start_ms": 31580,
+          "end_ms": 32060
+        },
+        {
+          "word": "clouds,",
+          "start_ms": 32060,
+          "end_ms": 32640
+        },
+        {
+          "word": "led",
+          "start_ms": 33020,
+          "end_ms": 33040
+        },
+        {
+          "word": "by",
+          "start_ms": 33040,
+          "end_ms": 33280
+        },
+        {
+          "word": "the",
+          "start_ms": 33280,
+          "end_ms": 33400
+        },
+        {
+          "word": "unmistakable",
+          "start_ms": 33400,
+          "end_ms": 34200
+        },
+        {
+          "word": "pink",
+          "start_ms": 34200,
+          "end_ms": 34500
+        },
+        {
+          "word": "spheres",
+          "start_ms": 34500,
+          "end_ms": 34820
+        },
+        {
+          "word": "of",
+          "start_ms": 34820,
+          "end_ms": 35220
+        },
+        {
+          "word": "the",
+          "start_ms": 35220,
+          "end_ms": 35320
+        },
+        {
+          "word": "Oriental",
+          "start_ms": 35320,
+          "end_ms": 35660
+        },
+        {
+          "word": "Pearl",
+          "start_ms": 35660,
+          "end_ms": 36100
+        },
+        {
+          "word": "Tower.",
+          "start_ms": 36100,
+          "end_ms": 36660
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "The Huangpu River slices right through the city, dividing it into Puxi—west of the river—and Pudong—east of the river.",
+      "start_ms": 38060,
+      "end_ms": 45700,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 38060,
+          "end_ms": 38080
+        },
+        {
+          "word": "Huangpu",
+          "start_ms": 38080,
+          "end_ms": 38520
+        },
+        {
+          "word": "River",
+          "start_ms": 38520,
+          "end_ms": 38740
+        },
+        {
+          "word": "slices",
+          "start_ms": 38740,
+          "end_ms": 39080
+        },
+        {
+          "word": "right",
+          "start_ms": 39080,
+          "end_ms": 39620
+        },
+        {
+          "word": "through",
+          "start_ms": 39620,
+          "end_ms": 39940
+        },
+        {
+          "word": "the",
+          "start_ms": 39940,
+          "end_ms": 40080
+        },
+        {
+          "word": "city,",
+          "start_ms": 40080,
+          "end_ms": 40420
+        },
+        {
+          "word": "dividing",
+          "start_ms": 41020,
+          "end_ms": 41220
+        },
+        {
+          "word": "it",
+          "start_ms": 41220,
+          "end_ms": 41500
+        },
+        {
+          "word": "into",
+          "start_ms": 41500,
+          "end_ms": 41720
+        },
+        {
+          "word": "Puxi—west",
+          "start_ms": 41720,
+          "end_ms": 42880
+        },
+        {
+          "word": "of",
+          "start_ms": 42880,
+          "end_ms": 43060
+        },
+        {
+          "word": "the",
+          "start_ms": 43060,
+          "end_ms": 43160
+        },
+        {
+          "word": "river—and",
+          "start_ms": 43160,
+          "end_ms": 43980
+        },
+        {
+          "word": "Pudong—east",
+          "start_ms": 43980,
+          "end_ms": 45040
+        },
+        {
+          "word": "of",
+          "start_ms": 45040,
+          "end_ms": 45220
+        },
+        {
+          "word": "the",
+          "start_ms": 45220,
+          "end_ms": 45300
+        },
+        {
+          "word": "river.",
+          "start_ms": 45300,
+          "end_ms": 45700
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "For generations, nearly all of Shanghai's bustling downtown sat on the west bank, while the east bank remained mostly farmland, docks, and low warehouses.",
+      "start_ms": 46760,
+      "end_ms": 56000,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 46760,
+          "end_ms": 46860
+        },
+        {
+          "word": "generations,",
+          "start_ms": 46860,
+          "end_ms": 47740
+        },
+        {
+          "word": "nearly",
+          "start_ms": 48000,
+          "end_ms": 48200
+        },
+        {
+          "word": "all",
+          "start_ms": 48200,
+          "end_ms": 48560
+        },
+        {
+          "word": "of",
+          "start_ms": 48560,
+          "end_ms": 48720
+        },
+        {
+          "word": "Shanghai's",
+          "start_ms": 48720,
+          "end_ms": 49260
+        },
+        {
+          "word": "bustling",
+          "start_ms": 49260,
+          "end_ms": 49660
+        },
+        {
+          "word": "downtown",
+          "start_ms": 49660,
+          "end_ms": 50020
+        },
+        {
+          "word": "sat",
+          "start_ms": 50020,
+          "end_ms": 50660
+        },
+        {
+          "word": "on",
+          "start_ms": 50660,
+          "end_ms": 50880
+        },
+        {
+          "word": "the",
+          "start_ms": 50880,
+          "end_ms": 50980
+        },
+        {
+          "word": "west",
+          "start_ms": 50980,
+          "end_ms": 51160
+        },
+        {
+          "word": "bank,",
+          "start_ms": 51160,
+          "end_ms": 51600
+        },
+        {
+          "word": "while",
+          "start_ms": 52160,
+          "end_ms": 52260
+        },
+        {
+          "word": "the",
+          "start_ms": 52260,
+          "end_ms": 52380
+        },
+        {
+          "word": "east",
+          "start_ms": 52380,
+          "end_ms": 52600
+        },
+        {
+          "word": "bank",
+          "start_ms": 52600,
+          "end_ms": 52900
+        },
+        {
+          "word": "remained",
+          "start_ms": 52900,
+          "end_ms": 53240
+        },
+        {
+          "word": "mostly",
+          "start_ms": 53240,
+          "end_ms": 53620
+        },
+        {
+          "word": "farmland,",
+          "start_ms": 53620,
+          "end_ms": 54370
+        },
+        {
+          "word": "docks,",
+          "start_ms": 54700,
+          "end_ms": 55400
+        },
+        {
+          "word": "and",
+          "start_ms": 55420,
+          "end_ms": 55440
+        },
+        {
+          "word": "low",
+          "start_ms": 55440,
+          "end_ms": 55600
+        },
+        {
+          "word": "warehouses.",
+          "start_ms": 55600,
+          "end_ms": 56000
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Then, starting in the 1990s, Pudong transformed at dizzying speed into one of the world's most dramatic skylines.",
+      "start_ms": 57140,
+      "end_ms": 64610,
+      "words": [
+        {
+          "word": "Then,",
+          "start_ms": 57140,
+          "end_ms": 57600
+        },
+        {
+          "word": "starting",
+          "start_ms": 58160,
+          "end_ms": 58260
+        },
+        {
+          "word": "in",
+          "start_ms": 58260,
+          "end_ms": 58320
+        },
+        {
+          "word": "the",
+          "start_ms": 58320,
+          "end_ms": 58540
+        },
+        {
+          "word": "1990s,",
+          "start_ms": 58540,
+          "end_ms": 59090
+        },
+        {
+          "word": "Pudong",
+          "start_ms": 60000,
+          "end_ms": 60100
+        },
+        {
+          "word": "transformed",
+          "start_ms": 60100,
+          "end_ms": 60700
+        },
+        {
+          "word": "at",
+          "start_ms": 60700,
+          "end_ms": 60980
+        },
+        {
+          "word": "dizzying",
+          "start_ms": 60980,
+          "end_ms": 61500
+        },
+        {
+          "word": "speed",
+          "start_ms": 61500,
+          "end_ms": 61840
+        },
+        {
+          "word": "into",
+          "start_ms": 61840,
+          "end_ms": 62460
+        },
+        {
+          "word": "one",
+          "start_ms": 62460,
+          "end_ms": 62680
+        },
+        {
+          "word": "of",
+          "start_ms": 62680,
+          "end_ms": 62820
+        },
+        {
+          "word": "the",
+          "start_ms": 62820,
+          "end_ms": 62920
+        },
+        {
+          "word": "world's",
+          "start_ms": 62920,
+          "end_ms": 63240
+        },
+        {
+          "word": "most",
+          "start_ms": 63260,
+          "end_ms": 63400
+        },
+        {
+          "word": "dramatic",
+          "start_ms": 63400,
+          "end_ms": 64060
+        },
+        {
+          "word": "skylines.",
+          "start_ms": 64060,
+          "end_ms": 64610
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Bridges and subway tunnels whisk commuters across in minutes, yet the best way to feel the river's scale is still the humble public ferry.",
+      "start_ms": 66020,
+      "end_ms": 74360,
+      "words": [
+        {
+          "word": "Bridges",
+          "start_ms": 66020,
+          "end_ms": 66200
+        },
+        {
+          "word": "and",
+          "start_ms": 66200,
+          "end_ms": 66560
+        },
+        {
+          "word": "subway",
+          "start_ms": 66560,
+          "end_ms": 66880
+        },
+        {
+          "word": "tunnels",
+          "start_ms": 66880,
+          "end_ms": 67180
+        },
+        {
+          "word": "whisk",
+          "start_ms": 67180,
+          "end_ms": 67600
+        },
+        {
+          "word": "commuters",
+          "start_ms": 67600,
+          "end_ms": 68080
+        },
+        {
+          "word": "across",
+          "start_ms": 68080,
+          "end_ms": 68560
+        },
+        {
+          "word": "in",
+          "start_ms": 68560,
+          "end_ms": 68820
+        },
+        {
+          "word": "minutes,",
+          "start_ms": 68820,
+          "end_ms": 69220
+        },
+        {
+          "word": "yet",
+          "start_ms": 69860,
+          "end_ms": 69920
+        },
+        {
+          "word": "the",
+          "start_ms": 69920,
+          "end_ms": 70060
+        },
+        {
+          "word": "best",
+          "start_ms": 70060,
+          "end_ms": 70340
+        },
+        {
+          "word": "way",
+          "start_ms": 70340,
+          "end_ms": 70640
+        },
+        {
+          "word": "to",
+          "start_ms": 70640,
+          "end_ms": 70800
+        },
+        {
+          "word": "feel",
+          "start_ms": 70800,
+          "end_ms": 71100
+        },
+        {
+          "word": "the",
+          "start_ms": 71100,
+          "end_ms": 71280
+        },
+        {
+          "word": "river's",
+          "start_ms": 71280,
+          "end_ms": 71700
+        },
+        {
+          "word": "scale",
+          "start_ms": 71700,
+          "end_ms": 71940
+        },
+        {
+          "word": "is",
+          "start_ms": 71940,
+          "end_ms": 72580
+        },
+        {
+          "word": "still",
+          "start_ms": 72580,
+          "end_ms": 72820
+        },
+        {
+          "word": "the",
+          "start_ms": 72820,
+          "end_ms": 72980
+        },
+        {
+          "word": "humble",
+          "start_ms": 72980,
+          "end_ms": 73300
+        },
+        {
+          "word": "public",
+          "start_ms": 73300,
+          "end_ms": 73920
+        },
+        {
+          "word": "ferry.",
+          "start_ms": 73920,
+          "end_ms": 74360
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Step onto the lower deck for just a few yuan, feel the deck thrum softly under your shoes, and watch the stone clock towers shrink behind you as the mirrored skyscrapers loom taller ahead.",
+      "start_ms": 75500,
+      "end_ms": 87220,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 75500,
+          "end_ms": 75580
+        },
+        {
+          "word": "onto",
+          "start_ms": 75580,
+          "end_ms": 75760
+        },
+        {
+          "word": "the",
+          "start_ms": 75760,
+          "end_ms": 76000
+        },
+        {
+          "word": "lower",
+          "start_ms": 76000,
+          "end_ms": 76220
+        },
+        {
+          "word": "deck",
+          "start_ms": 76220,
+          "end_ms": 76420
+        },
+        {
+          "word": "for",
+          "start_ms": 76420,
+          "end_ms": 76640
+        },
+        {
+          "word": "just",
+          "start_ms": 76640,
+          "end_ms": 76860
+        },
+        {
+          "word": "a",
+          "start_ms": 76860,
+          "end_ms": 77040
+        },
+        {
+          "word": "few",
+          "start_ms": 77040,
+          "end_ms": 77280
+        },
+        {
+          "word": "yuan,",
+          "start_ms": 77280,
+          "end_ms": 77780
+        },
+        {
+          "word": "feel",
+          "start_ms": 78440,
+          "end_ms": 78540
+        },
+        {
+          "word": "the",
+          "start_ms": 78540,
+          "end_ms": 78680
+        },
+        {
+          "word": "deck",
+          "start_ms": 78680,
+          "end_ms": 78940
+        },
+        {
+          "word": "thrum",
+          "start_ms": 78940,
+          "end_ms": 79340
+        },
+        {
+          "word": "softly",
+          "start_ms": 79340,
+          "end_ms": 79960
+        },
+        {
+          "word": "under",
+          "start_ms": 79960,
+          "end_ms": 80240
+        },
+        {
+          "word": "your",
+          "start_ms": 80240,
+          "end_ms": 80440
+        },
+        {
+          "word": "shoes,",
+          "start_ms": 80440,
+          "end_ms": 81000
+        },
+        {
+          "word": "and",
+          "start_ms": 81460,
+          "end_ms": 81560
+        },
+        {
+          "word": "watch",
+          "start_ms": 81560,
+          "end_ms": 81760
+        },
+        {
+          "word": "the",
+          "start_ms": 81760,
+          "end_ms": 82040
+        },
+        {
+          "word": "stone",
+          "start_ms": 82040,
+          "end_ms": 82340
+        },
+        {
+          "word": "clock",
+          "start_ms": 82340,
+          "end_ms": 82620
+        },
+        {
+          "word": "towers",
+          "start_ms": 82620,
+          "end_ms": 83000
+        },
+        {
+          "word": "shrink",
+          "start_ms": 83000,
+          "end_ms": 83420
+        },
+        {
+          "word": "behind",
+          "start_ms": 83420,
+          "end_ms": 83860
+        },
+        {
+          "word": "you",
+          "start_ms": 83860,
+          "end_ms": 84140
+        },
+        {
+          "word": "as",
+          "start_ms": 84140,
+          "end_ms": 84560
+        },
+        {
+          "word": "the",
+          "start_ms": 84560,
+          "end_ms": 84720
+        },
+        {
+          "word": "mirrored",
+          "start_ms": 84720,
+          "end_ms": 85000
+        },
+        {
+          "word": "skyscrapers",
+          "start_ms": 85000,
+          "end_ms": 85820
+        },
+        {
+          "word": "loom",
+          "start_ms": 85820,
+          "end_ms": 86160
+        },
+        {
+          "word": "taller",
+          "start_ms": 86160,
+          "end_ms": 86500
+        },
+        {
+          "word": "ahead.",
+          "start_ms": 86500,
+          "end_ms": 87220
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Barges loaded with sand and cargo chug steadily past mid-river, reminding you that the Huangpu is no decorative canal—it is still a working waterway.",
+      "start_ms": 88780,
+      "end_ms": 97820,
+      "words": [
+        {
+          "word": "Barges",
+          "start_ms": 88780,
+          "end_ms": 89060
+        },
+        {
+          "word": "loaded",
+          "start_ms": 89060,
+          "end_ms": 89280
+        },
+        {
+          "word": "with",
+          "start_ms": 89280,
+          "end_ms": 89520
+        },
+        {
+          "word": "sand",
+          "start_ms": 89520,
+          "end_ms": 89800
+        },
+        {
+          "word": "and",
+          "start_ms": 89800,
+          "end_ms": 90000
+        },
+        {
+          "word": "cargo",
+          "start_ms": 90000,
+          "end_ms": 90240
+        },
+        {
+          "word": "chug",
+          "start_ms": 90240,
+          "end_ms": 91020
+        },
+        {
+          "word": "steadily",
+          "start_ms": 91020,
+          "end_ms": 91420
+        },
+        {
+          "word": "past",
+          "start_ms": 91420,
+          "end_ms": 91780
+        },
+        {
+          "word": "mid-river,",
+          "start_ms": 91780,
+          "end_ms": 92480
+        },
+        {
+          "word": "reminding",
+          "start_ms": 93120,
+          "end_ms": 93360
+        },
+        {
+          "word": "you",
+          "start_ms": 93360,
+          "end_ms": 93560
+        },
+        {
+          "word": "that",
+          "start_ms": 93560,
+          "end_ms": 93680
+        },
+        {
+          "word": "the",
+          "start_ms": 93680,
+          "end_ms": 93780
+        },
+        {
+          "word": "Huangpu",
+          "start_ms": 93780,
+          "end_ms": 94180
+        },
+        {
+          "word": "is",
+          "start_ms": 94180,
+          "end_ms": 94400
+        },
+        {
+          "word": "no",
+          "start_ms": 94400,
+          "end_ms": 94640
+        },
+        {
+          "word": "decorative",
+          "start_ms": 94640,
+          "end_ms": 95060
+        },
+        {
+          "word": "canal—it",
+          "start_ms": 95400,
+          "end_ms": 96300
+        },
+        {
+          "word": "is",
+          "start_ms": 96300,
+          "end_ms": 96380
+        },
+        {
+          "word": "still",
+          "start_ms": 96380,
+          "end_ms": 96640
+        },
+        {
+          "word": "a",
+          "start_ms": 96640,
+          "end_ms": 96740
+        },
+        {
+          "word": "working",
+          "start_ms": 96740,
+          "end_ms": 97100
+        },
+        {
+          "word": "waterway.",
+          "start_ms": 97100,
+          "end_ms": 97820
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Ten minutes later, the ramp clanks down on the opposite shore.",
+      "start_ms": 98780,
+      "end_ms": 102180,
+      "words": [
+        {
+          "word": "Ten",
+          "start_ms": 98780,
+          "end_ms": 98880
+        },
+        {
+          "word": "minutes",
+          "start_ms": 98880,
+          "end_ms": 99100
+        },
+        {
+          "word": "later,",
+          "start_ms": 99100,
+          "end_ms": 99650
+        },
+        {
+          "word": "the",
+          "start_ms": 100060,
+          "end_ms": 100080
+        },
+        {
+          "word": "ramp",
+          "start_ms": 100080,
+          "end_ms": 100280
+        },
+        {
+          "word": "clanks",
+          "start_ms": 100280,
+          "end_ms": 100760
+        },
+        {
+          "word": "down",
+          "start_ms": 100760,
+          "end_ms": 101040
+        },
+        {
+          "word": "on",
+          "start_ms": 101040,
+          "end_ms": 101260
+        },
+        {
+          "word": "the",
+          "start_ms": 101260,
+          "end_ms": 101380
+        },
+        {
+          "word": "opposite",
+          "start_ms": 101380,
+          "end_ms": 101620
+        },
+        {
+          "word": "shore.",
+          "start_ms": 101620,
+          "end_ms": 102180
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Turn around on the Pudong walkway at dusk, and the whole scene flips: now the glass towers glow behind you while the old stone facade of the Bund lights up in warm gold across the water.",
+      "start_ms": 103340,
+      "end_ms": 114800,
+      "words": [
+        {
+          "word": "Turn",
+          "start_ms": 103340,
+          "end_ms": 103440
+        },
+        {
+          "word": "around",
+          "start_ms": 103440,
+          "end_ms": 103760
+        },
+        {
+          "word": "on",
+          "start_ms": 103760,
+          "end_ms": 104000
+        },
+        {
+          "word": "the",
+          "start_ms": 104000,
+          "end_ms": 104100
+        },
+        {
+          "word": "Pudong",
+          "start_ms": 104100,
+          "end_ms": 104480
+        },
+        {
+          "word": "walkway",
+          "start_ms": 104480,
+          "end_ms": 104940
+        },
+        {
+          "word": "at",
+          "start_ms": 104940,
+          "end_ms": 105140
+        },
+        {
+          "word": "dusk,",
+          "start_ms": 105140,
+          "end_ms": 105500
+        },
+        {
+          "word": "and",
+          "start_ms": 105920,
+          "end_ms": 106020
+        },
+        {
+          "word": "the",
+          "start_ms": 106020,
+          "end_ms": 106140
+        },
+        {
+          "word": "whole",
+          "start_ms": 106140,
+          "end_ms": 106400
+        },
+        {
+          "word": "scene",
+          "start_ms": 106400,
+          "end_ms": 106760
+        },
+        {
+          "word": "flips:",
+          "start_ms": 106760,
+          "end_ms": 107300
+        },
+        {
+          "word": "now",
+          "start_ms": 108160,
+          "end_ms": 108300
+        },
+        {
+          "word": "the",
+          "start_ms": 108300,
+          "end_ms": 108480
+        },
+        {
+          "word": "glass",
+          "start_ms": 108480,
+          "end_ms": 108660
+        },
+        {
+          "word": "towers",
+          "start_ms": 108660,
+          "end_ms": 109180
+        },
+        {
+          "word": "glow",
+          "start_ms": 109180,
+          "end_ms": 109380
+        },
+        {
+          "word": "behind",
+          "start_ms": 109380,
+          "end_ms": 109740
+        },
+        {
+          "word": "you",
+          "start_ms": 109740,
+          "end_ms": 110040
+        },
+        {
+          "word": "while",
+          "start_ms": 110040,
+          "end_ms": 110500
+        },
+        {
+          "word": "the",
+          "start_ms": 110500,
+          "end_ms": 110640
+        },
+        {
+          "word": "old",
+          "start_ms": 110640,
+          "end_ms": 110920
+        },
+        {
+          "word": "stone",
+          "start_ms": 110920,
+          "end_ms": 111320
+        },
+        {
+          "word": "facade",
+          "start_ms": 111320,
+          "end_ms": 111580
+        },
+        {
+          "word": "of",
+          "start_ms": 111580,
+          "end_ms": 111940
+        },
+        {
+          "word": "the",
+          "start_ms": 111940,
+          "end_ms": 112080
+        },
+        {
+          "word": "Bund",
+          "start_ms": 112080,
+          "end_ms": 112220
+        },
+        {
+          "word": "lights",
+          "start_ms": 112220,
+          "end_ms": 112680
+        },
+        {
+          "word": "up",
+          "start_ms": 112680,
+          "end_ms": 112900
+        },
+        {
+          "word": "in",
+          "start_ms": 112900,
+          "end_ms": 113060
+        },
+        {
+          "word": "warm",
+          "start_ms": 113060,
+          "end_ms": 113380
+        },
+        {
+          "word": "gold",
+          "start_ms": 113380,
+          "end_ms": 113740
+        },
+        {
+          "word": "across",
+          "start_ms": 113740,
+          "end_ms": 114040
+        },
+        {
+          "word": "the",
+          "start_ms": 114040,
+          "end_ms": 114380
+        },
+        {
+          "word": "water.",
+          "start_ms": 114380,
+          "end_ms": 114800
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "One river, ten minutes by boat, and two completely different chapters of the same restless city.",
+      "start_ms": 115880,
+      "end_ms": 122360,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 115880,
+          "end_ms": 115900
+        },
+        {
+          "word": "river,",
+          "start_ms": 115880,
+          "end_ms": 116380
+        },
+        {
+          "word": "ten",
+          "start_ms": 117040,
+          "end_ms": 117080
+        },
+        {
+          "word": "minutes",
+          "start_ms": 117080,
+          "end_ms": 117320
+        },
+        {
+          "word": "by",
+          "start_ms": 117320,
+          "end_ms": 117560
+        },
+        {
+          "word": "boat,",
+          "start_ms": 117560,
+          "end_ms": 117860
+        },
+        {
+          "word": "and",
+          "start_ms": 118460,
+          "end_ms": 118500
+        },
+        {
+          "word": "two",
+          "start_ms": 118500,
+          "end_ms": 118820
+        },
+        {
+          "word": "completely",
+          "start_ms": 118820,
+          "end_ms": 119380
+        },
+        {
+          "word": "different",
+          "start_ms": 119380,
+          "end_ms": 119820
+        },
+        {
+          "word": "chapters",
+          "start_ms": 119820,
+          "end_ms": 120100
+        },
+        {
+          "word": "of",
+          "start_ms": 120100,
+          "end_ms": 120760
+        },
+        {
+          "word": "the",
+          "start_ms": 120760,
+          "end_ms": 120880
+        },
+        {
+          "word": "same",
+          "start_ms": 120880,
+          "end_ms": 121260
+        },
+        {
+          "word": "restless",
+          "start_ms": 121260,
+          "end_ms": 121680
+        },
+        {
+          "word": "city.",
+          "start_ms": 121680,
+          "end_ms": 122360
+        }
+      ]
+    }
+  ]
+}

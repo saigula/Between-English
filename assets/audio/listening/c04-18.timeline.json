@@ -1,0 +1,1860 @@
+{
+  "article_id": "C04-18",
+  "voice_name": "Zephyr",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "a3bfa328d0f2a504bd017e9d6e9246cbe21a379f78411d149aae8926b0528eab",
+  "duration_ms": 147000,
+  "input_lufs": -19.92,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C04",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Does Istanbul Connect?",
+      "start_ms": 180,
+      "end_ms": 2890,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 180,
+          "end_ms": 240
+        },
+        {
+          "word": "Does",
+          "start_ms": 240,
+          "end_ms": 580
+        },
+        {
+          "word": "Istanbul",
+          "start_ms": 580,
+          "end_ms": 1240
+        },
+        {
+          "word": "Connect?",
+          "start_ms": 1240,
+          "end_ms": 2890
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Step onto a white commuter ferry at Eminönü pier in Istanbul, buy a steaming glass of tulip-shaped tea, and watch the shoreline pull away.",
+      "start_ms": 3200,
+      "end_ms": 12440,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 3200,
+          "end_ms": 3220
+        },
+        {
+          "word": "onto",
+          "start_ms": 3200,
+          "end_ms": 3500
+        },
+        {
+          "word": "a",
+          "start_ms": 3500,
+          "end_ms": 3740
+        },
+        {
+          "word": "white",
+          "start_ms": 3740,
+          "end_ms": 4020
+        },
+        {
+          "word": "commuter",
+          "start_ms": 4020,
+          "end_ms": 4360
+        },
+        {
+          "word": "ferry",
+          "start_ms": 4360,
+          "end_ms": 4780
+        },
+        {
+          "word": "at",
+          "start_ms": 4780,
+          "end_ms": 5100
+        },
+        {
+          "word": "Eminönü",
+          "start_ms": 5100,
+          "end_ms": 5620
+        },
+        {
+          "word": "pier",
+          "start_ms": 5620,
+          "end_ms": 5840
+        },
+        {
+          "word": "in",
+          "start_ms": 5840,
+          "end_ms": 6060
+        },
+        {
+          "word": "Istanbul,",
+          "start_ms": 6060,
+          "end_ms": 6520
+        },
+        {
+          "word": "buy",
+          "start_ms": 7460,
+          "end_ms": 7520
+        },
+        {
+          "word": "a",
+          "start_ms": 7520,
+          "end_ms": 7660
+        },
+        {
+          "word": "steaming",
+          "start_ms": 7660,
+          "end_ms": 8320
+        },
+        {
+          "word": "glass",
+          "start_ms": 8320,
+          "end_ms": 8760
+        },
+        {
+          "word": "of",
+          "start_ms": 8760,
+          "end_ms": 9060
+        },
+        {
+          "word": "tulip-shaped",
+          "start_ms": 9060,
+          "end_ms": 9660
+        },
+        {
+          "word": "tea,",
+          "start_ms": 9660,
+          "end_ms": 10300
+        },
+        {
+          "word": "and",
+          "start_ms": 10300,
+          "end_ms": 10380
+        },
+        {
+          "word": "watch",
+          "start_ms": 10380,
+          "end_ms": 11100
+        },
+        {
+          "word": "the",
+          "start_ms": 11100,
+          "end_ms": 11440
+        },
+        {
+          "word": "shoreline",
+          "start_ms": 11440,
+          "end_ms": 11880
+        },
+        {
+          "word": "pull",
+          "start_ms": 11880,
+          "end_ms": 12120
+        },
+        {
+          "word": "away.",
+          "start_ms": 12120,
+          "end_ms": 12440
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Twenty minutes later, you step ashore on the opposite bank—still in the very same city, yet officially on a completely different continent.",
+      "start_ms": 13460,
+      "end_ms": 22020,
+      "words": [
+        {
+          "word": "Twenty",
+          "start_ms": 13460,
+          "end_ms": 13560
+        },
+        {
+          "word": "minutes",
+          "start_ms": 13560,
+          "end_ms": 13900
+        },
+        {
+          "word": "later,",
+          "start_ms": 13900,
+          "end_ms": 14520
+        },
+        {
+          "word": "you",
+          "start_ms": 14680,
+          "end_ms": 14780
+        },
+        {
+          "word": "step",
+          "start_ms": 14780,
+          "end_ms": 15040
+        },
+        {
+          "word": "ashore",
+          "start_ms": 15040,
+          "end_ms": 15280
+        },
+        {
+          "word": "on",
+          "start_ms": 15280,
+          "end_ms": 15620
+        },
+        {
+          "word": "the",
+          "start_ms": 15620,
+          "end_ms": 15740
+        },
+        {
+          "word": "opposite",
+          "start_ms": 15740,
+          "end_ms": 16020
+        },
+        {
+          "word": "bank—still",
+          "start_ms": 16040,
+          "end_ms": 17420
+        },
+        {
+          "word": "in",
+          "start_ms": 17420,
+          "end_ms": 17920
+        },
+        {
+          "word": "the",
+          "start_ms": 17920,
+          "end_ms": 18040
+        },
+        {
+          "word": "very",
+          "start_ms": 18040,
+          "end_ms": 18380
+        },
+        {
+          "word": "same",
+          "start_ms": 18380,
+          "end_ms": 18620
+        },
+        {
+          "word": "city,",
+          "start_ms": 18620,
+          "end_ms": 19120
+        },
+        {
+          "word": "yet",
+          "start_ms": 19140,
+          "end_ms": 19160
+        },
+        {
+          "word": "officially",
+          "start_ms": 19140,
+          "end_ms": 19880
+        },
+        {
+          "word": "on",
+          "start_ms": 19880,
+          "end_ms": 20280
+        },
+        {
+          "word": "a",
+          "start_ms": 20280,
+          "end_ms": 20360
+        },
+        {
+          "word": "completely",
+          "start_ms": 20360,
+          "end_ms": 20900
+        },
+        {
+          "word": "different",
+          "start_ms": 20900,
+          "end_ms": 21600
+        },
+        {
+          "word": "continent.",
+          "start_ms": 21600,
+          "end_ms": 22020
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "That remarkable twenty-minute crossing glides over the Bosphorus, a narrow, deep strait slicing straight through Istanbul.",
+      "start_ms": 23460,
+      "end_ms": 31140,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 23460,
+          "end_ms": 23580
+        },
+        {
+          "word": "remarkable",
+          "start_ms": 23580,
+          "end_ms": 23840
+        },
+        {
+          "word": "twenty-minute",
+          "start_ms": 23840,
+          "end_ms": 24580
+        },
+        {
+          "word": "crossing",
+          "start_ms": 24580,
+          "end_ms": 24820
+        },
+        {
+          "word": "glides",
+          "start_ms": 24820,
+          "end_ms": 25800
+        },
+        {
+          "word": "over",
+          "start_ms": 25800,
+          "end_ms": 26060
+        },
+        {
+          "word": "the",
+          "start_ms": 26060,
+          "end_ms": 26160
+        },
+        {
+          "word": "Bosphorus,",
+          "start_ms": 26160,
+          "end_ms": 26420
+        },
+        {
+          "word": "a",
+          "start_ms": 27200,
+          "end_ms": 27300
+        },
+        {
+          "word": "narrow,",
+          "start_ms": 27300,
+          "end_ms": 28180
+        },
+        {
+          "word": "deep",
+          "start_ms": 28180,
+          "end_ms": 28320
+        },
+        {
+          "word": "strait",
+          "start_ms": 28320,
+          "end_ms": 28760
+        },
+        {
+          "word": "slicing",
+          "start_ms": 28760,
+          "end_ms": 29380
+        },
+        {
+          "word": "straight",
+          "start_ms": 29380,
+          "end_ms": 29760
+        },
+        {
+          "word": "through",
+          "start_ms": 29860,
+          "end_ms": 30040
+        },
+        {
+          "word": "Istanbul.",
+          "start_ms": 30040,
+          "end_ms": 31140
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "To the west lies Europe; to the east lies Asia.",
+      "start_ms": 31460,
+      "end_ms": 34700,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 31460,
+          "end_ms": 31480
+        },
+        {
+          "word": "the",
+          "start_ms": 31460,
+          "end_ms": 31580
+        },
+        {
+          "word": "west",
+          "start_ms": 31580,
+          "end_ms": 31860
+        },
+        {
+          "word": "lies",
+          "start_ms": 31860,
+          "end_ms": 32260
+        },
+        {
+          "word": "Europe;",
+          "start_ms": 32260,
+          "end_ms": 33180
+        },
+        {
+          "word": "to",
+          "start_ms": 33180,
+          "end_ms": 33240
+        },
+        {
+          "word": "the",
+          "start_ms": 33240,
+          "end_ms": 33340
+        },
+        {
+          "word": "east",
+          "start_ms": 33340,
+          "end_ms": 33680
+        },
+        {
+          "word": "lies",
+          "start_ms": 33900,
+          "end_ms": 34000
+        },
+        {
+          "word": "Asia.",
+          "start_ms": 34000,
+          "end_ms": 34700
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Few cities on Earth straddle two continents so effortlessly that thousands of office workers commute from Asia to Europe every morning before breakfast.",
+      "start_ms": 35380,
+      "end_ms": 44140,
+      "words": [
+        {
+          "word": "Few",
+          "start_ms": 35380,
+          "end_ms": 35460
+        },
+        {
+          "word": "cities",
+          "start_ms": 35460,
+          "end_ms": 35940
+        },
+        {
+          "word": "on",
+          "start_ms": 35940,
+          "end_ms": 36120
+        },
+        {
+          "word": "Earth",
+          "start_ms": 36120,
+          "end_ms": 36340
+        },
+        {
+          "word": "straddle",
+          "start_ms": 36340,
+          "end_ms": 36760
+        },
+        {
+          "word": "two",
+          "start_ms": 36760,
+          "end_ms": 37040
+        },
+        {
+          "word": "continents",
+          "start_ms": 37040,
+          "end_ms": 37480
+        },
+        {
+          "word": "so",
+          "start_ms": 37480,
+          "end_ms": 38000
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 38000,
+          "end_ms": 38700
+        },
+        {
+          "word": "that",
+          "start_ms": 38700,
+          "end_ms": 39100
+        },
+        {
+          "word": "thousands",
+          "start_ms": 39100,
+          "end_ms": 39840
+        },
+        {
+          "word": "of",
+          "start_ms": 39840,
+          "end_ms": 40140
+        },
+        {
+          "word": "office",
+          "start_ms": 40140,
+          "end_ms": 40420
+        },
+        {
+          "word": "workers",
+          "start_ms": 40440,
+          "end_ms": 40720
+        },
+        {
+          "word": "commute",
+          "start_ms": 40720,
+          "end_ms": 41100
+        },
+        {
+          "word": "from",
+          "start_ms": 41100,
+          "end_ms": 41360
+        },
+        {
+          "word": "Asia",
+          "start_ms": 41360,
+          "end_ms": 41640
+        },
+        {
+          "word": "to",
+          "start_ms": 41640,
+          "end_ms": 41920
+        },
+        {
+          "word": "Europe",
+          "start_ms": 41960,
+          "end_ms": 42200
+        },
+        {
+          "word": "every",
+          "start_ms": 42200,
+          "end_ms": 42700
+        },
+        {
+          "word": "morning",
+          "start_ms": 42700,
+          "end_ms": 43220
+        },
+        {
+          "word": "before",
+          "start_ms": 43220,
+          "end_ms": 43580
+        },
+        {
+          "word": "breakfast.",
+          "start_ms": 43580,
+          "end_ms": 44140
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Even on a routine weekday, a student might grab breakfast on the Asian shore, attend morning lectures on the European side, and ride the ferry back home before sunset.",
+      "start_ms": 44980,
+      "end_ms": 53640,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 44980,
+          "end_ms": 45080
+        },
+        {
+          "word": "on",
+          "start_ms": 45080,
+          "end_ms": 45300
+        },
+        {
+          "word": "a",
+          "start_ms": 45300,
+          "end_ms": 45380
+        },
+        {
+          "word": "routine",
+          "start_ms": 45380,
+          "end_ms": 45600
+        },
+        {
+          "word": "weekday,",
+          "start_ms": 45600,
+          "end_ms": 46150
+        },
+        {
+          "word": "a",
+          "start_ms": 46820,
+          "end_ms": 46840
+        },
+        {
+          "word": "student",
+          "start_ms": 46820,
+          "end_ms": 47040
+        },
+        {
+          "word": "might",
+          "start_ms": 47040,
+          "end_ms": 47300
+        },
+        {
+          "word": "grab",
+          "start_ms": 47300,
+          "end_ms": 47540
+        },
+        {
+          "word": "breakfast",
+          "start_ms": 47540,
+          "end_ms": 47940
+        },
+        {
+          "word": "on",
+          "start_ms": 47940,
+          "end_ms": 48120
+        },
+        {
+          "word": "the",
+          "start_ms": 48120,
+          "end_ms": 48200
+        },
+        {
+          "word": "Asian",
+          "start_ms": 48200,
+          "end_ms": 48420
+        },
+        {
+          "word": "shore,",
+          "start_ms": 48420,
+          "end_ms": 48960
+        },
+        {
+          "word": "attend",
+          "start_ms": 49260,
+          "end_ms": 49400
+        },
+        {
+          "word": "morning",
+          "start_ms": 49400,
+          "end_ms": 49700
+        },
+        {
+          "word": "lectures",
+          "start_ms": 49700,
+          "end_ms": 50100
+        },
+        {
+          "word": "on",
+          "start_ms": 50120,
+          "end_ms": 50360
+        },
+        {
+          "word": "the",
+          "start_ms": 50360,
+          "end_ms": 50460
+        },
+        {
+          "word": "European",
+          "start_ms": 50460,
+          "end_ms": 50620
+        },
+        {
+          "word": "side,",
+          "start_ms": 50620,
+          "end_ms": 51220
+        },
+        {
+          "word": "and",
+          "start_ms": 51660,
+          "end_ms": 51760
+        },
+        {
+          "word": "ride",
+          "start_ms": 51760,
+          "end_ms": 52040
+        },
+        {
+          "word": "the",
+          "start_ms": 52040,
+          "end_ms": 52260
+        },
+        {
+          "word": "ferry",
+          "start_ms": 52260,
+          "end_ms": 52460
+        },
+        {
+          "word": "back",
+          "start_ms": 52460,
+          "end_ms": 52780
+        },
+        {
+          "word": "home",
+          "start_ms": 52780,
+          "end_ms": 53040
+        },
+        {
+          "word": "before",
+          "start_ms": 53040,
+          "end_ms": 53300
+        },
+        {
+          "word": "sunset.",
+          "start_ms": 53300,
+          "end_ms": 53640
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Yet the Bosphorus does more than link two landmasses by bridge, tunnel, and ferry.",
+      "start_ms": 55040,
+      "end_ms": 62000,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 55040,
+          "end_ms": 55240
+        },
+        {
+          "word": "the",
+          "start_ms": 55240,
+          "end_ms": 55480
+        },
+        {
+          "word": "Bosphorus",
+          "start_ms": 55480,
+          "end_ms": 56040
+        },
+        {
+          "word": "does",
+          "start_ms": 56040,
+          "end_ms": 56360
+        },
+        {
+          "word": "more",
+          "start_ms": 56360,
+          "end_ms": 56960
+        },
+        {
+          "word": "than",
+          "start_ms": 56960,
+          "end_ms": 57400
+        },
+        {
+          "word": "link",
+          "start_ms": 57400,
+          "end_ms": 57940
+        },
+        {
+          "word": "two",
+          "start_ms": 58260,
+          "end_ms": 58360
+        },
+        {
+          "word": "landmasses",
+          "start_ms": 58360,
+          "end_ms": 59160
+        },
+        {
+          "word": "by",
+          "start_ms": 59160,
+          "end_ms": 59420
+        },
+        {
+          "word": "bridge,",
+          "start_ms": 59420,
+          "end_ms": 59920
+        },
+        {
+          "word": "tunnel,",
+          "start_ms": 60140,
+          "end_ms": 60220
+        },
+        {
+          "word": "and",
+          "start_ms": 60460,
+          "end_ms": 60480
+        },
+        {
+          "word": "ferry.",
+          "start_ms": 60480,
+          "end_ms": 62000
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Look north and south on a map, and you spot its second vital connection: water to water.",
+      "start_ms": 62000,
+      "end_ms": 68260,
+      "words": [
+        {
+          "word": "Look",
+          "start_ms": 62000,
+          "end_ms": 62040
+        },
+        {
+          "word": "north",
+          "start_ms": 62040,
+          "end_ms": 62460
+        },
+        {
+          "word": "and",
+          "start_ms": 62460,
+          "end_ms": 62900
+        },
+        {
+          "word": "south",
+          "start_ms": 62900,
+          "end_ms": 63320
+        },
+        {
+          "word": "on",
+          "start_ms": 63320,
+          "end_ms": 63560
+        },
+        {
+          "word": "a",
+          "start_ms": 63560,
+          "end_ms": 63660
+        },
+        {
+          "word": "map,",
+          "start_ms": 63660,
+          "end_ms": 64340
+        },
+        {
+          "word": "and",
+          "start_ms": 64340,
+          "end_ms": 64360
+        },
+        {
+          "word": "you",
+          "start_ms": 64360,
+          "end_ms": 64560
+        },
+        {
+          "word": "spot",
+          "start_ms": 64560,
+          "end_ms": 64860
+        },
+        {
+          "word": "its",
+          "start_ms": 64860,
+          "end_ms": 65060
+        },
+        {
+          "word": "second",
+          "start_ms": 65060,
+          "end_ms": 65540
+        },
+        {
+          "word": "vital",
+          "start_ms": 65560,
+          "end_ms": 65940
+        },
+        {
+          "word": "connection:",
+          "start_ms": 65940,
+          "end_ms": 67260
+        },
+        {
+          "word": "water",
+          "start_ms": 67320,
+          "end_ms": 67520
+        },
+        {
+          "word": "to",
+          "start_ms": 67520,
+          "end_ms": 67920
+        },
+        {
+          "word": "water.",
+          "start_ms": 67920,
+          "end_ms": 68260
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "This winding thirty-kilometre channel is the sole sea corridor linking the enclosed Black Sea in the north with the Sea of Marmara, which opens onward to the Mediterranean and the world's oceans.",
+      "start_ms": 69480,
+      "end_ms": 81460,
+      "words": [
+        {
+          "word": "This",
+          "start_ms": 69480,
+          "end_ms": 69540
+        },
+        {
+          "word": "winding",
+          "start_ms": 69540,
+          "end_ms": 70000
+        },
+        {
+          "word": "thirty-kilometre",
+          "start_ms": 70000,
+          "end_ms": 71280
+        },
+        {
+          "word": "channel",
+          "start_ms": 71280,
+          "end_ms": 71620
+        },
+        {
+          "word": "is",
+          "start_ms": 71620,
+          "end_ms": 72120
+        },
+        {
+          "word": "the",
+          "start_ms": 72120,
+          "end_ms": 72280
+        },
+        {
+          "word": "sole",
+          "start_ms": 72280,
+          "end_ms": 72580
+        },
+        {
+          "word": "sea",
+          "start_ms": 72580,
+          "end_ms": 73060
+        },
+        {
+          "word": "corridor",
+          "start_ms": 73060,
+          "end_ms": 73440
+        },
+        {
+          "word": "linking",
+          "start_ms": 73440,
+          "end_ms": 73880
+        },
+        {
+          "word": "the",
+          "start_ms": 73880,
+          "end_ms": 74200
+        },
+        {
+          "word": "enclosed",
+          "start_ms": 74200,
+          "end_ms": 74560
+        },
+        {
+          "word": "Black",
+          "start_ms": 74560,
+          "end_ms": 75020
+        },
+        {
+          "word": "Sea",
+          "start_ms": 75020,
+          "end_ms": 75320
+        },
+        {
+          "word": "in",
+          "start_ms": 75320,
+          "end_ms": 75460
+        },
+        {
+          "word": "the",
+          "start_ms": 75460,
+          "end_ms": 75540
+        },
+        {
+          "word": "north",
+          "start_ms": 75540,
+          "end_ms": 75820
+        },
+        {
+          "word": "with",
+          "start_ms": 75820,
+          "end_ms": 76380
+        },
+        {
+          "word": "the",
+          "start_ms": 76380,
+          "end_ms": 76520
+        },
+        {
+          "word": "Sea",
+          "start_ms": 76520,
+          "end_ms": 76800
+        },
+        {
+          "word": "of",
+          "start_ms": 76800,
+          "end_ms": 76960
+        },
+        {
+          "word": "Marmara,",
+          "start_ms": 76960,
+          "end_ms": 77480
+        },
+        {
+          "word": "which",
+          "start_ms": 78060,
+          "end_ms": 78180
+        },
+        {
+          "word": "opens",
+          "start_ms": 78180,
+          "end_ms": 78660
+        },
+        {
+          "word": "onward",
+          "start_ms": 78660,
+          "end_ms": 79080
+        },
+        {
+          "word": "to",
+          "start_ms": 79080,
+          "end_ms": 79440
+        },
+        {
+          "word": "the",
+          "start_ms": 79440,
+          "end_ms": 79520
+        },
+        {
+          "word": "Mediterranean",
+          "start_ms": 79520,
+          "end_ms": 79880
+        },
+        {
+          "word": "and",
+          "start_ms": 79880,
+          "end_ms": 80700
+        },
+        {
+          "word": "the",
+          "start_ms": 80700,
+          "end_ms": 80800
+        },
+        {
+          "word": "world's",
+          "start_ms": 80800,
+          "end_ms": 81160
+        },
+        {
+          "word": "oceans.",
+          "start_ms": 81160,
+          "end_ms": 81460
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Watch the strait from a hillside café for half an hour, and that double role plays out right before your eyes.",
+      "start_ms": 82840,
+      "end_ms": 89700,
+      "words": [
+        {
+          "word": "Watch",
+          "start_ms": 82840,
+          "end_ms": 83080
+        },
+        {
+          "word": "the",
+          "start_ms": 83080,
+          "end_ms": 83300
+        },
+        {
+          "word": "strait",
+          "start_ms": 83300,
+          "end_ms": 83680
+        },
+        {
+          "word": "from",
+          "start_ms": 83680,
+          "end_ms": 83820
+        },
+        {
+          "word": "a",
+          "start_ms": 83820,
+          "end_ms": 83960
+        },
+        {
+          "word": "hillside",
+          "start_ms": 83960,
+          "end_ms": 84480
+        },
+        {
+          "word": "café",
+          "start_ms": 84480,
+          "end_ms": 84680
+        },
+        {
+          "word": "for",
+          "start_ms": 84680,
+          "end_ms": 85140
+        },
+        {
+          "word": "half",
+          "start_ms": 85140,
+          "end_ms": 85460
+        },
+        {
+          "word": "an",
+          "start_ms": 85460,
+          "end_ms": 85640
+        },
+        {
+          "word": "hour,",
+          "start_ms": 85640,
+          "end_ms": 85840
+        },
+        {
+          "word": "and",
+          "start_ms": 85840,
+          "end_ms": 86380
+        },
+        {
+          "word": "that",
+          "start_ms": 86380,
+          "end_ms": 86560
+        },
+        {
+          "word": "double",
+          "start_ms": 86560,
+          "end_ms": 86940
+        },
+        {
+          "word": "role",
+          "start_ms": 86940,
+          "end_ms": 87300
+        },
+        {
+          "word": "plays",
+          "start_ms": 87300,
+          "end_ms": 87760
+        },
+        {
+          "word": "out",
+          "start_ms": 87760,
+          "end_ms": 88000
+        },
+        {
+          "word": "right",
+          "start_ms": 88000,
+          "end_ms": 88340
+        },
+        {
+          "word": "before",
+          "start_ms": 88340,
+          "end_ms": 88600
+        },
+        {
+          "word": "your",
+          "start_ms": 88620,
+          "end_ms": 88800
+        },
+        {
+          "word": "eyes.",
+          "start_ms": 88800,
+          "end_ms": 89700
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Huge container ships and oil tankers steam steadily north and south between distant seas, while darting ferries criss-cross east and west between European and Asian neighbourhoods, with seagulls wheeling in their wake.",
+      "start_ms": 89860,
+      "end_ms": 102240,
+      "words": [
+        {
+          "word": "Huge",
+          "start_ms": 89860,
+          "end_ms": 90060
+        },
+        {
+          "word": "container",
+          "start_ms": 90060,
+          "end_ms": 90520
+        },
+        {
+          "word": "ships",
+          "start_ms": 90560,
+          "end_ms": 91020
+        },
+        {
+          "word": "and",
+          "start_ms": 91020,
+          "end_ms": 91200
+        },
+        {
+          "word": "oil",
+          "start_ms": 91200,
+          "end_ms": 91420
+        },
+        {
+          "word": "tankers",
+          "start_ms": 91420,
+          "end_ms": 91960
+        },
+        {
+          "word": "steam",
+          "start_ms": 92300,
+          "end_ms": 92400
+        },
+        {
+          "word": "steadily",
+          "start_ms": 92400,
+          "end_ms": 92940
+        },
+        {
+          "word": "north",
+          "start_ms": 92940,
+          "end_ms": 93320
+        },
+        {
+          "word": "and",
+          "start_ms": 93320,
+          "end_ms": 93520
+        },
+        {
+          "word": "south",
+          "start_ms": 93520,
+          "end_ms": 93740
+        },
+        {
+          "word": "between",
+          "start_ms": 93740,
+          "end_ms": 94100
+        },
+        {
+          "word": "distant",
+          "start_ms": 94100,
+          "end_ms": 94420
+        },
+        {
+          "word": "seas,",
+          "start_ms": 94420,
+          "end_ms": 95040
+        },
+        {
+          "word": "while",
+          "start_ms": 95440,
+          "end_ms": 95500
+        },
+        {
+          "word": "darting",
+          "start_ms": 95500,
+          "end_ms": 96100
+        },
+        {
+          "word": "ferries",
+          "start_ms": 96100,
+          "end_ms": 96520
+        },
+        {
+          "word": "criss-cross",
+          "start_ms": 96720,
+          "end_ms": 97140
+        },
+        {
+          "word": "east",
+          "start_ms": 97140,
+          "end_ms": 97480
+        },
+        {
+          "word": "and",
+          "start_ms": 97480,
+          "end_ms": 97780
+        },
+        {
+          "word": "west",
+          "start_ms": 97780,
+          "end_ms": 97980
+        },
+        {
+          "word": "between",
+          "start_ms": 98440,
+          "end_ms": 98540
+        },
+        {
+          "word": "European",
+          "start_ms": 98540,
+          "end_ms": 98920
+        },
+        {
+          "word": "and",
+          "start_ms": 98920,
+          "end_ms": 99340
+        },
+        {
+          "word": "Asian",
+          "start_ms": 99340,
+          "end_ms": 99700
+        },
+        {
+          "word": "neighbourhoods,",
+          "start_ms": 99700,
+          "end_ms": 100120
+        },
+        {
+          "word": "with",
+          "start_ms": 100600,
+          "end_ms": 100700
+        },
+        {
+          "word": "seagulls",
+          "start_ms": 100700,
+          "end_ms": 101260
+        },
+        {
+          "word": "wheeling",
+          "start_ms": 101380,
+          "end_ms": 101800
+        },
+        {
+          "word": "in",
+          "start_ms": 101800,
+          "end_ms": 101880
+        },
+        {
+          "word": "their",
+          "start_ms": 101880,
+          "end_ms": 102040
+        },
+        {
+          "word": "wake.",
+          "start_ms": 102040,
+          "end_ms": 102240
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Because this crossroads controlled both overland routes and sea trade, empires fought for centuries to hold it—first as Greek Byzantium, then as Roman and Byzantine Constantinople, and later as the Ottoman capital.",
+      "start_ms": 103600,
+      "end_ms": 116420,
+      "words": [
+        {
+          "word": "Because",
+          "start_ms": 103600,
+          "end_ms": 103840
+        },
+        {
+          "word": "this",
+          "start_ms": 103840,
+          "end_ms": 104060
+        },
+        {
+          "word": "crossroads",
+          "start_ms": 104060,
+          "end_ms": 104620
+        },
+        {
+          "word": "controlled",
+          "start_ms": 104620,
+          "end_ms": 105040
+        },
+        {
+          "word": "both",
+          "start_ms": 105060,
+          "end_ms": 105360
+        },
+        {
+          "word": "overland",
+          "start_ms": 105360,
+          "end_ms": 105880
+        },
+        {
+          "word": "routes",
+          "start_ms": 105880,
+          "end_ms": 106120
+        },
+        {
+          "word": "and",
+          "start_ms": 106120,
+          "end_ms": 106360
+        },
+        {
+          "word": "sea",
+          "start_ms": 106360,
+          "end_ms": 106560
+        },
+        {
+          "word": "trade,",
+          "start_ms": 106560,
+          "end_ms": 107020
+        },
+        {
+          "word": "empires",
+          "start_ms": 107460,
+          "end_ms": 107900
+        },
+        {
+          "word": "fought",
+          "start_ms": 107900,
+          "end_ms": 108260
+        },
+        {
+          "word": "for",
+          "start_ms": 108260,
+          "end_ms": 108540
+        },
+        {
+          "word": "centuries",
+          "start_ms": 108540,
+          "end_ms": 108920
+        },
+        {
+          "word": "to",
+          "start_ms": 108920,
+          "end_ms": 109400
+        },
+        {
+          "word": "hold",
+          "start_ms": 109400,
+          "end_ms": 109560
+        },
+        {
+          "word": "it—first",
+          "start_ms": 109560,
+          "end_ms": 110320
+        },
+        {
+          "word": "as",
+          "start_ms": 110320,
+          "end_ms": 110520
+        },
+        {
+          "word": "Greek",
+          "start_ms": 110520,
+          "end_ms": 110760
+        },
+        {
+          "word": "Byzantium,",
+          "start_ms": 110760,
+          "end_ms": 111620
+        },
+        {
+          "word": "then",
+          "start_ms": 111880,
+          "end_ms": 111980
+        },
+        {
+          "word": "as",
+          "start_ms": 111980,
+          "end_ms": 112120
+        },
+        {
+          "word": "Roman",
+          "start_ms": 112120,
+          "end_ms": 112400
+        },
+        {
+          "word": "and",
+          "start_ms": 112400,
+          "end_ms": 112660
+        },
+        {
+          "word": "Byzantine",
+          "start_ms": 112660,
+          "end_ms": 112940
+        },
+        {
+          "word": "Constantinople,",
+          "start_ms": 112940,
+          "end_ms": 113640
+        },
+        {
+          "word": "and",
+          "start_ms": 114680,
+          "end_ms": 114780
+        },
+        {
+          "word": "later",
+          "start_ms": 114780,
+          "end_ms": 115060
+        },
+        {
+          "word": "as",
+          "start_ms": 115060,
+          "end_ms": 115440
+        },
+        {
+          "word": "the",
+          "start_ms": 115440,
+          "end_ms": 115560
+        },
+        {
+          "word": "Ottoman",
+          "start_ms": 115660,
+          "end_ms": 115860
+        },
+        {
+          "word": "capital.",
+          "start_ms": 115860,
+          "end_ms": 116420
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Each era left its mark along the hills overlooking the water: Roman aqueducts, Byzantine domes, Ottoman mosques, and modern suspension bridges.",
+      "start_ms": 117520,
+      "end_ms": 126330,
+      "words": [
+        {
+          "word": "Each",
+          "start_ms": 117520,
+          "end_ms": 117720
+        },
+        {
+          "word": "era",
+          "start_ms": 117940,
+          "end_ms": 118040
+        },
+        {
+          "word": "left",
+          "start_ms": 118100,
+          "end_ms": 118400
+        },
+        {
+          "word": "its",
+          "start_ms": 118400,
+          "end_ms": 118620
+        },
+        {
+          "word": "mark",
+          "start_ms": 118700,
+          "end_ms": 118820
+        },
+        {
+          "word": "along",
+          "start_ms": 118820,
+          "end_ms": 119120
+        },
+        {
+          "word": "the",
+          "start_ms": 119120,
+          "end_ms": 119280
+        },
+        {
+          "word": "hills",
+          "start_ms": 119280,
+          "end_ms": 119560
+        },
+        {
+          "word": "overlooking",
+          "start_ms": 119560,
+          "end_ms": 119940
+        },
+        {
+          "word": "the",
+          "start_ms": 119940,
+          "end_ms": 120240
+        },
+        {
+          "word": "water:",
+          "start_ms": 120240,
+          "end_ms": 121280
+        },
+        {
+          "word": "Roman",
+          "start_ms": 121280,
+          "end_ms": 121300
+        },
+        {
+          "word": "aqueducts,",
+          "start_ms": 121300,
+          "end_ms": 121960
+        },
+        {
+          "word": "Byzantine",
+          "start_ms": 122360,
+          "end_ms": 122620
+        },
+        {
+          "word": "domes,",
+          "start_ms": 122620,
+          "end_ms": 123760
+        },
+        {
+          "word": "Ottoman",
+          "start_ms": 123760,
+          "end_ms": 123940
+        },
+        {
+          "word": "mosques,",
+          "start_ms": 123940,
+          "end_ms": 124420
+        },
+        {
+          "word": "and",
+          "start_ms": 124760,
+          "end_ms": 124820
+        },
+        {
+          "word": "modern",
+          "start_ms": 124820,
+          "end_ms": 125140
+        },
+        {
+          "word": "suspension",
+          "start_ms": 125140,
+          "end_ms": 125480
+        },
+        {
+          "word": "bridges.",
+          "start_ms": 125480,
+          "end_ms": 126330
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Step off the ferry on the Asian side as evening lamps flicker across the water, and the answer feels plain: Istanbul is not merely a city sitting on a border.",
+      "start_ms": 127240,
+      "end_ms": 138150,
+      "words": [
+        {
+          "word": "Step",
+          "start_ms": 127240,
+          "end_ms": 127260
+        },
+        {
+          "word": "off",
+          "start_ms": 127260,
+          "end_ms": 127440
+        },
+        {
+          "word": "the",
+          "start_ms": 127440,
+          "end_ms": 127600
+        },
+        {
+          "word": "ferry",
+          "start_ms": 127600,
+          "end_ms": 127840
+        },
+        {
+          "word": "on",
+          "start_ms": 127840,
+          "end_ms": 128180
+        },
+        {
+          "word": "the",
+          "start_ms": 128180,
+          "end_ms": 128280
+        },
+        {
+          "word": "Asian",
+          "start_ms": 128280,
+          "end_ms": 128540
+        },
+        {
+          "word": "side",
+          "start_ms": 128540,
+          "end_ms": 128980
+        },
+        {
+          "word": "as",
+          "start_ms": 128980,
+          "end_ms": 129300
+        },
+        {
+          "word": "evening",
+          "start_ms": 129300,
+          "end_ms": 129680
+        },
+        {
+          "word": "lamps",
+          "start_ms": 129680,
+          "end_ms": 130100
+        },
+        {
+          "word": "flicker",
+          "start_ms": 130100,
+          "end_ms": 130640
+        },
+        {
+          "word": "across",
+          "start_ms": 130660,
+          "end_ms": 131040
+        },
+        {
+          "word": "the",
+          "start_ms": 131040,
+          "end_ms": 131240
+        },
+        {
+          "word": "water,",
+          "start_ms": 131240,
+          "end_ms": 131700
+        },
+        {
+          "word": "and",
+          "start_ms": 132180,
+          "end_ms": 132280
+        },
+        {
+          "word": "the",
+          "start_ms": 132280,
+          "end_ms": 132400
+        },
+        {
+          "word": "answer",
+          "start_ms": 132400,
+          "end_ms": 132620
+        },
+        {
+          "word": "feels",
+          "start_ms": 132620,
+          "end_ms": 133000
+        },
+        {
+          "word": "plain:",
+          "start_ms": 133000,
+          "end_ms": 134580
+        },
+        {
+          "word": "Istanbul",
+          "start_ms": 134580,
+          "end_ms": 134600
+        },
+        {
+          "word": "is",
+          "start_ms": 134580,
+          "end_ms": 135040
+        },
+        {
+          "word": "not",
+          "start_ms": 135040,
+          "end_ms": 135280
+        },
+        {
+          "word": "merely",
+          "start_ms": 135280,
+          "end_ms": 135700
+        },
+        {
+          "word": "a",
+          "start_ms": 135700,
+          "end_ms": 136000
+        },
+        {
+          "word": "city",
+          "start_ms": 136000,
+          "end_ms": 136380
+        },
+        {
+          "word": "sitting",
+          "start_ms": 136380,
+          "end_ms": 136760
+        },
+        {
+          "word": "on",
+          "start_ms": 136760,
+          "end_ms": 137120
+        },
+        {
+          "word": "a",
+          "start_ms": 137120,
+          "end_ms": 137200
+        },
+        {
+          "word": "border.",
+          "start_ms": 137200,
+          "end_ms": 138150
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "It is a living hinge—connecting continents, seas, and centuries in one unforgettable view.",
+      "start_ms": 138680,
+      "end_ms": 146610,
+      "words": [
+        {
+          "word": "It",
+          "start_ms": 138680,
+          "end_ms": 138740
+        },
+        {
+          "word": "is",
+          "start_ms": 138740,
+          "end_ms": 138900
+        },
+        {
+          "word": "a",
+          "start_ms": 138900,
+          "end_ms": 139220
+        },
+        {
+          "word": "living",
+          "start_ms": 139220,
+          "end_ms": 139700
+        },
+        {
+          "word": "hinge—connecting",
+          "start_ms": 139700,
+          "end_ms": 141480
+        },
+        {
+          "word": "continents,",
+          "start_ms": 141480,
+          "end_ms": 142100
+        },
+        {
+          "word": "seas,",
+          "start_ms": 142720,
+          "end_ms": 143220
+        },
+        {
+          "word": "and",
+          "start_ms": 143560,
+          "end_ms": 143620
+        },
+        {
+          "word": "centuries",
+          "start_ms": 143620,
+          "end_ms": 144080
+        },
+        {
+          "word": "in",
+          "start_ms": 144080,
+          "end_ms": 144620
+        },
+        {
+          "word": "one",
+          "start_ms": 144620,
+          "end_ms": 144980
+        },
+        {
+          "word": "unforgettable",
+          "start_ms": 144980,
+          "end_ms": 145860
+        },
+        {
+          "word": "view.",
+          "start_ms": 145860,
+          "end_ms": 146610
+        }
+      ]
+    }
+  ]
+}

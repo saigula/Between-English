@@ -1,0 +1,4331 @@
+{
+  "article_id": "C01-21",
+  "voice_name": "Charon",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "e9fda6cbcf52257006b434299fea3b3ad2d1b6870dea5f63b41b87be09a0f676",
+  "duration_ms": 334060,
+  "input_lufs": -18.17,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 35,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Did Zheng He's Fleets Sail?",
+      "start_ms": 100,
+      "end_ms": 1820,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 100,
+          "end_ms": 280
+        },
+        {
+          "word": "Did",
+          "start_ms": 280,
+          "end_ms": 520
+        },
+        {
+          "word": "Zheng",
+          "start_ms": 520,
+          "end_ms": 700
+        },
+        {
+          "word": "He's",
+          "start_ms": 700,
+          "end_ms": 1120
+        },
+        {
+          "word": "Fleets",
+          "start_ms": 1120,
+          "end_ms": 1480
+        },
+        {
+          "word": "Sail?",
+          "start_ms": 1480,
+          "end_ms": 1820
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Nearly a century before Christopher Columbus crossed the Atlantic with three modest ships, a far larger fleet sailed out of eastern China.",
+      "start_ms": 3800,
+      "end_ms": 10740,
+      "words": [
+        {
+          "word": "Nearly",
+          "start_ms": 3800,
+          "end_ms": 3860
+        },
+        {
+          "word": "a",
+          "start_ms": 3860,
+          "end_ms": 4080
+        },
+        {
+          "word": "century",
+          "start_ms": 4300,
+          "end_ms": 4400
+        },
+        {
+          "word": "before",
+          "start_ms": 4580,
+          "end_ms": 4680
+        },
+        {
+          "word": "Christopher",
+          "start_ms": 4680,
+          "end_ms": 5080
+        },
+        {
+          "word": "Columbus",
+          "start_ms": 5080,
+          "end_ms": 5500
+        },
+        {
+          "word": "crossed",
+          "start_ms": 5500,
+          "end_ms": 5840
+        },
+        {
+          "word": "the",
+          "start_ms": 5840,
+          "end_ms": 6080
+        },
+        {
+          "word": "Atlantic",
+          "start_ms": 6080,
+          "end_ms": 6380
+        },
+        {
+          "word": "with",
+          "start_ms": 6380,
+          "end_ms": 6620
+        },
+        {
+          "word": "three",
+          "start_ms": 6620,
+          "end_ms": 7020
+        },
+        {
+          "word": "modest",
+          "start_ms": 7020,
+          "end_ms": 7440
+        },
+        {
+          "word": "ships,",
+          "start_ms": 7440,
+          "end_ms": 7980
+        },
+        {
+          "word": "a",
+          "start_ms": 8600,
+          "end_ms": 8620
+        },
+        {
+          "word": "far",
+          "start_ms": 8680,
+          "end_ms": 8780
+        },
+        {
+          "word": "larger",
+          "start_ms": 8780,
+          "end_ms": 9220
+        },
+        {
+          "word": "fleet",
+          "start_ms": 9220,
+          "end_ms": 9460
+        },
+        {
+          "word": "sailed",
+          "start_ms": 9460,
+          "end_ms": 9720
+        },
+        {
+          "word": "out",
+          "start_ms": 9720,
+          "end_ms": 9940
+        },
+        {
+          "word": "of",
+          "start_ms": 9940,
+          "end_ms": 10020
+        },
+        {
+          "word": "eastern",
+          "start_ms": 10020,
+          "end_ms": 10240
+        },
+        {
+          "word": "China.",
+          "start_ms": 10240,
+          "end_ms": 10740
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Between 1405 and 1433, the Ming dynasty admiral Zheng He led seven epic voyages across the South China Sea and the Indian Ocean—reaching Southeast Asia, India, Arabia, and the coast of East Africa.",
+      "start_ms": 11540,
+      "end_ms": 25040,
+      "words": [
+        {
+          "word": "Between",
+          "start_ms": 11540,
+          "end_ms": 11720
+        },
+        {
+          "word": "1405",
+          "start_ms": 11720,
+          "end_ms": 12360
+        },
+        {
+          "word": "and",
+          "start_ms": 12360,
+          "end_ms": 12840
+        },
+        {
+          "word": "1433,",
+          "start_ms": 12840,
+          "end_ms": 13940
+        },
+        {
+          "word": "the",
+          "start_ms": 14260,
+          "end_ms": 14360
+        },
+        {
+          "word": "Ming",
+          "start_ms": 14360,
+          "end_ms": 14520
+        },
+        {
+          "word": "dynasty",
+          "start_ms": 14520,
+          "end_ms": 14980
+        },
+        {
+          "word": "admiral",
+          "start_ms": 14980,
+          "end_ms": 15560
+        },
+        {
+          "word": "Zheng",
+          "start_ms": 15560,
+          "end_ms": 15820
+        },
+        {
+          "word": "He",
+          "start_ms": 15820,
+          "end_ms": 16160
+        },
+        {
+          "word": "led",
+          "start_ms": 16160,
+          "end_ms": 16680
+        },
+        {
+          "word": "seven",
+          "start_ms": 16680,
+          "end_ms": 17080
+        },
+        {
+          "word": "epic",
+          "start_ms": 17080,
+          "end_ms": 17440
+        },
+        {
+          "word": "voyages",
+          "start_ms": 17440,
+          "end_ms": 17880
+        },
+        {
+          "word": "across",
+          "start_ms": 17880,
+          "end_ms": 18120
+        },
+        {
+          "word": "the",
+          "start_ms": 18120,
+          "end_ms": 18380
+        },
+        {
+          "word": "South",
+          "start_ms": 18380,
+          "end_ms": 18600
+        },
+        {
+          "word": "China",
+          "start_ms": 18600,
+          "end_ms": 18820
+        },
+        {
+          "word": "Sea",
+          "start_ms": 18820,
+          "end_ms": 19140
+        },
+        {
+          "word": "and",
+          "start_ms": 19140,
+          "end_ms": 19580
+        },
+        {
+          "word": "the",
+          "start_ms": 19580,
+          "end_ms": 19680
+        },
+        {
+          "word": "Indian",
+          "start_ms": 19680,
+          "end_ms": 19780
+        },
+        {
+          "word": "Ocean—reaching",
+          "start_ms": 19780,
+          "end_ms": 20880
+        },
+        {
+          "word": "Southeast",
+          "start_ms": 20880,
+          "end_ms": 21220
+        },
+        {
+          "word": "Asia,",
+          "start_ms": 21220,
+          "end_ms": 21980
+        },
+        {
+          "word": "India,",
+          "start_ms": 22220,
+          "end_ms": 22740
+        },
+        {
+          "word": "Arabia,",
+          "start_ms": 23000,
+          "end_ms": 23780
+        },
+        {
+          "word": "and",
+          "start_ms": 23840,
+          "end_ms": 23860
+        },
+        {
+          "word": "the",
+          "start_ms": 23860,
+          "end_ms": 24000
+        },
+        {
+          "word": "coast",
+          "start_ms": 24000,
+          "end_ms": 24200
+        },
+        {
+          "word": "of",
+          "start_ms": 24200,
+          "end_ms": 24400
+        },
+        {
+          "word": "East",
+          "start_ms": 24440,
+          "end_ms": 24540
+        },
+        {
+          "word": "Africa.",
+          "start_ms": 24540,
+          "end_ms": 25040
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "Even by modern standards, the scale was staggering.",
+      "start_ms": 26560,
+      "end_ms": 29000,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 26560,
+          "end_ms": 26660
+        },
+        {
+          "word": "by",
+          "start_ms": 26660,
+          "end_ms": 26840
+        },
+        {
+          "word": "modern",
+          "start_ms": 26840,
+          "end_ms": 27080
+        },
+        {
+          "word": "standards,",
+          "start_ms": 27080,
+          "end_ms": 27400
+        },
+        {
+          "word": "the",
+          "start_ms": 27400,
+          "end_ms": 27740
+        },
+        {
+          "word": "scale",
+          "start_ms": 27740,
+          "end_ms": 27960
+        },
+        {
+          "word": "was",
+          "start_ms": 27960,
+          "end_ms": 28320
+        },
+        {
+          "word": "staggering.",
+          "start_ms": 28320,
+          "end_ms": 29000
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Historical records describe hundreds of vessels sailing together—massive multi-masted treasure ships paired with swift patrol boats, grain carriers, horse transports, and dedicated fresh-water tankers—carrying more than twenty-seven thousand sailors, soldiers, doctors, translators, and astronomers.",
+      "start_ms": 29680,
+      "end_ms": 48120,
+      "words": [
+        {
+          "word": "Historical",
+          "start_ms": 29680,
+          "end_ms": 29900
+        },
+        {
+          "word": "records",
+          "start_ms": 30000,
+          "end_ms": 30240
+        },
+        {
+          "word": "describe",
+          "start_ms": 30240,
+          "end_ms": 30640
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 30640,
+          "end_ms": 31100
+        },
+        {
+          "word": "of",
+          "start_ms": 31100,
+          "end_ms": 31380
+        },
+        {
+          "word": "vessels",
+          "start_ms": 31380,
+          "end_ms": 31540
+        },
+        {
+          "word": "sailing",
+          "start_ms": 31540,
+          "end_ms": 31920
+        },
+        {
+          "word": "together—massive",
+          "start_ms": 31920,
+          "end_ms": 32870
+        },
+        {
+          "word": "multi-masted",
+          "start_ms": 33000,
+          "end_ms": 34000
+        },
+        {
+          "word": "treasure",
+          "start_ms": 34200,
+          "end_ms": 34300
+        },
+        {
+          "word": "ships",
+          "start_ms": 34300,
+          "end_ms": 34820
+        },
+        {
+          "word": "paired",
+          "start_ms": 35060,
+          "end_ms": 35160
+        },
+        {
+          "word": "with",
+          "start_ms": 35160,
+          "end_ms": 35380
+        },
+        {
+          "word": "swift",
+          "start_ms": 35380,
+          "end_ms": 35780
+        },
+        {
+          "word": "patrol",
+          "start_ms": 36080,
+          "end_ms": 36180
+        },
+        {
+          "word": "boats,",
+          "start_ms": 36180,
+          "end_ms": 36620
+        },
+        {
+          "word": "grain",
+          "start_ms": 36960,
+          "end_ms": 37140
+        },
+        {
+          "word": "carriers,",
+          "start_ms": 37140,
+          "end_ms": 37920
+        },
+        {
+          "word": "horse",
+          "start_ms": 37920,
+          "end_ms": 38020
+        },
+        {
+          "word": "transports,",
+          "start_ms": 38020,
+          "end_ms": 39100
+        },
+        {
+          "word": "and",
+          "start_ms": 39100,
+          "end_ms": 39160
+        },
+        {
+          "word": "dedicated",
+          "start_ms": 39160,
+          "end_ms": 39480
+        },
+        {
+          "word": "fresh-water",
+          "start_ms": 39480,
+          "end_ms": 40140
+        },
+        {
+          "word": "tankers—carrying",
+          "start_ms": 40140,
+          "end_ms": 41340
+        },
+        {
+          "word": "more",
+          "start_ms": 41340,
+          "end_ms": 41480
+        },
+        {
+          "word": "than",
+          "start_ms": 41480,
+          "end_ms": 41660
+        },
+        {
+          "word": "twenty-seven",
+          "start_ms": 41660,
+          "end_ms": 42300
+        },
+        {
+          "word": "thousand",
+          "start_ms": 42300,
+          "end_ms": 42780
+        },
+        {
+          "word": "sailors,",
+          "start_ms": 42780,
+          "end_ms": 43880
+        },
+        {
+          "word": "soldiers,",
+          "start_ms": 43880,
+          "end_ms": 44380
+        },
+        {
+          "word": "doctors,",
+          "start_ms": 44580,
+          "end_ms": 45140
+        },
+        {
+          "word": "translators,",
+          "start_ms": 45280,
+          "end_ms": 45820
+        },
+        {
+          "word": "and",
+          "start_ms": 45820,
+          "end_ms": 45940
+        },
+        {
+          "word": "astronomers.",
+          "start_ms": 45940,
+          "end_ms": 48120
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Running a floating city of that size demanded extraordinary seamanship.",
+      "start_ms": 48120,
+      "end_ms": 51300,
+      "words": [
+        {
+          "word": "Running",
+          "start_ms": 48120,
+          "end_ms": 48140
+        },
+        {
+          "word": "a",
+          "start_ms": 48120,
+          "end_ms": 48280
+        },
+        {
+          "word": "floating",
+          "start_ms": 48280,
+          "end_ms": 48420
+        },
+        {
+          "word": "city",
+          "start_ms": 48420,
+          "end_ms": 48740
+        },
+        {
+          "word": "of",
+          "start_ms": 48740,
+          "end_ms": 48880
+        },
+        {
+          "word": "that",
+          "start_ms": 48880,
+          "end_ms": 49000
+        },
+        {
+          "word": "size",
+          "start_ms": 49000,
+          "end_ms": 49220
+        },
+        {
+          "word": "demanded",
+          "start_ms": 49220,
+          "end_ms": 49480
+        },
+        {
+          "word": "extraordinary",
+          "start_ms": 49480,
+          "end_ms": 50280
+        },
+        {
+          "word": "seamanship.",
+          "start_ms": 50280,
+          "end_ms": 51300
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Navigators timed every departure to catch the winter northeast monsoon blowing down from China, then waited patiently in Indian Ocean ports for the summer southwest monsoon to carry them home.",
+      "start_ms": 51880,
+      "end_ms": 61000,
+      "words": [
+        {
+          "word": "Navigators",
+          "start_ms": 51880,
+          "end_ms": 52220
+        },
+        {
+          "word": "timed",
+          "start_ms": 52220,
+          "end_ms": 52480
+        },
+        {
+          "word": "every",
+          "start_ms": 52480,
+          "end_ms": 52900
+        },
+        {
+          "word": "departure",
+          "start_ms": 52900,
+          "end_ms": 53260
+        },
+        {
+          "word": "to",
+          "start_ms": 53260,
+          "end_ms": 53560
+        },
+        {
+          "word": "catch",
+          "start_ms": 53560,
+          "end_ms": 53720
+        },
+        {
+          "word": "the",
+          "start_ms": 53720,
+          "end_ms": 53940
+        },
+        {
+          "word": "winter",
+          "start_ms": 54020,
+          "end_ms": 54140
+        },
+        {
+          "word": "northeast",
+          "start_ms": 54140,
+          "end_ms": 54660
+        },
+        {
+          "word": "monsoon",
+          "start_ms": 54660,
+          "end_ms": 55240
+        },
+        {
+          "word": "blowing",
+          "start_ms": 55240,
+          "end_ms": 55520
+        },
+        {
+          "word": "down",
+          "start_ms": 55520,
+          "end_ms": 55840
+        },
+        {
+          "word": "from",
+          "start_ms": 55840,
+          "end_ms": 56040
+        },
+        {
+          "word": "China,",
+          "start_ms": 56040,
+          "end_ms": 56500
+        },
+        {
+          "word": "then",
+          "start_ms": 56860,
+          "end_ms": 56960
+        },
+        {
+          "word": "waited",
+          "start_ms": 56960,
+          "end_ms": 57100
+        },
+        {
+          "word": "patiently",
+          "start_ms": 57100,
+          "end_ms": 57460
+        },
+        {
+          "word": "in",
+          "start_ms": 57460,
+          "end_ms": 57800
+        },
+        {
+          "word": "Indian",
+          "start_ms": 57800,
+          "end_ms": 57980
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 57980,
+          "end_ms": 58240
+        },
+        {
+          "word": "ports",
+          "start_ms": 58260,
+          "end_ms": 58520
+        },
+        {
+          "word": "for",
+          "start_ms": 58520,
+          "end_ms": 58760
+        },
+        {
+          "word": "the",
+          "start_ms": 58760,
+          "end_ms": 58860
+        },
+        {
+          "word": "summer",
+          "start_ms": 58860,
+          "end_ms": 59080
+        },
+        {
+          "word": "southwest",
+          "start_ms": 59080,
+          "end_ms": 59720
+        },
+        {
+          "word": "monsoon",
+          "start_ms": 59720,
+          "end_ms": 60160
+        },
+        {
+          "word": "to",
+          "start_ms": 60160,
+          "end_ms": 60360
+        },
+        {
+          "word": "carry",
+          "start_ms": 60360,
+          "end_ms": 60540
+        },
+        {
+          "word": "them",
+          "start_ms": 60540,
+          "end_ms": 60700
+        },
+        {
+          "word": "home.",
+          "start_ms": 60700,
+          "end_ms": 61000
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "They charted coastlines with star-sighting boards, magnetic compasses, and weighted sounding lines, while onboard shipwrights repaired sails and hulls mid-voyage.",
+      "start_ms": 61800,
+      "end_ms": 69960,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 61800,
+          "end_ms": 61880
+        },
+        {
+          "word": "charted",
+          "start_ms": 61880,
+          "end_ms": 62160
+        },
+        {
+          "word": "coastlines",
+          "start_ms": 62160,
+          "end_ms": 62700
+        },
+        {
+          "word": "with",
+          "start_ms": 62700,
+          "end_ms": 63040
+        },
+        {
+          "word": "star-sighting",
+          "start_ms": 63040,
+          "end_ms": 63720
+        },
+        {
+          "word": "boards,",
+          "start_ms": 63720,
+          "end_ms": 64360
+        },
+        {
+          "word": "magnetic",
+          "start_ms": 64440,
+          "end_ms": 64620
+        },
+        {
+          "word": "compasses,",
+          "start_ms": 64620,
+          "end_ms": 65560
+        },
+        {
+          "word": "and",
+          "start_ms": 65560,
+          "end_ms": 65600
+        },
+        {
+          "word": "weighted",
+          "start_ms": 65600,
+          "end_ms": 66020
+        },
+        {
+          "word": "sounding",
+          "start_ms": 66020,
+          "end_ms": 66360
+        },
+        {
+          "word": "lines,",
+          "start_ms": 66360,
+          "end_ms": 66740
+        },
+        {
+          "word": "while",
+          "start_ms": 67180,
+          "end_ms": 67300
+        },
+        {
+          "word": "onboard",
+          "start_ms": 67300,
+          "end_ms": 67560
+        },
+        {
+          "word": "shipwrights",
+          "start_ms": 67560,
+          "end_ms": 68200
+        },
+        {
+          "word": "repaired",
+          "start_ms": 68200,
+          "end_ms": 68480
+        },
+        {
+          "word": "sails",
+          "start_ms": 68480,
+          "end_ms": 68800
+        },
+        {
+          "word": "and",
+          "start_ms": 68800,
+          "end_ms": 69140
+        },
+        {
+          "word": "hulls",
+          "start_ms": 69140,
+          "end_ms": 69460
+        },
+        {
+          "word": "mid-voyage.",
+          "start_ms": 69460,
+          "end_ms": 69960
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "That raises a fascinating historical question: why did the Ming court pour enormous wealth into sending such gigantic fleets thousands of miles from home?",
+      "start_ms": 71420,
+      "end_ms": 79840,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 71420,
+          "end_ms": 71520
+        },
+        {
+          "word": "raises",
+          "start_ms": 71520,
+          "end_ms": 71780
+        },
+        {
+          "word": "a",
+          "start_ms": 71780,
+          "end_ms": 72060
+        },
+        {
+          "word": "fascinating",
+          "start_ms": 72200,
+          "end_ms": 72580
+        },
+        {
+          "word": "historical",
+          "start_ms": 72580,
+          "end_ms": 72900
+        },
+        {
+          "word": "question:",
+          "start_ms": 72900,
+          "end_ms": 73160
+        },
+        {
+          "word": "why",
+          "start_ms": 74420,
+          "end_ms": 74640
+        },
+        {
+          "word": "did",
+          "start_ms": 74640,
+          "end_ms": 74800
+        },
+        {
+          "word": "the",
+          "start_ms": 74800,
+          "end_ms": 74900
+        },
+        {
+          "word": "Ming",
+          "start_ms": 74900,
+          "end_ms": 75060
+        },
+        {
+          "word": "court",
+          "start_ms": 75060,
+          "end_ms": 75420
+        },
+        {
+          "word": "pour",
+          "start_ms": 75420,
+          "end_ms": 75660
+        },
+        {
+          "word": "enormous",
+          "start_ms": 75660,
+          "end_ms": 75960
+        },
+        {
+          "word": "wealth",
+          "start_ms": 75960,
+          "end_ms": 76620
+        },
+        {
+          "word": "into",
+          "start_ms": 76620,
+          "end_ms": 76820
+        },
+        {
+          "word": "sending",
+          "start_ms": 76820,
+          "end_ms": 77100
+        },
+        {
+          "word": "such",
+          "start_ms": 77100,
+          "end_ms": 77340
+        },
+        {
+          "word": "gigantic",
+          "start_ms": 77340,
+          "end_ms": 77760
+        },
+        {
+          "word": "fleets",
+          "start_ms": 77760,
+          "end_ms": 78240
+        },
+        {
+          "word": "thousands",
+          "start_ms": 78240,
+          "end_ms": 78600
+        },
+        {
+          "word": "of",
+          "start_ms": 78600,
+          "end_ms": 79040
+        },
+        {
+          "word": "miles",
+          "start_ms": 79040,
+          "end_ms": 79220
+        },
+        {
+          "word": "from",
+          "start_ms": 79220,
+          "end_ms": 79480
+        },
+        {
+          "word": "home?",
+          "start_ms": 79480,
+          "end_ms": 79840
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Unlike later European expeditions, Zheng He was not searching for unknown continents to conquer, nor was he setting up permanent overseas colonies.",
+      "start_ms": 80640,
+      "end_ms": 88030,
+      "words": [
+        {
+          "word": "Unlike",
+          "start_ms": 80640,
+          "end_ms": 80780
+        },
+        {
+          "word": "later",
+          "start_ms": 80780,
+          "end_ms": 81180
+        },
+        {
+          "word": "European",
+          "start_ms": 81180,
+          "end_ms": 81480
+        },
+        {
+          "word": "expeditions,",
+          "start_ms": 81480,
+          "end_ms": 82320
+        },
+        {
+          "word": "Zheng",
+          "start_ms": 82760,
+          "end_ms": 82880
+        },
+        {
+          "word": "He",
+          "start_ms": 82880,
+          "end_ms": 83060
+        },
+        {
+          "word": "was",
+          "start_ms": 83060,
+          "end_ms": 83180
+        },
+        {
+          "word": "not",
+          "start_ms": 83180,
+          "end_ms": 83460
+        },
+        {
+          "word": "searching",
+          "start_ms": 83460,
+          "end_ms": 83800
+        },
+        {
+          "word": "for",
+          "start_ms": 83800,
+          "end_ms": 84000
+        },
+        {
+          "word": "unknown",
+          "start_ms": 84000,
+          "end_ms": 84240
+        },
+        {
+          "word": "continents",
+          "start_ms": 84240,
+          "end_ms": 84740
+        },
+        {
+          "word": "to",
+          "start_ms": 84740,
+          "end_ms": 85080
+        },
+        {
+          "word": "conquer,",
+          "start_ms": 85080,
+          "end_ms": 85360
+        },
+        {
+          "word": "nor",
+          "start_ms": 85980,
+          "end_ms": 86020
+        },
+        {
+          "word": "was",
+          "start_ms": 86020,
+          "end_ms": 86260
+        },
+        {
+          "word": "he",
+          "start_ms": 86260,
+          "end_ms": 86320
+        },
+        {
+          "word": "setting",
+          "start_ms": 86320,
+          "end_ms": 86580
+        },
+        {
+          "word": "up",
+          "start_ms": 86580,
+          "end_ms": 86740
+        },
+        {
+          "word": "permanent",
+          "start_ms": 86740,
+          "end_ms": 87060
+        },
+        {
+          "word": "overseas",
+          "start_ms": 87060,
+          "end_ms": 87380
+        },
+        {
+          "word": "colonies.",
+          "start_ms": 87380,
+          "end_ms": 88030
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "The first motive was political legitimacy and prestige.",
+      "start_ms": 89040,
+      "end_ms": 92170,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 89040,
+          "end_ms": 89060
+        },
+        {
+          "word": "first",
+          "start_ms": 89040,
+          "end_ms": 89280
+        },
+        {
+          "word": "motive",
+          "start_ms": 89280,
+          "end_ms": 89540
+        },
+        {
+          "word": "was",
+          "start_ms": 89540,
+          "end_ms": 89960
+        },
+        {
+          "word": "political",
+          "start_ms": 89960,
+          "end_ms": 90260
+        },
+        {
+          "word": "legitimacy",
+          "start_ms": 90260,
+          "end_ms": 90840
+        },
+        {
+          "word": "and",
+          "start_ms": 90840,
+          "end_ms": 91220
+        },
+        {
+          "word": "prestige.",
+          "start_ms": 91220,
+          "end_ms": 92170
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Emperor Yongle had seized the Ming throne from his nephew in a bitter civil war.",
+      "start_ms": 92800,
+      "end_ms": 96720,
+      "words": [
+        {
+          "word": "Emperor",
+          "start_ms": 92800,
+          "end_ms": 92900
+        },
+        {
+          "word": "Yongle",
+          "start_ms": 92900,
+          "end_ms": 93400
+        },
+        {
+          "word": "had",
+          "start_ms": 93400,
+          "end_ms": 93760
+        },
+        {
+          "word": "seized",
+          "start_ms": 93760,
+          "end_ms": 94020
+        },
+        {
+          "word": "the",
+          "start_ms": 94020,
+          "end_ms": 94280
+        },
+        {
+          "word": "Ming",
+          "start_ms": 94280,
+          "end_ms": 94440
+        },
+        {
+          "word": "throne",
+          "start_ms": 94440,
+          "end_ms": 94720
+        },
+        {
+          "word": "from",
+          "start_ms": 94720,
+          "end_ms": 95020
+        },
+        {
+          "word": "his",
+          "start_ms": 95020,
+          "end_ms": 95180
+        },
+        {
+          "word": "nephew",
+          "start_ms": 95180,
+          "end_ms": 95460
+        },
+        {
+          "word": "in",
+          "start_ms": 95460,
+          "end_ms": 95720
+        },
+        {
+          "word": "a",
+          "start_ms": 95720,
+          "end_ms": 95760
+        },
+        {
+          "word": "bitter",
+          "start_ms": 95760,
+          "end_ms": 95960
+        },
+        {
+          "word": "civil",
+          "start_ms": 95960,
+          "end_ms": 96300
+        },
+        {
+          "word": "war.",
+          "start_ms": 96300,
+          "end_ms": 96720
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Sending magnificent fleets bearing imperial letters, silk, and fine porcelain announced to kingdoms across Asia that a strong, confident new emperor ruled China—and invited foreign rulers to send envoys back to Nanjing and Beijing in a formal tributary system.",
+      "start_ms": 97540,
+      "end_ms": 111280,
+      "words": [
+        {
+          "word": "Sending",
+          "start_ms": 97540,
+          "end_ms": 97660
+        },
+        {
+          "word": "magnificent",
+          "start_ms": 97660,
+          "end_ms": 98020
+        },
+        {
+          "word": "fleets",
+          "start_ms": 98020,
+          "end_ms": 98480
+        },
+        {
+          "word": "bearing",
+          "start_ms": 98480,
+          "end_ms": 99000
+        },
+        {
+          "word": "imperial",
+          "start_ms": 99000,
+          "end_ms": 99280
+        },
+        {
+          "word": "letters,",
+          "start_ms": 99280,
+          "end_ms": 100060
+        },
+        {
+          "word": "silk,",
+          "start_ms": 100060,
+          "end_ms": 100400
+        },
+        {
+          "word": "and",
+          "start_ms": 100400,
+          "end_ms": 100440
+        },
+        {
+          "word": "fine",
+          "start_ms": 100440,
+          "end_ms": 100680
+        },
+        {
+          "word": "porcelain",
+          "start_ms": 100680,
+          "end_ms": 101240
+        },
+        {
+          "word": "announced",
+          "start_ms": 101240,
+          "end_ms": 101820
+        },
+        {
+          "word": "to",
+          "start_ms": 101820,
+          "end_ms": 102100
+        },
+        {
+          "word": "kingdoms",
+          "start_ms": 102200,
+          "end_ms": 102320
+        },
+        {
+          "word": "across",
+          "start_ms": 102320,
+          "end_ms": 102740
+        },
+        {
+          "word": "Asia",
+          "start_ms": 102740,
+          "end_ms": 103120
+        },
+        {
+          "word": "that",
+          "start_ms": 103120,
+          "end_ms": 103340
+        },
+        {
+          "word": "a",
+          "start_ms": 103340,
+          "end_ms": 103420
+        },
+        {
+          "word": "strong,",
+          "start_ms": 103420,
+          "end_ms": 104060
+        },
+        {
+          "word": "confident",
+          "start_ms": 104180,
+          "end_ms": 104480
+        },
+        {
+          "word": "new",
+          "start_ms": 104480,
+          "end_ms": 104680
+        },
+        {
+          "word": "emperor",
+          "start_ms": 104680,
+          "end_ms": 104980
+        },
+        {
+          "word": "ruled",
+          "start_ms": 104980,
+          "end_ms": 105320
+        },
+        {
+          "word": "China—and",
+          "start_ms": 105320,
+          "end_ms": 106440
+        },
+        {
+          "word": "invited",
+          "start_ms": 106440,
+          "end_ms": 106700
+        },
+        {
+          "word": "foreign",
+          "start_ms": 106700,
+          "end_ms": 107020
+        },
+        {
+          "word": "rulers",
+          "start_ms": 107020,
+          "end_ms": 107380
+        },
+        {
+          "word": "to",
+          "start_ms": 107380,
+          "end_ms": 107620
+        },
+        {
+          "word": "send",
+          "start_ms": 107620,
+          "end_ms": 107760
+        },
+        {
+          "word": "envoys",
+          "start_ms": 107760,
+          "end_ms": 108200
+        },
+        {
+          "word": "back",
+          "start_ms": 108200,
+          "end_ms": 108460
+        },
+        {
+          "word": "to",
+          "start_ms": 108460,
+          "end_ms": 108640
+        },
+        {
+          "word": "Nanjing",
+          "start_ms": 108640,
+          "end_ms": 109000
+        },
+        {
+          "word": "and",
+          "start_ms": 109000,
+          "end_ms": 109180
+        },
+        {
+          "word": "Beijing",
+          "start_ms": 109180,
+          "end_ms": 109340
+        },
+        {
+          "word": "in",
+          "start_ms": 109340,
+          "end_ms": 109720
+        },
+        {
+          "word": "a",
+          "start_ms": 109720,
+          "end_ms": 109800
+        },
+        {
+          "word": "formal",
+          "start_ms": 109800,
+          "end_ms": 110020
+        },
+        {
+          "word": "tributary",
+          "start_ms": 110020,
+          "end_ms": 110840
+        },
+        {
+          "word": "system.",
+          "start_ms": 110840,
+          "end_ms": 111280
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "A second motive was trade and maritime order.",
+      "start_ms": 112660,
+      "end_ms": 115450,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 112660,
+          "end_ms": 112760
+        },
+        {
+          "word": "second",
+          "start_ms": 112760,
+          "end_ms": 112980
+        },
+        {
+          "word": "motive",
+          "start_ms": 112980,
+          "end_ms": 113300
+        },
+        {
+          "word": "was",
+          "start_ms": 113300,
+          "end_ms": 113640
+        },
+        {
+          "word": "trade",
+          "start_ms": 113640,
+          "end_ms": 113980
+        },
+        {
+          "word": "and",
+          "start_ms": 113980,
+          "end_ms": 114360
+        },
+        {
+          "word": "maritime",
+          "start_ms": 114360,
+          "end_ms": 114600
+        },
+        {
+          "word": "order.",
+          "start_ms": 114600,
+          "end_ms": 115450
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Private overseas commerce had been tightly restricted under early Ming policy, yet Chinese workshops still desired spices, medicinal herbs, ivory, frankincense, and rare timber from across the Indian Ocean.",
+      "start_ms": 116280,
+      "end_ms": 128840,
+      "words": [
+        {
+          "word": "Private",
+          "start_ms": 116280,
+          "end_ms": 116300
+        },
+        {
+          "word": "overseas",
+          "start_ms": 116280,
+          "end_ms": 116580
+        },
+        {
+          "word": "commerce",
+          "start_ms": 116580,
+          "end_ms": 117080
+        },
+        {
+          "word": "had",
+          "start_ms": 117080,
+          "end_ms": 117420
+        },
+        {
+          "word": "been",
+          "start_ms": 117420,
+          "end_ms": 117580
+        },
+        {
+          "word": "tightly",
+          "start_ms": 117580,
+          "end_ms": 117920
+        },
+        {
+          "word": "restricted",
+          "start_ms": 117920,
+          "end_ms": 118500
+        },
+        {
+          "word": "under",
+          "start_ms": 118500,
+          "end_ms": 118860
+        },
+        {
+          "word": "early",
+          "start_ms": 118860,
+          "end_ms": 119240
+        },
+        {
+          "word": "Ming",
+          "start_ms": 119240,
+          "end_ms": 119420
+        },
+        {
+          "word": "policy,",
+          "start_ms": 119420,
+          "end_ms": 120370
+        },
+        {
+          "word": "yet",
+          "start_ms": 120620,
+          "end_ms": 120680
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 120680,
+          "end_ms": 121040
+        },
+        {
+          "word": "workshops",
+          "start_ms": 121040,
+          "end_ms": 121520
+        },
+        {
+          "word": "still",
+          "start_ms": 121520,
+          "end_ms": 122040
+        },
+        {
+          "word": "desired",
+          "start_ms": 122040,
+          "end_ms": 122340
+        },
+        {
+          "word": "spices,",
+          "start_ms": 122340,
+          "end_ms": 123480
+        },
+        {
+          "word": "medicinal",
+          "start_ms": 123480,
+          "end_ms": 123780
+        },
+        {
+          "word": "herbs,",
+          "start_ms": 123780,
+          "end_ms": 124080
+        },
+        {
+          "word": "ivory,",
+          "start_ms": 124080,
+          "end_ms": 125500
+        },
+        {
+          "word": "frankincense,",
+          "start_ms": 125640,
+          "end_ms": 126180
+        },
+        {
+          "word": "and",
+          "start_ms": 126180,
+          "end_ms": 126540
+        },
+        {
+          "word": "rare",
+          "start_ms": 126540,
+          "end_ms": 126980
+        },
+        {
+          "word": "timber",
+          "start_ms": 126980,
+          "end_ms": 127340
+        },
+        {
+          "word": "from",
+          "start_ms": 127340,
+          "end_ms": 127740
+        },
+        {
+          "word": "across",
+          "start_ms": 127740,
+          "end_ms": 127980
+        },
+        {
+          "word": "the",
+          "start_ms": 127980,
+          "end_ms": 128280
+        },
+        {
+          "word": "Indian",
+          "start_ms": 128280,
+          "end_ms": 128420
+        },
+        {
+          "word": "Ocean.",
+          "start_ms": 128420,
+          "end_ms": 128840
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Zheng He's state-backed voyages created an official channel for gift exchange and diplomacy while clearing key sea lanes—most famously capturing the powerful pirate chief Chen Zuyi near Palembang in Sumatra.",
+      "start_ms": 130180,
+      "end_ms": 142200,
+      "words": [
+        {
+          "word": "Zheng",
+          "start_ms": 130180,
+          "end_ms": 130200
+        },
+        {
+          "word": "He's",
+          "start_ms": 130180,
+          "end_ms": 130580
+        },
+        {
+          "word": "state-backed",
+          "start_ms": 130580,
+          "end_ms": 131160
+        },
+        {
+          "word": "voyages",
+          "start_ms": 131160,
+          "end_ms": 131680
+        },
+        {
+          "word": "created",
+          "start_ms": 131680,
+          "end_ms": 132020
+        },
+        {
+          "word": "an",
+          "start_ms": 132020,
+          "end_ms": 132300
+        },
+        {
+          "word": "official",
+          "start_ms": 132300,
+          "end_ms": 132560
+        },
+        {
+          "word": "channel",
+          "start_ms": 132560,
+          "end_ms": 133100
+        },
+        {
+          "word": "for",
+          "start_ms": 133280,
+          "end_ms": 133380
+        },
+        {
+          "word": "gift",
+          "start_ms": 133380,
+          "end_ms": 133580
+        },
+        {
+          "word": "exchange",
+          "start_ms": 133900,
+          "end_ms": 134000
+        },
+        {
+          "word": "and",
+          "start_ms": 134000,
+          "end_ms": 134460
+        },
+        {
+          "word": "diplomacy",
+          "start_ms": 134460,
+          "end_ms": 134800
+        },
+        {
+          "word": "while",
+          "start_ms": 134800,
+          "end_ms": 135660
+        },
+        {
+          "word": "clearing",
+          "start_ms": 135660,
+          "end_ms": 136020
+        },
+        {
+          "word": "key",
+          "start_ms": 136020,
+          "end_ms": 136240
+        },
+        {
+          "word": "sea",
+          "start_ms": 136240,
+          "end_ms": 136440
+        },
+        {
+          "word": "lanes—most",
+          "start_ms": 136440,
+          "end_ms": 137420
+        },
+        {
+          "word": "famously",
+          "start_ms": 137420,
+          "end_ms": 137960
+        },
+        {
+          "word": "capturing",
+          "start_ms": 137960,
+          "end_ms": 138260
+        },
+        {
+          "word": "the",
+          "start_ms": 138260,
+          "end_ms": 138560
+        },
+        {
+          "word": "powerful",
+          "start_ms": 138560,
+          "end_ms": 138880
+        },
+        {
+          "word": "pirate",
+          "start_ms": 138880,
+          "end_ms": 139280
+        },
+        {
+          "word": "chief",
+          "start_ms": 139280,
+          "end_ms": 139640
+        },
+        {
+          "word": "Chen",
+          "start_ms": 139640,
+          "end_ms": 140180
+        },
+        {
+          "word": "Zuyi",
+          "start_ms": 140180,
+          "end_ms": 140700
+        },
+        {
+          "word": "near",
+          "start_ms": 140700,
+          "end_ms": 140900
+        },
+        {
+          "word": "Palembang",
+          "start_ms": 140900,
+          "end_ms": 141580
+        },
+        {
+          "word": "in",
+          "start_ms": 141580,
+          "end_ms": 141800
+        },
+        {
+          "word": "Sumatra.",
+          "start_ms": 141800,
+          "end_ms": 142200
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Diplomacy was never purely gentle, of course.",
+      "start_ms": 143560,
+      "end_ms": 145880,
+      "words": [
+        {
+          "word": "Diplomacy",
+          "start_ms": 143560,
+          "end_ms": 143980
+        },
+        {
+          "word": "was",
+          "start_ms": 143980,
+          "end_ms": 144140
+        },
+        {
+          "word": "never",
+          "start_ms": 144140,
+          "end_ms": 144380
+        },
+        {
+          "word": "purely",
+          "start_ms": 144380,
+          "end_ms": 144760
+        },
+        {
+          "word": "gentle,",
+          "start_ms": 144760,
+          "end_ms": 145340
+        },
+        {
+          "word": "of",
+          "start_ms": 145500,
+          "end_ms": 145520
+        },
+        {
+          "word": "course.",
+          "start_ms": 145500,
+          "end_ms": 145880
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 7,
+      "text": "Whenever local disputes threatened Ming envoys or key straits like Malacca, the fleet's sheer military presence settled arguments quickly, reminding coastal rulers that cooperation with Ming China brought both lucrative silk shipments and reliable protection.",
+      "start_ms": 146660,
+      "end_ms": 161280,
+      "words": [
+        {
+          "word": "Whenever",
+          "start_ms": 146660,
+          "end_ms": 146680
+        },
+        {
+          "word": "local",
+          "start_ms": 146680,
+          "end_ms": 147080
+        },
+        {
+          "word": "disputes",
+          "start_ms": 147080,
+          "end_ms": 147480
+        },
+        {
+          "word": "threatened",
+          "start_ms": 147480,
+          "end_ms": 147900
+        },
+        {
+          "word": "Ming",
+          "start_ms": 147900,
+          "end_ms": 148280
+        },
+        {
+          "word": "envoys",
+          "start_ms": 148280,
+          "end_ms": 148960
+        },
+        {
+          "word": "or",
+          "start_ms": 148960,
+          "end_ms": 149260
+        },
+        {
+          "word": "key",
+          "start_ms": 149260,
+          "end_ms": 149540
+        },
+        {
+          "word": "straits",
+          "start_ms": 149540,
+          "end_ms": 150080
+        },
+        {
+          "word": "like",
+          "start_ms": 150140,
+          "end_ms": 150240
+        },
+        {
+          "word": "Malacca,",
+          "start_ms": 150240,
+          "end_ms": 150840
+        },
+        {
+          "word": "the",
+          "start_ms": 151120,
+          "end_ms": 151220
+        },
+        {
+          "word": "fleet's",
+          "start_ms": 151220,
+          "end_ms": 151560
+        },
+        {
+          "word": "sheer",
+          "start_ms": 151560,
+          "end_ms": 151840
+        },
+        {
+          "word": "military",
+          "start_ms": 151840,
+          "end_ms": 152240
+        },
+        {
+          "word": "presence",
+          "start_ms": 152240,
+          "end_ms": 152880
+        },
+        {
+          "word": "settled",
+          "start_ms": 152880,
+          "end_ms": 153240
+        },
+        {
+          "word": "arguments",
+          "start_ms": 153240,
+          "end_ms": 153620
+        },
+        {
+          "word": "quickly,",
+          "start_ms": 153620,
+          "end_ms": 154120
+        },
+        {
+          "word": "reminding",
+          "start_ms": 154720,
+          "end_ms": 155000
+        },
+        {
+          "word": "coastal",
+          "start_ms": 155000,
+          "end_ms": 155240
+        },
+        {
+          "word": "rulers",
+          "start_ms": 155240,
+          "end_ms": 155660
+        },
+        {
+          "word": "that",
+          "start_ms": 155660,
+          "end_ms": 155960
+        },
+        {
+          "word": "cooperation",
+          "start_ms": 155960,
+          "end_ms": 156280
+        },
+        {
+          "word": "with",
+          "start_ms": 156280,
+          "end_ms": 156900
+        },
+        {
+          "word": "Ming",
+          "start_ms": 156900,
+          "end_ms": 157080
+        },
+        {
+          "word": "China",
+          "start_ms": 157080,
+          "end_ms": 157520
+        },
+        {
+          "word": "brought",
+          "start_ms": 157520,
+          "end_ms": 158020
+        },
+        {
+          "word": "both",
+          "start_ms": 158020,
+          "end_ms": 158320
+        },
+        {
+          "word": "lucrative",
+          "start_ms": 158320,
+          "end_ms": 158660
+        },
+        {
+          "word": "silk",
+          "start_ms": 158660,
+          "end_ms": 159060
+        },
+        {
+          "word": "shipments",
+          "start_ms": 159060,
+          "end_ms": 159460
+        },
+        {
+          "word": "and",
+          "start_ms": 159480,
+          "end_ms": 160020
+        },
+        {
+          "word": "reliable",
+          "start_ms": 160020,
+          "end_ms": 160280
+        },
+        {
+          "word": "protection.",
+          "start_ms": 160280,
+          "end_ms": 161280
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 8,
+      "text": "Curiosity and spectacle played their part too.",
+      "start_ms": 162940,
+      "end_ms": 164960,
+      "words": [
+        {
+          "word": "Curiosity",
+          "start_ms": 162940,
+          "end_ms": 162980
+        },
+        {
+          "word": "and",
+          "start_ms": 162980,
+          "end_ms": 163360
+        },
+        {
+          "word": "spectacle",
+          "start_ms": 163360,
+          "end_ms": 163660
+        },
+        {
+          "word": "played",
+          "start_ms": 163660,
+          "end_ms": 164160
+        },
+        {
+          "word": "their",
+          "start_ms": 164160,
+          "end_ms": 164320
+        },
+        {
+          "word": "part",
+          "start_ms": 164320,
+          "end_ms": 164500
+        },
+        {
+          "word": "too.",
+          "start_ms": 164500,
+          "end_ms": 164960
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 8,
+      "text": "When envoys from Bengal and East Africa presented a live giraffe to the Ming court, scholars marvelled at the gentle, long-necked creature and hailed it as a mythical qilin—a lucky omen confirming that the emperor's rule was blessed by heaven.",
+      "start_ms": 165660,
+      "end_ms": 179420,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 165660,
+          "end_ms": 165780
+        },
+        {
+          "word": "envoys",
+          "start_ms": 165780,
+          "end_ms": 166260
+        },
+        {
+          "word": "from",
+          "start_ms": 166260,
+          "end_ms": 166520
+        },
+        {
+          "word": "Bengal",
+          "start_ms": 166520,
+          "end_ms": 166800
+        },
+        {
+          "word": "and",
+          "start_ms": 166800,
+          "end_ms": 167240
+        },
+        {
+          "word": "East",
+          "start_ms": 167240,
+          "end_ms": 167440
+        },
+        {
+          "word": "Africa",
+          "start_ms": 167440,
+          "end_ms": 167840
+        },
+        {
+          "word": "presented",
+          "start_ms": 167940,
+          "end_ms": 168300
+        },
+        {
+          "word": "a",
+          "start_ms": 168300,
+          "end_ms": 168540
+        },
+        {
+          "word": "live",
+          "start_ms": 168540,
+          "end_ms": 168820
+        },
+        {
+          "word": "giraffe",
+          "start_ms": 168820,
+          "end_ms": 169320
+        },
+        {
+          "word": "to",
+          "start_ms": 169320,
+          "end_ms": 169580
+        },
+        {
+          "word": "the",
+          "start_ms": 169580,
+          "end_ms": 169680
+        },
+        {
+          "word": "Ming",
+          "start_ms": 169680,
+          "end_ms": 169800
+        },
+        {
+          "word": "court,",
+          "start_ms": 169800,
+          "end_ms": 170260
+        },
+        {
+          "word": "scholars",
+          "start_ms": 170760,
+          "end_ms": 171060
+        },
+        {
+          "word": "marvelled",
+          "start_ms": 171060,
+          "end_ms": 171720
+        },
+        {
+          "word": "at",
+          "start_ms": 171720,
+          "end_ms": 171800
+        },
+        {
+          "word": "the",
+          "start_ms": 171800,
+          "end_ms": 171920
+        },
+        {
+          "word": "gentle,",
+          "start_ms": 171920,
+          "end_ms": 172220
+        },
+        {
+          "word": "long-necked",
+          "start_ms": 172700,
+          "end_ms": 173100
+        },
+        {
+          "word": "creature",
+          "start_ms": 173220,
+          "end_ms": 173320
+        },
+        {
+          "word": "and",
+          "start_ms": 173320,
+          "end_ms": 173640
+        },
+        {
+          "word": "hailed",
+          "start_ms": 173640,
+          "end_ms": 173860
+        },
+        {
+          "word": "it",
+          "start_ms": 173860,
+          "end_ms": 174100
+        },
+        {
+          "word": "as",
+          "start_ms": 174100,
+          "end_ms": 174300
+        },
+        {
+          "word": "a",
+          "start_ms": 174300,
+          "end_ms": 174400
+        },
+        {
+          "word": "mythical",
+          "start_ms": 174400,
+          "end_ms": 174720
+        },
+        {
+          "word": "qilin—a",
+          "start_ms": 174780,
+          "end_ms": 175940
+        },
+        {
+          "word": "lucky",
+          "start_ms": 176060,
+          "end_ms": 176160
+        },
+        {
+          "word": "omen",
+          "start_ms": 176160,
+          "end_ms": 176580
+        },
+        {
+          "word": "confirming",
+          "start_ms": 176580,
+          "end_ms": 177000
+        },
+        {
+          "word": "that",
+          "start_ms": 177000,
+          "end_ms": 177380
+        },
+        {
+          "word": "the",
+          "start_ms": 177380,
+          "end_ms": 177480
+        },
+        {
+          "word": "emperor's",
+          "start_ms": 177480,
+          "end_ms": 177980
+        },
+        {
+          "word": "rule",
+          "start_ms": 178060,
+          "end_ms": 178200
+        },
+        {
+          "word": "was",
+          "start_ms": 178200,
+          "end_ms": 178500
+        },
+        {
+          "word": "blessed",
+          "start_ms": 178500,
+          "end_ms": 178740
+        },
+        {
+          "word": "by",
+          "start_ms": 178740,
+          "end_ms": 179080
+        },
+        {
+          "word": "heaven.",
+          "start_ms": 179080,
+          "end_ms": 179420
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 8,
+      "text": "Meanwhile, Arabic-speaking interpreters like Ma Huan recorded vivid eyewitness accounts of foreign ports, currencies, foods, and festivals in books that still guide historians today.",
+      "start_ms": 180320,
+      "end_ms": 191740,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start_ms": 180320,
+          "end_ms": 180960
+        },
+        {
+          "word": "Arabic-speaking",
+          "start_ms": 181360,
+          "end_ms": 181800
+        },
+        {
+          "word": "interpreters",
+          "start_ms": 181800,
+          "end_ms": 182640
+        },
+        {
+          "word": "like",
+          "start_ms": 182640,
+          "end_ms": 182820
+        },
+        {
+          "word": "Ma",
+          "start_ms": 182820,
+          "end_ms": 183260
+        },
+        {
+          "word": "Huan",
+          "start_ms": 183260,
+          "end_ms": 183680
+        },
+        {
+          "word": "recorded",
+          "start_ms": 184180,
+          "end_ms": 184280
+        },
+        {
+          "word": "vivid",
+          "start_ms": 184280,
+          "end_ms": 184700
+        },
+        {
+          "word": "eyewitness",
+          "start_ms": 184700,
+          "end_ms": 185140
+        },
+        {
+          "word": "accounts",
+          "start_ms": 185140,
+          "end_ms": 185760
+        },
+        {
+          "word": "of",
+          "start_ms": 185760,
+          "end_ms": 186020
+        },
+        {
+          "word": "foreign",
+          "start_ms": 186160,
+          "end_ms": 186260
+        },
+        {
+          "word": "ports,",
+          "start_ms": 186260,
+          "end_ms": 186760
+        },
+        {
+          "word": "currencies,",
+          "start_ms": 187200,
+          "end_ms": 187820
+        },
+        {
+          "word": "foods,",
+          "start_ms": 188080,
+          "end_ms": 188540
+        },
+        {
+          "word": "and",
+          "start_ms": 188560,
+          "end_ms": 188580
+        },
+        {
+          "word": "festivals",
+          "start_ms": 188560,
+          "end_ms": 189100
+        },
+        {
+          "word": "in",
+          "start_ms": 189100,
+          "end_ms": 189500
+        },
+        {
+          "word": "books",
+          "start_ms": 189500,
+          "end_ms": 189660
+        },
+        {
+          "word": "that",
+          "start_ms": 189660,
+          "end_ms": 189880
+        },
+        {
+          "word": "still",
+          "start_ms": 189880,
+          "end_ms": 190120
+        },
+        {
+          "word": "guide",
+          "start_ms": 190120,
+          "end_ms": 190480
+        },
+        {
+          "word": "historians",
+          "start_ms": 190480,
+          "end_ms": 190840
+        },
+        {
+          "word": "today.",
+          "start_ms": 190840,
+          "end_ms": 191740
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 9,
+      "text": "Zheng He himself bridged those worlds effortlessly.",
+      "start_ms": 193060,
+      "end_ms": 195380,
+      "words": [
+        {
+          "word": "Zheng",
+          "start_ms": 193060,
+          "end_ms": 193080
+        },
+        {
+          "word": "He",
+          "start_ms": 193060,
+          "end_ms": 193280
+        },
+        {
+          "word": "himself",
+          "start_ms": 193280,
+          "end_ms": 193760
+        },
+        {
+          "word": "bridged",
+          "start_ms": 193760,
+          "end_ms": 194240
+        },
+        {
+          "word": "those",
+          "start_ms": 194240,
+          "end_ms": 194400
+        },
+        {
+          "word": "worlds",
+          "start_ms": 194400,
+          "end_ms": 194680
+        },
+        {
+          "word": "effortlessly.",
+          "start_ms": 194680,
+          "end_ms": 195380
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 9,
+      "text": "Born Ma He into a Muslim family in Yunnan, he understood both Chinese court culture and the Islamic trading networks stretching from Java to Mecca, which helped his envoys build trust in ports where Arabic and Persian were the languages of commerce.",
+      "start_ms": 196280,
+      "end_ms": 209560,
+      "words": [
+        {
+          "word": "Born",
+          "start_ms": 196280,
+          "end_ms": 196300
+        },
+        {
+          "word": "Ma",
+          "start_ms": 196280,
+          "end_ms": 196720
+        },
+        {
+          "word": "He",
+          "start_ms": 196720,
+          "end_ms": 196940
+        },
+        {
+          "word": "into",
+          "start_ms": 196940,
+          "end_ms": 197300
+        },
+        {
+          "word": "a",
+          "start_ms": 197300,
+          "end_ms": 197520
+        },
+        {
+          "word": "Muslim",
+          "start_ms": 197520,
+          "end_ms": 197780
+        },
+        {
+          "word": "family",
+          "start_ms": 197820,
+          "end_ms": 198100
+        },
+        {
+          "word": "in",
+          "start_ms": 198100,
+          "end_ms": 198420
+        },
+        {
+          "word": "Yunnan,",
+          "start_ms": 198420,
+          "end_ms": 198920
+        },
+        {
+          "word": "he",
+          "start_ms": 199200,
+          "end_ms": 199300
+        },
+        {
+          "word": "understood",
+          "start_ms": 199300,
+          "end_ms": 199600
+        },
+        {
+          "word": "both",
+          "start_ms": 199600,
+          "end_ms": 199980
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 199980,
+          "end_ms": 200440
+        },
+        {
+          "word": "court",
+          "start_ms": 200440,
+          "end_ms": 200780
+        },
+        {
+          "word": "culture",
+          "start_ms": 200980,
+          "end_ms": 201100
+        },
+        {
+          "word": "and",
+          "start_ms": 201100,
+          "end_ms": 201520
+        },
+        {
+          "word": "the",
+          "start_ms": 201520,
+          "end_ms": 201680
+        },
+        {
+          "word": "Islamic",
+          "start_ms": 201840,
+          "end_ms": 201940
+        },
+        {
+          "word": "trading",
+          "start_ms": 201940,
+          "end_ms": 202280
+        },
+        {
+          "word": "networks",
+          "start_ms": 202280,
+          "end_ms": 202640
+        },
+        {
+          "word": "stretching",
+          "start_ms": 202640,
+          "end_ms": 203140
+        },
+        {
+          "word": "from",
+          "start_ms": 203140,
+          "end_ms": 203500
+        },
+        {
+          "word": "Java",
+          "start_ms": 203500,
+          "end_ms": 203920
+        },
+        {
+          "word": "to",
+          "start_ms": 203920,
+          "end_ms": 204300
+        },
+        {
+          "word": "Mecca,",
+          "start_ms": 204300,
+          "end_ms": 204720
+        },
+        {
+          "word": "which",
+          "start_ms": 205180,
+          "end_ms": 205220
+        },
+        {
+          "word": "helped",
+          "start_ms": 205220,
+          "end_ms": 205380
+        },
+        {
+          "word": "his",
+          "start_ms": 205380,
+          "end_ms": 205580
+        },
+        {
+          "word": "envoys",
+          "start_ms": 205660,
+          "end_ms": 206020
+        },
+        {
+          "word": "build",
+          "start_ms": 206020,
+          "end_ms": 206300
+        },
+        {
+          "word": "trust",
+          "start_ms": 206300,
+          "end_ms": 206540
+        },
+        {
+          "word": "in",
+          "start_ms": 206540,
+          "end_ms": 206780
+        },
+        {
+          "word": "ports",
+          "start_ms": 206900,
+          "end_ms": 207000
+        },
+        {
+          "word": "where",
+          "start_ms": 207000,
+          "end_ms": 207300
+        },
+        {
+          "word": "Arabic",
+          "start_ms": 207300,
+          "end_ms": 207760
+        },
+        {
+          "word": "and",
+          "start_ms": 207760,
+          "end_ms": 207980
+        },
+        {
+          "word": "Persian",
+          "start_ms": 207980,
+          "end_ms": 208240
+        },
+        {
+          "word": "were",
+          "start_ms": 208240,
+          "end_ms": 208540
+        },
+        {
+          "word": "the",
+          "start_ms": 208540,
+          "end_ms": 208660
+        },
+        {
+          "word": "languages",
+          "start_ms": 208660,
+          "end_ms": 208980
+        },
+        {
+          "word": "of",
+          "start_ms": 208980,
+          "end_ms": 209200
+        },
+        {
+          "word": "commerce.",
+          "start_ms": 209200,
+          "end_ms": 209560
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 10,
+      "text": "Why, then, did the voyages stop so abruptly after 1433?",
+      "start_ms": 210600,
+      "end_ms": 214280,
+      "words": [
+        {
+          "word": "Why,",
+          "start_ms": 210600,
+          "end_ms": 211120
+        },
+        {
+          "word": "then,",
+          "start_ms": 211140,
+          "end_ms": 211320
+        },
+        {
+          "word": "did",
+          "start_ms": 211720,
+          "end_ms": 211740
+        },
+        {
+          "word": "the",
+          "start_ms": 211720,
+          "end_ms": 211800
+        },
+        {
+          "word": "voyages",
+          "start_ms": 211800,
+          "end_ms": 212200
+        },
+        {
+          "word": "stop",
+          "start_ms": 212220,
+          "end_ms": 212480
+        },
+        {
+          "word": "so",
+          "start_ms": 212480,
+          "end_ms": 212740
+        },
+        {
+          "word": "abruptly",
+          "start_ms": 212740,
+          "end_ms": 213060
+        },
+        {
+          "word": "after",
+          "start_ms": 213060,
+          "end_ms": 213520
+        },
+        {
+          "word": "1433?",
+          "start_ms": 213520,
+          "end_ms": 214280
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 10,
+      "text": "They were breathtakingly expensive—far costlier than the gifts returned in tribute—and Ming priorities were shifting northward.",
+      "start_ms": 215740,
+      "end_ms": 222320,
+      "words": [
+        {
+          "word": "They",
+          "start_ms": 215740,
+          "end_ms": 215840
+        },
+        {
+          "word": "were",
+          "start_ms": 215840,
+          "end_ms": 215960
+        },
+        {
+          "word": "breathtakingly",
+          "start_ms": 215960,
+          "end_ms": 216940
+        },
+        {
+          "word": "expensive—far",
+          "start_ms": 216940,
+          "end_ms": 218220
+        },
+        {
+          "word": "costlier",
+          "start_ms": 218220,
+          "end_ms": 218720
+        },
+        {
+          "word": "than",
+          "start_ms": 218720,
+          "end_ms": 218920
+        },
+        {
+          "word": "the",
+          "start_ms": 218920,
+          "end_ms": 219040
+        },
+        {
+          "word": "gifts",
+          "start_ms": 219040,
+          "end_ms": 219220
+        },
+        {
+          "word": "returned",
+          "start_ms": 219220,
+          "end_ms": 219540
+        },
+        {
+          "word": "in",
+          "start_ms": 219540,
+          "end_ms": 219780
+        },
+        {
+          "word": "tribute—and",
+          "start_ms": 219780,
+          "end_ms": 220780
+        },
+        {
+          "word": "Ming",
+          "start_ms": 220780,
+          "end_ms": 221060
+        },
+        {
+          "word": "priorities",
+          "start_ms": 221060,
+          "end_ms": 221520
+        },
+        {
+          "word": "were",
+          "start_ms": 221520,
+          "end_ms": 221860
+        },
+        {
+          "word": "shifting",
+          "start_ms": 221860,
+          "end_ms": 222220
+        },
+        {
+          "word": "northward.",
+          "start_ms": 222220,
+          "end_ms": 222320
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 10,
+      "text": "Defending the northern frontier against Mongol raids, rebuilding the new capital in Beijing, and maintaining the Grand Canal demanded every coin in the treasury.",
+      "start_ms": 223620,
+      "end_ms": 231940,
+      "words": [
+        {
+          "word": "Defending",
+          "start_ms": 223620,
+          "end_ms": 223860
+        },
+        {
+          "word": "the",
+          "start_ms": 223860,
+          "end_ms": 224080
+        },
+        {
+          "word": "northern",
+          "start_ms": 224080,
+          "end_ms": 224260
+        },
+        {
+          "word": "frontier",
+          "start_ms": 224260,
+          "end_ms": 224600
+        },
+        {
+          "word": "against",
+          "start_ms": 224600,
+          "end_ms": 225120
+        },
+        {
+          "word": "Mongol",
+          "start_ms": 225120,
+          "end_ms": 225380
+        },
+        {
+          "word": "raids,",
+          "start_ms": 225380,
+          "end_ms": 226030
+        },
+        {
+          "word": "rebuilding",
+          "start_ms": 226540,
+          "end_ms": 226760
+        },
+        {
+          "word": "the",
+          "start_ms": 226760,
+          "end_ms": 227040
+        },
+        {
+          "word": "new",
+          "start_ms": 227040,
+          "end_ms": 227160
+        },
+        {
+          "word": "capital",
+          "start_ms": 227160,
+          "end_ms": 227480
+        },
+        {
+          "word": "in",
+          "start_ms": 227480,
+          "end_ms": 227700
+        },
+        {
+          "word": "Beijing,",
+          "start_ms": 227700,
+          "end_ms": 228360
+        },
+        {
+          "word": "and",
+          "start_ms": 228620,
+          "end_ms": 228720
+        },
+        {
+          "word": "maintaining",
+          "start_ms": 228720,
+          "end_ms": 229060
+        },
+        {
+          "word": "the",
+          "start_ms": 229060,
+          "end_ms": 229420
+        },
+        {
+          "word": "Grand",
+          "start_ms": 229420,
+          "end_ms": 229620
+        },
+        {
+          "word": "Canal",
+          "start_ms": 229620,
+          "end_ms": 229820
+        },
+        {
+          "word": "demanded",
+          "start_ms": 230140,
+          "end_ms": 230240
+        },
+        {
+          "word": "every",
+          "start_ms": 230240,
+          "end_ms": 230800
+        },
+        {
+          "word": "coin",
+          "start_ms": 230800,
+          "end_ms": 231180
+        },
+        {
+          "word": "in",
+          "start_ms": 231180,
+          "end_ms": 231360
+        },
+        {
+          "word": "the",
+          "start_ms": 231360,
+          "end_ms": 231440
+        },
+        {
+          "word": "treasury.",
+          "start_ms": 231440,
+          "end_ms": 231940
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 10,
+      "text": "Conservative court officials argued that distant seas brought little practical gain.",
+      "start_ms": 233120,
+      "end_ms": 237030,
+      "words": [
+        {
+          "word": "Conservative",
+          "start_ms": 233120,
+          "end_ms": 233140
+        },
+        {
+          "word": "court",
+          "start_ms": 233120,
+          "end_ms": 233340
+        },
+        {
+          "word": "officials",
+          "start_ms": 233340,
+          "end_ms": 233700
+        },
+        {
+          "word": "argued",
+          "start_ms": 233700,
+          "end_ms": 234080
+        },
+        {
+          "word": "that",
+          "start_ms": 234080,
+          "end_ms": 234340
+        },
+        {
+          "word": "distant",
+          "start_ms": 234340,
+          "end_ms": 234640
+        },
+        {
+          "word": "seas",
+          "start_ms": 234640,
+          "end_ms": 234980
+        },
+        {
+          "word": "brought",
+          "start_ms": 234980,
+          "end_ms": 235600
+        },
+        {
+          "word": "little",
+          "start_ms": 235600,
+          "end_ms": 235860
+        },
+        {
+          "word": "practical",
+          "start_ms": 235860,
+          "end_ms": 236180
+        },
+        {
+          "word": "gain.",
+          "start_ms": 236180,
+          "end_ms": 237030
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 11,
+      "text": "Life aboard the treasure fleet was organised down to the smallest routine.",
+      "start_ms": 237380,
+      "end_ms": 241340,
+      "words": [
+        {
+          "word": "Life",
+          "start_ms": 237380,
+          "end_ms": 237460
+        },
+        {
+          "word": "aboard",
+          "start_ms": 237460,
+          "end_ms": 237680
+        },
+        {
+          "word": "the",
+          "start_ms": 237680,
+          "end_ms": 237940
+        },
+        {
+          "word": "treasure",
+          "start_ms": 237940,
+          "end_ms": 238140
+        },
+        {
+          "word": "fleet",
+          "start_ms": 238140,
+          "end_ms": 238440
+        },
+        {
+          "word": "was",
+          "start_ms": 238440,
+          "end_ms": 238680
+        },
+        {
+          "word": "organised",
+          "start_ms": 238680,
+          "end_ms": 238980
+        },
+        {
+          "word": "down",
+          "start_ms": 238980,
+          "end_ms": 239500
+        },
+        {
+          "word": "to",
+          "start_ms": 239500,
+          "end_ms": 239700
+        },
+        {
+          "word": "the",
+          "start_ms": 239700,
+          "end_ms": 239800
+        },
+        {
+          "word": "smallest",
+          "start_ms": 239800,
+          "end_ms": 240240
+        },
+        {
+          "word": "routine.",
+          "start_ms": 240240,
+          "end_ms": 241340
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 11,
+      "text": "Drums and bronze gongs signalled changes of watch, lanterns hung from towering masts kept hundreds of hulls aligned through pitch-black nights, and onboard apothecaries brewed herbal tonics while sailors sprouted mung beans in damp wooden tubs to fend off scurvy decades before European navies understood the disease.",
+      "start_ms": 241660,
+      "end_ms": 260430,
+      "words": [
+        {
+          "word": "Drums",
+          "start_ms": 241660,
+          "end_ms": 241920
+        },
+        {
+          "word": "and",
+          "start_ms": 241920,
+          "end_ms": 242260
+        },
+        {
+          "word": "bronze",
+          "start_ms": 242260,
+          "end_ms": 242540
+        },
+        {
+          "word": "gongs",
+          "start_ms": 242540,
+          "end_ms": 243080
+        },
+        {
+          "word": "signalled",
+          "start_ms": 243080,
+          "end_ms": 243580
+        },
+        {
+          "word": "changes",
+          "start_ms": 243580,
+          "end_ms": 243860
+        },
+        {
+          "word": "of",
+          "start_ms": 243860,
+          "end_ms": 244140
+        },
+        {
+          "word": "watch,",
+          "start_ms": 244140,
+          "end_ms": 244990
+        },
+        {
+          "word": "lanterns",
+          "start_ms": 245160,
+          "end_ms": 245440
+        },
+        {
+          "word": "hung",
+          "start_ms": 245460,
+          "end_ms": 245560
+        },
+        {
+          "word": "from",
+          "start_ms": 245560,
+          "end_ms": 245760
+        },
+        {
+          "word": "towering",
+          "start_ms": 245760,
+          "end_ms": 246120
+        },
+        {
+          "word": "masts",
+          "start_ms": 246120,
+          "end_ms": 246720
+        },
+        {
+          "word": "kept",
+          "start_ms": 246720,
+          "end_ms": 247020
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 247300,
+          "end_ms": 247460
+        },
+        {
+          "word": "of",
+          "start_ms": 247460,
+          "end_ms": 247700
+        },
+        {
+          "word": "hulls",
+          "start_ms": 247700,
+          "end_ms": 248120
+        },
+        {
+          "word": "aligned",
+          "start_ms": 248120,
+          "end_ms": 248240
+        },
+        {
+          "word": "through",
+          "start_ms": 248240,
+          "end_ms": 248660
+        },
+        {
+          "word": "pitch-black",
+          "start_ms": 248660,
+          "end_ms": 249180
+        },
+        {
+          "word": "nights,",
+          "start_ms": 249180,
+          "end_ms": 249540
+        },
+        {
+          "word": "and",
+          "start_ms": 250180,
+          "end_ms": 250280
+        },
+        {
+          "word": "onboard",
+          "start_ms": 250280,
+          "end_ms": 250680
+        },
+        {
+          "word": "apothecaries",
+          "start_ms": 250680,
+          "end_ms": 251440
+        },
+        {
+          "word": "brewed",
+          "start_ms": 251440,
+          "end_ms": 251660
+        },
+        {
+          "word": "herbal",
+          "start_ms": 251660,
+          "end_ms": 251980
+        },
+        {
+          "word": "tonics",
+          "start_ms": 251980,
+          "end_ms": 252540
+        },
+        {
+          "word": "while",
+          "start_ms": 252940,
+          "end_ms": 253040
+        },
+        {
+          "word": "sailors",
+          "start_ms": 253040,
+          "end_ms": 253320
+        },
+        {
+          "word": "sprouted",
+          "start_ms": 253320,
+          "end_ms": 253760
+        },
+        {
+          "word": "mung",
+          "start_ms": 253760,
+          "end_ms": 254020
+        },
+        {
+          "word": "beans",
+          "start_ms": 254020,
+          "end_ms": 254280
+        },
+        {
+          "word": "in",
+          "start_ms": 254280,
+          "end_ms": 254580
+        },
+        {
+          "word": "damp",
+          "start_ms": 254580,
+          "end_ms": 254800
+        },
+        {
+          "word": "wooden",
+          "start_ms": 254800,
+          "end_ms": 255080
+        },
+        {
+          "word": "tubs",
+          "start_ms": 255080,
+          "end_ms": 255580
+        },
+        {
+          "word": "to",
+          "start_ms": 255580,
+          "end_ms": 255900
+        },
+        {
+          "word": "fend",
+          "start_ms": 255960,
+          "end_ms": 256060
+        },
+        {
+          "word": "off",
+          "start_ms": 256060,
+          "end_ms": 256260
+        },
+        {
+          "word": "scurvy",
+          "start_ms": 256260,
+          "end_ms": 256720
+        },
+        {
+          "word": "decades",
+          "start_ms": 256720,
+          "end_ms": 257280
+        },
+        {
+          "word": "before",
+          "start_ms": 257280,
+          "end_ms": 257700
+        },
+        {
+          "word": "European",
+          "start_ms": 257700,
+          "end_ms": 258100
+        },
+        {
+          "word": "navies",
+          "start_ms": 258240,
+          "end_ms": 258680
+        },
+        {
+          "word": "understood",
+          "start_ms": 258680,
+          "end_ms": 259000
+        },
+        {
+          "word": "the",
+          "start_ms": 259000,
+          "end_ms": 259380
+        },
+        {
+          "word": "disease.",
+          "start_ms": 259380,
+          "end_ms": 260430
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 12,
+      "text": "At major ports such as Calicut on India's Malabar Coast, Hormuz at the mouth of the Persian Gulf, and Malindi on the East African shore, the arrival of the Ming armada turned quiet harbours into bustling diplomatic fairs.",
+      "start_ms": 260780,
+      "end_ms": 273500,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 260780,
+          "end_ms": 260800
+        },
+        {
+          "word": "major",
+          "start_ms": 260780,
+          "end_ms": 261040
+        },
+        {
+          "word": "ports",
+          "start_ms": 261040,
+          "end_ms": 261360
+        },
+        {
+          "word": "such",
+          "start_ms": 261360,
+          "end_ms": 261740
+        },
+        {
+          "word": "as",
+          "start_ms": 261740,
+          "end_ms": 261900
+        },
+        {
+          "word": "Calicut",
+          "start_ms": 261900,
+          "end_ms": 262340
+        },
+        {
+          "word": "on",
+          "start_ms": 262340,
+          "end_ms": 262700
+        },
+        {
+          "word": "India's",
+          "start_ms": 262700,
+          "end_ms": 263220
+        },
+        {
+          "word": "Malabar",
+          "start_ms": 263220,
+          "end_ms": 263620
+        },
+        {
+          "word": "Coast,",
+          "start_ms": 263620,
+          "end_ms": 264480
+        },
+        {
+          "word": "Hormuz",
+          "start_ms": 264480,
+          "end_ms": 264720
+        },
+        {
+          "word": "at",
+          "start_ms": 264720,
+          "end_ms": 265020
+        },
+        {
+          "word": "the",
+          "start_ms": 265020,
+          "end_ms": 265080
+        },
+        {
+          "word": "mouth",
+          "start_ms": 265100,
+          "end_ms": 265280
+        },
+        {
+          "word": "of",
+          "start_ms": 265280,
+          "end_ms": 265440
+        },
+        {
+          "word": "the",
+          "start_ms": 265440,
+          "end_ms": 265520
+        },
+        {
+          "word": "Persian",
+          "start_ms": 265520,
+          "end_ms": 265720
+        },
+        {
+          "word": "Gulf,",
+          "start_ms": 265720,
+          "end_ms": 266180
+        },
+        {
+          "word": "and",
+          "start_ms": 266480,
+          "end_ms": 266580
+        },
+        {
+          "word": "Malindi",
+          "start_ms": 266580,
+          "end_ms": 267000
+        },
+        {
+          "word": "on",
+          "start_ms": 267000,
+          "end_ms": 267260
+        },
+        {
+          "word": "the",
+          "start_ms": 267260,
+          "end_ms": 267340
+        },
+        {
+          "word": "East",
+          "start_ms": 267340,
+          "end_ms": 267540
+        },
+        {
+          "word": "African",
+          "start_ms": 267540,
+          "end_ms": 267860
+        },
+        {
+          "word": "shore,",
+          "start_ms": 267860,
+          "end_ms": 268380
+        },
+        {
+          "word": "the",
+          "start_ms": 268760,
+          "end_ms": 268860
+        },
+        {
+          "word": "arrival",
+          "start_ms": 268860,
+          "end_ms": 269160
+        },
+        {
+          "word": "of",
+          "start_ms": 269160,
+          "end_ms": 269460
+        },
+        {
+          "word": "the",
+          "start_ms": 269460,
+          "end_ms": 269540
+        },
+        {
+          "word": "Ming",
+          "start_ms": 269540,
+          "end_ms": 269720
+        },
+        {
+          "word": "armada",
+          "start_ms": 269720,
+          "end_ms": 270180
+        },
+        {
+          "word": "turned",
+          "start_ms": 270180,
+          "end_ms": 270540
+        },
+        {
+          "word": "quiet",
+          "start_ms": 270540,
+          "end_ms": 270980
+        },
+        {
+          "word": "harbours",
+          "start_ms": 270980,
+          "end_ms": 271620
+        },
+        {
+          "word": "into",
+          "start_ms": 271660,
+          "end_ms": 271780
+        },
+        {
+          "word": "bustling",
+          "start_ms": 271780,
+          "end_ms": 272200
+        },
+        {
+          "word": "diplomatic",
+          "start_ms": 272200,
+          "end_ms": 272780
+        },
+        {
+          "word": "fairs.",
+          "start_ms": 272780,
+          "end_ms": 273500
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 12,
+      "text": "Local merchants bargained for rolls of Hangzhou silk, blue-and-white Jingdezhen porcelain, lacquerware, and copper coins, while Ming officers carefully weighed black pepper, cloves, pearls, tortoiseshell, and exotic timber.",
+      "start_ms": 274360,
+      "end_ms": 287560,
+      "words": [
+        {
+          "word": "Local",
+          "start_ms": 274360,
+          "end_ms": 274600
+        },
+        {
+          "word": "merchants",
+          "start_ms": 274600,
+          "end_ms": 274860
+        },
+        {
+          "word": "bargained",
+          "start_ms": 274860,
+          "end_ms": 275420
+        },
+        {
+          "word": "for",
+          "start_ms": 275420,
+          "end_ms": 275540
+        },
+        {
+          "word": "rolls",
+          "start_ms": 275540,
+          "end_ms": 275780
+        },
+        {
+          "word": "of",
+          "start_ms": 275780,
+          "end_ms": 275960
+        },
+        {
+          "word": "Hangzhou",
+          "start_ms": 275960,
+          "end_ms": 276440
+        },
+        {
+          "word": "silk,",
+          "start_ms": 276440,
+          "end_ms": 276820
+        },
+        {
+          "word": "blue-and-white",
+          "start_ms": 277200,
+          "end_ms": 277720
+        },
+        {
+          "word": "Jingdezhen",
+          "start_ms": 277720,
+          "end_ms": 278380
+        },
+        {
+          "word": "porcelain,",
+          "start_ms": 278380,
+          "end_ms": 279120
+        },
+        {
+          "word": "lacquerware,",
+          "start_ms": 279360,
+          "end_ms": 280100
+        },
+        {
+          "word": "and",
+          "start_ms": 280120,
+          "end_ms": 280140
+        },
+        {
+          "word": "copper",
+          "start_ms": 280120,
+          "end_ms": 280360
+        },
+        {
+          "word": "coins,",
+          "start_ms": 280360,
+          "end_ms": 280960
+        },
+        {
+          "word": "while",
+          "start_ms": 281300,
+          "end_ms": 281420
+        },
+        {
+          "word": "Ming",
+          "start_ms": 281420,
+          "end_ms": 281580
+        },
+        {
+          "word": "officers",
+          "start_ms": 281580,
+          "end_ms": 282040
+        },
+        {
+          "word": "carefully",
+          "start_ms": 282040,
+          "end_ms": 282340
+        },
+        {
+          "word": "weighed",
+          "start_ms": 282340,
+          "end_ms": 282780
+        },
+        {
+          "word": "black",
+          "start_ms": 282780,
+          "end_ms": 283100
+        },
+        {
+          "word": "pepper,",
+          "start_ms": 283100,
+          "end_ms": 283200
+        },
+        {
+          "word": "cloves,",
+          "start_ms": 284040,
+          "end_ms": 284280
+        },
+        {
+          "word": "pearls,",
+          "start_ms": 284680,
+          "end_ms": 285100
+        },
+        {
+          "word": "tortoiseshell,",
+          "start_ms": 285380,
+          "end_ms": 285900
+        },
+        {
+          "word": "and",
+          "start_ms": 286180,
+          "end_ms": 286300
+        },
+        {
+          "word": "exotic",
+          "start_ms": 286300,
+          "end_ms": 286660
+        },
+        {
+          "word": "timber.",
+          "start_ms": 286660,
+          "end_ms": 287560
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 13,
+      "text": "In Sri Lanka, Zheng He even left behind a remarkable stone tablet carved in three languages—Chinese, Tamil, and Persian—offering respectful gifts to Buddhist, Hindu, and Islamic shrines alike.",
+      "start_ms": 288160,
+      "end_ms": 300540,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 288160,
+          "end_ms": 288180
+        },
+        {
+          "word": "Sri",
+          "start_ms": 288160,
+          "end_ms": 288320
+        },
+        {
+          "word": "Lanka,",
+          "start_ms": 288320,
+          "end_ms": 288720
+        },
+        {
+          "word": "Zheng",
+          "start_ms": 289240,
+          "end_ms": 289360
+        },
+        {
+          "word": "He",
+          "start_ms": 289360,
+          "end_ms": 289540
+        },
+        {
+          "word": "even",
+          "start_ms": 289540,
+          "end_ms": 289860
+        },
+        {
+          "word": "left",
+          "start_ms": 289860,
+          "end_ms": 290040
+        },
+        {
+          "word": "behind",
+          "start_ms": 290040,
+          "end_ms": 290340
+        },
+        {
+          "word": "a",
+          "start_ms": 290340,
+          "end_ms": 290580
+        },
+        {
+          "word": "remarkable",
+          "start_ms": 290580,
+          "end_ms": 290760
+        },
+        {
+          "word": "stone",
+          "start_ms": 290760,
+          "end_ms": 291360
+        },
+        {
+          "word": "tablet",
+          "start_ms": 291380,
+          "end_ms": 291800
+        },
+        {
+          "word": "carved",
+          "start_ms": 291800,
+          "end_ms": 292460
+        },
+        {
+          "word": "in",
+          "start_ms": 292460,
+          "end_ms": 292700
+        },
+        {
+          "word": "three",
+          "start_ms": 292700,
+          "end_ms": 292960
+        },
+        {
+          "word": "languages—Chinese,",
+          "start_ms": 292960,
+          "end_ms": 294010
+        },
+        {
+          "word": "Tamil,",
+          "start_ms": 294900,
+          "end_ms": 295380
+        },
+        {
+          "word": "and",
+          "start_ms": 295380,
+          "end_ms": 295420
+        },
+        {
+          "word": "Persian—offering",
+          "start_ms": 295420,
+          "end_ms": 296780
+        },
+        {
+          "word": "respectful",
+          "start_ms": 296780,
+          "end_ms": 297100
+        },
+        {
+          "word": "gifts",
+          "start_ms": 297100,
+          "end_ms": 297540
+        },
+        {
+          "word": "to",
+          "start_ms": 297540,
+          "end_ms": 297840
+        },
+        {
+          "word": "Buddhist,",
+          "start_ms": 297840,
+          "end_ms": 298380
+        },
+        {
+          "word": "Hindu,",
+          "start_ms": 298680,
+          "end_ms": 299260
+        },
+        {
+          "word": "and",
+          "start_ms": 299260,
+          "end_ms": 299800
+        },
+        {
+          "word": "Islamic",
+          "start_ms": 299800,
+          "end_ms": 299820
+        },
+        {
+          "word": "shrines",
+          "start_ms": 299800,
+          "end_ms": 300220
+        },
+        {
+          "word": "alike.",
+          "start_ms": 300220,
+          "end_ms": 300540
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 13,
+      "text": "That single trilingual inscription speaks volumes about the tone of the voyages: proud of Ming splendour, yet pragmatic enough to honour the diverse faiths along the Indian Ocean rim.",
+      "start_ms": 301480,
+      "end_ms": 311860,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 301480,
+          "end_ms": 301500
+        },
+        {
+          "word": "single",
+          "start_ms": 301500,
+          "end_ms": 301860
+        },
+        {
+          "word": "trilingual",
+          "start_ms": 301860,
+          "end_ms": 302580
+        },
+        {
+          "word": "inscription",
+          "start_ms": 302580,
+          "end_ms": 303080
+        },
+        {
+          "word": "speaks",
+          "start_ms": 303180,
+          "end_ms": 303720
+        },
+        {
+          "word": "volumes",
+          "start_ms": 303720,
+          "end_ms": 304160
+        },
+        {
+          "word": "about",
+          "start_ms": 304160,
+          "end_ms": 304660
+        },
+        {
+          "word": "the",
+          "start_ms": 304660,
+          "end_ms": 304800
+        },
+        {
+          "word": "tone",
+          "start_ms": 304940,
+          "end_ms": 305040
+        },
+        {
+          "word": "of",
+          "start_ms": 305040,
+          "end_ms": 305280
+        },
+        {
+          "word": "the",
+          "start_ms": 305280,
+          "end_ms": 305360
+        },
+        {
+          "word": "voyages:",
+          "start_ms": 305360,
+          "end_ms": 305880
+        },
+        {
+          "word": "proud",
+          "start_ms": 306540,
+          "end_ms": 306700
+        },
+        {
+          "word": "of",
+          "start_ms": 306700,
+          "end_ms": 306880
+        },
+        {
+          "word": "Ming",
+          "start_ms": 306880,
+          "end_ms": 307080
+        },
+        {
+          "word": "splendour,",
+          "start_ms": 307080,
+          "end_ms": 307580
+        },
+        {
+          "word": "yet",
+          "start_ms": 307960,
+          "end_ms": 308080
+        },
+        {
+          "word": "pragmatic",
+          "start_ms": 308080,
+          "end_ms": 308460
+        },
+        {
+          "word": "enough",
+          "start_ms": 308460,
+          "end_ms": 308900
+        },
+        {
+          "word": "to",
+          "start_ms": 308900,
+          "end_ms": 309140
+        },
+        {
+          "word": "honour",
+          "start_ms": 309320,
+          "end_ms": 309420
+        },
+        {
+          "word": "the",
+          "start_ms": 309420,
+          "end_ms": 309660
+        },
+        {
+          "word": "diverse",
+          "start_ms": 309660,
+          "end_ms": 309960
+        },
+        {
+          "word": "faiths",
+          "start_ms": 310180,
+          "end_ms": 310280
+        },
+        {
+          "word": "along",
+          "start_ms": 310280,
+          "end_ms": 310700
+        },
+        {
+          "word": "the",
+          "start_ms": 310700,
+          "end_ms": 310980
+        },
+        {
+          "word": "Indian",
+          "start_ms": 310980,
+          "end_ms": 311200
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 311200,
+          "end_ms": 311460
+        },
+        {
+          "word": "rim.",
+          "start_ms": 311460,
+          "end_ms": 311860
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 14,
+      "text": "After Zheng He's death during or shortly after the seventh voyage, the great shipyards fell quiet and many navigation logs vanished from court archives.",
+      "start_ms": 312700,
+      "end_ms": 320620,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 312700,
+          "end_ms": 312920
+        },
+        {
+          "word": "Zheng",
+          "start_ms": 312920,
+          "end_ms": 313120
+        },
+        {
+          "word": "He's",
+          "start_ms": 313120,
+          "end_ms": 313440
+        },
+        {
+          "word": "death",
+          "start_ms": 313440,
+          "end_ms": 313660
+        },
+        {
+          "word": "during",
+          "start_ms": 313660,
+          "end_ms": 314020
+        },
+        {
+          "word": "or",
+          "start_ms": 314020,
+          "end_ms": 314320
+        },
+        {
+          "word": "shortly",
+          "start_ms": 314320,
+          "end_ms": 314600
+        },
+        {
+          "word": "after",
+          "start_ms": 314600,
+          "end_ms": 315000
+        },
+        {
+          "word": "the",
+          "start_ms": 315040,
+          "end_ms": 315200
+        },
+        {
+          "word": "seventh",
+          "start_ms": 315200,
+          "end_ms": 315440
+        },
+        {
+          "word": "voyage,",
+          "start_ms": 315440,
+          "end_ms": 315880
+        },
+        {
+          "word": "the",
+          "start_ms": 316280,
+          "end_ms": 316360
+        },
+        {
+          "word": "great",
+          "start_ms": 316360,
+          "end_ms": 316500
+        },
+        {
+          "word": "shipyards",
+          "start_ms": 316500,
+          "end_ms": 316940
+        },
+        {
+          "word": "fell",
+          "start_ms": 316940,
+          "end_ms": 317260
+        },
+        {
+          "word": "quiet",
+          "start_ms": 317260,
+          "end_ms": 317500
+        },
+        {
+          "word": "and",
+          "start_ms": 317500,
+          "end_ms": 318320
+        },
+        {
+          "word": "many",
+          "start_ms": 318320,
+          "end_ms": 318480
+        },
+        {
+          "word": "navigation",
+          "start_ms": 318480,
+          "end_ms": 318980
+        },
+        {
+          "word": "logs",
+          "start_ms": 318980,
+          "end_ms": 319340
+        },
+        {
+          "word": "vanished",
+          "start_ms": 319340,
+          "end_ms": 319720
+        },
+        {
+          "word": "from",
+          "start_ms": 319720,
+          "end_ms": 320160
+        },
+        {
+          "word": "court",
+          "start_ms": 320160,
+          "end_ms": 320320
+        },
+        {
+          "word": "archives.",
+          "start_ms": 320320,
+          "end_ms": 320620
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 14,
+      "text": "Yet for nearly three decades, those wooden fleets linked East Asia to the Indian Ocean world through diplomacy, trade, and wonder—showing that ocean power did not always have to mean empire by conquest.",
+      "start_ms": 321720,
+      "end_ms": 333580,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 321720,
+          "end_ms": 321840
+        },
+        {
+          "word": "for",
+          "start_ms": 321840,
+          "end_ms": 322020
+        },
+        {
+          "word": "nearly",
+          "start_ms": 322020,
+          "end_ms": 322200
+        },
+        {
+          "word": "three",
+          "start_ms": 322200,
+          "end_ms": 322600
+        },
+        {
+          "word": "decades,",
+          "start_ms": 322600,
+          "end_ms": 323050
+        },
+        {
+          "word": "those",
+          "start_ms": 323520,
+          "end_ms": 323700
+        },
+        {
+          "word": "wooden",
+          "start_ms": 323700,
+          "end_ms": 323940
+        },
+        {
+          "word": "fleets",
+          "start_ms": 323940,
+          "end_ms": 324260
+        },
+        {
+          "word": "linked",
+          "start_ms": 324260,
+          "end_ms": 324740
+        },
+        {
+          "word": "East",
+          "start_ms": 324740,
+          "end_ms": 325080
+        },
+        {
+          "word": "Asia",
+          "start_ms": 325080,
+          "end_ms": 325300
+        },
+        {
+          "word": "to",
+          "start_ms": 325300,
+          "end_ms": 325700
+        },
+        {
+          "word": "the",
+          "start_ms": 325700,
+          "end_ms": 325780
+        },
+        {
+          "word": "Indian",
+          "start_ms": 325780,
+          "end_ms": 326120
+        },
+        {
+          "word": "Ocean",
+          "start_ms": 326120,
+          "end_ms": 326380
+        },
+        {
+          "word": "world",
+          "start_ms": 326400,
+          "end_ms": 326740
+        },
+        {
+          "word": "through",
+          "start_ms": 326740,
+          "end_ms": 327020
+        },
+        {
+          "word": "diplomacy,",
+          "start_ms": 327020,
+          "end_ms": 327860
+        },
+        {
+          "word": "trade,",
+          "start_ms": 328320,
+          "end_ms": 328700
+        },
+        {
+          "word": "and",
+          "start_ms": 328700,
+          "end_ms": 328740
+        },
+        {
+          "word": "wonder—showing",
+          "start_ms": 328740,
+          "end_ms": 329940
+        },
+        {
+          "word": "that",
+          "start_ms": 329940,
+          "end_ms": 330120
+        },
+        {
+          "word": "ocean",
+          "start_ms": 330120,
+          "end_ms": 330320
+        },
+        {
+          "word": "power",
+          "start_ms": 330320,
+          "end_ms": 330860
+        },
+        {
+          "word": "did",
+          "start_ms": 330860,
+          "end_ms": 331140
+        },
+        {
+          "word": "not",
+          "start_ms": 331140,
+          "end_ms": 331300
+        },
+        {
+          "word": "always",
+          "start_ms": 331300,
+          "end_ms": 331700
+        },
+        {
+          "word": "have",
+          "start_ms": 331700,
+          "end_ms": 331880
+        },
+        {
+          "word": "to",
+          "start_ms": 331920,
+          "end_ms": 332020
+        },
+        {
+          "word": "mean",
+          "start_ms": 332020,
+          "end_ms": 332180
+        },
+        {
+          "word": "empire",
+          "start_ms": 332180,
+          "end_ms": 332700
+        },
+        {
+          "word": "by",
+          "start_ms": 332700,
+          "end_ms": 333060
+        },
+        {
+          "word": "conquest.",
+          "start_ms": 333060,
+          "end_ms": 333580
+        }
+      ]
+    }
+  ]
+}

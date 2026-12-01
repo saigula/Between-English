@@ -1,0 +1,4269 @@
+{
+  "article_id": "C01-12",
+  "voice_name": "Sulafat",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "da5b80a262ffdc2453bbc67613cdd7af1fb92c21b523f39b2ea3b7af9cfa42bc",
+  "duration_ms": 311710,
+  "input_lufs": -18.22,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C01",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 42,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Andersen and a Life of Stories",
+      "start_ms": 0,
+      "end_ms": 1980,
+      "words": [
+        {
+          "word": "Andersen",
+          "start_ms": 0,
+          "end_ms": 320
+        },
+        {
+          "word": "and",
+          "start_ms": 320,
+          "end_ms": 900
+        },
+        {
+          "word": "a",
+          "start_ms": 900,
+          "end_ms": 1000
+        },
+        {
+          "word": "Life",
+          "start_ms": 1000,
+          "end_ms": 1300
+        },
+        {
+          "word": "of",
+          "start_ms": 1300,
+          "end_ms": 1580
+        },
+        {
+          "word": "Stories",
+          "start_ms": 1580,
+          "end_ms": 1980
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Inside the Royal Danish Library in Copenhagen sit two delicate swans cut out of plain paper.",
+      "start_ms": 1980,
+      "end_ms": 10140,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 1980,
+          "end_ms": 3340
+        },
+        {
+          "word": "the",
+          "start_ms": 3340,
+          "end_ms": 3720
+        },
+        {
+          "word": "Royal",
+          "start_ms": 3720,
+          "end_ms": 3980
+        },
+        {
+          "word": "Danish",
+          "start_ms": 3980,
+          "end_ms": 4440
+        },
+        {
+          "word": "Library",
+          "start_ms": 4440,
+          "end_ms": 4820
+        },
+        {
+          "word": "in",
+          "start_ms": 4820,
+          "end_ms": 5280
+        },
+        {
+          "word": "Copenhagen",
+          "start_ms": 5280,
+          "end_ms": 5780
+        },
+        {
+          "word": "sit",
+          "start_ms": 5780,
+          "end_ms": 6620
+        },
+        {
+          "word": "two",
+          "start_ms": 6620,
+          "end_ms": 7000
+        },
+        {
+          "word": "delicate",
+          "start_ms": 7000,
+          "end_ms": 7480
+        },
+        {
+          "word": "swans",
+          "start_ms": 7480,
+          "end_ms": 8300
+        },
+        {
+          "word": "cut",
+          "start_ms": 8680,
+          "end_ms": 8780
+        },
+        {
+          "word": "out",
+          "start_ms": 8780,
+          "end_ms": 9040
+        },
+        {
+          "word": "of",
+          "start_ms": 9040,
+          "end_ms": 9180
+        },
+        {
+          "word": "plain",
+          "start_ms": 9360,
+          "end_ms": 9460
+        },
+        {
+          "word": "paper.",
+          "start_ms": 9460,
+          "end_ms": 10140
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Their necks curve gracefully; their bodies are as thin as a single page.",
+      "start_ms": 10820,
+      "end_ms": 15340,
+      "words": [
+        {
+          "word": "Their",
+          "start_ms": 10820,
+          "end_ms": 10880
+        },
+        {
+          "word": "necks",
+          "start_ms": 10880,
+          "end_ms": 11120
+        },
+        {
+          "word": "curve",
+          "start_ms": 11120,
+          "end_ms": 11600
+        },
+        {
+          "word": "gracefully;",
+          "start_ms": 11600,
+          "end_ms": 12840
+        },
+        {
+          "word": "their",
+          "start_ms": 12840,
+          "end_ms": 12880
+        },
+        {
+          "word": "bodies",
+          "start_ms": 12880,
+          "end_ms": 13180
+        },
+        {
+          "word": "are",
+          "start_ms": 13180,
+          "end_ms": 13640
+        },
+        {
+          "word": "as",
+          "start_ms": 13740,
+          "end_ms": 13840
+        },
+        {
+          "word": "thin",
+          "start_ms": 13840,
+          "end_ms": 14160
+        },
+        {
+          "word": "as",
+          "start_ms": 14160,
+          "end_ms": 14460
+        },
+        {
+          "word": "a",
+          "start_ms": 14460,
+          "end_ms": 14580
+        },
+        {
+          "word": "single",
+          "start_ms": 14680,
+          "end_ms": 14860
+        },
+        {
+          "word": "page.",
+          "start_ms": 14860,
+          "end_ms": 15340
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "The man who snipped them out with a pair of large scissors was Hans Christian Andersen—and in the very same archive rest his printed books, his heavily crossed-out manuscripts, and dozens of other paper shapes.",
+      "start_ms": 16300,
+      "end_ms": 29880,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 16300,
+          "end_ms": 16400
+        },
+        {
+          "word": "man",
+          "start_ms": 16400,
+          "end_ms": 16600
+        },
+        {
+          "word": "who",
+          "start_ms": 16600,
+          "end_ms": 16820
+        },
+        {
+          "word": "snipped",
+          "start_ms": 16820,
+          "end_ms": 17260
+        },
+        {
+          "word": "them",
+          "start_ms": 17260,
+          "end_ms": 17440
+        },
+        {
+          "word": "out",
+          "start_ms": 17440,
+          "end_ms": 17640
+        },
+        {
+          "word": "with",
+          "start_ms": 17640,
+          "end_ms": 17820
+        },
+        {
+          "word": "a",
+          "start_ms": 17820,
+          "end_ms": 17920
+        },
+        {
+          "word": "pair",
+          "start_ms": 17920,
+          "end_ms": 18140
+        },
+        {
+          "word": "of",
+          "start_ms": 18140,
+          "end_ms": 18320
+        },
+        {
+          "word": "large",
+          "start_ms": 18320,
+          "end_ms": 18560
+        },
+        {
+          "word": "scissors",
+          "start_ms": 18560,
+          "end_ms": 19020
+        },
+        {
+          "word": "was",
+          "start_ms": 19020,
+          "end_ms": 19800
+        },
+        {
+          "word": "Hans",
+          "start_ms": 19800,
+          "end_ms": 20060
+        },
+        {
+          "word": "Christian",
+          "start_ms": 20060,
+          "end_ms": 20460
+        },
+        {
+          "word": "Andersen—and",
+          "start_ms": 20460,
+          "end_ms": 22040
+        },
+        {
+          "word": "in",
+          "start_ms": 22040,
+          "end_ms": 22220
+        },
+        {
+          "word": "the",
+          "start_ms": 22220,
+          "end_ms": 22320
+        },
+        {
+          "word": "very",
+          "start_ms": 22320,
+          "end_ms": 22580
+        },
+        {
+          "word": "same",
+          "start_ms": 22580,
+          "end_ms": 22940
+        },
+        {
+          "word": "archive",
+          "start_ms": 22940,
+          "end_ms": 23380
+        },
+        {
+          "word": "rest",
+          "start_ms": 23420,
+          "end_ms": 23980
+        },
+        {
+          "word": "his",
+          "start_ms": 23980,
+          "end_ms": 24280
+        },
+        {
+          "word": "printed",
+          "start_ms": 24280,
+          "end_ms": 24500
+        },
+        {
+          "word": "books,",
+          "start_ms": 24500,
+          "end_ms": 25060
+        },
+        {
+          "word": "his",
+          "start_ms": 25600,
+          "end_ms": 25700
+        },
+        {
+          "word": "heavily",
+          "start_ms": 25700,
+          "end_ms": 26020
+        },
+        {
+          "word": "crossed-out",
+          "start_ms": 26020,
+          "end_ms": 26620
+        },
+        {
+          "word": "manuscripts,",
+          "start_ms": 26620,
+          "end_ms": 26960
+        },
+        {
+          "word": "and",
+          "start_ms": 26980,
+          "end_ms": 28020
+        },
+        {
+          "word": "dozens",
+          "start_ms": 28020,
+          "end_ms": 28280
+        },
+        {
+          "word": "of",
+          "start_ms": 28280,
+          "end_ms": 28720
+        },
+        {
+          "word": "other",
+          "start_ms": 28720,
+          "end_ms": 28980
+        },
+        {
+          "word": "paper",
+          "start_ms": 28980,
+          "end_ms": 29200
+        },
+        {
+          "word": "shapes.",
+          "start_ms": 29200,
+          "end_ms": 29880
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Andersen was born in 1805 in Odense, a small Danish town, into a poor family.",
+      "start_ms": 31000,
+      "end_ms": 36320,
+      "words": [
+        {
+          "word": "Andersen",
+          "start_ms": 31000,
+          "end_ms": 31020
+        },
+        {
+          "word": "was",
+          "start_ms": 31000,
+          "end_ms": 31320
+        },
+        {
+          "word": "born",
+          "start_ms": 31320,
+          "end_ms": 31640
+        },
+        {
+          "word": "in",
+          "start_ms": 31640,
+          "end_ms": 31840
+        },
+        {
+          "word": "1805",
+          "start_ms": 31840,
+          "end_ms": 32640
+        },
+        {
+          "word": "in",
+          "start_ms": 32640,
+          "end_ms": 32980
+        },
+        {
+          "word": "Odense,",
+          "start_ms": 32980,
+          "end_ms": 33580
+        },
+        {
+          "word": "a",
+          "start_ms": 34020,
+          "end_ms": 34040
+        },
+        {
+          "word": "small",
+          "start_ms": 34020,
+          "end_ms": 34320
+        },
+        {
+          "word": "Danish",
+          "start_ms": 34320,
+          "end_ms": 34760
+        },
+        {
+          "word": "town,",
+          "start_ms": 34760,
+          "end_ms": 35360
+        },
+        {
+          "word": "into",
+          "start_ms": 35400,
+          "end_ms": 35460
+        },
+        {
+          "word": "a",
+          "start_ms": 35460,
+          "end_ms": 35620
+        },
+        {
+          "word": "poor",
+          "start_ms": 35620,
+          "end_ms": 35820
+        },
+        {
+          "word": "family.",
+          "start_ms": 35820,
+          "end_ms": 36320
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "His father was a shoemaker with a deep love of books who read aloud at home, including tales from One Thousand and One Nights.",
+      "start_ms": 37320,
+      "end_ms": 44400,
+      "words": [
+        {
+          "word": "His",
+          "start_ms": 37320,
+          "end_ms": 37340
+        },
+        {
+          "word": "father",
+          "start_ms": 37320,
+          "end_ms": 37660
+        },
+        {
+          "word": "was",
+          "start_ms": 37660,
+          "end_ms": 37900
+        },
+        {
+          "word": "a",
+          "start_ms": 37900,
+          "end_ms": 38000
+        },
+        {
+          "word": "shoemaker",
+          "start_ms": 38000,
+          "end_ms": 38440
+        },
+        {
+          "word": "with",
+          "start_ms": 38440,
+          "end_ms": 38760
+        },
+        {
+          "word": "a",
+          "start_ms": 38760,
+          "end_ms": 38880
+        },
+        {
+          "word": "deep",
+          "start_ms": 38880,
+          "end_ms": 39120
+        },
+        {
+          "word": "love",
+          "start_ms": 39120,
+          "end_ms": 39460
+        },
+        {
+          "word": "of",
+          "start_ms": 39460,
+          "end_ms": 39720
+        },
+        {
+          "word": "books",
+          "start_ms": 39860,
+          "end_ms": 39960
+        },
+        {
+          "word": "who",
+          "start_ms": 39960,
+          "end_ms": 40600
+        },
+        {
+          "word": "read",
+          "start_ms": 40600,
+          "end_ms": 40760
+        },
+        {
+          "word": "aloud",
+          "start_ms": 40760,
+          "end_ms": 41020
+        },
+        {
+          "word": "at",
+          "start_ms": 41020,
+          "end_ms": 41280
+        },
+        {
+          "word": "home,",
+          "start_ms": 41280,
+          "end_ms": 41930
+        },
+        {
+          "word": "including",
+          "start_ms": 42020,
+          "end_ms": 42160
+        },
+        {
+          "word": "tales",
+          "start_ms": 42180,
+          "end_ms": 42680
+        },
+        {
+          "word": "from",
+          "start_ms": 42680,
+          "end_ms": 42960
+        },
+        {
+          "word": "One",
+          "start_ms": 42960,
+          "end_ms": 43240
+        },
+        {
+          "word": "Thousand",
+          "start_ms": 43240,
+          "end_ms": 43600
+        },
+        {
+          "word": "and",
+          "start_ms": 43600,
+          "end_ms": 43940
+        },
+        {
+          "word": "One",
+          "start_ms": 43940,
+          "end_ms": 44140
+        },
+        {
+          "word": "Nights.",
+          "start_ms": 44140,
+          "end_ms": 44400
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Outside the house, young Hans soaked up folk stories passed down by word of mouth among local neighbours.",
+      "start_ms": 45440,
+      "end_ms": 51080,
+      "words": [
+        {
+          "word": "Outside",
+          "start_ms": 45440,
+          "end_ms": 45560
+        },
+        {
+          "word": "the",
+          "start_ms": 45560,
+          "end_ms": 46020
+        },
+        {
+          "word": "house,",
+          "start_ms": 46020,
+          "end_ms": 46580
+        },
+        {
+          "word": "young",
+          "start_ms": 46620,
+          "end_ms": 46700
+        },
+        {
+          "word": "Hans",
+          "start_ms": 46700,
+          "end_ms": 46980
+        },
+        {
+          "word": "soaked",
+          "start_ms": 46980,
+          "end_ms": 47400
+        },
+        {
+          "word": "up",
+          "start_ms": 47400,
+          "end_ms": 47640
+        },
+        {
+          "word": "folk",
+          "start_ms": 47640,
+          "end_ms": 47880
+        },
+        {
+          "word": "stories",
+          "start_ms": 47880,
+          "end_ms": 48420
+        },
+        {
+          "word": "passed",
+          "start_ms": 48500,
+          "end_ms": 48680
+        },
+        {
+          "word": "down",
+          "start_ms": 48680,
+          "end_ms": 49000
+        },
+        {
+          "word": "by",
+          "start_ms": 49000,
+          "end_ms": 49180
+        },
+        {
+          "word": "word",
+          "start_ms": 49180,
+          "end_ms": 49400
+        },
+        {
+          "word": "of",
+          "start_ms": 49400,
+          "end_ms": 49520
+        },
+        {
+          "word": "mouth",
+          "start_ms": 49520,
+          "end_ms": 49740
+        },
+        {
+          "word": "among",
+          "start_ms": 49740,
+          "end_ms": 50080
+        },
+        {
+          "word": "local",
+          "start_ms": 50080,
+          "end_ms": 50400
+        },
+        {
+          "word": "neighbours.",
+          "start_ms": 50400,
+          "end_ms": 51080
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Long before he knew how to earn a living, he knew how a spoken story sounded.",
+      "start_ms": 51860,
+      "end_ms": 56160,
+      "words": [
+        {
+          "word": "Long",
+          "start_ms": 51860,
+          "end_ms": 51980
+        },
+        {
+          "word": "before",
+          "start_ms": 51980,
+          "end_ms": 52240
+        },
+        {
+          "word": "he",
+          "start_ms": 52260,
+          "end_ms": 52500
+        },
+        {
+          "word": "knew",
+          "start_ms": 52500,
+          "end_ms": 52680
+        },
+        {
+          "word": "how",
+          "start_ms": 52680,
+          "end_ms": 52920
+        },
+        {
+          "word": "to",
+          "start_ms": 52920,
+          "end_ms": 53020
+        },
+        {
+          "word": "earn",
+          "start_ms": 53020,
+          "end_ms": 53200
+        },
+        {
+          "word": "a",
+          "start_ms": 53200,
+          "end_ms": 53320
+        },
+        {
+          "word": "living,",
+          "start_ms": 53320,
+          "end_ms": 53770
+        },
+        {
+          "word": "he",
+          "start_ms": 54160,
+          "end_ms": 54200
+        },
+        {
+          "word": "knew",
+          "start_ms": 54200,
+          "end_ms": 54380
+        },
+        {
+          "word": "how",
+          "start_ms": 54380,
+          "end_ms": 54640
+        },
+        {
+          "word": "a",
+          "start_ms": 54640,
+          "end_ms": 54840
+        },
+        {
+          "word": "spoken",
+          "start_ms": 54860,
+          "end_ms": 55120
+        },
+        {
+          "word": "story",
+          "start_ms": 55120,
+          "end_ms": 55660
+        },
+        {
+          "word": "sounded.",
+          "start_ms": 55660,
+          "end_ms": 56160
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "At fourteen, carrying little more than ambition and a small sum of money, Andersen left Odense for Copenhagen.",
+      "start_ms": 57200,
+      "end_ms": 64120,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 57200,
+          "end_ms": 57220
+        },
+        {
+          "word": "fourteen,",
+          "start_ms": 57200,
+          "end_ms": 58040
+        },
+        {
+          "word": "carrying",
+          "start_ms": 58300,
+          "end_ms": 58360
+        },
+        {
+          "word": "little",
+          "start_ms": 58360,
+          "end_ms": 58620
+        },
+        {
+          "word": "more",
+          "start_ms": 58620,
+          "end_ms": 58960
+        },
+        {
+          "word": "than",
+          "start_ms": 58960,
+          "end_ms": 59160
+        },
+        {
+          "word": "ambition",
+          "start_ms": 59160,
+          "end_ms": 59560
+        },
+        {
+          "word": "and",
+          "start_ms": 59560,
+          "end_ms": 60060
+        },
+        {
+          "word": "a",
+          "start_ms": 60060,
+          "end_ms": 60160
+        },
+        {
+          "word": "small",
+          "start_ms": 60160,
+          "end_ms": 60420
+        },
+        {
+          "word": "sum",
+          "start_ms": 60420,
+          "end_ms": 60760
+        },
+        {
+          "word": "of",
+          "start_ms": 60760,
+          "end_ms": 60900
+        },
+        {
+          "word": "money,",
+          "start_ms": 60900,
+          "end_ms": 61320
+        },
+        {
+          "word": "Andersen",
+          "start_ms": 61780,
+          "end_ms": 62000
+        },
+        {
+          "word": "left",
+          "start_ms": 62000,
+          "end_ms": 62440
+        },
+        {
+          "word": "Odense",
+          "start_ms": 62440,
+          "end_ms": 62940
+        },
+        {
+          "word": "for",
+          "start_ms": 62940,
+          "end_ms": 63340
+        },
+        {
+          "word": "Copenhagen.",
+          "start_ms": 63340,
+          "end_ms": 64120
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "He did not set out to become a fairy-tale writer.",
+      "start_ms": 64800,
+      "end_ms": 66980,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 64800,
+          "end_ms": 64820
+        },
+        {
+          "word": "did",
+          "start_ms": 64820,
+          "end_ms": 64900
+        },
+        {
+          "word": "not",
+          "start_ms": 64900,
+          "end_ms": 65060
+        },
+        {
+          "word": "set",
+          "start_ms": 65060,
+          "end_ms": 65280
+        },
+        {
+          "word": "out",
+          "start_ms": 65280,
+          "end_ms": 65420
+        },
+        {
+          "word": "to",
+          "start_ms": 65420,
+          "end_ms": 65580
+        },
+        {
+          "word": "become",
+          "start_ms": 65580,
+          "end_ms": 65820
+        },
+        {
+          "word": "a",
+          "start_ms": 65820,
+          "end_ms": 66060
+        },
+        {
+          "word": "fairy-tale",
+          "start_ms": 66060,
+          "end_ms": 66620
+        },
+        {
+          "word": "writer.",
+          "start_ms": 66620,
+          "end_ms": 66980
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "He dreamed of the stage—acting, singing, and dancing at the Royal Theatre.",
+      "start_ms": 67700,
+      "end_ms": 72480,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 67700,
+          "end_ms": 67720
+        },
+        {
+          "word": "dreamed",
+          "start_ms": 67700,
+          "end_ms": 67960
+        },
+        {
+          "word": "of",
+          "start_ms": 67960,
+          "end_ms": 68360
+        },
+        {
+          "word": "the",
+          "start_ms": 68400,
+          "end_ms": 68500
+        },
+        {
+          "word": "stage—acting,",
+          "start_ms": 68500,
+          "end_ms": 69150
+        },
+        {
+          "word": "singing,",
+          "start_ms": 70440,
+          "end_ms": 70540
+        },
+        {
+          "word": "and",
+          "start_ms": 70920,
+          "end_ms": 70940
+        },
+        {
+          "word": "dancing",
+          "start_ms": 70940,
+          "end_ms": 71360
+        },
+        {
+          "word": "at",
+          "start_ms": 71360,
+          "end_ms": 71600
+        },
+        {
+          "word": "the",
+          "start_ms": 71620,
+          "end_ms": 71720
+        },
+        {
+          "word": "Royal",
+          "start_ms": 71720,
+          "end_ms": 71900
+        },
+        {
+          "word": "Theatre.",
+          "start_ms": 71900,
+          "end_ms": 72480
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 3,
+      "text": "Those early theatrical hopes mostly fizzled out, yet patrons in Copenhagen saw promise in his writing and helped fund his schooling.",
+      "start_ms": 73420,
+      "end_ms": 81520,
+      "words": [
+        {
+          "word": "Those",
+          "start_ms": 73420,
+          "end_ms": 73560
+        },
+        {
+          "word": "early",
+          "start_ms": 73560,
+          "end_ms": 73860
+        },
+        {
+          "word": "theatrical",
+          "start_ms": 73860,
+          "end_ms": 74420
+        },
+        {
+          "word": "hopes",
+          "start_ms": 74420,
+          "end_ms": 75000
+        },
+        {
+          "word": "mostly",
+          "start_ms": 75000,
+          "end_ms": 75400
+        },
+        {
+          "word": "fizzled",
+          "start_ms": 75400,
+          "end_ms": 76080
+        },
+        {
+          "word": "out,",
+          "start_ms": 76080,
+          "end_ms": 76420
+        },
+        {
+          "word": "yet",
+          "start_ms": 76920,
+          "end_ms": 77040
+        },
+        {
+          "word": "patrons",
+          "start_ms": 77040,
+          "end_ms": 77440
+        },
+        {
+          "word": "in",
+          "start_ms": 77440,
+          "end_ms": 77680
+        },
+        {
+          "word": "Copenhagen",
+          "start_ms": 77680,
+          "end_ms": 78120
+        },
+        {
+          "word": "saw",
+          "start_ms": 78120,
+          "end_ms": 78620
+        },
+        {
+          "word": "promise",
+          "start_ms": 78620,
+          "end_ms": 78880
+        },
+        {
+          "word": "in",
+          "start_ms": 78920,
+          "end_ms": 79300
+        },
+        {
+          "word": "his",
+          "start_ms": 79300,
+          "end_ms": 79420
+        },
+        {
+          "word": "writing",
+          "start_ms": 79420,
+          "end_ms": 79680
+        },
+        {
+          "word": "and",
+          "start_ms": 79680,
+          "end_ms": 80240
+        },
+        {
+          "word": "helped",
+          "start_ms": 80240,
+          "end_ms": 80440
+        },
+        {
+          "word": "fund",
+          "start_ms": 80440,
+          "end_ms": 80780
+        },
+        {
+          "word": "his",
+          "start_ms": 80780,
+          "end_ms": 80980
+        },
+        {
+          "word": "schooling.",
+          "start_ms": 80980,
+          "end_ms": 81520
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Over his long career, Andersen wrote across nearly every literary form: poetry, plays, travel books, and novels.",
+      "start_ms": 82300,
+      "end_ms": 90370,
+      "words": [
+        {
+          "word": "Over",
+          "start_ms": 82300,
+          "end_ms": 82400
+        },
+        {
+          "word": "his",
+          "start_ms": 82400,
+          "end_ms": 82580
+        },
+        {
+          "word": "long",
+          "start_ms": 82580,
+          "end_ms": 82760
+        },
+        {
+          "word": "career,",
+          "start_ms": 82760,
+          "end_ms": 83210
+        },
+        {
+          "word": "Andersen",
+          "start_ms": 83480,
+          "end_ms": 83800
+        },
+        {
+          "word": "wrote",
+          "start_ms": 83800,
+          "end_ms": 84020
+        },
+        {
+          "word": "across",
+          "start_ms": 84020,
+          "end_ms": 84340
+        },
+        {
+          "word": "nearly",
+          "start_ms": 84340,
+          "end_ms": 84660
+        },
+        {
+          "word": "every",
+          "start_ms": 84660,
+          "end_ms": 85160
+        },
+        {
+          "word": "literary",
+          "start_ms": 85160,
+          "end_ms": 85280
+        },
+        {
+          "word": "form:",
+          "start_ms": 85280,
+          "end_ms": 86080
+        },
+        {
+          "word": "poetry,",
+          "start_ms": 86900,
+          "end_ms": 87400
+        },
+        {
+          "word": "plays,",
+          "start_ms": 87540,
+          "end_ms": 88000
+        },
+        {
+          "word": "travel",
+          "start_ms": 88340,
+          "end_ms": 88480
+        },
+        {
+          "word": "books,",
+          "start_ms": 88480,
+          "end_ms": 89020
+        },
+        {
+          "word": "and",
+          "start_ms": 89120,
+          "end_ms": 89140
+        },
+        {
+          "word": "novels.",
+          "start_ms": 89120,
+          "end_ms": 90370
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "What made his name travel around the world, however, began in 1835 as a slim, inexpensive booklet of fairy tales told for children.",
+      "start_ms": 90540,
+      "end_ms": 99630,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 90540,
+          "end_ms": 90560
+        },
+        {
+          "word": "made",
+          "start_ms": 90540,
+          "end_ms": 90720
+        },
+        {
+          "word": "his",
+          "start_ms": 90720,
+          "end_ms": 90960
+        },
+        {
+          "word": "name",
+          "start_ms": 90960,
+          "end_ms": 91240
+        },
+        {
+          "word": "travel",
+          "start_ms": 91240,
+          "end_ms": 91540
+        },
+        {
+          "word": "around",
+          "start_ms": 91540,
+          "end_ms": 92020
+        },
+        {
+          "word": "the",
+          "start_ms": 92020,
+          "end_ms": 92160
+        },
+        {
+          "word": "world,",
+          "start_ms": 92160,
+          "end_ms": 92560
+        },
+        {
+          "word": "however,",
+          "start_ms": 92640,
+          "end_ms": 92960
+        },
+        {
+          "word": "began",
+          "start_ms": 93440,
+          "end_ms": 93600
+        },
+        {
+          "word": "in",
+          "start_ms": 93600,
+          "end_ms": 93880
+        },
+        {
+          "word": "1835",
+          "start_ms": 93880,
+          "end_ms": 94880
+        },
+        {
+          "word": "as",
+          "start_ms": 94880,
+          "end_ms": 95320
+        },
+        {
+          "word": "a",
+          "start_ms": 95320,
+          "end_ms": 95500
+        },
+        {
+          "word": "slim,",
+          "start_ms": 95500,
+          "end_ms": 96340
+        },
+        {
+          "word": "inexpensive",
+          "start_ms": 96400,
+          "end_ms": 96620
+        },
+        {
+          "word": "booklet",
+          "start_ms": 96620,
+          "end_ms": 97240
+        },
+        {
+          "word": "of",
+          "start_ms": 97240,
+          "end_ms": 97520
+        },
+        {
+          "word": "fairy",
+          "start_ms": 97640,
+          "end_ms": 97740
+        },
+        {
+          "word": "tales",
+          "start_ms": 97740,
+          "end_ms": 98120
+        },
+        {
+          "word": "told",
+          "start_ms": 98120,
+          "end_ms": 98440
+        },
+        {
+          "word": "for",
+          "start_ms": 98440,
+          "end_ms": 98780
+        },
+        {
+          "word": "children.",
+          "start_ms": 98780,
+          "end_ms": 99630
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 4,
+      "text": "Readers noticed something fresh right away.",
+      "start_ms": 100200,
+      "end_ms": 102590,
+      "words": [
+        {
+          "word": "Readers",
+          "start_ms": 100200,
+          "end_ms": 100220
+        },
+        {
+          "word": "noticed",
+          "start_ms": 100220,
+          "end_ms": 100480
+        },
+        {
+          "word": "something",
+          "start_ms": 100480,
+          "end_ms": 100860
+        },
+        {
+          "word": "fresh",
+          "start_ms": 100860,
+          "end_ms": 101220
+        },
+        {
+          "word": "right",
+          "start_ms": 101220,
+          "end_ms": 101640
+        },
+        {
+          "word": "away.",
+          "start_ms": 101640,
+          "end_ms": 102590
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 4,
+      "text": "Instead of stiff, formal book language, his sentences sounded like someone sitting across the table talking to you.",
+      "start_ms": 102980,
+      "end_ms": 108860,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 102980,
+          "end_ms": 103000
+        },
+        {
+          "word": "of",
+          "start_ms": 102980,
+          "end_ms": 103140
+        },
+        {
+          "word": "stiff,",
+          "start_ms": 103140,
+          "end_ms": 103540
+        },
+        {
+          "word": "formal",
+          "start_ms": 104160,
+          "end_ms": 104280
+        },
+        {
+          "word": "book",
+          "start_ms": 104280,
+          "end_ms": 104500
+        },
+        {
+          "word": "language,",
+          "start_ms": 104500,
+          "end_ms": 105050
+        },
+        {
+          "word": "his",
+          "start_ms": 105480,
+          "end_ms": 105560
+        },
+        {
+          "word": "sentences",
+          "start_ms": 105560,
+          "end_ms": 105940
+        },
+        {
+          "word": "sounded",
+          "start_ms": 105940,
+          "end_ms": 106440
+        },
+        {
+          "word": "like",
+          "start_ms": 106440,
+          "end_ms": 106720
+        },
+        {
+          "word": "someone",
+          "start_ms": 106720,
+          "end_ms": 107000
+        },
+        {
+          "word": "sitting",
+          "start_ms": 107000,
+          "end_ms": 107300
+        },
+        {
+          "word": "across",
+          "start_ms": 107300,
+          "end_ms": 107640
+        },
+        {
+          "word": "the",
+          "start_ms": 107640,
+          "end_ms": 107900
+        },
+        {
+          "word": "table",
+          "start_ms": 108000,
+          "end_ms": 108100
+        },
+        {
+          "word": "talking",
+          "start_ms": 108100,
+          "end_ms": 108500
+        },
+        {
+          "word": "to",
+          "start_ms": 108640,
+          "end_ms": 108740
+        },
+        {
+          "word": "you.",
+          "start_ms": 108740,
+          "end_ms": 108860
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "To understand why that spoken voice mattered so much, it helps to remember what European children's books looked like in the 1830s.",
+      "start_ms": 109660,
+      "end_ms": 117880,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 109660,
+          "end_ms": 109760
+        },
+        {
+          "word": "understand",
+          "start_ms": 109760,
+          "end_ms": 110080
+        },
+        {
+          "word": "why",
+          "start_ms": 110080,
+          "end_ms": 110560
+        },
+        {
+          "word": "that",
+          "start_ms": 110560,
+          "end_ms": 110840
+        },
+        {
+          "word": "spoken",
+          "start_ms": 110840,
+          "end_ms": 111180
+        },
+        {
+          "word": "voice",
+          "start_ms": 111180,
+          "end_ms": 111540
+        },
+        {
+          "word": "mattered",
+          "start_ms": 111540,
+          "end_ms": 111920
+        },
+        {
+          "word": "so",
+          "start_ms": 111920,
+          "end_ms": 112300
+        },
+        {
+          "word": "much,",
+          "start_ms": 112300,
+          "end_ms": 112600
+        },
+        {
+          "word": "it",
+          "start_ms": 112620,
+          "end_ms": 113320
+        },
+        {
+          "word": "helps",
+          "start_ms": 113320,
+          "end_ms": 113480
+        },
+        {
+          "word": "to",
+          "start_ms": 113480,
+          "end_ms": 113720
+        },
+        {
+          "word": "remember",
+          "start_ms": 113720,
+          "end_ms": 113920
+        },
+        {
+          "word": "what",
+          "start_ms": 113920,
+          "end_ms": 114240
+        },
+        {
+          "word": "European",
+          "start_ms": 114240,
+          "end_ms": 114520
+        },
+        {
+          "word": "children's",
+          "start_ms": 114520,
+          "end_ms": 114960
+        },
+        {
+          "word": "books",
+          "start_ms": 114960,
+          "end_ms": 115460
+        },
+        {
+          "word": "looked",
+          "start_ms": 115480,
+          "end_ms": 115680
+        },
+        {
+          "word": "like",
+          "start_ms": 115680,
+          "end_ms": 115920
+        },
+        {
+          "word": "in",
+          "start_ms": 115920,
+          "end_ms": 116120
+        },
+        {
+          "word": "the",
+          "start_ms": 116120,
+          "end_ms": 116220
+        },
+        {
+          "word": "1830s.",
+          "start_ms": 116220,
+          "end_ms": 117880
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "Most were stiff moral lessons designed to lecture young readers on manners and obedience.",
+      "start_ms": 117880,
+      "end_ms": 123100,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 117880,
+          "end_ms": 117960
+        },
+        {
+          "word": "were",
+          "start_ms": 117960,
+          "end_ms": 118140
+        },
+        {
+          "word": "stiff",
+          "start_ms": 118140,
+          "end_ms": 118500
+        },
+        {
+          "word": "moral",
+          "start_ms": 118500,
+          "end_ms": 118920
+        },
+        {
+          "word": "lessons",
+          "start_ms": 118920,
+          "end_ms": 119400
+        },
+        {
+          "word": "designed",
+          "start_ms": 119400,
+          "end_ms": 119960
+        },
+        {
+          "word": "to",
+          "start_ms": 119960,
+          "end_ms": 120240
+        },
+        {
+          "word": "lecture",
+          "start_ms": 120240,
+          "end_ms": 120420
+        },
+        {
+          "word": "young",
+          "start_ms": 120420,
+          "end_ms": 120800
+        },
+        {
+          "word": "readers",
+          "start_ms": 120800,
+          "end_ms": 121160
+        },
+        {
+          "word": "on",
+          "start_ms": 121160,
+          "end_ms": 121460
+        },
+        {
+          "word": "manners",
+          "start_ms": 121460,
+          "end_ms": 121840
+        },
+        {
+          "word": "and",
+          "start_ms": 121840,
+          "end_ms": 122200
+        },
+        {
+          "word": "obedience.",
+          "start_ms": 122200,
+          "end_ms": 123100
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 5,
+      "text": "Andersen flipped that habit on its head.",
+      "start_ms": 123640,
+      "end_ms": 125600,
+      "words": [
+        {
+          "word": "Andersen",
+          "start_ms": 123640,
+          "end_ms": 123860
+        },
+        {
+          "word": "flipped",
+          "start_ms": 123860,
+          "end_ms": 124320
+        },
+        {
+          "word": "that",
+          "start_ms": 124320,
+          "end_ms": 124620
+        },
+        {
+          "word": "habit",
+          "start_ms": 124620,
+          "end_ms": 124940
+        },
+        {
+          "word": "on",
+          "start_ms": 124940,
+          "end_ms": 125140
+        },
+        {
+          "word": "its",
+          "start_ms": 125140,
+          "end_ms": 125280
+        },
+        {
+          "word": "head.",
+          "start_ms": 125280,
+          "end_ms": 125600
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 5,
+      "text": "He opened stories mid-action, used playful exclamations, and let tin soldiers, darning needles, and fir trees speak with sharp, unmistakable personalities.",
+      "start_ms": 126200,
+      "end_ms": 137000,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 126200,
+          "end_ms": 126220
+        },
+        {
+          "word": "opened",
+          "start_ms": 126200,
+          "end_ms": 126440
+        },
+        {
+          "word": "stories",
+          "start_ms": 126440,
+          "end_ms": 126820
+        },
+        {
+          "word": "mid-action,",
+          "start_ms": 126820,
+          "end_ms": 127720
+        },
+        {
+          "word": "used",
+          "start_ms": 128180,
+          "end_ms": 128280
+        },
+        {
+          "word": "playful",
+          "start_ms": 128280,
+          "end_ms": 128640
+        },
+        {
+          "word": "exclamations,",
+          "start_ms": 128640,
+          "end_ms": 129540
+        },
+        {
+          "word": "and",
+          "start_ms": 130220,
+          "end_ms": 130240
+        },
+        {
+          "word": "let",
+          "start_ms": 130240,
+          "end_ms": 130420
+        },
+        {
+          "word": "tin",
+          "start_ms": 130420,
+          "end_ms": 130700
+        },
+        {
+          "word": "soldiers,",
+          "start_ms": 130700,
+          "end_ms": 131400
+        },
+        {
+          "word": "darning",
+          "start_ms": 131620,
+          "end_ms": 131760
+        },
+        {
+          "word": "needles,",
+          "start_ms": 131760,
+          "end_ms": 132360
+        },
+        {
+          "word": "and",
+          "start_ms": 132420,
+          "end_ms": 132480
+        },
+        {
+          "word": "fir",
+          "start_ms": 132480,
+          "end_ms": 132680
+        },
+        {
+          "word": "trees",
+          "start_ms": 132680,
+          "end_ms": 133020
+        },
+        {
+          "word": "speak",
+          "start_ms": 133020,
+          "end_ms": 133600
+        },
+        {
+          "word": "with",
+          "start_ms": 133600,
+          "end_ms": 133800
+        },
+        {
+          "word": "sharp,",
+          "start_ms": 133800,
+          "end_ms": 134620
+        },
+        {
+          "word": "unmistakable",
+          "start_ms": 134620,
+          "end_ms": 135280
+        },
+        {
+          "word": "personalities.",
+          "start_ms": 135280,
+          "end_ms": 137000
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 5,
+      "text": "Adults who picked up the booklets to read to their children soon found themselves laughing—and occasionally wiping away a quiet tear.",
+      "start_ms": 137000,
+      "end_ms": 144520,
+      "words": [
+        {
+          "word": "Adults",
+          "start_ms": 137000,
+          "end_ms": 137020
+        },
+        {
+          "word": "who",
+          "start_ms": 137000,
+          "end_ms": 137340
+        },
+        {
+          "word": "picked",
+          "start_ms": 137340,
+          "end_ms": 137500
+        },
+        {
+          "word": "up",
+          "start_ms": 137500,
+          "end_ms": 137720
+        },
+        {
+          "word": "the",
+          "start_ms": 137720,
+          "end_ms": 137920
+        },
+        {
+          "word": "booklets",
+          "start_ms": 137920,
+          "end_ms": 138300
+        },
+        {
+          "word": "to",
+          "start_ms": 138300,
+          "end_ms": 138560
+        },
+        {
+          "word": "read",
+          "start_ms": 138560,
+          "end_ms": 138700
+        },
+        {
+          "word": "to",
+          "start_ms": 138700,
+          "end_ms": 138880
+        },
+        {
+          "word": "their",
+          "start_ms": 138880,
+          "end_ms": 139020
+        },
+        {
+          "word": "children",
+          "start_ms": 139020,
+          "end_ms": 139300
+        },
+        {
+          "word": "soon",
+          "start_ms": 139300,
+          "end_ms": 139850
+        },
+        {
+          "word": "found",
+          "start_ms": 139980,
+          "end_ms": 140320
+        },
+        {
+          "word": "themselves",
+          "start_ms": 140320,
+          "end_ms": 140680
+        },
+        {
+          "word": "laughing—and",
+          "start_ms": 140680,
+          "end_ms": 142020
+        },
+        {
+          "word": "occasionally",
+          "start_ms": 142020,
+          "end_ms": 142580
+        },
+        {
+          "word": "wiping",
+          "start_ms": 142580,
+          "end_ms": 143120
+        },
+        {
+          "word": "away",
+          "start_ms": 143120,
+          "end_ms": 143580
+        },
+        {
+          "word": "a",
+          "start_ms": 143580,
+          "end_ms": 143740
+        },
+        {
+          "word": "quiet",
+          "start_ms": 143880,
+          "end_ms": 144000
+        },
+        {
+          "word": "tear.",
+          "start_ms": 144000,
+          "end_ms": 144520
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 6,
+      "text": "Take The Princess and the Pea, one of his shortest tales.",
+      "start_ms": 145480,
+      "end_ms": 148040,
+      "words": [
+        {
+          "word": "Take",
+          "start_ms": 145480,
+          "end_ms": 145580
+        },
+        {
+          "word": "The",
+          "start_ms": 145580,
+          "end_ms": 145820
+        },
+        {
+          "word": "Princess",
+          "start_ms": 145820,
+          "end_ms": 146120
+        },
+        {
+          "word": "and",
+          "start_ms": 146120,
+          "end_ms": 146420
+        },
+        {
+          "word": "the",
+          "start_ms": 146420,
+          "end_ms": 146540
+        },
+        {
+          "word": "Pea,",
+          "start_ms": 146540,
+          "end_ms": 146820
+        },
+        {
+          "word": "one",
+          "start_ms": 147300,
+          "end_ms": 147340
+        },
+        {
+          "word": "of",
+          "start_ms": 147340,
+          "end_ms": 147400
+        },
+        {
+          "word": "his",
+          "start_ms": 147400,
+          "end_ms": 147520
+        },
+        {
+          "word": "shortest",
+          "start_ms": 147520,
+          "end_ms": 147740
+        },
+        {
+          "word": "tales.",
+          "start_ms": 147740,
+          "end_ms": 148040
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 6,
+      "text": "A prince wants to marry a real princess, but he can never be sure whether the women he meets are genuine.",
+      "start_ms": 148840,
+      "end_ms": 154620,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 148840,
+          "end_ms": 148860
+        },
+        {
+          "word": "prince",
+          "start_ms": 148840,
+          "end_ms": 149060
+        },
+        {
+          "word": "wants",
+          "start_ms": 149060,
+          "end_ms": 149420
+        },
+        {
+          "word": "to",
+          "start_ms": 149420,
+          "end_ms": 149640
+        },
+        {
+          "word": "marry",
+          "start_ms": 149640,
+          "end_ms": 149880
+        },
+        {
+          "word": "a",
+          "start_ms": 149880,
+          "end_ms": 150100
+        },
+        {
+          "word": "real",
+          "start_ms": 150100,
+          "end_ms": 150360
+        },
+        {
+          "word": "princess,",
+          "start_ms": 150360,
+          "end_ms": 150960
+        },
+        {
+          "word": "but",
+          "start_ms": 151540,
+          "end_ms": 151640
+        },
+        {
+          "word": "he",
+          "start_ms": 151640,
+          "end_ms": 151740
+        },
+        {
+          "word": "can",
+          "start_ms": 151740,
+          "end_ms": 151880
+        },
+        {
+          "word": "never",
+          "start_ms": 151880,
+          "end_ms": 152180
+        },
+        {
+          "word": "be",
+          "start_ms": 152180,
+          "end_ms": 152420
+        },
+        {
+          "word": "sure",
+          "start_ms": 152420,
+          "end_ms": 152640
+        },
+        {
+          "word": "whether",
+          "start_ms": 152640,
+          "end_ms": 152940
+        },
+        {
+          "word": "the",
+          "start_ms": 152940,
+          "end_ms": 153140
+        },
+        {
+          "word": "women",
+          "start_ms": 153140,
+          "end_ms": 153320
+        },
+        {
+          "word": "he",
+          "start_ms": 153320,
+          "end_ms": 153520
+        },
+        {
+          "word": "meets",
+          "start_ms": 153520,
+          "end_ms": 153900
+        },
+        {
+          "word": "are",
+          "start_ms": 153920,
+          "end_ms": 154120
+        },
+        {
+          "word": "genuine.",
+          "start_ms": 154120,
+          "end_ms": 154620
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 6,
+      "text": "One stormy night, a rain-soaked girl knocks at the city gate claiming to be a princess.",
+      "start_ms": 155500,
+      "end_ms": 160960,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 155500,
+          "end_ms": 155620
+        },
+        {
+          "word": "stormy",
+          "start_ms": 155620,
+          "end_ms": 156100
+        },
+        {
+          "word": "night,",
+          "start_ms": 156100,
+          "end_ms": 156440
+        },
+        {
+          "word": "a",
+          "start_ms": 156780,
+          "end_ms": 156800
+        },
+        {
+          "word": "rain-soaked",
+          "start_ms": 156800,
+          "end_ms": 157480
+        },
+        {
+          "word": "girl",
+          "start_ms": 157480,
+          "end_ms": 157760
+        },
+        {
+          "word": "knocks",
+          "start_ms": 157760,
+          "end_ms": 158160
+        },
+        {
+          "word": "at",
+          "start_ms": 158160,
+          "end_ms": 158520
+        },
+        {
+          "word": "the",
+          "start_ms": 158520,
+          "end_ms": 158660
+        },
+        {
+          "word": "city",
+          "start_ms": 158660,
+          "end_ms": 158840
+        },
+        {
+          "word": "gate",
+          "start_ms": 158840,
+          "end_ms": 159120
+        },
+        {
+          "word": "claiming",
+          "start_ms": 159120,
+          "end_ms": 159900
+        },
+        {
+          "word": "to",
+          "start_ms": 159900,
+          "end_ms": 160200
+        },
+        {
+          "word": "be",
+          "start_ms": 160200,
+          "end_ms": 160360
+        },
+        {
+          "word": "a",
+          "start_ms": 160360,
+          "end_ms": 160540
+        },
+        {
+          "word": "princess.",
+          "start_ms": 160540,
+          "end_ms": 160960
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 6,
+      "text": "The queen tests her quietly by slipping a single dried pea beneath twenty mattresses and twenty feather beds.",
+      "start_ms": 161860,
+      "end_ms": 168240,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 161860,
+          "end_ms": 161960
+        },
+        {
+          "word": "queen",
+          "start_ms": 161960,
+          "end_ms": 162100
+        },
+        {
+          "word": "tests",
+          "start_ms": 162100,
+          "end_ms": 162400
+        },
+        {
+          "word": "her",
+          "start_ms": 162400,
+          "end_ms": 162720
+        },
+        {
+          "word": "quietly",
+          "start_ms": 162720,
+          "end_ms": 163000
+        },
+        {
+          "word": "by",
+          "start_ms": 163000,
+          "end_ms": 163440
+        },
+        {
+          "word": "slipping",
+          "start_ms": 163440,
+          "end_ms": 163720
+        },
+        {
+          "word": "a",
+          "start_ms": 163720,
+          "end_ms": 164040
+        },
+        {
+          "word": "single",
+          "start_ms": 164040,
+          "end_ms": 164400
+        },
+        {
+          "word": "dried",
+          "start_ms": 164400,
+          "end_ms": 164740
+        },
+        {
+          "word": "pea",
+          "start_ms": 164740,
+          "end_ms": 165380
+        },
+        {
+          "word": "beneath",
+          "start_ms": 165400,
+          "end_ms": 165580
+        },
+        {
+          "word": "twenty",
+          "start_ms": 165580,
+          "end_ms": 166120
+        },
+        {
+          "word": "mattresses",
+          "start_ms": 166120,
+          "end_ms": 166600
+        },
+        {
+          "word": "and",
+          "start_ms": 166600,
+          "end_ms": 167040
+        },
+        {
+          "word": "twenty",
+          "start_ms": 167040,
+          "end_ms": 167340
+        },
+        {
+          "word": "feather",
+          "start_ms": 167340,
+          "end_ms": 167720
+        },
+        {
+          "word": "beds.",
+          "start_ms": 167720,
+          "end_ms": 168240
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 6,
+      "text": "The next morning, the girl wakes up bruised from head to toe—proof, in the story's playful logic, of royal sensitivity.",
+      "start_ms": 168920,
+      "end_ms": 176680,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 168920,
+          "end_ms": 169020
+        },
+        {
+          "word": "next",
+          "start_ms": 169020,
+          "end_ms": 169160
+        },
+        {
+          "word": "morning,",
+          "start_ms": 169160,
+          "end_ms": 169510
+        },
+        {
+          "word": "the",
+          "start_ms": 170000,
+          "end_ms": 170020
+        },
+        {
+          "word": "girl",
+          "start_ms": 170020,
+          "end_ms": 170180
+        },
+        {
+          "word": "wakes",
+          "start_ms": 170180,
+          "end_ms": 170460
+        },
+        {
+          "word": "up",
+          "start_ms": 170460,
+          "end_ms": 170760
+        },
+        {
+          "word": "bruised",
+          "start_ms": 170760,
+          "end_ms": 171200
+        },
+        {
+          "word": "from",
+          "start_ms": 171200,
+          "end_ms": 171680
+        },
+        {
+          "word": "head",
+          "start_ms": 171680,
+          "end_ms": 171940
+        },
+        {
+          "word": "to",
+          "start_ms": 171940,
+          "end_ms": 172140
+        },
+        {
+          "word": "toe—proof,",
+          "start_ms": 172140,
+          "end_ms": 172840
+        },
+        {
+          "word": "in",
+          "start_ms": 173760,
+          "end_ms": 173780
+        },
+        {
+          "word": "the",
+          "start_ms": 173780,
+          "end_ms": 173880
+        },
+        {
+          "word": "story's",
+          "start_ms": 173880,
+          "end_ms": 174280
+        },
+        {
+          "word": "playful",
+          "start_ms": 174280,
+          "end_ms": 174620
+        },
+        {
+          "word": "logic,",
+          "start_ms": 174620,
+          "end_ms": 175160
+        },
+        {
+          "word": "of",
+          "start_ms": 175320,
+          "end_ms": 175420
+        },
+        {
+          "word": "royal",
+          "start_ms": 175420,
+          "end_ms": 175780
+        },
+        {
+          "word": "sensitivity.",
+          "start_ms": 175780,
+          "end_ms": 176680
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 7,
+      "text": "Or look at The Ugly Duckling, where a large, awkward bird is pecked and mocked in the farmyard until winter passes and he catches sight of his reflection among a flock of swans.",
+      "start_ms": 177740,
+      "end_ms": 188360,
+      "words": [
+        {
+          "word": "Or",
+          "start_ms": 177740,
+          "end_ms": 177820
+        },
+        {
+          "word": "look",
+          "start_ms": 177820,
+          "end_ms": 178020
+        },
+        {
+          "word": "at",
+          "start_ms": 178020,
+          "end_ms": 178160
+        },
+        {
+          "word": "The",
+          "start_ms": 178160,
+          "end_ms": 178280
+        },
+        {
+          "word": "Ugly",
+          "start_ms": 178280,
+          "end_ms": 178580
+        },
+        {
+          "word": "Duckling,",
+          "start_ms": 178580,
+          "end_ms": 179080
+        },
+        {
+          "word": "where",
+          "start_ms": 179460,
+          "end_ms": 179560
+        },
+        {
+          "word": "a",
+          "start_ms": 179560,
+          "end_ms": 179720
+        },
+        {
+          "word": "large,",
+          "start_ms": 179720,
+          "end_ms": 180120
+        },
+        {
+          "word": "awkward",
+          "start_ms": 180500,
+          "end_ms": 180700
+        },
+        {
+          "word": "bird",
+          "start_ms": 180700,
+          "end_ms": 181060
+        },
+        {
+          "word": "is",
+          "start_ms": 181060,
+          "end_ms": 181360
+        },
+        {
+          "word": "pecked",
+          "start_ms": 181360,
+          "end_ms": 181940
+        },
+        {
+          "word": "and",
+          "start_ms": 182020,
+          "end_ms": 182120
+        },
+        {
+          "word": "mocked",
+          "start_ms": 182120,
+          "end_ms": 182380
+        },
+        {
+          "word": "in",
+          "start_ms": 182380,
+          "end_ms": 182720
+        },
+        {
+          "word": "the",
+          "start_ms": 182720,
+          "end_ms": 182800
+        },
+        {
+          "word": "farmyard",
+          "start_ms": 182800,
+          "end_ms": 183280
+        },
+        {
+          "word": "until",
+          "start_ms": 183280,
+          "end_ms": 183920
+        },
+        {
+          "word": "winter",
+          "start_ms": 183920,
+          "end_ms": 184160
+        },
+        {
+          "word": "passes",
+          "start_ms": 184160,
+          "end_ms": 184620
+        },
+        {
+          "word": "and",
+          "start_ms": 184620,
+          "end_ms": 185240
+        },
+        {
+          "word": "he",
+          "start_ms": 185240,
+          "end_ms": 185300
+        },
+        {
+          "word": "catches",
+          "start_ms": 185300,
+          "end_ms": 185580
+        },
+        {
+          "word": "sight",
+          "start_ms": 185580,
+          "end_ms": 185940
+        },
+        {
+          "word": "of",
+          "start_ms": 185940,
+          "end_ms": 186080
+        },
+        {
+          "word": "his",
+          "start_ms": 186080,
+          "end_ms": 186180
+        },
+        {
+          "word": "reflection",
+          "start_ms": 186180,
+          "end_ms": 186500
+        },
+        {
+          "word": "among",
+          "start_ms": 186500,
+          "end_ms": 187040
+        },
+        {
+          "word": "a",
+          "start_ms": 187040,
+          "end_ms": 187160
+        },
+        {
+          "word": "flock",
+          "start_ms": 187160,
+          "end_ms": 187400
+        },
+        {
+          "word": "of",
+          "start_ms": 187400,
+          "end_ms": 187660
+        },
+        {
+          "word": "swans.",
+          "start_ms": 187660,
+          "end_ms": 188360
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 7,
+      "text": "Andersen did not invent every plot from scratch; some drew on old Danish folk tales, while others came wholly from his own imagination.",
+      "start_ms": 189600,
+      "end_ms": 196580,
+      "words": [
+        {
+          "word": "Andersen",
+          "start_ms": 189600,
+          "end_ms": 189620
+        },
+        {
+          "word": "did",
+          "start_ms": 189600,
+          "end_ms": 189840
+        },
+        {
+          "word": "not",
+          "start_ms": 189840,
+          "end_ms": 190040
+        },
+        {
+          "word": "invent",
+          "start_ms": 190040,
+          "end_ms": 190320
+        },
+        {
+          "word": "every",
+          "start_ms": 190320,
+          "end_ms": 190600
+        },
+        {
+          "word": "plot",
+          "start_ms": 190600,
+          "end_ms": 190920
+        },
+        {
+          "word": "from",
+          "start_ms": 190920,
+          "end_ms": 191160
+        },
+        {
+          "word": "scratch;",
+          "start_ms": 191390,
+          "end_ms": 192140
+        },
+        {
+          "word": "some",
+          "start_ms": 192140,
+          "end_ms": 192240
+        },
+        {
+          "word": "drew",
+          "start_ms": 192240,
+          "end_ms": 192480
+        },
+        {
+          "word": "on",
+          "start_ms": 192480,
+          "end_ms": 192660
+        },
+        {
+          "word": "old",
+          "start_ms": 192660,
+          "end_ms": 192880
+        },
+        {
+          "word": "Danish",
+          "start_ms": 192880,
+          "end_ms": 193260
+        },
+        {
+          "word": "folk",
+          "start_ms": 193260,
+          "end_ms": 193560
+        },
+        {
+          "word": "tales,",
+          "start_ms": 193560,
+          "end_ms": 194180
+        },
+        {
+          "word": "while",
+          "start_ms": 194280,
+          "end_ms": 194380
+        },
+        {
+          "word": "others",
+          "start_ms": 194380,
+          "end_ms": 194620
+        },
+        {
+          "word": "came",
+          "start_ms": 194620,
+          "end_ms": 194860
+        },
+        {
+          "word": "wholly",
+          "start_ms": 194860,
+          "end_ms": 195140
+        },
+        {
+          "word": "from",
+          "start_ms": 195140,
+          "end_ms": 195460
+        },
+        {
+          "word": "his",
+          "start_ms": 195460,
+          "end_ms": 195640
+        },
+        {
+          "word": "own",
+          "start_ms": 195640,
+          "end_ms": 195880
+        },
+        {
+          "word": "imagination.",
+          "start_ms": 195980,
+          "end_ms": 196580
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 7,
+      "text": "Either way, he shaped them with an ear for rhythm, humour, and sudden moments of ache.",
+      "start_ms": 197480,
+      "end_ms": 202340,
+      "words": [
+        {
+          "word": "Either",
+          "start_ms": 197480,
+          "end_ms": 197500
+        },
+        {
+          "word": "way,",
+          "start_ms": 197500,
+          "end_ms": 198000
+        },
+        {
+          "word": "he",
+          "start_ms": 198160,
+          "end_ms": 198180
+        },
+        {
+          "word": "shaped",
+          "start_ms": 198160,
+          "end_ms": 198460
+        },
+        {
+          "word": "them",
+          "start_ms": 198460,
+          "end_ms": 198720
+        },
+        {
+          "word": "with",
+          "start_ms": 198720,
+          "end_ms": 198880
+        },
+        {
+          "word": "an",
+          "start_ms": 198880,
+          "end_ms": 198980
+        },
+        {
+          "word": "ear",
+          "start_ms": 198980,
+          "end_ms": 199220
+        },
+        {
+          "word": "for",
+          "start_ms": 199220,
+          "end_ms": 199460
+        },
+        {
+          "word": "rhythm,",
+          "start_ms": 199460,
+          "end_ms": 200060
+        },
+        {
+          "word": "humour,",
+          "start_ms": 200500,
+          "end_ms": 200840
+        },
+        {
+          "word": "and",
+          "start_ms": 201140,
+          "end_ms": 201240
+        },
+        {
+          "word": "sudden",
+          "start_ms": 201240,
+          "end_ms": 201600
+        },
+        {
+          "word": "moments",
+          "start_ms": 201600,
+          "end_ms": 201940
+        },
+        {
+          "word": "of",
+          "start_ms": 201940,
+          "end_ms": 202240
+        },
+        {
+          "word": "ache.",
+          "start_ms": 202240,
+          "end_ms": 202340
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 8,
+      "text": "The library's manuscripts reveal just how hard he worked to make those tales sound effortless.",
+      "start_ms": 203700,
+      "end_ms": 208830,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 203700,
+          "end_ms": 203720
+        },
+        {
+          "word": "library's",
+          "start_ms": 203720,
+          "end_ms": 204320
+        },
+        {
+          "word": "manuscripts",
+          "start_ms": 204320,
+          "end_ms": 204620
+        },
+        {
+          "word": "reveal",
+          "start_ms": 204620,
+          "end_ms": 205140
+        },
+        {
+          "word": "just",
+          "start_ms": 205140,
+          "end_ms": 205540
+        },
+        {
+          "word": "how",
+          "start_ms": 205540,
+          "end_ms": 205860
+        },
+        {
+          "word": "hard",
+          "start_ms": 205860,
+          "end_ms": 206220
+        },
+        {
+          "word": "he",
+          "start_ms": 206220,
+          "end_ms": 206400
+        },
+        {
+          "word": "worked",
+          "start_ms": 206400,
+          "end_ms": 206620
+        },
+        {
+          "word": "to",
+          "start_ms": 206620,
+          "end_ms": 206940
+        },
+        {
+          "word": "make",
+          "start_ms": 206940,
+          "end_ms": 207140
+        },
+        {
+          "word": "those",
+          "start_ms": 207140,
+          "end_ms": 207400
+        },
+        {
+          "word": "tales",
+          "start_ms": 207400,
+          "end_ms": 207660
+        },
+        {
+          "word": "sound",
+          "start_ms": 207660,
+          "end_ms": 208180
+        },
+        {
+          "word": "effortless.",
+          "start_ms": 208180,
+          "end_ms": 208830
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 8,
+      "text": "Page after page is covered in crossings-out, squeezed-in words, and rewritten endings.",
+      "start_ms": 209660,
+      "end_ms": 214740,
+      "words": [
+        {
+          "word": "Page",
+          "start_ms": 209660,
+          "end_ms": 209700
+        },
+        {
+          "word": "after",
+          "start_ms": 209700,
+          "end_ms": 209960
+        },
+        {
+          "word": "page",
+          "start_ms": 209960,
+          "end_ms": 210360
+        },
+        {
+          "word": "is",
+          "start_ms": 210360,
+          "end_ms": 210620
+        },
+        {
+          "word": "covered",
+          "start_ms": 210620,
+          "end_ms": 210880
+        },
+        {
+          "word": "in",
+          "start_ms": 210880,
+          "end_ms": 211140
+        },
+        {
+          "word": "crossings-out,",
+          "start_ms": 211140,
+          "end_ms": 211790
+        },
+        {
+          "word": "squeezed-in",
+          "start_ms": 212320,
+          "end_ms": 212920
+        },
+        {
+          "word": "words,",
+          "start_ms": 212920,
+          "end_ms": 213380
+        },
+        {
+          "word": "and",
+          "start_ms": 213660,
+          "end_ms": 213760
+        },
+        {
+          "word": "rewritten",
+          "start_ms": 213760,
+          "end_ms": 214040
+        },
+        {
+          "word": "endings.",
+          "start_ms": 214040,
+          "end_ms": 214740
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 8,
+      "text": "He also loved reading his stories aloud to friends and families, listening for where a joke landed or a phrase stumbled.",
+      "start_ms": 215620,
+      "end_ms": 222220,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 215620,
+          "end_ms": 215640
+        },
+        {
+          "word": "also",
+          "start_ms": 215640,
+          "end_ms": 215760
+        },
+        {
+          "word": "loved",
+          "start_ms": 215760,
+          "end_ms": 216240
+        },
+        {
+          "word": "reading",
+          "start_ms": 216240,
+          "end_ms": 216500
+        },
+        {
+          "word": "his",
+          "start_ms": 216500,
+          "end_ms": 216760
+        },
+        {
+          "word": "stories",
+          "start_ms": 216760,
+          "end_ms": 217020
+        },
+        {
+          "word": "aloud",
+          "start_ms": 217020,
+          "end_ms": 217340
+        },
+        {
+          "word": "to",
+          "start_ms": 217340,
+          "end_ms": 217800
+        },
+        {
+          "word": "friends",
+          "start_ms": 217800,
+          "end_ms": 218040
+        },
+        {
+          "word": "and",
+          "start_ms": 218040,
+          "end_ms": 218280
+        },
+        {
+          "word": "families,",
+          "start_ms": 218280,
+          "end_ms": 218760
+        },
+        {
+          "word": "listening",
+          "start_ms": 219280,
+          "end_ms": 219520
+        },
+        {
+          "word": "for",
+          "start_ms": 219520,
+          "end_ms": 219780
+        },
+        {
+          "word": "where",
+          "start_ms": 219780,
+          "end_ms": 220000
+        },
+        {
+          "word": "a",
+          "start_ms": 220000,
+          "end_ms": 220180
+        },
+        {
+          "word": "joke",
+          "start_ms": 220180,
+          "end_ms": 220320
+        },
+        {
+          "word": "landed",
+          "start_ms": 220320,
+          "end_ms": 220680
+        },
+        {
+          "word": "or",
+          "start_ms": 220680,
+          "end_ms": 221280
+        },
+        {
+          "word": "a",
+          "start_ms": 221280,
+          "end_ms": 221400
+        },
+        {
+          "word": "phrase",
+          "start_ms": 221400,
+          "end_ms": 221620
+        },
+        {
+          "word": "stumbled.",
+          "start_ms": 221620,
+          "end_ms": 222220
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 8,
+      "text": "Good fairy tales were not dashed off in one sitting; they were tuned like music.",
+      "start_ms": 223300,
+      "end_ms": 227630,
+      "words": [
+        {
+          "word": "Good",
+          "start_ms": 223300,
+          "end_ms": 223360
+        },
+        {
+          "word": "fairy",
+          "start_ms": 223360,
+          "end_ms": 223560
+        },
+        {
+          "word": "tales",
+          "start_ms": 223560,
+          "end_ms": 223900
+        },
+        {
+          "word": "were",
+          "start_ms": 223900,
+          "end_ms": 224140
+        },
+        {
+          "word": "not",
+          "start_ms": 224140,
+          "end_ms": 224320
+        },
+        {
+          "word": "dashed",
+          "start_ms": 224420,
+          "end_ms": 224520
+        },
+        {
+          "word": "off",
+          "start_ms": 224520,
+          "end_ms": 224880
+        },
+        {
+          "word": "in",
+          "start_ms": 224880,
+          "end_ms": 225020
+        },
+        {
+          "word": "one",
+          "start_ms": 225020,
+          "end_ms": 225200
+        },
+        {
+          "word": "sitting;",
+          "start_ms": 225200,
+          "end_ms": 225980
+        },
+        {
+          "word": "they",
+          "start_ms": 226120,
+          "end_ms": 226220
+        },
+        {
+          "word": "were",
+          "start_ms": 226220,
+          "end_ms": 226320
+        },
+        {
+          "word": "tuned",
+          "start_ms": 226320,
+          "end_ms": 226540
+        },
+        {
+          "word": "like",
+          "start_ms": 226540,
+          "end_ms": 227080
+        },
+        {
+          "word": "music.",
+          "start_ms": 227080,
+          "end_ms": 227630
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 9,
+      "text": "Andersen also travelled widely across Europe, carrying notebooks wherever he went and meeting fellow writers such as Charles Dickens in England.",
+      "start_ms": 228980,
+      "end_ms": 236500,
+      "words": [
+        {
+          "word": "Andersen",
+          "start_ms": 228980,
+          "end_ms": 229000
+        },
+        {
+          "word": "also",
+          "start_ms": 228980,
+          "end_ms": 229580
+        },
+        {
+          "word": "travelled",
+          "start_ms": 229580,
+          "end_ms": 229860
+        },
+        {
+          "word": "widely",
+          "start_ms": 229900,
+          "end_ms": 230200
+        },
+        {
+          "word": "across",
+          "start_ms": 230200,
+          "end_ms": 230700
+        },
+        {
+          "word": "Europe,",
+          "start_ms": 230700,
+          "end_ms": 231060
+        },
+        {
+          "word": "carrying",
+          "start_ms": 231700,
+          "end_ms": 231780
+        },
+        {
+          "word": "notebooks",
+          "start_ms": 231780,
+          "end_ms": 232100
+        },
+        {
+          "word": "wherever",
+          "start_ms": 232100,
+          "end_ms": 232540
+        },
+        {
+          "word": "he",
+          "start_ms": 232540,
+          "end_ms": 232880
+        },
+        {
+          "word": "went",
+          "start_ms": 232880,
+          "end_ms": 233100
+        },
+        {
+          "word": "and",
+          "start_ms": 233100,
+          "end_ms": 233540
+        },
+        {
+          "word": "meeting",
+          "start_ms": 233540,
+          "end_ms": 233740
+        },
+        {
+          "word": "fellow",
+          "start_ms": 233740,
+          "end_ms": 234160
+        },
+        {
+          "word": "writers",
+          "start_ms": 234160,
+          "end_ms": 234480
+        },
+        {
+          "word": "such",
+          "start_ms": 234480,
+          "end_ms": 234840
+        },
+        {
+          "word": "as",
+          "start_ms": 234840,
+          "end_ms": 235020
+        },
+        {
+          "word": "Charles",
+          "start_ms": 235020,
+          "end_ms": 235380
+        },
+        {
+          "word": "Dickens",
+          "start_ms": 235380,
+          "end_ms": 235680
+        },
+        {
+          "word": "in",
+          "start_ms": 235680,
+          "end_ms": 236040
+        },
+        {
+          "word": "England.",
+          "start_ms": 236040,
+          "end_ms": 236500
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 9,
+      "text": "Every journey fed his imagination.",
+      "start_ms": 237240,
+      "end_ms": 238960,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 237240,
+          "end_ms": 237260
+        },
+        {
+          "word": "journey",
+          "start_ms": 237240,
+          "end_ms": 237680
+        },
+        {
+          "word": "fed",
+          "start_ms": 237680,
+          "end_ms": 238020
+        },
+        {
+          "word": "his",
+          "start_ms": 238020,
+          "end_ms": 238280
+        },
+        {
+          "word": "imagination.",
+          "start_ms": 238280,
+          "end_ms": 238960
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 9,
+      "text": "A street corner in Rome, a quiet train ride through Germany, or a conversation at a country estate could resurface years later as a single striking detail inside a fairy tale.",
+      "start_ms": 239760,
+      "end_ms": 250540,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 239760,
+          "end_ms": 239840
+        },
+        {
+          "word": "street",
+          "start_ms": 239840,
+          "end_ms": 240040
+        },
+        {
+          "word": "corner",
+          "start_ms": 240040,
+          "end_ms": 240300
+        },
+        {
+          "word": "in",
+          "start_ms": 240300,
+          "end_ms": 240600
+        },
+        {
+          "word": "Rome,",
+          "start_ms": 240600,
+          "end_ms": 241120
+        },
+        {
+          "word": "a",
+          "start_ms": 241400,
+          "end_ms": 241440
+        },
+        {
+          "word": "quiet",
+          "start_ms": 241440,
+          "end_ms": 241800
+        },
+        {
+          "word": "train",
+          "start_ms": 241800,
+          "end_ms": 242120
+        },
+        {
+          "word": "ride",
+          "start_ms": 242120,
+          "end_ms": 242420
+        },
+        {
+          "word": "through",
+          "start_ms": 242420,
+          "end_ms": 242680
+        },
+        {
+          "word": "Germany,",
+          "start_ms": 242680,
+          "end_ms": 243280
+        },
+        {
+          "word": "or",
+          "start_ms": 243520,
+          "end_ms": 243620
+        },
+        {
+          "word": "a",
+          "start_ms": 243620,
+          "end_ms": 243740
+        },
+        {
+          "word": "conversation",
+          "start_ms": 243740,
+          "end_ms": 244240
+        },
+        {
+          "word": "at",
+          "start_ms": 244240,
+          "end_ms": 244640
+        },
+        {
+          "word": "a",
+          "start_ms": 244640,
+          "end_ms": 244720
+        },
+        {
+          "word": "country",
+          "start_ms": 244720,
+          "end_ms": 244940
+        },
+        {
+          "word": "estate",
+          "start_ms": 244940,
+          "end_ms": 245400
+        },
+        {
+          "word": "could",
+          "start_ms": 245920,
+          "end_ms": 246020
+        },
+        {
+          "word": "resurface",
+          "start_ms": 246020,
+          "end_ms": 246620
+        },
+        {
+          "word": "years",
+          "start_ms": 246620,
+          "end_ms": 246840
+        },
+        {
+          "word": "later",
+          "start_ms": 246840,
+          "end_ms": 247180
+        },
+        {
+          "word": "as",
+          "start_ms": 247180,
+          "end_ms": 247680
+        },
+        {
+          "word": "a",
+          "start_ms": 247680,
+          "end_ms": 247800
+        },
+        {
+          "word": "single",
+          "start_ms": 247800,
+          "end_ms": 248140
+        },
+        {
+          "word": "striking",
+          "start_ms": 248140,
+          "end_ms": 248640
+        },
+        {
+          "word": "detail",
+          "start_ms": 248640,
+          "end_ms": 249160
+        },
+        {
+          "word": "inside",
+          "start_ms": 249160,
+          "end_ms": 249580
+        },
+        {
+          "word": "a",
+          "start_ms": 249580,
+          "end_ms": 249920
+        },
+        {
+          "word": "fairy",
+          "start_ms": 249920,
+          "end_ms": 250080
+        },
+        {
+          "word": "tale.",
+          "start_ms": 250080,
+          "end_ms": 250540
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 9,
+      "text": "Yet no matter how far he travelled, his tales kept returning to small, ordinary objects—a matchstick, a worn coin, a paper boat—and asking what the world might look like from their height.",
+      "start_ms": 251460,
+      "end_ms": 263790,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 251460,
+          "end_ms": 251560
+        },
+        {
+          "word": "no",
+          "start_ms": 251560,
+          "end_ms": 251700
+        },
+        {
+          "word": "matter",
+          "start_ms": 251700,
+          "end_ms": 251880
+        },
+        {
+          "word": "how",
+          "start_ms": 251880,
+          "end_ms": 252220
+        },
+        {
+          "word": "far",
+          "start_ms": 252220,
+          "end_ms": 252440
+        },
+        {
+          "word": "he",
+          "start_ms": 252440,
+          "end_ms": 252620
+        },
+        {
+          "word": "travelled,",
+          "start_ms": 252620,
+          "end_ms": 253000
+        },
+        {
+          "word": "his",
+          "start_ms": 253500,
+          "end_ms": 253600
+        },
+        {
+          "word": "tales",
+          "start_ms": 253600,
+          "end_ms": 253860
+        },
+        {
+          "word": "kept",
+          "start_ms": 253860,
+          "end_ms": 254180
+        },
+        {
+          "word": "returning",
+          "start_ms": 254340,
+          "end_ms": 254600
+        },
+        {
+          "word": "to",
+          "start_ms": 254600,
+          "end_ms": 254880
+        },
+        {
+          "word": "small,",
+          "start_ms": 254880,
+          "end_ms": 255220
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 255900,
+          "end_ms": 255920
+        },
+        {
+          "word": "objects—a",
+          "start_ms": 255900,
+          "end_ms": 257200
+        },
+        {
+          "word": "matchstick,",
+          "start_ms": 257200,
+          "end_ms": 257800
+        },
+        {
+          "word": "a",
+          "start_ms": 258160,
+          "end_ms": 258260
+        },
+        {
+          "word": "worn",
+          "start_ms": 258260,
+          "end_ms": 258520
+        },
+        {
+          "word": "coin,",
+          "start_ms": 258520,
+          "end_ms": 259170
+        },
+        {
+          "word": "a",
+          "start_ms": 259440,
+          "end_ms": 259540
+        },
+        {
+          "word": "paper",
+          "start_ms": 259540,
+          "end_ms": 259720
+        },
+        {
+          "word": "boat—and",
+          "start_ms": 259720,
+          "end_ms": 260780
+        },
+        {
+          "word": "asking",
+          "start_ms": 260780,
+          "end_ms": 261120
+        },
+        {
+          "word": "what",
+          "start_ms": 261160,
+          "end_ms": 261520
+        },
+        {
+          "word": "the",
+          "start_ms": 261520,
+          "end_ms": 261680
+        },
+        {
+          "word": "world",
+          "start_ms": 261680,
+          "end_ms": 261900
+        },
+        {
+          "word": "might",
+          "start_ms": 261900,
+          "end_ms": 262160
+        },
+        {
+          "word": "look",
+          "start_ms": 262160,
+          "end_ms": 262400
+        },
+        {
+          "word": "like",
+          "start_ms": 262400,
+          "end_ms": 262580
+        },
+        {
+          "word": "from",
+          "start_ms": 262580,
+          "end_ms": 262900
+        },
+        {
+          "word": "their",
+          "start_ms": 262900,
+          "end_ms": 263140
+        },
+        {
+          "word": "height.",
+          "start_ms": 263140,
+          "end_ms": 263790
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 10,
+      "text": "Andersen's urge to tell stories even spilled beyond printed pages.",
+      "start_ms": 264380,
+      "end_ms": 268520,
+      "words": [
+        {
+          "word": "Andersen's",
+          "start_ms": 264380,
+          "end_ms": 264680
+        },
+        {
+          "word": "urge",
+          "start_ms": 264680,
+          "end_ms": 264880
+        },
+        {
+          "word": "to",
+          "start_ms": 264880,
+          "end_ms": 265160
+        },
+        {
+          "word": "tell",
+          "start_ms": 265160,
+          "end_ms": 265380
+        },
+        {
+          "word": "stories",
+          "start_ms": 265380,
+          "end_ms": 265700
+        },
+        {
+          "word": "even",
+          "start_ms": 265700,
+          "end_ms": 266380
+        },
+        {
+          "word": "spilled",
+          "start_ms": 266620,
+          "end_ms": 266720
+        },
+        {
+          "word": "beyond",
+          "start_ms": 266720,
+          "end_ms": 267280
+        },
+        {
+          "word": "printed",
+          "start_ms": 267280,
+          "end_ms": 267720
+        },
+        {
+          "word": "pages.",
+          "start_ms": 267720,
+          "end_ms": 268520
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 10,
+      "text": "For children of his friends, he assembled handmade picture books—pasting in clipped engravings, adding tiny verses, and tucking in paper cutouts of dancers, castles, and swans.",
+      "start_ms": 269020,
+      "end_ms": 282500,
+      "words": [
+        {
+          "word": "For",
+          "start_ms": 269020,
+          "end_ms": 269120
+        },
+        {
+          "word": "children",
+          "start_ms": 269120,
+          "end_ms": 269440
+        },
+        {
+          "word": "of",
+          "start_ms": 269440,
+          "end_ms": 269700
+        },
+        {
+          "word": "his",
+          "start_ms": 269700,
+          "end_ms": 269840
+        },
+        {
+          "word": "friends,",
+          "start_ms": 269840,
+          "end_ms": 270380
+        },
+        {
+          "word": "he",
+          "start_ms": 270820,
+          "end_ms": 270840
+        },
+        {
+          "word": "assembled",
+          "start_ms": 270840,
+          "end_ms": 271240
+        },
+        {
+          "word": "handmade",
+          "start_ms": 271240,
+          "end_ms": 271640
+        },
+        {
+          "word": "picture",
+          "start_ms": 271640,
+          "end_ms": 272160
+        },
+        {
+          "word": "books—pasting",
+          "start_ms": 272160,
+          "end_ms": 273460
+        },
+        {
+          "word": "in",
+          "start_ms": 273460,
+          "end_ms": 273660
+        },
+        {
+          "word": "clipped",
+          "start_ms": 273660,
+          "end_ms": 274040
+        },
+        {
+          "word": "engravings,",
+          "start_ms": 274040,
+          "end_ms": 274980
+        },
+        {
+          "word": "adding",
+          "start_ms": 275300,
+          "end_ms": 275500
+        },
+        {
+          "word": "tiny",
+          "start_ms": 275500,
+          "end_ms": 275760
+        },
+        {
+          "word": "verses,",
+          "start_ms": 275760,
+          "end_ms": 276410
+        },
+        {
+          "word": "and",
+          "start_ms": 277020,
+          "end_ms": 277120
+        },
+        {
+          "word": "tucking",
+          "start_ms": 277120,
+          "end_ms": 277420
+        },
+        {
+          "word": "in",
+          "start_ms": 277420,
+          "end_ms": 277640
+        },
+        {
+          "word": "paper",
+          "start_ms": 277640,
+          "end_ms": 277840
+        },
+        {
+          "word": "cutouts",
+          "start_ms": 277840,
+          "end_ms": 278380
+        },
+        {
+          "word": "of",
+          "start_ms": 278380,
+          "end_ms": 278680
+        },
+        {
+          "word": "dancers,",
+          "start_ms": 278680,
+          "end_ms": 279430
+        },
+        {
+          "word": "castles,",
+          "start_ms": 279800,
+          "end_ms": 280660
+        },
+        {
+          "word": "and",
+          "start_ms": 280680,
+          "end_ms": 280720
+        },
+        {
+          "word": "swans.",
+          "start_ms": 280720,
+          "end_ms": 282500
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 10,
+      "text": "Often he would fold a sheet of paper, snip quickly while telling a tale, and unfold the surprise right at the ending.",
+      "start_ms": 282500,
+      "end_ms": 289220,
+      "words": [
+        {
+          "word": "Often",
+          "start_ms": 282500,
+          "end_ms": 282520
+        },
+        {
+          "word": "he",
+          "start_ms": 282500,
+          "end_ms": 282800
+        },
+        {
+          "word": "would",
+          "start_ms": 282800,
+          "end_ms": 282960
+        },
+        {
+          "word": "fold",
+          "start_ms": 282960,
+          "end_ms": 283200
+        },
+        {
+          "word": "a",
+          "start_ms": 283200,
+          "end_ms": 283440
+        },
+        {
+          "word": "sheet",
+          "start_ms": 283440,
+          "end_ms": 283600
+        },
+        {
+          "word": "of",
+          "start_ms": 283620,
+          "end_ms": 283740
+        },
+        {
+          "word": "paper,",
+          "start_ms": 283740,
+          "end_ms": 284180
+        },
+        {
+          "word": "snip",
+          "start_ms": 284740,
+          "end_ms": 284820
+        },
+        {
+          "word": "quickly",
+          "start_ms": 284820,
+          "end_ms": 285040
+        },
+        {
+          "word": "while",
+          "start_ms": 285040,
+          "end_ms": 285440
+        },
+        {
+          "word": "telling",
+          "start_ms": 285440,
+          "end_ms": 285780
+        },
+        {
+          "word": "a",
+          "start_ms": 285780,
+          "end_ms": 285920
+        },
+        {
+          "word": "tale,",
+          "start_ms": 285920,
+          "end_ms": 286380
+        },
+        {
+          "word": "and",
+          "start_ms": 286740,
+          "end_ms": 286800
+        },
+        {
+          "word": "unfold",
+          "start_ms": 286800,
+          "end_ms": 287280
+        },
+        {
+          "word": "the",
+          "start_ms": 287280,
+          "end_ms": 287540
+        },
+        {
+          "word": "surprise",
+          "start_ms": 287540,
+          "end_ms": 287880
+        },
+        {
+          "word": "right",
+          "start_ms": 287880,
+          "end_ms": 288460
+        },
+        {
+          "word": "at",
+          "start_ms": 288460,
+          "end_ms": 288780
+        },
+        {
+          "word": "the",
+          "start_ms": 288780,
+          "end_ms": 288900
+        },
+        {
+          "word": "ending.",
+          "start_ms": 288900,
+          "end_ms": 289220
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 11,
+      "text": "When people visit Copenhagen today, they often stop at the bronze statue of the Little Mermaid by the harbour.",
+      "start_ms": 290460,
+      "end_ms": 296360,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 290460,
+          "end_ms": 290480
+        },
+        {
+          "word": "people",
+          "start_ms": 290460,
+          "end_ms": 290700
+        },
+        {
+          "word": "visit",
+          "start_ms": 290700,
+          "end_ms": 291100
+        },
+        {
+          "word": "Copenhagen",
+          "start_ms": 291100,
+          "end_ms": 291440
+        },
+        {
+          "word": "today,",
+          "start_ms": 291440,
+          "end_ms": 292290
+        },
+        {
+          "word": "they",
+          "start_ms": 292660,
+          "end_ms": 292760
+        },
+        {
+          "word": "often",
+          "start_ms": 292760,
+          "end_ms": 293020
+        },
+        {
+          "word": "stop",
+          "start_ms": 293020,
+          "end_ms": 293440
+        },
+        {
+          "word": "at",
+          "start_ms": 293440,
+          "end_ms": 293680
+        },
+        {
+          "word": "the",
+          "start_ms": 293680,
+          "end_ms": 293820
+        },
+        {
+          "word": "bronze",
+          "start_ms": 293960,
+          "end_ms": 294100
+        },
+        {
+          "word": "statue",
+          "start_ms": 294100,
+          "end_ms": 294520
+        },
+        {
+          "word": "of",
+          "start_ms": 294520,
+          "end_ms": 294840
+        },
+        {
+          "word": "the",
+          "start_ms": 294840,
+          "end_ms": 294940
+        },
+        {
+          "word": "Little",
+          "start_ms": 294940,
+          "end_ms": 295100
+        },
+        {
+          "word": "Mermaid",
+          "start_ms": 295100,
+          "end_ms": 295380
+        },
+        {
+          "word": "by",
+          "start_ms": 295380,
+          "end_ms": 295800
+        },
+        {
+          "word": "the",
+          "start_ms": 295800,
+          "end_ms": 295940
+        },
+        {
+          "word": "harbour.",
+          "start_ms": 295940,
+          "end_ms": 296360
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "paragraph": 11,
+      "text": "Yet the paper swans and ink-stained drafts in the Royal Danish Library tell an even truer story: a writer who spent his whole life cutting, revising, and reading aloud until ordinary words began to fly.",
+      "start_ms": 296900,
+      "end_ms": 311580,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 296900,
+          "end_ms": 297000
+        },
+        {
+          "word": "the",
+          "start_ms": 297000,
+          "end_ms": 297480
+        },
+        {
+          "word": "paper",
+          "start_ms": 297620,
+          "end_ms": 297780
+        },
+        {
+          "word": "swans",
+          "start_ms": 297820,
+          "end_ms": 298340
+        },
+        {
+          "word": "and",
+          "start_ms": 298340,
+          "end_ms": 298780
+        },
+        {
+          "word": "ink-stained",
+          "start_ms": 298980,
+          "end_ms": 299420
+        },
+        {
+          "word": "drafts",
+          "start_ms": 299420,
+          "end_ms": 299760
+        },
+        {
+          "word": "in",
+          "start_ms": 299760,
+          "end_ms": 300240
+        },
+        {
+          "word": "the",
+          "start_ms": 300240,
+          "end_ms": 300320
+        },
+        {
+          "word": "Royal",
+          "start_ms": 300320,
+          "end_ms": 300520
+        },
+        {
+          "word": "Danish",
+          "start_ms": 300520,
+          "end_ms": 300960
+        },
+        {
+          "word": "Library",
+          "start_ms": 300960,
+          "end_ms": 301340
+        },
+        {
+          "word": "tell",
+          "start_ms": 301340,
+          "end_ms": 302080
+        },
+        {
+          "word": "an",
+          "start_ms": 302080,
+          "end_ms": 302300
+        },
+        {
+          "word": "even",
+          "start_ms": 302300,
+          "end_ms": 302580
+        },
+        {
+          "word": "truer",
+          "start_ms": 302580,
+          "end_ms": 302940
+        },
+        {
+          "word": "story:",
+          "start_ms": 302940,
+          "end_ms": 303400
+        },
+        {
+          "word": "a",
+          "start_ms": 304100,
+          "end_ms": 304200
+        },
+        {
+          "word": "writer",
+          "start_ms": 304200,
+          "end_ms": 304420
+        },
+        {
+          "word": "who",
+          "start_ms": 304420,
+          "end_ms": 304760
+        },
+        {
+          "word": "spent",
+          "start_ms": 304760,
+          "end_ms": 304980
+        },
+        {
+          "word": "his",
+          "start_ms": 304980,
+          "end_ms": 305200
+        },
+        {
+          "word": "whole",
+          "start_ms": 305380,
+          "end_ms": 305480
+        },
+        {
+          "word": "life",
+          "start_ms": 305480,
+          "end_ms": 305940
+        },
+        {
+          "word": "cutting,",
+          "start_ms": 305940,
+          "end_ms": 306490
+        },
+        {
+          "word": "revising,",
+          "start_ms": 307040,
+          "end_ms": 307840
+        },
+        {
+          "word": "and",
+          "start_ms": 307960,
+          "end_ms": 308000
+        },
+        {
+          "word": "reading",
+          "start_ms": 308000,
+          "end_ms": 308240
+        },
+        {
+          "word": "aloud",
+          "start_ms": 308240,
+          "end_ms": 308700
+        },
+        {
+          "word": "until",
+          "start_ms": 308700,
+          "end_ms": 309380
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 309380,
+          "end_ms": 309860
+        },
+        {
+          "word": "words",
+          "start_ms": 309860,
+          "end_ms": 310320
+        },
+        {
+          "word": "began",
+          "start_ms": 310320,
+          "end_ms": 310700
+        },
+        {
+          "word": "to",
+          "start_ms": 310700,
+          "end_ms": 311040
+        },
+        {
+          "word": "fly.",
+          "start_ms": 311040,
+          "end_ms": 311580
+        }
+      ]
+    }
+  ]
+}

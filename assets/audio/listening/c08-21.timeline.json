@@ -1,0 +1,4294 @@
+{
+  "article_id": "C08-21",
+  "voice_name": "Enceladus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "79b598b9e47e47b84d5f8855a22b430b876c4ff33ac0d39c0463ca169ef7cec4",
+  "duration_ms": 359340,
+  "input_lufs": -20.09,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 4,
+  "align_model": "base.en",
+  "sentence_count": 42,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Telling a Rainy Afternoon Through Sound",
+      "start_ms": 0,
+      "end_ms": 2480,
+      "words": [
+        {
+          "word": "Telling",
+          "start_ms": 0,
+          "end_ms": 220
+        },
+        {
+          "word": "a",
+          "start_ms": 220,
+          "end_ms": 520
+        },
+        {
+          "word": "Rainy",
+          "start_ms": 520,
+          "end_ms": 940
+        },
+        {
+          "word": "Afternoon",
+          "start_ms": 940,
+          "end_ms": 1460
+        },
+        {
+          "word": "Through",
+          "start_ms": 1460,
+          "end_ms": 2080
+        },
+        {
+          "word": "Sound",
+          "start_ms": 2080,
+          "end_ms": 2480
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Close your eyes for a moment and imagine telling a short story with zero words and zero pictures—using sound alone.",
+      "start_ms": 2480,
+      "end_ms": 12340,
+      "words": [
+        {
+          "word": "Close",
+          "start_ms": 2480,
+          "end_ms": 4360
+        },
+        {
+          "word": "your",
+          "start_ms": 4380,
+          "end_ms": 4660
+        },
+        {
+          "word": "eyes",
+          "start_ms": 4660,
+          "end_ms": 4820
+        },
+        {
+          "word": "for",
+          "start_ms": 4820,
+          "end_ms": 5020
+        },
+        {
+          "word": "a",
+          "start_ms": 5020,
+          "end_ms": 5080
+        },
+        {
+          "word": "moment",
+          "start_ms": 5080,
+          "end_ms": 5380
+        },
+        {
+          "word": "and",
+          "start_ms": 5380,
+          "end_ms": 5980
+        },
+        {
+          "word": "imagine",
+          "start_ms": 5980,
+          "end_ms": 6500
+        },
+        {
+          "word": "telling",
+          "start_ms": 6500,
+          "end_ms": 6860
+        },
+        {
+          "word": "a",
+          "start_ms": 6860,
+          "end_ms": 7120
+        },
+        {
+          "word": "short",
+          "start_ms": 7120,
+          "end_ms": 7360
+        },
+        {
+          "word": "story",
+          "start_ms": 7360,
+          "end_ms": 7940
+        },
+        {
+          "word": "with",
+          "start_ms": 8600,
+          "end_ms": 8700
+        },
+        {
+          "word": "zero",
+          "start_ms": 8700,
+          "end_ms": 9100
+        },
+        {
+          "word": "words",
+          "start_ms": 9100,
+          "end_ms": 9580
+        },
+        {
+          "word": "and",
+          "start_ms": 9580,
+          "end_ms": 9900
+        },
+        {
+          "word": "zero",
+          "start_ms": 9900,
+          "end_ms": 10300
+        },
+        {
+          "word": "pictures—using",
+          "start_ms": 10300,
+          "end_ms": 11620
+        },
+        {
+          "word": "sound",
+          "start_ms": 11620,
+          "end_ms": 11960
+        },
+        {
+          "word": "alone.",
+          "start_ms": 11960,
+          "end_ms": 12340
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Here is our entire scene: a quiet room with a wooden desk, a chair, and an open window.",
+      "start_ms": 13540,
+      "end_ms": 20430,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 13540,
+          "end_ms": 13640
+        },
+        {
+          "word": "is",
+          "start_ms": 13640,
+          "end_ms": 13880
+        },
+        {
+          "word": "our",
+          "start_ms": 13880,
+          "end_ms": 14200
+        },
+        {
+          "word": "entire",
+          "start_ms": 14200,
+          "end_ms": 14320
+        },
+        {
+          "word": "scene:",
+          "start_ms": 14320,
+          "end_ms": 14920
+        },
+        {
+          "word": "a",
+          "start_ms": 15980,
+          "end_ms": 16000
+        },
+        {
+          "word": "quiet",
+          "start_ms": 16020,
+          "end_ms": 16180
+        },
+        {
+          "word": "room",
+          "start_ms": 16180,
+          "end_ms": 16480
+        },
+        {
+          "word": "with",
+          "start_ms": 16980,
+          "end_ms": 17080
+        },
+        {
+          "word": "a",
+          "start_ms": 17080,
+          "end_ms": 17180
+        },
+        {
+          "word": "wooden",
+          "start_ms": 17180,
+          "end_ms": 17320
+        },
+        {
+          "word": "desk,",
+          "start_ms": 17320,
+          "end_ms": 17670
+        },
+        {
+          "word": "a",
+          "start_ms": 18340,
+          "end_ms": 18420
+        },
+        {
+          "word": "chair,",
+          "start_ms": 18420,
+          "end_ms": 18960
+        },
+        {
+          "word": "and",
+          "start_ms": 19180,
+          "end_ms": 19360
+        },
+        {
+          "word": "an",
+          "start_ms": 19360,
+          "end_ms": 19520
+        },
+        {
+          "word": "open",
+          "start_ms": 19520,
+          "end_ms": 19780
+        },
+        {
+          "word": "window.",
+          "start_ms": 19780,
+          "end_ms": 20430
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Someone has left a handwritten letter resting on the windowsill.",
+      "start_ms": 21300,
+      "end_ms": 24320,
+      "words": [
+        {
+          "word": "Someone",
+          "start_ms": 21300,
+          "end_ms": 21380
+        },
+        {
+          "word": "has",
+          "start_ms": 21380,
+          "end_ms": 21600
+        },
+        {
+          "word": "left",
+          "start_ms": 21600,
+          "end_ms": 21840
+        },
+        {
+          "word": "a",
+          "start_ms": 21840,
+          "end_ms": 22060
+        },
+        {
+          "word": "handwritten",
+          "start_ms": 22060,
+          "end_ms": 22260
+        },
+        {
+          "word": "letter",
+          "start_ms": 22260,
+          "end_ms": 22840
+        },
+        {
+          "word": "resting",
+          "start_ms": 22840,
+          "end_ms": 23400
+        },
+        {
+          "word": "on",
+          "start_ms": 23400,
+          "end_ms": 23660
+        },
+        {
+          "word": "the",
+          "start_ms": 23660,
+          "end_ms": 23720
+        },
+        {
+          "word": "windowsill.",
+          "start_ms": 23720,
+          "end_ms": 24320
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "Suddenly, rain begins to fall, so she crosses the room, rescues the letter, and latches the window shut.",
+      "start_ms": 25640,
+      "end_ms": 32320,
+      "words": [
+        {
+          "word": "Suddenly,",
+          "start_ms": 25640,
+          "end_ms": 26240
+        },
+        {
+          "word": "rain",
+          "start_ms": 26260,
+          "end_ms": 26320
+        },
+        {
+          "word": "begins",
+          "start_ms": 26320,
+          "end_ms": 26640
+        },
+        {
+          "word": "to",
+          "start_ms": 26640,
+          "end_ms": 26880
+        },
+        {
+          "word": "fall,",
+          "start_ms": 26880,
+          "end_ms": 26980
+        },
+        {
+          "word": "so",
+          "start_ms": 27820,
+          "end_ms": 27960
+        },
+        {
+          "word": "she",
+          "start_ms": 27960,
+          "end_ms": 28220
+        },
+        {
+          "word": "crosses",
+          "start_ms": 28220,
+          "end_ms": 28460
+        },
+        {
+          "word": "the",
+          "start_ms": 28460,
+          "end_ms": 28760
+        },
+        {
+          "word": "room,",
+          "start_ms": 28760,
+          "end_ms": 29100
+        },
+        {
+          "word": "rescues",
+          "start_ms": 29620,
+          "end_ms": 29920
+        },
+        {
+          "word": "the",
+          "start_ms": 29980,
+          "end_ms": 30080
+        },
+        {
+          "word": "letter,",
+          "start_ms": 30080,
+          "end_ms": 30440
+        },
+        {
+          "word": "and",
+          "start_ms": 31080,
+          "end_ms": 31140
+        },
+        {
+          "word": "latches",
+          "start_ms": 31140,
+          "end_ms": 31520
+        },
+        {
+          "word": "the",
+          "start_ms": 31520,
+          "end_ms": 31700
+        },
+        {
+          "word": "window",
+          "start_ms": 31700,
+          "end_ms": 31880
+        },
+        {
+          "word": "shut.",
+          "start_ms": 31880,
+          "end_ms": 32320
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "How does a film sound designer or radio producer build that whole afternoon so clearly that you can practically smell the wet pavement?",
+      "start_ms": 34500,
+      "end_ms": 42720,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 34500,
+          "end_ms": 34540
+        },
+        {
+          "word": "does",
+          "start_ms": 34540,
+          "end_ms": 34660
+        },
+        {
+          "word": "a",
+          "start_ms": 34660,
+          "end_ms": 34780
+        },
+        {
+          "word": "film",
+          "start_ms": 34780,
+          "end_ms": 35080
+        },
+        {
+          "word": "sound",
+          "start_ms": 35080,
+          "end_ms": 35480
+        },
+        {
+          "word": "designer",
+          "start_ms": 35480,
+          "end_ms": 35860
+        },
+        {
+          "word": "or",
+          "start_ms": 35860,
+          "end_ms": 36320
+        },
+        {
+          "word": "radio",
+          "start_ms": 36320,
+          "end_ms": 36640
+        },
+        {
+          "word": "producer",
+          "start_ms": 36640,
+          "end_ms": 37180
+        },
+        {
+          "word": "build",
+          "start_ms": 37180,
+          "end_ms": 38040
+        },
+        {
+          "word": "that",
+          "start_ms": 38040,
+          "end_ms": 38320
+        },
+        {
+          "word": "whole",
+          "start_ms": 38320,
+          "end_ms": 38580
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 38580,
+          "end_ms": 39140
+        },
+        {
+          "word": "so",
+          "start_ms": 39140,
+          "end_ms": 39560
+        },
+        {
+          "word": "clearly",
+          "start_ms": 39560,
+          "end_ms": 39940
+        },
+        {
+          "word": "that",
+          "start_ms": 39940,
+          "end_ms": 40580
+        },
+        {
+          "word": "you",
+          "start_ms": 40580,
+          "end_ms": 40700
+        },
+        {
+          "word": "can",
+          "start_ms": 40720,
+          "end_ms": 40820
+        },
+        {
+          "word": "practically",
+          "start_ms": 40820,
+          "end_ms": 41240
+        },
+        {
+          "word": "smell",
+          "start_ms": 41380,
+          "end_ms": 41780
+        },
+        {
+          "word": "the",
+          "start_ms": 41780,
+          "end_ms": 42020
+        },
+        {
+          "word": "wet",
+          "start_ms": 42020,
+          "end_ms": 42160
+        },
+        {
+          "word": "pavement?",
+          "start_ms": 42160,
+          "end_ms": 42720
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "Not by dumping one giant recording of a thunderstorm onto the track.",
+      "start_ms": 44040,
+      "end_ms": 47940,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 44040,
+          "end_ms": 44140
+        },
+        {
+          "word": "by",
+          "start_ms": 44140,
+          "end_ms": 44360
+        },
+        {
+          "word": "dumping",
+          "start_ms": 44360,
+          "end_ms": 44660
+        },
+        {
+          "word": "one",
+          "start_ms": 44660,
+          "end_ms": 45040
+        },
+        {
+          "word": "giant",
+          "start_ms": 45040,
+          "end_ms": 45440
+        },
+        {
+          "word": "recording",
+          "start_ms": 45440,
+          "end_ms": 46020
+        },
+        {
+          "word": "of",
+          "start_ms": 46020,
+          "end_ms": 46360
+        },
+        {
+          "word": "a",
+          "start_ms": 46360,
+          "end_ms": 46400
+        },
+        {
+          "word": "thunderstorm",
+          "start_ms": 46480,
+          "end_ms": 46960
+        },
+        {
+          "word": "onto",
+          "start_ms": 46960,
+          "end_ms": 47300
+        },
+        {
+          "word": "the",
+          "start_ms": 47300,
+          "end_ms": 47500
+        },
+        {
+          "word": "track.",
+          "start_ms": 47500,
+          "end_ms": 47940
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Great sound storytelling works in deliberate layers—much like a painter building foreground, middle ground, and background on a canvas.",
+      "start_ms": 49180,
+      "end_ms": 56700,
+      "words": [
+        {
+          "word": "Great",
+          "start_ms": 49180,
+          "end_ms": 49260
+        },
+        {
+          "word": "sound",
+          "start_ms": 49260,
+          "end_ms": 49540
+        },
+        {
+          "word": "storytelling",
+          "start_ms": 49540,
+          "end_ms": 49940
+        },
+        {
+          "word": "works",
+          "start_ms": 49940,
+          "end_ms": 50480
+        },
+        {
+          "word": "in",
+          "start_ms": 50480,
+          "end_ms": 50880
+        },
+        {
+          "word": "deliberate",
+          "start_ms": 50880,
+          "end_ms": 51140
+        },
+        {
+          "word": "layers—much",
+          "start_ms": 51380,
+          "end_ms": 52480
+        },
+        {
+          "word": "like",
+          "start_ms": 52480,
+          "end_ms": 52740
+        },
+        {
+          "word": "a",
+          "start_ms": 52740,
+          "end_ms": 52940
+        },
+        {
+          "word": "painter",
+          "start_ms": 52940,
+          "end_ms": 53240
+        },
+        {
+          "word": "building",
+          "start_ms": 53240,
+          "end_ms": 53680
+        },
+        {
+          "word": "foreground,",
+          "start_ms": 53680,
+          "end_ms": 54440
+        },
+        {
+          "word": "middle",
+          "start_ms": 54880,
+          "end_ms": 54980
+        },
+        {
+          "word": "ground,",
+          "start_ms": 54980,
+          "end_ms": 55520
+        },
+        {
+          "word": "and",
+          "start_ms": 55540,
+          "end_ms": 55580
+        },
+        {
+          "word": "background",
+          "start_ms": 55580,
+          "end_ms": 55840
+        },
+        {
+          "word": "on",
+          "start_ms": 55920,
+          "end_ms": 56160
+        },
+        {
+          "word": "a",
+          "start_ms": 56160,
+          "end_ms": 56240
+        },
+        {
+          "word": "canvas.",
+          "start_ms": 56240,
+          "end_ms": 56700
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "First comes the background bed, known in studio language as 'room tone' or ambience.",
+      "start_ms": 58220,
+      "end_ms": 63560,
+      "words": [
+        {
+          "word": "First",
+          "start_ms": 58220,
+          "end_ms": 58360
+        },
+        {
+          "word": "comes",
+          "start_ms": 58360,
+          "end_ms": 58660
+        },
+        {
+          "word": "the",
+          "start_ms": 58660,
+          "end_ms": 59060
+        },
+        {
+          "word": "background",
+          "start_ms": 59060,
+          "end_ms": 59360
+        },
+        {
+          "word": "bed,",
+          "start_ms": 59480,
+          "end_ms": 59700
+        },
+        {
+          "word": "known",
+          "start_ms": 60560,
+          "end_ms": 60580
+        },
+        {
+          "word": "in",
+          "start_ms": 60560,
+          "end_ms": 60760
+        },
+        {
+          "word": "studio",
+          "start_ms": 60760,
+          "end_ms": 61000
+        },
+        {
+          "word": "language",
+          "start_ms": 61000,
+          "end_ms": 61420
+        },
+        {
+          "word": "as",
+          "start_ms": 61420,
+          "end_ms": 61780
+        },
+        {
+          "word": "'room",
+          "start_ms": 61780,
+          "end_ms": 62180
+        },
+        {
+          "word": "tone'",
+          "start_ms": 62180,
+          "end_ms": 62820
+        },
+        {
+          "word": "or",
+          "start_ms": 62820,
+          "end_ms": 62840
+        },
+        {
+          "word": "ambience.",
+          "start_ms": 62840,
+          "end_ms": 63560
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "A room is never truly dead silent.",
+      "start_ms": 64460,
+      "end_ms": 65970,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 64460,
+          "end_ms": 64480
+        },
+        {
+          "word": "room",
+          "start_ms": 64460,
+          "end_ms": 64580
+        },
+        {
+          "word": "is",
+          "start_ms": 64580,
+          "end_ms": 64720
+        },
+        {
+          "word": "never",
+          "start_ms": 64720,
+          "end_ms": 64860
+        },
+        {
+          "word": "truly",
+          "start_ms": 64860,
+          "end_ms": 65220
+        },
+        {
+          "word": "dead",
+          "start_ms": 65220,
+          "end_ms": 65620
+        },
+        {
+          "word": "silent.",
+          "start_ms": 65620,
+          "end_ms": 65970
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "A soft, distant hum of city traffic, the faint tick of a wall clock, and the gentle rustle of wind outside the open window quietly establish two vital facts before anything happens: we are indoors, and the window is open.",
+      "start_ms": 66980,
+      "end_ms": 81140,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 66980,
+          "end_ms": 67080
+        },
+        {
+          "word": "soft,",
+          "start_ms": 67080,
+          "end_ms": 67440
+        },
+        {
+          "word": "distant",
+          "start_ms": 67840,
+          "end_ms": 67980
+        },
+        {
+          "word": "hum",
+          "start_ms": 67980,
+          "end_ms": 68220
+        },
+        {
+          "word": "of",
+          "start_ms": 68220,
+          "end_ms": 68420
+        },
+        {
+          "word": "city",
+          "start_ms": 68420,
+          "end_ms": 68600
+        },
+        {
+          "word": "traffic,",
+          "start_ms": 68600,
+          "end_ms": 69100
+        },
+        {
+          "word": "the",
+          "start_ms": 69800,
+          "end_ms": 69880
+        },
+        {
+          "word": "faint",
+          "start_ms": 69880,
+          "end_ms": 70000
+        },
+        {
+          "word": "tick",
+          "start_ms": 70000,
+          "end_ms": 70280
+        },
+        {
+          "word": "of",
+          "start_ms": 70280,
+          "end_ms": 70500
+        },
+        {
+          "word": "a",
+          "start_ms": 70500,
+          "end_ms": 70560
+        },
+        {
+          "word": "wall",
+          "start_ms": 70560,
+          "end_ms": 70740
+        },
+        {
+          "word": "clock,",
+          "start_ms": 70740,
+          "end_ms": 71160
+        },
+        {
+          "word": "and",
+          "start_ms": 71800,
+          "end_ms": 71900
+        },
+        {
+          "word": "the",
+          "start_ms": 71900,
+          "end_ms": 71980
+        },
+        {
+          "word": "gentle",
+          "start_ms": 71980,
+          "end_ms": 72240
+        },
+        {
+          "word": "rustle",
+          "start_ms": 72240,
+          "end_ms": 72720
+        },
+        {
+          "word": "of",
+          "start_ms": 72720,
+          "end_ms": 72860
+        },
+        {
+          "word": "wind",
+          "start_ms": 72860,
+          "end_ms": 73060
+        },
+        {
+          "word": "outside",
+          "start_ms": 73060,
+          "end_ms": 73500
+        },
+        {
+          "word": "the",
+          "start_ms": 73500,
+          "end_ms": 73840
+        },
+        {
+          "word": "open",
+          "start_ms": 73840,
+          "end_ms": 74020
+        },
+        {
+          "word": "window",
+          "start_ms": 74020,
+          "end_ms": 74380
+        },
+        {
+          "word": "quietly",
+          "start_ms": 74920,
+          "end_ms": 75020
+        },
+        {
+          "word": "establish",
+          "start_ms": 75020,
+          "end_ms": 75700
+        },
+        {
+          "word": "two",
+          "start_ms": 75700,
+          "end_ms": 76060
+        },
+        {
+          "word": "vital",
+          "start_ms": 76060,
+          "end_ms": 76440
+        },
+        {
+          "word": "facts",
+          "start_ms": 76440,
+          "end_ms": 76860
+        },
+        {
+          "word": "before",
+          "start_ms": 76860,
+          "end_ms": 77340
+        },
+        {
+          "word": "anything",
+          "start_ms": 77380,
+          "end_ms": 77740
+        },
+        {
+          "word": "happens:",
+          "start_ms": 77740,
+          "end_ms": 78140
+        },
+        {
+          "word": "we",
+          "start_ms": 79100,
+          "end_ms": 79120
+        },
+        {
+          "word": "are",
+          "start_ms": 79120,
+          "end_ms": 79220
+        },
+        {
+          "word": "indoors,",
+          "start_ms": 79220,
+          "end_ms": 79840
+        },
+        {
+          "word": "and",
+          "start_ms": 80160,
+          "end_ms": 80260
+        },
+        {
+          "word": "the",
+          "start_ms": 80260,
+          "end_ms": 80340
+        },
+        {
+          "word": "window",
+          "start_ms": 80340,
+          "end_ms": 80560
+        },
+        {
+          "word": "is",
+          "start_ms": 80560,
+          "end_ms": 80840
+        },
+        {
+          "word": "open.",
+          "start_ms": 80840,
+          "end_ms": 81140
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Why bother recording quiet room tone at all?",
+      "start_ms": 82900,
+      "end_ms": 85240,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 82900,
+          "end_ms": 82960
+        },
+        {
+          "word": "bother",
+          "start_ms": 82960,
+          "end_ms": 83180
+        },
+        {
+          "word": "recording",
+          "start_ms": 83180,
+          "end_ms": 83720
+        },
+        {
+          "word": "quiet",
+          "start_ms": 83720,
+          "end_ms": 84280
+        },
+        {
+          "word": "room",
+          "start_ms": 84280,
+          "end_ms": 84600
+        },
+        {
+          "word": "tone",
+          "start_ms": 84600,
+          "end_ms": 84820
+        },
+        {
+          "word": "at",
+          "start_ms": 84820,
+          "end_ms": 85020
+        },
+        {
+          "word": "all?",
+          "start_ms": 85020,
+          "end_ms": 85240
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Try cutting abruptly from total digital silence straight to a loud footstep, and your ears instantly wince—it sounds artificial and robotic, like a broken telephone line.",
+      "start_ms": 86640,
+      "end_ms": 96540,
+      "words": [
+        {
+          "word": "Try",
+          "start_ms": 86640,
+          "end_ms": 86740
+        },
+        {
+          "word": "cutting",
+          "start_ms": 86740,
+          "end_ms": 87020
+        },
+        {
+          "word": "abruptly",
+          "start_ms": 87020,
+          "end_ms": 87340
+        },
+        {
+          "word": "from",
+          "start_ms": 87340,
+          "end_ms": 87840
+        },
+        {
+          "word": "total",
+          "start_ms": 87840,
+          "end_ms": 88420
+        },
+        {
+          "word": "digital",
+          "start_ms": 88420,
+          "end_ms": 88920
+        },
+        {
+          "word": "silence",
+          "start_ms": 88920,
+          "end_ms": 89280
+        },
+        {
+          "word": "straight",
+          "start_ms": 89320,
+          "end_ms": 90060
+        },
+        {
+          "word": "to",
+          "start_ms": 90060,
+          "end_ms": 90320
+        },
+        {
+          "word": "a",
+          "start_ms": 90320,
+          "end_ms": 90420
+        },
+        {
+          "word": "loud",
+          "start_ms": 90420,
+          "end_ms": 90600
+        },
+        {
+          "word": "footstep,",
+          "start_ms": 90600,
+          "end_ms": 91200
+        },
+        {
+          "word": "and",
+          "start_ms": 91800,
+          "end_ms": 91820
+        },
+        {
+          "word": "your",
+          "start_ms": 91800,
+          "end_ms": 91900
+        },
+        {
+          "word": "ears",
+          "start_ms": 91900,
+          "end_ms": 92200
+        },
+        {
+          "word": "instantly",
+          "start_ms": 92200,
+          "end_ms": 92580
+        },
+        {
+          "word": "wince—it",
+          "start_ms": 92600,
+          "end_ms": 93640
+        },
+        {
+          "word": "sounds",
+          "start_ms": 93640,
+          "end_ms": 93820
+        },
+        {
+          "word": "artificial",
+          "start_ms": 93820,
+          "end_ms": 94180
+        },
+        {
+          "word": "and",
+          "start_ms": 94180,
+          "end_ms": 94580
+        },
+        {
+          "word": "robotic,",
+          "start_ms": 94580,
+          "end_ms": 95080
+        },
+        {
+          "word": "like",
+          "start_ms": 95380,
+          "end_ms": 95480
+        },
+        {
+          "word": "a",
+          "start_ms": 95480,
+          "end_ms": 95600
+        },
+        {
+          "word": "broken",
+          "start_ms": 95600,
+          "end_ms": 95800
+        },
+        {
+          "word": "telephone",
+          "start_ms": 95800,
+          "end_ms": 96080
+        },
+        {
+          "word": "line.",
+          "start_ms": 96080,
+          "end_ms": 96540
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "A gentle layer of natural ambience acts like the canvas under a painting, holding every single action together inside one believable room.",
+      "start_ms": 97720,
+      "end_ms": 106450,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 97720,
+          "end_ms": 97760
+        },
+        {
+          "word": "gentle",
+          "start_ms": 97760,
+          "end_ms": 97900
+        },
+        {
+          "word": "layer",
+          "start_ms": 97900,
+          "end_ms": 98300
+        },
+        {
+          "word": "of",
+          "start_ms": 98300,
+          "end_ms": 98540
+        },
+        {
+          "word": "natural",
+          "start_ms": 98540,
+          "end_ms": 99020
+        },
+        {
+          "word": "ambience",
+          "start_ms": 99020,
+          "end_ms": 99480
+        },
+        {
+          "word": "acts",
+          "start_ms": 99480,
+          "end_ms": 100100
+        },
+        {
+          "word": "like",
+          "start_ms": 100100,
+          "end_ms": 100420
+        },
+        {
+          "word": "the",
+          "start_ms": 100420,
+          "end_ms": 100540
+        },
+        {
+          "word": "canvas",
+          "start_ms": 100540,
+          "end_ms": 100880
+        },
+        {
+          "word": "under",
+          "start_ms": 100880,
+          "end_ms": 101260
+        },
+        {
+          "word": "a",
+          "start_ms": 101260,
+          "end_ms": 101400
+        },
+        {
+          "word": "painting,",
+          "start_ms": 101400,
+          "end_ms": 101840
+        },
+        {
+          "word": "holding",
+          "start_ms": 102420,
+          "end_ms": 102560
+        },
+        {
+          "word": "every",
+          "start_ms": 102560,
+          "end_ms": 103140
+        },
+        {
+          "word": "single",
+          "start_ms": 103140,
+          "end_ms": 103520
+        },
+        {
+          "word": "action",
+          "start_ms": 103520,
+          "end_ms": 103820
+        },
+        {
+          "word": "together",
+          "start_ms": 103820,
+          "end_ms": 104200
+        },
+        {
+          "word": "inside",
+          "start_ms": 104220,
+          "end_ms": 104740
+        },
+        {
+          "word": "one",
+          "start_ms": 104740,
+          "end_ms": 105160
+        },
+        {
+          "word": "believable",
+          "start_ms": 105160,
+          "end_ms": 105500
+        },
+        {
+          "word": "room.",
+          "start_ms": 105500,
+          "end_ms": 106450
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Next, we introduce the change—gradually, not all at once.",
+      "start_ms": 107880,
+      "end_ms": 111660,
+      "words": [
+        {
+          "word": "Next,",
+          "start_ms": 107880,
+          "end_ms": 108540
+        },
+        {
+          "word": "we",
+          "start_ms": 108560,
+          "end_ms": 108580
+        },
+        {
+          "word": "introduce",
+          "start_ms": 108560,
+          "end_ms": 108840
+        },
+        {
+          "word": "the",
+          "start_ms": 108840,
+          "end_ms": 109200
+        },
+        {
+          "word": "change—gradually,",
+          "start_ms": 109200,
+          "end_ms": 110100
+        },
+        {
+          "word": "not",
+          "start_ms": 111160,
+          "end_ms": 111260
+        },
+        {
+          "word": "all",
+          "start_ms": 111260,
+          "end_ms": 111480
+        },
+        {
+          "word": "at",
+          "start_ms": 111480,
+          "end_ms": 111560
+        },
+        {
+          "word": "once.",
+          "start_ms": 111560,
+          "end_ms": 111660
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Instead of an abrupt roar, start with three distinct, spaced-out drops hitting the dry stone ledge outside: plip... plip... plip.",
+      "start_ms": 112940,
+      "end_ms": 123740,
+      "words": [
+        {
+          "word": "Instead",
+          "start_ms": 112940,
+          "end_ms": 113040
+        },
+        {
+          "word": "of",
+          "start_ms": 113040,
+          "end_ms": 113360
+        },
+        {
+          "word": "an",
+          "start_ms": 113360,
+          "end_ms": 113480
+        },
+        {
+          "word": "abrupt",
+          "start_ms": 113480,
+          "end_ms": 113760
+        },
+        {
+          "word": "roar,",
+          "start_ms": 113760,
+          "end_ms": 114420
+        },
+        {
+          "word": "start",
+          "start_ms": 114880,
+          "end_ms": 115060
+        },
+        {
+          "word": "with",
+          "start_ms": 115060,
+          "end_ms": 115240
+        },
+        {
+          "word": "three",
+          "start_ms": 115240,
+          "end_ms": 115560
+        },
+        {
+          "word": "distinct,",
+          "start_ms": 115560,
+          "end_ms": 116360
+        },
+        {
+          "word": "spaced-out",
+          "start_ms": 116640,
+          "end_ms": 117160
+        },
+        {
+          "word": "drops",
+          "start_ms": 117160,
+          "end_ms": 117420
+        },
+        {
+          "word": "hitting",
+          "start_ms": 117420,
+          "end_ms": 118080
+        },
+        {
+          "word": "the",
+          "start_ms": 118080,
+          "end_ms": 118280
+        },
+        {
+          "word": "dry",
+          "start_ms": 118280,
+          "end_ms": 118480
+        },
+        {
+          "word": "stone",
+          "start_ms": 118480,
+          "end_ms": 118820
+        },
+        {
+          "word": "ledge",
+          "start_ms": 118820,
+          "end_ms": 119040
+        },
+        {
+          "word": "outside:",
+          "start_ms": 119160,
+          "end_ms": 120780
+        },
+        {
+          "word": "plip...",
+          "start_ms": 120780,
+          "end_ms": 120900
+        },
+        {
+          "word": "plip...",
+          "start_ms": 121640,
+          "end_ms": 122280
+        },
+        {
+          "word": "plip.",
+          "start_ms": 123340,
+          "end_ms": 123740
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 5,
+      "text": "Within four seconds, those scattered taps thicken into a steady patter against leaves and glass.",
+      "start_ms": 125220,
+      "end_ms": 130980,
+      "words": [
+        {
+          "word": "Within",
+          "start_ms": 125220,
+          "end_ms": 125320
+        },
+        {
+          "word": "four",
+          "start_ms": 125320,
+          "end_ms": 125640
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 125640,
+          "end_ms": 126320
+        },
+        {
+          "word": "those",
+          "start_ms": 126500,
+          "end_ms": 126520
+        },
+        {
+          "word": "scattered",
+          "start_ms": 126500,
+          "end_ms": 126980
+        },
+        {
+          "word": "taps",
+          "start_ms": 126980,
+          "end_ms": 127280
+        },
+        {
+          "word": "thicken",
+          "start_ms": 127280,
+          "end_ms": 128060
+        },
+        {
+          "word": "into",
+          "start_ms": 128060,
+          "end_ms": 128340
+        },
+        {
+          "word": "a",
+          "start_ms": 128340,
+          "end_ms": 128440
+        },
+        {
+          "word": "steady",
+          "start_ms": 128440,
+          "end_ms": 128640
+        },
+        {
+          "word": "patter",
+          "start_ms": 128640,
+          "end_ms": 129140
+        },
+        {
+          "word": "against",
+          "start_ms": 129140,
+          "end_ms": 129400
+        },
+        {
+          "word": "leaves",
+          "start_ms": 129400,
+          "end_ms": 129720
+        },
+        {
+          "word": "and",
+          "start_ms": 129720,
+          "end_ms": 130080
+        },
+        {
+          "word": "glass.",
+          "start_ms": 130080,
+          "end_ms": 130980
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 5,
+      "text": "Without a single narrator announcing 'It started raining', your ears instantly picture dark clouds opening overhead.",
+      "start_ms": 131460,
+      "end_ms": 137540,
+      "words": [
+        {
+          "word": "Without",
+          "start_ms": 131460,
+          "end_ms": 131500
+        },
+        {
+          "word": "a",
+          "start_ms": 131500,
+          "end_ms": 131680
+        },
+        {
+          "word": "single",
+          "start_ms": 131680,
+          "end_ms": 131860
+        },
+        {
+          "word": "narrator",
+          "start_ms": 131860,
+          "end_ms": 132180
+        },
+        {
+          "word": "announcing",
+          "start_ms": 132180,
+          "end_ms": 132630
+        },
+        {
+          "word": "'It",
+          "start_ms": 133320,
+          "end_ms": 133420
+        },
+        {
+          "word": "started",
+          "start_ms": 133420,
+          "end_ms": 133620
+        },
+        {
+          "word": "raining',",
+          "start_ms": 133620,
+          "end_ms": 134120
+        },
+        {
+          "word": "your",
+          "start_ms": 134580,
+          "end_ms": 134680
+        },
+        {
+          "word": "ears",
+          "start_ms": 134680,
+          "end_ms": 134980
+        },
+        {
+          "word": "instantly",
+          "start_ms": 134980,
+          "end_ms": 135380
+        },
+        {
+          "word": "picture",
+          "start_ms": 135380,
+          "end_ms": 135800
+        },
+        {
+          "word": "dark",
+          "start_ms": 135800,
+          "end_ms": 136140
+        },
+        {
+          "word": "clouds",
+          "start_ms": 136140,
+          "end_ms": 136460
+        },
+        {
+          "word": "opening",
+          "start_ms": 136460,
+          "end_ms": 136880
+        },
+        {
+          "word": "overhead.",
+          "start_ms": 136880,
+          "end_ms": 137540
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Notice how much storytelling work perspective does before a single footstep sounds.",
+      "start_ms": 139140,
+      "end_ms": 143520,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 139140,
+          "end_ms": 139260
+        },
+        {
+          "word": "how",
+          "start_ms": 139260,
+          "end_ms": 139540
+        },
+        {
+          "word": "much",
+          "start_ms": 139540,
+          "end_ms": 139680
+        },
+        {
+          "word": "storytelling",
+          "start_ms": 139680,
+          "end_ms": 140260
+        },
+        {
+          "word": "work",
+          "start_ms": 140260,
+          "end_ms": 140560
+        },
+        {
+          "word": "perspective",
+          "start_ms": 140560,
+          "end_ms": 141020
+        },
+        {
+          "word": "does",
+          "start_ms": 141020,
+          "end_ms": 141420
+        },
+        {
+          "word": "before",
+          "start_ms": 141420,
+          "end_ms": 142020
+        },
+        {
+          "word": "a",
+          "start_ms": 142020,
+          "end_ms": 142220
+        },
+        {
+          "word": "single",
+          "start_ms": 142220,
+          "end_ms": 142500
+        },
+        {
+          "word": "footstep",
+          "start_ms": 142500,
+          "end_ms": 142920
+        },
+        {
+          "word": "sounds.",
+          "start_ms": 142920,
+          "end_ms": 143520
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "If the rain is recorded right up against the microphone, the listener feels soaked on the pavement outside.",
+      "start_ms": 144140,
+      "end_ms": 151480,
+      "words": [
+        {
+          "word": "If",
+          "start_ms": 144140,
+          "end_ms": 144320
+        },
+        {
+          "word": "the",
+          "start_ms": 144580,
+          "end_ms": 144680
+        },
+        {
+          "word": "rain",
+          "start_ms": 144680,
+          "end_ms": 144960
+        },
+        {
+          "word": "is",
+          "start_ms": 144960,
+          "end_ms": 145360
+        },
+        {
+          "word": "recorded",
+          "start_ms": 145360,
+          "end_ms": 145760
+        },
+        {
+          "word": "right",
+          "start_ms": 145760,
+          "end_ms": 146520
+        },
+        {
+          "word": "up",
+          "start_ms": 146520,
+          "end_ms": 146720
+        },
+        {
+          "word": "against",
+          "start_ms": 146720,
+          "end_ms": 146960
+        },
+        {
+          "word": "the",
+          "start_ms": 146960,
+          "end_ms": 147200
+        },
+        {
+          "word": "microphone,",
+          "start_ms": 147200,
+          "end_ms": 147400
+        },
+        {
+          "word": "the",
+          "start_ms": 148480,
+          "end_ms": 148580
+        },
+        {
+          "word": "listener",
+          "start_ms": 148580,
+          "end_ms": 148920
+        },
+        {
+          "word": "feels",
+          "start_ms": 149020,
+          "end_ms": 149380
+        },
+        {
+          "word": "soaked",
+          "start_ms": 149380,
+          "end_ms": 149880
+        },
+        {
+          "word": "on",
+          "start_ms": 149880,
+          "end_ms": 150380
+        },
+        {
+          "word": "the",
+          "start_ms": 150380,
+          "end_ms": 150460
+        },
+        {
+          "word": "pavement",
+          "start_ms": 150460,
+          "end_ms": 150800
+        },
+        {
+          "word": "outside.",
+          "start_ms": 150800,
+          "end_ms": 151480
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 6,
+      "text": "Pull that same rain recording slightly back and blend it with the warm echo of wooden floorboards and a soft ticking clock, and our ears immediately place us safe and dry inside the room looking out.",
+      "start_ms": 152740,
+      "end_ms": 166900,
+      "words": [
+        {
+          "word": "Pull",
+          "start_ms": 152740,
+          "end_ms": 152840
+        },
+        {
+          "word": "that",
+          "start_ms": 152840,
+          "end_ms": 153100
+        },
+        {
+          "word": "same",
+          "start_ms": 153100,
+          "end_ms": 153480
+        },
+        {
+          "word": "rain",
+          "start_ms": 153480,
+          "end_ms": 153920
+        },
+        {
+          "word": "recording",
+          "start_ms": 153920,
+          "end_ms": 154360
+        },
+        {
+          "word": "slightly",
+          "start_ms": 154360,
+          "end_ms": 154880
+        },
+        {
+          "word": "back",
+          "start_ms": 154880,
+          "end_ms": 155340
+        },
+        {
+          "word": "and",
+          "start_ms": 155340,
+          "end_ms": 156080
+        },
+        {
+          "word": "blend",
+          "start_ms": 156080,
+          "end_ms": 156340
+        },
+        {
+          "word": "it",
+          "start_ms": 156340,
+          "end_ms": 156600
+        },
+        {
+          "word": "with",
+          "start_ms": 156600,
+          "end_ms": 156820
+        },
+        {
+          "word": "the",
+          "start_ms": 156820,
+          "end_ms": 156960
+        },
+        {
+          "word": "warm",
+          "start_ms": 156960,
+          "end_ms": 157280
+        },
+        {
+          "word": "echo",
+          "start_ms": 157280,
+          "end_ms": 157780
+        },
+        {
+          "word": "of",
+          "start_ms": 157780,
+          "end_ms": 158060
+        },
+        {
+          "word": "wooden",
+          "start_ms": 158140,
+          "end_ms": 158300
+        },
+        {
+          "word": "floorboards",
+          "start_ms": 158300,
+          "end_ms": 159200
+        },
+        {
+          "word": "and",
+          "start_ms": 159200,
+          "end_ms": 159480
+        },
+        {
+          "word": "a",
+          "start_ms": 159480,
+          "end_ms": 159600
+        },
+        {
+          "word": "soft",
+          "start_ms": 159600,
+          "end_ms": 159960
+        },
+        {
+          "word": "ticking",
+          "start_ms": 159960,
+          "end_ms": 160520
+        },
+        {
+          "word": "clock,",
+          "start_ms": 160520,
+          "end_ms": 161320
+        },
+        {
+          "word": "and",
+          "start_ms": 161960,
+          "end_ms": 161980
+        },
+        {
+          "word": "our",
+          "start_ms": 161980,
+          "end_ms": 162100
+        },
+        {
+          "word": "ears",
+          "start_ms": 162100,
+          "end_ms": 162420
+        },
+        {
+          "word": "immediately",
+          "start_ms": 162420,
+          "end_ms": 163100
+        },
+        {
+          "word": "place",
+          "start_ms": 163100,
+          "end_ms": 163660
+        },
+        {
+          "word": "us",
+          "start_ms": 163660,
+          "end_ms": 163860
+        },
+        {
+          "word": "safe",
+          "start_ms": 163860,
+          "end_ms": 164240
+        },
+        {
+          "word": "and",
+          "start_ms": 164240,
+          "end_ms": 164600
+        },
+        {
+          "word": "dry",
+          "start_ms": 164600,
+          "end_ms": 164920
+        },
+        {
+          "word": "inside",
+          "start_ms": 164920,
+          "end_ms": 165360
+        },
+        {
+          "word": "the",
+          "start_ms": 165360,
+          "end_ms": 165860
+        },
+        {
+          "word": "room",
+          "start_ms": 165860,
+          "end_ms": 166100
+        },
+        {
+          "word": "looking",
+          "start_ms": 166100,
+          "end_ms": 166540
+        },
+        {
+          "word": "out.",
+          "start_ms": 166540,
+          "end_ms": 166900
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "Now add the human story in the foreground—using what film crews call Foley, everyday physical sounds recorded up close.",
+      "start_ms": 168740,
+      "end_ms": 176820,
+      "words": [
+        {
+          "word": "Now",
+          "start_ms": 168740,
+          "end_ms": 168860
+        },
+        {
+          "word": "add",
+          "start_ms": 168860,
+          "end_ms": 169120
+        },
+        {
+          "word": "the",
+          "start_ms": 169120,
+          "end_ms": 169260
+        },
+        {
+          "word": "human",
+          "start_ms": 169260,
+          "end_ms": 169560
+        },
+        {
+          "word": "story",
+          "start_ms": 169560,
+          "end_ms": 169980
+        },
+        {
+          "word": "in",
+          "start_ms": 169980,
+          "end_ms": 170260
+        },
+        {
+          "word": "the",
+          "start_ms": 170260,
+          "end_ms": 170360
+        },
+        {
+          "word": "foreground—using",
+          "start_ms": 170720,
+          "end_ms": 171820
+        },
+        {
+          "word": "what",
+          "start_ms": 171820,
+          "end_ms": 172080
+        },
+        {
+          "word": "film",
+          "start_ms": 172080,
+          "end_ms": 172340
+        },
+        {
+          "word": "crews",
+          "start_ms": 172340,
+          "end_ms": 172640
+        },
+        {
+          "word": "call",
+          "start_ms": 172640,
+          "end_ms": 173080
+        },
+        {
+          "word": "Foley,",
+          "start_ms": 173080,
+          "end_ms": 173920
+        },
+        {
+          "word": "everyday",
+          "start_ms": 174800,
+          "end_ms": 175060
+        },
+        {
+          "word": "physical",
+          "start_ms": 175060,
+          "end_ms": 175540
+        },
+        {
+          "word": "sounds",
+          "start_ms": 175540,
+          "end_ms": 176140
+        },
+        {
+          "word": "recorded",
+          "start_ms": 176140,
+          "end_ms": 176320
+        },
+        {
+          "word": "up",
+          "start_ms": 176320,
+          "end_ms": 176720
+        },
+        {
+          "word": "close.",
+          "start_ms": 176720,
+          "end_ms": 176820
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 7,
+      "text": "First, the crisp scrape of wooden chair legs sliding back across floorboards tells us she just stood up.",
+      "start_ms": 178420,
+      "end_ms": 184980,
+      "words": [
+        {
+          "word": "First,",
+          "start_ms": 178420,
+          "end_ms": 178520
+        },
+        {
+          "word": "the",
+          "start_ms": 179040,
+          "end_ms": 179060
+        },
+        {
+          "word": "crisp",
+          "start_ms": 179040,
+          "end_ms": 179420
+        },
+        {
+          "word": "scrape",
+          "start_ms": 179420,
+          "end_ms": 180000
+        },
+        {
+          "word": "of",
+          "start_ms": 180000,
+          "end_ms": 180300
+        },
+        {
+          "word": "wooden",
+          "start_ms": 180300,
+          "end_ms": 180540
+        },
+        {
+          "word": "chair",
+          "start_ms": 180540,
+          "end_ms": 180940
+        },
+        {
+          "word": "legs",
+          "start_ms": 180940,
+          "end_ms": 181260
+        },
+        {
+          "word": "sliding",
+          "start_ms": 181260,
+          "end_ms": 181780
+        },
+        {
+          "word": "back",
+          "start_ms": 181780,
+          "end_ms": 182200
+        },
+        {
+          "word": "across",
+          "start_ms": 182200,
+          "end_ms": 182560
+        },
+        {
+          "word": "floorboards",
+          "start_ms": 182560,
+          "end_ms": 183360
+        },
+        {
+          "word": "tells",
+          "start_ms": 183380,
+          "end_ms": 183660
+        },
+        {
+          "word": "us",
+          "start_ms": 183660,
+          "end_ms": 183920
+        },
+        {
+          "word": "she",
+          "start_ms": 183920,
+          "end_ms": 184240
+        },
+        {
+          "word": "just",
+          "start_ms": 184240,
+          "end_ms": 184520
+        },
+        {
+          "word": "stood",
+          "start_ms": 184520,
+          "end_ms": 184800
+        },
+        {
+          "word": "up.",
+          "start_ms": 184800,
+          "end_ms": 184980
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 7,
+      "text": "Next, four unhurried footsteps grow slightly louder as she crosses toward the window—giving the listener a clear sense of distance and movement across the room.",
+      "start_ms": 185880,
+      "end_ms": 196560,
+      "words": [
+        {
+          "word": "Next,",
+          "start_ms": 185880,
+          "end_ms": 186180
+        },
+        {
+          "word": "four",
+          "start_ms": 186920,
+          "end_ms": 186960
+        },
+        {
+          "word": "unhurried",
+          "start_ms": 186960,
+          "end_ms": 187860
+        },
+        {
+          "word": "footsteps",
+          "start_ms": 187860,
+          "end_ms": 188260
+        },
+        {
+          "word": "grow",
+          "start_ms": 188260,
+          "end_ms": 188840
+        },
+        {
+          "word": "slightly",
+          "start_ms": 188840,
+          "end_ms": 189300
+        },
+        {
+          "word": "louder",
+          "start_ms": 189300,
+          "end_ms": 189740
+        },
+        {
+          "word": "as",
+          "start_ms": 189740,
+          "end_ms": 190160
+        },
+        {
+          "word": "she",
+          "start_ms": 190160,
+          "end_ms": 190340
+        },
+        {
+          "word": "crosses",
+          "start_ms": 190340,
+          "end_ms": 190640
+        },
+        {
+          "word": "toward",
+          "start_ms": 190640,
+          "end_ms": 191060
+        },
+        {
+          "word": "the",
+          "start_ms": 191060,
+          "end_ms": 191340
+        },
+        {
+          "word": "window—giving",
+          "start_ms": 191340,
+          "end_ms": 192780
+        },
+        {
+          "word": "the",
+          "start_ms": 192780,
+          "end_ms": 193020
+        },
+        {
+          "word": "listener",
+          "start_ms": 193020,
+          "end_ms": 193260
+        },
+        {
+          "word": "a",
+          "start_ms": 193260,
+          "end_ms": 193540
+        },
+        {
+          "word": "clear",
+          "start_ms": 193540,
+          "end_ms": 193800
+        },
+        {
+          "word": "sense",
+          "start_ms": 193800,
+          "end_ms": 194140
+        },
+        {
+          "word": "of",
+          "start_ms": 194140,
+          "end_ms": 194340
+        },
+        {
+          "word": "distance",
+          "start_ms": 194340,
+          "end_ms": 194680
+        },
+        {
+          "word": "and",
+          "start_ms": 194680,
+          "end_ms": 195140
+        },
+        {
+          "word": "movement",
+          "start_ms": 195140,
+          "end_ms": 195420
+        },
+        {
+          "word": "across",
+          "start_ms": 195860,
+          "end_ms": 195960
+        },
+        {
+          "word": "the",
+          "start_ms": 195960,
+          "end_ms": 196240
+        },
+        {
+          "word": "room.",
+          "start_ms": 196240,
+          "end_ms": 196560
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 8,
+      "text": "Here comes the trickiest detail to convey without a camera: the letter on the sill.",
+      "start_ms": 198100,
+      "end_ms": 202620,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 198100,
+          "end_ms": 198200
+        },
+        {
+          "word": "comes",
+          "start_ms": 198200,
+          "end_ms": 198380
+        },
+        {
+          "word": "the",
+          "start_ms": 198380,
+          "end_ms": 198620
+        },
+        {
+          "word": "trickiest",
+          "start_ms": 198620,
+          "end_ms": 199140
+        },
+        {
+          "word": "detail",
+          "start_ms": 199140,
+          "end_ms": 199580
+        },
+        {
+          "word": "to",
+          "start_ms": 199580,
+          "end_ms": 199780
+        },
+        {
+          "word": "convey",
+          "start_ms": 199900,
+          "end_ms": 200040
+        },
+        {
+          "word": "without",
+          "start_ms": 200040,
+          "end_ms": 200300
+        },
+        {
+          "word": "a",
+          "start_ms": 200300,
+          "end_ms": 200500
+        },
+        {
+          "word": "camera:",
+          "start_ms": 200500,
+          "end_ms": 200600
+        },
+        {
+          "word": "the",
+          "start_ms": 201400,
+          "end_ms": 201480
+        },
+        {
+          "word": "letter",
+          "start_ms": 201480,
+          "end_ms": 201780
+        },
+        {
+          "word": "on",
+          "start_ms": 201780,
+          "end_ms": 202160
+        },
+        {
+          "word": "the",
+          "start_ms": 202160,
+          "end_ms": 202280
+        },
+        {
+          "word": "sill.",
+          "start_ms": 202280,
+          "end_ms": 202620
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 8,
+      "text": "How do you make an audience 'see' paper through sound alone?",
+      "start_ms": 203780,
+      "end_ms": 207130,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 203780,
+          "end_ms": 203880
+        },
+        {
+          "word": "do",
+          "start_ms": 203880,
+          "end_ms": 203960
+        },
+        {
+          "word": "you",
+          "start_ms": 203960,
+          "end_ms": 204020
+        },
+        {
+          "word": "make",
+          "start_ms": 204020,
+          "end_ms": 204200
+        },
+        {
+          "word": "an",
+          "start_ms": 204200,
+          "end_ms": 204320
+        },
+        {
+          "word": "audience",
+          "start_ms": 204320,
+          "end_ms": 204680
+        },
+        {
+          "word": "'see'",
+          "start_ms": 204680,
+          "end_ms": 205820
+        },
+        {
+          "word": "paper",
+          "start_ms": 205820,
+          "end_ms": 205880
+        },
+        {
+          "word": "through",
+          "start_ms": 205880,
+          "end_ms": 206300
+        },
+        {
+          "word": "sound",
+          "start_ms": 206300,
+          "end_ms": 206680
+        },
+        {
+          "word": "alone?",
+          "start_ms": 206680,
+          "end_ms": 207130
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 8,
+      "text": "Record a quick, dry rustle as fingers scoop up a stiff sheet, followed by a tiny shake—maybe two crisp little flicks to knock stray raindrops off the page—and a soft flat tap as she lays it safely back on the wooden desk.",
+      "start_ms": 208440,
+      "end_ms": 224600,
+      "words": [
+        {
+          "word": "Record",
+          "start_ms": 208440,
+          "end_ms": 208520
+        },
+        {
+          "word": "a",
+          "start_ms": 208520,
+          "end_ms": 208540
+        },
+        {
+          "word": "quick,",
+          "start_ms": 208520,
+          "end_ms": 208720
+        },
+        {
+          "word": "dry",
+          "start_ms": 209920,
+          "end_ms": 209980
+        },
+        {
+          "word": "rustle",
+          "start_ms": 209980,
+          "end_ms": 210600
+        },
+        {
+          "word": "as",
+          "start_ms": 210840,
+          "end_ms": 210940
+        },
+        {
+          "word": "fingers",
+          "start_ms": 210940,
+          "end_ms": 211200
+        },
+        {
+          "word": "scoop",
+          "start_ms": 211200,
+          "end_ms": 211720
+        },
+        {
+          "word": "up",
+          "start_ms": 211720,
+          "end_ms": 212040
+        },
+        {
+          "word": "a",
+          "start_ms": 212040,
+          "end_ms": 212060
+        },
+        {
+          "word": "stiff",
+          "start_ms": 212280,
+          "end_ms": 212380
+        },
+        {
+          "word": "sheet,",
+          "start_ms": 212380,
+          "end_ms": 212820
+        },
+        {
+          "word": "followed",
+          "start_ms": 213360,
+          "end_ms": 213560
+        },
+        {
+          "word": "by",
+          "start_ms": 213560,
+          "end_ms": 213800
+        },
+        {
+          "word": "a",
+          "start_ms": 213800,
+          "end_ms": 213980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 213980,
+          "end_ms": 214300
+        },
+        {
+          "word": "shake—maybe",
+          "start_ms": 214300,
+          "end_ms": 215620
+        },
+        {
+          "word": "two",
+          "start_ms": 215620,
+          "end_ms": 215920
+        },
+        {
+          "word": "crisp",
+          "start_ms": 215920,
+          "end_ms": 216300
+        },
+        {
+          "word": "little",
+          "start_ms": 216300,
+          "end_ms": 216640
+        },
+        {
+          "word": "flicks",
+          "start_ms": 216640,
+          "end_ms": 217000
+        },
+        {
+          "word": "to",
+          "start_ms": 217000,
+          "end_ms": 217460
+        },
+        {
+          "word": "knock",
+          "start_ms": 217460,
+          "end_ms": 217600
+        },
+        {
+          "word": "stray",
+          "start_ms": 217600,
+          "end_ms": 217860
+        },
+        {
+          "word": "raindrops",
+          "start_ms": 217860,
+          "end_ms": 218440
+        },
+        {
+          "word": "off",
+          "start_ms": 218440,
+          "end_ms": 218740
+        },
+        {
+          "word": "the",
+          "start_ms": 218740,
+          "end_ms": 218840
+        },
+        {
+          "word": "page—and",
+          "start_ms": 220080,
+          "end_ms": 220180
+        },
+        {
+          "word": "a",
+          "start_ms": 220180,
+          "end_ms": 220280
+        },
+        {
+          "word": "soft",
+          "start_ms": 220280,
+          "end_ms": 220600
+        },
+        {
+          "word": "flat",
+          "start_ms": 220600,
+          "end_ms": 221260
+        },
+        {
+          "word": "tap",
+          "start_ms": 221260,
+          "end_ms": 221680
+        },
+        {
+          "word": "as",
+          "start_ms": 221680,
+          "end_ms": 222360
+        },
+        {
+          "word": "she",
+          "start_ms": 222360,
+          "end_ms": 222540
+        },
+        {
+          "word": "lays",
+          "start_ms": 222540,
+          "end_ms": 222700
+        },
+        {
+          "word": "it",
+          "start_ms": 222700,
+          "end_ms": 222920
+        },
+        {
+          "word": "safely",
+          "start_ms": 222940,
+          "end_ms": 223180
+        },
+        {
+          "word": "back",
+          "start_ms": 223180,
+          "end_ms": 223620
+        },
+        {
+          "word": "on",
+          "start_ms": 223620,
+          "end_ms": 223840
+        },
+        {
+          "word": "the",
+          "start_ms": 223840,
+          "end_ms": 223940
+        },
+        {
+          "word": "wooden",
+          "start_ms": 223940,
+          "end_ms": 224100
+        },
+        {
+          "word": "desk.",
+          "start_ms": 224100,
+          "end_ms": 224600
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 9,
+      "text": "You can even test this craft at home with nothing more than a smartphone voice memo app.",
+      "start_ms": 225920,
+      "end_ms": 230340,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 225920,
+          "end_ms": 226020
+        },
+        {
+          "word": "can",
+          "start_ms": 226020,
+          "end_ms": 226140
+        },
+        {
+          "word": "even",
+          "start_ms": 226140,
+          "end_ms": 226300
+        },
+        {
+          "word": "test",
+          "start_ms": 226300,
+          "end_ms": 226620
+        },
+        {
+          "word": "this",
+          "start_ms": 226620,
+          "end_ms": 226820
+        },
+        {
+          "word": "craft",
+          "start_ms": 226820,
+          "end_ms": 227080
+        },
+        {
+          "word": "at",
+          "start_ms": 227080,
+          "end_ms": 227280
+        },
+        {
+          "word": "home",
+          "start_ms": 227280,
+          "end_ms": 227500
+        },
+        {
+          "word": "with",
+          "start_ms": 227500,
+          "end_ms": 227980
+        },
+        {
+          "word": "nothing",
+          "start_ms": 227980,
+          "end_ms": 228300
+        },
+        {
+          "word": "more",
+          "start_ms": 228300,
+          "end_ms": 228540
+        },
+        {
+          "word": "than",
+          "start_ms": 228540,
+          "end_ms": 228760
+        },
+        {
+          "word": "a",
+          "start_ms": 228760,
+          "end_ms": 228860
+        },
+        {
+          "word": "smartphone",
+          "start_ms": 228860,
+          "end_ms": 229140
+        },
+        {
+          "word": "voice",
+          "start_ms": 229140,
+          "end_ms": 229740
+        },
+        {
+          "word": "memo",
+          "start_ms": 229740,
+          "end_ms": 230020
+        },
+        {
+          "word": "app.",
+          "start_ms": 230020,
+          "end_ms": 230340
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 9,
+      "text": "Record five seconds of quiet kitchen hum, tap a pencil lightly on a saucer, slide a window shut, and listen back with headphones on.",
+      "start_ms": 231320,
+      "end_ms": 240200,
+      "words": [
+        {
+          "word": "Record",
+          "start_ms": 231320,
+          "end_ms": 231440
+        },
+        {
+          "word": "five",
+          "start_ms": 231440,
+          "end_ms": 231820
+        },
+        {
+          "word": "seconds",
+          "start_ms": 231820,
+          "end_ms": 232340
+        },
+        {
+          "word": "of",
+          "start_ms": 232340,
+          "end_ms": 232580
+        },
+        {
+          "word": "quiet",
+          "start_ms": 232820,
+          "end_ms": 232920
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 232920,
+          "end_ms": 233360
+        },
+        {
+          "word": "hum,",
+          "start_ms": 233360,
+          "end_ms": 233900
+        },
+        {
+          "word": "tap",
+          "start_ms": 234440,
+          "end_ms": 234540
+        },
+        {
+          "word": "a",
+          "start_ms": 234540,
+          "end_ms": 234660
+        },
+        {
+          "word": "pencil",
+          "start_ms": 234780,
+          "end_ms": 234960
+        },
+        {
+          "word": "lightly",
+          "start_ms": 234960,
+          "end_ms": 235360
+        },
+        {
+          "word": "on",
+          "start_ms": 235360,
+          "end_ms": 235760
+        },
+        {
+          "word": "a",
+          "start_ms": 235760,
+          "end_ms": 235840
+        },
+        {
+          "word": "saucer,",
+          "start_ms": 235840,
+          "end_ms": 236290
+        },
+        {
+          "word": "slide",
+          "start_ms": 237000,
+          "end_ms": 237260
+        },
+        {
+          "word": "a",
+          "start_ms": 237260,
+          "end_ms": 237400
+        },
+        {
+          "word": "window",
+          "start_ms": 237640,
+          "end_ms": 237660
+        },
+        {
+          "word": "shut,",
+          "start_ms": 237640,
+          "end_ms": 238020
+        },
+        {
+          "word": "and",
+          "start_ms": 238780,
+          "end_ms": 238800
+        },
+        {
+          "word": "listen",
+          "start_ms": 238780,
+          "end_ms": 238980
+        },
+        {
+          "word": "back",
+          "start_ms": 238980,
+          "end_ms": 239320
+        },
+        {
+          "word": "with",
+          "start_ms": 239320,
+          "end_ms": 239480
+        },
+        {
+          "word": "headphones",
+          "start_ms": 239580,
+          "end_ms": 239840
+        },
+        {
+          "word": "on.",
+          "start_ms": 239840,
+          "end_ms": 240200
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 9,
+      "text": "Hearing ordinary household objects transform into cinema inside your ears changes the way you listen to every rainy afternoon from that day on.",
+      "start_ms": 241320,
+      "end_ms": 249680,
+      "words": [
+        {
+          "word": "Hearing",
+          "start_ms": 241320,
+          "end_ms": 241480
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 241480,
+          "end_ms": 241820
+        },
+        {
+          "word": "household",
+          "start_ms": 241820,
+          "end_ms": 242540
+        },
+        {
+          "word": "objects",
+          "start_ms": 242540,
+          "end_ms": 243160
+        },
+        {
+          "word": "transform",
+          "start_ms": 243160,
+          "end_ms": 243740
+        },
+        {
+          "word": "into",
+          "start_ms": 243740,
+          "end_ms": 244240
+        },
+        {
+          "word": "cinema",
+          "start_ms": 244240,
+          "end_ms": 244680
+        },
+        {
+          "word": "inside",
+          "start_ms": 244680,
+          "end_ms": 245060
+        },
+        {
+          "word": "your",
+          "start_ms": 245060,
+          "end_ms": 245480
+        },
+        {
+          "word": "ears",
+          "start_ms": 245480,
+          "end_ms": 245800
+        },
+        {
+          "word": "changes",
+          "start_ms": 245800,
+          "end_ms": 246380
+        },
+        {
+          "word": "the",
+          "start_ms": 246380,
+          "end_ms": 246720
+        },
+        {
+          "word": "way",
+          "start_ms": 246720,
+          "end_ms": 246880
+        },
+        {
+          "word": "you",
+          "start_ms": 246880,
+          "end_ms": 247000
+        },
+        {
+          "word": "listen",
+          "start_ms": 247000,
+          "end_ms": 247260
+        },
+        {
+          "word": "to",
+          "start_ms": 247260,
+          "end_ms": 247440
+        },
+        {
+          "word": "every",
+          "start_ms": 247620,
+          "end_ms": 247840
+        },
+        {
+          "word": "rainy",
+          "start_ms": 247840,
+          "end_ms": 248160
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 248160,
+          "end_ms": 248580
+        },
+        {
+          "word": "from",
+          "start_ms": 248640,
+          "end_ms": 249020
+        },
+        {
+          "word": "that",
+          "start_ms": 249020,
+          "end_ms": 249200
+        },
+        {
+          "word": "day",
+          "start_ms": 249200,
+          "end_ms": 249380
+        },
+        {
+          "word": "on.",
+          "start_ms": 249380,
+          "end_ms": 249680
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 10,
+      "text": "Then comes the single most satisfying acoustic turn of the entire scene: closing the window.",
+      "start_ms": 251460,
+      "end_ms": 257750,
+      "words": [
+        {
+          "word": "Then",
+          "start_ms": 251460,
+          "end_ms": 251560
+        },
+        {
+          "word": "comes",
+          "start_ms": 251560,
+          "end_ms": 251780
+        },
+        {
+          "word": "the",
+          "start_ms": 251780,
+          "end_ms": 252020
+        },
+        {
+          "word": "single",
+          "start_ms": 252020,
+          "end_ms": 252300
+        },
+        {
+          "word": "most",
+          "start_ms": 252300,
+          "end_ms": 252640
+        },
+        {
+          "word": "satisfying",
+          "start_ms": 252640,
+          "end_ms": 253160
+        },
+        {
+          "word": "acoustic",
+          "start_ms": 253160,
+          "end_ms": 253860
+        },
+        {
+          "word": "turn",
+          "start_ms": 253920,
+          "end_ms": 254540
+        },
+        {
+          "word": "of",
+          "start_ms": 254540,
+          "end_ms": 254840
+        },
+        {
+          "word": "the",
+          "start_ms": 254840,
+          "end_ms": 254980
+        },
+        {
+          "word": "entire",
+          "start_ms": 254980,
+          "end_ms": 255220
+        },
+        {
+          "word": "scene:",
+          "start_ms": 255220,
+          "end_ms": 256640
+        },
+        {
+          "word": "closing",
+          "start_ms": 256640,
+          "end_ms": 256760
+        },
+        {
+          "word": "the",
+          "start_ms": 256760,
+          "end_ms": 257000
+        },
+        {
+          "word": "window.",
+          "start_ms": 257000,
+          "end_ms": 257750
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 10,
+      "text": "You hear the wooden frame slide down smoothly, the metallic click of the brass latch turning into place—and at that exact millisecond, the entire soundscape transforms.",
+      "start_ms": 258420,
+      "end_ms": 268840,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 258420,
+          "end_ms": 258460
+        },
+        {
+          "word": "hear",
+          "start_ms": 258460,
+          "end_ms": 258680
+        },
+        {
+          "word": "the",
+          "start_ms": 258680,
+          "end_ms": 258880
+        },
+        {
+          "word": "wooden",
+          "start_ms": 258880,
+          "end_ms": 259120
+        },
+        {
+          "word": "frame",
+          "start_ms": 259120,
+          "end_ms": 259440
+        },
+        {
+          "word": "slide",
+          "start_ms": 259440,
+          "end_ms": 260000
+        },
+        {
+          "word": "down",
+          "start_ms": 260000,
+          "end_ms": 260380
+        },
+        {
+          "word": "smoothly,",
+          "start_ms": 260380,
+          "end_ms": 261180
+        },
+        {
+          "word": "the",
+          "start_ms": 261620,
+          "end_ms": 261680
+        },
+        {
+          "word": "metallic",
+          "start_ms": 261680,
+          "end_ms": 261900
+        },
+        {
+          "word": "click",
+          "start_ms": 261900,
+          "end_ms": 262440
+        },
+        {
+          "word": "of",
+          "start_ms": 262440,
+          "end_ms": 262820
+        },
+        {
+          "word": "the",
+          "start_ms": 262820,
+          "end_ms": 262940
+        },
+        {
+          "word": "brass",
+          "start_ms": 263000,
+          "end_ms": 263100
+        },
+        {
+          "word": "latch",
+          "start_ms": 263100,
+          "end_ms": 263480
+        },
+        {
+          "word": "turning",
+          "start_ms": 263480,
+          "end_ms": 263860
+        },
+        {
+          "word": "into",
+          "start_ms": 263860,
+          "end_ms": 264120
+        },
+        {
+          "word": "place—and",
+          "start_ms": 264120,
+          "end_ms": 265180
+        },
+        {
+          "word": "at",
+          "start_ms": 265180,
+          "end_ms": 265280
+        },
+        {
+          "word": "that",
+          "start_ms": 265280,
+          "end_ms": 265400
+        },
+        {
+          "word": "exact",
+          "start_ms": 265400,
+          "end_ms": 265640
+        },
+        {
+          "word": "millisecond,",
+          "start_ms": 265640,
+          "end_ms": 266290
+        },
+        {
+          "word": "the",
+          "start_ms": 266900,
+          "end_ms": 267000
+        },
+        {
+          "word": "entire",
+          "start_ms": 267000,
+          "end_ms": 267280
+        },
+        {
+          "word": "soundscape",
+          "start_ms": 267480,
+          "end_ms": 268120
+        },
+        {
+          "word": "transforms.",
+          "start_ms": 268120,
+          "end_ms": 268840
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 10,
+      "text": "The crisp, bright hiss of outdoor rain and street noise abruptly drops in volume and loses its sharp high frequencies, turning into a warm, muffled murmur filtered through glass.",
+      "start_ms": 269760,
+      "end_ms": 281600,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 269760,
+          "end_ms": 269780
+        },
+        {
+          "word": "crisp,",
+          "start_ms": 269760,
+          "end_ms": 270180
+        },
+        {
+          "word": "bright",
+          "start_ms": 270600,
+          "end_ms": 270660
+        },
+        {
+          "word": "hiss",
+          "start_ms": 270660,
+          "end_ms": 271300
+        },
+        {
+          "word": "of",
+          "start_ms": 271300,
+          "end_ms": 271420
+        },
+        {
+          "word": "outdoor",
+          "start_ms": 271500,
+          "end_ms": 271640
+        },
+        {
+          "word": "rain",
+          "start_ms": 271640,
+          "end_ms": 272120
+        },
+        {
+          "word": "and",
+          "start_ms": 272120,
+          "end_ms": 272400
+        },
+        {
+          "word": "street",
+          "start_ms": 272400,
+          "end_ms": 272720
+        },
+        {
+          "word": "noise",
+          "start_ms": 272720,
+          "end_ms": 273000
+        },
+        {
+          "word": "abruptly",
+          "start_ms": 273000,
+          "end_ms": 273480
+        },
+        {
+          "word": "drops",
+          "start_ms": 273480,
+          "end_ms": 274120
+        },
+        {
+          "word": "in",
+          "start_ms": 274120,
+          "end_ms": 274400
+        },
+        {
+          "word": "volume",
+          "start_ms": 274400,
+          "end_ms": 274660
+        },
+        {
+          "word": "and",
+          "start_ms": 274660,
+          "end_ms": 275300
+        },
+        {
+          "word": "loses",
+          "start_ms": 275300,
+          "end_ms": 275660
+        },
+        {
+          "word": "its",
+          "start_ms": 275660,
+          "end_ms": 275960
+        },
+        {
+          "word": "sharp",
+          "start_ms": 276000,
+          "end_ms": 276280
+        },
+        {
+          "word": "high",
+          "start_ms": 276280,
+          "end_ms": 276580
+        },
+        {
+          "word": "frequencies,",
+          "start_ms": 276580,
+          "end_ms": 277240
+        },
+        {
+          "word": "turning",
+          "start_ms": 277820,
+          "end_ms": 278000
+        },
+        {
+          "word": "into",
+          "start_ms": 278000,
+          "end_ms": 278280
+        },
+        {
+          "word": "a",
+          "start_ms": 278280,
+          "end_ms": 278400
+        },
+        {
+          "word": "warm,",
+          "start_ms": 278400,
+          "end_ms": 279100
+        },
+        {
+          "word": "muffled",
+          "start_ms": 279340,
+          "end_ms": 279600
+        },
+        {
+          "word": "murmur",
+          "start_ms": 279600,
+          "end_ms": 280020
+        },
+        {
+          "word": "filtered",
+          "start_ms": 280020,
+          "end_ms": 280340
+        },
+        {
+          "word": "through",
+          "start_ms": 280340,
+          "end_ms": 280700
+        },
+        {
+          "word": "glass.",
+          "start_ms": 280700,
+          "end_ms": 281600
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 11,
+      "text": "Notice why that sudden shift works like magic: contrast.",
+      "start_ms": 282680,
+      "end_ms": 287400,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 282680,
+          "end_ms": 282700
+        },
+        {
+          "word": "why",
+          "start_ms": 282680,
+          "end_ms": 283000
+        },
+        {
+          "word": "that",
+          "start_ms": 283000,
+          "end_ms": 283180
+        },
+        {
+          "word": "sudden",
+          "start_ms": 283180,
+          "end_ms": 283480
+        },
+        {
+          "word": "shift",
+          "start_ms": 283480,
+          "end_ms": 283880
+        },
+        {
+          "word": "works",
+          "start_ms": 283880,
+          "end_ms": 284260
+        },
+        {
+          "word": "like",
+          "start_ms": 284400,
+          "end_ms": 284760
+        },
+        {
+          "word": "magic:",
+          "start_ms": 284760,
+          "end_ms": 286440
+        },
+        {
+          "word": "contrast.",
+          "start_ms": 286500,
+          "end_ms": 287400
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 11,
+      "text": "In sound design, silence and muffling carry just as much emotional weight as loudness.",
+      "start_ms": 287580,
+      "end_ms": 294040,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 287580,
+          "end_ms": 287600
+        },
+        {
+          "word": "sound",
+          "start_ms": 287600,
+          "end_ms": 287900
+        },
+        {
+          "word": "design,",
+          "start_ms": 287900,
+          "end_ms": 288620
+        },
+        {
+          "word": "silence",
+          "start_ms": 289020,
+          "end_ms": 289400
+        },
+        {
+          "word": "and",
+          "start_ms": 289400,
+          "end_ms": 289900
+        },
+        {
+          "word": "muffling",
+          "start_ms": 289900,
+          "end_ms": 290480
+        },
+        {
+          "word": "carry",
+          "start_ms": 290480,
+          "end_ms": 291060
+        },
+        {
+          "word": "just",
+          "start_ms": 291060,
+          "end_ms": 291500
+        },
+        {
+          "word": "as",
+          "start_ms": 291500,
+          "end_ms": 291760
+        },
+        {
+          "word": "much",
+          "start_ms": 291760,
+          "end_ms": 291960
+        },
+        {
+          "word": "emotional",
+          "start_ms": 291960,
+          "end_ms": 292460
+        },
+        {
+          "word": "weight",
+          "start_ms": 292460,
+          "end_ms": 293000
+        },
+        {
+          "word": "as",
+          "start_ms": 293000,
+          "end_ms": 293260
+        },
+        {
+          "word": "loudness.",
+          "start_ms": 293260,
+          "end_ms": 294040
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 11,
+      "text": "That instant drop from sharp outdoor rain to cosy indoor hush makes your own shoulders relax—you physically feel the dry warmth of the room.",
+      "start_ms": 294880,
+      "end_ms": 306280,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 294880,
+          "end_ms": 294980
+        },
+        {
+          "word": "instant",
+          "start_ms": 294980,
+          "end_ms": 295340
+        },
+        {
+          "word": "drop",
+          "start_ms": 295340,
+          "end_ms": 295720
+        },
+        {
+          "word": "from",
+          "start_ms": 295720,
+          "end_ms": 296180
+        },
+        {
+          "word": "sharp",
+          "start_ms": 296180,
+          "end_ms": 296760
+        },
+        {
+          "word": "outdoor",
+          "start_ms": 296880,
+          "end_ms": 297240
+        },
+        {
+          "word": "rain",
+          "start_ms": 297240,
+          "end_ms": 297860
+        },
+        {
+          "word": "to",
+          "start_ms": 297860,
+          "end_ms": 298340
+        },
+        {
+          "word": "cosy",
+          "start_ms": 298500,
+          "end_ms": 299080
+        },
+        {
+          "word": "indoor",
+          "start_ms": 299080,
+          "end_ms": 299320
+        },
+        {
+          "word": "hush",
+          "start_ms": 299320,
+          "end_ms": 300120
+        },
+        {
+          "word": "makes",
+          "start_ms": 300760,
+          "end_ms": 300860
+        },
+        {
+          "word": "your",
+          "start_ms": 300860,
+          "end_ms": 301100
+        },
+        {
+          "word": "own",
+          "start_ms": 301100,
+          "end_ms": 301380
+        },
+        {
+          "word": "shoulders",
+          "start_ms": 301380,
+          "end_ms": 302000
+        },
+        {
+          "word": "relax—you",
+          "start_ms": 302000,
+          "end_ms": 302700
+        },
+        {
+          "word": "physically",
+          "start_ms": 303420,
+          "end_ms": 303800
+        },
+        {
+          "word": "feel",
+          "start_ms": 303800,
+          "end_ms": 304300
+        },
+        {
+          "word": "the",
+          "start_ms": 304300,
+          "end_ms": 304600
+        },
+        {
+          "word": "dry",
+          "start_ms": 304760,
+          "end_ms": 304960
+        },
+        {
+          "word": "warmth",
+          "start_ms": 304960,
+          "end_ms": 305560
+        },
+        {
+          "word": "of",
+          "start_ms": 305560,
+          "end_ms": 305760
+        },
+        {
+          "word": "the",
+          "start_ms": 305760,
+          "end_ms": 305880
+        },
+        {
+          "word": "room.",
+          "start_ms": 305880,
+          "end_ms": 306280
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "paragraph": 12,
+      "text": "Finish with one small human exhale—or the gentle click of a kettle switch across the room—and the story closes cleanly.",
+      "start_ms": 308080,
+      "end_ms": 316340,
+      "words": [
+        {
+          "word": "Finish",
+          "start_ms": 308080,
+          "end_ms": 308100
+        },
+        {
+          "word": "with",
+          "start_ms": 308080,
+          "end_ms": 308460
+        },
+        {
+          "word": "one",
+          "start_ms": 308580,
+          "end_ms": 308720
+        },
+        {
+          "word": "small",
+          "start_ms": 308720,
+          "end_ms": 309260
+        },
+        {
+          "word": "human",
+          "start_ms": 309260,
+          "end_ms": 309700
+        },
+        {
+          "word": "exhale—or",
+          "start_ms": 309700,
+          "end_ms": 311140
+        },
+        {
+          "word": "the",
+          "start_ms": 311140,
+          "end_ms": 311560
+        },
+        {
+          "word": "gentle",
+          "start_ms": 311560,
+          "end_ms": 311880
+        },
+        {
+          "word": "click",
+          "start_ms": 311880,
+          "end_ms": 312260
+        },
+        {
+          "word": "of",
+          "start_ms": 312260,
+          "end_ms": 312460
+        },
+        {
+          "word": "a",
+          "start_ms": 312460,
+          "end_ms": 312560
+        },
+        {
+          "word": "kettle",
+          "start_ms": 312560,
+          "end_ms": 312780
+        },
+        {
+          "word": "switch",
+          "start_ms": 312780,
+          "end_ms": 313120
+        },
+        {
+          "word": "across",
+          "start_ms": 313280,
+          "end_ms": 313480
+        },
+        {
+          "word": "the",
+          "start_ms": 313480,
+          "end_ms": 313720
+        },
+        {
+          "word": "room—and",
+          "start_ms": 314720,
+          "end_ms": 314820
+        },
+        {
+          "word": "the",
+          "start_ms": 314820,
+          "end_ms": 314920
+        },
+        {
+          "word": "story",
+          "start_ms": 314920,
+          "end_ms": 315200
+        },
+        {
+          "word": "closes",
+          "start_ms": 315200,
+          "end_ms": 315640
+        },
+        {
+          "word": "cleanly.",
+          "start_ms": 315640,
+          "end_ms": 316340
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "paragraph": 12,
+      "text": "Only six or seven simple sounds in total: clock, drops, chair, footsteps, paper, latch, and muffled rain.",
+      "start_ms": 317640,
+      "end_ms": 328810,
+      "words": [
+        {
+          "word": "Only",
+          "start_ms": 317640,
+          "end_ms": 317820
+        },
+        {
+          "word": "six",
+          "start_ms": 317820,
+          "end_ms": 318140
+        },
+        {
+          "word": "or",
+          "start_ms": 318140,
+          "end_ms": 318320
+        },
+        {
+          "word": "seven",
+          "start_ms": 318320,
+          "end_ms": 318640
+        },
+        {
+          "word": "simple",
+          "start_ms": 318640,
+          "end_ms": 319100
+        },
+        {
+          "word": "sounds",
+          "start_ms": 319120,
+          "end_ms": 319540
+        },
+        {
+          "word": "in",
+          "start_ms": 319540,
+          "end_ms": 319740
+        },
+        {
+          "word": "total:",
+          "start_ms": 319740,
+          "end_ms": 320980
+        },
+        {
+          "word": "clock,",
+          "start_ms": 320980,
+          "end_ms": 321780
+        },
+        {
+          "word": "drops,",
+          "start_ms": 322080,
+          "end_ms": 322440
+        },
+        {
+          "word": "chair,",
+          "start_ms": 322720,
+          "end_ms": 324200
+        },
+        {
+          "word": "footsteps,",
+          "start_ms": 324200,
+          "end_ms": 324800
+        },
+        {
+          "word": "paper,",
+          "start_ms": 325140,
+          "end_ms": 325780
+        },
+        {
+          "word": "latch,",
+          "start_ms": 326400,
+          "end_ms": 326820
+        },
+        {
+          "word": "and",
+          "start_ms": 327360,
+          "end_ms": 327480
+        },
+        {
+          "word": "muffled",
+          "start_ms": 327480,
+          "end_ms": 327860
+        },
+        {
+          "word": "rain.",
+          "start_ms": 327860,
+          "end_ms": 328810
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "paragraph": 12,
+      "text": "No dialogue, no music, no screen needed.",
+      "start_ms": 329340,
+      "end_ms": 332380,
+      "words": [
+        {
+          "word": "No",
+          "start_ms": 329340,
+          "end_ms": 329360
+        },
+        {
+          "word": "dialogue,",
+          "start_ms": 329360,
+          "end_ms": 329920
+        },
+        {
+          "word": "no",
+          "start_ms": 330560,
+          "end_ms": 330660
+        },
+        {
+          "word": "music,",
+          "start_ms": 330660,
+          "end_ms": 331140
+        },
+        {
+          "word": "no",
+          "start_ms": 331740,
+          "end_ms": 331900
+        },
+        {
+          "word": "screen",
+          "start_ms": 331900,
+          "end_ms": 332240
+        },
+        {
+          "word": "needed.",
+          "start_ms": 332240,
+          "end_ms": 332380
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "paragraph": 13,
+      "text": "Great sound designers know a secret every writer can steal: never cram twenty competing noises into the same second.",
+      "start_ms": 334360,
+      "end_ms": 342120,
+      "words": [
+        {
+          "word": "Great",
+          "start_ms": 334360,
+          "end_ms": 334460
+        },
+        {
+          "word": "sound",
+          "start_ms": 334460,
+          "end_ms": 334860
+        },
+        {
+          "word": "designers",
+          "start_ms": 334860,
+          "end_ms": 335220
+        },
+        {
+          "word": "know",
+          "start_ms": 335220,
+          "end_ms": 335940
+        },
+        {
+          "word": "a",
+          "start_ms": 335940,
+          "end_ms": 336180
+        },
+        {
+          "word": "secret",
+          "start_ms": 336180,
+          "end_ms": 336560
+        },
+        {
+          "word": "every",
+          "start_ms": 336560,
+          "end_ms": 336860
+        },
+        {
+          "word": "writer",
+          "start_ms": 336860,
+          "end_ms": 337300
+        },
+        {
+          "word": "can",
+          "start_ms": 337500,
+          "end_ms": 337600
+        },
+        {
+          "word": "steal:",
+          "start_ms": 337600,
+          "end_ms": 338040
+        },
+        {
+          "word": "never",
+          "start_ms": 338860,
+          "end_ms": 339140
+        },
+        {
+          "word": "cram",
+          "start_ms": 339140,
+          "end_ms": 339440
+        },
+        {
+          "word": "twenty",
+          "start_ms": 339440,
+          "end_ms": 339880
+        },
+        {
+          "word": "competing",
+          "start_ms": 339880,
+          "end_ms": 340620
+        },
+        {
+          "word": "noises",
+          "start_ms": 340620,
+          "end_ms": 341020
+        },
+        {
+          "word": "into",
+          "start_ms": 341020,
+          "end_ms": 341480
+        },
+        {
+          "word": "the",
+          "start_ms": 341480,
+          "end_ms": 341600
+        },
+        {
+          "word": "same",
+          "start_ms": 341600,
+          "end_ms": 341800
+        },
+        {
+          "word": "second.",
+          "start_ms": 341800,
+          "end_ms": 342120
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "paragraph": 13,
+      "text": "Pick the exact few sounds that carry action, distance, and contrast—and trust the listener's imagination to paint the rest of the rainy afternoon.",
+      "start_ms": 343020,
+      "end_ms": 352510,
+      "words": [
+        {
+          "word": "Pick",
+          "start_ms": 343020,
+          "end_ms": 343160
+        },
+        {
+          "word": "the",
+          "start_ms": 343200,
+          "end_ms": 343300
+        },
+        {
+          "word": "exact",
+          "start_ms": 343300,
+          "end_ms": 343600
+        },
+        {
+          "word": "few",
+          "start_ms": 343600,
+          "end_ms": 344020
+        },
+        {
+          "word": "sounds",
+          "start_ms": 344020,
+          "end_ms": 344600
+        },
+        {
+          "word": "that",
+          "start_ms": 344600,
+          "end_ms": 344740
+        },
+        {
+          "word": "carry",
+          "start_ms": 344740,
+          "end_ms": 344980
+        },
+        {
+          "word": "action,",
+          "start_ms": 344980,
+          "end_ms": 345730
+        },
+        {
+          "word": "distance,",
+          "start_ms": 346120,
+          "end_ms": 346760
+        },
+        {
+          "word": "and",
+          "start_ms": 346940,
+          "end_ms": 347140
+        },
+        {
+          "word": "contrast—and",
+          "start_ms": 347200,
+          "end_ms": 348580
+        },
+        {
+          "word": "trust",
+          "start_ms": 348580,
+          "end_ms": 348840
+        },
+        {
+          "word": "the",
+          "start_ms": 348840,
+          "end_ms": 349040
+        },
+        {
+          "word": "listener's",
+          "start_ms": 349040,
+          "end_ms": 349640
+        },
+        {
+          "word": "imagination",
+          "start_ms": 349640,
+          "end_ms": 350060
+        },
+        {
+          "word": "to",
+          "start_ms": 350060,
+          "end_ms": 350520
+        },
+        {
+          "word": "paint",
+          "start_ms": 350660,
+          "end_ms": 350760
+        },
+        {
+          "word": "the",
+          "start_ms": 350760,
+          "end_ms": 351280
+        },
+        {
+          "word": "rest",
+          "start_ms": 351280,
+          "end_ms": 351500
+        },
+        {
+          "word": "of",
+          "start_ms": 351500,
+          "end_ms": 351720
+        },
+        {
+          "word": "the",
+          "start_ms": 351720,
+          "end_ms": 351800
+        },
+        {
+          "word": "rainy",
+          "start_ms": 351800,
+          "end_ms": 351960
+        },
+        {
+          "word": "afternoon.",
+          "start_ms": 351960,
+          "end_ms": 352510
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "paragraph": 13,
+      "text": "Once you start listening in layers, even an ordinary downpour sounds like a story.",
+      "start_ms": 353640,
+      "end_ms": 359000,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 353640,
+          "end_ms": 353740
+        },
+        {
+          "word": "you",
+          "start_ms": 353740,
+          "end_ms": 353920
+        },
+        {
+          "word": "start",
+          "start_ms": 353920,
+          "end_ms": 354100
+        },
+        {
+          "word": "listening",
+          "start_ms": 354100,
+          "end_ms": 354540
+        },
+        {
+          "word": "in",
+          "start_ms": 354540,
+          "end_ms": 354940
+        },
+        {
+          "word": "layers,",
+          "start_ms": 354940,
+          "end_ms": 355620
+        },
+        {
+          "word": "even",
+          "start_ms": 356160,
+          "end_ms": 356320
+        },
+        {
+          "word": "an",
+          "start_ms": 356320,
+          "end_ms": 356460
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 356460,
+          "end_ms": 357040
+        },
+        {
+          "word": "downpour",
+          "start_ms": 357040,
+          "end_ms": 357680
+        },
+        {
+          "word": "sounds",
+          "start_ms": 358180,
+          "end_ms": 358300
+        },
+        {
+          "word": "like",
+          "start_ms": 358300,
+          "end_ms": 358540
+        },
+        {
+          "word": "a",
+          "start_ms": 358540,
+          "end_ms": 358600
+        },
+        {
+          "word": "story.",
+          "start_ms": 358600,
+          "end_ms": 359000
+        }
+      ]
+    }
+  ]
+}

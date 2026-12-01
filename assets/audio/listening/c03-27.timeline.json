@@ -1,0 +1,4190 @@
+{
+  "article_id": "C03-27",
+  "voice_name": "Iapetus",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "bf6a424b60cb334028f425f5544e8270cffec345a74a33a351400c04f88fb4ad",
+  "duration_ms": 301550,
+  "input_lufs": -17.47,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 6,
+  "align_model": "base.en",
+  "sentence_count": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Why Can the Same Tea Taste Different?",
+      "start_ms": 160,
+      "end_ms": 2200,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 160,
+          "end_ms": 180
+        },
+        {
+          "word": "Can",
+          "start_ms": 180,
+          "end_ms": 420
+        },
+        {
+          "word": "the",
+          "start_ms": 420,
+          "end_ms": 540
+        },
+        {
+          "word": "Same",
+          "start_ms": 540,
+          "end_ms": 780
+        },
+        {
+          "word": "Tea",
+          "start_ms": 780,
+          "end_ms": 1160
+        },
+        {
+          "word": "Taste",
+          "start_ms": 1160,
+          "end_ms": 1640
+        },
+        {
+          "word": "Different?",
+          "start_ms": 1640,
+          "end_ms": 2200
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Buy a tin of fine green tea from a specialty shop, ask the tea master to brew you a sample, and it tastes luminous—sweet, floral, silky, without a trace of harshness.",
+      "start_ms": 3420,
+      "end_ms": 14260,
+      "words": [
+        {
+          "word": "Buy",
+          "start_ms": 3420,
+          "end_ms": 3440
+        },
+        {
+          "word": "a",
+          "start_ms": 3440,
+          "end_ms": 3620
+        },
+        {
+          "word": "tin",
+          "start_ms": 3620,
+          "end_ms": 3800
+        },
+        {
+          "word": "of",
+          "start_ms": 3800,
+          "end_ms": 4000
+        },
+        {
+          "word": "fine",
+          "start_ms": 4000,
+          "end_ms": 4300
+        },
+        {
+          "word": "green",
+          "start_ms": 4300,
+          "end_ms": 4660
+        },
+        {
+          "word": "tea",
+          "start_ms": 4660,
+          "end_ms": 5000
+        },
+        {
+          "word": "from",
+          "start_ms": 5000,
+          "end_ms": 5220
+        },
+        {
+          "word": "a",
+          "start_ms": 5220,
+          "end_ms": 5320
+        },
+        {
+          "word": "specialty",
+          "start_ms": 5320,
+          "end_ms": 5560
+        },
+        {
+          "word": "shop,",
+          "start_ms": 5560,
+          "end_ms": 6110
+        },
+        {
+          "word": "ask",
+          "start_ms": 6580,
+          "end_ms": 6680
+        },
+        {
+          "word": "the",
+          "start_ms": 6680,
+          "end_ms": 6860
+        },
+        {
+          "word": "tea",
+          "start_ms": 6860,
+          "end_ms": 7020
+        },
+        {
+          "word": "master",
+          "start_ms": 7020,
+          "end_ms": 7280
+        },
+        {
+          "word": "to",
+          "start_ms": 7280,
+          "end_ms": 7680
+        },
+        {
+          "word": "brew",
+          "start_ms": 7680,
+          "end_ms": 7900
+        },
+        {
+          "word": "you",
+          "start_ms": 7900,
+          "end_ms": 8100
+        },
+        {
+          "word": "a",
+          "start_ms": 8100,
+          "end_ms": 8180
+        },
+        {
+          "word": "sample,",
+          "start_ms": 8180,
+          "end_ms": 8660
+        },
+        {
+          "word": "and",
+          "start_ms": 8940,
+          "end_ms": 9040
+        },
+        {
+          "word": "it",
+          "start_ms": 9040,
+          "end_ms": 9140
+        },
+        {
+          "word": "tastes",
+          "start_ms": 9140,
+          "end_ms": 9340
+        },
+        {
+          "word": "luminous—sweet,",
+          "start_ms": 9340,
+          "end_ms": 9840
+        },
+        {
+          "word": "floral,",
+          "start_ms": 11320,
+          "end_ms": 12140
+        },
+        {
+          "word": "silky,",
+          "start_ms": 12140,
+          "end_ms": 12400
+        },
+        {
+          "word": "without",
+          "start_ms": 12720,
+          "end_ms": 12840
+        },
+        {
+          "word": "a",
+          "start_ms": 12840,
+          "end_ms": 12940
+        },
+        {
+          "word": "trace",
+          "start_ms": 12940,
+          "end_ms": 13280
+        },
+        {
+          "word": "of",
+          "start_ms": 13280,
+          "end_ms": 13560
+        },
+        {
+          "word": "harshness.",
+          "start_ms": 13560,
+          "end_ms": 14260
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Carry that exact same tin home, drop the leaves into your favourite mug, pour boiling water from the kettle, and take a sip: suddenly it tastes flat, sharp, and oddly bitter.",
+      "start_ms": 14840,
+      "end_ms": 24780,
+      "words": [
+        {
+          "word": "Carry",
+          "start_ms": 14840,
+          "end_ms": 14880
+        },
+        {
+          "word": "that",
+          "start_ms": 14880,
+          "end_ms": 15080
+        },
+        {
+          "word": "exact",
+          "start_ms": 15080,
+          "end_ms": 15240
+        },
+        {
+          "word": "same",
+          "start_ms": 15240,
+          "end_ms": 15760
+        },
+        {
+          "word": "tin",
+          "start_ms": 15760,
+          "end_ms": 16000
+        },
+        {
+          "word": "home,",
+          "start_ms": 16000,
+          "end_ms": 16600
+        },
+        {
+          "word": "drop",
+          "start_ms": 16880,
+          "end_ms": 16900
+        },
+        {
+          "word": "the",
+          "start_ms": 16900,
+          "end_ms": 17040
+        },
+        {
+          "word": "leaves",
+          "start_ms": 17040,
+          "end_ms": 17220
+        },
+        {
+          "word": "into",
+          "start_ms": 17220,
+          "end_ms": 17420
+        },
+        {
+          "word": "your",
+          "start_ms": 17420,
+          "end_ms": 17580
+        },
+        {
+          "word": "favourite",
+          "start_ms": 17580,
+          "end_ms": 17720
+        },
+        {
+          "word": "mug,",
+          "start_ms": 17720,
+          "end_ms": 18120
+        },
+        {
+          "word": "pour",
+          "start_ms": 18660,
+          "end_ms": 18740
+        },
+        {
+          "word": "boiling",
+          "start_ms": 18740,
+          "end_ms": 19140
+        },
+        {
+          "word": "water",
+          "start_ms": 19140,
+          "end_ms": 19420
+        },
+        {
+          "word": "from",
+          "start_ms": 19420,
+          "end_ms": 19680
+        },
+        {
+          "word": "the",
+          "start_ms": 19680,
+          "end_ms": 19760
+        },
+        {
+          "word": "kettle,",
+          "start_ms": 19760,
+          "end_ms": 20260
+        },
+        {
+          "word": "and",
+          "start_ms": 20260,
+          "end_ms": 20340
+        },
+        {
+          "word": "take",
+          "start_ms": 20340,
+          "end_ms": 20540
+        },
+        {
+          "word": "a",
+          "start_ms": 20540,
+          "end_ms": 20660
+        },
+        {
+          "word": "sip:",
+          "start_ms": 20660,
+          "end_ms": 20880
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 21460,
+          "end_ms": 21680
+        },
+        {
+          "word": "it",
+          "start_ms": 21680,
+          "end_ms": 22020
+        },
+        {
+          "word": "tastes",
+          "start_ms": 22140,
+          "end_ms": 22240
+        },
+        {
+          "word": "flat,",
+          "start_ms": 22240,
+          "end_ms": 23040
+        },
+        {
+          "word": "sharp,",
+          "start_ms": 23760,
+          "end_ms": 23960
+        },
+        {
+          "word": "and",
+          "start_ms": 23960,
+          "end_ms": 23980
+        },
+        {
+          "word": "oddly",
+          "start_ms": 23960,
+          "end_ms": 24340
+        },
+        {
+          "word": "bitter.",
+          "start_ms": 24340,
+          "end_ms": 24780
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Did the tea shop secretly hand you a different tin?",
+      "start_ms": 25580,
+      "end_ms": 27780,
+      "words": [
+        {
+          "word": "Did",
+          "start_ms": 25580,
+          "end_ms": 25600
+        },
+        {
+          "word": "the",
+          "start_ms": 25600,
+          "end_ms": 25700
+        },
+        {
+          "word": "tea",
+          "start_ms": 25700,
+          "end_ms": 25820
+        },
+        {
+          "word": "shop",
+          "start_ms": 25860,
+          "end_ms": 26020
+        },
+        {
+          "word": "secretly",
+          "start_ms": 26020,
+          "end_ms": 26480
+        },
+        {
+          "word": "hand",
+          "start_ms": 26480,
+          "end_ms": 26820
+        },
+        {
+          "word": "you",
+          "start_ms": 26820,
+          "end_ms": 26980
+        },
+        {
+          "word": "a",
+          "start_ms": 26980,
+          "end_ms": 27080
+        },
+        {
+          "word": "different",
+          "start_ms": 27080,
+          "end_ms": 27380
+        },
+        {
+          "word": "tin?",
+          "start_ms": 27380,
+          "end_ms": 27780
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Not at all.",
+      "start_ms": 28520,
+      "end_ms": 29080,
+      "words": [
+        {
+          "word": "Not",
+          "start_ms": 28520,
+          "end_ms": 28800
+        },
+        {
+          "word": "at",
+          "start_ms": 28800,
+          "end_ms": 28920
+        },
+        {
+          "word": "all.",
+          "start_ms": 28920,
+          "end_ms": 29080
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "The leaves inside the tin did not change a single molecule on your bus ride home.",
+      "start_ms": 29800,
+      "end_ms": 33720,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 29800,
+          "end_ms": 29820
+        },
+        {
+          "word": "leaves",
+          "start_ms": 29820,
+          "end_ms": 30020
+        },
+        {
+          "word": "inside",
+          "start_ms": 30020,
+          "end_ms": 30360
+        },
+        {
+          "word": "the",
+          "start_ms": 30360,
+          "end_ms": 30580
+        },
+        {
+          "word": "tin",
+          "start_ms": 30580,
+          "end_ms": 30780
+        },
+        {
+          "word": "did",
+          "start_ms": 30780,
+          "end_ms": 30980
+        },
+        {
+          "word": "not",
+          "start_ms": 30980,
+          "end_ms": 31160
+        },
+        {
+          "word": "change",
+          "start_ms": 31160,
+          "end_ms": 31460
+        },
+        {
+          "word": "a",
+          "start_ms": 31460,
+          "end_ms": 31680
+        },
+        {
+          "word": "single",
+          "start_ms": 31700,
+          "end_ms": 31960
+        },
+        {
+          "word": "molecule",
+          "start_ms": 31960,
+          "end_ms": 32620
+        },
+        {
+          "word": "on",
+          "start_ms": 32620,
+          "end_ms": 32960
+        },
+        {
+          "word": "your",
+          "start_ms": 32960,
+          "end_ms": 33080
+        },
+        {
+          "word": "bus",
+          "start_ms": 33080,
+          "end_ms": 33260
+        },
+        {
+          "word": "ride",
+          "start_ms": 33260,
+          "end_ms": 33460
+        },
+        {
+          "word": "home.",
+          "start_ms": 33460,
+          "end_ms": 33720
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "What changed is that a cup of tea is not a fixed ingredient—it is a live chemical extraction, and tiny shifts in temperature, time, water chemistry, and even your cup can pull completely different flavours out of the exact same dried leaf.",
+      "start_ms": 34680,
+      "end_ms": 49000,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 34680,
+          "end_ms": 34740
+        },
+        {
+          "word": "changed",
+          "start_ms": 34740,
+          "end_ms": 34980
+        },
+        {
+          "word": "is",
+          "start_ms": 34980,
+          "end_ms": 35720
+        },
+        {
+          "word": "that",
+          "start_ms": 35720,
+          "end_ms": 35840
+        },
+        {
+          "word": "a",
+          "start_ms": 35840,
+          "end_ms": 35920
+        },
+        {
+          "word": "cup",
+          "start_ms": 35920,
+          "end_ms": 36080
+        },
+        {
+          "word": "of",
+          "start_ms": 36080,
+          "end_ms": 36200
+        },
+        {
+          "word": "tea",
+          "start_ms": 36200,
+          "end_ms": 36360
+        },
+        {
+          "word": "is",
+          "start_ms": 36360,
+          "end_ms": 36520
+        },
+        {
+          "word": "not",
+          "start_ms": 36520,
+          "end_ms": 36700
+        },
+        {
+          "word": "a",
+          "start_ms": 36700,
+          "end_ms": 36780
+        },
+        {
+          "word": "fixed",
+          "start_ms": 36780,
+          "end_ms": 37120
+        },
+        {
+          "word": "ingredient—it",
+          "start_ms": 38260,
+          "end_ms": 38360
+        },
+        {
+          "word": "is",
+          "start_ms": 38360,
+          "end_ms": 38440
+        },
+        {
+          "word": "a",
+          "start_ms": 38440,
+          "end_ms": 38560
+        },
+        {
+          "word": "live",
+          "start_ms": 38560,
+          "end_ms": 38840
+        },
+        {
+          "word": "chemical",
+          "start_ms": 38840,
+          "end_ms": 39340
+        },
+        {
+          "word": "extraction,",
+          "start_ms": 39340,
+          "end_ms": 40040
+        },
+        {
+          "word": "and",
+          "start_ms": 40760,
+          "end_ms": 40800
+        },
+        {
+          "word": "tiny",
+          "start_ms": 40800,
+          "end_ms": 41000
+        },
+        {
+          "word": "shifts",
+          "start_ms": 41000,
+          "end_ms": 41420
+        },
+        {
+          "word": "in",
+          "start_ms": 41420,
+          "end_ms": 41640
+        },
+        {
+          "word": "temperature,",
+          "start_ms": 41640,
+          "end_ms": 42190
+        },
+        {
+          "word": "time,",
+          "start_ms": 42560,
+          "end_ms": 43400
+        },
+        {
+          "word": "water",
+          "start_ms": 43400,
+          "end_ms": 43520
+        },
+        {
+          "word": "chemistry,",
+          "start_ms": 43520,
+          "end_ms": 44160
+        },
+        {
+          "word": "and",
+          "start_ms": 44460,
+          "end_ms": 44560
+        },
+        {
+          "word": "even",
+          "start_ms": 44560,
+          "end_ms": 44700
+        },
+        {
+          "word": "your",
+          "start_ms": 44700,
+          "end_ms": 44880
+        },
+        {
+          "word": "cup",
+          "start_ms": 44880,
+          "end_ms": 45180
+        },
+        {
+          "word": "can",
+          "start_ms": 45180,
+          "end_ms": 45640
+        },
+        {
+          "word": "pull",
+          "start_ms": 45640,
+          "end_ms": 45820
+        },
+        {
+          "word": "completely",
+          "start_ms": 45820,
+          "end_ms": 46340
+        },
+        {
+          "word": "different",
+          "start_ms": 46340,
+          "end_ms": 46680
+        },
+        {
+          "word": "flavours",
+          "start_ms": 46680,
+          "end_ms": 47000
+        },
+        {
+          "word": "out",
+          "start_ms": 47000,
+          "end_ms": 47480
+        },
+        {
+          "word": "of",
+          "start_ms": 47480,
+          "end_ms": 47600
+        },
+        {
+          "word": "the",
+          "start_ms": 47600,
+          "end_ms": 47740
+        },
+        {
+          "word": "exact",
+          "start_ms": 47740,
+          "end_ms": 47900
+        },
+        {
+          "word": "same",
+          "start_ms": 47900,
+          "end_ms": 48400
+        },
+        {
+          "word": "dried",
+          "start_ms": 48400,
+          "end_ms": 48660
+        },
+        {
+          "word": "leaf.",
+          "start_ms": 48820,
+          "end_ms": 49000
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Start with the biggest culprit in almost every home kitchen: water temperature.",
+      "start_ms": 50300,
+      "end_ms": 55120,
+      "words": [
+        {
+          "word": "Start",
+          "start_ms": 50300,
+          "end_ms": 50400
+        },
+        {
+          "word": "with",
+          "start_ms": 50400,
+          "end_ms": 50620
+        },
+        {
+          "word": "the",
+          "start_ms": 50620,
+          "end_ms": 50720
+        },
+        {
+          "word": "biggest",
+          "start_ms": 50720,
+          "end_ms": 50940
+        },
+        {
+          "word": "culprit",
+          "start_ms": 50940,
+          "end_ms": 51240
+        },
+        {
+          "word": "in",
+          "start_ms": 51240,
+          "end_ms": 51600
+        },
+        {
+          "word": "almost",
+          "start_ms": 51600,
+          "end_ms": 51800
+        },
+        {
+          "word": "every",
+          "start_ms": 51800,
+          "end_ms": 52300
+        },
+        {
+          "word": "home",
+          "start_ms": 52300,
+          "end_ms": 52680
+        },
+        {
+          "word": "kitchen:",
+          "start_ms": 52680,
+          "end_ms": 53140
+        },
+        {
+          "word": "water",
+          "start_ms": 53720,
+          "end_ms": 53780
+        },
+        {
+          "word": "temperature.",
+          "start_ms": 53780,
+          "end_ms": 55120
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "Inside a single dried tea leaf live hundreds of flavour compounds, and they do not dissolve at the same speed.",
+      "start_ms": 55120,
+      "end_ms": 60450,
+      "words": [
+        {
+          "word": "Inside",
+          "start_ms": 55120,
+          "end_ms": 55160
+        },
+        {
+          "word": "a",
+          "start_ms": 55160,
+          "end_ms": 55380
+        },
+        {
+          "word": "single",
+          "start_ms": 55380,
+          "end_ms": 55540
+        },
+        {
+          "word": "dried",
+          "start_ms": 55540,
+          "end_ms": 55920
+        },
+        {
+          "word": "tea",
+          "start_ms": 55920,
+          "end_ms": 56180
+        },
+        {
+          "word": "leaf",
+          "start_ms": 56180,
+          "end_ms": 56440
+        },
+        {
+          "word": "live",
+          "start_ms": 56440,
+          "end_ms": 56740
+        },
+        {
+          "word": "hundreds",
+          "start_ms": 56740,
+          "end_ms": 57180
+        },
+        {
+          "word": "of",
+          "start_ms": 57180,
+          "end_ms": 57460
+        },
+        {
+          "word": "flavour",
+          "start_ms": 57460,
+          "end_ms": 57660
+        },
+        {
+          "word": "compounds,",
+          "start_ms": 57660,
+          "end_ms": 58240
+        },
+        {
+          "word": "and",
+          "start_ms": 58660,
+          "end_ms": 58720
+        },
+        {
+          "word": "they",
+          "start_ms": 58720,
+          "end_ms": 58820
+        },
+        {
+          "word": "do",
+          "start_ms": 58820,
+          "end_ms": 58920
+        },
+        {
+          "word": "not",
+          "start_ms": 58920,
+          "end_ms": 59140
+        },
+        {
+          "word": "dissolve",
+          "start_ms": 59140,
+          "end_ms": 59460
+        },
+        {
+          "word": "at",
+          "start_ms": 59460,
+          "end_ms": 59740
+        },
+        {
+          "word": "the",
+          "start_ms": 59740,
+          "end_ms": 59800
+        },
+        {
+          "word": "same",
+          "start_ms": 59820,
+          "end_ms": 60000
+        },
+        {
+          "word": "speed.",
+          "start_ms": 60000,
+          "end_ms": 60450
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Delicate amino acids—especially L-theanine, which gives green and white teas their sweet, savoury smoothness—slip easily into gently warm water around seventy-five to eighty degrees Celsius.",
+      "start_ms": 61360,
+      "end_ms": 72440,
+      "words": [
+        {
+          "word": "Delicate",
+          "start_ms": 61360,
+          "end_ms": 61620
+        },
+        {
+          "word": "amino",
+          "start_ms": 61620,
+          "end_ms": 61840
+        },
+        {
+          "word": "acids—especially",
+          "start_ms": 61840,
+          "end_ms": 62860
+        },
+        {
+          "word": "L-theanine,",
+          "start_ms": 62860,
+          "end_ms": 64100
+        },
+        {
+          "word": "which",
+          "start_ms": 64100,
+          "end_ms": 64160
+        },
+        {
+          "word": "gives",
+          "start_ms": 64160,
+          "end_ms": 64360
+        },
+        {
+          "word": "green",
+          "start_ms": 64360,
+          "end_ms": 64680
+        },
+        {
+          "word": "and",
+          "start_ms": 64680,
+          "end_ms": 64900
+        },
+        {
+          "word": "white",
+          "start_ms": 64900,
+          "end_ms": 65120
+        },
+        {
+          "word": "teas",
+          "start_ms": 65120,
+          "end_ms": 65600
+        },
+        {
+          "word": "their",
+          "start_ms": 65600,
+          "end_ms": 65720
+        },
+        {
+          "word": "sweet,",
+          "start_ms": 65720,
+          "end_ms": 66270
+        },
+        {
+          "word": "savoury",
+          "start_ms": 66320,
+          "end_ms": 66820
+        },
+        {
+          "word": "smoothness—slip",
+          "start_ms": 66820,
+          "end_ms": 68260
+        },
+        {
+          "word": "easily",
+          "start_ms": 68260,
+          "end_ms": 68620
+        },
+        {
+          "word": "into",
+          "start_ms": 68620,
+          "end_ms": 68940
+        },
+        {
+          "word": "gently",
+          "start_ms": 68940,
+          "end_ms": 69380
+        },
+        {
+          "word": "warm",
+          "start_ms": 69380,
+          "end_ms": 69820
+        },
+        {
+          "word": "water",
+          "start_ms": 69820,
+          "end_ms": 70180
+        },
+        {
+          "word": "around",
+          "start_ms": 70180,
+          "end_ms": 70560
+        },
+        {
+          "word": "seventy-five",
+          "start_ms": 70560,
+          "end_ms": 71280
+        },
+        {
+          "word": "to",
+          "start_ms": 71280,
+          "end_ms": 71420
+        },
+        {
+          "word": "eighty",
+          "start_ms": 71420,
+          "end_ms": 71560
+        },
+        {
+          "word": "degrees",
+          "start_ms": 71560,
+          "end_ms": 71880
+        },
+        {
+          "word": "Celsius.",
+          "start_ms": 71880,
+          "end_ms": 72440
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Bitter compounds—mainly caffeine and astringent polyphenols called catechins and tannins—behave much more stubbornly.",
+      "start_ms": 73680,
+      "end_ms": 80260,
+      "words": [
+        {
+          "word": "Bitter",
+          "start_ms": 73680,
+          "end_ms": 73760
+        },
+        {
+          "word": "compounds—mainly",
+          "start_ms": 73760,
+          "end_ms": 74840
+        },
+        {
+          "word": "caffeine",
+          "start_ms": 74840,
+          "end_ms": 75120
+        },
+        {
+          "word": "and",
+          "start_ms": 75120,
+          "end_ms": 75620
+        },
+        {
+          "word": "astringent",
+          "start_ms": 75800,
+          "end_ms": 76180
+        },
+        {
+          "word": "polyphenols",
+          "start_ms": 76180,
+          "end_ms": 76860
+        },
+        {
+          "word": "called",
+          "start_ms": 76860,
+          "end_ms": 77160
+        },
+        {
+          "word": "catechins",
+          "start_ms": 77160,
+          "end_ms": 77760
+        },
+        {
+          "word": "and",
+          "start_ms": 77760,
+          "end_ms": 77940
+        },
+        {
+          "word": "tannins—behave",
+          "start_ms": 77940,
+          "end_ms": 79100
+        },
+        {
+          "word": "much",
+          "start_ms": 79100,
+          "end_ms": 79460
+        },
+        {
+          "word": "more",
+          "start_ms": 79460,
+          "end_ms": 79720
+        },
+        {
+          "word": "stubbornly.",
+          "start_ms": 79720,
+          "end_ms": 80260
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Pour roaring hundred-degree boiling water directly onto tender green tea buds, and you instantly blast those bitter tannins out into the cup, drowning out the gentle floral sweetness underneath.",
+      "start_ms": 80900,
+      "end_ms": 90780,
+      "words": [
+        {
+          "word": "Pour",
+          "start_ms": 80900,
+          "end_ms": 81000
+        },
+        {
+          "word": "roaring",
+          "start_ms": 81000,
+          "end_ms": 81440
+        },
+        {
+          "word": "hundred-degree",
+          "start_ms": 81440,
+          "end_ms": 82220
+        },
+        {
+          "word": "boiling",
+          "start_ms": 82220,
+          "end_ms": 82540
+        },
+        {
+          "word": "water",
+          "start_ms": 82540,
+          "end_ms": 82980
+        },
+        {
+          "word": "directly",
+          "start_ms": 82980,
+          "end_ms": 83380
+        },
+        {
+          "word": "onto",
+          "start_ms": 83380,
+          "end_ms": 83700
+        },
+        {
+          "word": "tender",
+          "start_ms": 83700,
+          "end_ms": 84020
+        },
+        {
+          "word": "green",
+          "start_ms": 84020,
+          "end_ms": 84340
+        },
+        {
+          "word": "tea",
+          "start_ms": 84340,
+          "end_ms": 84580
+        },
+        {
+          "word": "buds,",
+          "start_ms": 84580,
+          "end_ms": 85020
+        },
+        {
+          "word": "and",
+          "start_ms": 85440,
+          "end_ms": 85500
+        },
+        {
+          "word": "you",
+          "start_ms": 85500,
+          "end_ms": 85580
+        },
+        {
+          "word": "instantly",
+          "start_ms": 85580,
+          "end_ms": 85980
+        },
+        {
+          "word": "blast",
+          "start_ms": 85980,
+          "end_ms": 86460
+        },
+        {
+          "word": "those",
+          "start_ms": 86460,
+          "end_ms": 86840
+        },
+        {
+          "word": "bitter",
+          "start_ms": 86840,
+          "end_ms": 87080
+        },
+        {
+          "word": "tannins",
+          "start_ms": 87080,
+          "end_ms": 87560
+        },
+        {
+          "word": "out",
+          "start_ms": 87560,
+          "end_ms": 87800
+        },
+        {
+          "word": "into",
+          "start_ms": 87800,
+          "end_ms": 87940
+        },
+        {
+          "word": "the",
+          "start_ms": 87940,
+          "end_ms": 88100
+        },
+        {
+          "word": "cup,",
+          "start_ms": 88100,
+          "end_ms": 88360
+        },
+        {
+          "word": "drowning",
+          "start_ms": 88820,
+          "end_ms": 88960
+        },
+        {
+          "word": "out",
+          "start_ms": 88960,
+          "end_ms": 89280
+        },
+        {
+          "word": "the",
+          "start_ms": 89280,
+          "end_ms": 89420
+        },
+        {
+          "word": "gentle",
+          "start_ms": 89420,
+          "end_ms": 89720
+        },
+        {
+          "word": "floral",
+          "start_ms": 89720,
+          "end_ms": 90260
+        },
+        {
+          "word": "sweetness",
+          "start_ms": 90260,
+          "end_ms": 90680
+        },
+        {
+          "word": "underneath.",
+          "start_ms": 90680,
+          "end_ms": 90780
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "That single twenty-degree difference explains why delicate green teas shine at cooler temperatures while hearty black teas and roasted oolongs thrive near a full boil.",
+      "start_ms": 92400,
+      "end_ms": 101720,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 92400,
+          "end_ms": 92500
+        },
+        {
+          "word": "single",
+          "start_ms": 92500,
+          "end_ms": 92700
+        },
+        {
+          "word": "twenty-degree",
+          "start_ms": 92700,
+          "end_ms": 93460
+        },
+        {
+          "word": "difference",
+          "start_ms": 93460,
+          "end_ms": 93840
+        },
+        {
+          "word": "explains",
+          "start_ms": 93840,
+          "end_ms": 94560
+        },
+        {
+          "word": "why",
+          "start_ms": 94560,
+          "end_ms": 94880
+        },
+        {
+          "word": "delicate",
+          "start_ms": 94880,
+          "end_ms": 95120
+        },
+        {
+          "word": "green",
+          "start_ms": 95120,
+          "end_ms": 95500
+        },
+        {
+          "word": "teas",
+          "start_ms": 95500,
+          "end_ms": 96020
+        },
+        {
+          "word": "shine",
+          "start_ms": 96020,
+          "end_ms": 96320
+        },
+        {
+          "word": "at",
+          "start_ms": 96320,
+          "end_ms": 96580
+        },
+        {
+          "word": "cooler",
+          "start_ms": 96580,
+          "end_ms": 96800
+        },
+        {
+          "word": "temperatures",
+          "start_ms": 96800,
+          "end_ms": 97320
+        },
+        {
+          "word": "while",
+          "start_ms": 97880,
+          "end_ms": 97980
+        },
+        {
+          "word": "hearty",
+          "start_ms": 97980,
+          "end_ms": 98260
+        },
+        {
+          "word": "black",
+          "start_ms": 98260,
+          "end_ms": 98600
+        },
+        {
+          "word": "teas",
+          "start_ms": 98600,
+          "end_ms": 99140
+        },
+        {
+          "word": "and",
+          "start_ms": 99140,
+          "end_ms": 99260
+        },
+        {
+          "word": "roasted",
+          "start_ms": 99260,
+          "end_ms": 99520
+        },
+        {
+          "word": "oolongs",
+          "start_ms": 99520,
+          "end_ms": 100120
+        },
+        {
+          "word": "thrive",
+          "start_ms": 100120,
+          "end_ms": 100520
+        },
+        {
+          "word": "near",
+          "start_ms": 100520,
+          "end_ms": 100860
+        },
+        {
+          "word": "a",
+          "start_ms": 100860,
+          "end_ms": 101000
+        },
+        {
+          "word": "full",
+          "start_ms": 101000,
+          "end_ms": 101240
+        },
+        {
+          "word": "boil.",
+          "start_ms": 101240,
+          "end_ms": 101720
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Steeping time works right alongside temperature.",
+      "start_ms": 102980,
+      "end_ms": 105220,
+      "words": [
+        {
+          "word": "Steeping",
+          "start_ms": 102980,
+          "end_ms": 103300
+        },
+        {
+          "word": "time",
+          "start_ms": 103300,
+          "end_ms": 103520
+        },
+        {
+          "word": "works",
+          "start_ms": 103520,
+          "end_ms": 103900
+        },
+        {
+          "word": "right",
+          "start_ms": 103900,
+          "end_ms": 104260
+        },
+        {
+          "word": "alongside",
+          "start_ms": 104260,
+          "end_ms": 104560
+        },
+        {
+          "word": "temperature.",
+          "start_ms": 104560,
+          "end_ms": 105220
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "In the first thirty seconds, volatile aroma molecules and sweet amino acids lead the dance; leave the leaves sitting for five forgotten minutes while you answer emails, and heavy astringent compounds take over the whole mug—giving you that dry, mouth-puckering grip on your tongue.",
+      "start_ms": 106000,
+      "end_ms": 121000,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 106000,
+          "end_ms": 106020
+        },
+        {
+          "word": "the",
+          "start_ms": 106000,
+          "end_ms": 106060
+        },
+        {
+          "word": "first",
+          "start_ms": 106060,
+          "end_ms": 106240
+        },
+        {
+          "word": "thirty",
+          "start_ms": 106240,
+          "end_ms": 106540
+        },
+        {
+          "word": "seconds,",
+          "start_ms": 106540,
+          "end_ms": 106990
+        },
+        {
+          "word": "volatile",
+          "start_ms": 107500,
+          "end_ms": 107680
+        },
+        {
+          "word": "aroma",
+          "start_ms": 107680,
+          "end_ms": 107960
+        },
+        {
+          "word": "molecules",
+          "start_ms": 107960,
+          "end_ms": 108580
+        },
+        {
+          "word": "and",
+          "start_ms": 108580,
+          "end_ms": 108940
+        },
+        {
+          "word": "sweet",
+          "start_ms": 108940,
+          "end_ms": 109220
+        },
+        {
+          "word": "amino",
+          "start_ms": 109220,
+          "end_ms": 109500
+        },
+        {
+          "word": "acids",
+          "start_ms": 109500,
+          "end_ms": 110020
+        },
+        {
+          "word": "lead",
+          "start_ms": 110020,
+          "end_ms": 110440
+        },
+        {
+          "word": "the",
+          "start_ms": 110440,
+          "end_ms": 110680
+        },
+        {
+          "word": "dance;",
+          "start_ms": 110680,
+          "end_ms": 111580
+        },
+        {
+          "word": "leave",
+          "start_ms": 111660,
+          "end_ms": 111820
+        },
+        {
+          "word": "the",
+          "start_ms": 111820,
+          "end_ms": 111940
+        },
+        {
+          "word": "leaves",
+          "start_ms": 111940,
+          "end_ms": 112120
+        },
+        {
+          "word": "sitting",
+          "start_ms": 112120,
+          "end_ms": 112400
+        },
+        {
+          "word": "for",
+          "start_ms": 112400,
+          "end_ms": 112600
+        },
+        {
+          "word": "five",
+          "start_ms": 112600,
+          "end_ms": 112900
+        },
+        {
+          "word": "forgotten",
+          "start_ms": 112900,
+          "end_ms": 113160
+        },
+        {
+          "word": "minutes",
+          "start_ms": 113160,
+          "end_ms": 113480
+        },
+        {
+          "word": "while",
+          "start_ms": 113480,
+          "end_ms": 113720
+        },
+        {
+          "word": "you",
+          "start_ms": 113720,
+          "end_ms": 113840
+        },
+        {
+          "word": "answer",
+          "start_ms": 113840,
+          "end_ms": 114080
+        },
+        {
+          "word": "emails,",
+          "start_ms": 114080,
+          "end_ms": 114640
+        },
+        {
+          "word": "and",
+          "start_ms": 115000,
+          "end_ms": 115100
+        },
+        {
+          "word": "heavy",
+          "start_ms": 115100,
+          "end_ms": 115340
+        },
+        {
+          "word": "astringent",
+          "start_ms": 115340,
+          "end_ms": 116040
+        },
+        {
+          "word": "compounds",
+          "start_ms": 116040,
+          "end_ms": 116420
+        },
+        {
+          "word": "take",
+          "start_ms": 116420,
+          "end_ms": 116820
+        },
+        {
+          "word": "over",
+          "start_ms": 116820,
+          "end_ms": 117080
+        },
+        {
+          "word": "the",
+          "start_ms": 117080,
+          "end_ms": 117200
+        },
+        {
+          "word": "whole",
+          "start_ms": 117200,
+          "end_ms": 117380
+        },
+        {
+          "word": "mug—giving",
+          "start_ms": 117380,
+          "end_ms": 118160
+        },
+        {
+          "word": "you",
+          "start_ms": 118160,
+          "end_ms": 118360
+        },
+        {
+          "word": "that",
+          "start_ms": 118360,
+          "end_ms": 118500
+        },
+        {
+          "word": "dry,",
+          "start_ms": 118500,
+          "end_ms": 119000
+        },
+        {
+          "word": "mouth-puckering",
+          "start_ms": 119460,
+          "end_ms": 120100
+        },
+        {
+          "word": "grip",
+          "start_ms": 120100,
+          "end_ms": 120400
+        },
+        {
+          "word": "on",
+          "start_ms": 120400,
+          "end_ms": 120620
+        },
+        {
+          "word": "your",
+          "start_ms": 120620,
+          "end_ms": 120720
+        },
+        {
+          "word": "tongue.",
+          "start_ms": 120720,
+          "end_ms": 121000
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Even if you nail both temperature and timing, there is a hidden ingredient making up ninety-nine percent of your drink that almost nobody blames: the water itself.",
+      "start_ms": 121640,
+      "end_ms": 130960,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 121640,
+          "end_ms": 121740
+        },
+        {
+          "word": "if",
+          "start_ms": 121740,
+          "end_ms": 121920
+        },
+        {
+          "word": "you",
+          "start_ms": 121920,
+          "end_ms": 122040
+        },
+        {
+          "word": "nail",
+          "start_ms": 122040,
+          "end_ms": 122240
+        },
+        {
+          "word": "both",
+          "start_ms": 122240,
+          "end_ms": 122560
+        },
+        {
+          "word": "temperature",
+          "start_ms": 122560,
+          "end_ms": 122980
+        },
+        {
+          "word": "and",
+          "start_ms": 122980,
+          "end_ms": 123520
+        },
+        {
+          "word": "timing,",
+          "start_ms": 123520,
+          "end_ms": 124160
+        },
+        {
+          "word": "there",
+          "start_ms": 124360,
+          "end_ms": 124460
+        },
+        {
+          "word": "is",
+          "start_ms": 124460,
+          "end_ms": 124620
+        },
+        {
+          "word": "a",
+          "start_ms": 124620,
+          "end_ms": 124720
+        },
+        {
+          "word": "hidden",
+          "start_ms": 124720,
+          "end_ms": 124980
+        },
+        {
+          "word": "ingredient",
+          "start_ms": 124980,
+          "end_ms": 125420
+        },
+        {
+          "word": "making",
+          "start_ms": 125420,
+          "end_ms": 125920
+        },
+        {
+          "word": "up",
+          "start_ms": 125920,
+          "end_ms": 126180
+        },
+        {
+          "word": "ninety-nine",
+          "start_ms": 126180,
+          "end_ms": 126940
+        },
+        {
+          "word": "percent",
+          "start_ms": 126940,
+          "end_ms": 127280
+        },
+        {
+          "word": "of",
+          "start_ms": 127280,
+          "end_ms": 127500
+        },
+        {
+          "word": "your",
+          "start_ms": 127500,
+          "end_ms": 127580
+        },
+        {
+          "word": "drink",
+          "start_ms": 127580,
+          "end_ms": 127800
+        },
+        {
+          "word": "that",
+          "start_ms": 127800,
+          "end_ms": 128180
+        },
+        {
+          "word": "almost",
+          "start_ms": 128180,
+          "end_ms": 128320
+        },
+        {
+          "word": "nobody",
+          "start_ms": 128320,
+          "end_ms": 128900
+        },
+        {
+          "word": "blames:",
+          "start_ms": 128900,
+          "end_ms": 129600
+        },
+        {
+          "word": "the",
+          "start_ms": 130060,
+          "end_ms": 130160
+        },
+        {
+          "word": "water",
+          "start_ms": 130160,
+          "end_ms": 130420
+        },
+        {
+          "word": "itself.",
+          "start_ms": 130440,
+          "end_ms": 130960
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 6,
+      "text": "Tap water varies dramatically from city to city.",
+      "start_ms": 131900,
+      "end_ms": 134440,
+      "words": [
+        {
+          "word": "Tap",
+          "start_ms": 131900,
+          "end_ms": 131960
+        },
+        {
+          "word": "water",
+          "start_ms": 131960,
+          "end_ms": 132240
+        },
+        {
+          "word": "varies",
+          "start_ms": 132240,
+          "end_ms": 132680
+        },
+        {
+          "word": "dramatically",
+          "start_ms": 132680,
+          "end_ms": 133160
+        },
+        {
+          "word": "from",
+          "start_ms": 133160,
+          "end_ms": 133720
+        },
+        {
+          "word": "city",
+          "start_ms": 133720,
+          "end_ms": 133940
+        },
+        {
+          "word": "to",
+          "start_ms": 133940,
+          "end_ms": 134160
+        },
+        {
+          "word": "city.",
+          "start_ms": 134160,
+          "end_ms": 134440
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 6,
+      "text": "Hard water packed with dissolved calcium and magnesium minerals reacts with tea polyphenols, muting delicate floral notes and leaving a dull cloudy film floating across the surface.",
+      "start_ms": 135140,
+      "end_ms": 146520,
+      "words": [
+        {
+          "word": "Hard",
+          "start_ms": 135140,
+          "end_ms": 135260
+        },
+        {
+          "word": "water",
+          "start_ms": 135260,
+          "end_ms": 135540
+        },
+        {
+          "word": "packed",
+          "start_ms": 135540,
+          "end_ms": 135900
+        },
+        {
+          "word": "with",
+          "start_ms": 135900,
+          "end_ms": 136200
+        },
+        {
+          "word": "dissolved",
+          "start_ms": 136200,
+          "end_ms": 136620
+        },
+        {
+          "word": "calcium",
+          "start_ms": 136620,
+          "end_ms": 136980
+        },
+        {
+          "word": "and",
+          "start_ms": 136980,
+          "end_ms": 137500
+        },
+        {
+          "word": "magnesium",
+          "start_ms": 137500,
+          "end_ms": 137860
+        },
+        {
+          "word": "minerals",
+          "start_ms": 137860,
+          "end_ms": 138460
+        },
+        {
+          "word": "reacts",
+          "start_ms": 138460,
+          "end_ms": 138940
+        },
+        {
+          "word": "with",
+          "start_ms": 138940,
+          "end_ms": 139260
+        },
+        {
+          "word": "tea",
+          "start_ms": 139260,
+          "end_ms": 139520
+        },
+        {
+          "word": "polyphenols,",
+          "start_ms": 139520,
+          "end_ms": 140720
+        },
+        {
+          "word": "muting",
+          "start_ms": 141040,
+          "end_ms": 141240
+        },
+        {
+          "word": "delicate",
+          "start_ms": 141240,
+          "end_ms": 141620
+        },
+        {
+          "word": "floral",
+          "start_ms": 141620,
+          "end_ms": 142060
+        },
+        {
+          "word": "notes",
+          "start_ms": 142060,
+          "end_ms": 142460
+        },
+        {
+          "word": "and",
+          "start_ms": 142460,
+          "end_ms": 142840
+        },
+        {
+          "word": "leaving",
+          "start_ms": 142840,
+          "end_ms": 143080
+        },
+        {
+          "word": "a",
+          "start_ms": 143080,
+          "end_ms": 143320
+        },
+        {
+          "word": "dull",
+          "start_ms": 143320,
+          "end_ms": 143600
+        },
+        {
+          "word": "cloudy",
+          "start_ms": 143600,
+          "end_ms": 144040
+        },
+        {
+          "word": "film",
+          "start_ms": 144040,
+          "end_ms": 144640
+        },
+        {
+          "word": "floating",
+          "start_ms": 144640,
+          "end_ms": 145000
+        },
+        {
+          "word": "across",
+          "start_ms": 145000,
+          "end_ms": 145360
+        },
+        {
+          "word": "the",
+          "start_ms": 145520,
+          "end_ms": 145620
+        },
+        {
+          "word": "surface.",
+          "start_ms": 145620,
+          "end_ms": 146520
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 6,
+      "text": "Yet ultra-pure distilled water with zero minerals tastes strangely hollow and metallic.",
+      "start_ms": 146880,
+      "end_ms": 152280,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 146880,
+          "end_ms": 146960
+        },
+        {
+          "word": "ultra-pure",
+          "start_ms": 146960,
+          "end_ms": 147620
+        },
+        {
+          "word": "distilled",
+          "start_ms": 147620,
+          "end_ms": 147860
+        },
+        {
+          "word": "water",
+          "start_ms": 147860,
+          "end_ms": 148440
+        },
+        {
+          "word": "with",
+          "start_ms": 148440,
+          "end_ms": 148660
+        },
+        {
+          "word": "zero",
+          "start_ms": 148660,
+          "end_ms": 148940
+        },
+        {
+          "word": "minerals",
+          "start_ms": 148940,
+          "end_ms": 149180
+        },
+        {
+          "word": "tastes",
+          "start_ms": 149920,
+          "end_ms": 150020
+        },
+        {
+          "word": "strangely",
+          "start_ms": 150020,
+          "end_ms": 150660
+        },
+        {
+          "word": "hollow",
+          "start_ms": 150660,
+          "end_ms": 151020
+        },
+        {
+          "word": "and",
+          "start_ms": 151020,
+          "end_ms": 151380
+        },
+        {
+          "word": "metallic.",
+          "start_ms": 151380,
+          "end_ms": 152280
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 6,
+      "text": "Most tea lovers find the sweet spot in softly mineralised spring or filtered water.",
+      "start_ms": 152660,
+      "end_ms": 157280,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 152660,
+          "end_ms": 152800
+        },
+        {
+          "word": "tea",
+          "start_ms": 152800,
+          "end_ms": 152960
+        },
+        {
+          "word": "lovers",
+          "start_ms": 152960,
+          "end_ms": 153120
+        },
+        {
+          "word": "find",
+          "start_ms": 153120,
+          "end_ms": 153500
+        },
+        {
+          "word": "the",
+          "start_ms": 153500,
+          "end_ms": 153680
+        },
+        {
+          "word": "sweet",
+          "start_ms": 153680,
+          "end_ms": 153860
+        },
+        {
+          "word": "spot",
+          "start_ms": 153860,
+          "end_ms": 154160
+        },
+        {
+          "word": "in",
+          "start_ms": 154160,
+          "end_ms": 154460
+        },
+        {
+          "word": "softly",
+          "start_ms": 154460,
+          "end_ms": 154820
+        },
+        {
+          "word": "mineralised",
+          "start_ms": 154820,
+          "end_ms": 155780
+        },
+        {
+          "word": "spring",
+          "start_ms": 155780,
+          "end_ms": 156200
+        },
+        {
+          "word": "or",
+          "start_ms": 156200,
+          "end_ms": 156460
+        },
+        {
+          "word": "filtered",
+          "start_ms": 156460,
+          "end_ms": 156720
+        },
+        {
+          "word": "water.",
+          "start_ms": 156720,
+          "end_ms": 157280
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 7,
+      "text": "Wait—even the leaves' breathing room matters.",
+      "start_ms": 158200,
+      "end_ms": 161040,
+      "words": [
+        {
+          "word": "Wait—even",
+          "start_ms": 158200,
+          "end_ms": 158900
+        },
+        {
+          "word": "the",
+          "start_ms": 158900,
+          "end_ms": 159060
+        },
+        {
+          "word": "leaves'",
+          "start_ms": 159060,
+          "end_ms": 159500
+        },
+        {
+          "word": "breathing",
+          "start_ms": 159500,
+          "end_ms": 159740
+        },
+        {
+          "word": "room",
+          "start_ms": 159740,
+          "end_ms": 159980
+        },
+        {
+          "word": "matters.",
+          "start_ms": 160040,
+          "end_ms": 161040
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 7,
+      "text": "Crumpled dust inside a cramped paper teabag exposes huge surface area all at once, releasing sharp bitterness fast; whole rolled leaves unfurling slowly inside an open teapot release flavours in graceful waves across three or four infusions.",
+      "start_ms": 161040,
+      "end_ms": 176420,
+      "words": [
+        {
+          "word": "Crumpled",
+          "start_ms": 161040,
+          "end_ms": 161260
+        },
+        {
+          "word": "dust",
+          "start_ms": 161260,
+          "end_ms": 161500
+        },
+        {
+          "word": "inside",
+          "start_ms": 161500,
+          "end_ms": 161940
+        },
+        {
+          "word": "a",
+          "start_ms": 161940,
+          "end_ms": 162120
+        },
+        {
+          "word": "cramped",
+          "start_ms": 162120,
+          "end_ms": 162460
+        },
+        {
+          "word": "paper",
+          "start_ms": 162460,
+          "end_ms": 162840
+        },
+        {
+          "word": "teabag",
+          "start_ms": 162840,
+          "end_ms": 163380
+        },
+        {
+          "word": "exposes",
+          "start_ms": 163380,
+          "end_ms": 164080
+        },
+        {
+          "word": "huge",
+          "start_ms": 164080,
+          "end_ms": 164540
+        },
+        {
+          "word": "surface",
+          "start_ms": 164540,
+          "end_ms": 165080
+        },
+        {
+          "word": "area",
+          "start_ms": 165080,
+          "end_ms": 165480
+        },
+        {
+          "word": "all",
+          "start_ms": 165480,
+          "end_ms": 165820
+        },
+        {
+          "word": "at",
+          "start_ms": 165820,
+          "end_ms": 165960
+        },
+        {
+          "word": "once,",
+          "start_ms": 165960,
+          "end_ms": 166540
+        },
+        {
+          "word": "releasing",
+          "start_ms": 166580,
+          "end_ms": 166760
+        },
+        {
+          "word": "sharp",
+          "start_ms": 166760,
+          "end_ms": 167100
+        },
+        {
+          "word": "bitterness",
+          "start_ms": 167100,
+          "end_ms": 167480
+        },
+        {
+          "word": "fast;",
+          "start_ms": 167480,
+          "end_ms": 168980
+        },
+        {
+          "word": "whole",
+          "start_ms": 168980,
+          "end_ms": 169000
+        },
+        {
+          "word": "rolled",
+          "start_ms": 168980,
+          "end_ms": 169380
+        },
+        {
+          "word": "leaves",
+          "start_ms": 169380,
+          "end_ms": 169800
+        },
+        {
+          "word": "unfurling",
+          "start_ms": 169800,
+          "end_ms": 170560
+        },
+        {
+          "word": "slowly",
+          "start_ms": 170560,
+          "end_ms": 170960
+        },
+        {
+          "word": "inside",
+          "start_ms": 170960,
+          "end_ms": 171440
+        },
+        {
+          "word": "an",
+          "start_ms": 171440,
+          "end_ms": 171680
+        },
+        {
+          "word": "open",
+          "start_ms": 171680,
+          "end_ms": 171840
+        },
+        {
+          "word": "teapot",
+          "start_ms": 171840,
+          "end_ms": 172400
+        },
+        {
+          "word": "release",
+          "start_ms": 172400,
+          "end_ms": 173040
+        },
+        {
+          "word": "flavours",
+          "start_ms": 173040,
+          "end_ms": 173380
+        },
+        {
+          "word": "in",
+          "start_ms": 173380,
+          "end_ms": 173700
+        },
+        {
+          "word": "graceful",
+          "start_ms": 173700,
+          "end_ms": 174020
+        },
+        {
+          "word": "waves",
+          "start_ms": 174020,
+          "end_ms": 174700
+        },
+        {
+          "word": "across",
+          "start_ms": 174700,
+          "end_ms": 175100
+        },
+        {
+          "word": "three",
+          "start_ms": 175100,
+          "end_ms": 175500
+        },
+        {
+          "word": "or",
+          "start_ms": 175500,
+          "end_ms": 175620
+        },
+        {
+          "word": "four",
+          "start_ms": 175620,
+          "end_ms": 175820
+        },
+        {
+          "word": "infusions.",
+          "start_ms": 175820,
+          "end_ms": 176420
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 8,
+      "text": "Finally, don't underestimate your own nose and surroundings.",
+      "start_ms": 177520,
+      "end_ms": 180540,
+      "words": [
+        {
+          "word": "Finally,",
+          "start_ms": 177520,
+          "end_ms": 178040
+        },
+        {
+          "word": "don't",
+          "start_ms": 178080,
+          "end_ms": 178180
+        },
+        {
+          "word": "underestimate",
+          "start_ms": 178180,
+          "end_ms": 178500
+        },
+        {
+          "word": "your",
+          "start_ms": 178500,
+          "end_ms": 178980
+        },
+        {
+          "word": "own",
+          "start_ms": 178980,
+          "end_ms": 179220
+        },
+        {
+          "word": "nose",
+          "start_ms": 179220,
+          "end_ms": 179640
+        },
+        {
+          "word": "and",
+          "start_ms": 179640,
+          "end_ms": 179940
+        },
+        {
+          "word": "surroundings.",
+          "start_ms": 179940,
+          "end_ms": 180540
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 8,
+      "text": "Roughly eighty percent of what we call 'taste' is actually retronasal smell—aroma rising up the back of your throat into your nasal cavity while you sip.",
+      "start_ms": 181260,
+      "end_ms": 189500,
+      "words": [
+        {
+          "word": "Roughly",
+          "start_ms": 181260,
+          "end_ms": 181460
+        },
+        {
+          "word": "eighty",
+          "start_ms": 181460,
+          "end_ms": 181800
+        },
+        {
+          "word": "percent",
+          "start_ms": 181800,
+          "end_ms": 182260
+        },
+        {
+          "word": "of",
+          "start_ms": 182260,
+          "end_ms": 182440
+        },
+        {
+          "word": "what",
+          "start_ms": 182440,
+          "end_ms": 182560
+        },
+        {
+          "word": "we",
+          "start_ms": 182560,
+          "end_ms": 182680
+        },
+        {
+          "word": "call",
+          "start_ms": 182680,
+          "end_ms": 182840
+        },
+        {
+          "word": "'taste'",
+          "start_ms": 182840,
+          "end_ms": 183360
+        },
+        {
+          "word": "is",
+          "start_ms": 183580,
+          "end_ms": 183620
+        },
+        {
+          "word": "actually",
+          "start_ms": 183620,
+          "end_ms": 183900
+        },
+        {
+          "word": "retronasal",
+          "start_ms": 183900,
+          "end_ms": 184960
+        },
+        {
+          "word": "smell—aroma",
+          "start_ms": 184960,
+          "end_ms": 186160
+        },
+        {
+          "word": "rising",
+          "start_ms": 186160,
+          "end_ms": 186520
+        },
+        {
+          "word": "up",
+          "start_ms": 186520,
+          "end_ms": 186760
+        },
+        {
+          "word": "the",
+          "start_ms": 186760,
+          "end_ms": 186880
+        },
+        {
+          "word": "back",
+          "start_ms": 186880,
+          "end_ms": 187080
+        },
+        {
+          "word": "of",
+          "start_ms": 187080,
+          "end_ms": 187240
+        },
+        {
+          "word": "your",
+          "start_ms": 187240,
+          "end_ms": 187360
+        },
+        {
+          "word": "throat",
+          "start_ms": 187360,
+          "end_ms": 187660
+        },
+        {
+          "word": "into",
+          "start_ms": 187660,
+          "end_ms": 187920
+        },
+        {
+          "word": "your",
+          "start_ms": 187920,
+          "end_ms": 188120
+        },
+        {
+          "word": "nasal",
+          "start_ms": 188120,
+          "end_ms": 188320
+        },
+        {
+          "word": "cavity",
+          "start_ms": 188320,
+          "end_ms": 188720
+        },
+        {
+          "word": "while",
+          "start_ms": 188720,
+          "end_ms": 188980
+        },
+        {
+          "word": "you",
+          "start_ms": 188980,
+          "end_ms": 189160
+        },
+        {
+          "word": "sip.",
+          "start_ms": 189160,
+          "end_ms": 189500
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 8,
+      "text": "Drinking from a wide, thin-rimmed porcelain cup funnels floral steam straight toward your nose; sipping through a tiny pinhole in a plastic takeaway lid blocks most of those aromas before you ever swallow.",
+      "start_ms": 190180,
+      "end_ms": 202040,
+      "words": [
+        {
+          "word": "Drinking",
+          "start_ms": 190180,
+          "end_ms": 190280
+        },
+        {
+          "word": "from",
+          "start_ms": 190280,
+          "end_ms": 190580
+        },
+        {
+          "word": "a",
+          "start_ms": 190580,
+          "end_ms": 190680
+        },
+        {
+          "word": "wide,",
+          "start_ms": 190680,
+          "end_ms": 191000
+        },
+        {
+          "word": "thin-rimmed",
+          "start_ms": 191540,
+          "end_ms": 192060
+        },
+        {
+          "word": "porcelain",
+          "start_ms": 192060,
+          "end_ms": 192560
+        },
+        {
+          "word": "cup",
+          "start_ms": 192560,
+          "end_ms": 192780
+        },
+        {
+          "word": "funnels",
+          "start_ms": 192780,
+          "end_ms": 193540
+        },
+        {
+          "word": "floral",
+          "start_ms": 193540,
+          "end_ms": 193860
+        },
+        {
+          "word": "steam",
+          "start_ms": 193860,
+          "end_ms": 194340
+        },
+        {
+          "word": "straight",
+          "start_ms": 194340,
+          "end_ms": 194820
+        },
+        {
+          "word": "toward",
+          "start_ms": 194820,
+          "end_ms": 195220
+        },
+        {
+          "word": "your",
+          "start_ms": 195220,
+          "end_ms": 195400
+        },
+        {
+          "word": "nose;",
+          "start_ms": 195400,
+          "end_ms": 196480
+        },
+        {
+          "word": "sipping",
+          "start_ms": 196560,
+          "end_ms": 196660
+        },
+        {
+          "word": "through",
+          "start_ms": 196660,
+          "end_ms": 196880
+        },
+        {
+          "word": "a",
+          "start_ms": 196880,
+          "end_ms": 197000
+        },
+        {
+          "word": "tiny",
+          "start_ms": 197000,
+          "end_ms": 197280
+        },
+        {
+          "word": "pinhole",
+          "start_ms": 197280,
+          "end_ms": 197880
+        },
+        {
+          "word": "in",
+          "start_ms": 197880,
+          "end_ms": 198100
+        },
+        {
+          "word": "a",
+          "start_ms": 198100,
+          "end_ms": 198160
+        },
+        {
+          "word": "plastic",
+          "start_ms": 198160,
+          "end_ms": 198380
+        },
+        {
+          "word": "takeaway",
+          "start_ms": 198380,
+          "end_ms": 198780
+        },
+        {
+          "word": "lid",
+          "start_ms": 198780,
+          "end_ms": 199220
+        },
+        {
+          "word": "blocks",
+          "start_ms": 199220,
+          "end_ms": 199780
+        },
+        {
+          "word": "most",
+          "start_ms": 199780,
+          "end_ms": 200200
+        },
+        {
+          "word": "of",
+          "start_ms": 200220,
+          "end_ms": 200320
+        },
+        {
+          "word": "those",
+          "start_ms": 200320,
+          "end_ms": 200460
+        },
+        {
+          "word": "aromas",
+          "start_ms": 200460,
+          "end_ms": 200900
+        },
+        {
+          "word": "before",
+          "start_ms": 200900,
+          "end_ms": 201140
+        },
+        {
+          "word": "you",
+          "start_ms": 201140,
+          "end_ms": 201340
+        },
+        {
+          "word": "ever",
+          "start_ms": 201340,
+          "end_ms": 201520
+        },
+        {
+          "word": "swallow.",
+          "start_ms": 201520,
+          "end_ms": 202040
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 8,
+      "text": "Even your mood, the room's humidity, and whether you just ate a sweet biscuit quietly tilt what your tongue registers.",
+      "start_ms": 202740,
+      "end_ms": 209180,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 202740,
+          "end_ms": 202880
+        },
+        {
+          "word": "your",
+          "start_ms": 202880,
+          "end_ms": 203020
+        },
+        {
+          "word": "mood,",
+          "start_ms": 203020,
+          "end_ms": 203370
+        },
+        {
+          "word": "the",
+          "start_ms": 203840,
+          "end_ms": 203860
+        },
+        {
+          "word": "room's",
+          "start_ms": 203840,
+          "end_ms": 204220
+        },
+        {
+          "word": "humidity,",
+          "start_ms": 204220,
+          "end_ms": 204960
+        },
+        {
+          "word": "and",
+          "start_ms": 205000,
+          "end_ms": 205020
+        },
+        {
+          "word": "whether",
+          "start_ms": 205300,
+          "end_ms": 205400
+        },
+        {
+          "word": "you",
+          "start_ms": 205400,
+          "end_ms": 205580
+        },
+        {
+          "word": "just",
+          "start_ms": 205580,
+          "end_ms": 205760
+        },
+        {
+          "word": "ate",
+          "start_ms": 205760,
+          "end_ms": 205860
+        },
+        {
+          "word": "a",
+          "start_ms": 205860,
+          "end_ms": 206000
+        },
+        {
+          "word": "sweet",
+          "start_ms": 206000,
+          "end_ms": 206260
+        },
+        {
+          "word": "biscuit",
+          "start_ms": 206260,
+          "end_ms": 206710
+        },
+        {
+          "word": "quietly",
+          "start_ms": 206780,
+          "end_ms": 207140
+        },
+        {
+          "word": "tilt",
+          "start_ms": 207140,
+          "end_ms": 207640
+        },
+        {
+          "word": "what",
+          "start_ms": 207640,
+          "end_ms": 207940
+        },
+        {
+          "word": "your",
+          "start_ms": 207940,
+          "end_ms": 208080
+        },
+        {
+          "word": "tongue",
+          "start_ms": 208260,
+          "end_ms": 208360
+        },
+        {
+          "word": "registers.",
+          "start_ms": 208360,
+          "end_ms": 209180
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 9,
+      "text": "Even the material of your teapot leaves a subtle fingerprint on the brew.",
+      "start_ms": 210240,
+      "end_ms": 213820,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 210240,
+          "end_ms": 210380
+        },
+        {
+          "word": "the",
+          "start_ms": 210380,
+          "end_ms": 210500
+        },
+        {
+          "word": "material",
+          "start_ms": 210500,
+          "end_ms": 210740
+        },
+        {
+          "word": "of",
+          "start_ms": 210740,
+          "end_ms": 211000
+        },
+        {
+          "word": "your",
+          "start_ms": 211000,
+          "end_ms": 211120
+        },
+        {
+          "word": "teapot",
+          "start_ms": 211120,
+          "end_ms": 211640
+        },
+        {
+          "word": "leaves",
+          "start_ms": 211640,
+          "end_ms": 211860
+        },
+        {
+          "word": "a",
+          "start_ms": 211860,
+          "end_ms": 212020
+        },
+        {
+          "word": "subtle",
+          "start_ms": 212020,
+          "end_ms": 212240
+        },
+        {
+          "word": "fingerprint",
+          "start_ms": 212240,
+          "end_ms": 212600
+        },
+        {
+          "word": "on",
+          "start_ms": 212600,
+          "end_ms": 212920
+        },
+        {
+          "word": "the",
+          "start_ms": 212920,
+          "end_ms": 213040
+        },
+        {
+          "word": "brew.",
+          "start_ms": 213040,
+          "end_ms": 213820
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 9,
+      "text": "A glazed porcelain gaiwan is completely non-porous, reflecting delicate floral high notes cleanly like a bright acoustic mirror.",
+      "start_ms": 213820,
+      "end_ms": 221380,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 213820,
+          "end_ms": 213840
+        },
+        {
+          "word": "glazed",
+          "start_ms": 213840,
+          "end_ms": 214180
+        },
+        {
+          "word": "porcelain",
+          "start_ms": 214180,
+          "end_ms": 214660
+        },
+        {
+          "word": "gaiwan",
+          "start_ms": 214660,
+          "end_ms": 215160
+        },
+        {
+          "word": "is",
+          "start_ms": 215160,
+          "end_ms": 215500
+        },
+        {
+          "word": "completely",
+          "start_ms": 215500,
+          "end_ms": 215940
+        },
+        {
+          "word": "non-porous,",
+          "start_ms": 215940,
+          "end_ms": 217040
+        },
+        {
+          "word": "reflecting",
+          "start_ms": 217220,
+          "end_ms": 217400
+        },
+        {
+          "word": "delicate",
+          "start_ms": 217400,
+          "end_ms": 217880
+        },
+        {
+          "word": "floral",
+          "start_ms": 217880,
+          "end_ms": 218400
+        },
+        {
+          "word": "high",
+          "start_ms": 218400,
+          "end_ms": 218820
+        },
+        {
+          "word": "notes",
+          "start_ms": 218820,
+          "end_ms": 219080
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 219080,
+          "end_ms": 219740
+        },
+        {
+          "word": "like",
+          "start_ms": 219880,
+          "end_ms": 220000
+        },
+        {
+          "word": "a",
+          "start_ms": 220000,
+          "end_ms": 220120
+        },
+        {
+          "word": "bright",
+          "start_ms": 220120,
+          "end_ms": 220420
+        },
+        {
+          "word": "acoustic",
+          "start_ms": 220420,
+          "end_ms": 220700
+        },
+        {
+          "word": "mirror.",
+          "start_ms": 220700,
+          "end_ms": 221380
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 9,
+      "text": "An unglazed Yixing clay teapot, by contrast, is dotted with microscopic pores that gently absorb sharp astringent edges and retain steady heat—rounding out bold oolongs and aged pu-erh teas over decades of dedicated use.",
+      "start_ms": 222020,
+      "end_ms": 236580,
+      "words": [
+        {
+          "word": "An",
+          "start_ms": 222020,
+          "end_ms": 222120
+        },
+        {
+          "word": "unglazed",
+          "start_ms": 222120,
+          "end_ms": 222620
+        },
+        {
+          "word": "Yixing",
+          "start_ms": 222620,
+          "end_ms": 223120
+        },
+        {
+          "word": "clay",
+          "start_ms": 223120,
+          "end_ms": 223340
+        },
+        {
+          "word": "teapot,",
+          "start_ms": 223340,
+          "end_ms": 223980
+        },
+        {
+          "word": "by",
+          "start_ms": 224060,
+          "end_ms": 224080
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 224060,
+          "end_ms": 224680
+        },
+        {
+          "word": "is",
+          "start_ms": 225020,
+          "end_ms": 225080
+        },
+        {
+          "word": "dotted",
+          "start_ms": 225080,
+          "end_ms": 225300
+        },
+        {
+          "word": "with",
+          "start_ms": 225300,
+          "end_ms": 225560
+        },
+        {
+          "word": "microscopic",
+          "start_ms": 225560,
+          "end_ms": 226120
+        },
+        {
+          "word": "pores",
+          "start_ms": 226120,
+          "end_ms": 226680
+        },
+        {
+          "word": "that",
+          "start_ms": 226680,
+          "end_ms": 227180
+        },
+        {
+          "word": "gently",
+          "start_ms": 227180,
+          "end_ms": 227720
+        },
+        {
+          "word": "absorb",
+          "start_ms": 227720,
+          "end_ms": 228100
+        },
+        {
+          "word": "sharp",
+          "start_ms": 228100,
+          "end_ms": 228720
+        },
+        {
+          "word": "astringent",
+          "start_ms": 228720,
+          "end_ms": 229480
+        },
+        {
+          "word": "edges",
+          "start_ms": 229480,
+          "end_ms": 229740
+        },
+        {
+          "word": "and",
+          "start_ms": 229740,
+          "end_ms": 230220
+        },
+        {
+          "word": "retain",
+          "start_ms": 230220,
+          "end_ms": 230440
+        },
+        {
+          "word": "steady",
+          "start_ms": 230440,
+          "end_ms": 230820
+        },
+        {
+          "word": "heat—rounding",
+          "start_ms": 230820,
+          "end_ms": 231940
+        },
+        {
+          "word": "out",
+          "start_ms": 231940,
+          "end_ms": 232060
+        },
+        {
+          "word": "bold",
+          "start_ms": 232060,
+          "end_ms": 232340
+        },
+        {
+          "word": "oolongs",
+          "start_ms": 232340,
+          "end_ms": 233080
+        },
+        {
+          "word": "and",
+          "start_ms": 233080,
+          "end_ms": 233340
+        },
+        {
+          "word": "aged",
+          "start_ms": 233340,
+          "end_ms": 233720
+        },
+        {
+          "word": "pu-erh",
+          "start_ms": 233720,
+          "end_ms": 234260
+        },
+        {
+          "word": "teas",
+          "start_ms": 234260,
+          "end_ms": 234720
+        },
+        {
+          "word": "over",
+          "start_ms": 234720,
+          "end_ms": 234880
+        },
+        {
+          "word": "decades",
+          "start_ms": 234880,
+          "end_ms": 235200
+        },
+        {
+          "word": "of",
+          "start_ms": 235200,
+          "end_ms": 235580
+        },
+        {
+          "word": "dedicated",
+          "start_ms": 235580,
+          "end_ms": 235840
+        },
+        {
+          "word": "use.",
+          "start_ms": 235840,
+          "end_ms": 236580
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 10,
+      "text": "And don't overlook the quiet journey the leaves took before they ever reached your kitchen shelf.",
+      "start_ms": 237520,
+      "end_ms": 242200,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 237520,
+          "end_ms": 237640
+        },
+        {
+          "word": "don't",
+          "start_ms": 237640,
+          "end_ms": 238100
+        },
+        {
+          "word": "overlook",
+          "start_ms": 238100,
+          "end_ms": 238280
+        },
+        {
+          "word": "the",
+          "start_ms": 238280,
+          "end_ms": 238620
+        },
+        {
+          "word": "quiet",
+          "start_ms": 238620,
+          "end_ms": 239000
+        },
+        {
+          "word": "journey",
+          "start_ms": 239000,
+          "end_ms": 239320
+        },
+        {
+          "word": "the",
+          "start_ms": 239320,
+          "end_ms": 239600
+        },
+        {
+          "word": "leaves",
+          "start_ms": 239600,
+          "end_ms": 239780
+        },
+        {
+          "word": "took",
+          "start_ms": 239780,
+          "end_ms": 240100
+        },
+        {
+          "word": "before",
+          "start_ms": 240100,
+          "end_ms": 240380
+        },
+        {
+          "word": "they",
+          "start_ms": 240380,
+          "end_ms": 240720
+        },
+        {
+          "word": "ever",
+          "start_ms": 240720,
+          "end_ms": 241040
+        },
+        {
+          "word": "reached",
+          "start_ms": 241040,
+          "end_ms": 241320
+        },
+        {
+          "word": "your",
+          "start_ms": 241320,
+          "end_ms": 241500
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 241500,
+          "end_ms": 241760
+        },
+        {
+          "word": "shelf.",
+          "start_ms": 241760,
+          "end_ms": 242200
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 10,
+      "text": "Tea is surprisingly greedy for air, light, and stray odours.",
+      "start_ms": 242980,
+      "end_ms": 246610,
+      "words": [
+        {
+          "word": "Tea",
+          "start_ms": 242980,
+          "end_ms": 243000
+        },
+        {
+          "word": "is",
+          "start_ms": 243060,
+          "end_ms": 243180
+        },
+        {
+          "word": "surprisingly",
+          "start_ms": 243180,
+          "end_ms": 243520
+        },
+        {
+          "word": "greedy",
+          "start_ms": 243520,
+          "end_ms": 244100
+        },
+        {
+          "word": "for",
+          "start_ms": 244100,
+          "end_ms": 244460
+        },
+        {
+          "word": "air,",
+          "start_ms": 244460,
+          "end_ms": 245140
+        },
+        {
+          "word": "light,",
+          "start_ms": 245260,
+          "end_ms": 245640
+        },
+        {
+          "word": "and",
+          "start_ms": 245660,
+          "end_ms": 245700
+        },
+        {
+          "word": "stray",
+          "start_ms": 245700,
+          "end_ms": 245960
+        },
+        {
+          "word": "odours.",
+          "start_ms": 245960,
+          "end_ms": 246610
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "paragraph": 10,
+      "text": "Leave an opened tin sitting next to ground coffee, garlic, or a sunny kitchen window for a month, and those porous dried leaves will quietly soak up neighbouring smells while their own delicate aromatic oils oxidise away—which is why serious tea shops seal fresh harvests in opaque, airtight tins and urge you to enjoy green tea while the season is still young.",
+      "start_ms": 247380,
+      "end_ms": 269740,
+      "words": [
+        {
+          "word": "Leave",
+          "start_ms": 247380,
+          "end_ms": 247480
+        },
+        {
+          "word": "an",
+          "start_ms": 247480,
+          "end_ms": 247660
+        },
+        {
+          "word": "opened",
+          "start_ms": 247660,
+          "end_ms": 247940
+        },
+        {
+          "word": "tin",
+          "start_ms": 247940,
+          "end_ms": 248360
+        },
+        {
+          "word": "sitting",
+          "start_ms": 248360,
+          "end_ms": 248700
+        },
+        {
+          "word": "next",
+          "start_ms": 248700,
+          "end_ms": 249040
+        },
+        {
+          "word": "to",
+          "start_ms": 249040,
+          "end_ms": 249160
+        },
+        {
+          "word": "ground",
+          "start_ms": 249160,
+          "end_ms": 249340
+        },
+        {
+          "word": "coffee,",
+          "start_ms": 249340,
+          "end_ms": 250040
+        },
+        {
+          "word": "garlic,",
+          "start_ms": 250220,
+          "end_ms": 250740
+        },
+        {
+          "word": "or",
+          "start_ms": 251140,
+          "end_ms": 251240
+        },
+        {
+          "word": "a",
+          "start_ms": 251240,
+          "end_ms": 251320
+        },
+        {
+          "word": "sunny",
+          "start_ms": 251320,
+          "end_ms": 251540
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 251540,
+          "end_ms": 251880
+        },
+        {
+          "word": "window",
+          "start_ms": 251880,
+          "end_ms": 252220
+        },
+        {
+          "word": "for",
+          "start_ms": 252220,
+          "end_ms": 252540
+        },
+        {
+          "word": "a",
+          "start_ms": 252540,
+          "end_ms": 252620
+        },
+        {
+          "word": "month,",
+          "start_ms": 252620,
+          "end_ms": 252920
+        },
+        {
+          "word": "and",
+          "start_ms": 253300,
+          "end_ms": 253400
+        },
+        {
+          "word": "those",
+          "start_ms": 253400,
+          "end_ms": 253560
+        },
+        {
+          "word": "porous",
+          "start_ms": 253560,
+          "end_ms": 253900
+        },
+        {
+          "word": "dried",
+          "start_ms": 253900,
+          "end_ms": 254240
+        },
+        {
+          "word": "leaves",
+          "start_ms": 254240,
+          "end_ms": 254620
+        },
+        {
+          "word": "will",
+          "start_ms": 254620,
+          "end_ms": 254960
+        },
+        {
+          "word": "quietly",
+          "start_ms": 254960,
+          "end_ms": 255420
+        },
+        {
+          "word": "soak",
+          "start_ms": 255420,
+          "end_ms": 255980
+        },
+        {
+          "word": "up",
+          "start_ms": 255980,
+          "end_ms": 256160
+        },
+        {
+          "word": "neighbouring",
+          "start_ms": 256160,
+          "end_ms": 256340
+        },
+        {
+          "word": "smells",
+          "start_ms": 256340,
+          "end_ms": 256920
+        },
+        {
+          "word": "while",
+          "start_ms": 256920,
+          "end_ms": 257620
+        },
+        {
+          "word": "their",
+          "start_ms": 257620,
+          "end_ms": 257740
+        },
+        {
+          "word": "own",
+          "start_ms": 257740,
+          "end_ms": 257980
+        },
+        {
+          "word": "delicate",
+          "start_ms": 257980,
+          "end_ms": 258460
+        },
+        {
+          "word": "aromatic",
+          "start_ms": 258480,
+          "end_ms": 258820
+        },
+        {
+          "word": "oils",
+          "start_ms": 258820,
+          "end_ms": 259460
+        },
+        {
+          "word": "oxidise",
+          "start_ms": 259460,
+          "end_ms": 260320
+        },
+        {
+          "word": "away—which",
+          "start_ms": 260850,
+          "end_ms": 261600
+        },
+        {
+          "word": "is",
+          "start_ms": 261600,
+          "end_ms": 261720
+        },
+        {
+          "word": "why",
+          "start_ms": 261720,
+          "end_ms": 261880
+        },
+        {
+          "word": "serious",
+          "start_ms": 261880,
+          "end_ms": 262180
+        },
+        {
+          "word": "tea",
+          "start_ms": 262180,
+          "end_ms": 262540
+        },
+        {
+          "word": "shops",
+          "start_ms": 262540,
+          "end_ms": 262820
+        },
+        {
+          "word": "seal",
+          "start_ms": 262820,
+          "end_ms": 263200
+        },
+        {
+          "word": "fresh",
+          "start_ms": 263200,
+          "end_ms": 263500
+        },
+        {
+          "word": "harvests",
+          "start_ms": 263500,
+          "end_ms": 264040
+        },
+        {
+          "word": "in",
+          "start_ms": 264040,
+          "end_ms": 264320
+        },
+        {
+          "word": "opaque,",
+          "start_ms": 264320,
+          "end_ms": 264780
+        },
+        {
+          "word": "airtight",
+          "start_ms": 265100,
+          "end_ms": 265200
+        },
+        {
+          "word": "tins",
+          "start_ms": 265200,
+          "end_ms": 265660
+        },
+        {
+          "word": "and",
+          "start_ms": 266180,
+          "end_ms": 266280
+        },
+        {
+          "word": "urge",
+          "start_ms": 266280,
+          "end_ms": 266560
+        },
+        {
+          "word": "you",
+          "start_ms": 266560,
+          "end_ms": 266840
+        },
+        {
+          "word": "to",
+          "start_ms": 266900,
+          "end_ms": 267000
+        },
+        {
+          "word": "enjoy",
+          "start_ms": 267000,
+          "end_ms": 267320
+        },
+        {
+          "word": "green",
+          "start_ms": 267320,
+          "end_ms": 267560
+        },
+        {
+          "word": "tea",
+          "start_ms": 267560,
+          "end_ms": 267980
+        },
+        {
+          "word": "while",
+          "start_ms": 267980,
+          "end_ms": 268360
+        },
+        {
+          "word": "the",
+          "start_ms": 268360,
+          "end_ms": 268500
+        },
+        {
+          "word": "season",
+          "start_ms": 268500,
+          "end_ms": 268840
+        },
+        {
+          "word": "is",
+          "start_ms": 268840,
+          "end_ms": 269260
+        },
+        {
+          "word": "still",
+          "start_ms": 269260,
+          "end_ms": 269420
+        },
+        {
+          "word": "young.",
+          "start_ms": 269420,
+          "end_ms": 269740
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "paragraph": 11,
+      "text": "That is why the exact same tin of tea can feel like two totally different drinks from morning to afternoon.",
+      "start_ms": 271220,
+      "end_ms": 277240,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 271220,
+          "end_ms": 271240
+        },
+        {
+          "word": "is",
+          "start_ms": 271220,
+          "end_ms": 271340
+        },
+        {
+          "word": "why",
+          "start_ms": 271340,
+          "end_ms": 271560
+        },
+        {
+          "word": "the",
+          "start_ms": 271560,
+          "end_ms": 272020
+        },
+        {
+          "word": "exact",
+          "start_ms": 272020,
+          "end_ms": 272240
+        },
+        {
+          "word": "same",
+          "start_ms": 272240,
+          "end_ms": 272700
+        },
+        {
+          "word": "tin",
+          "start_ms": 272700,
+          "end_ms": 272960
+        },
+        {
+          "word": "of",
+          "start_ms": 272960,
+          "end_ms": 273120
+        },
+        {
+          "word": "tea",
+          "start_ms": 273120,
+          "end_ms": 273320
+        },
+        {
+          "word": "can",
+          "start_ms": 273320,
+          "end_ms": 273620
+        },
+        {
+          "word": "feel",
+          "start_ms": 273620,
+          "end_ms": 273920
+        },
+        {
+          "word": "like",
+          "start_ms": 273920,
+          "end_ms": 274140
+        },
+        {
+          "word": "two",
+          "start_ms": 274140,
+          "end_ms": 274420
+        },
+        {
+          "word": "totally",
+          "start_ms": 274420,
+          "end_ms": 274960
+        },
+        {
+          "word": "different",
+          "start_ms": 274960,
+          "end_ms": 275280
+        },
+        {
+          "word": "drinks",
+          "start_ms": 275280,
+          "end_ms": 275580
+        },
+        {
+          "word": "from",
+          "start_ms": 275580,
+          "end_ms": 275960
+        },
+        {
+          "word": "morning",
+          "start_ms": 275960,
+          "end_ms": 276260
+        },
+        {
+          "word": "to",
+          "start_ms": 276260,
+          "end_ms": 276440
+        },
+        {
+          "word": "afternoon.",
+          "start_ms": 276440,
+          "end_ms": 277240
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "paragraph": 11,
+      "text": "Next time a favourite tea turns unexpectedly harsh, don't blame the leaves too fast—let the kettle cool for two minutes, switch to filtered water, and give those leaves an open cup to breathe.",
+      "start_ms": 277880,
+      "end_ms": 288880,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 277880,
+          "end_ms": 277960
+        },
+        {
+          "word": "time",
+          "start_ms": 277960,
+          "end_ms": 278180
+        },
+        {
+          "word": "a",
+          "start_ms": 278180,
+          "end_ms": 278300
+        },
+        {
+          "word": "favourite",
+          "start_ms": 278300,
+          "end_ms": 278480
+        },
+        {
+          "word": "tea",
+          "start_ms": 278480,
+          "end_ms": 278760
+        },
+        {
+          "word": "turns",
+          "start_ms": 278760,
+          "end_ms": 279060
+        },
+        {
+          "word": "unexpectedly",
+          "start_ms": 279060,
+          "end_ms": 279400
+        },
+        {
+          "word": "harsh,",
+          "start_ms": 279400,
+          "end_ms": 280100
+        },
+        {
+          "word": "don't",
+          "start_ms": 281300,
+          "end_ms": 281380
+        },
+        {
+          "word": "blame",
+          "start_ms": 281380,
+          "end_ms": 281520
+        },
+        {
+          "word": "the",
+          "start_ms": 281520,
+          "end_ms": 281720
+        },
+        {
+          "word": "leaves",
+          "start_ms": 281720,
+          "end_ms": 281860
+        },
+        {
+          "word": "too",
+          "start_ms": 281860,
+          "end_ms": 282100
+        },
+        {
+          "word": "fast—let",
+          "start_ms": 282100,
+          "end_ms": 283180
+        },
+        {
+          "word": "the",
+          "start_ms": 283180,
+          "end_ms": 283300
+        },
+        {
+          "word": "kettle",
+          "start_ms": 283300,
+          "end_ms": 283440
+        },
+        {
+          "word": "cool",
+          "start_ms": 283580,
+          "end_ms": 283680
+        },
+        {
+          "word": "for",
+          "start_ms": 283680,
+          "end_ms": 283960
+        },
+        {
+          "word": "two",
+          "start_ms": 284060,
+          "end_ms": 284160
+        },
+        {
+          "word": "minutes,",
+          "start_ms": 284160,
+          "end_ms": 284510
+        },
+        {
+          "word": "switch",
+          "start_ms": 285060,
+          "end_ms": 285180
+        },
+        {
+          "word": "to",
+          "start_ms": 285180,
+          "end_ms": 285440
+        },
+        {
+          "word": "filtered",
+          "start_ms": 285440,
+          "end_ms": 285700
+        },
+        {
+          "word": "water,",
+          "start_ms": 285700,
+          "end_ms": 286350
+        },
+        {
+          "word": "and",
+          "start_ms": 286580,
+          "end_ms": 286680
+        },
+        {
+          "word": "give",
+          "start_ms": 286680,
+          "end_ms": 286840
+        },
+        {
+          "word": "those",
+          "start_ms": 286840,
+          "end_ms": 287000
+        },
+        {
+          "word": "leaves",
+          "start_ms": 287000,
+          "end_ms": 287220
+        },
+        {
+          "word": "an",
+          "start_ms": 287220,
+          "end_ms": 287520
+        },
+        {
+          "word": "open",
+          "start_ms": 287520,
+          "end_ms": 287760
+        },
+        {
+          "word": "cup",
+          "start_ms": 287760,
+          "end_ms": 288200
+        },
+        {
+          "word": "to",
+          "start_ms": 288200,
+          "end_ms": 288500
+        },
+        {
+          "word": "breathe.",
+          "start_ms": 288500,
+          "end_ms": 288880
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "paragraph": 11,
+      "text": "You might be amazed by the quiet sweetness waiting inside.",
+      "start_ms": 289660,
+      "end_ms": 292260,
+      "words": [
+        {
+          "word": "You",
+          "start_ms": 289660,
+          "end_ms": 289680
+        },
+        {
+          "word": "might",
+          "start_ms": 289680,
+          "end_ms": 289800
+        },
+        {
+          "word": "be",
+          "start_ms": 289800,
+          "end_ms": 289960
+        },
+        {
+          "word": "amazed",
+          "start_ms": 289960,
+          "end_ms": 290200
+        },
+        {
+          "word": "by",
+          "start_ms": 290200,
+          "end_ms": 290440
+        },
+        {
+          "word": "the",
+          "start_ms": 290440,
+          "end_ms": 290560
+        },
+        {
+          "word": "quiet",
+          "start_ms": 290560,
+          "end_ms": 290920
+        },
+        {
+          "word": "sweetness",
+          "start_ms": 290920,
+          "end_ms": 291200
+        },
+        {
+          "word": "waiting",
+          "start_ms": 291200,
+          "end_ms": 291700
+        },
+        {
+          "word": "inside.",
+          "start_ms": 291700,
+          "end_ms": 292260
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "paragraph": 11,
+      "text": "After all, great tea is never just a product inside a tin—it is a quiet partnership between leaf, water, warmth, and attention.",
+      "start_ms": 293140,
+      "end_ms": 300900,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 293140,
+          "end_ms": 293240
+        },
+        {
+          "word": "all,",
+          "start_ms": 293240,
+          "end_ms": 293600
+        },
+        {
+          "word": "great",
+          "start_ms": 293920,
+          "end_ms": 294000
+        },
+        {
+          "word": "tea",
+          "start_ms": 294000,
+          "end_ms": 294260
+        },
+        {
+          "word": "is",
+          "start_ms": 294260,
+          "end_ms": 294440
+        },
+        {
+          "word": "never",
+          "start_ms": 294440,
+          "end_ms": 294640
+        },
+        {
+          "word": "just",
+          "start_ms": 294640,
+          "end_ms": 294900
+        },
+        {
+          "word": "a",
+          "start_ms": 294900,
+          "end_ms": 295000
+        },
+        {
+          "word": "product",
+          "start_ms": 295000,
+          "end_ms": 295340
+        },
+        {
+          "word": "inside",
+          "start_ms": 295340,
+          "end_ms": 295680
+        },
+        {
+          "word": "a",
+          "start_ms": 295680,
+          "end_ms": 295880
+        },
+        {
+          "word": "tin—it",
+          "start_ms": 296700,
+          "end_ms": 296800
+        },
+        {
+          "word": "is",
+          "start_ms": 296800,
+          "end_ms": 296900
+        },
+        {
+          "word": "a",
+          "start_ms": 296900,
+          "end_ms": 297040
+        },
+        {
+          "word": "quiet",
+          "start_ms": 297040,
+          "end_ms": 297340
+        },
+        {
+          "word": "partnership",
+          "start_ms": 297340,
+          "end_ms": 298060
+        },
+        {
+          "word": "between",
+          "start_ms": 298560,
+          "end_ms": 298660
+        },
+        {
+          "word": "leaf,",
+          "start_ms": 298660,
+          "end_ms": 299010
+        },
+        {
+          "word": "water,",
+          "start_ms": 299440,
+          "end_ms": 300280
+        },
+        {
+          "word": "warmth,",
+          "start_ms": 300280,
+          "end_ms": 300380
+        },
+        {
+          "word": "and",
+          "start_ms": 300740,
+          "end_ms": 300760
+        },
+        {
+          "word": "attention.",
+          "start_ms": 300760,
+          "end_ms": 300900
+        }
+      ]
+    }
+  ]
+}

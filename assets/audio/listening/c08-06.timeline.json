@@ -1,0 +1,1620 @@
+{
+  "article_id": "C08-06",
+  "voice_name": "Callirrhoe",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "c2915b20f0636dd5f567d9752d3ca848297ac399cdb8114e53065cb82f81700b",
+  "duration_ms": 124070,
+  "input_lufs": -19.03,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C08",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "How Are Drums and Claps Different?",
+      "start_ms": 60,
+      "end_ms": 3160,
+      "words": [
+        {
+          "word": "How",
+          "start_ms": 60,
+          "end_ms": 140
+        },
+        {
+          "word": "Are",
+          "start_ms": 140,
+          "end_ms": 300
+        },
+        {
+          "word": "Drums",
+          "start_ms": 300,
+          "end_ms": 820
+        },
+        {
+          "word": "and",
+          "start_ms": 820,
+          "end_ms": 1260
+        },
+        {
+          "word": "Claps",
+          "start_ms": 1260,
+          "end_ms": 1860
+        },
+        {
+          "word": "Different?",
+          "start_ms": 1860,
+          "end_ms": 3160
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "While rehearsing a tiny wooden puppet show, we needed three crisp knocks to cue a puppet to swing open a miniature door.",
+      "start_ms": 3300,
+      "end_ms": 11050,
+      "words": [
+        {
+          "word": "While",
+          "start_ms": 3300,
+          "end_ms": 3400
+        },
+        {
+          "word": "rehearsing",
+          "start_ms": 3400,
+          "end_ms": 3940
+        },
+        {
+          "word": "a",
+          "start_ms": 3940,
+          "end_ms": 4060
+        },
+        {
+          "word": "tiny",
+          "start_ms": 4060,
+          "end_ms": 4420
+        },
+        {
+          "word": "wooden",
+          "start_ms": 4420,
+          "end_ms": 4840
+        },
+        {
+          "word": "puppet",
+          "start_ms": 4840,
+          "end_ms": 5140
+        },
+        {
+          "word": "show,",
+          "start_ms": 5140,
+          "end_ms": 6040
+        },
+        {
+          "word": "we",
+          "start_ms": 6140,
+          "end_ms": 6160
+        },
+        {
+          "word": "needed",
+          "start_ms": 6160,
+          "end_ms": 6380
+        },
+        {
+          "word": "three",
+          "start_ms": 6380,
+          "end_ms": 6840
+        },
+        {
+          "word": "crisp",
+          "start_ms": 6840,
+          "end_ms": 7300
+        },
+        {
+          "word": "knocks",
+          "start_ms": 7300,
+          "end_ms": 7940
+        },
+        {
+          "word": "to",
+          "start_ms": 7940,
+          "end_ms": 8560
+        },
+        {
+          "word": "cue",
+          "start_ms": 8680,
+          "end_ms": 8780
+        },
+        {
+          "word": "a",
+          "start_ms": 8780,
+          "end_ms": 8980
+        },
+        {
+          "word": "puppet",
+          "start_ms": 8980,
+          "end_ms": 9240
+        },
+        {
+          "word": "to",
+          "start_ms": 9240,
+          "end_ms": 9500
+        },
+        {
+          "word": "swing",
+          "start_ms": 9500,
+          "end_ms": 9680
+        },
+        {
+          "word": "open",
+          "start_ms": 9680,
+          "end_ms": 9980
+        },
+        {
+          "word": "a",
+          "start_ms": 9980,
+          "end_ms": 10160
+        },
+        {
+          "word": "miniature",
+          "start_ms": 10160,
+          "end_ms": 10400
+        },
+        {
+          "word": "door.",
+          "start_ms": 10400,
+          "end_ms": 11050
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "At the first run-through, I clapped my hands three times: clap, clap, clap.",
+      "start_ms": 11660,
+      "end_ms": 16300,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 11660,
+          "end_ms": 11700
+        },
+        {
+          "word": "the",
+          "start_ms": 11700,
+          "end_ms": 11820
+        },
+        {
+          "word": "first",
+          "start_ms": 11820,
+          "end_ms": 12000
+        },
+        {
+          "word": "run-through,",
+          "start_ms": 12000,
+          "end_ms": 12450
+        },
+        {
+          "word": "I",
+          "start_ms": 12820,
+          "end_ms": 12860
+        },
+        {
+          "word": "clapped",
+          "start_ms": 12860,
+          "end_ms": 13180
+        },
+        {
+          "word": "my",
+          "start_ms": 13180,
+          "end_ms": 13340
+        },
+        {
+          "word": "hands",
+          "start_ms": 13340,
+          "end_ms": 13580
+        },
+        {
+          "word": "three",
+          "start_ms": 13580,
+          "end_ms": 14000
+        },
+        {
+          "word": "times:",
+          "start_ms": 14000,
+          "end_ms": 14480
+        },
+        {
+          "word": "clap,",
+          "start_ms": 14980,
+          "end_ms": 15120
+        },
+        {
+          "word": "clap,",
+          "start_ms": 15520,
+          "end_ms": 15760
+        },
+        {
+          "word": "clap.",
+          "start_ms": 16020,
+          "end_ms": 16300
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Sharp, bright, and over in an instant.",
+      "start_ms": 16960,
+      "end_ms": 19680,
+      "words": [
+        {
+          "word": "Sharp,",
+          "start_ms": 16960,
+          "end_ms": 17220
+        },
+        {
+          "word": "bright,",
+          "start_ms": 17700,
+          "end_ms": 17940
+        },
+        {
+          "word": "and",
+          "start_ms": 18220,
+          "end_ms": 18360
+        },
+        {
+          "word": "over",
+          "start_ms": 18360,
+          "end_ms": 18740
+        },
+        {
+          "word": "in",
+          "start_ms": 18740,
+          "end_ms": 19040
+        },
+        {
+          "word": "an",
+          "start_ms": 19040,
+          "end_ms": 19160
+        },
+        {
+          "word": "instant.",
+          "start_ms": 19160,
+          "end_ms": 19680
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 1,
+      "text": "The next afternoon, I tried tapping a small hand drum at the exact same speed: boom, boom, boom.",
+      "start_ms": 20440,
+      "end_ms": 28580,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 20440,
+          "end_ms": 20500
+        },
+        {
+          "word": "next",
+          "start_ms": 20500,
+          "end_ms": 20660
+        },
+        {
+          "word": "afternoon,",
+          "start_ms": 20660,
+          "end_ms": 21060
+        },
+        {
+          "word": "I",
+          "start_ms": 21840,
+          "end_ms": 21940
+        },
+        {
+          "word": "tried",
+          "start_ms": 21940,
+          "end_ms": 22200
+        },
+        {
+          "word": "tapping",
+          "start_ms": 22200,
+          "end_ms": 22580
+        },
+        {
+          "word": "a",
+          "start_ms": 22580,
+          "end_ms": 22960
+        },
+        {
+          "word": "small",
+          "start_ms": 22960,
+          "end_ms": 23220
+        },
+        {
+          "word": "hand",
+          "start_ms": 23220,
+          "end_ms": 23700
+        },
+        {
+          "word": "drum",
+          "start_ms": 23700,
+          "end_ms": 23940
+        },
+        {
+          "word": "at",
+          "start_ms": 23940,
+          "end_ms": 24380
+        },
+        {
+          "word": "the",
+          "start_ms": 24380,
+          "end_ms": 24560
+        },
+        {
+          "word": "exact",
+          "start_ms": 24560,
+          "end_ms": 24860
+        },
+        {
+          "word": "same",
+          "start_ms": 24860,
+          "end_ms": 25340
+        },
+        {
+          "word": "speed:",
+          "start_ms": 25340,
+          "end_ms": 25780
+        },
+        {
+          "word": "boom,",
+          "start_ms": 26600,
+          "end_ms": 27800
+        },
+        {
+          "word": "boom,",
+          "start_ms": 27800,
+          "end_ms": 27900
+        },
+        {
+          "word": "boom.",
+          "start_ms": 28100,
+          "end_ms": 28580
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 1,
+      "text": "Same rhythm, same gaps—yet the entire tiny stage suddenly felt deeper, heavier, and far more dramatic.",
+      "start_ms": 29580,
+      "end_ms": 37450,
+      "words": [
+        {
+          "word": "Same",
+          "start_ms": 29580,
+          "end_ms": 29700
+        },
+        {
+          "word": "rhythm,",
+          "start_ms": 29700,
+          "end_ms": 30220
+        },
+        {
+          "word": "same",
+          "start_ms": 30780,
+          "end_ms": 30960
+        },
+        {
+          "word": "gaps—yet",
+          "start_ms": 30960,
+          "end_ms": 32080
+        },
+        {
+          "word": "the",
+          "start_ms": 32080,
+          "end_ms": 32260
+        },
+        {
+          "word": "entire",
+          "start_ms": 32260,
+          "end_ms": 32560
+        },
+        {
+          "word": "tiny",
+          "start_ms": 32560,
+          "end_ms": 33080
+        },
+        {
+          "word": "stage",
+          "start_ms": 33080,
+          "end_ms": 33620
+        },
+        {
+          "word": "suddenly",
+          "start_ms": 33620,
+          "end_ms": 34100
+        },
+        {
+          "word": "felt",
+          "start_ms": 34100,
+          "end_ms": 34500
+        },
+        {
+          "word": "deeper,",
+          "start_ms": 34500,
+          "end_ms": 35140
+        },
+        {
+          "word": "heavier,",
+          "start_ms": 35600,
+          "end_ms": 36000
+        },
+        {
+          "word": "and",
+          "start_ms": 36000,
+          "end_ms": 36140
+        },
+        {
+          "word": "far",
+          "start_ms": 36140,
+          "end_ms": 36440
+        },
+        {
+          "word": "more",
+          "start_ms": 36440,
+          "end_ms": 36700
+        },
+        {
+          "word": "dramatic.",
+          "start_ms": 36700,
+          "end_ms": 37450
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 1,
+      "text": "Every actor in the room paused, amazed at how much weight one simple swap had added.",
+      "start_ms": 37980,
+      "end_ms": 43100,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 37980,
+          "end_ms": 38060
+        },
+        {
+          "word": "actor",
+          "start_ms": 38060,
+          "end_ms": 38400
+        },
+        {
+          "word": "in",
+          "start_ms": 38440,
+          "end_ms": 38640
+        },
+        {
+          "word": "the",
+          "start_ms": 38640,
+          "end_ms": 38720
+        },
+        {
+          "word": "room",
+          "start_ms": 38720,
+          "end_ms": 38860
+        },
+        {
+          "word": "paused,",
+          "start_ms": 38860,
+          "end_ms": 39360
+        },
+        {
+          "word": "amazed",
+          "start_ms": 40020,
+          "end_ms": 40100
+        },
+        {
+          "word": "at",
+          "start_ms": 40100,
+          "end_ms": 40420
+        },
+        {
+          "word": "how",
+          "start_ms": 40420,
+          "end_ms": 40660
+        },
+        {
+          "word": "much",
+          "start_ms": 40660,
+          "end_ms": 40820
+        },
+        {
+          "word": "weight",
+          "start_ms": 40820,
+          "end_ms": 41080
+        },
+        {
+          "word": "one",
+          "start_ms": 41080,
+          "end_ms": 41540
+        },
+        {
+          "word": "simple",
+          "start_ms": 41540,
+          "end_ms": 41960
+        },
+        {
+          "word": "swap",
+          "start_ms": 41960,
+          "end_ms": 42400
+        },
+        {
+          "word": "had",
+          "start_ms": 42400,
+          "end_ms": 42700
+        },
+        {
+          "word": "added.",
+          "start_ms": 42700,
+          "end_ms": 43100
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 2,
+      "text": "Why do two simple percussion sounds playing the exact same beat feel like completely different worlds?",
+      "start_ms": 44480,
+      "end_ms": 50260,
+      "words": [
+        {
+          "word": "Why",
+          "start_ms": 44480,
+          "end_ms": 44640
+        },
+        {
+          "word": "do",
+          "start_ms": 44640,
+          "end_ms": 44820
+        },
+        {
+          "word": "two",
+          "start_ms": 44820,
+          "end_ms": 45060
+        },
+        {
+          "word": "simple",
+          "start_ms": 45060,
+          "end_ms": 45480
+        },
+        {
+          "word": "percussion",
+          "start_ms": 45480,
+          "end_ms": 45860
+        },
+        {
+          "word": "sounds",
+          "start_ms": 45860,
+          "end_ms": 46340
+        },
+        {
+          "word": "playing",
+          "start_ms": 46340,
+          "end_ms": 46800
+        },
+        {
+          "word": "the",
+          "start_ms": 46800,
+          "end_ms": 47120
+        },
+        {
+          "word": "exact",
+          "start_ms": 47120,
+          "end_ms": 47300
+        },
+        {
+          "word": "same",
+          "start_ms": 47320,
+          "end_ms": 47700
+        },
+        {
+          "word": "beat",
+          "start_ms": 47700,
+          "end_ms": 47960
+        },
+        {
+          "word": "feel",
+          "start_ms": 48460,
+          "end_ms": 48560
+        },
+        {
+          "word": "like",
+          "start_ms": 48560,
+          "end_ms": 48800
+        },
+        {
+          "word": "completely",
+          "start_ms": 48800,
+          "end_ms": 49360
+        },
+        {
+          "word": "different",
+          "start_ms": 49360,
+          "end_ms": 49780
+        },
+        {
+          "word": "worlds?",
+          "start_ms": 49780,
+          "end_ms": 50260
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 2,
+      "text": "Musicians call that difference timbre—the unique colour and texture of a sound.",
+      "start_ms": 51380,
+      "end_ms": 56060,
+      "words": [
+        {
+          "word": "Musicians",
+          "start_ms": 51380,
+          "end_ms": 51780
+        },
+        {
+          "word": "call",
+          "start_ms": 51780,
+          "end_ms": 52080
+        },
+        {
+          "word": "that",
+          "start_ms": 52080,
+          "end_ms": 52280
+        },
+        {
+          "word": "difference",
+          "start_ms": 52280,
+          "end_ms": 52560
+        },
+        {
+          "word": "timbre—the",
+          "start_ms": 52560,
+          "end_ms": 53310
+        },
+        {
+          "word": "unique",
+          "start_ms": 53900,
+          "end_ms": 54120
+        },
+        {
+          "word": "colour",
+          "start_ms": 54120,
+          "end_ms": 54580
+        },
+        {
+          "word": "and",
+          "start_ms": 54580,
+          "end_ms": 55040
+        },
+        {
+          "word": "texture",
+          "start_ms": 55040,
+          "end_ms": 55260
+        },
+        {
+          "word": "of",
+          "start_ms": 55260,
+          "end_ms": 55660
+        },
+        {
+          "word": "a",
+          "start_ms": 55660,
+          "end_ms": 55700
+        },
+        {
+          "word": "sound.",
+          "start_ms": 55700,
+          "end_ms": 56060
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "When your two bare palms smack together, a burst of air pops out rapidly, producing a dry, high-pitched crack that dies away almost immediately.",
+      "start_ms": 57280,
+      "end_ms": 65900,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 57280,
+          "end_ms": 57300
+        },
+        {
+          "word": "your",
+          "start_ms": 57280,
+          "end_ms": 57460
+        },
+        {
+          "word": "two",
+          "start_ms": 57460,
+          "end_ms": 57620
+        },
+        {
+          "word": "bare",
+          "start_ms": 57620,
+          "end_ms": 57900
+        },
+        {
+          "word": "palms",
+          "start_ms": 57900,
+          "end_ms": 58300
+        },
+        {
+          "word": "smack",
+          "start_ms": 58300,
+          "end_ms": 58660
+        },
+        {
+          "word": "together,",
+          "start_ms": 58660,
+          "end_ms": 59260
+        },
+        {
+          "word": "a",
+          "start_ms": 59640,
+          "end_ms": 59660
+        },
+        {
+          "word": "burst",
+          "start_ms": 59640,
+          "end_ms": 59880
+        },
+        {
+          "word": "of",
+          "start_ms": 59880,
+          "end_ms": 60140
+        },
+        {
+          "word": "air",
+          "start_ms": 60140,
+          "end_ms": 60360
+        },
+        {
+          "word": "pops",
+          "start_ms": 60360,
+          "end_ms": 60700
+        },
+        {
+          "word": "out",
+          "start_ms": 60700,
+          "end_ms": 60960
+        },
+        {
+          "word": "rapidly,",
+          "start_ms": 60960,
+          "end_ms": 61520
+        },
+        {
+          "word": "producing",
+          "start_ms": 61800,
+          "end_ms": 61980
+        },
+        {
+          "word": "a",
+          "start_ms": 61980,
+          "end_ms": 62280
+        },
+        {
+          "word": "dry,",
+          "start_ms": 62280,
+          "end_ms": 63030
+        },
+        {
+          "word": "high-pitched",
+          "start_ms": 63120,
+          "end_ms": 63560
+        },
+        {
+          "word": "crack",
+          "start_ms": 63560,
+          "end_ms": 63840
+        },
+        {
+          "word": "that",
+          "start_ms": 63840,
+          "end_ms": 64440
+        },
+        {
+          "word": "dies",
+          "start_ms": 64440,
+          "end_ms": 64660
+        },
+        {
+          "word": "away",
+          "start_ms": 64660,
+          "end_ms": 64900
+        },
+        {
+          "word": "almost",
+          "start_ms": 64900,
+          "end_ms": 65260
+        },
+        {
+          "word": "immediately.",
+          "start_ms": 65260,
+          "end_ms": 65900
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 3,
+      "text": "There is no hollow chamber amplifying the vibration, so a clap cuts sharply through a noisy room—perfect for grabbing attention, rallying a crowd, or snapping a beat cleanly into place.",
+      "start_ms": 66480,
+      "end_ms": 78700,
+      "words": [
+        {
+          "word": "There",
+          "start_ms": 66480,
+          "end_ms": 66580
+        },
+        {
+          "word": "is",
+          "start_ms": 66580,
+          "end_ms": 66720
+        },
+        {
+          "word": "no",
+          "start_ms": 66720,
+          "end_ms": 66920
+        },
+        {
+          "word": "hollow",
+          "start_ms": 66920,
+          "end_ms": 67180
+        },
+        {
+          "word": "chamber",
+          "start_ms": 67180,
+          "end_ms": 67700
+        },
+        {
+          "word": "amplifying",
+          "start_ms": 67700,
+          "end_ms": 68540
+        },
+        {
+          "word": "the",
+          "start_ms": 68540,
+          "end_ms": 68620
+        },
+        {
+          "word": "vibration,",
+          "start_ms": 68620,
+          "end_ms": 69140
+        },
+        {
+          "word": "so",
+          "start_ms": 69680,
+          "end_ms": 69820
+        },
+        {
+          "word": "a",
+          "start_ms": 69820,
+          "end_ms": 69980
+        },
+        {
+          "word": "clap",
+          "start_ms": 70220,
+          "end_ms": 70460
+        },
+        {
+          "word": "cuts",
+          "start_ms": 70680,
+          "end_ms": 70820
+        },
+        {
+          "word": "sharply",
+          "start_ms": 70820,
+          "end_ms": 71160
+        },
+        {
+          "word": "through",
+          "start_ms": 71160,
+          "end_ms": 71680
+        },
+        {
+          "word": "a",
+          "start_ms": 71680,
+          "end_ms": 71840
+        },
+        {
+          "word": "noisy",
+          "start_ms": 71840,
+          "end_ms": 72040
+        },
+        {
+          "word": "room—perfect",
+          "start_ms": 72040,
+          "end_ms": 73180
+        },
+        {
+          "word": "for",
+          "start_ms": 73180,
+          "end_ms": 73580
+        },
+        {
+          "word": "grabbing",
+          "start_ms": 73580,
+          "end_ms": 73820
+        },
+        {
+          "word": "attention,",
+          "start_ms": 73820,
+          "end_ms": 74580
+        },
+        {
+          "word": "rallying",
+          "start_ms": 74920,
+          "end_ms": 75260
+        },
+        {
+          "word": "a",
+          "start_ms": 75260,
+          "end_ms": 75540
+        },
+        {
+          "word": "crowd,",
+          "start_ms": 75540,
+          "end_ms": 75980
+        },
+        {
+          "word": "or",
+          "start_ms": 76320,
+          "end_ms": 76420
+        },
+        {
+          "word": "snapping",
+          "start_ms": 76420,
+          "end_ms": 76820
+        },
+        {
+          "word": "a",
+          "start_ms": 76820,
+          "end_ms": 77160
+        },
+        {
+          "word": "beat",
+          "start_ms": 77160,
+          "end_ms": 77340
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 77340,
+          "end_ms": 78060
+        },
+        {
+          "word": "into",
+          "start_ms": 78060,
+          "end_ms": 78240
+        },
+        {
+          "word": "place.",
+          "start_ms": 78240,
+          "end_ms": 78700
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "A drum works on a completely different physical engine.",
+      "start_ms": 79880,
+      "end_ms": 82910,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 79880,
+          "end_ms": 79980
+        },
+        {
+          "word": "drum",
+          "start_ms": 79980,
+          "end_ms": 80180
+        },
+        {
+          "word": "works",
+          "start_ms": 80180,
+          "end_ms": 80500
+        },
+        {
+          "word": "on",
+          "start_ms": 80500,
+          "end_ms": 80780
+        },
+        {
+          "word": "a",
+          "start_ms": 80780,
+          "end_ms": 80920
+        },
+        {
+          "word": "completely",
+          "start_ms": 80920,
+          "end_ms": 81380
+        },
+        {
+          "word": "different",
+          "start_ms": 81380,
+          "end_ms": 81860
+        },
+        {
+          "word": "physical",
+          "start_ms": 81860,
+          "end_ms": 82160
+        },
+        {
+          "word": "engine.",
+          "start_ms": 82160,
+          "end_ms": 82910
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 4,
+      "text": "Striking a stretched drumhead sets the tight skin vibrating up and down, and the hollow wooden or metal shell underneath acts like a built-in speaker—boosting low frequencies and letting the tone ring smoothly for a fraction of a second longer.",
+      "start_ms": 83440,
+      "end_ms": 97620,
+      "words": [
+        {
+          "word": "Striking",
+          "start_ms": 83440,
+          "end_ms": 83660
+        },
+        {
+          "word": "a",
+          "start_ms": 83660,
+          "end_ms": 83860
+        },
+        {
+          "word": "stretched",
+          "start_ms": 83860,
+          "end_ms": 84060
+        },
+        {
+          "word": "drumhead",
+          "start_ms": 84060,
+          "end_ms": 84780
+        },
+        {
+          "word": "sets",
+          "start_ms": 84780,
+          "end_ms": 85300
+        },
+        {
+          "word": "the",
+          "start_ms": 85300,
+          "end_ms": 85580
+        },
+        {
+          "word": "tight",
+          "start_ms": 85680,
+          "end_ms": 85780
+        },
+        {
+          "word": "skin",
+          "start_ms": 85780,
+          "end_ms": 86120
+        },
+        {
+          "word": "vibrating",
+          "start_ms": 86120,
+          "end_ms": 86800
+        },
+        {
+          "word": "up",
+          "start_ms": 86800,
+          "end_ms": 87060
+        },
+        {
+          "word": "and",
+          "start_ms": 87060,
+          "end_ms": 87280
+        },
+        {
+          "word": "down,",
+          "start_ms": 87280,
+          "end_ms": 87980
+        },
+        {
+          "word": "and",
+          "start_ms": 88160,
+          "end_ms": 88280
+        },
+        {
+          "word": "the",
+          "start_ms": 88280,
+          "end_ms": 88420
+        },
+        {
+          "word": "hollow",
+          "start_ms": 88420,
+          "end_ms": 88600
+        },
+        {
+          "word": "wooden",
+          "start_ms": 88600,
+          "end_ms": 89000
+        },
+        {
+          "word": "or",
+          "start_ms": 89000,
+          "end_ms": 89340
+        },
+        {
+          "word": "metal",
+          "start_ms": 89340,
+          "end_ms": 89660
+        },
+        {
+          "word": "shell",
+          "start_ms": 89660,
+          "end_ms": 89960
+        },
+        {
+          "word": "underneath",
+          "start_ms": 89960,
+          "end_ms": 90400
+        },
+        {
+          "word": "acts",
+          "start_ms": 90400,
+          "end_ms": 91100
+        },
+        {
+          "word": "like",
+          "start_ms": 91100,
+          "end_ms": 91380
+        },
+        {
+          "word": "a",
+          "start_ms": 91380,
+          "end_ms": 91460
+        },
+        {
+          "word": "built-in",
+          "start_ms": 91460,
+          "end_ms": 91860
+        },
+        {
+          "word": "speaker—boosting",
+          "start_ms": 91860,
+          "end_ms": 93180
+        },
+        {
+          "word": "low",
+          "start_ms": 93180,
+          "end_ms": 93380
+        },
+        {
+          "word": "frequencies",
+          "start_ms": 93380,
+          "end_ms": 93700
+        },
+        {
+          "word": "and",
+          "start_ms": 93700,
+          "end_ms": 94380
+        },
+        {
+          "word": "letting",
+          "start_ms": 94380,
+          "end_ms": 94600
+        },
+        {
+          "word": "the",
+          "start_ms": 94600,
+          "end_ms": 94840
+        },
+        {
+          "word": "tone",
+          "start_ms": 94840,
+          "end_ms": 95060
+        },
+        {
+          "word": "ring",
+          "start_ms": 95060,
+          "end_ms": 95300
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 95300,
+          "end_ms": 95880
+        },
+        {
+          "word": "for",
+          "start_ms": 95880,
+          "end_ms": 96200
+        },
+        {
+          "word": "a",
+          "start_ms": 96200,
+          "end_ms": 96320
+        },
+        {
+          "word": "fraction",
+          "start_ms": 96320,
+          "end_ms": 96640
+        },
+        {
+          "word": "of",
+          "start_ms": 96640,
+          "end_ms": 96880
+        },
+        {
+          "word": "a",
+          "start_ms": 96880,
+          "end_ms": 96960
+        },
+        {
+          "word": "second",
+          "start_ms": 96960,
+          "end_ms": 97200
+        },
+        {
+          "word": "longer.",
+          "start_ms": 97200,
+          "end_ms": 97620
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 4,
+      "text": "Even where you strike changes the voice: tap dead centre for a deep, round thump, or near the rim for a bright, woody crack.",
+      "start_ms": 98540,
+      "end_ms": 107000,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 98540,
+          "end_ms": 98680
+        },
+        {
+          "word": "where",
+          "start_ms": 98680,
+          "end_ms": 98960
+        },
+        {
+          "word": "you",
+          "start_ms": 98960,
+          "end_ms": 99220
+        },
+        {
+          "word": "strike",
+          "start_ms": 99220,
+          "end_ms": 99480
+        },
+        {
+          "word": "changes",
+          "start_ms": 99480,
+          "end_ms": 100300
+        },
+        {
+          "word": "the",
+          "start_ms": 100300,
+          "end_ms": 100460
+        },
+        {
+          "word": "voice:",
+          "start_ms": 100460,
+          "end_ms": 101520
+        },
+        {
+          "word": "tap",
+          "start_ms": 101520,
+          "end_ms": 101540
+        },
+        {
+          "word": "dead",
+          "start_ms": 101580,
+          "end_ms": 101680
+        },
+        {
+          "word": "centre",
+          "start_ms": 101680,
+          "end_ms": 102020
+        },
+        {
+          "word": "for",
+          "start_ms": 102020,
+          "end_ms": 102660
+        },
+        {
+          "word": "a",
+          "start_ms": 102660,
+          "end_ms": 102780
+        },
+        {
+          "word": "deep,",
+          "start_ms": 102780,
+          "end_ms": 103120
+        },
+        {
+          "word": "round",
+          "start_ms": 103340,
+          "end_ms": 103460
+        },
+        {
+          "word": "thump,",
+          "start_ms": 103460,
+          "end_ms": 103960
+        },
+        {
+          "word": "or",
+          "start_ms": 104440,
+          "end_ms": 104600
+        },
+        {
+          "word": "near",
+          "start_ms": 104600,
+          "end_ms": 104880
+        },
+        {
+          "word": "the",
+          "start_ms": 104880,
+          "end_ms": 105080
+        },
+        {
+          "word": "rim",
+          "start_ms": 105080,
+          "end_ms": 105220
+        },
+        {
+          "word": "for",
+          "start_ms": 105220,
+          "end_ms": 105760
+        },
+        {
+          "word": "a",
+          "start_ms": 105760,
+          "end_ms": 105880
+        },
+        {
+          "word": "bright,",
+          "start_ms": 105880,
+          "end_ms": 106280
+        },
+        {
+          "word": "woody",
+          "start_ms": 106460,
+          "end_ms": 106640
+        },
+        {
+          "word": "crack.",
+          "start_ms": 106640,
+          "end_ms": 107000
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "In our puppet rehearsal, we ended up keeping both: bright claps for a cheeky comic chase, and low drum taps for the mysterious knock on the wooden door.",
+      "start_ms": 108100,
+      "end_ms": 117940,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 108100,
+          "end_ms": 108140
+        },
+        {
+          "word": "our",
+          "start_ms": 108140,
+          "end_ms": 108260
+        },
+        {
+          "word": "puppet",
+          "start_ms": 108260,
+          "end_ms": 108520
+        },
+        {
+          "word": "rehearsal,",
+          "start_ms": 108520,
+          "end_ms": 109170
+        },
+        {
+          "word": "we",
+          "start_ms": 109620,
+          "end_ms": 109640
+        },
+        {
+          "word": "ended",
+          "start_ms": 109640,
+          "end_ms": 109900
+        },
+        {
+          "word": "up",
+          "start_ms": 109900,
+          "end_ms": 110060
+        },
+        {
+          "word": "keeping",
+          "start_ms": 110060,
+          "end_ms": 110320
+        },
+        {
+          "word": "both:",
+          "start_ms": 110320,
+          "end_ms": 110700
+        },
+        {
+          "word": "bright",
+          "start_ms": 111380,
+          "end_ms": 111440
+        },
+        {
+          "word": "claps",
+          "start_ms": 111440,
+          "end_ms": 111840
+        },
+        {
+          "word": "for",
+          "start_ms": 111840,
+          "end_ms": 112080
+        },
+        {
+          "word": "a",
+          "start_ms": 112080,
+          "end_ms": 112200
+        },
+        {
+          "word": "cheeky",
+          "start_ms": 112200,
+          "end_ms": 112620
+        },
+        {
+          "word": "comic",
+          "start_ms": 112740,
+          "end_ms": 112960
+        },
+        {
+          "word": "chase,",
+          "start_ms": 112960,
+          "end_ms": 113440
+        },
+        {
+          "word": "and",
+          "start_ms": 113960,
+          "end_ms": 113980
+        },
+        {
+          "word": "low",
+          "start_ms": 113960,
+          "end_ms": 114220
+        },
+        {
+          "word": "drum",
+          "start_ms": 114220,
+          "end_ms": 114560
+        },
+        {
+          "word": "taps",
+          "start_ms": 114560,
+          "end_ms": 114880
+        },
+        {
+          "word": "for",
+          "start_ms": 115320,
+          "end_ms": 115420
+        },
+        {
+          "word": "the",
+          "start_ms": 115420,
+          "end_ms": 115520
+        },
+        {
+          "word": "mysterious",
+          "start_ms": 115520,
+          "end_ms": 116000
+        },
+        {
+          "word": "knock",
+          "start_ms": 116000,
+          "end_ms": 116460
+        },
+        {
+          "word": "on",
+          "start_ms": 116460,
+          "end_ms": 116880
+        },
+        {
+          "word": "the",
+          "start_ms": 116880,
+          "end_ms": 117000
+        },
+        {
+          "word": "wooden",
+          "start_ms": 117000,
+          "end_ms": 117140
+        },
+        {
+          "word": "door.",
+          "start_ms": 117140,
+          "end_ms": 117940
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 5,
+      "text": "Rhythm tells you when something happens; timbre whispers how it feels.",
+      "start_ms": 118900,
+      "end_ms": 123660,
+      "words": [
+        {
+          "word": "Rhythm",
+          "start_ms": 118900,
+          "end_ms": 118920
+        },
+        {
+          "word": "tells",
+          "start_ms": 118900,
+          "end_ms": 119200
+        },
+        {
+          "word": "you",
+          "start_ms": 119200,
+          "end_ms": 119440
+        },
+        {
+          "word": "when",
+          "start_ms": 119440,
+          "end_ms": 119720
+        },
+        {
+          "word": "something",
+          "start_ms": 119720,
+          "end_ms": 120120
+        },
+        {
+          "word": "happens;",
+          "start_ms": 120390,
+          "end_ms": 121440
+        },
+        {
+          "word": "timbre",
+          "start_ms": 121540,
+          "end_ms": 121820
+        },
+        {
+          "word": "whispers",
+          "start_ms": 121820,
+          "end_ms": 122240
+        },
+        {
+          "word": "how",
+          "start_ms": 122240,
+          "end_ms": 122940
+        },
+        {
+          "word": "it",
+          "start_ms": 122940,
+          "end_ms": 123300
+        },
+        {
+          "word": "feels.",
+          "start_ms": 123300,
+          "end_ms": 123660
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1546 @@
+{
+  "article_id": "C05-04",
+  "voice_name": "Aoede",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "7586b47b3f0e849768177688e3282254386fbf5947fac7facdc8f4dc53fef7d7",
+  "duration_ms": 93910,
+  "input_lufs": -21.08,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C05",
+  "difficulty": 2,
+  "align_model": "base.en",
+  "sentence_count": 15,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Taking a Break Without Guilt",
+      "start_ms": 60,
+      "end_ms": 1680,
+      "words": [
+        {
+          "word": "Taking",
+          "start_ms": 60,
+          "end_ms": 120
+        },
+        {
+          "word": "a",
+          "start_ms": 120,
+          "end_ms": 380
+        },
+        {
+          "word": "Break",
+          "start_ms": 380,
+          "end_ms": 600
+        },
+        {
+          "word": "Without",
+          "start_ms": 600,
+          "end_ms": 1140
+        },
+        {
+          "word": "Guilt",
+          "start_ms": 1140,
+          "end_ms": 1680
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "After dinner, Ruth curled up on the sofa with a novel.",
+      "start_ms": 2620,
+      "end_ms": 5440,
+      "words": [
+        {
+          "word": "After",
+          "start_ms": 2620,
+          "end_ms": 2720
+        },
+        {
+          "word": "dinner,",
+          "start_ms": 2720,
+          "end_ms": 3600
+        },
+        {
+          "word": "Ruth",
+          "start_ms": 3600,
+          "end_ms": 3620
+        },
+        {
+          "word": "curled",
+          "start_ms": 3620,
+          "end_ms": 3880
+        },
+        {
+          "word": "up",
+          "start_ms": 3880,
+          "end_ms": 4140
+        },
+        {
+          "word": "on",
+          "start_ms": 4140,
+          "end_ms": 4280
+        },
+        {
+          "word": "the",
+          "start_ms": 4280,
+          "end_ms": 4360
+        },
+        {
+          "word": "sofa",
+          "start_ms": 4360,
+          "end_ms": 4540
+        },
+        {
+          "word": "with",
+          "start_ms": 4540,
+          "end_ms": 4900
+        },
+        {
+          "word": "a",
+          "start_ms": 4900,
+          "end_ms": 5000
+        },
+        {
+          "word": "novel.",
+          "start_ms": 5000,
+          "end_ms": 5440
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "On page eighty-four, a character reached into his coat pocket for a brass key.",
+      "start_ms": 6000,
+      "end_ms": 9680,
+      "words": [
+        {
+          "word": "On",
+          "start_ms": 6000,
+          "end_ms": 6020
+        },
+        {
+          "word": "page",
+          "start_ms": 6000,
+          "end_ms": 6180
+        },
+        {
+          "word": "eighty-four,",
+          "start_ms": 6180,
+          "end_ms": 6630
+        },
+        {
+          "word": "a",
+          "start_ms": 7060,
+          "end_ms": 7080
+        },
+        {
+          "word": "character",
+          "start_ms": 7180,
+          "end_ms": 7300
+        },
+        {
+          "word": "reached",
+          "start_ms": 7300,
+          "end_ms": 7660
+        },
+        {
+          "word": "into",
+          "start_ms": 7660,
+          "end_ms": 8000
+        },
+        {
+          "word": "his",
+          "start_ms": 8000,
+          "end_ms": 8180
+        },
+        {
+          "word": "coat",
+          "start_ms": 8180,
+          "end_ms": 8400
+        },
+        {
+          "word": "pocket",
+          "start_ms": 8400,
+          "end_ms": 8680
+        },
+        {
+          "word": "for",
+          "start_ms": 8680,
+          "end_ms": 9040
+        },
+        {
+          "word": "a",
+          "start_ms": 9040,
+          "end_ms": 9080
+        },
+        {
+          "word": "brass",
+          "start_ms": 9080,
+          "end_ms": 9240
+        },
+        {
+          "word": "key.",
+          "start_ms": 9240,
+          "end_ms": 9680
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Ruth read down to the bottom of the page, realised she had no idea who was knocking at the door, and flicked her eyes back up—straight to the man reaching for his brass key a third time.",
+      "start_ms": 10320,
+      "end_ms": 19820,
+      "words": [
+        {
+          "word": "Ruth",
+          "start_ms": 10320,
+          "end_ms": 10500
+        },
+        {
+          "word": "read",
+          "start_ms": 10500,
+          "end_ms": 10700
+        },
+        {
+          "word": "down",
+          "start_ms": 10700,
+          "end_ms": 11000
+        },
+        {
+          "word": "to",
+          "start_ms": 11000,
+          "end_ms": 11120
+        },
+        {
+          "word": "the",
+          "start_ms": 11120,
+          "end_ms": 11180
+        },
+        {
+          "word": "bottom",
+          "start_ms": 11180,
+          "end_ms": 11380
+        },
+        {
+          "word": "of",
+          "start_ms": 11380,
+          "end_ms": 11520
+        },
+        {
+          "word": "the",
+          "start_ms": 11520,
+          "end_ms": 11600
+        },
+        {
+          "word": "page,",
+          "start_ms": 11600,
+          "end_ms": 12050
+        },
+        {
+          "word": "realised",
+          "start_ms": 12440,
+          "end_ms": 12580
+        },
+        {
+          "word": "she",
+          "start_ms": 12580,
+          "end_ms": 12880
+        },
+        {
+          "word": "had",
+          "start_ms": 12880,
+          "end_ms": 13040
+        },
+        {
+          "word": "no",
+          "start_ms": 13040,
+          "end_ms": 13260
+        },
+        {
+          "word": "idea",
+          "start_ms": 13260,
+          "end_ms": 13540
+        },
+        {
+          "word": "who",
+          "start_ms": 13540,
+          "end_ms": 13820
+        },
+        {
+          "word": "was",
+          "start_ms": 13820,
+          "end_ms": 13940
+        },
+        {
+          "word": "knocking",
+          "start_ms": 13940,
+          "end_ms": 14140
+        },
+        {
+          "word": "at",
+          "start_ms": 14140,
+          "end_ms": 14460
+        },
+        {
+          "word": "the",
+          "start_ms": 14460,
+          "end_ms": 14520
+        },
+        {
+          "word": "door,",
+          "start_ms": 14520,
+          "end_ms": 14920
+        },
+        {
+          "word": "and",
+          "start_ms": 15380,
+          "end_ms": 15480
+        },
+        {
+          "word": "flicked",
+          "start_ms": 15480,
+          "end_ms": 15760
+        },
+        {
+          "word": "her",
+          "start_ms": 15760,
+          "end_ms": 15900
+        },
+        {
+          "word": "eyes",
+          "start_ms": 15900,
+          "end_ms": 16140
+        },
+        {
+          "word": "back",
+          "start_ms": 16140,
+          "end_ms": 16380
+        },
+        {
+          "word": "up—straight",
+          "start_ms": 16380,
+          "end_ms": 17240
+        },
+        {
+          "word": "to",
+          "start_ms": 17240,
+          "end_ms": 17480
+        },
+        {
+          "word": "the",
+          "start_ms": 17480,
+          "end_ms": 17560
+        },
+        {
+          "word": "man",
+          "start_ms": 17560,
+          "end_ms": 17740
+        },
+        {
+          "word": "reaching",
+          "start_ms": 17740,
+          "end_ms": 18000
+        },
+        {
+          "word": "for",
+          "start_ms": 18000,
+          "end_ms": 18340
+        },
+        {
+          "word": "his",
+          "start_ms": 18340,
+          "end_ms": 18460
+        },
+        {
+          "word": "brass",
+          "start_ms": 18460,
+          "end_ms": 18640
+        },
+        {
+          "word": "key",
+          "start_ms": 18640,
+          "end_ms": 18980
+        },
+        {
+          "word": "a",
+          "start_ms": 18980,
+          "end_ms": 19220
+        },
+        {
+          "word": "third",
+          "start_ms": 19220,
+          "end_ms": 19360
+        },
+        {
+          "word": "time.",
+          "start_ms": 19360,
+          "end_ms": 19820
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Her eyes were open, yet her brain had quietly clocked off twenty minutes earlier.",
+      "start_ms": 20560,
+      "end_ms": 25040,
+      "words": [
+        {
+          "word": "Her",
+          "start_ms": 20560,
+          "end_ms": 20620
+        },
+        {
+          "word": "eyes",
+          "start_ms": 20660,
+          "end_ms": 20900
+        },
+        {
+          "word": "were",
+          "start_ms": 20900,
+          "end_ms": 21100
+        },
+        {
+          "word": "open,",
+          "start_ms": 21100,
+          "end_ms": 21700
+        },
+        {
+          "word": "yet",
+          "start_ms": 21700,
+          "end_ms": 21760
+        },
+        {
+          "word": "her",
+          "start_ms": 21760,
+          "end_ms": 21900
+        },
+        {
+          "word": "brain",
+          "start_ms": 21900,
+          "end_ms": 22140
+        },
+        {
+          "word": "had",
+          "start_ms": 22140,
+          "end_ms": 22360
+        },
+        {
+          "word": "quietly",
+          "start_ms": 22360,
+          "end_ms": 22720
+        },
+        {
+          "word": "clocked",
+          "start_ms": 22720,
+          "end_ms": 23240
+        },
+        {
+          "word": "off",
+          "start_ms": 23320,
+          "end_ms": 23440
+        },
+        {
+          "word": "twenty",
+          "start_ms": 23960,
+          "end_ms": 24060
+        },
+        {
+          "word": "minutes",
+          "start_ms": 24060,
+          "end_ms": 24340
+        },
+        {
+          "word": "earlier.",
+          "start_ms": 24340,
+          "end_ms": 25040
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Still, a familiar nagging voice whispered in the back of her mind: 'Don't stop yet—just finish this chapter.'",
+      "start_ms": 25660,
+      "end_ms": 31520,
+      "words": [
+        {
+          "word": "Still,",
+          "start_ms": 25660,
+          "end_ms": 25920
+        },
+        {
+          "word": "a",
+          "start_ms": 26360,
+          "end_ms": 26380
+        },
+        {
+          "word": "familiar",
+          "start_ms": 26360,
+          "end_ms": 26580
+        },
+        {
+          "word": "nagging",
+          "start_ms": 26580,
+          "end_ms": 27060
+        },
+        {
+          "word": "voice",
+          "start_ms": 27060,
+          "end_ms": 27320
+        },
+        {
+          "word": "whispered",
+          "start_ms": 27320,
+          "end_ms": 27540
+        },
+        {
+          "word": "in",
+          "start_ms": 27540,
+          "end_ms": 27860
+        },
+        {
+          "word": "the",
+          "start_ms": 27860,
+          "end_ms": 27940
+        },
+        {
+          "word": "back",
+          "start_ms": 27940,
+          "end_ms": 28080
+        },
+        {
+          "word": "of",
+          "start_ms": 28080,
+          "end_ms": 28220
+        },
+        {
+          "word": "her",
+          "start_ms": 28220,
+          "end_ms": 28280
+        },
+        {
+          "word": "mind:",
+          "start_ms": 28280,
+          "end_ms": 28520
+        },
+        {
+          "word": "'Don't",
+          "start_ms": 29200,
+          "end_ms": 29320
+        },
+        {
+          "word": "stop",
+          "start_ms": 29320,
+          "end_ms": 29620
+        },
+        {
+          "word": "yet—just",
+          "start_ms": 29620,
+          "end_ms": 30400
+        },
+        {
+          "word": "finish",
+          "start_ms": 30400,
+          "end_ms": 30740
+        },
+        {
+          "word": "this",
+          "start_ms": 30740,
+          "end_ms": 31000
+        },
+        {
+          "word": "chapter.'",
+          "start_ms": 31000,
+          "end_ms": 31520
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 2,
+      "text": "So she sat there, neither truly reading nor truly resting, piling up guilt while getting almost nothing done.",
+      "start_ms": 32360,
+      "end_ms": 38820,
+      "words": [
+        {
+          "word": "So",
+          "start_ms": 32360,
+          "end_ms": 32540
+        },
+        {
+          "word": "she",
+          "start_ms": 32540,
+          "end_ms": 32860
+        },
+        {
+          "word": "sat",
+          "start_ms": 32860,
+          "end_ms": 33060
+        },
+        {
+          "word": "there,",
+          "start_ms": 33060,
+          "end_ms": 33400
+        },
+        {
+          "word": "neither",
+          "start_ms": 33740,
+          "end_ms": 33860
+        },
+        {
+          "word": "truly",
+          "start_ms": 33860,
+          "end_ms": 34080
+        },
+        {
+          "word": "reading",
+          "start_ms": 34080,
+          "end_ms": 34500
+        },
+        {
+          "word": "nor",
+          "start_ms": 34500,
+          "end_ms": 34820
+        },
+        {
+          "word": "truly",
+          "start_ms": 34820,
+          "end_ms": 35060
+        },
+        {
+          "word": "resting,",
+          "start_ms": 35060,
+          "end_ms": 35600
+        },
+        {
+          "word": "piling",
+          "start_ms": 36220,
+          "end_ms": 36240
+        },
+        {
+          "word": "up",
+          "start_ms": 36240,
+          "end_ms": 36440
+        },
+        {
+          "word": "guilt",
+          "start_ms": 36440,
+          "end_ms": 36620
+        },
+        {
+          "word": "while",
+          "start_ms": 36960,
+          "end_ms": 37060
+        },
+        {
+          "word": "getting",
+          "start_ms": 37060,
+          "end_ms": 37460
+        },
+        {
+          "word": "almost",
+          "start_ms": 37460,
+          "end_ms": 37740
+        },
+        {
+          "word": "nothing",
+          "start_ms": 37740,
+          "end_ms": 38120
+        },
+        {
+          "word": "done.",
+          "start_ms": 38120,
+          "end_ms": 38820
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Many of us treat rest like a prize we are only allowed to claim after we collapse.",
+      "start_ms": 39860,
+      "end_ms": 43470,
+      "words": [
+        {
+          "word": "Many",
+          "start_ms": 39860,
+          "end_ms": 39880
+        },
+        {
+          "word": "of",
+          "start_ms": 39860,
+          "end_ms": 39980
+        },
+        {
+          "word": "us",
+          "start_ms": 39980,
+          "end_ms": 40120
+        },
+        {
+          "word": "treat",
+          "start_ms": 40120,
+          "end_ms": 40260
+        },
+        {
+          "word": "rest",
+          "start_ms": 40260,
+          "end_ms": 40500
+        },
+        {
+          "word": "like",
+          "start_ms": 40500,
+          "end_ms": 40780
+        },
+        {
+          "word": "a",
+          "start_ms": 40780,
+          "end_ms": 40880
+        },
+        {
+          "word": "prize",
+          "start_ms": 40880,
+          "end_ms": 41180
+        },
+        {
+          "word": "we",
+          "start_ms": 41180,
+          "end_ms": 41380
+        },
+        {
+          "word": "are",
+          "start_ms": 41380,
+          "end_ms": 41480
+        },
+        {
+          "word": "only",
+          "start_ms": 41480,
+          "end_ms": 41660
+        },
+        {
+          "word": "allowed",
+          "start_ms": 41660,
+          "end_ms": 41860
+        },
+        {
+          "word": "to",
+          "start_ms": 41860,
+          "end_ms": 42040
+        },
+        {
+          "word": "claim",
+          "start_ms": 42040,
+          "end_ms": 42320
+        },
+        {
+          "word": "after",
+          "start_ms": 42320,
+          "end_ms": 42700
+        },
+        {
+          "word": "we",
+          "start_ms": 42700,
+          "end_ms": 42920
+        },
+        {
+          "word": "collapse.",
+          "start_ms": 42920,
+          "end_ms": 43470
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 3,
+      "text": "When we pause halfway through a task—or halfway through a chapter—we feel strangely guilty, as if stepping away proves we are lazy.",
+      "start_ms": 44120,
+      "end_ms": 51500,
+      "words": [
+        {
+          "word": "When",
+          "start_ms": 44120,
+          "end_ms": 44140
+        },
+        {
+          "word": "we",
+          "start_ms": 44140,
+          "end_ms": 44280
+        },
+        {
+          "word": "pause",
+          "start_ms": 44280,
+          "end_ms": 44620
+        },
+        {
+          "word": "halfway",
+          "start_ms": 44620,
+          "end_ms": 44880
+        },
+        {
+          "word": "through",
+          "start_ms": 44880,
+          "end_ms": 45220
+        },
+        {
+          "word": "a",
+          "start_ms": 45220,
+          "end_ms": 45300
+        },
+        {
+          "word": "task—or",
+          "start_ms": 45300,
+          "end_ms": 45980
+        },
+        {
+          "word": "halfway",
+          "start_ms": 45980,
+          "end_ms": 46340
+        },
+        {
+          "word": "through",
+          "start_ms": 46340,
+          "end_ms": 46720
+        },
+        {
+          "word": "a",
+          "start_ms": 46720,
+          "end_ms": 46780
+        },
+        {
+          "word": "chapter—we",
+          "start_ms": 46780,
+          "end_ms": 47860
+        },
+        {
+          "word": "feel",
+          "start_ms": 47860,
+          "end_ms": 48060
+        },
+        {
+          "word": "strangely",
+          "start_ms": 48060,
+          "end_ms": 48360
+        },
+        {
+          "word": "guilty,",
+          "start_ms": 48360,
+          "end_ms": 49060
+        },
+        {
+          "word": "as",
+          "start_ms": 49500,
+          "end_ms": 49520
+        },
+        {
+          "word": "if",
+          "start_ms": 49500,
+          "end_ms": 49640
+        },
+        {
+          "word": "stepping",
+          "start_ms": 49640,
+          "end_ms": 49820
+        },
+        {
+          "word": "away",
+          "start_ms": 49820,
+          "end_ms": 50160
+        },
+        {
+          "word": "proves",
+          "start_ms": 50160,
+          "end_ms": 50540
+        },
+        {
+          "word": "we",
+          "start_ms": 50540,
+          "end_ms": 50780
+        },
+        {
+          "word": "are",
+          "start_ms": 50780,
+          "end_ms": 50900
+        },
+        {
+          "word": "lazy.",
+          "start_ms": 50900,
+          "end_ms": 51500
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 3,
+      "text": "Yet attention is not an endless tap; it runs in cycles, and pushing past empty rarely produces good work or good enjoyment.",
+      "start_ms": 52300,
+      "end_ms": 59560,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 52300,
+          "end_ms": 52360
+        },
+        {
+          "word": "attention",
+          "start_ms": 52360,
+          "end_ms": 52660
+        },
+        {
+          "word": "is",
+          "start_ms": 52660,
+          "end_ms": 52940
+        },
+        {
+          "word": "not",
+          "start_ms": 52940,
+          "end_ms": 53120
+        },
+        {
+          "word": "an",
+          "start_ms": 53120,
+          "end_ms": 53240
+        },
+        {
+          "word": "endless",
+          "start_ms": 53240,
+          "end_ms": 53420
+        },
+        {
+          "word": "tap;",
+          "start_ms": 53420,
+          "end_ms": 54220
+        },
+        {
+          "word": "it",
+          "start_ms": 54240,
+          "end_ms": 54340
+        },
+        {
+          "word": "runs",
+          "start_ms": 54340,
+          "end_ms": 54540
+        },
+        {
+          "word": "in",
+          "start_ms": 54540,
+          "end_ms": 54800
+        },
+        {
+          "word": "cycles,",
+          "start_ms": 54800,
+          "end_ms": 55300
+        },
+        {
+          "word": "and",
+          "start_ms": 55780,
+          "end_ms": 55840
+        },
+        {
+          "word": "pushing",
+          "start_ms": 55840,
+          "end_ms": 56100
+        },
+        {
+          "word": "past",
+          "start_ms": 56100,
+          "end_ms": 56460
+        },
+        {
+          "word": "empty",
+          "start_ms": 56460,
+          "end_ms": 56820
+        },
+        {
+          "word": "rarely",
+          "start_ms": 56820,
+          "end_ms": 57120
+        },
+        {
+          "word": "produces",
+          "start_ms": 57120,
+          "end_ms": 57680
+        },
+        {
+          "word": "good",
+          "start_ms": 57680,
+          "end_ms": 58020
+        },
+        {
+          "word": "work",
+          "start_ms": 58020,
+          "end_ms": 58360
+        },
+        {
+          "word": "or",
+          "start_ms": 58360,
+          "end_ms": 58900
+        },
+        {
+          "word": "good",
+          "start_ms": 58900,
+          "end_ms": 59100
+        },
+        {
+          "word": "enjoyment.",
+          "start_ms": 59100,
+          "end_ms": 59560
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "Here is a gentler way to frame a break: instead of calling it 'quitting early', treat it as part of the job—like sharpening a kitchen knife before slicing tomatoes.",
+      "start_ms": 60540,
+      "end_ms": 68960,
+      "words": [
+        {
+          "word": "Here",
+          "start_ms": 60540,
+          "end_ms": 60620
+        },
+        {
+          "word": "is",
+          "start_ms": 60620,
+          "end_ms": 60740
+        },
+        {
+          "word": "a",
+          "start_ms": 60740,
+          "end_ms": 60840
+        },
+        {
+          "word": "gentler",
+          "start_ms": 60840,
+          "end_ms": 61140
+        },
+        {
+          "word": "way",
+          "start_ms": 61140,
+          "end_ms": 61340
+        },
+        {
+          "word": "to",
+          "start_ms": 61340,
+          "end_ms": 61540
+        },
+        {
+          "word": "frame",
+          "start_ms": 61540,
+          "end_ms": 61700
+        },
+        {
+          "word": "a",
+          "start_ms": 61700,
+          "end_ms": 61860
+        },
+        {
+          "word": "break:",
+          "start_ms": 61860,
+          "end_ms": 62260
+        },
+        {
+          "word": "instead",
+          "start_ms": 62740,
+          "end_ms": 62920
+        },
+        {
+          "word": "of",
+          "start_ms": 62920,
+          "end_ms": 63060
+        },
+        {
+          "word": "calling",
+          "start_ms": 63060,
+          "end_ms": 63260
+        },
+        {
+          "word": "it",
+          "start_ms": 63260,
+          "end_ms": 63500
+        },
+        {
+          "word": "'quitting",
+          "start_ms": 63500,
+          "end_ms": 63860
+        },
+        {
+          "word": "early',",
+          "start_ms": 63860,
+          "end_ms": 64460
+        },
+        {
+          "word": "treat",
+          "start_ms": 64840,
+          "end_ms": 64940
+        },
+        {
+          "word": "it",
+          "start_ms": 64940,
+          "end_ms": 65120
+        },
+        {
+          "word": "as",
+          "start_ms": 65120,
+          "end_ms": 65260
+        },
+        {
+          "word": "part",
+          "start_ms": 65260,
+          "end_ms": 65420
+        },
+        {
+          "word": "of",
+          "start_ms": 65420,
+          "end_ms": 65600
+        },
+        {
+          "word": "the",
+          "start_ms": 65600,
+          "end_ms": 65700
+        },
+        {
+          "word": "job—like",
+          "start_ms": 65700,
+          "end_ms": 66420
+        },
+        {
+          "word": "sharpening",
+          "start_ms": 66420,
+          "end_ms": 66870
+        },
+        {
+          "word": "a",
+          "start_ms": 66940,
+          "end_ms": 67100
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 67100,
+          "end_ms": 67280
+        },
+        {
+          "word": "knife",
+          "start_ms": 67280,
+          "end_ms": 67600
+        },
+        {
+          "word": "before",
+          "start_ms": 67600,
+          "end_ms": 67940
+        },
+        {
+          "word": "slicing",
+          "start_ms": 67960,
+          "end_ms": 68280
+        },
+        {
+          "word": "tomatoes.",
+          "start_ms": 68280,
+          "end_ms": 68960
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 4,
+      "text": "Close the book cleanly with a bookmark, stand up, stretch your shoulders, or stare out the window for ten quiet minutes without scrolling through stressful news.",
+      "start_ms": 69800,
+      "end_ms": 78330,
+      "words": [
+        {
+          "word": "Close",
+          "start_ms": 69800,
+          "end_ms": 69900
+        },
+        {
+          "word": "the",
+          "start_ms": 69900,
+          "end_ms": 70040
+        },
+        {
+          "word": "book",
+          "start_ms": 70040,
+          "end_ms": 70180
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 70180,
+          "end_ms": 70700
+        },
+        {
+          "word": "with",
+          "start_ms": 70700,
+          "end_ms": 70900
+        },
+        {
+          "word": "a",
+          "start_ms": 70900,
+          "end_ms": 71000
+        },
+        {
+          "word": "bookmark,",
+          "start_ms": 71000,
+          "end_ms": 71350
+        },
+        {
+          "word": "stand",
+          "start_ms": 72060,
+          "end_ms": 72160
+        },
+        {
+          "word": "up,",
+          "start_ms": 72160,
+          "end_ms": 72460
+        },
+        {
+          "word": "stretch",
+          "start_ms": 72820,
+          "end_ms": 72920
+        },
+        {
+          "word": "your",
+          "start_ms": 72920,
+          "end_ms": 73180
+        },
+        {
+          "word": "shoulders,",
+          "start_ms": 73180,
+          "end_ms": 73830
+        },
+        {
+          "word": "or",
+          "start_ms": 74040,
+          "end_ms": 74100
+        },
+        {
+          "word": "stare",
+          "start_ms": 74100,
+          "end_ms": 74360
+        },
+        {
+          "word": "out",
+          "start_ms": 74360,
+          "end_ms": 74520
+        },
+        {
+          "word": "the",
+          "start_ms": 74520,
+          "end_ms": 74640
+        },
+        {
+          "word": "window",
+          "start_ms": 74640,
+          "end_ms": 74820
+        },
+        {
+          "word": "for",
+          "start_ms": 74820,
+          "end_ms": 75100
+        },
+        {
+          "word": "ten",
+          "start_ms": 75100,
+          "end_ms": 75360
+        },
+        {
+          "word": "quiet",
+          "start_ms": 75360,
+          "end_ms": 75720
+        },
+        {
+          "word": "minutes",
+          "start_ms": 75720,
+          "end_ms": 76100
+        },
+        {
+          "word": "without",
+          "start_ms": 76360,
+          "end_ms": 76460
+        },
+        {
+          "word": "scrolling",
+          "start_ms": 76460,
+          "end_ms": 77060
+        },
+        {
+          "word": "through",
+          "start_ms": 77060,
+          "end_ms": 77280
+        },
+        {
+          "word": "stressful",
+          "start_ms": 77280,
+          "end_ms": 77580
+        },
+        {
+          "word": "news.",
+          "start_ms": 77580,
+          "end_ms": 78330
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Different evenings call for different rests.",
+      "start_ms": 79180,
+      "end_ms": 81070,
+      "words": [
+        {
+          "word": "Different",
+          "start_ms": 79180,
+          "end_ms": 79300
+        },
+        {
+          "word": "evenings",
+          "start_ms": 79300,
+          "end_ms": 79600
+        },
+        {
+          "word": "call",
+          "start_ms": 79600,
+          "end_ms": 79940
+        },
+        {
+          "word": "for",
+          "start_ms": 79940,
+          "end_ms": 80140
+        },
+        {
+          "word": "different",
+          "start_ms": 80220,
+          "end_ms": 80320
+        },
+        {
+          "word": "rests.",
+          "start_ms": 80320,
+          "end_ms": 81070
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "Sometimes ten minutes resets your focus; sometimes your tired brain is simply telling you that tomorrow morning is a wiser time to read.",
+      "start_ms": 81600,
+      "end_ms": 87900,
+      "words": [
+        {
+          "word": "Sometimes",
+          "start_ms": 81600,
+          "end_ms": 81620
+        },
+        {
+          "word": "ten",
+          "start_ms": 81620,
+          "end_ms": 81900
+        },
+        {
+          "word": "minutes",
+          "start_ms": 81900,
+          "end_ms": 82220
+        },
+        {
+          "word": "resets",
+          "start_ms": 82220,
+          "end_ms": 82640
+        },
+        {
+          "word": "your",
+          "start_ms": 82700,
+          "end_ms": 82800
+        },
+        {
+          "word": "focus;",
+          "start_ms": 82800,
+          "end_ms": 84120
+        },
+        {
+          "word": "sometimes",
+          "start_ms": 84120,
+          "end_ms": 84140
+        },
+        {
+          "word": "your",
+          "start_ms": 84120,
+          "end_ms": 84320
+        },
+        {
+          "word": "tired",
+          "start_ms": 84320,
+          "end_ms": 84460
+        },
+        {
+          "word": "brain",
+          "start_ms": 84460,
+          "end_ms": 84840
+        },
+        {
+          "word": "is",
+          "start_ms": 84840,
+          "end_ms": 85000
+        },
+        {
+          "word": "simply",
+          "start_ms": 85000,
+          "end_ms": 85160
+        },
+        {
+          "word": "telling",
+          "start_ms": 85160,
+          "end_ms": 85620
+        },
+        {
+          "word": "you",
+          "start_ms": 85620,
+          "end_ms": 85780
+        },
+        {
+          "word": "that",
+          "start_ms": 85780,
+          "end_ms": 85920
+        },
+        {
+          "word": "tomorrow",
+          "start_ms": 85920,
+          "end_ms": 86180
+        },
+        {
+          "word": "morning",
+          "start_ms": 86180,
+          "end_ms": 86540
+        },
+        {
+          "word": "is",
+          "start_ms": 86540,
+          "end_ms": 86880
+        },
+        {
+          "word": "a",
+          "start_ms": 86880,
+          "end_ms": 87020
+        },
+        {
+          "word": "wiser",
+          "start_ms": 87020,
+          "end_ms": 87200
+        },
+        {
+          "word": "time",
+          "start_ms": 87200,
+          "end_ms": 87500
+        },
+        {
+          "word": "to",
+          "start_ms": 87500,
+          "end_ms": 87660
+        },
+        {
+          "word": "read.",
+          "start_ms": 87660,
+          "end_ms": 87900
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 5,
+      "text": "Listening to that signal is not giving up—it is how you return with your mind actually awake.",
+      "start_ms": 88760,
+      "end_ms": 93560,
+      "words": [
+        {
+          "word": "Listening",
+          "start_ms": 88760,
+          "end_ms": 89020
+        },
+        {
+          "word": "to",
+          "start_ms": 89020,
+          "end_ms": 89200
+        },
+        {
+          "word": "that",
+          "start_ms": 89200,
+          "end_ms": 89320
+        },
+        {
+          "word": "signal",
+          "start_ms": 89320,
+          "end_ms": 89560
+        },
+        {
+          "word": "is",
+          "start_ms": 89560,
+          "end_ms": 89880
+        },
+        {
+          "word": "not",
+          "start_ms": 89880,
+          "end_ms": 90040
+        },
+        {
+          "word": "giving",
+          "start_ms": 90040,
+          "end_ms": 90240
+        },
+        {
+          "word": "up—it",
+          "start_ms": 90960,
+          "end_ms": 91060
+        },
+        {
+          "word": "is",
+          "start_ms": 91060,
+          "end_ms": 91140
+        },
+        {
+          "word": "how",
+          "start_ms": 91140,
+          "end_ms": 91340
+        },
+        {
+          "word": "you",
+          "start_ms": 91340,
+          "end_ms": 91560
+        },
+        {
+          "word": "return",
+          "start_ms": 91560,
+          "end_ms": 91740
+        },
+        {
+          "word": "with",
+          "start_ms": 91740,
+          "end_ms": 92100
+        },
+        {
+          "word": "your",
+          "start_ms": 92100,
+          "end_ms": 92220
+        },
+        {
+          "word": "mind",
+          "start_ms": 92260,
+          "end_ms": 92520
+        },
+        {
+          "word": "actually",
+          "start_ms": 92520,
+          "end_ms": 93080
+        },
+        {
+          "word": "awake.",
+          "start_ms": 93080,
+          "end_ms": 93560
+        }
+      ]
+    }
+  ]
+}

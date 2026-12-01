@@ -1,0 +1,2019 @@
+{
+  "article_id": "C09-19",
+  "voice_name": "Fenrir",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "4daa2405ab6fbb4b93d96467c4962e87aaf5f335917e94f91ecc7aa62dbd02b0",
+  "duration_ms": 182750,
+  "input_lufs": -22.77,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C09",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "Zhuang Zhou's Butterfly Dream",
+      "start_ms": 0,
+      "end_ms": 2400,
+      "words": [
+        {
+          "word": "Zhuang",
+          "start_ms": 0,
+          "end_ms": 400
+        },
+        {
+          "word": "Zhou's",
+          "start_ms": 400,
+          "end_ms": 1260
+        },
+        {
+          "word": "Butterfly",
+          "start_ms": 1260,
+          "end_ms": 1700
+        },
+        {
+          "word": "Dream",
+          "start_ms": 1700,
+          "end_ms": 2400
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Some of philosophy's deepest questions arrive buried inside six-hundred-page Latin treatises.",
+      "start_ms": 2400,
+      "end_ms": 11400,
+      "words": [
+        {
+          "word": "Some",
+          "start_ms": 2400,
+          "end_ms": 4180
+        },
+        {
+          "word": "of",
+          "start_ms": 4180,
+          "end_ms": 4300
+        },
+        {
+          "word": "philosophy's",
+          "start_ms": 4300,
+          "end_ms": 5140
+        },
+        {
+          "word": "deepest",
+          "start_ms": 5140,
+          "end_ms": 5500
+        },
+        {
+          "word": "questions",
+          "start_ms": 5500,
+          "end_ms": 6320
+        },
+        {
+          "word": "arrive",
+          "start_ms": 6320,
+          "end_ms": 7000
+        },
+        {
+          "word": "buried",
+          "start_ms": 7000,
+          "end_ms": 7820
+        },
+        {
+          "word": "inside",
+          "start_ms": 7820,
+          "end_ms": 8360
+        },
+        {
+          "word": "six-hundred-page",
+          "start_ms": 8360,
+          "end_ms": 9780
+        },
+        {
+          "word": "Latin",
+          "start_ms": 9780,
+          "end_ms": 10380
+        },
+        {
+          "word": "treatises.",
+          "start_ms": 10380,
+          "end_ms": 11400
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "One of the most famous questions in world literature, however, arrived in barely fifty crisp Chinese characters—and a single fluttering insect—more than two thousand three hundred years ago.",
+      "start_ms": 12040,
+      "end_ms": 25180,
+      "words": [
+        {
+          "word": "One",
+          "start_ms": 12040,
+          "end_ms": 12060
+        },
+        {
+          "word": "of",
+          "start_ms": 12060,
+          "end_ms": 12160
+        },
+        {
+          "word": "the",
+          "start_ms": 12160,
+          "end_ms": 12240
+        },
+        {
+          "word": "most",
+          "start_ms": 12240,
+          "end_ms": 12380
+        },
+        {
+          "word": "famous",
+          "start_ms": 12380,
+          "end_ms": 12840
+        },
+        {
+          "word": "questions",
+          "start_ms": 12840,
+          "end_ms": 13380
+        },
+        {
+          "word": "in",
+          "start_ms": 13380,
+          "end_ms": 13740
+        },
+        {
+          "word": "world",
+          "start_ms": 13740,
+          "end_ms": 13940
+        },
+        {
+          "word": "literature,",
+          "start_ms": 13940,
+          "end_ms": 14440
+        },
+        {
+          "word": "however,",
+          "start_ms": 14920,
+          "end_ms": 15200
+        },
+        {
+          "word": "arrived",
+          "start_ms": 15700,
+          "end_ms": 15980
+        },
+        {
+          "word": "in",
+          "start_ms": 15980,
+          "end_ms": 16200
+        },
+        {
+          "word": "barely",
+          "start_ms": 16200,
+          "end_ms": 16540
+        },
+        {
+          "word": "fifty",
+          "start_ms": 16540,
+          "end_ms": 17080
+        },
+        {
+          "word": "crisp",
+          "start_ms": 17240,
+          "end_ms": 17640
+        },
+        {
+          "word": "Chinese",
+          "start_ms": 17640,
+          "end_ms": 18300
+        },
+        {
+          "word": "characters—and",
+          "start_ms": 18300,
+          "end_ms": 19820
+        },
+        {
+          "word": "a",
+          "start_ms": 19820,
+          "end_ms": 19920
+        },
+        {
+          "word": "single",
+          "start_ms": 19920,
+          "end_ms": 20320
+        },
+        {
+          "word": "fluttering",
+          "start_ms": 20320,
+          "end_ms": 21140
+        },
+        {
+          "word": "insect—more",
+          "start_ms": 21140,
+          "end_ms": 22400
+        },
+        {
+          "word": "than",
+          "start_ms": 22400,
+          "end_ms": 22580
+        },
+        {
+          "word": "two",
+          "start_ms": 22580,
+          "end_ms": 22840
+        },
+        {
+          "word": "thousand",
+          "start_ms": 22840,
+          "end_ms": 23380
+        },
+        {
+          "word": "three",
+          "start_ms": 23380,
+          "end_ms": 23880
+        },
+        {
+          "word": "hundred",
+          "start_ms": 23880,
+          "end_ms": 24340
+        },
+        {
+          "word": "years",
+          "start_ms": 24340,
+          "end_ms": 24640
+        },
+        {
+          "word": "ago.",
+          "start_ms": 24640,
+          "end_ms": 25180
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 2,
+      "text": "In the ancient Daoist classic Zhuangzi, the playful philosopher Zhuang Zhou recounts an ordinary afternoon nap.",
+      "start_ms": 26320,
+      "end_ms": 33640,
+      "words": [
+        {
+          "word": "In",
+          "start_ms": 26320,
+          "end_ms": 26340
+        },
+        {
+          "word": "the",
+          "start_ms": 26320,
+          "end_ms": 26440
+        },
+        {
+          "word": "ancient",
+          "start_ms": 26440,
+          "end_ms": 26700
+        },
+        {
+          "word": "Daoist",
+          "start_ms": 26700,
+          "end_ms": 27320
+        },
+        {
+          "word": "classic",
+          "start_ms": 27320,
+          "end_ms": 27580
+        },
+        {
+          "word": "Zhuangzi,",
+          "start_ms": 27580,
+          "end_ms": 28230
+        },
+        {
+          "word": "the",
+          "start_ms": 29020,
+          "end_ms": 29120
+        },
+        {
+          "word": "playful",
+          "start_ms": 29120,
+          "end_ms": 29460
+        },
+        {
+          "word": "philosopher",
+          "start_ms": 29460,
+          "end_ms": 29760
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 29980,
+          "end_ms": 30580
+        },
+        {
+          "word": "Zhou",
+          "start_ms": 30580,
+          "end_ms": 30860
+        },
+        {
+          "word": "recounts",
+          "start_ms": 30860,
+          "end_ms": 31500
+        },
+        {
+          "word": "an",
+          "start_ms": 31500,
+          "end_ms": 31880
+        },
+        {
+          "word": "ordinary",
+          "start_ms": 31880,
+          "end_ms": 32540
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 32540,
+          "end_ms": 33140
+        },
+        {
+          "word": "nap.",
+          "start_ms": 33140,
+          "end_ms": 33640
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Falling gently asleep, he dreamed he had become a butterfly—not a clumsy human wearing cardboard wings, but a genuine, weightless butterfly drifting effortlessly across sunlit meadows, completely delighted with himself and utterly unaware that a man named Zhuang Zhou had ever existed.",
+      "start_ms": 34660,
+      "end_ms": 54940,
+      "words": [
+        {
+          "word": "Falling",
+          "start_ms": 34660,
+          "end_ms": 34760
+        },
+        {
+          "word": "gently",
+          "start_ms": 34760,
+          "end_ms": 35240
+        },
+        {
+          "word": "asleep,",
+          "start_ms": 35240,
+          "end_ms": 35760
+        },
+        {
+          "word": "he",
+          "start_ms": 36360,
+          "end_ms": 36380
+        },
+        {
+          "word": "dreamed",
+          "start_ms": 36360,
+          "end_ms": 36540
+        },
+        {
+          "word": "he",
+          "start_ms": 36540,
+          "end_ms": 37040
+        },
+        {
+          "word": "had",
+          "start_ms": 37040,
+          "end_ms": 37180
+        },
+        {
+          "word": "become",
+          "start_ms": 37180,
+          "end_ms": 37480
+        },
+        {
+          "word": "a",
+          "start_ms": 37480,
+          "end_ms": 38000
+        },
+        {
+          "word": "butterfly—not",
+          "start_ms": 38000,
+          "end_ms": 38750
+        },
+        {
+          "word": "a",
+          "start_ms": 39520,
+          "end_ms": 39580
+        },
+        {
+          "word": "clumsy",
+          "start_ms": 39580,
+          "end_ms": 39840
+        },
+        {
+          "word": "human",
+          "start_ms": 39840,
+          "end_ms": 40340
+        },
+        {
+          "word": "wearing",
+          "start_ms": 40340,
+          "end_ms": 40700
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 40700,
+          "end_ms": 41160
+        },
+        {
+          "word": "wings,",
+          "start_ms": 41160,
+          "end_ms": 41960
+        },
+        {
+          "word": "but",
+          "start_ms": 42260,
+          "end_ms": 42360
+        },
+        {
+          "word": "a",
+          "start_ms": 42360,
+          "end_ms": 42440
+        },
+        {
+          "word": "genuine,",
+          "start_ms": 42440,
+          "end_ms": 42690
+        },
+        {
+          "word": "weightless",
+          "start_ms": 43360,
+          "end_ms": 43740
+        },
+        {
+          "word": "butterfly",
+          "start_ms": 43740,
+          "end_ms": 44180
+        },
+        {
+          "word": "drifting",
+          "start_ms": 44180,
+          "end_ms": 45120
+        },
+        {
+          "word": "effortlessly",
+          "start_ms": 45120,
+          "end_ms": 45900
+        },
+        {
+          "word": "across",
+          "start_ms": 45900,
+          "end_ms": 46560
+        },
+        {
+          "word": "sunlit",
+          "start_ms": 46560,
+          "end_ms": 47180
+        },
+        {
+          "word": "meadows,",
+          "start_ms": 47180,
+          "end_ms": 47840
+        },
+        {
+          "word": "completely",
+          "start_ms": 48260,
+          "end_ms": 48540
+        },
+        {
+          "word": "delighted",
+          "start_ms": 48540,
+          "end_ms": 49140
+        },
+        {
+          "word": "with",
+          "start_ms": 49140,
+          "end_ms": 49440
+        },
+        {
+          "word": "himself",
+          "start_ms": 49440,
+          "end_ms": 49720
+        },
+        {
+          "word": "and",
+          "start_ms": 49720,
+          "end_ms": 50420
+        },
+        {
+          "word": "utterly",
+          "start_ms": 50420,
+          "end_ms": 50860
+        },
+        {
+          "word": "unaware",
+          "start_ms": 50860,
+          "end_ms": 51500
+        },
+        {
+          "word": "that",
+          "start_ms": 51500,
+          "end_ms": 52220
+        },
+        {
+          "word": "a",
+          "start_ms": 52220,
+          "end_ms": 52280
+        },
+        {
+          "word": "man",
+          "start_ms": 52280,
+          "end_ms": 52540
+        },
+        {
+          "word": "named",
+          "start_ms": 52540,
+          "end_ms": 52760
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 52760,
+          "end_ms": 53260
+        },
+        {
+          "word": "Zhou",
+          "start_ms": 53260,
+          "end_ms": 53540
+        },
+        {
+          "word": "had",
+          "start_ms": 53540,
+          "end_ms": 54060
+        },
+        {
+          "word": "ever",
+          "start_ms": 54060,
+          "end_ms": 54380
+        },
+        {
+          "word": "existed.",
+          "start_ms": 54380,
+          "end_ms": 54940
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 3,
+      "text": "Then—suddenly—he woke up.",
+      "start_ms": 57030,
+      "end_ms": 58080,
+      "words": [
+        {
+          "word": "Then—suddenly—he",
+          "start_ms": 57030,
+          "end_ms": 57680
+        },
+        {
+          "word": "woke",
+          "start_ms": 57680,
+          "end_ms": 57820
+        },
+        {
+          "word": "up.",
+          "start_ms": 57820,
+          "end_ms": 58080
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "Blinking in the afternoon light, he looked down at his heavy sleeves, his solid hands, and the wooden mat beneath him, unmistakably Zhuang Zhou once more.",
+      "start_ms": 58940,
+      "end_ms": 69020,
+      "words": [
+        {
+          "word": "Blinking",
+          "start_ms": 58940,
+          "end_ms": 59140
+        },
+        {
+          "word": "in",
+          "start_ms": 59140,
+          "end_ms": 59400
+        },
+        {
+          "word": "the",
+          "start_ms": 59400,
+          "end_ms": 59460
+        },
+        {
+          "word": "afternoon",
+          "start_ms": 59460,
+          "end_ms": 59880
+        },
+        {
+          "word": "light,",
+          "start_ms": 59940,
+          "end_ms": 60180
+        },
+        {
+          "word": "he",
+          "start_ms": 60700,
+          "end_ms": 60720
+        },
+        {
+          "word": "looked",
+          "start_ms": 60700,
+          "end_ms": 60840
+        },
+        {
+          "word": "down",
+          "start_ms": 60840,
+          "end_ms": 61200
+        },
+        {
+          "word": "at",
+          "start_ms": 61200,
+          "end_ms": 61420
+        },
+        {
+          "word": "his",
+          "start_ms": 61420,
+          "end_ms": 61540
+        },
+        {
+          "word": "heavy",
+          "start_ms": 61540,
+          "end_ms": 61860
+        },
+        {
+          "word": "sleeves,",
+          "start_ms": 61860,
+          "end_ms": 62410
+        },
+        {
+          "word": "his",
+          "start_ms": 62880,
+          "end_ms": 62980
+        },
+        {
+          "word": "solid",
+          "start_ms": 62980,
+          "end_ms": 63280
+        },
+        {
+          "word": "hands,",
+          "start_ms": 63280,
+          "end_ms": 63940
+        },
+        {
+          "word": "and",
+          "start_ms": 64400,
+          "end_ms": 64500
+        },
+        {
+          "word": "the",
+          "start_ms": 64500,
+          "end_ms": 64600
+        },
+        {
+          "word": "wooden",
+          "start_ms": 64600,
+          "end_ms": 64760
+        },
+        {
+          "word": "mat",
+          "start_ms": 64760,
+          "end_ms": 65140
+        },
+        {
+          "word": "beneath",
+          "start_ms": 65140,
+          "end_ms": 65660
+        },
+        {
+          "word": "him,",
+          "start_ms": 65660,
+          "end_ms": 66610
+        },
+        {
+          "word": "unmistakably",
+          "start_ms": 66880,
+          "end_ms": 67440
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 67440,
+          "end_ms": 67840
+        },
+        {
+          "word": "Zhou",
+          "start_ms": 67840,
+          "end_ms": 68140
+        },
+        {
+          "word": "once",
+          "start_ms": 68140,
+          "end_ms": 68660
+        },
+        {
+          "word": "more.",
+          "start_ms": 68660,
+          "end_ms": 69020
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 4,
+      "text": "Most of us would have yawned, stretched, brewed a cup of tea, and forgotten the dream before dinner.",
+      "start_ms": 70380,
+      "end_ms": 75240,
+      "words": [
+        {
+          "word": "Most",
+          "start_ms": 70380,
+          "end_ms": 70520
+        },
+        {
+          "word": "of",
+          "start_ms": 70520,
+          "end_ms": 70640
+        },
+        {
+          "word": "us",
+          "start_ms": 70640,
+          "end_ms": 70780
+        },
+        {
+          "word": "would",
+          "start_ms": 70780,
+          "end_ms": 70920
+        },
+        {
+          "word": "have",
+          "start_ms": 70920,
+          "end_ms": 71000
+        },
+        {
+          "word": "yawned,",
+          "start_ms": 71000,
+          "end_ms": 71350
+        },
+        {
+          "word": "stretched,",
+          "start_ms": 71800,
+          "end_ms": 72580
+        },
+        {
+          "word": "brewed",
+          "start_ms": 72580,
+          "end_ms": 72660
+        },
+        {
+          "word": "a",
+          "start_ms": 72660,
+          "end_ms": 72820
+        },
+        {
+          "word": "cup",
+          "start_ms": 72820,
+          "end_ms": 72980
+        },
+        {
+          "word": "of",
+          "start_ms": 72980,
+          "end_ms": 73080
+        },
+        {
+          "word": "tea,",
+          "start_ms": 73080,
+          "end_ms": 73480
+        },
+        {
+          "word": "and",
+          "start_ms": 73720,
+          "end_ms": 73820
+        },
+        {
+          "word": "forgotten",
+          "start_ms": 73820,
+          "end_ms": 74040
+        },
+        {
+          "word": "the",
+          "start_ms": 74040,
+          "end_ms": 74320
+        },
+        {
+          "word": "dream",
+          "start_ms": 74320,
+          "end_ms": 74520
+        },
+        {
+          "word": "before",
+          "start_ms": 74520,
+          "end_ms": 74840
+        },
+        {
+          "word": "dinner.",
+          "start_ms": 74840,
+          "end_ms": 75240
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Zhuang Zhou sat completely still and asked a dizzyingly simple question that still echoes across classrooms today: 'I do not know whether I was Zhuang Zhou dreaming I was a butterfly—or whether I am now a butterfly dreaming I am Zhuang Zhou.'",
+      "start_ms": 76040,
+      "end_ms": 93400,
+      "words": [
+        {
+          "word": "Zhuang",
+          "start_ms": 76040,
+          "end_ms": 76280
+        },
+        {
+          "word": "Zhou",
+          "start_ms": 76280,
+          "end_ms": 76500
+        },
+        {
+          "word": "sat",
+          "start_ms": 76500,
+          "end_ms": 76840
+        },
+        {
+          "word": "completely",
+          "start_ms": 76840,
+          "end_ms": 77280
+        },
+        {
+          "word": "still",
+          "start_ms": 77280,
+          "end_ms": 77820
+        },
+        {
+          "word": "and",
+          "start_ms": 77820,
+          "end_ms": 78420
+        },
+        {
+          "word": "asked",
+          "start_ms": 78420,
+          "end_ms": 78740
+        },
+        {
+          "word": "a",
+          "start_ms": 78740,
+          "end_ms": 79140
+        },
+        {
+          "word": "dizzyingly",
+          "start_ms": 79140,
+          "end_ms": 79940
+        },
+        {
+          "word": "simple",
+          "start_ms": 79940,
+          "end_ms": 80220
+        },
+        {
+          "word": "question",
+          "start_ms": 80220,
+          "end_ms": 80860
+        },
+        {
+          "word": "that",
+          "start_ms": 80860,
+          "end_ms": 81420
+        },
+        {
+          "word": "still",
+          "start_ms": 81420,
+          "end_ms": 81620
+        },
+        {
+          "word": "echoes",
+          "start_ms": 81620,
+          "end_ms": 81960
+        },
+        {
+          "word": "across",
+          "start_ms": 81980,
+          "end_ms": 82400
+        },
+        {
+          "word": "classrooms",
+          "start_ms": 82400,
+          "end_ms": 83020
+        },
+        {
+          "word": "today:",
+          "start_ms": 83020,
+          "end_ms": 83580
+        },
+        {
+          "word": "'I",
+          "start_ms": 85320,
+          "end_ms": 85420
+        },
+        {
+          "word": "do",
+          "start_ms": 85420,
+          "end_ms": 85560
+        },
+        {
+          "word": "not",
+          "start_ms": 85560,
+          "end_ms": 85720
+        },
+        {
+          "word": "know",
+          "start_ms": 85720,
+          "end_ms": 86020
+        },
+        {
+          "word": "whether",
+          "start_ms": 86020,
+          "end_ms": 86380
+        },
+        {
+          "word": "I",
+          "start_ms": 86380,
+          "end_ms": 86660
+        },
+        {
+          "word": "was",
+          "start_ms": 86660,
+          "end_ms": 86820
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 86820,
+          "end_ms": 87140
+        },
+        {
+          "word": "Zhou",
+          "start_ms": 87140,
+          "end_ms": 87440
+        },
+        {
+          "word": "dreaming",
+          "start_ms": 87440,
+          "end_ms": 87920
+        },
+        {
+          "word": "I",
+          "start_ms": 87920,
+          "end_ms": 88420
+        },
+        {
+          "word": "was",
+          "start_ms": 88420,
+          "end_ms": 88540
+        },
+        {
+          "word": "a",
+          "start_ms": 88540,
+          "end_ms": 88640
+        },
+        {
+          "word": "butterfly—or",
+          "start_ms": 89110,
+          "end_ms": 89960
+        },
+        {
+          "word": "whether",
+          "start_ms": 89960,
+          "end_ms": 90120
+        },
+        {
+          "word": "I",
+          "start_ms": 90120,
+          "end_ms": 90380
+        },
+        {
+          "word": "am",
+          "start_ms": 90380,
+          "end_ms": 90500
+        },
+        {
+          "word": "now",
+          "start_ms": 90500,
+          "end_ms": 90780
+        },
+        {
+          "word": "a",
+          "start_ms": 90780,
+          "end_ms": 91060
+        },
+        {
+          "word": "butterfly",
+          "start_ms": 91060,
+          "end_ms": 91460
+        },
+        {
+          "word": "dreaming",
+          "start_ms": 91460,
+          "end_ms": 91880
+        },
+        {
+          "word": "I",
+          "start_ms": 91880,
+          "end_ms": 92540
+        },
+        {
+          "word": "am",
+          "start_ms": 92540,
+          "end_ms": 92660
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 92660,
+          "end_ms": 93000
+        },
+        {
+          "word": "Zhou.'",
+          "start_ms": 93000,
+          "end_ms": 93400
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 5,
+      "text": "Notice how light and playful the riddle feels compared with stern Western scepticism.",
+      "start_ms": 94940,
+      "end_ms": 100230,
+      "words": [
+        {
+          "word": "Notice",
+          "start_ms": 94940,
+          "end_ms": 95040
+        },
+        {
+          "word": "how",
+          "start_ms": 95040,
+          "end_ms": 95300
+        },
+        {
+          "word": "light",
+          "start_ms": 95300,
+          "end_ms": 95600
+        },
+        {
+          "word": "and",
+          "start_ms": 95600,
+          "end_ms": 95900
+        },
+        {
+          "word": "playful",
+          "start_ms": 95900,
+          "end_ms": 96240
+        },
+        {
+          "word": "the",
+          "start_ms": 96660,
+          "end_ms": 96760
+        },
+        {
+          "word": "riddle",
+          "start_ms": 96760,
+          "end_ms": 96940
+        },
+        {
+          "word": "feels",
+          "start_ms": 96940,
+          "end_ms": 97400
+        },
+        {
+          "word": "compared",
+          "start_ms": 97400,
+          "end_ms": 98060
+        },
+        {
+          "word": "with",
+          "start_ms": 98060,
+          "end_ms": 98380
+        },
+        {
+          "word": "stern",
+          "start_ms": 98380,
+          "end_ms": 98640
+        },
+        {
+          "word": "Western",
+          "start_ms": 98640,
+          "end_ms": 99080
+        },
+        {
+          "word": "scepticism.",
+          "start_ms": 99080,
+          "end_ms": 100230
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 5,
+      "text": "Nearly two millennia later, French philosopher René Descartes worried famously about whether an 'evil demon' might be deceiving all of his senses—a chilly, anxious thought experiment.",
+      "start_ms": 100880,
+      "end_ms": 111560,
+      "words": [
+        {
+          "word": "Nearly",
+          "start_ms": 100880,
+          "end_ms": 100940
+        },
+        {
+          "word": "two",
+          "start_ms": 100940,
+          "end_ms": 101260
+        },
+        {
+          "word": "millennia",
+          "start_ms": 101260,
+          "end_ms": 101480
+        },
+        {
+          "word": "later,",
+          "start_ms": 101480,
+          "end_ms": 102120
+        },
+        {
+          "word": "French",
+          "start_ms": 102500,
+          "end_ms": 102560
+        },
+        {
+          "word": "philosopher",
+          "start_ms": 102560,
+          "end_ms": 103060
+        },
+        {
+          "word": "René",
+          "start_ms": 103060,
+          "end_ms": 103500
+        },
+        {
+          "word": "Descartes",
+          "start_ms": 103500,
+          "end_ms": 104080
+        },
+        {
+          "word": "worried",
+          "start_ms": 104380,
+          "end_ms": 104540
+        },
+        {
+          "word": "famously",
+          "start_ms": 104540,
+          "end_ms": 104920
+        },
+        {
+          "word": "about",
+          "start_ms": 104920,
+          "end_ms": 105400
+        },
+        {
+          "word": "whether",
+          "start_ms": 105400,
+          "end_ms": 105700
+        },
+        {
+          "word": "an",
+          "start_ms": 105700,
+          "end_ms": 106060
+        },
+        {
+          "word": "'evil",
+          "start_ms": 106060,
+          "end_ms": 106380
+        },
+        {
+          "word": "demon'",
+          "start_ms": 106380,
+          "end_ms": 107280
+        },
+        {
+          "word": "might",
+          "start_ms": 107340,
+          "end_ms": 107380
+        },
+        {
+          "word": "be",
+          "start_ms": 107380,
+          "end_ms": 107560
+        },
+        {
+          "word": "deceiving",
+          "start_ms": 107560,
+          "end_ms": 108100
+        },
+        {
+          "word": "all",
+          "start_ms": 108100,
+          "end_ms": 108420
+        },
+        {
+          "word": "of",
+          "start_ms": 108420,
+          "end_ms": 108600
+        },
+        {
+          "word": "his",
+          "start_ms": 108600,
+          "end_ms": 108720
+        },
+        {
+          "word": "senses—a",
+          "start_ms": 108720,
+          "end_ms": 109760
+        },
+        {
+          "word": "chilly,",
+          "start_ms": 109760,
+          "end_ms": 110240
+        },
+        {
+          "word": "anxious",
+          "start_ms": 110420,
+          "end_ms": 110740
+        },
+        {
+          "word": "thought",
+          "start_ms": 110740,
+          "end_ms": 111040
+        },
+        {
+          "word": "experiment.",
+          "start_ms": 111040,
+          "end_ms": 111560
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "Zhuang Zhou, by contrast, is not panicked or trapped at all.",
+      "start_ms": 112680,
+      "end_ms": 116340,
+      "words": [
+        {
+          "word": "Zhuang",
+          "start_ms": 112680,
+          "end_ms": 112860
+        },
+        {
+          "word": "Zhou,",
+          "start_ms": 112860,
+          "end_ms": 113060
+        },
+        {
+          "word": "by",
+          "start_ms": 113280,
+          "end_ms": 113320
+        },
+        {
+          "word": "contrast,",
+          "start_ms": 113320,
+          "end_ms": 113860
+        },
+        {
+          "word": "is",
+          "start_ms": 114260,
+          "end_ms": 114360
+        },
+        {
+          "word": "not",
+          "start_ms": 114360,
+          "end_ms": 114480
+        },
+        {
+          "word": "panicked",
+          "start_ms": 114480,
+          "end_ms": 114820
+        },
+        {
+          "word": "or",
+          "start_ms": 114820,
+          "end_ms": 115400
+        },
+        {
+          "word": "trapped",
+          "start_ms": 115400,
+          "end_ms": 115760
+        },
+        {
+          "word": "at",
+          "start_ms": 115760,
+          "end_ms": 116040
+        },
+        {
+          "word": "all.",
+          "start_ms": 116040,
+          "end_ms": 116340
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "He smiles at the mystery!",
+      "start_ms": 116880,
+      "end_ms": 118280,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 116880,
+          "end_ms": 116980
+        },
+        {
+          "word": "smiles",
+          "start_ms": 116980,
+          "end_ms": 117280
+        },
+        {
+          "word": "at",
+          "start_ms": 117280,
+          "end_ms": 117720
+        },
+        {
+          "word": "the",
+          "start_ms": 117720,
+          "end_ms": 117820
+        },
+        {
+          "word": "mystery!",
+          "start_ms": 117820,
+          "end_ms": 118280
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 6,
+      "text": "To Zhuang Zhou, the point was never to prove that real life is fake or to trap us inside paranoia.",
+      "start_ms": 119460,
+      "end_ms": 125130,
+      "words": [
+        {
+          "word": "To",
+          "start_ms": 119460,
+          "end_ms": 119480
+        },
+        {
+          "word": "Zhuang",
+          "start_ms": 119460,
+          "end_ms": 119760
+        },
+        {
+          "word": "Zhou,",
+          "start_ms": 119760,
+          "end_ms": 120200
+        },
+        {
+          "word": "the",
+          "start_ms": 120540,
+          "end_ms": 120560
+        },
+        {
+          "word": "point",
+          "start_ms": 120620,
+          "end_ms": 120720
+        },
+        {
+          "word": "was",
+          "start_ms": 120720,
+          "end_ms": 120900
+        },
+        {
+          "word": "never",
+          "start_ms": 120900,
+          "end_ms": 121120
+        },
+        {
+          "word": "to",
+          "start_ms": 121120,
+          "end_ms": 121240
+        },
+        {
+          "word": "prove",
+          "start_ms": 121240,
+          "end_ms": 121600
+        },
+        {
+          "word": "that",
+          "start_ms": 121600,
+          "end_ms": 121900
+        },
+        {
+          "word": "real",
+          "start_ms": 121900,
+          "end_ms": 122140
+        },
+        {
+          "word": "life",
+          "start_ms": 122140,
+          "end_ms": 122600
+        },
+        {
+          "word": "is",
+          "start_ms": 122600,
+          "end_ms": 122840
+        },
+        {
+          "word": "fake",
+          "start_ms": 122840,
+          "end_ms": 123100
+        },
+        {
+          "word": "or",
+          "start_ms": 123100,
+          "end_ms": 123660
+        },
+        {
+          "word": "to",
+          "start_ms": 123660,
+          "end_ms": 123780
+        },
+        {
+          "word": "trap",
+          "start_ms": 123780,
+          "end_ms": 124060
+        },
+        {
+          "word": "us",
+          "start_ms": 124060,
+          "end_ms": 124240
+        },
+        {
+          "word": "inside",
+          "start_ms": 124240,
+          "end_ms": 124480
+        },
+        {
+          "word": "paranoia.",
+          "start_ms": 124480,
+          "end_ms": 125130
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Rather, his butterfly dream gently loosens our tight, stubborn grip on labels: scholar versus insect, awake versus asleep, important versus insignificant, mine versus yours.",
+      "start_ms": 126300,
+      "end_ms": 141280,
+      "words": [
+        {
+          "word": "Rather,",
+          "start_ms": 126300,
+          "end_ms": 126640
+        },
+        {
+          "word": "his",
+          "start_ms": 127020,
+          "end_ms": 127040
+        },
+        {
+          "word": "butterfly",
+          "start_ms": 127040,
+          "end_ms": 127380
+        },
+        {
+          "word": "dream",
+          "start_ms": 127380,
+          "end_ms": 127980
+        },
+        {
+          "word": "gently",
+          "start_ms": 127980,
+          "end_ms": 128680
+        },
+        {
+          "word": "loosens",
+          "start_ms": 128700,
+          "end_ms": 129280
+        },
+        {
+          "word": "our",
+          "start_ms": 129280,
+          "end_ms": 129600
+        },
+        {
+          "word": "tight,",
+          "start_ms": 129600,
+          "end_ms": 130520
+        },
+        {
+          "word": "stubborn",
+          "start_ms": 130640,
+          "end_ms": 130820
+        },
+        {
+          "word": "grip",
+          "start_ms": 130820,
+          "end_ms": 131200
+        },
+        {
+          "word": "on",
+          "start_ms": 131200,
+          "end_ms": 131620
+        },
+        {
+          "word": "labels:",
+          "start_ms": 131620,
+          "end_ms": 133080
+        },
+        {
+          "word": "scholar",
+          "start_ms": 133080,
+          "end_ms": 133260
+        },
+        {
+          "word": "versus",
+          "start_ms": 133260,
+          "end_ms": 133580
+        },
+        {
+          "word": "insect,",
+          "start_ms": 133580,
+          "end_ms": 134220
+        },
+        {
+          "word": "awake",
+          "start_ms": 134800,
+          "end_ms": 135020
+        },
+        {
+          "word": "versus",
+          "start_ms": 135020,
+          "end_ms": 135520
+        },
+        {
+          "word": "asleep,",
+          "start_ms": 135520,
+          "end_ms": 136020
+        },
+        {
+          "word": "important",
+          "start_ms": 136600,
+          "end_ms": 137040
+        },
+        {
+          "word": "versus",
+          "start_ms": 137040,
+          "end_ms": 137600
+        },
+        {
+          "word": "insignificant,",
+          "start_ms": 137600,
+          "end_ms": 139000
+        },
+        {
+          "word": "mine",
+          "start_ms": 139220,
+          "end_ms": 139400
+        },
+        {
+          "word": "versus",
+          "start_ms": 139400,
+          "end_ms": 140060
+        },
+        {
+          "word": "yours.",
+          "start_ms": 140060,
+          "end_ms": 141280
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "He closes the tiny passage with two famous words—wù huà, 'the transformation of things'—suggesting that all forms in nature flow smoothly into one another like clouds reshaping across a wide sky.",
+      "start_ms": 141280,
+      "end_ms": 159200,
+      "words": [
+        {
+          "word": "He",
+          "start_ms": 141280,
+          "end_ms": 141300
+        },
+        {
+          "word": "closes",
+          "start_ms": 141300,
+          "end_ms": 141620
+        },
+        {
+          "word": "the",
+          "start_ms": 141620,
+          "end_ms": 141980
+        },
+        {
+          "word": "tiny",
+          "start_ms": 141980,
+          "end_ms": 142320
+        },
+        {
+          "word": "passage",
+          "start_ms": 142320,
+          "end_ms": 142800
+        },
+        {
+          "word": "with",
+          "start_ms": 142800,
+          "end_ms": 143160
+        },
+        {
+          "word": "two",
+          "start_ms": 143160,
+          "end_ms": 143440
+        },
+        {
+          "word": "famous",
+          "start_ms": 143440,
+          "end_ms": 144120
+        },
+        {
+          "word": "words—wù",
+          "start_ms": 144120,
+          "end_ms": 145900
+        },
+        {
+          "word": "huà,",
+          "start_ms": 145900,
+          "end_ms": 146640
+        },
+        {
+          "word": "'the",
+          "start_ms": 146960,
+          "end_ms": 147280
+        },
+        {
+          "word": "transformation",
+          "start_ms": 147580,
+          "end_ms": 148180
+        },
+        {
+          "word": "of",
+          "start_ms": 148180,
+          "end_ms": 148660
+        },
+        {
+          "word": "things'—suggesting",
+          "start_ms": 148660,
+          "end_ms": 150740
+        },
+        {
+          "word": "that",
+          "start_ms": 150740,
+          "end_ms": 150880
+        },
+        {
+          "word": "all",
+          "start_ms": 150880,
+          "end_ms": 151180
+        },
+        {
+          "word": "forms",
+          "start_ms": 151180,
+          "end_ms": 151640
+        },
+        {
+          "word": "in",
+          "start_ms": 151640,
+          "end_ms": 152020
+        },
+        {
+          "word": "nature",
+          "start_ms": 152020,
+          "end_ms": 152420
+        },
+        {
+          "word": "flow",
+          "start_ms": 152420,
+          "end_ms": 153040
+        },
+        {
+          "word": "smoothly",
+          "start_ms": 153040,
+          "end_ms": 153920
+        },
+        {
+          "word": "into",
+          "start_ms": 153960,
+          "end_ms": 154540
+        },
+        {
+          "word": "one",
+          "start_ms": 154540,
+          "end_ms": 154740
+        },
+        {
+          "word": "another",
+          "start_ms": 154740,
+          "end_ms": 155100
+        },
+        {
+          "word": "like",
+          "start_ms": 155100,
+          "end_ms": 155840
+        },
+        {
+          "word": "clouds",
+          "start_ms": 156020,
+          "end_ms": 156160
+        },
+        {
+          "word": "reshaping",
+          "start_ms": 156160,
+          "end_ms": 157480
+        },
+        {
+          "word": "across",
+          "start_ms": 157480,
+          "end_ms": 157900
+        },
+        {
+          "word": "a",
+          "start_ms": 157900,
+          "end_ms": 158100
+        },
+        {
+          "word": "wide",
+          "start_ms": 158100,
+          "end_ms": 158340
+        },
+        {
+          "word": "sky.",
+          "start_ms": 158340,
+          "end_ms": 159200
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Next time you take your worries, status, or daily schedule far too seriously, pause for ten seconds and picture that ancient philosopher waking on a warm wooden mat—smiling quietly as he wonders whether he is a busy human rushing to a meeting, or a sunlit butterfly simply dreaming of one.",
+      "start_ms": 160400,
+      "end_ms": 182400,
+      "words": [
+        {
+          "word": "Next",
+          "start_ms": 160400,
+          "end_ms": 160500
+        },
+        {
+          "word": "time",
+          "start_ms": 160500,
+          "end_ms": 160880
+        },
+        {
+          "word": "you",
+          "start_ms": 160880,
+          "end_ms": 161060
+        },
+        {
+          "word": "take",
+          "start_ms": 161060,
+          "end_ms": 161240
+        },
+        {
+          "word": "your",
+          "start_ms": 161240,
+          "end_ms": 161460
+        },
+        {
+          "word": "worries,",
+          "start_ms": 161460,
+          "end_ms": 162010
+        },
+        {
+          "word": "status,",
+          "start_ms": 162540,
+          "end_ms": 163080
+        },
+        {
+          "word": "or",
+          "start_ms": 163080,
+          "end_ms": 163100
+        },
+        {
+          "word": "daily",
+          "start_ms": 163080,
+          "end_ms": 163300
+        },
+        {
+          "word": "schedule",
+          "start_ms": 163300,
+          "end_ms": 163760
+        },
+        {
+          "word": "far",
+          "start_ms": 163760,
+          "end_ms": 164240
+        },
+        {
+          "word": "too",
+          "start_ms": 164240,
+          "end_ms": 164600
+        },
+        {
+          "word": "seriously,",
+          "start_ms": 164600,
+          "end_ms": 165280
+        },
+        {
+          "word": "pause",
+          "start_ms": 165980,
+          "end_ms": 166200
+        },
+        {
+          "word": "for",
+          "start_ms": 166200,
+          "end_ms": 166680
+        },
+        {
+          "word": "ten",
+          "start_ms": 166800,
+          "end_ms": 166900
+        },
+        {
+          "word": "seconds",
+          "start_ms": 166900,
+          "end_ms": 167300
+        },
+        {
+          "word": "and",
+          "start_ms": 167400,
+          "end_ms": 168060
+        },
+        {
+          "word": "picture",
+          "start_ms": 168240,
+          "end_ms": 168340
+        },
+        {
+          "word": "that",
+          "start_ms": 168340,
+          "end_ms": 168700
+        },
+        {
+          "word": "ancient",
+          "start_ms": 168700,
+          "end_ms": 169000
+        },
+        {
+          "word": "philosopher",
+          "start_ms": 169000,
+          "end_ms": 169580
+        },
+        {
+          "word": "waking",
+          "start_ms": 169580,
+          "end_ms": 170380
+        },
+        {
+          "word": "on",
+          "start_ms": 170380,
+          "end_ms": 170840
+        },
+        {
+          "word": "a",
+          "start_ms": 170840,
+          "end_ms": 170920
+        },
+        {
+          "word": "warm",
+          "start_ms": 170920,
+          "end_ms": 171300
+        },
+        {
+          "word": "wooden",
+          "start_ms": 171300,
+          "end_ms": 171680
+        },
+        {
+          "word": "mat—smiling",
+          "start_ms": 171680,
+          "end_ms": 173120
+        },
+        {
+          "word": "quietly",
+          "start_ms": 173120,
+          "end_ms": 173500
+        },
+        {
+          "word": "as",
+          "start_ms": 173500,
+          "end_ms": 174400
+        },
+        {
+          "word": "he",
+          "start_ms": 174400,
+          "end_ms": 174480
+        },
+        {
+          "word": "wonders",
+          "start_ms": 174480,
+          "end_ms": 174700
+        },
+        {
+          "word": "whether",
+          "start_ms": 174700,
+          "end_ms": 175180
+        },
+        {
+          "word": "he",
+          "start_ms": 175180,
+          "end_ms": 175420
+        },
+        {
+          "word": "is",
+          "start_ms": 175420,
+          "end_ms": 175560
+        },
+        {
+          "word": "a",
+          "start_ms": 175560,
+          "end_ms": 175660
+        },
+        {
+          "word": "busy",
+          "start_ms": 175660,
+          "end_ms": 175900
+        },
+        {
+          "word": "human",
+          "start_ms": 175900,
+          "end_ms": 176440
+        },
+        {
+          "word": "rushing",
+          "start_ms": 176440,
+          "end_ms": 176940
+        },
+        {
+          "word": "to",
+          "start_ms": 176940,
+          "end_ms": 177380
+        },
+        {
+          "word": "a",
+          "start_ms": 177380,
+          "end_ms": 177480
+        },
+        {
+          "word": "meeting,",
+          "start_ms": 177560,
+          "end_ms": 177940
+        },
+        {
+          "word": "or",
+          "start_ms": 178580,
+          "end_ms": 178820
+        },
+        {
+          "word": "a",
+          "start_ms": 178820,
+          "end_ms": 179000
+        },
+        {
+          "word": "sunlit",
+          "start_ms": 179000,
+          "end_ms": 179600
+        },
+        {
+          "word": "butterfly",
+          "start_ms": 179600,
+          "end_ms": 180220
+        },
+        {
+          "word": "simply",
+          "start_ms": 180240,
+          "end_ms": 181180
+        },
+        {
+          "word": "dreaming",
+          "start_ms": 181180,
+          "end_ms": 181720
+        },
+        {
+          "word": "of",
+          "start_ms": 181720,
+          "end_ms": 182100
+        },
+        {
+          "word": "one.",
+          "start_ms": 182100,
+          "end_ms": 182400
+        }
+      ]
+    }
+  ]
+}

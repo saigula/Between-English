@@ -1,212 +1,87 @@
 1
-00:00:00,100 --> 00:00:02,982
+00:00:00,080 --> 00:00:02,380
 Does the Average Describe Most People?
 
 2
-00:00:02,932 --> 00:00:06,934
-Five people reach the same service desk at different times.
+00:00:03,600 --> 00:00:09,820
+Five customers visit the same customer-service desk over the course of an afternoon, and each jots down how long they waited.
 
 3
-00:00:06,934 --> 00:00:10,921
-Each writes down how many minutes they waited to speak to someone.
+00:00:10,500 --> 00:00:11,520
+Two waited ten minutes.
 
 4
-00:00:10,921 --> 00:00:14,710
-At the end of the day there are five slips of paper in a row.
-
-5
-00:00:14,710 --> 00:00:19,486
-If you saw just one number for the day, could you guess what was on the slips?
-
-6
-00:00:19,486 --> 00:00:21,998
-Two people waited ten minutes.
-
-7
-00:00:21,998 --> 00:00:23,853
+00:00:12,000 --> 00:00:12,720
 Two waited fifteen.
 
+5
+00:00:13,220 --> 00:00:18,020
+The fifth customer got stuck behind a complicated billing error and waited seventy minutes.
+
+6
+00:00:19,220 --> 00:00:24,200
+At closing time, the manager adds the five numbers up—one hundred and twenty minutes—and divides by five.
+
+7
+00:00:24,920 --> 00:00:28,740
+The official daily report announces an average wait of twenty-four minutes.
+
 8
-00:00:23,853 --> 00:00:26,407
-The last person waited seventy.
+00:00:30,020 --> 00:00:31,640
+Pause and look at that figure.
 
 9
-00:00:26,407 --> 00:00:30,710
-Suppose the desk was closed for part of that last person's wait.
+00:00:32,120 --> 00:00:35,180
+Not a single customer waited anything close to twenty-four minutes.
 
 10
-00:00:30,710 --> 00:00:33,328
-When it opened, she was still there.
+00:00:36,220 --> 00:00:42,200
+Four out of five were helped in fifteen minutes or less, while one unlucky person waited nearly an hour and a quarter.
 
 11
-00:00:33,328 --> 00:00:37,973
-Her slip went down beside the others, with quite a different number on it.
+00:00:43,260 --> 00:00:48,520
+That little trap happens every day in news headlines, salary surveys, and delivery estimates.
 
 12
-00:00:37,973 --> 00:00:39,618
-You can add them up.
+00:00:49,220 --> 00:00:54,360
+What most people casually call 'the average' is the arithmetic mean—the total divided by the count.
 
 13
-00:00:39,618 --> 00:00:42,750
-The first four waits add to fifty minutes.
+00:00:55,380 --> 00:01:04,300
+The mean is wonderfully useful when all the numbers cluster close together, yet it has one glaring weakness: it is easily hijacked by a single extreme outlier.
 
 14
-00:00:42,750 --> 00:00:46,513
-With the seventy there are a hundred and twenty minutes in all.
+00:01:05,420 --> 00:01:13,000
+Imagine nine ordinary friends sitting in a café, each earning a modest salary, when a billionaire suddenly walks in to order an espresso.
 
 15
-00:00:46,513 --> 00:00:51,000
-Imagine that time divided between five people in equal parts.
+00:01:13,740 --> 00:01:21,820
+Overnight, the 'average income' in that room skyrockets into the hundreds of millions—even though not one of the nine friends can suddenly afford a yacht.
 
 16
-00:00:51,000 --> 00:00:53,826
-Each part would be twenty-four minutes.
+00:01:23,120 --> 00:01:29,210
+Statisticians dodge this distortion by looking at a second number alongside the mean: the median.
 
 17
-00:00:53,826 --> 00:00:56,000
-That is the arithmetic mean.
+00:01:29,760 --> 00:01:33,760
+Line up all the values from smallest to largest and pick the one sitting dead in the middle.
 
 18
-00:00:56,000 --> 00:01:00,039
-In everyday conversation people often call it the average.
+00:01:34,420 --> 00:01:40,700
+For our five service-desk customers—ten, ten, fifteen, fifteen, seventy—the median wait is fifteen minutes.
 
 19
-00:01:00,039 --> 00:01:03,947
-The mean is one way to put a whole set of numbers into one.
+00:01:41,140 --> 00:01:43,580
+That tells a newcomer far more honestly what to expect.
 
 20
-00:01:03,947 --> 00:01:08,184
-Knowing it and the number of people lets you work out the total again.
+00:01:44,460 --> 00:01:52,380
+Of course, the median is not perfect either; it quietly hides that one terrible seventy-minute wait, which the manager genuinely needs to investigate.
 
 21
-00:01:08,184 --> 00:01:12,131
-It would help somebody account for all the time people spent there.
+00:01:53,440 --> 00:01:56,650
+Good data thinking rarely relies on a single headline number.
 
 22
-00:01:12,131 --> 00:01:15,276
-It does not give everybody's own number back.
-
-23
-00:01:15,276 --> 00:01:21,328
-If each of the five people had really waited twenty-four minutes, the mean would be exactly the same.
-
-24
-00:01:21,328 --> 00:01:24,342
-You would still have a hundred and twenty minutes.
-
-25
-00:01:24,342 --> 00:01:26,184
-Look at the slips again.
-
-26
-00:01:26,184 --> 00:01:29,381
-Four are below that mean and one is above it.
-
-27
-00:01:29,381 --> 00:01:32,842
-The equal share is a result of the calculation.
-
-28
-00:01:32,842 --> 00:01:37,407
-For a different view, arrange the slips from shortest to longest.
-
-29
-00:01:37,407 --> 00:01:41,763
-There are the two tens, then the two fifteens, then seventy.
-
-30
-00:01:41,763 --> 00:01:44,551
-Put your finger on the slip in the middle.
-
-31
-00:01:44,551 --> 00:01:46,486
-It is the first fifteen.
-
-32
-00:01:46,486 --> 00:01:49,682
-Two slips come before it and two after it.
-
-33
-00:01:49,682 --> 00:01:52,460
-That middle value is called the median.
-
-34
-00:01:52,460 --> 00:01:56,381
-Notice how far the last slip is from the ones before it.
-
-35
-00:01:56,381 --> 00:02:00,486
-If you change seventy to twenty-five, the mean changes.
-
-36
-00:02:00,486 --> 00:02:03,552
-There are now seventy-five minutes in total.
-
-37
-00:02:03,552 --> 00:02:07,893
-Divided among five people, that gives fifteen minutes each.
-
-38
-00:02:07,893 --> 00:02:11,051
-But the middle slip is still the first fifteen.
-
-39
-00:02:11,051 --> 00:02:16,302
-The fifth person had a very different wait, and the order in the middle stayed the same.
-
-40
-00:02:16,302 --> 00:02:20,013
-Suppose someone asks what happened to most of the people.
-
-41
-00:02:20,013 --> 00:02:26,868
-For these five slips you can tell them that four people waited fifteen minutes or less, and one waited much longer.
-
-42
-00:02:26,868 --> 00:02:30,907
-That gives more of the shape than either of the two numbers on its own.
-
-43
-00:02:30,907 --> 00:02:34,907
-You can still include the mean if they want to know about the total.
-
-44
-00:02:34,907 --> 00:02:38,078
-Even the median leaves some of the story out.
-
-45
-00:02:38,078 --> 00:02:44,276
-If you report only fifteen minutes, the person who had the long wait disappears from the description.
-
-46
-00:02:44,276 --> 00:02:48,024
-A short account can still give the two ends of the range.
-
-47
-00:02:48,024 --> 00:02:50,208
-Ten was the shortest wait.
-
-48
-00:02:50,208 --> 00:02:52,407
-Seventy was the longest.
-
-49
-00:02:52,407 --> 00:02:56,250
-The next day another person comes in and takes a seat.
-
-50
-00:02:56,250 --> 00:02:59,157
-All the five slips belong to yesterday.
-
-51
-00:02:59,157 --> 00:03:02,736
-They can tell her about five waits that happened already.
-
-52
-00:03:02,736 --> 00:03:05,657
-She may have a shorter one or a longer one.
-
-53
-00:03:05,657 --> 00:03:11,000
-The old numbers tell you who waited how long, right up to the one at the end of the row.
-
+00:01:57,080 --> 00:02:07,220
+The next time you hear an 'average' salary, wait time, or house price, ask two sharp follow-up questions: what is the median, and how wide is the spread?

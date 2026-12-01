@@ -1,0 +1,4075 @@
+{
+  "article_id": "C03-24",
+  "voice_name": "Kore",
+  "tts_model": "gemini-3.8-flash-tts",
+  "text_sha256": "2c58433fc18f255ea38254b55bdbd79b2acd3faf45b62c807ebf181b3047d81e",
+  "duration_ms": 304690,
+  "input_lufs": -17.75,
+  "target_lufs": -16.0,
+  "bitrate": "192k",
+  "category": "C03",
+  "difficulty": 5,
+  "align_model": "base.en",
+  "sentence_count": 31,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraph": 0,
+      "text": "What Happens After We Sort Our Waste?",
+      "start_ms": 160,
+      "end_ms": 2130,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 160,
+          "end_ms": 180
+        },
+        {
+          "word": "Happens",
+          "start_ms": 160,
+          "end_ms": 720
+        },
+        {
+          "word": "After",
+          "start_ms": 720,
+          "end_ms": 1120
+        },
+        {
+          "word": "We",
+          "start_ms": 1140,
+          "end_ms": 1320
+        },
+        {
+          "word": "Sort",
+          "start_ms": 1320,
+          "end_ms": 1500
+        },
+        {
+          "word": "Our",
+          "start_ms": 1500,
+          "end_ms": 1680
+        },
+        {
+          "word": "Waste?",
+          "start_ms": 1680,
+          "end_ms": 2130
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraph": 1,
+      "text": "Every evening, millions of households pause in front of three or four coloured bins—tossing a rinsed yoghurt tub into recycling, scraping banana peels into food waste, and dropping a greasy pizza box into general rubbish.",
+      "start_ms": 2940,
+      "end_ms": 15110,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 2940,
+          "end_ms": 2960
+        },
+        {
+          "word": "evening,",
+          "start_ms": 2940,
+          "end_ms": 3600
+        },
+        {
+          "word": "millions",
+          "start_ms": 3860,
+          "end_ms": 4020
+        },
+        {
+          "word": "of",
+          "start_ms": 4020,
+          "end_ms": 4220
+        },
+        {
+          "word": "households",
+          "start_ms": 4220,
+          "end_ms": 4520
+        },
+        {
+          "word": "pause",
+          "start_ms": 4520,
+          "end_ms": 5000
+        },
+        {
+          "word": "in",
+          "start_ms": 5000,
+          "end_ms": 5280
+        },
+        {
+          "word": "front",
+          "start_ms": 5280,
+          "end_ms": 5420
+        },
+        {
+          "word": "of",
+          "start_ms": 5420,
+          "end_ms": 5600
+        },
+        {
+          "word": "three",
+          "start_ms": 5600,
+          "end_ms": 5840
+        },
+        {
+          "word": "or",
+          "start_ms": 5840,
+          "end_ms": 5960
+        },
+        {
+          "word": "four",
+          "start_ms": 5960,
+          "end_ms": 6160
+        },
+        {
+          "word": "coloured",
+          "start_ms": 6160,
+          "end_ms": 6400
+        },
+        {
+          "word": "bins—tossing",
+          "start_ms": 6400,
+          "end_ms": 7620
+        },
+        {
+          "word": "a",
+          "start_ms": 7620,
+          "end_ms": 7700
+        },
+        {
+          "word": "rinsed",
+          "start_ms": 7700,
+          "end_ms": 8040
+        },
+        {
+          "word": "yoghurt",
+          "start_ms": 8040,
+          "end_ms": 8360
+        },
+        {
+          "word": "tub",
+          "start_ms": 8360,
+          "end_ms": 8520
+        },
+        {
+          "word": "into",
+          "start_ms": 8520,
+          "end_ms": 8740
+        },
+        {
+          "word": "recycling,",
+          "start_ms": 8740,
+          "end_ms": 9540
+        },
+        {
+          "word": "scraping",
+          "start_ms": 9800,
+          "end_ms": 9900
+        },
+        {
+          "word": "banana",
+          "start_ms": 9900,
+          "end_ms": 10360
+        },
+        {
+          "word": "peels",
+          "start_ms": 10360,
+          "end_ms": 10820
+        },
+        {
+          "word": "into",
+          "start_ms": 10820,
+          "end_ms": 11020
+        },
+        {
+          "word": "food",
+          "start_ms": 11020,
+          "end_ms": 11260
+        },
+        {
+          "word": "waste,",
+          "start_ms": 11260,
+          "end_ms": 11720
+        },
+        {
+          "word": "and",
+          "start_ms": 12020,
+          "end_ms": 12120
+        },
+        {
+          "word": "dropping",
+          "start_ms": 12120,
+          "end_ms": 12340
+        },
+        {
+          "word": "a",
+          "start_ms": 12340,
+          "end_ms": 12680
+        },
+        {
+          "word": "greasy",
+          "start_ms": 12680,
+          "end_ms": 13020
+        },
+        {
+          "word": "pizza",
+          "start_ms": 13160,
+          "end_ms": 13260
+        },
+        {
+          "word": "box",
+          "start_ms": 13260,
+          "end_ms": 13520
+        },
+        {
+          "word": "into",
+          "start_ms": 13520,
+          "end_ms": 13980
+        },
+        {
+          "word": "general",
+          "start_ms": 14060,
+          "end_ms": 14360
+        },
+        {
+          "word": "rubbish.",
+          "start_ms": 14360,
+          "end_ms": 15110
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraph": 1,
+      "text": "Once the collection truck rumbles down the street at dawn, however, that sorted waste vanishes from sight.",
+      "start_ms": 15700,
+      "end_ms": 20700,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 15700,
+          "end_ms": 15820
+        },
+        {
+          "word": "the",
+          "start_ms": 15820,
+          "end_ms": 15980
+        },
+        {
+          "word": "collection",
+          "start_ms": 15980,
+          "end_ms": 16220
+        },
+        {
+          "word": "truck",
+          "start_ms": 16220,
+          "end_ms": 16560
+        },
+        {
+          "word": "rumbles",
+          "start_ms": 16560,
+          "end_ms": 17000
+        },
+        {
+          "word": "down",
+          "start_ms": 17000,
+          "end_ms": 17340
+        },
+        {
+          "word": "the",
+          "start_ms": 17340,
+          "end_ms": 17460
+        },
+        {
+          "word": "street",
+          "start_ms": 17460,
+          "end_ms": 17640
+        },
+        {
+          "word": "at",
+          "start_ms": 17640,
+          "end_ms": 17880
+        },
+        {
+          "word": "dawn,",
+          "start_ms": 17880,
+          "end_ms": 18260
+        },
+        {
+          "word": "however,",
+          "start_ms": 18380,
+          "end_ms": 18640
+        },
+        {
+          "word": "that",
+          "start_ms": 19040,
+          "end_ms": 19060
+        },
+        {
+          "word": "sorted",
+          "start_ms": 19060,
+          "end_ms": 19300
+        },
+        {
+          "word": "waste",
+          "start_ms": 19300,
+          "end_ms": 19600
+        },
+        {
+          "word": "vanishes",
+          "start_ms": 19600,
+          "end_ms": 20200
+        },
+        {
+          "word": "from",
+          "start_ms": 20200,
+          "end_ms": 20440
+        },
+        {
+          "word": "sight.",
+          "start_ms": 20440,
+          "end_ms": 20700
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraph": 1,
+      "text": "Where does it actually go, and does our careful sorting genuinely make a difference?",
+      "start_ms": 21420,
+      "end_ms": 26290,
+      "words": [
+        {
+          "word": "Where",
+          "start_ms": 21420,
+          "end_ms": 21480
+        },
+        {
+          "word": "does",
+          "start_ms": 21480,
+          "end_ms": 21620
+        },
+        {
+          "word": "it",
+          "start_ms": 21620,
+          "end_ms": 21740
+        },
+        {
+          "word": "actually",
+          "start_ms": 21740,
+          "end_ms": 21860
+        },
+        {
+          "word": "go,",
+          "start_ms": 21860,
+          "end_ms": 22160
+        },
+        {
+          "word": "and",
+          "start_ms": 22760,
+          "end_ms": 22860
+        },
+        {
+          "word": "does",
+          "start_ms": 22860,
+          "end_ms": 23040
+        },
+        {
+          "word": "our",
+          "start_ms": 23040,
+          "end_ms": 23240
+        },
+        {
+          "word": "careful",
+          "start_ms": 23240,
+          "end_ms": 23620
+        },
+        {
+          "word": "sorting",
+          "start_ms": 23620,
+          "end_ms": 24140
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 24140,
+          "end_ms": 24560
+        },
+        {
+          "word": "make",
+          "start_ms": 24560,
+          "end_ms": 25200
+        },
+        {
+          "word": "a",
+          "start_ms": 25200,
+          "end_ms": 25340
+        },
+        {
+          "word": "difference?",
+          "start_ms": 25340,
+          "end_ms": 26290
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraph": 2,
+      "text": "Follow a single recycling lorry to the edge of town, and you arrive at a roaring, hangar-sized building known as a Materials Recovery Facility—or MRF.",
+      "start_ms": 26920,
+      "end_ms": 36900,
+      "words": [
+        {
+          "word": "Follow",
+          "start_ms": 26920,
+          "end_ms": 26940
+        },
+        {
+          "word": "a",
+          "start_ms": 26920,
+          "end_ms": 27120
+        },
+        {
+          "word": "single",
+          "start_ms": 27120,
+          "end_ms": 27360
+        },
+        {
+          "word": "recycling",
+          "start_ms": 27360,
+          "end_ms": 27780
+        },
+        {
+          "word": "lorry",
+          "start_ms": 27780,
+          "end_ms": 28260
+        },
+        {
+          "word": "to",
+          "start_ms": 28260,
+          "end_ms": 28440
+        },
+        {
+          "word": "the",
+          "start_ms": 28440,
+          "end_ms": 28520
+        },
+        {
+          "word": "edge",
+          "start_ms": 28520,
+          "end_ms": 28780
+        },
+        {
+          "word": "of",
+          "start_ms": 28780,
+          "end_ms": 28900
+        },
+        {
+          "word": "town,",
+          "start_ms": 28900,
+          "end_ms": 29140
+        },
+        {
+          "word": "and",
+          "start_ms": 29580,
+          "end_ms": 29600
+        },
+        {
+          "word": "you",
+          "start_ms": 29600,
+          "end_ms": 29760
+        },
+        {
+          "word": "arrive",
+          "start_ms": 29760,
+          "end_ms": 30020
+        },
+        {
+          "word": "at",
+          "start_ms": 30020,
+          "end_ms": 30300
+        },
+        {
+          "word": "a",
+          "start_ms": 30300,
+          "end_ms": 30360
+        },
+        {
+          "word": "roaring,",
+          "start_ms": 30360,
+          "end_ms": 31010
+        },
+        {
+          "word": "hangar-sized",
+          "start_ms": 31560,
+          "end_ms": 32040
+        },
+        {
+          "word": "building",
+          "start_ms": 32040,
+          "end_ms": 32280
+        },
+        {
+          "word": "known",
+          "start_ms": 32280,
+          "end_ms": 32920
+        },
+        {
+          "word": "as",
+          "start_ms": 32920,
+          "end_ms": 33120
+        },
+        {
+          "word": "a",
+          "start_ms": 33120,
+          "end_ms": 33200
+        },
+        {
+          "word": "Materials",
+          "start_ms": 33200,
+          "end_ms": 33560
+        },
+        {
+          "word": "Recovery",
+          "start_ms": 33560,
+          "end_ms": 33920
+        },
+        {
+          "word": "Facility—or",
+          "start_ms": 33920,
+          "end_ms": 35200
+        },
+        {
+          "word": "MRF.",
+          "start_ms": 35200,
+          "end_ms": 36900
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraph": 2,
+      "text": "Inside, mountains of mixed bottles, cardboard, and cans tumble onto fast-moving conveyor belts that look less like a rubbish dump and more like a high-tech airport baggage system.",
+      "start_ms": 36900,
+      "end_ms": 46760,
+      "words": [
+        {
+          "word": "Inside,",
+          "start_ms": 36900,
+          "end_ms": 37380
+        },
+        {
+          "word": "mountains",
+          "start_ms": 37380,
+          "end_ms": 37800
+        },
+        {
+          "word": "of",
+          "start_ms": 37800,
+          "end_ms": 38040
+        },
+        {
+          "word": "mixed",
+          "start_ms": 38040,
+          "end_ms": 38240
+        },
+        {
+          "word": "bottles,",
+          "start_ms": 38240,
+          "end_ms": 39000
+        },
+        {
+          "word": "cardboard,",
+          "start_ms": 39000,
+          "end_ms": 39620
+        },
+        {
+          "word": "and",
+          "start_ms": 39620,
+          "end_ms": 39880
+        },
+        {
+          "word": "cans",
+          "start_ms": 39880,
+          "end_ms": 40120
+        },
+        {
+          "word": "tumble",
+          "start_ms": 40780,
+          "end_ms": 40880
+        },
+        {
+          "word": "onto",
+          "start_ms": 40880,
+          "end_ms": 41140
+        },
+        {
+          "word": "fast-moving",
+          "start_ms": 41140,
+          "end_ms": 41960
+        },
+        {
+          "word": "conveyor",
+          "start_ms": 41960,
+          "end_ms": 42440
+        },
+        {
+          "word": "belts",
+          "start_ms": 42440,
+          "end_ms": 42580
+        },
+        {
+          "word": "that",
+          "start_ms": 43020,
+          "end_ms": 43120
+        },
+        {
+          "word": "look",
+          "start_ms": 43120,
+          "end_ms": 43260
+        },
+        {
+          "word": "less",
+          "start_ms": 43260,
+          "end_ms": 43620
+        },
+        {
+          "word": "like",
+          "start_ms": 43620,
+          "end_ms": 43840
+        },
+        {
+          "word": "a",
+          "start_ms": 43840,
+          "end_ms": 43940
+        },
+        {
+          "word": "rubbish",
+          "start_ms": 43940,
+          "end_ms": 44160
+        },
+        {
+          "word": "dump",
+          "start_ms": 44160,
+          "end_ms": 44460
+        },
+        {
+          "word": "and",
+          "start_ms": 44460,
+          "end_ms": 44740
+        },
+        {
+          "word": "more",
+          "start_ms": 44740,
+          "end_ms": 44960
+        },
+        {
+          "word": "like",
+          "start_ms": 44960,
+          "end_ms": 45200
+        },
+        {
+          "word": "a",
+          "start_ms": 45200,
+          "end_ms": 45340
+        },
+        {
+          "word": "high-tech",
+          "start_ms": 45340,
+          "end_ms": 45840
+        },
+        {
+          "word": "airport",
+          "start_ms": 45840,
+          "end_ms": 46120
+        },
+        {
+          "word": "baggage",
+          "start_ms": 46120,
+          "end_ms": 46600
+        },
+        {
+          "word": "system.",
+          "start_ms": 46600,
+          "end_ms": 46760
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraph": 3,
+      "text": "The first hurdle is still solved by human eyes and gloved hands.",
+      "start_ms": 47780,
+      "end_ms": 50620,
+      "words": [
+        {
+          "word": "The",
+          "start_ms": 47780,
+          "end_ms": 47880
+        },
+        {
+          "word": "first",
+          "start_ms": 47880,
+          "end_ms": 48100
+        },
+        {
+          "word": "hurdle",
+          "start_ms": 48100,
+          "end_ms": 48360
+        },
+        {
+          "word": "is",
+          "start_ms": 48360,
+          "end_ms": 48740
+        },
+        {
+          "word": "still",
+          "start_ms": 48740,
+          "end_ms": 48960
+        },
+        {
+          "word": "solved",
+          "start_ms": 48960,
+          "end_ms": 49380
+        },
+        {
+          "word": "by",
+          "start_ms": 49380,
+          "end_ms": 49540
+        },
+        {
+          "word": "human",
+          "start_ms": 49540,
+          "end_ms": 49780
+        },
+        {
+          "word": "eyes",
+          "start_ms": 49780,
+          "end_ms": 50080
+        },
+        {
+          "word": "and",
+          "start_ms": 50080,
+          "end_ms": 50280
+        },
+        {
+          "word": "gloved",
+          "start_ms": 50280,
+          "end_ms": 50520
+        },
+        {
+          "word": "hands.",
+          "start_ms": 50520,
+          "end_ms": 50620
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraph": 3,
+      "text": "Workers standing along a pre-sort line pull out troublemakers that jam heavy machinery—especially tangled plastic carrier bags, garden hoses, stray coat hangers, and half-full nappies tossed in by mistake.",
+      "start_ms": 51320,
+      "end_ms": 62710,
+      "words": [
+        {
+          "word": "Workers",
+          "start_ms": 51320,
+          "end_ms": 51560
+        },
+        {
+          "word": "standing",
+          "start_ms": 51580,
+          "end_ms": 51900
+        },
+        {
+          "word": "along",
+          "start_ms": 51900,
+          "end_ms": 52300
+        },
+        {
+          "word": "a",
+          "start_ms": 52300,
+          "end_ms": 52580
+        },
+        {
+          "word": "pre-sort",
+          "start_ms": 52580,
+          "end_ms": 53120
+        },
+        {
+          "word": "line",
+          "start_ms": 53120,
+          "end_ms": 53420
+        },
+        {
+          "word": "pull",
+          "start_ms": 53420,
+          "end_ms": 53800
+        },
+        {
+          "word": "out",
+          "start_ms": 53840,
+          "end_ms": 53980
+        },
+        {
+          "word": "troublemakers",
+          "start_ms": 53980,
+          "end_ms": 54480
+        },
+        {
+          "word": "that",
+          "start_ms": 54480,
+          "end_ms": 54720
+        },
+        {
+          "word": "jam",
+          "start_ms": 54720,
+          "end_ms": 54920
+        },
+        {
+          "word": "heavy",
+          "start_ms": 54920,
+          "end_ms": 55160
+        },
+        {
+          "word": "machinery—especially",
+          "start_ms": 56180,
+          "end_ms": 56280
+        },
+        {
+          "word": "tangled",
+          "start_ms": 56280,
+          "end_ms": 56760
+        },
+        {
+          "word": "plastic",
+          "start_ms": 56760,
+          "end_ms": 57180
+        },
+        {
+          "word": "carrier",
+          "start_ms": 57180,
+          "end_ms": 57620
+        },
+        {
+          "word": "bags,",
+          "start_ms": 57620,
+          "end_ms": 58240
+        },
+        {
+          "word": "garden",
+          "start_ms": 58380,
+          "end_ms": 58560
+        },
+        {
+          "word": "hoses,",
+          "start_ms": 58560,
+          "end_ms": 59500
+        },
+        {
+          "word": "stray",
+          "start_ms": 59500,
+          "end_ms": 59580
+        },
+        {
+          "word": "coat",
+          "start_ms": 59580,
+          "end_ms": 59780
+        },
+        {
+          "word": "hangers,",
+          "start_ms": 59780,
+          "end_ms": 60280
+        },
+        {
+          "word": "and",
+          "start_ms": 60380,
+          "end_ms": 60480
+        },
+        {
+          "word": "half-full",
+          "start_ms": 60480,
+          "end_ms": 61020
+        },
+        {
+          "word": "nappies",
+          "start_ms": 61020,
+          "end_ms": 61440
+        },
+        {
+          "word": "tossed",
+          "start_ms": 61440,
+          "end_ms": 61700
+        },
+        {
+          "word": "in",
+          "start_ms": 61700,
+          "end_ms": 61920
+        },
+        {
+          "word": "by",
+          "start_ms": 61920,
+          "end_ms": 62060
+        },
+        {
+          "word": "mistake.",
+          "start_ms": 62060,
+          "end_ms": 62710
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraph": 4,
+      "text": "Next, clever physics takes over at breathtaking speed.",
+      "start_ms": 63660,
+      "end_ms": 66350,
+      "words": [
+        {
+          "word": "Next,",
+          "start_ms": 63660,
+          "end_ms": 63980
+        },
+        {
+          "word": "clever",
+          "start_ms": 63980,
+          "end_ms": 64020
+        },
+        {
+          "word": "physics",
+          "start_ms": 64020,
+          "end_ms": 64320
+        },
+        {
+          "word": "takes",
+          "start_ms": 64320,
+          "end_ms": 64640
+        },
+        {
+          "word": "over",
+          "start_ms": 64640,
+          "end_ms": 64940
+        },
+        {
+          "word": "at",
+          "start_ms": 64940,
+          "end_ms": 65180
+        },
+        {
+          "word": "breathtaking",
+          "start_ms": 65180,
+          "end_ms": 65600
+        },
+        {
+          "word": "speed.",
+          "start_ms": 65600,
+          "end_ms": 66350
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraph": 4,
+      "text": "Cardboard and flat newspapers glide over spinning star-shaped rubber discs that bounce lightweight paper upward while letting heavier bottles and cans drop between the gaps.",
+      "start_ms": 66860,
+      "end_ms": 76100,
+      "words": [
+        {
+          "word": "Cardboard",
+          "start_ms": 66860,
+          "end_ms": 67240
+        },
+        {
+          "word": "and",
+          "start_ms": 67240,
+          "end_ms": 67500
+        },
+        {
+          "word": "flat",
+          "start_ms": 67500,
+          "end_ms": 67680
+        },
+        {
+          "word": "newspapers",
+          "start_ms": 67680,
+          "end_ms": 68000
+        },
+        {
+          "word": "glide",
+          "start_ms": 68040,
+          "end_ms": 68540
+        },
+        {
+          "word": "over",
+          "start_ms": 68540,
+          "end_ms": 69020
+        },
+        {
+          "word": "spinning",
+          "start_ms": 69300,
+          "end_ms": 69400
+        },
+        {
+          "word": "star-shaped",
+          "start_ms": 69400,
+          "end_ms": 70300
+        },
+        {
+          "word": "rubber",
+          "start_ms": 70300,
+          "end_ms": 70580
+        },
+        {
+          "word": "discs",
+          "start_ms": 70580,
+          "end_ms": 71040
+        },
+        {
+          "word": "that",
+          "start_ms": 71040,
+          "end_ms": 71660
+        },
+        {
+          "word": "bounce",
+          "start_ms": 71660,
+          "end_ms": 71900
+        },
+        {
+          "word": "lightweight",
+          "start_ms": 71900,
+          "end_ms": 72360
+        },
+        {
+          "word": "paper",
+          "start_ms": 72360,
+          "end_ms": 72840
+        },
+        {
+          "word": "upward",
+          "start_ms": 73020,
+          "end_ms": 73180
+        },
+        {
+          "word": "while",
+          "start_ms": 73180,
+          "end_ms": 73860
+        },
+        {
+          "word": "letting",
+          "start_ms": 73860,
+          "end_ms": 74080
+        },
+        {
+          "word": "heavier",
+          "start_ms": 74080,
+          "end_ms": 74400
+        },
+        {
+          "word": "bottles",
+          "start_ms": 74400,
+          "end_ms": 74700
+        },
+        {
+          "word": "and",
+          "start_ms": 74700,
+          "end_ms": 74960
+        },
+        {
+          "word": "cans",
+          "start_ms": 74960,
+          "end_ms": 75140
+        },
+        {
+          "word": "drop",
+          "start_ms": 75140,
+          "end_ms": 75520
+        },
+        {
+          "word": "between",
+          "start_ms": 75520,
+          "end_ms": 75860
+        },
+        {
+          "word": "the",
+          "start_ms": 75860,
+          "end_ms": 76000
+        },
+        {
+          "word": "gaps.",
+          "start_ms": 76000,
+          "end_ms": 76100
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraph": 4,
+      "text": "A few metres further down, a giant overhead magnet silently snatches steel soup tins straight off the moving belt.",
+      "start_ms": 76920,
+      "end_ms": 83110,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 76920,
+          "end_ms": 77020
+        },
+        {
+          "word": "few",
+          "start_ms": 77080,
+          "end_ms": 77180
+        },
+        {
+          "word": "metres",
+          "start_ms": 77180,
+          "end_ms": 77400
+        },
+        {
+          "word": "further",
+          "start_ms": 77400,
+          "end_ms": 77640
+        },
+        {
+          "word": "down,",
+          "start_ms": 77640,
+          "end_ms": 78190
+        },
+        {
+          "word": "a",
+          "start_ms": 78260,
+          "end_ms": 78280
+        },
+        {
+          "word": "giant",
+          "start_ms": 78280,
+          "end_ms": 78520
+        },
+        {
+          "word": "overhead",
+          "start_ms": 78520,
+          "end_ms": 78960
+        },
+        {
+          "word": "magnet",
+          "start_ms": 78960,
+          "end_ms": 79440
+        },
+        {
+          "word": "silently",
+          "start_ms": 79440,
+          "end_ms": 80140
+        },
+        {
+          "word": "snatches",
+          "start_ms": 80140,
+          "end_ms": 80700
+        },
+        {
+          "word": "steel",
+          "start_ms": 80900,
+          "end_ms": 81000
+        },
+        {
+          "word": "soup",
+          "start_ms": 81000,
+          "end_ms": 81320
+        },
+        {
+          "word": "tins",
+          "start_ms": 81460,
+          "end_ms": 81580
+        },
+        {
+          "word": "straight",
+          "start_ms": 81580,
+          "end_ms": 82020
+        },
+        {
+          "word": "off",
+          "start_ms": 82020,
+          "end_ms": 82240
+        },
+        {
+          "word": "the",
+          "start_ms": 82240,
+          "end_ms": 82380
+        },
+        {
+          "word": "moving",
+          "start_ms": 82380,
+          "end_ms": 82560
+        },
+        {
+          "word": "belt.",
+          "start_ms": 82560,
+          "end_ms": 83110
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraph": 5,
+      "text": "What about aluminium drink cans, which magnets cannot attract?",
+      "start_ms": 83700,
+      "end_ms": 87110,
+      "words": [
+        {
+          "word": "What",
+          "start_ms": 83700,
+          "end_ms": 83720
+        },
+        {
+          "word": "about",
+          "start_ms": 83700,
+          "end_ms": 83880
+        },
+        {
+          "word": "aluminium",
+          "start_ms": 83880,
+          "end_ms": 84240
+        },
+        {
+          "word": "drink",
+          "start_ms": 84240,
+          "end_ms": 84660
+        },
+        {
+          "word": "cans,",
+          "start_ms": 84660,
+          "end_ms": 84980
+        },
+        {
+          "word": "which",
+          "start_ms": 85340,
+          "end_ms": 85420
+        },
+        {
+          "word": "magnets",
+          "start_ms": 85480,
+          "end_ms": 85640
+        },
+        {
+          "word": "cannot",
+          "start_ms": 85640,
+          "end_ms": 86060
+        },
+        {
+          "word": "attract?",
+          "start_ms": 86060,
+          "end_ms": 87110
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraph": 5,
+      "text": "Engineers deploy a wonderfully sneaky trick called an eddy-current separator.",
+      "start_ms": 87500,
+      "end_ms": 91220,
+      "words": [
+        {
+          "word": "Engineers",
+          "start_ms": 87500,
+          "end_ms": 87520
+        },
+        {
+          "word": "deploy",
+          "start_ms": 87700,
+          "end_ms": 87800
+        },
+        {
+          "word": "a",
+          "start_ms": 87800,
+          "end_ms": 88080
+        },
+        {
+          "word": "wonderfully",
+          "start_ms": 88080,
+          "end_ms": 88680
+        },
+        {
+          "word": "sneaky",
+          "start_ms": 88680,
+          "end_ms": 89140
+        },
+        {
+          "word": "trick",
+          "start_ms": 89140,
+          "end_ms": 89500
+        },
+        {
+          "word": "called",
+          "start_ms": 89500,
+          "end_ms": 89820
+        },
+        {
+          "word": "an",
+          "start_ms": 89820,
+          "end_ms": 90060
+        },
+        {
+          "word": "eddy-current",
+          "start_ms": 90060,
+          "end_ms": 90660
+        },
+        {
+          "word": "separator.",
+          "start_ms": 90660,
+          "end_ms": 91220
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraph": 5,
+      "text": "A rapidly spinning rotor of powerful magnets induces a brief electric field inside passing aluminium cans—turning each can momentarily into an opposing magnet that literally leaps off the end of the conveyor belt into its own dedicated chute, while glass and plastic drop straight down.",
+      "start_ms": 91840,
+      "end_ms": 109020,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 91840,
+          "end_ms": 91920
+        },
+        {
+          "word": "rapidly",
+          "start_ms": 91920,
+          "end_ms": 92240
+        },
+        {
+          "word": "spinning",
+          "start_ms": 92240,
+          "end_ms": 92700
+        },
+        {
+          "word": "rotor",
+          "start_ms": 92700,
+          "end_ms": 92960
+        },
+        {
+          "word": "of",
+          "start_ms": 92960,
+          "end_ms": 93240
+        },
+        {
+          "word": "powerful",
+          "start_ms": 93240,
+          "end_ms": 93600
+        },
+        {
+          "word": "magnets",
+          "start_ms": 93600,
+          "end_ms": 94060
+        },
+        {
+          "word": "induces",
+          "start_ms": 94060,
+          "end_ms": 94500
+        },
+        {
+          "word": "a",
+          "start_ms": 94500,
+          "end_ms": 94780
+        },
+        {
+          "word": "brief",
+          "start_ms": 94780,
+          "end_ms": 95140
+        },
+        {
+          "word": "electric",
+          "start_ms": 95140,
+          "end_ms": 95540
+        },
+        {
+          "word": "field",
+          "start_ms": 95540,
+          "end_ms": 96020
+        },
+        {
+          "word": "inside",
+          "start_ms": 96020,
+          "end_ms": 96580
+        },
+        {
+          "word": "passing",
+          "start_ms": 96580,
+          "end_ms": 97160
+        },
+        {
+          "word": "aluminium",
+          "start_ms": 97160,
+          "end_ms": 97560
+        },
+        {
+          "word": "cans—turning",
+          "start_ms": 97560,
+          "end_ms": 98800
+        },
+        {
+          "word": "each",
+          "start_ms": 98800,
+          "end_ms": 99060
+        },
+        {
+          "word": "can",
+          "start_ms": 99060,
+          "end_ms": 99360
+        },
+        {
+          "word": "momentarily",
+          "start_ms": 99360,
+          "end_ms": 99840
+        },
+        {
+          "word": "into",
+          "start_ms": 99840,
+          "end_ms": 100660
+        },
+        {
+          "word": "an",
+          "start_ms": 100660,
+          "end_ms": 100800
+        },
+        {
+          "word": "opposing",
+          "start_ms": 100800,
+          "end_ms": 101100
+        },
+        {
+          "word": "magnet",
+          "start_ms": 101100,
+          "end_ms": 101620
+        },
+        {
+          "word": "that",
+          "start_ms": 101620,
+          "end_ms": 102320
+        },
+        {
+          "word": "literally",
+          "start_ms": 102320,
+          "end_ms": 102700
+        },
+        {
+          "word": "leaps",
+          "start_ms": 102700,
+          "end_ms": 103300
+        },
+        {
+          "word": "off",
+          "start_ms": 103300,
+          "end_ms": 103740
+        },
+        {
+          "word": "the",
+          "start_ms": 103740,
+          "end_ms": 103900
+        },
+        {
+          "word": "end",
+          "start_ms": 103900,
+          "end_ms": 104100
+        },
+        {
+          "word": "of",
+          "start_ms": 104100,
+          "end_ms": 104200
+        },
+        {
+          "word": "the",
+          "start_ms": 104200,
+          "end_ms": 104280
+        },
+        {
+          "word": "conveyor",
+          "start_ms": 104280,
+          "end_ms": 104660
+        },
+        {
+          "word": "belt",
+          "start_ms": 104660,
+          "end_ms": 104800
+        },
+        {
+          "word": "into",
+          "start_ms": 104800,
+          "end_ms": 105300
+        },
+        {
+          "word": "its",
+          "start_ms": 105300,
+          "end_ms": 105560
+        },
+        {
+          "word": "own",
+          "start_ms": 105560,
+          "end_ms": 105860
+        },
+        {
+          "word": "dedicated",
+          "start_ms": 105860,
+          "end_ms": 106300
+        },
+        {
+          "word": "chute,",
+          "start_ms": 106300,
+          "end_ms": 106880
+        },
+        {
+          "word": "while",
+          "start_ms": 107160,
+          "end_ms": 107260
+        },
+        {
+          "word": "glass",
+          "start_ms": 107260,
+          "end_ms": 107440
+        },
+        {
+          "word": "and",
+          "start_ms": 107440,
+          "end_ms": 107740
+        },
+        {
+          "word": "plastic",
+          "start_ms": 107740,
+          "end_ms": 108000
+        },
+        {
+          "word": "drop",
+          "start_ms": 108000,
+          "end_ms": 108380
+        },
+        {
+          "word": "straight",
+          "start_ms": 108380,
+          "end_ms": 108620
+        },
+        {
+          "word": "down.",
+          "start_ms": 108700,
+          "end_ms": 109020
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraph": 6,
+      "text": "Even more impressive is how machines tell dozens of plastic types apart in milliseconds.",
+      "start_ms": 109860,
+      "end_ms": 114390,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 109860,
+          "end_ms": 109980
+        },
+        {
+          "word": "more",
+          "start_ms": 109980,
+          "end_ms": 110220
+        },
+        {
+          "word": "impressive",
+          "start_ms": 110220,
+          "end_ms": 110580
+        },
+        {
+          "word": "is",
+          "start_ms": 110580,
+          "end_ms": 111140
+        },
+        {
+          "word": "how",
+          "start_ms": 111140,
+          "end_ms": 111300
+        },
+        {
+          "word": "machines",
+          "start_ms": 111300,
+          "end_ms": 111500
+        },
+        {
+          "word": "tell",
+          "start_ms": 111500,
+          "end_ms": 111900
+        },
+        {
+          "word": "dozens",
+          "start_ms": 111900,
+          "end_ms": 112240
+        },
+        {
+          "word": "of",
+          "start_ms": 112240,
+          "end_ms": 112460
+        },
+        {
+          "word": "plastic",
+          "start_ms": 112460,
+          "end_ms": 112720
+        },
+        {
+          "word": "types",
+          "start_ms": 112720,
+          "end_ms": 113160
+        },
+        {
+          "word": "apart",
+          "start_ms": 113240,
+          "end_ms": 113340
+        },
+        {
+          "word": "in",
+          "start_ms": 113340,
+          "end_ms": 113640
+        },
+        {
+          "word": "milliseconds.",
+          "start_ms": 113640,
+          "end_ms": 114390
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraph": 6,
+      "text": "Overhead near-infrared optical scanners shine invisible light onto every passing bottle, reading its unique chemical fingerprint—PET water bottles versus thicker HDPE milk jugs—and firing tiny, pinpoint bursts of compressed air that blow each plastic cleanly into the correct bin.",
+      "start_ms": 115180,
+      "end_ms": 131980,
+      "words": [
+        {
+          "word": "Overhead",
+          "start_ms": 115180,
+          "end_ms": 115400
+        },
+        {
+          "word": "near-infrared",
+          "start_ms": 115400,
+          "end_ms": 116320
+        },
+        {
+          "word": "optical",
+          "start_ms": 116320,
+          "end_ms": 116680
+        },
+        {
+          "word": "scanners",
+          "start_ms": 116700,
+          "end_ms": 117160
+        },
+        {
+          "word": "shine",
+          "start_ms": 117160,
+          "end_ms": 117580
+        },
+        {
+          "word": "invisible",
+          "start_ms": 117580,
+          "end_ms": 118060
+        },
+        {
+          "word": "light",
+          "start_ms": 118060,
+          "end_ms": 118540
+        },
+        {
+          "word": "onto",
+          "start_ms": 118540,
+          "end_ms": 118700
+        },
+        {
+          "word": "every",
+          "start_ms": 118700,
+          "end_ms": 119040
+        },
+        {
+          "word": "passing",
+          "start_ms": 119040,
+          "end_ms": 119360
+        },
+        {
+          "word": "bottle,",
+          "start_ms": 119360,
+          "end_ms": 119940
+        },
+        {
+          "word": "reading",
+          "start_ms": 120380,
+          "end_ms": 120500
+        },
+        {
+          "word": "its",
+          "start_ms": 120500,
+          "end_ms": 120740
+        },
+        {
+          "word": "unique",
+          "start_ms": 120740,
+          "end_ms": 121040
+        },
+        {
+          "word": "chemical",
+          "start_ms": 121040,
+          "end_ms": 121400
+        },
+        {
+          "word": "fingerprint—PET",
+          "start_ms": 121400,
+          "end_ms": 122820
+        },
+        {
+          "word": "water",
+          "start_ms": 122820,
+          "end_ms": 123260
+        },
+        {
+          "word": "bottles",
+          "start_ms": 123260,
+          "end_ms": 123720
+        },
+        {
+          "word": "versus",
+          "start_ms": 123720,
+          "end_ms": 124180
+        },
+        {
+          "word": "thicker",
+          "start_ms": 124180,
+          "end_ms": 124580
+        },
+        {
+          "word": "HDPE",
+          "start_ms": 124580,
+          "end_ms": 125340
+        },
+        {
+          "word": "milk",
+          "start_ms": 125340,
+          "end_ms": 125760
+        },
+        {
+          "word": "jugs—and",
+          "start_ms": 125760,
+          "end_ms": 126600
+        },
+        {
+          "word": "firing",
+          "start_ms": 126600,
+          "end_ms": 126900
+        },
+        {
+          "word": "tiny,",
+          "start_ms": 126900,
+          "end_ms": 127700
+        },
+        {
+          "word": "pinpoint",
+          "start_ms": 127860,
+          "end_ms": 128060
+        },
+        {
+          "word": "bursts",
+          "start_ms": 128060,
+          "end_ms": 128460
+        },
+        {
+          "word": "of",
+          "start_ms": 128460,
+          "end_ms": 128720
+        },
+        {
+          "word": "compressed",
+          "start_ms": 128720,
+          "end_ms": 129000
+        },
+        {
+          "word": "air",
+          "start_ms": 129020,
+          "end_ms": 129380
+        },
+        {
+          "word": "that",
+          "start_ms": 129380,
+          "end_ms": 129860
+        },
+        {
+          "word": "blow",
+          "start_ms": 129860,
+          "end_ms": 130020
+        },
+        {
+          "word": "each",
+          "start_ms": 130020,
+          "end_ms": 130320
+        },
+        {
+          "word": "plastic",
+          "start_ms": 130320,
+          "end_ms": 130600
+        },
+        {
+          "word": "cleanly",
+          "start_ms": 130600,
+          "end_ms": 131180
+        },
+        {
+          "word": "into",
+          "start_ms": 131180,
+          "end_ms": 131360
+        },
+        {
+          "word": "the",
+          "start_ms": 131360,
+          "end_ms": 131440
+        },
+        {
+          "word": "correct",
+          "start_ms": 131440,
+          "end_ms": 131640
+        },
+        {
+          "word": "bin.",
+          "start_ms": 131640,
+          "end_ms": 131980
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraph": 7,
+      "text": "Once sorted and compressed into dense, car-sized bales, raw materials travel to mills and factories: aluminium cans melt down and return to supermarket shelves as fresh cans in as little as sixty days using ninety-five percent less energy than mining new ore; clean cardboard turns back into shipping boxes; clear PET bottles are shredded into flakes to spin fleece jackets or new beverage bottles.",
+      "start_ms": 133100,
+      "end_ms": 157740,
+      "words": [
+        {
+          "word": "Once",
+          "start_ms": 133100,
+          "end_ms": 133260
+        },
+        {
+          "word": "sorted",
+          "start_ms": 133260,
+          "end_ms": 133500
+        },
+        {
+          "word": "and",
+          "start_ms": 133500,
+          "end_ms": 133720
+        },
+        {
+          "word": "compressed",
+          "start_ms": 133720,
+          "end_ms": 133980
+        },
+        {
+          "word": "into",
+          "start_ms": 133980,
+          "end_ms": 134340
+        },
+        {
+          "word": "dense,",
+          "start_ms": 134340,
+          "end_ms": 134700
+        },
+        {
+          "word": "car-sized",
+          "start_ms": 134940,
+          "end_ms": 135220
+        },
+        {
+          "word": "bales,",
+          "start_ms": 135220,
+          "end_ms": 136160
+        },
+        {
+          "word": "raw",
+          "start_ms": 136160,
+          "end_ms": 136240
+        },
+        {
+          "word": "materials",
+          "start_ms": 136240,
+          "end_ms": 136460
+        },
+        {
+          "word": "travel",
+          "start_ms": 136460,
+          "end_ms": 137000
+        },
+        {
+          "word": "to",
+          "start_ms": 137000,
+          "end_ms": 137480
+        },
+        {
+          "word": "mills",
+          "start_ms": 137480,
+          "end_ms": 137820
+        },
+        {
+          "word": "and",
+          "start_ms": 137820,
+          "end_ms": 138260
+        },
+        {
+          "word": "factories:",
+          "start_ms": 138260,
+          "end_ms": 138580
+        },
+        {
+          "word": "aluminium",
+          "start_ms": 139740,
+          "end_ms": 139760
+        },
+        {
+          "word": "cans",
+          "start_ms": 139740,
+          "end_ms": 140280
+        },
+        {
+          "word": "melt",
+          "start_ms": 140280,
+          "end_ms": 140740
+        },
+        {
+          "word": "down",
+          "start_ms": 140740,
+          "end_ms": 141080
+        },
+        {
+          "word": "and",
+          "start_ms": 141080,
+          "end_ms": 141540
+        },
+        {
+          "word": "return",
+          "start_ms": 141540,
+          "end_ms": 141840
+        },
+        {
+          "word": "to",
+          "start_ms": 141840,
+          "end_ms": 142080
+        },
+        {
+          "word": "supermarket",
+          "start_ms": 142080,
+          "end_ms": 142360
+        },
+        {
+          "word": "shelves",
+          "start_ms": 142360,
+          "end_ms": 142820
+        },
+        {
+          "word": "as",
+          "start_ms": 142820,
+          "end_ms": 143060
+        },
+        {
+          "word": "fresh",
+          "start_ms": 143060,
+          "end_ms": 143380
+        },
+        {
+          "word": "cans",
+          "start_ms": 143380,
+          "end_ms": 143780
+        },
+        {
+          "word": "in",
+          "start_ms": 143780,
+          "end_ms": 144080
+        },
+        {
+          "word": "as",
+          "start_ms": 144120,
+          "end_ms": 144220
+        },
+        {
+          "word": "little",
+          "start_ms": 144220,
+          "end_ms": 144440
+        },
+        {
+          "word": "as",
+          "start_ms": 144440,
+          "end_ms": 144680
+        },
+        {
+          "word": "sixty",
+          "start_ms": 144800,
+          "end_ms": 144920
+        },
+        {
+          "word": "days",
+          "start_ms": 144920,
+          "end_ms": 145280
+        },
+        {
+          "word": "using",
+          "start_ms": 145280,
+          "end_ms": 145940
+        },
+        {
+          "word": "ninety-five",
+          "start_ms": 145940,
+          "end_ms": 146640
+        },
+        {
+          "word": "percent",
+          "start_ms": 146640,
+          "end_ms": 146880
+        },
+        {
+          "word": "less",
+          "start_ms": 146880,
+          "end_ms": 147100
+        },
+        {
+          "word": "energy",
+          "start_ms": 147100,
+          "end_ms": 147380
+        },
+        {
+          "word": "than",
+          "start_ms": 147660,
+          "end_ms": 147760
+        },
+        {
+          "word": "mining",
+          "start_ms": 147760,
+          "end_ms": 147960
+        },
+        {
+          "word": "new",
+          "start_ms": 147960,
+          "end_ms": 148200
+        },
+        {
+          "word": "ore;",
+          "start_ms": 148200,
+          "end_ms": 149000
+        },
+        {
+          "word": "clean",
+          "start_ms": 149440,
+          "end_ms": 149540
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 149540,
+          "end_ms": 149900
+        },
+        {
+          "word": "turns",
+          "start_ms": 149900,
+          "end_ms": 150400
+        },
+        {
+          "word": "back",
+          "start_ms": 150400,
+          "end_ms": 150700
+        },
+        {
+          "word": "into",
+          "start_ms": 150700,
+          "end_ms": 150880
+        },
+        {
+          "word": "shipping",
+          "start_ms": 150880,
+          "end_ms": 151140
+        },
+        {
+          "word": "boxes;",
+          "start_ms": 151140,
+          "end_ms": 152180
+        },
+        {
+          "word": "clear",
+          "start_ms": 152360,
+          "end_ms": 152460
+        },
+        {
+          "word": "PET",
+          "start_ms": 152460,
+          "end_ms": 152780
+        },
+        {
+          "word": "bottles",
+          "start_ms": 152780,
+          "end_ms": 153380
+        },
+        {
+          "word": "are",
+          "start_ms": 153380,
+          "end_ms": 153760
+        },
+        {
+          "word": "shredded",
+          "start_ms": 153760,
+          "end_ms": 154060
+        },
+        {
+          "word": "into",
+          "start_ms": 154060,
+          "end_ms": 154300
+        },
+        {
+          "word": "flakes",
+          "start_ms": 154300,
+          "end_ms": 154580
+        },
+        {
+          "word": "to",
+          "start_ms": 155020,
+          "end_ms": 155120
+        },
+        {
+          "word": "spin",
+          "start_ms": 155120,
+          "end_ms": 155360
+        },
+        {
+          "word": "fleece",
+          "start_ms": 155360,
+          "end_ms": 155800
+        },
+        {
+          "word": "jackets",
+          "start_ms": 155980,
+          "end_ms": 156080
+        },
+        {
+          "word": "or",
+          "start_ms": 156080,
+          "end_ms": 156520
+        },
+        {
+          "word": "new",
+          "start_ms": 156520,
+          "end_ms": 156800
+        },
+        {
+          "word": "beverage",
+          "start_ms": 156800,
+          "end_ms": 157040
+        },
+        {
+          "word": "bottles.",
+          "start_ms": 157040,
+          "end_ms": 157740
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraph": 8,
+      "text": "Meanwhile, your food-waste caddy heads down a completely different path.",
+      "start_ms": 159060,
+      "end_ms": 161980,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start_ms": 159060,
+          "end_ms": 159340
+        },
+        {
+          "word": "your",
+          "start_ms": 159540,
+          "end_ms": 159560
+        },
+        {
+          "word": "food-waste",
+          "start_ms": 159560,
+          "end_ms": 160080
+        },
+        {
+          "word": "caddy",
+          "start_ms": 160080,
+          "end_ms": 160440
+        },
+        {
+          "word": "heads",
+          "start_ms": 160440,
+          "end_ms": 160780
+        },
+        {
+          "word": "down",
+          "start_ms": 160780,
+          "end_ms": 160980
+        },
+        {
+          "word": "a",
+          "start_ms": 160980,
+          "end_ms": 161100
+        },
+        {
+          "word": "completely",
+          "start_ms": 161100,
+          "end_ms": 161340
+        },
+        {
+          "word": "different",
+          "start_ms": 161340,
+          "end_ms": 161680
+        },
+        {
+          "word": "path.",
+          "start_ms": 161680,
+          "end_ms": 161980
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraph": 8,
+      "text": "At an anaerobic digestion plant, sealed steel tanks let helpful bacteria break down potato peelings, coffee grounds, and stale bread without oxygen—producing rich organic fertiliser for farms alongside methane biogas that generates electricity for local homes or powers the very collection trucks patrolling your street.",
+      "start_ms": 162740,
+      "end_ms": 182690,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 162740,
+          "end_ms": 162840
+        },
+        {
+          "word": "an",
+          "start_ms": 162840,
+          "end_ms": 162940
+        },
+        {
+          "word": "anaerobic",
+          "start_ms": 162940,
+          "end_ms": 163480
+        },
+        {
+          "word": "digestion",
+          "start_ms": 163480,
+          "end_ms": 163780
+        },
+        {
+          "word": "plant,",
+          "start_ms": 163780,
+          "end_ms": 164380
+        },
+        {
+          "word": "sealed",
+          "start_ms": 164900,
+          "end_ms": 165080
+        },
+        {
+          "word": "steel",
+          "start_ms": 165080,
+          "end_ms": 165300
+        },
+        {
+          "word": "tanks",
+          "start_ms": 165300,
+          "end_ms": 165700
+        },
+        {
+          "word": "let",
+          "start_ms": 165700,
+          "end_ms": 166060
+        },
+        {
+          "word": "helpful",
+          "start_ms": 166060,
+          "end_ms": 166360
+        },
+        {
+          "word": "bacteria",
+          "start_ms": 166360,
+          "end_ms": 166800
+        },
+        {
+          "word": "break",
+          "start_ms": 166800,
+          "end_ms": 167200
+        },
+        {
+          "word": "down",
+          "start_ms": 167200,
+          "end_ms": 167500
+        },
+        {
+          "word": "potato",
+          "start_ms": 167500,
+          "end_ms": 167860
+        },
+        {
+          "word": "peelings,",
+          "start_ms": 167980,
+          "end_ms": 168500
+        },
+        {
+          "word": "coffee",
+          "start_ms": 169000,
+          "end_ms": 169020
+        },
+        {
+          "word": "grounds,",
+          "start_ms": 169000,
+          "end_ms": 169580
+        },
+        {
+          "word": "and",
+          "start_ms": 169580,
+          "end_ms": 169620
+        },
+        {
+          "word": "stale",
+          "start_ms": 169620,
+          "end_ms": 169800
+        },
+        {
+          "word": "bread",
+          "start_ms": 169800,
+          "end_ms": 170120
+        },
+        {
+          "word": "without",
+          "start_ms": 170120,
+          "end_ms": 170580
+        },
+        {
+          "word": "oxygen—producing",
+          "start_ms": 170580,
+          "end_ms": 172280
+        },
+        {
+          "word": "rich",
+          "start_ms": 172280,
+          "end_ms": 172700
+        },
+        {
+          "word": "organic",
+          "start_ms": 172700,
+          "end_ms": 173200
+        },
+        {
+          "word": "fertiliser",
+          "start_ms": 173200,
+          "end_ms": 173880
+        },
+        {
+          "word": "for",
+          "start_ms": 173880,
+          "end_ms": 174180
+        },
+        {
+          "word": "farms",
+          "start_ms": 174180,
+          "end_ms": 174600
+        },
+        {
+          "word": "alongside",
+          "start_ms": 174600,
+          "end_ms": 175080
+        },
+        {
+          "word": "methane",
+          "start_ms": 175080,
+          "end_ms": 175600
+        },
+        {
+          "word": "biogas",
+          "start_ms": 175600,
+          "end_ms": 176460
+        },
+        {
+          "word": "that",
+          "start_ms": 176780,
+          "end_ms": 176880
+        },
+        {
+          "word": "generates",
+          "start_ms": 176880,
+          "end_ms": 177200
+        },
+        {
+          "word": "electricity",
+          "start_ms": 177200,
+          "end_ms": 177680
+        },
+        {
+          "word": "for",
+          "start_ms": 177680,
+          "end_ms": 178080
+        },
+        {
+          "word": "local",
+          "start_ms": 178080,
+          "end_ms": 178220
+        },
+        {
+          "word": "homes",
+          "start_ms": 178220,
+          "end_ms": 178680
+        },
+        {
+          "word": "or",
+          "start_ms": 178680,
+          "end_ms": 179320
+        },
+        {
+          "word": "powers",
+          "start_ms": 179320,
+          "end_ms": 179860
+        },
+        {
+          "word": "the",
+          "start_ms": 179860,
+          "end_ms": 180060
+        },
+        {
+          "word": "very",
+          "start_ms": 180060,
+          "end_ms": 180180
+        },
+        {
+          "word": "collection",
+          "start_ms": 180180,
+          "end_ms": 180420
+        },
+        {
+          "word": "trucks",
+          "start_ms": 180420,
+          "end_ms": 180840
+        },
+        {
+          "word": "patrolling",
+          "start_ms": 180840,
+          "end_ms": 181340
+        },
+        {
+          "word": "your",
+          "start_ms": 181340,
+          "end_ms": 181540
+        },
+        {
+          "word": "street.",
+          "start_ms": 181540,
+          "end_ms": 182690
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraph": 9,
+      "text": "And what about hazardous items like dead batteries, old paint tins, and expired medicines?",
+      "start_ms": 183040,
+      "end_ms": 187420,
+      "words": [
+        {
+          "word": "And",
+          "start_ms": 183040,
+          "end_ms": 183060
+        },
+        {
+          "word": "what",
+          "start_ms": 183040,
+          "end_ms": 183240
+        },
+        {
+          "word": "about",
+          "start_ms": 183240,
+          "end_ms": 183520
+        },
+        {
+          "word": "hazardous",
+          "start_ms": 183860,
+          "end_ms": 183960
+        },
+        {
+          "word": "items",
+          "start_ms": 183960,
+          "end_ms": 184380
+        },
+        {
+          "word": "like",
+          "start_ms": 184380,
+          "end_ms": 184820
+        },
+        {
+          "word": "dead",
+          "start_ms": 184820,
+          "end_ms": 185100
+        },
+        {
+          "word": "batteries,",
+          "start_ms": 185100,
+          "end_ms": 185800
+        },
+        {
+          "word": "old",
+          "start_ms": 185860,
+          "end_ms": 185940
+        },
+        {
+          "word": "paint",
+          "start_ms": 185940,
+          "end_ms": 186160
+        },
+        {
+          "word": "tins,",
+          "start_ms": 186160,
+          "end_ms": 186680
+        },
+        {
+          "word": "and",
+          "start_ms": 186680,
+          "end_ms": 186740
+        },
+        {
+          "word": "expired",
+          "start_ms": 186740,
+          "end_ms": 186980
+        },
+        {
+          "word": "medicines?",
+          "start_ms": 186980,
+          "end_ms": 187420
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "paragraph": 9,
+      "text": "Kept out of regular bins, they go to specialist facilities where toxic heavy metals like mercury, cadmium, and lithium are safely extracted rather than leaking into groundwater.",
+      "start_ms": 188460,
+      "end_ms": 198080,
+      "words": [
+        {
+          "word": "Kept",
+          "start_ms": 188460,
+          "end_ms": 188600
+        },
+        {
+          "word": "out",
+          "start_ms": 188600,
+          "end_ms": 188860
+        },
+        {
+          "word": "of",
+          "start_ms": 188860,
+          "end_ms": 188960
+        },
+        {
+          "word": "regular",
+          "start_ms": 188960,
+          "end_ms": 189120
+        },
+        {
+          "word": "bins,",
+          "start_ms": 189120,
+          "end_ms": 189520
+        },
+        {
+          "word": "they",
+          "start_ms": 189780,
+          "end_ms": 189840
+        },
+        {
+          "word": "go",
+          "start_ms": 189840,
+          "end_ms": 189960
+        },
+        {
+          "word": "to",
+          "start_ms": 189960,
+          "end_ms": 190040
+        },
+        {
+          "word": "specialist",
+          "start_ms": 190040,
+          "end_ms": 190340
+        },
+        {
+          "word": "facilities",
+          "start_ms": 190340,
+          "end_ms": 190640
+        },
+        {
+          "word": "where",
+          "start_ms": 190960,
+          "end_ms": 191660
+        },
+        {
+          "word": "toxic",
+          "start_ms": 191660,
+          "end_ms": 192000
+        },
+        {
+          "word": "heavy",
+          "start_ms": 192000,
+          "end_ms": 192280
+        },
+        {
+          "word": "metals",
+          "start_ms": 192280,
+          "end_ms": 192520
+        },
+        {
+          "word": "like",
+          "start_ms": 192520,
+          "end_ms": 192900
+        },
+        {
+          "word": "mercury,",
+          "start_ms": 192900,
+          "end_ms": 193340
+        },
+        {
+          "word": "cadmium,",
+          "start_ms": 193340,
+          "end_ms": 194460
+        },
+        {
+          "word": "and",
+          "start_ms": 194460,
+          "end_ms": 194520
+        },
+        {
+          "word": "lithium",
+          "start_ms": 194520,
+          "end_ms": 194680
+        },
+        {
+          "word": "are",
+          "start_ms": 194680,
+          "end_ms": 195300
+        },
+        {
+          "word": "safely",
+          "start_ms": 195300,
+          "end_ms": 195640
+        },
+        {
+          "word": "extracted",
+          "start_ms": 195640,
+          "end_ms": 196080
+        },
+        {
+          "word": "rather",
+          "start_ms": 196080,
+          "end_ms": 196780
+        },
+        {
+          "word": "than",
+          "start_ms": 196780,
+          "end_ms": 197080
+        },
+        {
+          "word": "leaking",
+          "start_ms": 197080,
+          "end_ms": 197340
+        },
+        {
+          "word": "into",
+          "start_ms": 197420,
+          "end_ms": 197540
+        },
+        {
+          "word": "groundwater.",
+          "start_ms": 197540,
+          "end_ms": 198080
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "paragraph": 10,
+      "text": "Yet sorting has one stubborn weak link: 'wish-cycling'—tossing an unwashed peanut-butter jar, a greasy takeaway box, or a composite foil pouch into recycling just hoping someone can save it.",
+      "start_ms": 199340,
+      "end_ms": 211140,
+      "words": [
+        {
+          "word": "Yet",
+          "start_ms": 199340,
+          "end_ms": 199440
+        },
+        {
+          "word": "sorting",
+          "start_ms": 199440,
+          "end_ms": 199640
+        },
+        {
+          "word": "has",
+          "start_ms": 199640,
+          "end_ms": 199940
+        },
+        {
+          "word": "one",
+          "start_ms": 199940,
+          "end_ms": 200220
+        },
+        {
+          "word": "stubborn",
+          "start_ms": 200220,
+          "end_ms": 200800
+        },
+        {
+          "word": "weak",
+          "start_ms": 200800,
+          "end_ms": 201220
+        },
+        {
+          "word": "link:",
+          "start_ms": 201220,
+          "end_ms": 201970
+        },
+        {
+          "word": "'wish-cycling'—tossing",
+          "start_ms": 202330,
+          "end_ms": 203680
+        },
+        {
+          "word": "an",
+          "start_ms": 203680,
+          "end_ms": 203760
+        },
+        {
+          "word": "unwashed",
+          "start_ms": 203760,
+          "end_ms": 204300
+        },
+        {
+          "word": "peanut-butter",
+          "start_ms": 204300,
+          "end_ms": 204880
+        },
+        {
+          "word": "jar,",
+          "start_ms": 204880,
+          "end_ms": 205320
+        },
+        {
+          "word": "a",
+          "start_ms": 205600,
+          "end_ms": 205700
+        },
+        {
+          "word": "greasy",
+          "start_ms": 205700,
+          "end_ms": 206040
+        },
+        {
+          "word": "takeaway",
+          "start_ms": 206040,
+          "end_ms": 206320
+        },
+        {
+          "word": "box,",
+          "start_ms": 206320,
+          "end_ms": 207040
+        },
+        {
+          "word": "or",
+          "start_ms": 207040,
+          "end_ms": 207260
+        },
+        {
+          "word": "a",
+          "start_ms": 207260,
+          "end_ms": 207380
+        },
+        {
+          "word": "composite",
+          "start_ms": 207380,
+          "end_ms": 207640
+        },
+        {
+          "word": "foil",
+          "start_ms": 207640,
+          "end_ms": 207980
+        },
+        {
+          "word": "pouch",
+          "start_ms": 208020,
+          "end_ms": 208420
+        },
+        {
+          "word": "into",
+          "start_ms": 208420,
+          "end_ms": 208640
+        },
+        {
+          "word": "recycling",
+          "start_ms": 208640,
+          "end_ms": 209020
+        },
+        {
+          "word": "just",
+          "start_ms": 209640,
+          "end_ms": 209740
+        },
+        {
+          "word": "hoping",
+          "start_ms": 209740,
+          "end_ms": 210240
+        },
+        {
+          "word": "someone",
+          "start_ms": 210240,
+          "end_ms": 210580
+        },
+        {
+          "word": "can",
+          "start_ms": 210580,
+          "end_ms": 210820
+        },
+        {
+          "word": "save",
+          "start_ms": 210920,
+          "end_ms": 211040
+        },
+        {
+          "word": "it.",
+          "start_ms": 211040,
+          "end_ms": 211140
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "paragraph": 10,
+      "text": "A single leaking jar of cooking oil can ruin an entire bale of clean paper, forcing an entire lorry-load straight to a landfill or a waste-to-energy incinerator.",
+      "start_ms": 211900,
+      "end_ms": 220620,
+      "words": [
+        {
+          "word": "A",
+          "start_ms": 211900,
+          "end_ms": 212000
+        },
+        {
+          "word": "single",
+          "start_ms": 212000,
+          "end_ms": 212220
+        },
+        {
+          "word": "leaking",
+          "start_ms": 212220,
+          "end_ms": 212660
+        },
+        {
+          "word": "jar",
+          "start_ms": 212660,
+          "end_ms": 212960
+        },
+        {
+          "word": "of",
+          "start_ms": 212960,
+          "end_ms": 213180
+        },
+        {
+          "word": "cooking",
+          "start_ms": 213180,
+          "end_ms": 213400
+        },
+        {
+          "word": "oil",
+          "start_ms": 213440,
+          "end_ms": 213720
+        },
+        {
+          "word": "can",
+          "start_ms": 213720,
+          "end_ms": 213940
+        },
+        {
+          "word": "ruin",
+          "start_ms": 213940,
+          "end_ms": 214180
+        },
+        {
+          "word": "an",
+          "start_ms": 214180,
+          "end_ms": 214360
+        },
+        {
+          "word": "entire",
+          "start_ms": 214360,
+          "end_ms": 214640
+        },
+        {
+          "word": "bale",
+          "start_ms": 214640,
+          "end_ms": 215020
+        },
+        {
+          "word": "of",
+          "start_ms": 215020,
+          "end_ms": 215140
+        },
+        {
+          "word": "clean",
+          "start_ms": 215140,
+          "end_ms": 215280
+        },
+        {
+          "word": "paper,",
+          "start_ms": 215280,
+          "end_ms": 215640
+        },
+        {
+          "word": "forcing",
+          "start_ms": 216140,
+          "end_ms": 216360
+        },
+        {
+          "word": "an",
+          "start_ms": 216360,
+          "end_ms": 216560
+        },
+        {
+          "word": "entire",
+          "start_ms": 216560,
+          "end_ms": 216780
+        },
+        {
+          "word": "lorry-load",
+          "start_ms": 216780,
+          "end_ms": 217400
+        },
+        {
+          "word": "straight",
+          "start_ms": 217400,
+          "end_ms": 217880
+        },
+        {
+          "word": "to",
+          "start_ms": 217880,
+          "end_ms": 218120
+        },
+        {
+          "word": "a",
+          "start_ms": 218120,
+          "end_ms": 218200
+        },
+        {
+          "word": "landfill",
+          "start_ms": 218200,
+          "end_ms": 218440
+        },
+        {
+          "word": "or",
+          "start_ms": 218440,
+          "end_ms": 219180
+        },
+        {
+          "word": "a",
+          "start_ms": 219180,
+          "end_ms": 219380
+        },
+        {
+          "word": "waste-to-energy",
+          "start_ms": 219380,
+          "end_ms": 220020
+        },
+        {
+          "word": "incinerator.",
+          "start_ms": 220020,
+          "end_ms": 220620
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "paragraph": 11,
+      "text": "Glass follows its own remarkably durable loop.",
+      "start_ms": 221820,
+      "end_ms": 224120,
+      "words": [
+        {
+          "word": "Glass",
+          "start_ms": 221820,
+          "end_ms": 221840
+        },
+        {
+          "word": "follows",
+          "start_ms": 221820,
+          "end_ms": 222380
+        },
+        {
+          "word": "its",
+          "start_ms": 222380,
+          "end_ms": 222620
+        },
+        {
+          "word": "own",
+          "start_ms": 222720,
+          "end_ms": 222900
+        },
+        {
+          "word": "remarkably",
+          "start_ms": 222900,
+          "end_ms": 223300
+        },
+        {
+          "word": "durable",
+          "start_ms": 223300,
+          "end_ms": 223840
+        },
+        {
+          "word": "loop.",
+          "start_ms": 223840,
+          "end_ms": 224120
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "paragraph": 11,
+      "text": "At glass-processing plants, crushed fragments called cullet are sorted by colour—clear, green, and amber—using optical cameras similar to plastic sorters, then melted down in blazing furnaces at over fourteen hundred degrees Celsius.",
+      "start_ms": 224900,
+      "end_ms": 238380,
+      "words": [
+        {
+          "word": "At",
+          "start_ms": 224900,
+          "end_ms": 224920
+        },
+        {
+          "word": "glass-processing",
+          "start_ms": 224900,
+          "end_ms": 225580
+        },
+        {
+          "word": "plants,",
+          "start_ms": 225580,
+          "end_ms": 226080
+        },
+        {
+          "word": "crushed",
+          "start_ms": 226380,
+          "end_ms": 226440
+        },
+        {
+          "word": "fragments",
+          "start_ms": 226440,
+          "end_ms": 226920
+        },
+        {
+          "word": "called",
+          "start_ms": 227280,
+          "end_ms": 227380
+        },
+        {
+          "word": "cullet",
+          "start_ms": 227380,
+          "end_ms": 227900
+        },
+        {
+          "word": "are",
+          "start_ms": 228260,
+          "end_ms": 228360
+        },
+        {
+          "word": "sorted",
+          "start_ms": 228360,
+          "end_ms": 228580
+        },
+        {
+          "word": "by",
+          "start_ms": 228580,
+          "end_ms": 228840
+        },
+        {
+          "word": "colour—clear,",
+          "start_ms": 228840,
+          "end_ms": 229490
+        },
+        {
+          "word": "green,",
+          "start_ms": 229980,
+          "end_ms": 230220
+        },
+        {
+          "word": "and",
+          "start_ms": 230320,
+          "end_ms": 230360
+        },
+        {
+          "word": "amber—using",
+          "start_ms": 230460,
+          "end_ms": 231280
+        },
+        {
+          "word": "optical",
+          "start_ms": 231280,
+          "end_ms": 231600
+        },
+        {
+          "word": "cameras",
+          "start_ms": 231600,
+          "end_ms": 232120
+        },
+        {
+          "word": "similar",
+          "start_ms": 232120,
+          "end_ms": 232540
+        },
+        {
+          "word": "to",
+          "start_ms": 232540,
+          "end_ms": 232760
+        },
+        {
+          "word": "plastic",
+          "start_ms": 232760,
+          "end_ms": 233000
+        },
+        {
+          "word": "sorters,",
+          "start_ms": 233000,
+          "end_ms": 233100
+        },
+        {
+          "word": "then",
+          "start_ms": 233880,
+          "end_ms": 233980
+        },
+        {
+          "word": "melted",
+          "start_ms": 233980,
+          "end_ms": 234260
+        },
+        {
+          "word": "down",
+          "start_ms": 234260,
+          "end_ms": 234560
+        },
+        {
+          "word": "in",
+          "start_ms": 234560,
+          "end_ms": 234780
+        },
+        {
+          "word": "blazing",
+          "start_ms": 234780,
+          "end_ms": 235160
+        },
+        {
+          "word": "furnaces",
+          "start_ms": 235160,
+          "end_ms": 235700
+        },
+        {
+          "word": "at",
+          "start_ms": 235700,
+          "end_ms": 235980
+        },
+        {
+          "word": "over",
+          "start_ms": 235980,
+          "end_ms": 236180
+        },
+        {
+          "word": "fourteen",
+          "start_ms": 236180,
+          "end_ms": 236580
+        },
+        {
+          "word": "hundred",
+          "start_ms": 236580,
+          "end_ms": 237120
+        },
+        {
+          "word": "degrees",
+          "start_ms": 237120,
+          "end_ms": 237380
+        },
+        {
+          "word": "Celsius.",
+          "start_ms": 237380,
+          "end_ms": 238380
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "paragraph": 11,
+      "text": "Unlike paper fibres, which shorten and weaken slightly after five to seven recycling rounds, glass and aluminium can be melted and remade almost indefinitely without losing quality.",
+      "start_ms": 238860,
+      "end_ms": 249020,
+      "words": [
+        {
+          "word": "Unlike",
+          "start_ms": 238860,
+          "end_ms": 238880
+        },
+        {
+          "word": "paper",
+          "start_ms": 238860,
+          "end_ms": 239140
+        },
+        {
+          "word": "fibres,",
+          "start_ms": 239140,
+          "end_ms": 239840
+        },
+        {
+          "word": "which",
+          "start_ms": 239880,
+          "end_ms": 239940
+        },
+        {
+          "word": "shorten",
+          "start_ms": 239940,
+          "end_ms": 240260
+        },
+        {
+          "word": "and",
+          "start_ms": 240260,
+          "end_ms": 240600
+        },
+        {
+          "word": "weaken",
+          "start_ms": 240600,
+          "end_ms": 240880
+        },
+        {
+          "word": "slightly",
+          "start_ms": 240880,
+          "end_ms": 241380
+        },
+        {
+          "word": "after",
+          "start_ms": 241380,
+          "end_ms": 241820
+        },
+        {
+          "word": "five",
+          "start_ms": 241820,
+          "end_ms": 242260
+        },
+        {
+          "word": "to",
+          "start_ms": 242300,
+          "end_ms": 242400
+        },
+        {
+          "word": "seven",
+          "start_ms": 242400,
+          "end_ms": 242640
+        },
+        {
+          "word": "recycling",
+          "start_ms": 242640,
+          "end_ms": 242880
+        },
+        {
+          "word": "rounds,",
+          "start_ms": 242880,
+          "end_ms": 243600
+        },
+        {
+          "word": "glass",
+          "start_ms": 244000,
+          "end_ms": 244160
+        },
+        {
+          "word": "and",
+          "start_ms": 244160,
+          "end_ms": 244400
+        },
+        {
+          "word": "aluminium",
+          "start_ms": 244400,
+          "end_ms": 244740
+        },
+        {
+          "word": "can",
+          "start_ms": 244740,
+          "end_ms": 245340
+        },
+        {
+          "word": "be",
+          "start_ms": 245340,
+          "end_ms": 245480
+        },
+        {
+          "word": "melted",
+          "start_ms": 245480,
+          "end_ms": 245840
+        },
+        {
+          "word": "and",
+          "start_ms": 245840,
+          "end_ms": 246060
+        },
+        {
+          "word": "remade",
+          "start_ms": 246060,
+          "end_ms": 246460
+        },
+        {
+          "word": "almost",
+          "start_ms": 246460,
+          "end_ms": 246860
+        },
+        {
+          "word": "indefinitely",
+          "start_ms": 246860,
+          "end_ms": 247220
+        },
+        {
+          "word": "without",
+          "start_ms": 247220,
+          "end_ms": 248100
+        },
+        {
+          "word": "losing",
+          "start_ms": 248100,
+          "end_ms": 248520
+        },
+        {
+          "word": "quality.",
+          "start_ms": 248520,
+          "end_ms": 249020
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "paragraph": 12,
+      "text": "Even residual general rubbish—the items left in the black bin that genuinely cannot be recycled—rarely goes straight into an open pit anymore in modern cities.",
+      "start_ms": 249780,
+      "end_ms": 258660,
+      "words": [
+        {
+          "word": "Even",
+          "start_ms": 249780,
+          "end_ms": 250040
+        },
+        {
+          "word": "residual",
+          "start_ms": 250040,
+          "end_ms": 250460
+        },
+        {
+          "word": "general",
+          "start_ms": 250460,
+          "end_ms": 250920
+        },
+        {
+          "word": "rubbish—the",
+          "start_ms": 250920,
+          "end_ms": 251880
+        },
+        {
+          "word": "items",
+          "start_ms": 251880,
+          "end_ms": 252060
+        },
+        {
+          "word": "left",
+          "start_ms": 252160,
+          "end_ms": 252380
+        },
+        {
+          "word": "in",
+          "start_ms": 252380,
+          "end_ms": 252620
+        },
+        {
+          "word": "the",
+          "start_ms": 252620,
+          "end_ms": 252680
+        },
+        {
+          "word": "black",
+          "start_ms": 252680,
+          "end_ms": 252860
+        },
+        {
+          "word": "bin",
+          "start_ms": 252860,
+          "end_ms": 253100
+        },
+        {
+          "word": "that",
+          "start_ms": 253100,
+          "end_ms": 253280
+        },
+        {
+          "word": "genuinely",
+          "start_ms": 253280,
+          "end_ms": 253800
+        },
+        {
+          "word": "cannot",
+          "start_ms": 253800,
+          "end_ms": 254280
+        },
+        {
+          "word": "be",
+          "start_ms": 254280,
+          "end_ms": 254580
+        },
+        {
+          "word": "recycled—rarely",
+          "start_ms": 254580,
+          "end_ms": 256060
+        },
+        {
+          "word": "goes",
+          "start_ms": 256060,
+          "end_ms": 256200
+        },
+        {
+          "word": "straight",
+          "start_ms": 256200,
+          "end_ms": 256540
+        },
+        {
+          "word": "into",
+          "start_ms": 256540,
+          "end_ms": 256820
+        },
+        {
+          "word": "an",
+          "start_ms": 256820,
+          "end_ms": 256940
+        },
+        {
+          "word": "open",
+          "start_ms": 256940,
+          "end_ms": 257140
+        },
+        {
+          "word": "pit",
+          "start_ms": 257140,
+          "end_ms": 257480
+        },
+        {
+          "word": "anymore",
+          "start_ms": 257480,
+          "end_ms": 257780
+        },
+        {
+          "word": "in",
+          "start_ms": 257780,
+          "end_ms": 258060
+        },
+        {
+          "word": "modern",
+          "start_ms": 258060,
+          "end_ms": 258200
+        },
+        {
+          "word": "cities.",
+          "start_ms": 258200,
+          "end_ms": 258660
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "paragraph": 12,
+      "text": "Many municipalities route it to waste-to-energy plants, where high-temperature combustion boils water to spin steam turbines for the local power grid while multi-stage chemical scrubbers trap ash and flue gases before anything leaves the chimney.",
+      "start_ms": 259440,
+      "end_ms": 274260,
+      "words": [
+        {
+          "word": "Many",
+          "start_ms": 259440,
+          "end_ms": 259640
+        },
+        {
+          "word": "municipalities",
+          "start_ms": 259640,
+          "end_ms": 260200
+        },
+        {
+          "word": "route",
+          "start_ms": 260200,
+          "end_ms": 260720
+        },
+        {
+          "word": "it",
+          "start_ms": 260720,
+          "end_ms": 260920
+        },
+        {
+          "word": "to",
+          "start_ms": 260920,
+          "end_ms": 261080
+        },
+        {
+          "word": "waste-to-energy",
+          "start_ms": 261080,
+          "end_ms": 261820
+        },
+        {
+          "word": "plants,",
+          "start_ms": 261820,
+          "end_ms": 262260
+        },
+        {
+          "word": "where",
+          "start_ms": 262800,
+          "end_ms": 262820
+        },
+        {
+          "word": "high-temperature",
+          "start_ms": 262820,
+          "end_ms": 263420
+        },
+        {
+          "word": "combustion",
+          "start_ms": 263420,
+          "end_ms": 263760
+        },
+        {
+          "word": "boils",
+          "start_ms": 263760,
+          "end_ms": 264360
+        },
+        {
+          "word": "water",
+          "start_ms": 264360,
+          "end_ms": 264920
+        },
+        {
+          "word": "to",
+          "start_ms": 264920,
+          "end_ms": 265280
+        },
+        {
+          "word": "spin",
+          "start_ms": 265280,
+          "end_ms": 265580
+        },
+        {
+          "word": "steam",
+          "start_ms": 265580,
+          "end_ms": 266060
+        },
+        {
+          "word": "turbines",
+          "start_ms": 266060,
+          "end_ms": 266480
+        },
+        {
+          "word": "for",
+          "start_ms": 266860,
+          "end_ms": 266960
+        },
+        {
+          "word": "the",
+          "start_ms": 266960,
+          "end_ms": 267060
+        },
+        {
+          "word": "local",
+          "start_ms": 267060,
+          "end_ms": 267240
+        },
+        {
+          "word": "power",
+          "start_ms": 267240,
+          "end_ms": 267480
+        },
+        {
+          "word": "grid",
+          "start_ms": 267480,
+          "end_ms": 267840
+        },
+        {
+          "word": "while",
+          "start_ms": 267840,
+          "end_ms": 268520
+        },
+        {
+          "word": "multi-stage",
+          "start_ms": 268520,
+          "end_ms": 269220
+        },
+        {
+          "word": "chemical",
+          "start_ms": 269220,
+          "end_ms": 269580
+        },
+        {
+          "word": "scrubbers",
+          "start_ms": 269580,
+          "end_ms": 270380
+        },
+        {
+          "word": "trap",
+          "start_ms": 270380,
+          "end_ms": 270800
+        },
+        {
+          "word": "ash",
+          "start_ms": 270800,
+          "end_ms": 271200
+        },
+        {
+          "word": "and",
+          "start_ms": 271200,
+          "end_ms": 271540
+        },
+        {
+          "word": "flue",
+          "start_ms": 271540,
+          "end_ms": 271860
+        },
+        {
+          "word": "gases",
+          "start_ms": 271860,
+          "end_ms": 272140
+        },
+        {
+          "word": "before",
+          "start_ms": 272140,
+          "end_ms": 272720
+        },
+        {
+          "word": "anything",
+          "start_ms": 272720,
+          "end_ms": 273480
+        },
+        {
+          "word": "leaves",
+          "start_ms": 273480,
+          "end_ms": 273860
+        },
+        {
+          "word": "the",
+          "start_ms": 273860,
+          "end_ms": 274040
+        },
+        {
+          "word": "chimney.",
+          "start_ms": 274040,
+          "end_ms": 274260
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "paragraph": 13,
+      "text": "That is why the most powerful piece of recycling technology is not an infrared scanner or a spinning magnet—it is the three seconds you spend at your kitchen sink rinsing a bottle and checking what truly belongs in each bin.",
+      "start_ms": 275200,
+      "end_ms": 288410,
+      "words": [
+        {
+          "word": "That",
+          "start_ms": 275200,
+          "end_ms": 275460
+        },
+        {
+          "word": "is",
+          "start_ms": 275460,
+          "end_ms": 275640
+        },
+        {
+          "word": "why",
+          "start_ms": 275640,
+          "end_ms": 275840
+        },
+        {
+          "word": "the",
+          "start_ms": 275840,
+          "end_ms": 276020
+        },
+        {
+          "word": "most",
+          "start_ms": 276020,
+          "end_ms": 276160
+        },
+        {
+          "word": "powerful",
+          "start_ms": 276160,
+          "end_ms": 276600
+        },
+        {
+          "word": "piece",
+          "start_ms": 276600,
+          "end_ms": 277000
+        },
+        {
+          "word": "of",
+          "start_ms": 277000,
+          "end_ms": 277160
+        },
+        {
+          "word": "recycling",
+          "start_ms": 277160,
+          "end_ms": 277280
+        },
+        {
+          "word": "technology",
+          "start_ms": 277280,
+          "end_ms": 277780
+        },
+        {
+          "word": "is",
+          "start_ms": 278040,
+          "end_ms": 278780
+        },
+        {
+          "word": "not",
+          "start_ms": 278780,
+          "end_ms": 279020
+        },
+        {
+          "word": "an",
+          "start_ms": 279020,
+          "end_ms": 279200
+        },
+        {
+          "word": "infrared",
+          "start_ms": 279200,
+          "end_ms": 279520
+        },
+        {
+          "word": "scanner",
+          "start_ms": 279520,
+          "end_ms": 279980
+        },
+        {
+          "word": "or",
+          "start_ms": 279980,
+          "end_ms": 280520
+        },
+        {
+          "word": "a",
+          "start_ms": 280520,
+          "end_ms": 280640
+        },
+        {
+          "word": "spinning",
+          "start_ms": 280640,
+          "end_ms": 280940
+        },
+        {
+          "word": "magnet—it",
+          "start_ms": 281040,
+          "end_ms": 281840
+        },
+        {
+          "word": "is",
+          "start_ms": 282140,
+          "end_ms": 282240
+        },
+        {
+          "word": "the",
+          "start_ms": 282240,
+          "end_ms": 282400
+        },
+        {
+          "word": "three",
+          "start_ms": 282400,
+          "end_ms": 282680
+        },
+        {
+          "word": "seconds",
+          "start_ms": 282680,
+          "end_ms": 283100
+        },
+        {
+          "word": "you",
+          "start_ms": 283100,
+          "end_ms": 283400
+        },
+        {
+          "word": "spend",
+          "start_ms": 283400,
+          "end_ms": 283680
+        },
+        {
+          "word": "at",
+          "start_ms": 283680,
+          "end_ms": 283840
+        },
+        {
+          "word": "your",
+          "start_ms": 283840,
+          "end_ms": 283960
+        },
+        {
+          "word": "kitchen",
+          "start_ms": 283960,
+          "end_ms": 284140
+        },
+        {
+          "word": "sink",
+          "start_ms": 284140,
+          "end_ms": 284540
+        },
+        {
+          "word": "rinsing",
+          "start_ms": 284540,
+          "end_ms": 285240
+        },
+        {
+          "word": "a",
+          "start_ms": 285360,
+          "end_ms": 285440
+        },
+        {
+          "word": "bottle",
+          "start_ms": 285440,
+          "end_ms": 285740
+        },
+        {
+          "word": "and",
+          "start_ms": 285740,
+          "end_ms": 286000
+        },
+        {
+          "word": "checking",
+          "start_ms": 286000,
+          "end_ms": 286200
+        },
+        {
+          "word": "what",
+          "start_ms": 286200,
+          "end_ms": 286460
+        },
+        {
+          "word": "truly",
+          "start_ms": 286460,
+          "end_ms": 286880
+        },
+        {
+          "word": "belongs",
+          "start_ms": 286880,
+          "end_ms": 287380
+        },
+        {
+          "word": "in",
+          "start_ms": 287380,
+          "end_ms": 287620
+        },
+        {
+          "word": "each",
+          "start_ms": 287620,
+          "end_ms": 287760
+        },
+        {
+          "word": "bin.",
+          "start_ms": 287760,
+          "end_ms": 288410
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "paragraph": 13,
+      "text": "Clean sorting turns yesterday's rubbish into tomorrow's raw material.",
+      "start_ms": 288960,
+      "end_ms": 292380,
+      "words": [
+        {
+          "word": "Clean",
+          "start_ms": 288960,
+          "end_ms": 288980
+        },
+        {
+          "word": "sorting",
+          "start_ms": 288960,
+          "end_ms": 289300
+        },
+        {
+          "word": "turns",
+          "start_ms": 289300,
+          "end_ms": 289800
+        },
+        {
+          "word": "yesterday's",
+          "start_ms": 289800,
+          "end_ms": 290420
+        },
+        {
+          "word": "rubbish",
+          "start_ms": 290420,
+          "end_ms": 290620
+        },
+        {
+          "word": "into",
+          "start_ms": 290620,
+          "end_ms": 291180
+        },
+        {
+          "word": "tomorrow's",
+          "start_ms": 291180,
+          "end_ms": 291760
+        },
+        {
+          "word": "raw",
+          "start_ms": 291760,
+          "end_ms": 291880
+        },
+        {
+          "word": "material.",
+          "start_ms": 291880,
+          "end_ms": 292380
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "paragraph": 13,
+      "text": "Every clean bottle, flattened cardboard box, and rinsed tin is a small vote for a quieter, less wasteful city—one that keeps raw resources circulating instead of burying them forever.",
+      "start_ms": 293160,
+      "end_ms": 304280,
+      "words": [
+        {
+          "word": "Every",
+          "start_ms": 293160,
+          "end_ms": 293320
+        },
+        {
+          "word": "clean",
+          "start_ms": 293320,
+          "end_ms": 293600
+        },
+        {
+          "word": "bottle,",
+          "start_ms": 293600,
+          "end_ms": 294260
+        },
+        {
+          "word": "flattened",
+          "start_ms": 294480,
+          "end_ms": 294640
+        },
+        {
+          "word": "cardboard",
+          "start_ms": 294640,
+          "end_ms": 294920
+        },
+        {
+          "word": "box,",
+          "start_ms": 294920,
+          "end_ms": 295620
+        },
+        {
+          "word": "and",
+          "start_ms": 295680,
+          "end_ms": 295700
+        },
+        {
+          "word": "rinsed",
+          "start_ms": 295700,
+          "end_ms": 296120
+        },
+        {
+          "word": "tin",
+          "start_ms": 296140,
+          "end_ms": 296240
+        },
+        {
+          "word": "is",
+          "start_ms": 296240,
+          "end_ms": 296780
+        },
+        {
+          "word": "a",
+          "start_ms": 296780,
+          "end_ms": 296920
+        },
+        {
+          "word": "small",
+          "start_ms": 296920,
+          "end_ms": 297120
+        },
+        {
+          "word": "vote",
+          "start_ms": 297120,
+          "end_ms": 297400
+        },
+        {
+          "word": "for",
+          "start_ms": 297400,
+          "end_ms": 297680
+        },
+        {
+          "word": "a",
+          "start_ms": 297680,
+          "end_ms": 297780
+        },
+        {
+          "word": "quieter,",
+          "start_ms": 297780,
+          "end_ms": 298480
+        },
+        {
+          "word": "less",
+          "start_ms": 298960,
+          "end_ms": 298980
+        },
+        {
+          "word": "wasteful",
+          "start_ms": 298960,
+          "end_ms": 299160
+        },
+        {
+          "word": "city—one",
+          "start_ms": 299160,
+          "end_ms": 300320
+        },
+        {
+          "word": "that",
+          "start_ms": 300320,
+          "end_ms": 300500
+        },
+        {
+          "word": "keeps",
+          "start_ms": 300500,
+          "end_ms": 300740
+        },
+        {
+          "word": "raw",
+          "start_ms": 300740,
+          "end_ms": 301040
+        },
+        {
+          "word": "resources",
+          "start_ms": 301040,
+          "end_ms": 301640
+        },
+        {
+          "word": "circulating",
+          "start_ms": 301640,
+          "end_ms": 302180
+        },
+        {
+          "word": "instead",
+          "start_ms": 302180,
+          "end_ms": 303180
+        },
+        {
+          "word": "of",
+          "start_ms": 303180,
+          "end_ms": 303440
+        },
+        {
+          "word": "burying",
+          "start_ms": 303560,
+          "end_ms": 303740
+        },
+        {
+          "word": "them",
+          "start_ms": 303740,
+          "end_ms": 303920
+        },
+        {
+          "word": "forever.",
+          "start_ms": 303920,
+          "end_ms": 304280
+        }
+      ]
+    }
+  ]
+}
