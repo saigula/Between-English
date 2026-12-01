@@ -1,8 +1,12 @@
 # Between Listening 1.1 · 内容与音频来源
 
-## 126 篇双语稿与合成朗读
+## 当前 270 篇双语稿与合成朗读
 
-应用当前收录 126 篇，每个分类 14 篇，合计约 9 小时 7 分钟。完整篇目和原始素材见[九类稿件总目录](../assets/九大分类内容创作规范/第一版270篇文章源文件/README.md)。
+九个板块各 30 篇。英文、中文和字幕来自当前稿件与这批音频的时间轴。正文和译文署名为句间 Between English。朗读由 Google Gemini TTS 在制作阶段生成，逐篇声线、署名、许可来源和地区备注见 `data/sources.json`。应用使用离线文件播放。正式发行前须按地区核实合成语音再分发条款。
+
+## 126 篇历史版本
+
+上一批入库 126 篇，每个分类 14 篇，合计约 9 小时 7 分钟。完整篇目和原始素材见[九类稿件总目录](../assets/九大分类内容创作规范/第一版270篇文章源文件/README.md)。
 
 - 英文正文逐字取自各篇 `en-narration.txt`（标题行只用于朗读，不作为段落）；逐段中文取自 `中英对照.md`。简介取自制作说明的「独特钩子」，概览取自「听完能复述的一句话」。
 - 首批九篇的分段大意与背诵选段见 `pipeline/new-nine-editorial.json`。新增篇目采用制作说明的段落范围、复述建议和语境词组，需补充分段的篇目见 `pipeline/listening-sections.json`。c04-19 第一段另有四条词语语境注释。这些内容供听读和背诵使用，尚待教学效果验证。
@@ -39,3 +43,29 @@
 - `data/learning-editorial.json` 保存伴听提示、背诵选段、解释及原文依据。词语语境按段落、引文与词的位置匹配。离线词典的通用释义与具体语境分开保存。
 - `data/timings.json` 保存段落、分组与句级范围，并与正文及音频 SHA-256 绑定。每个可播放范围保存复核状态、版本与范围哈希。只有实际耳听确认首尾词完整后，审核者才能填写姓名、时间和确认值。
 - 素材来源、合成语音说明、许可待确认事项及发行地区备注见 `data/sources.json`。ECDICT 许可和署名见 [`docs/licenses/ECDICT.txt`](licenses/ECDICT.txt)。
+
+## 网页书架封面
+
+封面由句间项目使用内置 ImageGen 生成，并压缩为 `assets/art/library-cover.webp`。它用于书架页装饰，离线包内附带散列命名的 WebP。
+
+**生成提示词**
+
+```text
+Use case: photorealistic-natural. Original editorial still-life photograph for the reading-library header of a literary English listening app. Landscape, designed for a wide shallow 2.4:1 crop through the center. A single open, lightly aged cream-page book sits at a diagonal in the right half of a pale warm limestone writing table. A narrow muted vermilion cloth bookmark crosses the gutter. A modest glazed celadon tea cup is partly in frame behind the book and an ink-black pen lies parallel to the lower page edge. Quiet dark leaf shadows from daylight, fine material textures and high-end book-jacket photography. Use muted bamboo green, warm ivory, charcoal and a restrained touch of red. Allow some plain warm tabletop on the left for a gentle fade into an adjacent ivory layout. Keep all significant objects in the center height band. No readable letters, logo, extra text, hands, screens, framing border or graphic overlay.
+```
+
+## 网页场景背景
+
+浅色主题使用 `assets/art/maple-mist.webp`「雾水红叶」，深色主题使用 `assets/art/rain-window.webp`「雨窗茶席」。两幅图由句间项目使用内置 ImageGen 原创生成，参考用户提供的红叶雾水和静室暖光构图。素材用于句间界面装饰，随本地资源包分发，发行地区的生成内容适用条件以当地规则为准。
+
+### 雾水红叶
+
+```text
+Create one original wide landscape (16:9 or wider) premium still image for the light mode of a Chinese bilingual literature reading website, full-bleed quiet atmospheric web backdrop. Style: original fine-art large-format landscape photograph with soft silver-gelatin grain, tactile organic detail and Chinese ink-painting restraint. View across a tranquil dark celadon pond at first light; a single mature Japanese maple branch drifts diagonally in from the upper right, with softly lit burnt vermilion and persimmon leaves and transparent dewdrops in small clustered groups; their reflected color subtly ripples in blue-green water. Held layers of drifting ivory mist, near water warm ash-green, barely visible distant stone banks fading to fog. A couple of fallen leaves under the right branch on the water only. Put recognizable high-fidelity leaves and graceful dark branch silhouettes in the rightmost 40% and favor organic asymmetry. On the leftmost 55% low-detail softly illuminated ivory and celadon fog and open water with no obvious ridge, an elegant natural negative space. Edge to edge scenery, contemporary editorial art direction, richer values at the far right from deep pale jade into antique-teal reflections and cinnabar, smooth ambient midtones, as if printed on handmade fiber paper. Colors evoke a Chinese literary journal, restrained and fresh. Quiet, realistic, gently atmospheric, no hard digital texture, no artificial lens flare. Do not show a website, interface, frame, typography, signature, logo, person, furniture, or architecture.
+```
+
+### 雨窗茶席
+
+```text
+Create one original wide landscape (16:9 or wider) premium fine-art editorial photograph for the dark mode of a Chinese bilingual literature reading website, full-bleed nighttime atmospheric web backdrop. A secluded warm tea desk with a single charcoal celadon teacup on a dark wood ledge beside rain-streaked old wavy-glass window, tactile hand-finished bronze, outside a few copper orange and translucent persimmon maple leaves hang in soft focus from a lateral branch. Natural cinematic side light from a single round amber paper lantern outside the pane, a faint luminous patch and long streaks of raindrops to the right. Expansive charcoal-ink negative space across the left half, fading into sepia and deep tobacco wood with rich but very soft midtones so desktop UI text can occupy the left. Compose the detailed teacup near the lower right and organically silhouetted tiny maple clusters at upper right, both entirely in the rightmost 38 percent of the image. Keep the surrounding lower/right texture fine and understated; nostalgic intimate low light, subdued amber in the glass, umber, black plum wood, deep soot brown with cool charcoal contrast, no purple, no neon, no glossy plastic. Photograph and organic material textures, fine silver-grain tonal finish, side light that softly moves from shadow into atmosphere without blowout. Only the quiet interior moment, no other props, no people, no books, no writing, no words, no illustration of a user interface, no borders, no logos or watermark.
+```

@@ -13,21 +13,20 @@ shared → shared only
 domain → domain only
 ```
 
-`infrastructure/catalog.js` 还读取构建生成的 `build/content-manifest.json`；这是唯一允许的生成清单依赖。清单只包含目录元数据、段落总数、入口预览摘录及资源地址。架构检查递归检查静态导入、重新导出与动态导入，拒绝表达式导入路径，并验证模块可达、无循环。领域层不访问浏览器、存储或系统时钟；事件时间由应用层明确传入。
+`infrastructure/catalog.js` 还读取构建生成的 `build/content-manifest.json`（打包时由 `tools/bundle.mjs` 紧凑编码以控制首屏体积）；这是唯一允许的生成清单依赖。清单只包含目录元数据、段落总数、入口预览摘录及资源地址。架构检查（`tools/check-architecture.mjs`）递归检查静态导入、重新导出与动态导入，拒绝表达式导入路径，验证模块可达、无循环，并静态校验所有视图 `data-action` 均有对应处理器。入口 HTML（`src/app/document.html`）配置了严格的离线 Content-Security-Policy（CSP）。领域层不访问浏览器、存储或系统时钟；事件时间由应用层明确传入。
 
-- `app/bootstrap.js`：组合数据、路由、播放器与视图，集中处理用户动作。全局点击委托，不在页面重绘时重复注册监听器。
-- `app/router.js`：纯 hash 路由解析，支持离线文件、前进后退、目录列表／封面视图、我的学习分类，以及合法篇目和段落深链。`paragraph` 返回原文、`passage` 返回输出练习，复习入口明确携带 `review=yes`；未知页面有返回入口。
-- `app/shell.js`：导航、常驻播放器、备份确认对话框与状态反馈。
-- `app/dock.js`：唯一播放器节点的位置、收起成小像、拖动、页脚让位与音量显示（2026-10-25 从 bootstrap 拆出）；播放本身仍由 `infrastructure/player.js` 负责。
-- `domain/session.js`：状态结构、边界校验、旧版迁移、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键、原文语境定位与个人语境生词增删；`domain/library.js`：目录筛选、实际继续记录和少量保存来源去重，不推断用户能力或复习到期。
-- `infrastructure/player.js`：唯一 HTMLAudioElement 实例；跨页保留播放，切篇暂停并保存，错误反馈和定期进度保存。片段播放复用同一实例，到结尾停止或只重复当前范围；整篇循环与片段重复分开，清除范围或切章时取消旧片段状态。
-- `infrastructure/storage.js`：原生 localStorage、写入冲突检测、配额失败处理、导出下载。损坏记录进入只读保护；不会清理浏览器全站数据。
-- `infrastructure/catalog.js`：目录、音频、主视觉的唯一接入点；按篇加载原文、时间轴、编辑语境注释和教学片段，按需加载词典。请求去重并在成功后复用，失败清除缓存，允许重新读取。加载时校验篇目 ID、段落总数、分组覆盖、时间范围、来源版本、逐片段复核记录、编辑引句／答案依据和词典结构；只合并明确的正文、时间轴和编辑字段，不覆盖目录资源路径。
-- `features/welcome`：独立入口（书斋／途中两扇门与方法预览）；进入前不创建学习记录。
-- `features/commute`：途中板块与分段播放器视图；`domain/commute.js` 纯函数切分片段与计算下一步；`app/commute.js` 在唯一播放器上驱动「重复—留白—下一段」，留白计时器是它唯一的计时器。
-- `features/library`：轻量声音馆、独立完整目录与篇目详情；其 `motion.js` 只控制手动推荐轮播和焦点，不启动音频或写存储，由 app 挂载并清理。编辑推荐与分类在纯 domain/library 中声明，现有筛选函数计算计数与目录结果。`room`：先听／读懂／再听／试着用；`notebook`：统一的生词、摘录、手记、首次／当前尝试与来源返回；`about`：方法、来源、备份与色谱。功能模块不互相导入，由 app 组合共用状态与播放器。
-- `shared/ui.js`：统一转义、时间格式和按钮／链接、SVG 图标、文本框、卡片、弹窗、导航片段。用户文本进入 HTML 必须转义。`shared/english.js` 只渲染连续英文词 span，以及应用层注入的当前语境／个人选义；不读取存储、不决定收藏或词义，不使用全局词典 `short` 推断本句释义。选词模式的 role、单一 Tab 入口、方向键和面板交互由 app 管理。
-- `styles/tokens.css`：传统色、语义变量与两境配色；`base.css`：共享控件；`shell.css`：页眉、板块切换、页脚与进入板块的过渡；`home.css`：入口；`hub.css`：书斋；`catalog.css`：全部音频与篇目；`archive.css`：我的学习、关于与色谱；`commute.css`：途中；`study.css`：单主滚动工作区、查词面板和播放器；`mobile.css`：手机竖屏专用排版（听读室贴底播放条、三乘三书橱、单渡口江面、歌词式行舟播放页、竖屏页脚），只写在窄屏媒体查询里，桌面不受影响。按以上顺序加载，专用页面样式在共享样式之后。规范见 `docs/UI-SYSTEM.md`。
+- `app/bootstrap.js`：组合数据、路由、播放器、录音器与五大视图，全局事件委托并协调迷你播放器与睡眠定时。
+- `app/word-controller.js` / `app/backup-controller.js`：分别负责查词弹窗/语境生词切换，以及 JSON 备份导入导出与覆盖确认。
+- `app/router.js`：纯 hash 路由解析，支持离线文件、前进后退、`library / listen / study / notebook / about` 主路由及历史路由兼容映射。
+- `app/shell.js`：顶部/底部导航、常驻迷你播放器、存储保护提示条、查词与备份确认对话框。
+- `domain/session.js`：状态结构、边界校验、旧版迁移、改版归档、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键与个人语境生词增删；`domain/library.js`：目录筛选与实际继续记录；`domain/study.js`：纯句子结构拆解、连读标注、金句筛选、可迁移句型与情景对话生成。
+- `infrastructure/player.js`：唯一 `HTMLAudioElement` 实例；跨页保留播放，切篇暂停并保存，MediaSession 联动、片段循环与真实连续播放区间采样。
+- `infrastructure/storage.js` / `infrastructure/practice-store.js`：原生 `localStorage`、写入冲突检测、配额失败与坏档只读保护、造句与睡眠定时偏好持久化。
+- `infrastructure/recorder.js` / `infrastructure/files.js`：原生 `MediaRecorder` + IndexedDB 本机背诵录音与离线文件导出。
+- `infrastructure/catalog.js`：目录、音频、主视觉的唯一接入点；按篇加载原文、时间轴、编辑语境注释与中文释义，按需加载离线词典，加载时严格校验 SHA-256 与结构边界。
+- `features/`：五大独立视图模块——`library`（选篇与筛选）、`listen`（纯听沉浸与逐句字幕流）、`study`（精读/拆解/造句/对话/背诵五标签页）、`notebook`（标记/生词/摘录/造句/手记汇总）、`about`（使用说明与备份入口）。功能模块不互相导入，由 `app` 组合。
+- `shared/ui.js` / `shared/english.js` / `shared/theme.js`：统一转义、时间格式、SVG 图标与通用控件、英文词 span 渲染及亮暗主题切换。
+- `styles/`：精简为 5 个样式文件——`tokens.css`（传统色与主题变量）、`layout.css`（基础与框架布局）、`views.css`（各功能视图样式）、`desktop.css`（桌面端适配）、`phone.css`（手机竖屏适配）。规范见 `docs/UI-SYSTEM.md`。
 
 ## 数据合同
 
