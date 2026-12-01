@@ -9,17 +9,18 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-8b5a2b?style=flat-square)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.12-4a7c59?style=flat-square)](package.json)
 [![Python](https://img.shields.io/badge/Python-%E2%89%A53.10-4b6b8a?style=flat-square)](tools/requirements-qa.txt)
-[![Offline First](https://img.shields.io/badge/Network-0%20Runtime%20Requests-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
+[![Offline First](https://img.shields.io/badge/Offline-First-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
 [![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-2f3e46?style=flat-square)](mobile/README.md)
 
-[核心特性](#核心特性) · [界面预览](#界面预览) · [网页版使用](#网页版下载与使用) · [手机版使用](#手机版下载与使用) · [本地开发](#本地开发与构建) · [协议声明](#开源协议与内容声明)
+[**在线预览**](https://between.saigula.com/) · [核心特性](#核心特性) · [界面预览](#界面预览) · [网页版使用](#网页版下载与使用) · [手机版使用](#手机版下载与使用) · [本地开发](#本地开发与构建) · [协议声明](#开源协议与内容声明)
 
 </div>
 
 <br />
 
-> **零账号、零云端、零追踪、零运行时网络请求。**  
-> 没有外部字体、CDN 或第三方 API，没有 AI 评分与打卡焦虑。全部音频、原文、词典与你的学习记录、生词本、背诵录音都只留在你自己的设备上。
+> **免账号，学习记录只保存在当前设备。**
+>
+> 在线版从本站按需加载音频、原文和词典。自包含的离线包和手机版内置全部内容。进度、笔记、生词和背诵录音保存在浏览器或 App 本机。
 
 ---
 
@@ -66,26 +67,26 @@
 
 ## 网页版下载与使用
 
-构建产物 `dist/` 是一个**完全自包含的静态发布包**，可根据使用场景任选以下三种方式：
+**[直接打开句间在线版](https://between.saigula.com/)**，在桌面或手机浏览器体验完整的 270 篇听读内容。
 
 | 方式 | 适用场景 | 听读 / 精学 / 备份 | 麦克风背诵录音 |
 | :--- | :--- | :---: | :---: |
-| **1. 下载离线包双击打开** | 随时随地纯离线使用，无需任何环境 | ✅ | ⚠️ 受部分浏览器 `file://` 策略限制 |
-| **2. 本机静态服务打开** | 推荐本地完整体验（含音频 Range 拖动） | ✅ | ✅ |
-| **3. 静态托管（HTTPS）** | 个人专属在线站点，桌面/手机通用 | ✅ | ✅ |
+| **在线预览（HTTPS）** | 直接开始，在桌面或手机浏览器使用 | ✅ | ✅ |
+| **离线包双击打开** | 构建一次，断网后仍可听读 | ✅ | ⚠️ 受部分浏览器 `file://` 策略限制 |
+| **本机静态服务打开** | 本地使用，支持音频范围读取 | ✅ | ✅ |
 
-### 1. 下载离线包直接打开（最简单）
+### 构建离线包后直接打开
 
-1. 前往仓库的 **Releases** 页面下载离线发布包（如 `between-dist.zip`）并**完整解压**。
-2. 直接双击文件夹中的 `index.html`，即可在任意现代浏览器离线使用。
+1. 按[本地开发与构建](#本地开发与构建)安装依赖，再运行 `npm run build` 生成自包含的 `dist/`。
+2. 双击 `dist/index.html`，即可在浏览器中离线听读。
 
 > [!IMPORTANT]
-> 请保持解压后的目录结构完整，切勿单独移动 `index.html`（脚本、样式、插画、分片词典与音频按相对路径按需加载）。
+> 移动离线包时请复制整个 `dist/` 文件夹，脚本、插画、词典和音频均通过相对路径加载。
 
-### 2. 本机静态服务打开（推荐，支持录音）
+### 本机静态服务打开（支持录音）
 
 ```sh
-# 若从源码构建，先生成 dist/（已下载离线包可跳过此步）
+# 生成 dist/
 npm run build
 
 # 启动自带的轻量静态服务（原生支持音频 Range 跳转与 127.0.0.1 安全上下文）
@@ -94,9 +95,9 @@ python3 tools/serve.py dist --port 8000
 
 浏览器访问 `http://127.0.0.1:8000/index.html` 即可正常授权麦克风进行背诵录音。
 
-### 3. 部署到静态托管
+### 自行部署到静态托管
 
-将 `dist/` 内的全部文件部署至 **GitHub Pages**、**Cloudflare Pages** 或 **Netlify** 等任意静态托管服务，零后端依赖，通过 `https://` 访问即可在桌面与手机浏览器使用全部功能。
+上传整个 `dist/` 到支持 HTTPS 和 MP3 字节范围请求的静态托管服务。在线预览使用 Vercel，仓库中的 `vercel.json` 配置了构建命令和输出目录。详见[静态发布说明](docs/RELEASE.md)。
 
 > [!TIP]
 > **数据备份建议**：网页版进度与笔记存在浏览器本机，清理浏览器缓存会丢失数据。请在「**关于句间**」定期导出 JSON 备份；个人背诵录音不含在 JSON 内，请在「**精学 → 背诵 → 我的录音**」单独下载保存。
@@ -109,7 +110,7 @@ python3 tools/serve.py dist --port 8000
 
 ### Android
 
-1. 前往 **Releases** 页面下载 `.apk` 安装包（或按 [mobile/README.md](mobile/README.md) 从源码构建）。
+1. 按[移动端构建说明](mobile/README.md)从源码生成 `.apk` 安装包。
 2. 在手机文件管理器中点击安装包并允许安装未知来源应用，或通过 `adb install -r <apk路径>` 安装。
 3. **后台保活**：已接入 `MediaPlaybackService` 前台媒体播放服务（`FOREGROUND_SERVICE_MEDIA_PLAYBACK` + `WAKE_LOCK`），支持锁屏与切后台持续播放。
 
@@ -120,7 +121,7 @@ python3 tools/serve.py dist --port 8000
 
 由于苹果签名分发限制，开源仓库默认不提供通用 `.ipa`，推荐以下两种方式：
 
-- **方式 A · 免编译（推荐日常使用）**：用 iPhone Safari 打开已部署的 `https://` 网页版 → 点击底部「**分享**」→「**添加到主屏幕**」。
+- **方式 A · 免编译（推荐日常使用）**：用 iPhone Safari 打开[在线预览](https://between.saigula.com/) → 点击底部「**分享**」→「**添加到主屏幕**」。
 - **方式 B · Xcode 真机编译（完整原生离线包）**：使用 macOS + Xcode 登录个人 Apple ID Team 签名真机运行（已配置 `UIBackgroundModes: audio` 与 `AVAudioSession` 播放类别）：
 
 ```sh
