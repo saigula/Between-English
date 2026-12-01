@@ -10,6 +10,8 @@
 
 双击 `dist/index.html` 可离线运行。静态站点将 `dist` 作为站点目录；既可放在域名根目录，也可放在子目录，资源使用相对地址、路由使用 hash，不需要单页路由重写。服务器须提供 JS、CSS、WebP、MP3 的正确 MIME 类型，并支持音频 Range 请求；浏览器验证使用真实静态 HTTP 服务与搬到含空格路径后的 `file://` 包。
 
+在线版从本站按需读取 MP3 和篇章资源。离线包直接读取本地文件，Android 和 iOS 使用同一个验证后的 `dist/` 准备 App 的离线资源。构建步骤见[手机工程](../mobile/README.md)。
+
 ### 更新官方在线预览
 
 官方在线预览 `between.saigula.com` 使用 Cloudflare Workers Static Assets。运行 `npm run verify` 生成已验证的 `dist/`，然后登录项目所属的 Cloudflare 账号并在仓库根目录执行 `npx wrangler deploy`。配置见 `wrangler.jsonc`，音频的字节范围响应由同域 Worker 提供。部署到自己的账号时，请将配置中的 Worker 名称和域名改为你的站点。
@@ -35,5 +37,4 @@
 
 当前验证生成的报告和截图保存在本地 `qa/`，GitHub Actions 将它们打包为 `verification-evidence`。README 展示图保存在 `docs/screenshots/`。
 
-
-2026-10-04：个人背诵录音使用浏览器麦克风/MediaRecorder和独立本机存储。正式网站使用HTTPS，并核验麦克风权限与录音格式；本地听读保持离线兼容，录音支持以实际浏览器能力为准。迁移/清理浏览器前，JSON听读备份与各条录音分别下载；JSON不会携带音频Blob。网站与 App 的音频获取见 [AUDIO-DELIVERY.md](AUDIO-DELIVERY.md)，App 构建与安装见 [手机测试工程](../mobile/README.md)。
+背诵录音需要支持 MediaRecorder 的浏览器、HTTPS 或受信任的本机地址，以及用户主动授权的麦克风权限。迁移浏览器前，分别导出听读 JSON 和需要保存的背诵录音。

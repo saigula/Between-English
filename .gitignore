@@ -23,10 +23,10 @@ coverage/
 .cache/
 .parcel-cache/
 .vite/
+.wrangler/
 tools/audio-cache/
 
 # Local test output and temporary exports
-qa/tmp/sample-test-export.json
 *.log
 *.tmp
 *.temp
@@ -61,16 +61,10 @@ Icon?
 *.orig
 *.rej
 
-# Generated browser QA state (never shipped as learner data)
-qa/tmp/test-state.json
-qa/tmp/export-test.json
-qa/tmp/upgrade-export.json
-
 # Ephemeral QA exports and local development logs
 qa/tmp/
 /qa/screenshots/
 /qa/reports/*
-!/qa/reports/cleanup.json
 
 # Personal-use audio candidates (never committed or shipped)
 content-private/

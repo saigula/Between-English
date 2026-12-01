@@ -209,4 +209,4 @@ between/
 
 ## 进阶文档
 
-[架构与模块边界](docs/ARCHITECTURE.md) · [设计与产品边界](docs/DESIGN.md) · [UI 规范与传统色](docs/UI-SYSTEM.md) · [内容精修手册](docs/CONTENT-ENRICHMENT-GUIDE.md) · [内容来源与授权](docs/CONTENT.md) · [测试证据与限制](docs/TESTING.md) · [发布与离线交付](docs/RELEASE.md) · [移动端工程](mobile/README.md)
+[架构与模块边界](docs/ARCHITECTURE.md) · [界面规范](docs/UI-SYSTEM.md) · [内容精修手册](docs/CONTENT-ENRICHMENT-GUIDE.md) · [内容来源与授权](docs/CONTENT.md) · [测试证据与限制](docs/TESTING.md) · [发布与离线交付](docs/RELEASE.md) · [移动端工程](mobile/README.md)
