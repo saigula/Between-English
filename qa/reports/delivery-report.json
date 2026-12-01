@@ -2,27 +2,27 @@
   "http": {
     "initialContentRequests": [],
     "roomContentRequests": [
-      "/build/content/c04-19.49077aeaffad65f7.js",
-      "/build/content/dictionary.ff6f08b1e6518b75.js"
+      "/build/content/c04-19.8506e5ce0be2322d.js",
+      "/build/content/dict-s.f6f78dab47c5ec75.js"
     ],
     "playbackAcrossRoutes": true,
     "contentReusedWithoutNewRequest": true,
     "hashedScriptAndStyles": true,
     "staticServerConditionalCache": {
-      "build/app.93bd7e2bd8181bf7.js": {
-        "lastModified": "Sun, 22 Nov 2026 16:04:46 GMT",
+      "build/app.30831ca9ab464f31.js": {
+        "lastModified": "Tue, 01 Dec 2026 13:16:47 GMT",
         "conditionalStatus": 304
       },
-      "build/app.ccb4096b83d9e912.css": {
-        "lastModified": "Sun, 22 Nov 2026 16:04:46 GMT",
+      "build/app.5d620e40dfd38223.css": {
+        "lastModified": "Tue, 01 Dec 2026 13:16:47 GMT",
         "conditionalStatus": 304
       },
-      "build/content/c04-19.49077aeaffad65f7.js": {
-        "lastModified": "Sat, 24 Oct 2026 18:22:52 GMT",
+      "build/content/c04-19.8506e5ce0be2322d.js": {
+        "lastModified": "Tue, 01 Dec 2026 12:26:28 GMT",
         "conditionalStatus": 304
       },
-      "build/content/dictionary.ff6f08b1e6518b75.js": {
-        "lastModified": "Sun, 22 Nov 2026 10:40:25 GMT",
+      "build/content/dict-s.f6f78dab47c5ec75.js": {
+        "lastModified": "Tue, 01 Dec 2026 12:26:28 GMT",
         "conditionalStatus": 304
       }
     },
@@ -31,32 +31,32 @@
     "recoverableResourceFailures": [
       {
         "kind": "404",
-        "path": "/build/content/c08-18.553cc4f32bc1df9d.js"
+        "path": "/build/content/c08-18.7b1b20a9c396645e.js"
       },
       {
         "kind": "404",
-        "path": "/build/content/dictionary.ff6f08b1e6518b75.js"
+        "path": "/build/content/dict-s.f6f78dab47c5ec75.js"
       },
       {
         "kind": "no-registration",
-        "path": "/build/content/c08-18.553cc4f32bc1df9d.js"
+        "path": "/build/content/c08-18.7b1b20a9c396645e.js"
       },
       {
         "kind": "no-registration",
-        "path": "/build/content/dictionary.ff6f08b1e6518b75.js"
+        "path": "/build/content/dict-s.f6f78dab47c5ec75.js"
       },
       {
         "kind": "connection-aborted",
-        "path": "/build/content/c08-18.553cc4f32bc1df9d.js"
+        "path": "/build/content/c08-18.7b1b20a9c396645e.js"
       },
       {
         "kind": "connection-aborted",
-        "path": "/build/content/dictionary.ff6f08b1e6518b75.js"
+        "path": "/build/content/dict-s.f6f78dab47c5ec75.js"
       },
       {
         "kind": "timeout",
-        "path": "/build/content/c08-18.553cc4f32bc1df9d.js",
-        "elapsedSeconds": 20.48
+        "path": "/build/content/c08-18.7b1b20a9c396645e.js",
+        "elapsedSeconds": 20.42
       }
     ],
     "metadataValidatesImportBoundaries": [
@@ -87,9 +87,8 @@
     },
     "historyRestoredWithCatalogOnly": true,
     "notebookOnlyLoadsReferencedTranscripts": [
-      "/build/content/dictionary.ff6f08b1e6518b75.js",
-      "/build/content/c05-18.b185b5aa0289b882.js",
-      "/build/content/c09-01.77b69747ae04d995.js"
+      "/build/content/c09-01.fb195e8543f2ea5e.js",
+      "/build/content/dict-s.f6f78dab47c5ec75.js"
     ],
     "exportKeepsSnapshotDuringImportRestore": true
   },

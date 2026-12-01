@@ -1,257 +1,372 @@
-"""Phone-portrait layouts and the word/lyrics behaviour added for them; desktop keeps its layout.
+"""Use isolated touch contexts, the packaged Web app, and the browser's native storage."""
 
-Isolated contexts start with empty storage; every record checked here is created by the clicks below.
-"""
+import json
+import os
 from pathlib import Path
-import json, os, shutil, subprocess, sys
-from playwright.sync_api import sync_playwright
+import shutil
 
-R = Path(__file__).resolve().parents[2]
-DIST = R / 'dist'
-CHAPTERS = json.loads((R / 'data/chapters.json').read_text())
-COLLECTIONS = json.loads((R / 'data/collections.json').read_text())
-TIMINGS = json.loads((R / 'data/timings.json').read_text())
-MAIN = 'c04-19'
-REPORT = {'status': 'running', 'viewports': [], 'pageErrors': [],
-          'limits': ['Chromium touch emulation is not a real phone; device and screen-reader acceptance remain manual.']}
+from playwright.sync_api import expect, sync_playwright
 
-
-def wait_route(page, name):
-    page.wait_for_function('''name => {
-      const main = document.querySelector('#main');
-      return main?.dataset.route === name && main.getAttribute('aria-busy') !== 'true';
-    }''', arg=name)
+ROOT = Path(__file__).resolve().parents[2]
+ENTRY = (ROOT / "dist/index.html").as_uri()
+CHAPTER = "c04-19"
+KEY = "between_listening_v2"
+ARCHIVE = "between_listening_v2_before_270"
+PHONE_SIZES = ((320, 568), (375, 667), (390, 844), (430, 932), (667, 375), (852, 393))
+STUDY_TABS = ("read", "recite", "transfer", "notes", "words")
+CHAPTERS = json.loads((ROOT / "data/chapters.json").read_text())
+TIMINGS = json.loads((ROOT / "data/timings.json").read_text())
 
 
-def route(page, path):
-    page.evaluate('path => location.hash = "#/" + path', path)
-    wait_route(page, path.split('?')[0])
+def open_route(page, path):
+    page.goto(f"{ENTRY}#/{path}")
+    expect(page.locator(f'#main[data-location="#/{path}"]')).to_have_attribute("aria-busy", "false")
 
 
-def state(page):
-    return json.loads(page.evaluate('localStorage.getItem("between_listening_v2")') or '{}')
+def in_viewport(locator, width, height, touch=False):
+    box = locator.bounding_box()
+    assert box, locator
+    assert -1 <= box["x"] and box["x"] + box["width"] <= width + 1, (locator, box)
+    assert -1 <= box["y"] and box["y"] + box["height"] <= height + 1, (locator, box)
+    if touch:
+        assert box["width"] >= 44 and box["height"] >= 44, (locator, box)
+    return box
 
 
-def no_overflow(page, label):
-    width = page.evaluate('[document.documentElement.scrollWidth, innerWidth]')
-    assert width[0] <= width[1], (label, width)
+def no_horizontal_scroll(page):
+    sizes = page.locator("html, #main, #listen-stream, #study-body").evaluate_all(
+        "els => els.map(e => [e.scrollWidth, e.clientWidth])"
+    )
+    assert all(actual <= visible + 1 for actual, visible in sizes), sizes
 
 
-def open_page(browser, base, viewport):
-    context = browser.new_context(viewport=viewport, reduced_motion='reduce', has_touch=viewport['width'] < 800)
-    page = context.new_page()
-    errors = []
-    page.on('pageerror', lambda error: errors.append(str(error)))
-    page.goto(base + '#/library')
-    wait_route(page, 'library')
-    return context, page, errors
+def saved(page):
+    raw = page.evaluate("key => localStorage.getItem(key)", KEY)
+    return json.loads(raw) if raw else None
 
 
-def finish(context, errors):
-    REPORT['pageErrors'].extend(errors)
-    assert not errors, errors
-    context.close()
+def check_transport(page, selector, width, height):
+    nav = in_viewport(page.locator(".mobile-nav"), width, height)
+    transport = in_viewport(page.locator(selector), width, height)
+    assert transport["y"] + transport["height"] <= nav["y"] + 1, (nav, transport)
+    return transport
 
 
-def stage(page, n):
-    page.locator(f'[data-action="stage"][data-stage="{n}"]').click()
-    if page.locator('#confirm-read').evaluate('e => e.open'):
-        page.locator('[data-action="confirm-read"]').click()
-    page.wait_for_function('n => document.querySelector(".room-layout")?.dataset.roomStage === String(n)', arg=n)
+def phone_layout(page, width, height):
+    open_route(page, "library")
+    no_horizontal_scroll(page)
+    expect(page.locator(".ambient-backdrop")).to_be_hidden()
+    in_viewport(page.locator("#library-search"), width, height, touch=True)
+    for tab in page.locator(".mobile-nav a").all():
+        in_viewport(tab, width, height, touch=True)
+    board_choices = page.locator(".board-choice")
+    expect(board_choices).to_have_count(9)
+    board = page.locator(".board-picker").bounding_box()
+    article = page.locator(".article-card").first.bounding_box()
+    assert board["x"] + board["width"] < article["x"], (board, article)
+    bounds = [choice.bounding_box() for choice in board_choices.all()]
+    assert all(box["height"] >= 44 and abs(box["x"] - bounds[0]["x"]) <= 1 for box in bounds)
+    assert [box["y"] for box in bounds] == sorted({box["y"] for box in bounds})
+
+    board_choices.last.tap()
+    expect(page.locator("#catalog-heading")).to_contain_text("神话、寓言与经典")
+    expect(board_choices.last).to_have_attribute("aria-current", "page")
+    expect(board_choices.last).to_be_in_viewport()
+    expect(page.locator(".article-card")).to_have_count(10)
+    page.locator(".board-clear").tap()
+    expect(page.locator(".board-clear")).to_have_attribute("aria-current", "page")
+
+    open_route(page, f"listen/{CHAPTER}")
+    expect(page.locator('.mobile-nav [data-nav="listen"]')).to_have_attribute("aria-current", "page")
+    title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    assert title["y"] + title["height"] <= page.locator(".stage-topbar").bounding_box()["y"] + 1
+    no_horizontal_scroll(page)
+    transport = check_transport(page, ".listen-dock", width, height)
+    for control in page.locator(".transport-main button:visible").all():
+        in_viewport(control, width, height, touch=True)
+    stream = page.locator("#listen-stream")
+    assert stream.bounding_box()["height"] >= (145 if height < 500 else 185)
+    assert page.locator(".stage-topbar").bounding_box()["height"] <= 115
+    stream.evaluate("el => { el.scrollTop = el.scrollHeight }")
+    assert stream.evaluate("el => el.scrollHeight > el.clientHeight && el.scrollTop > 0")
+    assert abs(page.locator(".listen-dock").bounding_box()["y"] - transport["y"]) <= 1
+
+    open_route(page, f"study/{CHAPTER}")
+    expect(page.locator('.mobile-nav [data-nav="study"]')).to_have_attribute("aria-current", "page")
+    title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    assert title["y"] + title["height"] <= page.locator(".study-header").bounding_box()["y"] + 1
+    for tab in page.locator(".study-tab").all():
+        in_viewport(tab, width, height, touch=True)
+    for tab in STUDY_TABS:
+        page.locator(f'.study-tab[data-tab="{tab}"]').tap()
+        expect(page.locator("#study-body")).to_have_attribute("data-study-tab", tab)
+        no_horizontal_scroll(page)
+        check_transport(page, ".study-transport", width, height)
+
+    open_route(page, "notebook")
+    no_horizontal_scroll(page)
+    mini = in_viewport(page.locator("#mini-player"), width, height)
+    nav = in_viewport(page.locator(".mobile-nav"), width, height)
+    assert mini["y"] + mini["height"] <= nav["y"] + 1, (mini, nav)
+    main = page.locator("#main").bounding_box()
+    assert main["y"] + main["height"] <= mini["y"] + 1, (main, mini)
+    page.locator(".site-info").tap()
+    expect(page.locator('#main[data-route="about"]')).to_be_visible()
+    no_horizontal_scroll(page)
 
 
-def tap_word_and_save(page, scope, word):
-    """Tap a word without word mode, choose a dictionary sense explicitly, save it."""
-    if page.locator('#word-mode').count():
-        assert page.locator('#word-mode').get_attribute('aria-pressed') == 'false'
-    page.locator(f'{scope} .word-token[data-word="{word}"]').first.click()
-    page.wait_for_function('document.querySelector("#word-dialog").open')
-    assert page.locator('#word-content #word-sense').is_visible(), 'sense choice must be visible without expanding'
-    save = page.locator('#word-content [data-action="toggle-word"]')
-    if save.inner_text() == '收录生词':
-        if save.is_disabled():
-            page.locator('#word-sense').select_option('0')
-        save.click()
-    page.keyboard.press('Escape')
-    page.wait_for_function('!document.querySelector("#word-dialog").open')
+def phone_interactions(page):
+    open_route(page, "library")
+    assert "编辑精选" not in page.locator("#main").inner_text()
+    page.locator('.board-grid [data-category="c04"]').tap()
+    expect(page.locator('#main[data-location="#/library?collection=c04"]')).to_be_visible()
+    visited = []
+    for number in (1, 2, 3):
+        if number > 1:
+            page.locator("#library-page").select_option(f"#/library?collection=c04&page={number}")
+            expect(page.locator(f'#main[data-location$="page={number}"]')).to_be_visible()
+        expect(page.locator(".article-card")).to_have_count(10)
+        visited.extend(page.locator(".article-card").evaluate_all("els => els.map(el => el.dataset.chapter)"))
+    assert visited == [chapter["id"] for chapter in CHAPTERS if chapter["collection"] == "c04"]
+    page.locator("#catalog-filter-toggle").tap()
+    page.locator("#sort-filter").select_option("shortest")
+    expect(page.locator('#main[data-location$="sort=shortest"]')).to_be_visible()
+    page.locator("#catalog-filter-toggle").tap()
+    page.locator("#library-search").fill("冰岛")
+    page.get_by_role("button", name="搜索", exact=True).tap()
+    article = page.locator(f'.article-card[data-chapter="{CHAPTER}"]')
+    expect(article).to_be_visible()
+    assert saved(page) is None
+    article.get_by_role("link", name="纯听", exact=True).tap()
+    expect(page.locator(".listen-stage")).to_be_visible()
+
+    page.get_by_role("button", name="同类篇目").tap()
+    queue = page.locator("#listen-playlist")
+    expect(queue.locator(".playlist-item[aria-current=page]")).to_be_visible()
+    queue.get_by_role("button", name="关闭").tap()
+
+    page.locator("#listen-options summary").tap()
+    expect(page.locator("#listen-whole-loop")).to_have_attribute("aria-pressed", "true")
+    page.locator("#listen-rate").tap()
+    expect(page.locator("#listen-rate")).not_to_have_text("倍速 1.0×")
+    page.locator("#listen-options summary").tap()
+
+    stream = page.locator("#listen-stream")
+    mark = stream.locator(".sent-card").nth(7).get_by_role("button", name="标疑", exact=True)
+    mark.scroll_into_view_if_needed()
+    previous = stream.evaluate("el => el.scrollTop")
+    mark.tap()
+    expect(stream.locator(".sent-card").nth(7).get_by_role("button", name="已标疑")).to_be_visible()
+    assert previous > 0 and abs(stream.evaluate("el => el.scrollTop") - previous) <= 2
+
+    page.locator('[data-action="listen-submode"][data-mode="bilingual"]').tap()
+    full_translation = json.loads((ROOT / "data/meanings/c04-19.json").read_text())["paragraphs"]
+    blocks = stream.locator(".subtitle-paragraph")
+    assert blocks.locator(".sent-zh").all_text_contents() == full_translation
+    assert stream.locator(".sent-line").all_text_contents() == [
+        sentence["text"] for sentence in TIMINGS[CHAPTER]["sentences"]
+    ]
+    line = stream.locator(".sent-line").first
+    start = float(line.get_attribute("data-start"))
+    line.tap()
+    page.wait_for_function("start => Number(document.querySelector('#listen-seek').value) > start + 0.15", arg=start)
+    page.locator('.mobile-nav [data-nav="study"]').tap()
+    expect(page.locator("#study-play")).to_have_attribute("data-state", "playing")
+    page.locator("#study-play").tap()
+    expect(page.get_by_text("文章要点", exact=True)).to_be_visible()
+    assert page.locator(".lesson-section").first.locator(".lesson-card").count() <= 3
+    source = page.locator("#study-source")
+    source.locator("summary").tap()
+    page.locator("#study-paragraph").select_option("0")
+    word = source.locator('.word-token[data-word="sun"]').first
+    word.tap()
+    expect(page.locator("#word-dialog")).to_be_visible()
+    page.get_by_role("button", name="加入生词本", exact=True).tap()
+    expect(page.get_by_role("button", name="移出生词本", exact=True)).to_be_visible()
+    page.get_by_role("button", name="关闭释义").tap()
+
+    source.locator('[data-kind="sentence"]').first.tap()
+    source.locator('[data-kind="paragraph"]').tap()
+    page.locator('.study-tab[data-tab="recite"]').tap()
+    page.locator("#recite-saved-sentence-0 summary").tap()
+    expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_hidden()
+    expect(page.locator("#recite-saved-paragraph-0")).to_be_visible()
+    assert "回声跟读" not in page.locator("#study-body").inner_text()
+
+    page.locator('.study-tab[data-tab="transfer"]').tap()
+    page.locator("#study-dialogue summary").tap()
+    expect(page.locator("#study-dialogue dt").first).to_be_visible()
+    page.locator("#transfer-input").fill("This is my practice sentence.")
+    page.get_by_role("button", name="保存造句").tap()
+    expect(page.get_by_text("This is my practice sentence.", exact=True)).to_be_visible()
+
+    page.locator('.study-tab[data-tab="notes"]').tap()
+    text = "手机布局回归测试"
+    page.locator("#note").fill(text)
+    assert saved(page)["sessions"][CHAPTER]["note"] != text
+    page.get_by_role("button", name="保存笔记").tap()
+    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    page.reload()
+    expect(page.locator(".study-shell")).to_be_visible()
+    page.locator('.study-tab[data-tab="notes"]').tap()
+    expect(page.locator("#note")).to_have_value(text)
+    page.locator('.study-tab[data-tab="words"]').tap()
+    expect(page.locator("#study-body .expression-list dt")).to_have_text("sun")
+    page.locator('.study-tab[data-tab="recite"]').tap()
+    expect(page.locator("#recite-saved-sentence-0")).to_be_visible()
+    open_route(page, "notebook?view=notes")
+    expect(page.locator(".note-card")).to_contain_text(text)
 
 
-def check_room(page, viewport):
-    route(page, f'room/{MAIN}')
-    assert page.locator('#loop').get_attribute('aria-pressed') == 'true', 'whole-chapter loop defaults on'
-    for n in range(4):
-        stage(page, n)
-        geometry = page.evaluate('''() => {
-          const t = document.querySelector('.room-transport').getBoundingClientRect();
-          const p = document.querySelector('.room-page').getBoundingClientRect();
-          return {top: t.top, bottom: t.bottom, pageBottom: p.bottom, viewport: innerHeight,
-                  scale: getComputedStyle(document.querySelector('.listen-scale') || document.body).display};
-        }''')
-        assert geometry['top'] >= geometry['pageBottom'] - 1, (n, geometry)
-        assert geometry['bottom'] >= geometry['viewport'] - 2, (n, geometry)
-        if n == 0:
-            assert not page.locator('.listen-map').is_visible(), 'the waveform is removed on phones'
-            assert page.locator('.listen-slot').is_visible(), 'a clean slot is kept for future content'
-            header = page.evaluate('''() => ['.room-return > a', '.room-return > [data-action="focus"]', '.room-heading h1', '.room-progression > button']
-              .map(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.left, r.right, r.top, r.height]; })''')
-            back, focus, title, nxt = header
-            assert back[3] >= 44 and focus[3] >= 44, header
-            assert back[1] <= title[0] and title[1] <= focus[0] and focus[1] <= nxt[0], header
-            assert title[3] < 32, 'the title keeps a single line'
-            page.locator('#mark-current').click()
-            page.wait_for_function('document.querySelectorAll("#seek-marks b").length === 1')
-            assert page.locator('#seek-marks b').is_visible(), 'marks are drawn on the progress bar'
-            page.locator('[data-action="remove-mark"]').first.click()
-            page.wait_for_function('document.querySelectorAll("#seek-marks b").length === 0')
-        no_overflow(page, f'room-{n}')
-        page.screenshot(path=str(R / f'qa/screenshots/mobile-room-stage-{n}.png'))
-    before = len(state(page).get('wordContexts', []))
-    stage(page, 2)
-    tap_word_and_save(page, '.transcript', 'sun')
-    stage(page, 3)
-    page.locator('[data-action="reveal"]').click()
-    tap_word_and_save(page, '.memorization-original', 'midnight')
-    records = state(page)['wordContexts']
-    assert len(records) == before + 2, records
-    assert {r['word'] for r in records[-2:]} == {'sun', 'midnight'}
-    events = state(page)['sessions'][MAIN]['events']
-    assert {e['stage'] for e in events if e['type'] == 'word-add'} >= {2, 3}
-    REPORT['wordsAddedFromStages'] = [2, 3]
+def seed(page, raw):
+    page.context.add_init_script(f"""
+        if (!sessionStorage.getItem("between-test-initialized")) {{
+          localStorage.setItem({json.dumps(KEY)}, {json.dumps(raw)});
+          sessionStorage.setItem("between-test-initialized", "yes");
+        }}
+    """)
 
 
-def check_shelves(page):
-    route(page, 'library')
-    shelves = page.locator('.bookcase .shelf').evaluate_all(
-        'els => els.map(e => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.top)]; })')
-    assert len(shelves) == len(COLLECTIONS)
-    assert len({x for x, _ in shelves}) == 3 and len({y for _, y in shelves}) == 3, shelves
-    assert page.locator('.bookcase .shelf-cards').evaluate_all('''shelves => shelves.every(shelf => {
-      const books = shelf.querySelectorAll('.shelf-card');
-      const bounds = shelf.getBoundingClientRect();
-      shelf.scrollLeft = 0;
-      const firstReachable = books[0].getBoundingClientRect().left >= bounds.left - 1;
-      shelf.scrollLeft = shelf.scrollWidth;
-      const lastReachable = books[books.length - 1].getBoundingClientRect().right <= bounds.right + 1;
-      shelf.scrollLeft = 0;
-      return firstReachable && lastReachable;
-    })''')
-    height = page.locator('.bookcase').evaluate('e => e.getBoundingClientRect().height')
-    assert height < 900, height
-    REPORT['bookcaseHeight390'] = height
-    page.locator('.shelves').screenshot(path=str(R / 'qa/screenshots/mobile-bookcase.png'))
+def legacy_recovery(page):
+    bounds = json.loads((ROOT / "data/legacy-chapter-bounds.json").read_text())["chapters"]
+    old = next(chapter for chapter in bounds if chapter["id"] == "c01-01")
+    paragraph = old["paragraphCount"] - 1
+    session = {
+        "position": old["duration"] - 1, "stage": 3, "note": "旧版测试笔记",
+        "passage": paragraph, "drafts": {str(paragraph): {"first": "Original recall", "current": "Later"}},
+        "events": [{"type": "reveal", "at": 1000, "stage": 3}],
+        "marks": [], "listenRanges": [{"start": 0, "end": old["duration"] - 1}],
+    }
+    raw = json.dumps({"version": 2, "active": old["id"], "sessions": {old["id"]: session}, "clips": []})
+    seed(page, raw)
+    open_route(page, "library")
+    expect(page.locator("#storage-warning")).to_be_hidden()
+    assert page.evaluate("key => localStorage.getItem(key)", ARCHIVE) == raw
+    record = saved(page)
+    assert record["retired"]["sessions"][old["id"]] == session
+    assert record["sessions"][old["id"]]["position"] == 0
+    assert record["sessions"][old["id"]]["listenRanges"] == []
+    open_route(page, f"study/{old['id']}?tab=notes")
+    expect(page.locator("#note")).to_have_value(session["note"])
+    page.locator("#note").fill("已在新版保存")
+    page.get_by_role("button", name="保存笔记").tap()
+    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    assert page.evaluate("key => localStorage.getItem(key)", ARCHIVE) == raw
 
 
-def check_ferries(page):
-    route(page, 'commute')
-    for board in [c['id'] for c in COLLECTIONS]:
-        page.locator(f'.ferry-tabs [data-board="{board}"]').click()
-        visible = page.locator('.landing').evaluate_all(
-            'els => els.filter(e => e.getClientRects().length).map(e => e.dataset.board)')
-        assert visible == [board], (board, visible)
-        assert page.locator('.ferry-river').evaluate('e => e.scrollWidth <= e.clientWidth + 1')
-    no_overflow(page, 'commute')
-    page.locator('.ferry-board').screenshot(path=str(R / 'qa/screenshots/mobile-ferries.png'))
+def protected_import(page):
+    seed(page, "{")
+    open_route(page, "library")
+    expect(page.locator("#storage-warning")).to_be_visible()
+    expect(page.locator("#storage-export-raw")).to_be_visible()
+    incoming = {"version": 2, "active": None, "sessions": {}, "clips": []}
+    file = {"name": "backup.json", "mimeType": "application/json", "buffer": json.dumps(incoming).encode()}
+    page.locator("#import-file").set_input_files(file)
+    expect(page.locator("#confirm-import")).to_be_visible()
+    assert page.evaluate("key => localStorage.getItem(key)", KEY) == "{"
+    page.get_by_role("button", name="保留当前", exact=True).tap()
+    assert page.evaluate("key => localStorage.getItem(key)", KEY) == "{"
+    page.locator("#import-file").set_input_files([])
+    page.locator("#import-file").set_input_files(file)
+    expect(page.locator("#confirm-import")).to_be_visible()
+    page.get_by_role("button", name="确认替换", exact=True).tap()
+    expect(page.locator("#storage-warning")).to_be_hidden()
+    assert saved(page) == incoming
 
 
-def check_lyrics(page):
-    route(page, f'commute/{MAIN}')
-    # Disc (cover) view first; the 原文 key and the disc both switch to the lyric view.
-    assert page.locator('#cp-disc').is_visible() and not page.locator('#cp-lyrics').is_visible()
-    page.locator('#cp-disc').click()
-    assert page.locator('#cp-lyrics').is_visible() and not page.locator('#cp-disc').is_visible()
-    assert page.locator('#cp-view').get_attribute('aria-pressed') == 'true'
-    page.locator('#cp-view').click()
-    assert page.locator('#cp-disc').is_visible() and not page.locator('#cp-lyrics').is_visible()
-    page.screenshot(path=str(R / 'qa/screenshots/mobile-commute-disc.png'))
-    page.locator('#cp-view').click()
-    route(page, 'commute')
-    route(page, f'commute/{MAIN}')
-    assert page.locator('#cp-lyrics').is_visible(), 'the chosen view is remembered while the app stays open'
-    sentences = TIMINGS[MAIN]['sentences']
-    lines = page.locator('#cp-lyrics li')
-    assert lines.count() == len(sentences)
-    target = 6
-    lines.nth(target).click()
-    page.wait_for_function('t => Math.abs(Number(document.querySelector("#cp-seek").value) - t) < 0.6',
-                           arg=sentences[target]['start'])
-    page.wait_for_function('i => document.querySelector("#cp-lyrics li.is-current")?.dataset.line === String(i)',
-                           arg=target)
-    no_overflow(page, 'commute-player')
-    page.screenshot(path=str(R / 'qa/screenshots/mobile-commute-lyrics.png'))
-    word = sentences[target]['text'].split()[0].strip(',.').lower()
-    before = len(state(page).get('wordContexts', []))
-    tap_word_and_save(page, '#cp-lyrics li.is-current', word)
-    assert len(state(page)['wordContexts']) == before + 1
-    REPORT['lyricLines'] = len(sentences)
+def desktop_layout(page, width):
+    open_route(page, "library")
+    expect(page.locator("h1")).to_have_text("听读书架", use_inner_text=True)
+    expect(page.locator(".library-cover-art")).to_be_visible()
+    backdrop = page.locator(".ambient-backdrop")
+    expect(backdrop).to_be_visible()
+    scene_name = "rain-window" if page.locator("html").get_attribute("data-theme") == "dark" else "maple-mist"
+    assert backdrop.evaluate(r"""async (element, name) => {
+        const source = getComputedStyle(element).backgroundImage.match(/url\("(.*?)"\)/)?.[1];
+        if (!source?.includes(`/build/art/${name}.`)) return false;
+        const image = new Image();
+        image.src = source;
+        await image.decode();
+        return image.naturalWidth > 1000;
+    }""", scene_name)
+    expect(page.locator(".board-choice")).to_have_count(9)
+    assert page.locator(".site-header").bounding_box()["x"] == 0
+    page.locator('.board-choice[data-category="c04"]').click()
+    expect(page.locator("#catalog-heading")).to_contain_text("地理与旅行")
+    expect(page.locator('.board-choice[data-category="c04"]')).to_be_visible()
+    expect(page.locator(".article-card")).to_have_count(10)
+    no_horizontal_scroll(page)
+
+    open_route(page, f"listen/{CHAPTER}")
+    expect(page.locator(".top-nav")).to_be_visible()
+    expect(page.locator(".mobile-nav")).to_be_hidden()
+    if width > 1100:
+        expect(page.locator(".playlist-rail")).to_be_visible()
+        assert page.locator(".playlist-rail").bounding_box()["x"] > page.locator(".listen-stage").bounding_box()["x"]
+    else:
+        expect(page.locator(".playlist-rail")).to_be_hidden()
+        page.get_by_role("button", name="同类篇目").click()
+        expect(page.locator("#listen-playlist")).to_be_visible()
+        page.locator("#listen-playlist").get_by_role("button", name="关闭").click()
+    page.locator('[data-mode="bilingual"]').click()
+    first = page.locator(".subtitle-paragraph").first
+    expect(first.locator(".sent-zh")).to_be_visible()
+    if width >= 1440:
+        assert first.locator(".sent-zh").bounding_box()["x"] > first.locator(".subtitle-english").bounding_box()["x"]
+    no_horizontal_scroll(page)
+
+    open_route(page, f"study/{CHAPTER}")
+    expect(page.locator(".study-rail")).to_be_visible()
+    expect(page.locator(".study-tab")).to_have_count(5)
+    no_horizontal_scroll(page)
+    open_route(page, "notebook")
+    expect(page.locator(".notebook-empty")).to_be_visible()
+    expect(page.locator("#mini-player")).to_be_visible()
+    assert scene_name in page.locator(".notebook-view .section-bar").evaluate(
+        "el => getComputedStyle(el).backgroundImage"
+    )
+    no_horizontal_scroll(page)
 
 
-def check_footer_gap(page):
-    route(page, f'room/{MAIN}')
-    page.locator('#play').click()
-    route(page, 'about')
-    page.locator('#dock-collapse').click()
-    page.evaluate('window.scrollTo(0, document.documentElement.scrollHeight)')
-    gap = page.evaluate('innerHeight - document.querySelector(".footer-fine").getBoundingClientRect().bottom')
-    assert gap < 40, gap
-    REPORT['collapsedPlayerFooterGap'] = round(gap)
-    page.locator('#dock-token').click()
-    page.locator('#play').click()
+def run_case(browser, size, check, *, mobile=True, theme="light"):
+    width, height = size
+    context = browser.new_context(
+        viewport={"width": width, "height": height}, is_mobile=mobile,
+        has_touch=mobile, reduced_motion="reduce", color_scheme=theme,
+    )
+    try:
+        page = context.new_page()
+        page.set_default_timeout(5000)
+        errors, network, desktop_images = [], [], []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.on("request", lambda request: network.append(request.url)
+                if request.url.startswith(("http:", "https:")) else None)
+        page.on("request", lambda request: desktop_images.append(request.url)
+                if "/build/art/maple-mist." in request.url or "/build/art/rain-window." in request.url else None)
+        check(page)
+        assert not errors, errors
+        assert not network, network
+        if mobile:
+            assert not desktop_images, desktop_images
+    finally:
+        context.close()
 
 
-def check_desktop(page):
-    """1440 keeps the desktop arrangement: rail player, full river, wide shelves, disc player."""
-    route(page, f'room/{MAIN}')
-    assert page.locator('.room-rail .room-transport').evaluate('e => getComputedStyle(e.parentElement).display') != 'contents'
-    route(page, 'library')
-    widths = page.locator('.bookcase .shelf').evaluate_all('els => new Set(els.map(e => Math.round(e.getBoundingClientRect().width))).size')
-    assert widths > 1, 'desktop niches keep their uneven widths'
-    tops = page.locator('.bookcase .shelf-orn').evaluate_all('els => els.filter(e => e.getClientRects().length).length')
-    assert tops == len(COLLECTIONS), 'desktop shelves keep their ornaments'
-    route(page, 'commute')
-    assert page.locator('.landing').evaluate_all('els => els.filter(e => e.getClientRects().length).length') == len(COLLECTIONS)
-    route(page, f'commute/{MAIN}')
-    assert not page.locator('#cp-lyrics').is_visible() and page.locator('#cp-disc').is_visible()
-    assert not page.locator('#cp-view').is_visible()
-    route(page, f'room/{MAIN}')
-    stage(page, 0)
-    assert page.locator('.listen-map').is_visible() and not page.locator('.listen-slot').is_visible()
-    assert not page.locator('#seek-marks').is_visible()
-
-
-REPORT_PATH = R / 'qa/reports/mobile-report.json'
-server = None
-try:
-    server = subprocess.Popen([sys.executable, 'tools/serve.py', str(DIST), '--port', '0'], cwd=R,
-                              stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
-    port = int(server.stdout.readline())
-    base = f'http://127.0.0.1:{port}/index.html'
+if __name__ == "__main__":
+    choices = [os.environ.get("BETWEEN_BROWSER"), shutil.which("chromium"),
+               "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
+    executable = next((p for p in choices if p and Path(p).exists()), None)
     with sync_playwright() as playwright:
-        candidates = [os.environ.get('BETWEEN_BROWSER'), shutil.which('chromium'), '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
-        executable = next((p for p in candidates if p and Path(p).exists()), None)
-        browser = playwright.chromium.launch(**({'executable_path': executable} if executable else {}),
-                                             args=['--no-sandbox', '--autoplay-policy=no-user-gesture-required'])
-        for viewport in [{'width': 390, 'height': 844}, {'width': 375, 'height': 667}]:
-            context, page, errors = open_page(browser, base, viewport)
-            check_room(page, viewport)
-            if viewport['width'] == 390:
-                check_shelves(page)
-            check_ferries(page)
-            check_lyrics(page)
-            check_footer_gap(page)
-            REPORT['viewports'].append(viewport)
-            finish(context, errors)
-        context, page, errors = open_page(browser, base, {'width': 1440, 'height': 1000})
-        check_desktop(page)
-        REPORT['desktopUnchanged'] = True
-        finish(context, errors)
+        browser = playwright.chromium.launch(**({"executable_path": executable} if executable else {}))
+        for size in PHONE_SIZES:
+            for theme in ("light", "dark"):
+                run_case(browser, size, lambda page: phone_layout(page, *size), theme=theme)
+            print(f"PASS: {size[0]}×{size[1]} light and dark", flush=True)
+        for check in (phone_interactions, legacy_recovery, protected_import):
+            run_case(browser, (390, 844), check)
+            print(f"PASS: {check.__name__}", flush=True)
+        for size in ((820, 900), (1024, 768), (1440, 1000), (1920, 1080)):
+            for theme in ("light", "dark"):
+                run_case(browser, size, lambda page: desktop_layout(page, size[0]), mobile=False, theme=theme)
+            print(f"PASS: desktop {size[0]}×{size[1]} light and dark", flush=True)
         browser.close()
-    REPORT['status'] = 'passed'
-    REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    print('PASS: phone room with icon header, no waveform, marks on the progress bar, bottom player and default loop, disc/lyric switch, words from listen-again and recall, 3×3 bookcase, one ferry at a time, lyric player, collapsed-player footer, desktop arrangement kept.')
-except Exception as error:
-    REPORT.update(status='failed', error=f'{type(error).__name__}: {error}')
-    REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    raise
-finally:
-    if server:
-        server.terminate(); server.wait(timeout=10)

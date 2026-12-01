@@ -63,7 +63,65 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     listenSample = null;
     audio.currentTime = position;
   }
-  const update = () =>
+  const syncMediaSession = () => {
+    try {
+      globalThis.Capacitor?.Plugins?.BackgroundAudio?.setPlaying?.({
+        playing: !audio.paused && !!chapter,
+        title: chapter?.titleZh || chapter?.title || "句间 Between",
+      });
+    } catch {
+      /* ignore non-Capacitor environments */
+    }
+    if (
+      typeof navigator === "undefined" ||
+      !("mediaSession" in navigator) ||
+      !navigator.mediaSession
+    )
+      return;
+    try {
+      if (chapter && typeof MediaMetadata === "function") {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: chapter.titleZh || chapter.title || "句间 Between",
+          artist: chapter.book?.title || "句间听读",
+          album: "句间 Between",
+        });
+      }
+      navigator.mediaSession.playbackState = audio.paused
+        ? "paused"
+        : "playing";
+    } catch {
+      /* ignore unsupported MediaSession fields */
+    }
+  };
+  if (
+    typeof navigator !== "undefined" &&
+    "mediaSession" in navigator &&
+    navigator.mediaSession?.setActionHandler
+  ) {
+    try {
+      navigator.mediaSession.setActionHandler("play", () =>
+        audio.play().catch(() => {}),
+      );
+      navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+      navigator.mediaSession.setActionHandler("seekbackward", () =>
+        seekNative(Math.max(0, audio.currentTime - 10)),
+      );
+      navigator.mediaSession.setActionHandler("seekforward", () =>
+        seekNative(
+          Math.min(
+            Number.isFinite(audio.duration)
+              ? audio.duration
+              : chapter?.duration || 0,
+            audio.currentTime + 10,
+          ),
+        ),
+      );
+    } catch {
+      /* ignore browser action handler restrictions */
+    }
+  }
+  const update = () => {
+    syncMediaSession();
     onUpdate({
       chapter,
       ready,
@@ -78,6 +136,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       rangeLoop,
       message,
     });
+  };
   function clearRange() {
     range = null;
     rangeLoop = false;

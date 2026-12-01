@@ -14,7 +14,12 @@ export function english(
     .map((part, i) => {
       const start = offset;
       offset += part.length;
-      if (i % 2 === 0) return esc(part);
+      if (
+        i % 2 === 0 ||
+        /\d/.test(text[start - 1] || "") ||
+        /\d/.test(text[offset] || "")
+      )
+        return esc(part);
       const key = keyFor(part),
         annotation = context.at?.(key, start),
         personal = (context.records || []).find((r) => {

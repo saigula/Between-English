@@ -34,6 +34,7 @@ export function validateState(value, catalog) {
   if (
     !record(value) ||
     value.version !== 2 ||
+    !(value.active === null || typeof value.active === "string") ||
     !record(value.sessions) ||
     !Array.isArray(value.clips)
   )
@@ -46,6 +47,7 @@ export function validateState(value, catalog) {
       !record(r.sessions) ||
       !Array.isArray(r.clips) ||
       !Array.isArray(r.wordContexts) ||
+      (r.recitations !== undefined && !Array.isArray(r.recitations)) ||
       !(r.active === null || typeof r.active === "string")
     )
       throw Error("归档记录无效");
@@ -260,6 +262,35 @@ export function validateState(value, catalog) {
       throw Error("摘录记录无效");
     seen.add(key);
   }
+  if (value.recitations !== undefined) {
+    if (!Array.isArray(value.recitations) || value.recitations.length > 5000)
+      throw Error("背诵收藏无效");
+    const seenRecitations = new Set();
+    for (const entry of value.recitations) {
+      const chapter = catalog.find((c) => c.id === entry?.chapter);
+      const key = `${entry?.chapter}:${entry?.kind}:${entry?.index}`;
+      const max =
+        entry?.kind === "paragraph"
+          ? paragraphCount(chapter)
+          : (chapter?.sentenceCount ?? chapter?.timing?.sentences?.length ?? 0);
+      const source =
+        entry?.kind === "paragraph"
+          ? chapter?.paragraphs?.[entry?.index]
+          : chapter?.timing?.sentences?.[entry?.index]?.text;
+      if (
+        !record(entry) ||
+        !chapter ||
+        !["sentence", "paragraph"].includes(entry.kind) ||
+        !index(entry.index, max) ||
+        !text(entry.quote) ||
+        !entry.quote.trim() ||
+        (source !== undefined && source !== entry.quote) ||
+        seenRecitations.has(key)
+      )
+        throw Error("背诵收藏与篇目不匹配");
+      seenRecitations.add(key);
+    }
+  }
   return value;
 }
 // 篇目下架后，引用它的记录原样移入 retired，不删除、不改写；
@@ -268,27 +299,47 @@ export function retireMissing(value, catalog) {
   if (
     !record(value) ||
     value.version !== 2 ||
+    !(value.active === null || typeof value.active === "string") ||
     !record(value.sessions) ||
     !Array.isArray(value.clips) ||
-    (value.wordContexts !== undefined && !Array.isArray(value.wordContexts))
+    (value.wordContexts !== undefined && !Array.isArray(value.wordContexts)) ||
+    (value.recitations !== undefined && !Array.isArray(value.recitations))
   )
     return null;
   const listed = new Set(catalog.map((c) => c.id));
-  const gone = (entry) => record(entry) && !listed.has(entry.chapter);
-  const prior = value.retired ?? {
-    sessions: {},
-    clips: [],
-    wordContexts: [],
-    active: null,
-  };
-  if (!record(prior) || !record(prior.sessions)) return null;
+  const gone = (entry) =>
+    record(entry) &&
+    typeof entry.chapter === "string" &&
+    !listed.has(entry.chapter);
+  const prior =
+    value.retired === undefined
+      ? {
+          sessions: {},
+          clips: [],
+          wordContexts: [],
+          active: null,
+        }
+      : value.retired;
+  if (
+    !record(prior) ||
+    !record(prior.sessions) ||
+    !Array.isArray(prior.clips) ||
+    !Array.isArray(prior.wordContexts) ||
+    (prior.recitations !== undefined && !Array.isArray(prior.recitations))
+  )
+    return null;
   const moved = Object.keys(value.sessions).filter((id) => !listed.has(id));
   const active =
     value.active !== null && !listed.has(value.active) ? value.active : null;
   const clips = value.clips.filter(gone);
   const contexts = (value.wordContexts || []).filter(gone);
+  const recitations = (value.recitations || []).filter(gone);
   if (
-    (!moved.length && !clips.length && !contexts.length && active === null) ||
+    (!moved.length &&
+      !clips.length &&
+      !contexts.length &&
+      !recitations.length &&
+      active === null) ||
     moved.some((id) => id in prior.sessions)
   )
     return null;
@@ -302,13 +353,20 @@ export function retireMissing(value, catalog) {
     ...(value.wordContexts && {
       wordContexts: value.wordContexts.filter((e) => !gone(e)),
     }),
+    ...(value.recitations && {
+      recitations: value.recitations.filter((e) => !gone(e)),
+    }),
     retired: {
+      ...prior,
       sessions: {
         ...prior.sessions,
         ...Object.fromEntries(moved.map((id) => [id, value.sessions[id]])),
       },
       clips: [...(prior.clips || []), ...clips],
       wordContexts: [...(prior.wordContexts || []), ...contexts],
+      ...(recitations.length && {
+        recitations: [...(prior.recitations || []), ...recitations],
+      }),
       active: active ?? prior.active ?? null,
     },
   };
@@ -317,6 +375,94 @@ export function retireMissing(value, catalog) {
   } catch {
     return null;
   }
+}
+
+// An old cursor or range can be valid in its own edition without describing the new audio.
+export function recoverUpdatedContent(value, catalog, previous) {
+  if (
+    !record(value) ||
+    !record(value.sessions) ||
+    !Array.isArray(value.clips) ||
+    (value.wordContexts !== undefined && !Array.isArray(value.wordContexts)) ||
+    (value.recitations !== undefined && !Array.isArray(value.recitations))
+  )
+    return null;
+
+  const currentById = new Map(catalog.map((chapter) => [chapter.id, chapter]));
+  const incompatible = new Map();
+  const valid = (state, chapters) => {
+    try {
+      return validateState(state, chapters);
+    } catch {
+      return null;
+    }
+  };
+  for (const old of previous) {
+    const current = currentById.get(old.id);
+    if (!current) continue;
+    const previousChapter =
+      old.textSha256 && old.textSha256 === current.textSha256
+        ? { ...current, ...old }
+        : old;
+    const belongs = (entry) => entry?.chapter === old.id;
+    const records = {
+      ...emptyState(),
+      sessions: Object.hasOwn(value.sessions, old.id)
+        ? { [old.id]: value.sessions[old.id] }
+        : {},
+      clips: value.clips.filter(belongs),
+      wordContexts: (value.wordContexts || []).filter(belongs),
+      recitations: (value.recitations || []).filter(belongs),
+    };
+    if (valid(records, [current])) continue;
+    if (!valid(records, [previousChapter])) return null;
+    incompatible.set(old.id, previousChapter);
+  }
+  if (!incompatible.size) return null;
+
+  const legacyBounds = catalog.map((c) => incompatible.get(c.id) || c);
+  const original =
+    valid(value, legacyBounds) || retireMissing(value, legacyBounds);
+  if (!original) return null;
+  const next = JSON.parse(JSON.stringify(original));
+  const archive = (next.retired ||= {
+    sessions: {},
+    clips: [],
+    wordContexts: [],
+    active: null,
+  });
+  for (const [id, old] of incompatible) {
+    const current = currentById.get(id);
+    const sameText = old.textSha256 && old.textSha256 === current.textSha256;
+    const session = next.sessions[id];
+    if (session) {
+      if (Object.hasOwn(archive.sessions, id)) return null;
+      archive.sessions[id] = session;
+      next.sessions[id] = {
+        ...emptySession(),
+        note: session.note,
+        events: session.events,
+        ...(sameText && { passage: session.passage, drafts: session.drafts }),
+      };
+    }
+    if (!sameText) {
+      archive.clips.push(...next.clips.filter((clip) => clip.chapter === id));
+      next.clips = next.clips.filter((clip) => clip.chapter !== id);
+    }
+    for (const field of ["wordContexts", "recitations"]) {
+      if (!next[field]) continue;
+      next[field] = next[field].filter((entry) => {
+        if (
+          entry.chapter !== id ||
+          valid({ ...emptyState(), [field]: [entry] }, [current])
+        )
+          return true;
+        (archive[field] ||= []).push(entry);
+        return false;
+      });
+    }
+  }
+  return valid(next, catalog);
 }
 export function migrateV1(raw, catalog) {
   const old = JSON.parse(raw);

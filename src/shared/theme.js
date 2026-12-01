@@ -13,12 +13,16 @@ export function currentTheme() {
 }
 export function applyTheme(theme = currentTheme()) {
   document.documentElement.dataset.theme = theme;
+  const background = getComputedStyle(document.documentElement)
+    .getPropertyValue("--bg")
+    .trim();
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", theme === "dark" ? "#161823" : "#fffbf0");
+    ?.setAttribute("content", background);
   const button = document.getElementById("theme-toggle");
   if (button) {
-    button.textContent = theme === "dark" ? "浅色" : "深色";
+    document.getElementById("theme-label").textContent =
+      theme === "dark" ? "浅色" : "深色";
     button.setAttribute(
       "aria-label",
       `切换为${theme === "dark" ? "浅色" : "深色"}主题`,

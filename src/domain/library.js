@@ -79,34 +79,6 @@ export const DIFFICULTIES = {
   challenging: "困难",
 };
 
-export const EDITOR_RECOMMENDATIONS = [
-  {
-    chapter: "c02-19",
-    reason:
-      "一张全家福里多出一只手套。线索在揭底前都已交代，适合先整篇听，再回头找线索。",
-  },
-  {
-    chapter: "c09-01",
-    reason:
-      "《山海经》寥寥几笔的精卫，加上后人的三种读法；篇幅短，句子清楚，适合背诵。",
-  },
-  {
-    chapter: "c04-19",
-    reason:
-      "太阳落下了，夜晚却没有来。用一个场景讲清日落与暮光的区别，地点和数字都具体。",
-  },
-  {
-    chapter: "c01-23",
-    reason:
-      "从一句古方到一百九十次失败后的发现；较长的真实故事，适合按部分慢慢听。",
-  },
-  {
-    chapter: "c07-24",
-    reason:
-      "导航为什么让你右转进小街？把日常经验拆成网络、成本与估算，结构清楚。",
-  },
-];
-
 // 九大板块：音频与内容只按 C01–C09 归类；时长与难度只在万卷里作筛选条件。
 export function boards(catalog, collections) {
   return collections.map((board) => ({

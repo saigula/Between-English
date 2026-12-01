@@ -1,22 +1,66 @@
-import { action, modal } from "../shared/ui.js";
-import { SPEEDS } from "../infrastructure/player.js";
+import { esc, action, icon, modal, playControl } from "../shared/ui.js";
 
-const ico = (paths) =>
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
-// 收起后的两种小像：书斋是一卷未展开的奏折，行舟是船头朝前、系在系缆柱上的小船。
-const TOKEN = `<svg class="token-art token-scroll" viewBox="0 0 96 64" aria-hidden="true"><g class="t-roll"><rect class="t-knob" x="4" y="27" width="12" height="10" rx="3"/><rect class="t-knob" x="80" y="27" width="12" height="10" rx="3"/><rect class="t-paper" x="12" y="17" width="72" height="30" rx="6"/><path class="t-fold" d="M24 17v30M36 17v30M60 17v30M72 17v30"/><rect class="t-band" x="44" y="15" width="8" height="34" rx="1"/><path class="t-tail" d="M48 48q-7 7-12 12M48 48q6 7 10 12"/><rect class="t-tag" x="55" y="21" width="12" height="15" rx="1"/><text class="t-tag-text" x="61" y="32.5">奏</text></g></svg><svg class="token-art token-boat" viewBox="0 14 120 54" aria-hidden="true"><path class="t-pier" d="M0 47h26v7H0z"/><rect class="t-post" x="9" y="29" width="8" height="19" rx="2"/><rect class="t-post" x="7" y="27" width="12" height="4" rx="2"/><path class="t-rope" d="M17 35q16 14 33 11"/><g class="t-float"><path class="t-canopy" d="M46 42q0-24 18-24t18 24z"/><path class="t-mouth" d="M53 42q0-14 11-14t11 14z"/><path class="t-rib" d="M49 33h30M47 38h34"/><path class="t-hull" d="M40 41h48l-8 14q-16 6-32 0z"/><circle class="t-lamp" cx="64" cy="47" r="2.6"/></g><path class="t-water" d="M20 58q6-3 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0M28 65q6-3 12 0t12 0 12 0 12 0 12 0 12 0"/></svg>`;
-export function shell() {
-  return `<header class="site-header"><a class="wordmark" href="#/" aria-label="句间，返回首页"><span class="seal" aria-hidden="true">句</span><span class="wordmark-text">句间</span><span class="wordmark-en">BETWEEN</span></a><nav class="realm-switch" aria-label="四个板块">${[
-    ["library", "study", "斋", "书斋", "STUDY"],
-    ["commute", "commute", "舟", "行舟", "VOYAGE"],
-    ["catalog", "archive", "卷", "万卷", "LIBRARY"],
-    ["notebook", "notes", "札", "札记", "NOTES"],
-  ]
-    .map(
-      ([to, realm, glyph, name, en]) =>
-        `<a href="#/${to}" data-realm="${realm}"><span class="nav-seal" aria-hidden="true">${glyph}</span><b>${name}</b><small>${en}</small></a>`,
-    )
-    .join(
-      "",
-    )}</nav><button type="button" id="theme-toggle" class="theme-toggle" data-action="toggle-theme" aria-label="切换主题">深色</button></header><div class="storage-warning" id="storage-warning" role="status" hidden></div><main id="main"></main><footer class="site-footer"><div class="footer-rod" aria-hidden="true"></div><div class="footer-body"><div class="footer-mark"><span class="seal" aria-hidden="true">句</span><div><b>句间 BETWEEN</b><span class="footer-line" lang="en">A little closer, every listen.</span></div></div><p class="footer-verse" aria-hidden="true"><span>一卷书斋</span><span>一叶行舟</span><span>万卷有声</span><span>札记留痕</span></p><nav aria-label="页脚"><button type="button" id="mascot-toggle" class="text-button" data-action="toggle-mascot" aria-pressed="true">让墨墨休息</button><a href="#/colors">色谱</a><a href="#/about">素材与数据说明 ↗</a></nav></div><p class="footer-fine">九大板块 · 音频随应用打包 · 记录只存在这台设备</p></footer><section id="player" class="player-dock" aria-label="音频播放器" hidden>${action("expand-player", `${TOKEN}<span class="token-label">展开</span>`, 'id="dock-token" aria-label="展开播放器"', "dock-token")}<div class="transport">${action("back", ico('<path d="M4 4v5h5"/><path d="M4.6 9A8 8 0 1 1 4 13"/>') + "<small>10</small>", 'aria-label="后退十秒"', "dock-icon dock-skip")}${action("play", ico('<path class="i-play" d="M8 5.5v13l10.5-6.5z"/><path class="i-pause" d="M8 5v14M16 5v14"/>'), 'id="play" data-state="paused" aria-label="播放"', "play-button")}${action("forward", ico('<path d="M20 4v5h-5"/><path d="M19.4 9A8 8 0 1 0 20 13"/>') + "<small>10</small>", 'aria-label="前进十秒"', "dock-icon dock-skip")}</div><div class="dock-main"><div class="dock-head"><div class="dock-title"><span id="track-number"></span><a href="#" id="track-title"></a><span id="playback-range">整篇播放</span></div><a href="#" id="player-return" class="dock-return">回到聆听 ↗</a></div><div class="timeline"><label class="sr-only" for="seek">播放进度</label><input id="seek" type="range" min="0" max="1" step="0.1" value="0"><div class="seek-marks" id="seek-marks" aria-hidden="true"></div><div><span id="elapsed">0:00</span><span id="duration">0:00</span></div></div></div><div class="dock-side"><details class="player-pop player-volume"><summary class="dock-icon" id="volume-toggle" aria-label="音量">${ico('<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="i-wave" d="M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10"/><path class="i-mute" d="m16 10 4 4m0-4-4 4"/>')}</summary><div class="pop-panel volume-panel"><label class="volume"><span class="sr-only">音量</span><input id="volume" type="range" min="0" max="1" step="0.05" value="1"></label>${action("toggle-mute", "静音", 'id="mute" aria-pressed="false" aria-label="静音"', "dock-mute")}</div></details>${action("loop", ico('<path d="M17 3l3 3-3 3"/><path d="M4 12v-1a5 5 0 0 1 5-5h11"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v1a5 5 0 0 1-5 5H4"/>'), 'id="loop" aria-pressed="true" aria-label="整篇循环"', "dock-icon dock-loop")}<details class="player-tools player-pop"><summary class="dock-icon" aria-label="播放工具">${ico('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>')}</summary><div class="pop-panel player-options"><span class="pop-title">播放速度 <b id="speed-now">1.0×</b></span><div class="speed-row" role="group" aria-label="播放速度">${SPEEDS.map((r) => action("speed", r.toFixed(1), `data-rate="${r}" aria-pressed="${r === 1}"`, "speed-chip")).join("")}</div><p class="pop-note">速度只改变播放，不记入听读记录。</p></div></details>${action("collapse-player", ico('<path d="m6 10 6 6 6-6"/>'), 'id="dock-collapse" aria-label="收起播放器"', "dock-icon dock-collapse")}${action("close-player", ico('<path d="m7 7 10 10M17 7 7 17"/>'), 'aria-label="暂停并关闭播放器"', "dock-icon dock-close")}</div><div id="range-controls" class="range-controls" hidden>${action("toggle-range-loop", "重复这段", 'id="range-loop" aria-pressed="false" disabled', "text-button")}${action("full-playback", "切回整篇播放", 'id="full-playback" disabled', "text-button")}</div><span id="audio-status" role="status"></span></section><span class="loop-tip" id="loop-tip" role="status" hidden></span><div class="toast" id="toast" role="status" hidden></div><dialog id="word-dialog" aria-labelledby="word-title" aria-modal="false"><div id="word-content"></div><form method="dialog"><button class="button secondary">关闭释义</button></form></dialog><dialog id="vocabulary-dialog" aria-labelledby="vocabulary-title"><h2 id="vocabulary-title">我的生词</h2><div id="vocabulary-content"></div><form method="dialog"><button class="button secondary">关闭生词本</button></form></dialog><input id="import-file" type="file" accept="application/json,.json" hidden>${modal("confirm-read", "未完整播放，是否进入查看原文？", `<p>这篇音频还有未完整听过的部分。可以继续听，也可以现在进入下一步；进入原文不会记为已听完或已听懂。</p><div class="dialog-actions">${action("cancel-read", "继续听", "", "button secondary")}${action("confirm-read", "进入下一步", "", "button primary")}</div>`)}${modal("confirm-import", "替换当前听读记录？", `<p id="import-summary"></p><p>建议先导出当前备份。替换仅影响此版本；旧版课程记录保持不变。</p><div class="dialog-actions">${action("cancel-import", "保留当前记录", "", "button secondary")}${action("confirm-import", "确认替换", "", "button primary")}</div>`)}`;
+export function shell({ light, dark }) {
+  return `
+    <div class="app-shell" style="--scene-light: url('${esc(light)}'); --scene-dark: url('${esc(dark)}')">
+      <div class="ambient-backdrop" aria-hidden="true"></div>
+      <header class="site-header glass">
+        <a class="brand" href="#/library" aria-label="句间首页">
+          <span class="brand-mark" aria-hidden="true">句</span>
+          <span class="brand-name">句间<small lang="en">Between</small></span>
+        </a>
+        <nav class="top-nav" aria-label="主导航">
+          <a href="#/library" data-nav="library">${icon("book")}<span>选篇</span></a>
+          <a href="#/listen" data-nav="listen" id="nav-listen">${icon("headphones")}<span>纯听</span></a>
+          <a href="#/study" data-nav="study" id="nav-study">${icon("pen")}<span>精学</span></a>
+          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>笔记本</span></a>
+        </nav>
+        <div class="header-actions">
+          <a class="site-info icon-btn" href="#/about" aria-label="关于与备份" data-nav="about">${icon("info")}<span>关于与备份</span></a>
+          <button type="button" id="theme-toggle" class="pill-btn soft" data-action="toggle-theme" aria-label="切换主题">
+            ${icon("moon")}${icon("sun")}<span id="theme-label">深色</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="storage-warning" id="storage-warning" aria-label="本机保存" hidden>
+        <p id="storage-message" role="status"></p>
+        <div class="article-actions">
+          ${action("export-raw", "导出原始记录", 'id="storage-export-raw"', "pill-btn soft")}
+          ${action("import", "导入备份", "", "pill-btn soft")}
+        </div>
+      </section>
+      <main class="main-wrap" id="main" tabindex="-1"></main>
+
+      <div class="bottom-dock">
+        <section id="mini-player" class="mini-player glass" aria-label="播放中的篇目" hidden>
+          <a class="mini-meta" href="#/listen" id="mini-title">
+            <span class="mini-title" id="mini-chapter">正在播放</span>
+            <span id="mini-sub" class="mini-sub">00:00 / 00:00</span>
+          </a>
+          <div class="mini-controls">
+            ${playControl("mini-play")}
+            ${action("close-player", icon("close"), 'aria-label="停止播放"', "icon-btn")}
+          </div>
+        </section>
+
+        <nav class="mobile-nav" aria-label="手机底部导航">
+          <a href="#/library" data-nav="library">${icon("book")}<span>选篇</span></a>
+          <a href="#/listen" data-nav="listen" id="mnav-listen">${icon("headphones")}<span>纯听</span></a>
+          <a href="#/study" data-nav="study" id="mnav-study">${icon("pen")}<span>精学</span></a>
+          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>笔记本</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+    <dialog id="word-dialog" aria-labelledby="word-title" aria-modal="false">
+      <div id="word-content"></div>
+      <form method="dialog" class="dialog-actions">
+        <button class="pill-btn soft">关闭释义</button>
+      </form>
+    </dialog>
+    <input id="import-file" type="file" accept="application/json,.json" hidden />
+    ${modal("confirm-import", "替换当前学习记录？", `<p id="import-summary"></p><p class="fine">建议先导出当前备份。替换仅影响本机此版本记录。</p><div class="dialog-actions">${action("cancel-import", "保留当前", "", "pill-btn soft")}${action("confirm-import", "确认替换", "", "pill-btn primary")}</div>`)}
+  `;
 }

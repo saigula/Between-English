@@ -1,12 +1,24 @@
 import { TOPICS } from "../domain/library.js";
 
+const VALID_STUDY_TABS = new Set([
+  "read",
+  "recite",
+  "transfer",
+  "notes",
+  "words",
+]);
+
 export function parseRoute(hash, catalog) {
   const [path, query = ""] = hash.replace(/^#\/?/, "").split("?");
-  const [name = "library", id] = path.split("/");
+  const [rawName, id] = path.split("/");
+  const name = rawName || "welcome";
   const params = new URLSearchParams(query);
-  if (["catalog", "library"].includes(name))
+
+  if (["library", "catalog", "welcome"].includes(name)) {
+    const page = Number(params.get("page"));
     return {
       name,
+      page: Number.isSafeInteger(page) && page > 0 ? page : 1,
       topic: Object.hasOwn(TOPICS, params.get("topic") || "")
         ? params.get("topic")
         : "all",
@@ -26,24 +38,37 @@ export function parseRoute(hash, catalog) {
         : "all",
       q: (params.get("q") || "").slice(0, 120),
       started: params.get("started") === "yes",
-      view: params.get("view") === "covers" ? "covers" : "list",
     };
-  if (name === "notebook")
+  }
+
+  if (name === "notebook") {
     return {
-      name,
-      view: ["words", "notes", "attempts"].includes(params.get("view"))
+      name: "notebook",
+      view: ["marks", "words", "clips", "notes", "attempts"].includes(
+        params.get("view"),
+      )
         ? params.get("view")
-        : "clips",
+        : "marks",
     };
-  if (name === "commute") {
-    if (!id) return { name };
-    if (catalog.some((c) => c.id === id)) return { name, id };
+  }
+
+  if (["about", "colors", "ui"].includes(name)) {
+    return { name: "about" };
+  }
+
+  if (["listen", "commute"].includes(name)) {
+    if (!id) {
+      return { name: "listen", id: catalog[0]?.id || null };
+    }
+    if (catalog.some((c) => c.id === id)) {
+      return { name: "listen", id };
+    }
     return { name: "missing" };
   }
-  if (["ui", "colors"].includes(name)) return { name: "colors" };
-  if (["library", "about", "welcome"].includes(name) || !name)
-    return { name: name || "welcome" };
-  if (["room", "story"].includes(name) && catalog.some((c) => c.id === id)) {
+
+  if (["study", "room", "story"].includes(name)) {
+    if (!id) return { name: "library" };
+    if (!catalog.some((c) => c.id === id)) return { name: "missing" };
     const readIndex = (key) => {
       const raw = params.get(key);
       return raw !== null &&
@@ -52,15 +77,25 @@ export function parseRoute(hash, catalog) {
         ? Number(raw)
         : null;
     };
-    const stage = readIndex("stage");
+    const paragraph = readIndex("paragraph");
+    const passage = readIndex("passage");
+    const raw = params.get("tab");
+    const rawTab =
+      raw === "dialogue" ? "transfer" : raw === "retell" ? "recite" : raw;
+    const stage = params.get("stage");
+    const tab = VALID_STUDY_TABS.has(rawTab)
+      ? rawTab
+      : stage === "3"
+        ? "recite"
+        : null;
     return {
-      name,
+      name: "study",
       id,
-      passage: readIndex("passage"),
-      paragraph: readIndex("paragraph"),
-      stage: stage !== null && stage < 4 ? stage : null,
-      review: params.get("review") === "yes",
+      paragraph,
+      passage,
+      tab,
     };
   }
+
   return { name: "missing" };
 }

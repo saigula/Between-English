@@ -1,14 +1,8 @@
 import "./styles/tokens.css";
-import "./styles/base.css";
-import "./styles/shell.css";
-import "./styles/home.css";
-import "./styles/hub.css";
-import "./styles/catalog.css";
-import "./styles/archive.css";
-import "./styles/commute.css";
-import "./styles/study.css";
-import "./styles/mascot.css";
-import "./styles/mobile.css";
+import "./styles/layout.css";
+import "./styles/views.css";
+import "./styles/desktop.css";
+import "./styles/phone.css";
 import { applyTheme } from "./shared/theme.js";
 applyTheme();
 import { bootstrap } from "./app/bootstrap.js";

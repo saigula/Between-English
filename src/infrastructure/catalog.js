@@ -1,7 +1,10 @@
 import manifest from "../../build/content-manifest.json";
 
 export const art = manifest.art;
+export const desktopBackdrops = manifest.desktopBackdrops;
+export const libraryCover = manifest.libraryCover;
 export const collections = manifest.collections;
+export const legacyCatalog = manifest.legacyCatalog;
 export const catalog = manifest.catalog.map((c) => ({
   ...c,
   book: collections.find((b) => b.id === c.collection),
@@ -238,6 +241,22 @@ export async function loadChapter(id) {
         throw Error("语境词义无效。");
       contextIds.add(context.id);
     }
+    if (learning.dialogue !== undefined && learning.dialogue !== null) {
+      const dlg = learning.dialogue;
+      if (
+        !record(dlg) ||
+        !filled(dlg.title) ||
+        !Array.isArray(dlg.turns) ||
+        dlg.turns.length < 4 ||
+        dlg.turns.some(
+          (t) =>
+            !record(t) ||
+            ["speaker", "avatar", "en", "zh"].some((k) => !filled(t[k])) ||
+            (t.isUser && !filled(t.intent)),
+        )
+      )
+        throw Error("情景对话数据无效。");
+    }
   });
   Object.assign(chapter, {
     paragraphs: payload.paragraphs,
@@ -249,27 +268,62 @@ export async function loadChapter(id) {
   return chapter;
 }
 
-export async function loadDictionary() {
-  if (Object.keys(dictionary).length) return dictionary;
-  const payload = await loadContent(manifest.dictionary, (data) => {
-    if (
-      !record(data) ||
-      !Object.keys(data).length ||
-      Object.entries(data).some(
-        ([key, entry]) =>
-          !/^[a-z]+(?:'[a-z]+)?$/.test(key) ||
-          !record(entry) ||
-          typeof entry.short !== "string" ||
-          !entry.short.trim() ||
-          !Array.isArray(entry.senses) ||
-          !entry.senses.length ||
-          entry.senses.some((s) => typeof s !== "string" || !s.trim()) ||
-          typeof entry.definition !== "string" ||
-          typeof entry.phonetic !== "string",
-      )
+const loadedDictionaryShards = new Set();
+
+function validateDictionaryShard(data) {
+  if (
+    !record(data) ||
+    !Object.keys(data).length ||
+    Object.entries(data).some(
+      ([key, entry]) =>
+        !/^[a-z]+(?:'[a-z]+)?$/.test(key) ||
+        !record(entry) ||
+        typeof entry.short !== "string" ||
+        !entry.short.trim() ||
+        !Array.isArray(entry.senses) ||
+        !entry.senses.length ||
+        entry.senses.some((s) => typeof s !== "string" || !s.trim()) ||
+        typeof entry.definition !== "string" ||
+        typeof entry.phonetic !== "string",
     )
-      throw Error("离线词典不完整，请重新获取完整应用文件夹。");
+  )
+    throw Error("离线词典不完整，请重新获取完整应用文件夹。");
+}
+
+export async function loadDictionary(target) {
+  const shards = manifest.dictionaryShards || {};
+  let letters;
+  if (typeof target === "string") {
+    const ch = target
+      .trim()
+      .toLowerCase()
+      .replace(/^[^a-z]+/, "")[0];
+    letters = ch && shards[ch] ? [ch] : [];
+  } else if (Array.isArray(target)) {
+    letters = [
+      ...new Set(
+        target
+          .map(
+            (w) =>
+              String(w || "")
+                .trim()
+                .toLowerCase()
+                .replace(/^[^a-z]+/, "")[0],
+          )
+          .filter((ch) => ch && shards[ch]),
+      ),
+    ];
+  } else {
+    letters = Object.keys(shards);
+  }
+  const pending = letters.filter((ch) => !loadedDictionaryShards.has(ch));
+  if (!pending.length) return dictionary;
+  const payloads = await Promise.all(
+    pending.map((ch) => loadContent(shards[ch], validateDictionaryShard)),
+  );
+  pending.forEach((ch, idx) => {
+    Object.assign(dictionary, payloads[idx]);
+    loadedDictionaryShards.add(ch);
   });
-  Object.assign(dictionary, payload);
   return dictionary;
 }

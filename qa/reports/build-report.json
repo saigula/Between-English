@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "chapters": 126,
-  "contentHashesVerified": 127,
-  "portableFilesVerified": 393,
+  "chapters": 270,
+  "contentHashesVerified": 296,
+  "portableFilesVerified": 853,
   "budgets": {
     "htmlBytes": 4096,
     "startupApplicationBytes": 163840,
@@ -55,12 +55,12 @@
     ]
   },
   "summary": {
-    "entryBytes": 1048,
-    "startupScriptBytes": 221167,
-    "catalogIndexBytes": 82370,
-    "startupApplicationBytes": 138797,
-    "stylesheetBytes": 130988,
-    "startupCodeBytes": 353203,
+    "entryBytes": 1735,
+    "startupScriptBytes": 254137,
+    "catalogIndexBytes": 131545,
+    "startupApplicationBytes": 122592,
+    "stylesheetBytes": 45571,
+    "startupCodeBytes": 301443,
     "portalFullImageBytes": 1853822,
     "portalResponsiveImages": [
       {
@@ -79,10 +79,11 @@
         "path": "build/art/listening-portal-1200.bbb57ba837363f74.webp"
       }
     ],
-    "dictionaryBytes": 2165953,
-    "chapterChunksBytes": 3042329,
-    "audioBytes": 196930368,
-    "subtitleBytes": 790499,
-    "publicationBytes": 207230591
+    "dictionaryShards": 26,
+    "dictionaryBytes": 4549804,
+    "chapterChunksBytes": 5673378,
+    "audioBytes": 716271445,
+    "subtitleBytes": 1145275,
+    "publicationBytes": 732524434
   }
 }

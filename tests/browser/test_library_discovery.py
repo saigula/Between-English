@@ -1,6 +1,6 @@
-"""Real recommendation controls and local audio; isolated contexts contain no seed progress."""
+"""Real library discovery, nine board filters, and local audio; isolated contexts contain no seed progress."""
 from pathlib import Path
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse
 import hashlib, json, math, os, re, shutil, subprocess, sys
 from playwright.sync_api import sync_playwright
 
@@ -37,7 +37,7 @@ def audit_audio():
                      'sha256Verified': True, 'codec': 'mp3', 'decodedPrefixSeconds': .1,
                      'mediaDurationSeconds': duration, 'catalogDurationSeconds': chapter['duration']})
     REPORT['audioFiles'] = {'count': len(rows), 'totalBytes': sum(r['bytes'] for r in rows),
-                           'mediaDurationSeconds': sum(r['mediaDurationSeconds'] for r in rows), 'recordings': rows}
+                            'mediaDurationSeconds': sum(r['mediaDurationSeconds'] for r in rows), 'recordings': rows}
 
 
 def wait_route(page, name):
@@ -50,12 +50,13 @@ def wait_route(page, name):
 
 def route(page, path):
     page.evaluate('path => location.hash = "#/" + path', path)
-    wait_route(page, path.split('?')[0])
+    wait_route(page, path.split('?')[0].split('/')[0])
 
 
 def open_page(browser, base, viewport, reduced=True):
     context = browser.new_context(viewport=viewport, reduced_motion='reduce' if reduced else 'no-preference')
     page = context.new_page()
+    page.set_default_timeout(15000)
     errors, requests = [], []
     page.on('pageerror', lambda error: errors.append(str(error)))
     def request(record):
@@ -72,14 +73,6 @@ def open_page(browser, base, viewport, reduced=True):
         window.__qaAudios.push(audio); return audio;
       };
       window.Audio.prototype = NativeAudio.prototype;
-      const observer = new MutationObserver(() => {
-        const title = document.querySelector('[data-carousel-slide="0"] .pick-copy h2');
-        if (!title) return;
-        let opacity = 1;
-        for (let node = title; node; node = node.parentElement) opacity *= Number(getComputedStyle(node).opacity);
-        window.__qaFirstRecommendation = {opacity, text: title.textContent}; observer.disconnect();
-      });
-      observer.observe(document, {childList: true, subtree: true});
     })();''')
     page.goto(base + '#/library', wait_until='domcontentloaded')
     wait_route(page, 'library')
@@ -94,25 +87,7 @@ def finish(context, errors):
 
 def no_progress(page):
     assert page.evaluate('(key) => localStorage.getItem(key)', KEY) is None
-    assert page.evaluate('window.__qaAudioPlays === 0 && window.__qaAudios.every(a => a.paused && !a.currentSrc)')
-
-
-def index(page, value):
-    page.wait_for_function('''value => {
-      const slide = document.querySelector(`[data-carousel-slide="${value}"]`);
-      const track = document.querySelector('[data-carousel-track]');
-      return slide?.dataset.active === 'true' && !slide.inert && slide.getAttribute('aria-hidden') === 'false' &&
-        getComputedStyle(slide).visibility === 'visible' &&
-        document.querySelector(`[data-carousel-go="${value}"]`)?.getAttribute('aria-current') === 'true';
-    }''', arg=value)
-    assert page.locator('[data-carousel-slide][data-active="true"]').count() == 1
-    assert page.locator('[data-carousel-go][aria-current="true"]').count() == 1
-    count = page.locator('[data-carousel-slide]').count()
-    assert page.locator('[data-carousel-status]').inner_text() == f'{value + 1} / {count}'
-    assert page.locator('[data-carousel-step="-1"]').is_disabled() == (value == 0)
-    assert page.locator('[data-carousel-step="1"]').is_disabled() == (value == count - 1)
-    assert page.locator('[data-carousel-slide][data-active="false"]').evaluate_all(
-        '(els) => els.every(e => e.inert && e.getAttribute("aria-hidden") === "true")')
+    assert page.evaluate('() => window.__qaAudioPlays === 0 && window.__qaAudios.every(a => a.paused && !a.currentSrc)')
 
 
 def no_overflow(page, name):
@@ -120,59 +95,6 @@ def no_overflow(page, name):
       scrollWidth: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth)})''')
     assert box['scrollWidth'] <= box['width'] + 1, (name, box)
     REPORT['layouts'].append({'name': name, **box})
-
-
-def check_controls(page):
-    count = page.locator('[data-carousel-slide]').count()
-    assert count == 5
-    assert page.locator('[data-recommendation-listen].primary').count() == 1
-    index(page, 0)
-    page.locator('[data-carousel-step="1"]').click(); index(page, 1)
-    page.locator('[data-carousel-step="1"]').click(); index(page, 2)
-    page.locator('[data-carousel-step="-1"]').click(); index(page, 1)
-    for n in range(count):
-        page.locator(f'[data-carousel-go="{n}"]').press('Enter'); index(page, n)
-        slide = page.locator(f'[data-carousel-slide="{n}"]')
-        assert slide.locator('[data-recommendation-listen]').is_visible()
-        assert slide.locator('[data-recommendation-listen]').get_attribute('href') == '#/room/' + slide.get_attribute('data-chapter')
-        assert slide.locator('.pick-copy h2').evaluate('''e => {
-          let opacity = 1; for (let node = e; node; node = node.parentElement) opacity *= Number(getComputedStyle(node).opacity);
-          return opacity === 1 && e.getBoundingClientRect().height > 0;
-        }''')
-    track = page.locator('[data-carousel-track]')
-    track.focus(); page.keyboard.press('Home'); index(page, 0)
-    page.keyboard.press('ArrowRight'); index(page, 1)
-    page.keyboard.press('ArrowLeft'); index(page, 0)
-    page.keyboard.press('End'); index(page, count - 1)
-    page.keyboard.press('ArrowRight'); index(page, count - 1)
-    page.keyboard.press('Home'); index(page, 0)
-    page.keyboard.press('ArrowLeft'); index(page, 0)
-    # The fan's ribs are the navigation; autoplay stays off under reduced motion.
-    page.locator('[data-carousel-go="3"]').press('Enter'); index(page, 3)
-    assert page.locator('[data-carousel-pause]').get_attribute('aria-pressed') == 'true'
-    page.wait_for_timeout(5600); index(page, 3)
-    track.focus(); page.keyboard.press('Home'); index(page, 0)
-    no_progress(page)
-
-
-def check_metadata(page):
-    borders = {}
-    for slide in page.locator('[data-carousel-slide]').all():
-        chapter = BY_ID[slide.get_attribute('data-chapter')]
-        duration = slide.locator('.duration-value')
-        assert float(duration.get_attribute('data-duration')) == chapter['duration']
-        text = re.search(r'(\d+)\s*分\s*(\d+)\s*秒', duration.text_content())
-        assert text and int(text[1]) * 60 + int(text[2]) == math.floor(chapter['duration'])
-        badge = slide.locator('.difficulty-badge')
-        label = {'lighter': '简单', 'layered': '较难', 'challenging': '困难'}[chapter['difficulty']]
-        assert badge.text_content() == '素材难度 · ' + label
-        styles = badge.evaluate('e => {const s = getComputedStyle(e); return {color:s.borderTopColor, width:s.borderTopWidth, style:s.borderTopStyle, size:parseFloat(s.fontSize)}}')
-        prominent = duration.evaluate('e => {const s = getComputedStyle(e); return {size:parseFloat(s.fontSize), weight:Number(s.fontWeight)}}')
-        assert prominent['size'] > styles['size'] and prominent['weight'] >= 600
-        assert float(styles['width'].removesuffix('px')) > 0 and styles['style'] != 'none'
-        borders[chapter['difficulty']] = styles
-    assert len(borders) >= 2 and len({s['color'] for s in borders.values()}) == len(borders), borders
-    REPORT['difficultyComputedBorders'] = borders
 
 
 def matching(filters):
@@ -188,104 +110,73 @@ def matching(filters):
 
 
 def check_categories(page):
-    shelves = page.locator('[data-shelf]').evaluate_all('''els => els.map(e => ({id:e.dataset.shelf,
-      href:e.querySelector("[data-shelf-all]").getAttribute("href"),
-      count:Number(e.querySelector("[data-category-count]").textContent),
-      picks:[...e.querySelectorAll(".shelf-card")].map(a => a.getAttribute("href").split("/").pop())}))''')
-    assert [x['id'] for x in shelves] == [f'c0{i}' for i in range(1, 10)]
-    for shelf in shelves:
-        filters = {k: v[0] for k, v in parse_qs(shelf['href'].partition('?')[2]).items()}
-        expected = matching(filters)
-        assert len(expected) == shelf['count'] and expected
-        assert sorted(shelf['picks']) == sorted(expected), shelf
-        page.locator(f'[data-shelf="{shelf["id"]}"] [data-shelf-all]').click()
-        wait_route(page, 'catalog')
-        actual = page.locator('.chapter-card').evaluate_all('els => els.map(e => e.getAttribute("href").split("/").pop())')
-        assert sorted(actual) == sorted(expected), shelf
-        REPORT['categories'].append({**shelf, 'actualChapters': actual})
-        no_overflow(page, 'shelf/' + shelf['id'])
-        route(page, 'library'); no_progress(page)
-    route(page, 'catalog')
-    categories = page.locator('.trail-card[data-category]').evaluate_all('els => els.map(e => ({id:e.dataset.category, href:e.getAttribute("href"), count:Number(e.querySelector("[data-category-count]").textContent)}))')
-    assert [x['id'] for x in categories] == ['all'] + [f'c0{i}' for i in range(1, 10)]
-    for category in categories:
-        filters = {k: v[0] for k, v in parse_qs(category['href'].partition('?')[2]).items()}
-        expected = matching(filters)
-        assert len(expected) == category['count'] and expected
-        page.locator(f'[data-category="{category["id"]}"]').click()
-        page.wait_for_function('id => document.querySelector(`[data-category="${id}"]`)?.getAttribute("aria-current") === "page"', arg=category['id'])
-        actual = page.locator('.chapter-card').evaluate_all('els => els.map(e => e.getAttribute("href").split("/").pop())')
-        assert sorted(actual) == sorted(expected), category
-        REPORT['categories'].append({**category, 'actualChapters': actual})
-        no_overflow(page, 'category/' + category['id'])
-    # 行舟: every board is a landing on the river whose fleet holds exactly that board's audio.
-    route(page, 'commute')
-    tabs = page.locator('[data-action="ferry-board"]').evaluate_all('els => els.map(e => e.dataset.board)')
-    assert tabs == [f'c0{i}' for i in range(1, 10)]
-    for board in tabs:
-        page.locator(f'[data-action="ferry-board"][data-board="{board}"]').click()
-        assert page.locator(f'[data-action="ferry-board"][data-board="{board}"]').get_attribute('aria-pressed') == 'true'
+    choices = page.locator('.board-choice').evaluate_all(
+        'els => els.map(e => ({id: e.dataset.category, count: Number(e.querySelector(".fine").textContent.replace(/\\D+/g, ""))}))'
+    )
+    assert [x['id'] for x in choices] == [f'c0{i}' for i in range(1, 10)]
+    for choice in choices:
+        board = choice['id']
         expected = matching({'collection': board})
-        panel = page.locator(f'#ferry-{board}')
-        boats = panel.locator('.fleet a')
-        read_ids = 'els => els.map(e => e.getAttribute("href").split("/").pop())'
-        actual = boats.evaluate_all(read_ids)
-        assert actual, board
-        for _ in range(1, math.ceil(len(expected) / len(actual))):
-            panel.locator('.ferry-pages button').last.click()
-            actual.extend(boats.evaluate_all(read_ids))
-        assert sorted(actual) == sorted(expected), board
-        no_overflow(page, 'ferry/' + board)
-    page.locator('[data-action="draw-lot"]').click()
-    drawn = page.locator('#lot-slip').get_attribute('data-drawn')
-    assert drawn in {c['id'] for c in CHAPTERS}
-    assert page.locator('#lot-slip a').get_attribute('href') == f'#/commute/{drawn}'
-    route(page, 'library'); no_progress(page)
+        assert len(expected) == choice['count'] and expected
+        page.locator(f'.board-choice[data-category="{board}"]').click()
+        page.wait_for_function('id => document.querySelector(`.board-choice[data-category="${id}"]`)?.getAttribute("aria-current") === "page"', arg=board)
+        actual = []
+        pages = math.ceil(len(expected) / 10)
+        for p_num in range(1, pages + 1):
+            if p_num > 1:
+                page.locator('#library-page').select_option(f'#/library?collection={board}&page={p_num}')
+                page.wait_for_function('n => document.querySelector("#main")?.dataset.location?.includes("page=" + n)', arg=p_num)
+            actual.extend(page.locator('.article-card').evaluate_all('els => els.map(e => e.dataset.chapter)'))
+        assert actual == expected, (board, actual, expected)
+        REPORT['categories'].append({'id': board, 'count': choice['count'], 'actualChapters': actual})
+        no_overflow(page, 'board/' + board)
+    page.locator('.board-clear').click()
+    page.wait_for_function('() => document.querySelector(".board-clear")?.getAttribute("aria-current") === "page"')
+    no_progress(page)
 
 
-def check_cleanup(page):
-    for _ in range(3):
-        page.evaluate('''() => {
-          window.__qaOldTrack = document.querySelector('[data-carousel-track]');
-          window.__qaOldCarousel = document.querySelector('[data-library-carousel]');
-          window.__qaOldScrollCalls = 0;
-          __qaOldTrack.scrollTo = () => window.__qaOldScrollCalls++;
-        }''')
-        route(page, 'about')
-        page.evaluate('''() => {
-          __qaOldTrack.dispatchEvent(new KeyboardEvent('keydown', {key:'ArrowRight', bubbles:true}));
-          __qaOldCarousel.querySelector('[data-carousel-go="1"]').click();
-          dispatchEvent(new Event('resize'));
-        }''')
-        assert page.evaluate('window.__qaOldScrollCalls') == 0
-        route(page, 'library')
-        index(page, 0)
-        page.locator('[data-carousel-track]').focus(); page.keyboard.press('ArrowRight'); index(page, 1)
-    REPORT['routeCleanup'] = {'detachedKeyboardClickAndResizeHandlersInactive': True,
-                             'threeRevisitsSingleKeyAdvancesOneSlide': True}
+def check_filters(page):
+    page.locator('#catalog-filter-toggle').click()
+    assert page.locator('#catalog-filter-fields').is_visible()
+    page.locator('#difficulty-filter').select_option('lighter')
+    page.wait_for_function('() => location.hash.includes("difficulty=lighter")')
+    expected_lighter = matching({'difficulty': 'lighter'})
+    assert str(len(expected_lighter)) in page.locator('#catalog-heading').inner_text()
+    page.locator('#length-filter').select_option('short')
+    page.wait_for_function('() => location.hash.includes("length=short")')
+    expected_short_lighter = matching({'difficulty': 'lighter', 'length': 'short'})
+    assert str(len(expected_short_lighter)) in page.locator('#catalog-heading').inner_text()
+    page.locator('#library-search').fill('冰岛')
+    page.get_by_role('button', name='搜索', exact=True).click()
+    page.wait_for_function('() => document.querySelectorAll(".article-card").length === 0 || document.querySelector("#catalog-heading")')
+    page.get_by_role('link', name='重置筛选', exact=True).click()
+    page.wait_for_function('() => document.querySelector("#main")?.dataset.location === "#/library"')
+    assert str(len(CHAPTERS)) in page.locator('#catalog-heading').inner_text()
     no_progress(page)
 
 
 def check_playback(browser, base):
     context, page, errors, requests = open_page(browser, base, {'width': 1440, 'height': 1000})
-    route(page, 'room/c01-23')
-    page.wait_for_function('Number(document.querySelector("#seek").max) > 1')
-    assert page.evaluate('window.__qaAudioPlays') == 0
-    page.locator('#play').click()
-    page.wait_for_function('Number(document.querySelector("#seek").value) > .3')
-    before = float(page.locator('#seek').input_value())
+    route(page, 'listen/c01-23')
+    page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.max) > 1')
+    assert page.evaluate('() => window.__qaAudioPlays') == 0
+    page.locator('#listen-play').click()
+    page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.value) > 0.3')
+    before = float(page.locator('#listen-seek').input_value())
     route(page, 'library')
-    page.wait_for_function('before => Number(document.querySelector("#seek").value) > before + .3', arg=before)
-    page.locator('[data-carousel-step="1"]').click(); index(page, 1)
-    assert page.locator('.discovery-resume .primary').count() == 1
-    assert page.locator('[data-recommendation-listen].primary').count() == 0
-    route(page, 'catalog'); route(page, 'library')
-    media = page.evaluate('''() => ({instances:__qaAudios.length, plays:__qaAudioPlays,
-      source:__qaAudios[0].currentSrc, paused:__qaAudios[0].paused,
-      chapters:Object.keys(JSON.parse(localStorage.between_listening_v2).sessions)})''')
+    page.wait_for_selector('#mini-player:not([hidden])')
+    page.wait_for_timeout(450)
+    assert page.locator('#mini-play').get_attribute('aria-label') == '暂停'
+    assert page.locator('.resume-banner').count() == 1
+    route(page, 'about')
+    route(page, 'listen/c01-23')
+    page.wait_for_function('(before) => Number(document.querySelector("#listen-seek")?.value) > before + 0.3', arg=before)
+    media = page.evaluate('''() => ({instances: __qaAudios.length, plays: __qaAudioPlays,
+      source: __qaAudios[0].currentSrc, paused: __qaAudios[0].paused,
+      chapters: Object.keys(JSON.parse(localStorage.between_listening_v2).sessions)})''')
     assert media['instances'] == 1 and media['plays'] == 1 and not media['paused']
     assert media['source'].endswith('/' + CHAPTERS[0]['audio']) and media['chapters'] == ['c01-23']
-    page.locator('#play').click()
+    page.locator('#listen-play').click()
     REPORT['nativePlaybackAcrossRoutes'] = media
     finish(context, errors)
 
@@ -308,27 +199,20 @@ try:
         for name, viewport in [('320', {'width': 320, 'height': 640}), ('390', {'width': 390, 'height': 844}),
                                ('short-landscape', {'width': 667, 'height': 320})]:
             context, page, errors, requests = open_page(browser, base, viewport)
-            no_progress(page); check_metadata(page); check_controls(page); no_overflow(page, name)
-            page.locator('[data-carousel-slide="0"] .pick-seal').wait_for(state='visible')
+            no_progress(page); no_overflow(page, name)
             page.screenshot(path=str(R / f'qa/screenshots/library-discovery-{name}.png'), full_page=True)
             assert not [p for p in requests if p.endswith('.mp3') or '/content/' in p]
             finish(context, errors)
         context, page, errors, requests = open_page(browser, base, {'width': 1440, 'height': 1000})
-        check_categories(page); check_cleanup(page)
+        check_categories(page); check_filters(page)
         REPORT['browsingCreatesNoProgressOrAudio'] = True
         assert not [p for p in requests if p.endswith('.mp3') or '/content/' in p]
         finish(context, errors)
-        context, page, errors, requests = open_page(browser, base, {'width': 390, 'height': 844}, reduced=False)
-        first = page.evaluate('window.__qaFirstRecommendation')
-        assert first and first['opacity'] == 1 and first['text'] == BY_ID['c02-19']['titleZh'], first
-        REPORT['ordinaryMotionFirstText'] = first
-        page.screenshot(path=str(R / 'qa/screenshots/library-discovery-motion.png'), full_page=True)
-        no_progress(page); finish(context, errors)
         check_playback(browser, base)
         browser.close()
     REPORT['status'] = 'passed'
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')
-    print('PASS: five real recommendations, nine board shelves, ten board chips, nine ferry boards and a lot draw, responsive controls, cleanup and local audio continuity.')
+    print('PASS: nine boards, filters, pagination, responsive library, and local audio continuity.')
 except Exception as error:
     REPORT.update(status='failed', error=f'{type(error).__name__}: {error}')
     REPORT_PATH.write_text(json.dumps(REPORT, ensure_ascii=False, indent=2) + '\n')

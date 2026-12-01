@@ -26,6 +26,7 @@ import {
   createStorage,
   KEY,
   ARCHIVE_KEY,
+  CONTENT_ARCHIVE_KEY,
 } from "../../src/infrastructure/storage.js";
 import { parseRoute } from "../../src/app/router.js";
 const readChapters = () => JSON.parse(readFileSync("data/chapters.json"));
@@ -40,6 +41,68 @@ const memory = (initial = {}) => {
     setItem: (k, v) => map.set(k, v),
   };
 };
+
+test("validated old chapter bounds archive incompatible progress and preserve notes and first attempts", () => {
+  const previous = JSON.parse(
+    readFileSync("data/legacy-chapter-bounds.json"),
+  ).chapters;
+  const current = readChapters();
+  const id = "c01-01";
+  const old = previous.find((chapter) => chapter.id === id);
+  const updated = current.find((chapter) => chapter.id === id);
+  const previousParagraph = old.paragraphCount - 1;
+  assert(
+    old.duration > updated.duration &&
+      previousParagraph >= updated.paragraphs.length,
+  );
+  const oldState = emptyState();
+  oldState.active = id;
+  oldState.sessions[id] = {
+    ...emptySession(),
+    note: "A saved note",
+    position: old.duration - 1,
+    passage: previousParagraph,
+    listenRanges: [{ start: 0, end: old.duration - 1 }],
+    drafts: {
+      [previousParagraph]: { first: "First attempt", current: "Later attempt" },
+    },
+    events: [{ type: "reveal", stage: 3, at: 2 }],
+  };
+  oldState.clips.push({ chapter: id, paragraph: previousParagraph });
+  const raw = JSON.stringify(oldState);
+  const disk = memory({ [KEY]: raw, [ARCHIVE_KEY]: "older original" });
+  const storage = createStorage(current, disk, previous);
+  assert.equal(storage.blocked, false);
+  assert.equal(storage.recoveryPending, true);
+  assert.equal(disk.getItem(KEY), raw);
+  assert.equal(storage.state.sessions[id].note, "A saved note");
+  assert.equal(storage.state.sessions[id].position, 0);
+  assert.deepEqual(storage.state.sessions[id].listenRanges, []);
+  assert.deepEqual(storage.state.retired.sessions[id], oldState.sessions[id]);
+  assert.deepEqual(storage.state.retired.clips, oldState.clips);
+  assert.equal(storage.save(storage.state), true);
+  assert.equal(disk.getItem(CONTENT_ARCHIVE_KEY), raw);
+  assert.equal(disk.getItem(ARCHIVE_KEY), "older original");
+  assert.equal(createStorage(current, disk, previous).recoveryPending, false);
+
+  const otherOriginal = memory({
+    [KEY]: raw,
+    [CONTENT_ARCHIVE_KEY]: "another original",
+  });
+  const conflict = createStorage(current, otherOriginal, previous);
+  assert.equal(conflict.save(conflict.state), false);
+  assert.equal(otherOriginal.getItem(KEY), raw);
+  assert.equal(otherOriginal.getItem(CONTENT_ARCHIVE_KEY), "another original");
+
+  oldState.sessions[id].drafts[previousParagraph].first = 5;
+  const malformed = JSON.stringify(oldState);
+  const corrupt = memory({ [KEY]: malformed });
+  const unavailable = createStorage(current, corrupt, previous);
+  assert.equal(unavailable.blocked, true);
+  assert.equal(unavailable.save(emptyState()), false);
+  assert.equal(corrupt.getItem(KEY), malformed);
+  assert.equal(corrupt.getItem(CONTENT_ARCHIVE_KEY), null);
+});
 test("state validation, bounds and independent empty instances", () => {
   const s = emptyState();
   s.sessions[firstId] = emptySession();

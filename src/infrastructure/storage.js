@@ -1,6 +1,7 @@
 import {
   emptyState,
   migrateV1,
+  recoverUpdatedContent,
   retireMissing,
   validateState,
 } from "../domain/session.js";
@@ -8,7 +9,28 @@ import { downloadFile } from "./files.js";
 export const KEY = "between_listening_v2";
 // 归档迁移前的原始记录只写入一次，之后从不改写。
 export const ARCHIVE_KEY = "between_listening_v2_before_archive";
-export function createStorage(catalog, storage) {
+export const CONTENT_ARCHIVE_KEY = "between_listening_v2_before_270";
+
+export function referencedChapters(value, catalog) {
+  const ids = new Set(
+    ["wordContexts", "recitations"].flatMap((field) =>
+      Array.isArray(value?.[field])
+        ? value[field].map((entry) => entry?.chapter)
+        : [],
+    ),
+  );
+  return catalog.filter((chapter) => ids.has(chapter.id)).map((c) => c.id);
+}
+
+export function storedSourceChapters(storage, catalog) {
+  try {
+    return referencedChapters(safeParse(storage.getItem(KEY)), catalog);
+  } catch {
+    return [];
+  }
+}
+
+export function createStorage(catalog, storage, previous = []) {
   let blocked = false,
     message = "",
     notice = "",
@@ -20,8 +42,13 @@ export function createStorage(catalog, storage) {
     "另一页面修改了记录，已暂停保存。请先导出本页备份，再刷新读取新记录。";
   function write(next) {
     const serialized = JSON.stringify(next);
-    if (unarchived !== null && storage.getItem(ARCHIVE_KEY) === null)
-      storage.setItem(ARCHIVE_KEY, unarchived);
+    if (unarchived !== null) {
+      const archived = storage.getItem(unarchived);
+      if (archived === null) storage.setItem(unarchived, raw);
+      else if (unarchived === CONTENT_ARCHIVE_KEY && archived !== raw)
+        throw Error("已有另一份旧版原始记录，无法自动更新。");
+      checkConflict();
+    }
     storage.setItem(KEY, serialized);
     raw = serialized;
     unarchived = null;
@@ -29,28 +56,40 @@ export function createStorage(catalog, storage) {
   function checkConflict() {
     if (storage.getItem(KEY) !== raw) throw Error(conflictMessage);
   }
+  let storageRead = false;
   try {
     raw = storage.getItem(KEY);
+    storageRead = true;
     if (raw !== null) state = validateState(JSON.parse(raw), catalog);
     else {
+      storageRead = false;
       const old = storage.getItem("between_listening_v1");
+      storageRead = true;
       legacyRaw = old;
       if (old !== null) {
         state = migrateV1(old, catalog);
         message = "已读取上一版的笔记与进度，原记录仍保留。";
       }
     }
-  } catch {
-    const kept = raw === null ? null : retireMissing(safeParse(raw), catalog);
+  } catch (error) {
+    const parsed = safeParse(raw);
+    const kept = retireMissing(parsed, catalog);
+    const updated = !kept && recoverUpdatedContent(parsed, catalog, previous);
     if (kept) {
       state = kept;
-      unarchived = raw;
-      const r = kept.retired;
-      notice = `已把引用已下架篇目的旧记录（${Object.keys(r.sessions).length} 篇进度、${r.clips.length} 段摘录、${r.wordContexts.length} 条语境生词）移入归档，原始数据完整保留，自动保存已恢复。`;
+      unarchived = ARCHIVE_KEY;
+      notice = "下架篇目的学习记录已归档，原始记录已保留。";
+    } else if (updated) {
+      state = updated;
+      unarchived = CONTENT_ARCHIVE_KEY;
+      notice = "已恢复保存。受新版内容影响的旧进度已归档，原有笔记已保留。";
     } else {
       blocked = true;
-      message =
-        "本地记录异常或存储不可用。为保护数据，已暂停自动保存。请先导出原始记录。";
+      message = storageRead
+        ? "本机记录无法通过校验，已暂停保存。"
+        : "暂时无法读取本机存储，已暂停保存。";
+      if (storageRead && error instanceof SyntaxError)
+        message = "本机记录格式损坏，已暂停保存。";
     }
   }
   return {
@@ -64,6 +103,9 @@ export function createStorage(catalog, storage) {
     get blocked() {
       return blocked;
     },
+    get recoveryPending() {
+      return unarchived !== null;
+    },
     get raw() {
       return raw ?? legacyRaw;
     },
@@ -71,6 +113,11 @@ export function createStorage(catalog, storage) {
       if (blocked) return false;
       try {
         validateState(next, catalog);
+      } catch {
+        message = "本次修改无效，已有记录仍保留。";
+        return false;
+      }
+      try {
         checkConflict();
         write(next);
         message = "已保存到此浏览器";

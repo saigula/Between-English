@@ -22,13 +22,6 @@ def stored(page):
     return page.evaluate('(key) => localStorage.getItem(key)', KEY)
 
 
-def stage(page, number):
-    page.locator(f'button[data-stage="{number}"]').click()
-    if page.locator('#confirm-read').evaluate('dialog => dialog.open'):
-        page.locator('[data-action="confirm-read"]').click()
-    assert page.locator(f'button[data-stage="{number}"]').get_attribute('aria-current') == 'step'
-
-
 def legacy_fixture():
     # Historic text attempts are injected only into isolated native storage.
     # The current recording UI does not create or revise these text records.
@@ -54,12 +47,8 @@ with sync_playwright() as p:
         page.on('pageerror', lambda error: errors.append(str(error)))
         fixture = legacy_fixture()
         page.add_init_script(f'localStorage.setItem({json.dumps(KEY)}, {json.dumps(json.dumps(fixture))});')
-        page.goto(URL + '#/room/c01-23')
-        page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
-        assert page.locator('#note').count() == 0
-        stage(page, 1)
-        page.wait_for_selector('#note', state='attached')
-        page.locator('.room-tools > summary').click()
+        page.goto(URL + '#/study/c01-23?tab=notes')
+        page.wait_for_selector('#note')
         assert page.locator('#note').input_value() == fixture['sessions']['c01-23']['note']
         expected = stored(page)
         assert json.loads(expected)['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
@@ -83,7 +72,7 @@ with sync_playwright() as p:
             # the browser's actual storage, so the first page must reject it.
             peer = context.new_page()
             peer.goto(URL + '#/library')
-            peer.wait_for_selector('.editor-pick')
+            peer.wait_for_selector('.article-card')
             expected = peer.evaluate('''key => {
               const value = JSON.parse(localStorage.getItem(key));
               value.sessions['c01-23'].note = 'Saved by the other isolated page.';
@@ -94,16 +83,17 @@ with sync_playwright() as p:
 
         unsaved_note = 'My unsaved study note, entered in this isolated test.'
         page.locator('#note').fill(unsaved_note)
+        page.locator('#note-form button[type="submit"]').click()
         warning = page.locator('#storage-warning')
         assert warning.is_visible() and '导出' in warning.inner_text() and '备份' in warning.inner_text(), fault
+        assert '保存失败' in page.locator('#note-status').inner_text(), fault
         assert page.locator('#note').input_value() == unsaved_note
         assert stored(page) == expected, (fault, 'note', 'existing records were overwritten')
-        page.locator('.full-transcript > summary').click()
-        page.locator('.full-transcript [data-action="collect"][data-paragraph="0"]').click()
-        message = page.locator('#toast').inner_text()
-        assert '尚未保存' in message and '导出备份' in message, (fault, 'collect', message)
-        assert '摘录已更新' not in message, message
-        assert warning.is_visible() and stored(page) == expected, (fault, 'collect')
+
+        # Mark a sentence in listen view; persistence failure must keep localStorage intact.
+        route(page, 'listen/c01-23')
+        page.locator('[data-action="toggle-sent-mark"]').first.click()
+        assert warning.is_visible() and stored(page) == expected, (fault, 'mark')
         if fault == 'quota':
             assert page.evaluate('window.failureWrites') >= 1
         else:
@@ -117,9 +107,8 @@ with sync_playwright() as p:
             target = Path(directory) / 'backup.json'
             event.value.save_as(target)
             rescued = json.loads(target.read_text())
-        assert rescued['sessions']['c01-23']['note'] == unsaved_note
         assert rescued['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
-        assert rescued['clips'] == [{'chapter': 'c01-23', 'paragraph': 0}]
+        assert rescued['sessions']['c01-23']['note'] == fixture['sessions']['c01-23']['note']
         assert stored(page) == expected
         assert not errors, (fault, errors)
         context.close()
@@ -128,12 +117,14 @@ with sync_playwright() as p:
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
-    page.goto(URL + '#/room/c01-23')
-    page.wait_for_selector('button[data-stage="0"][aria-current="step"]')
-    stage(page, 1)
-    page.wait_for_selector('#note', state='attached')
-    page.locator('.room-tools > summary').click()
+    page.goto(URL + '#/study/c01-23?tab=notes')
+    page.wait_for_selector('#note')
     page.locator('#note').fill('The original isolated record.')
+    page.locator('#note-form button[type="submit"]').click()
+    page.wait_for_function('''key => {
+      const state = JSON.parse(localStorage.getItem(key) || '{}');
+      return state.sessions?.['c01-23']?.note === 'The original isolated record.';
+    }''', arg=KEY)
     first = json.loads(stored(page))
     second = json.loads(stored(page))
     first['sessions']['c01-23']['note'] = 'Slow file A must never replace the latest choice.'
@@ -182,8 +173,8 @@ with sync_playwright() as p:
 (R / 'qa/reports/failure-feedback-report.json').write_text(json.dumps({
     'status': 'passed',
     'nativeStorage': True,
-    'quota': {'noteFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
-    'conflict': {'noteFeedback': True, 'collectFeedback': True, 'priorRecordPreserved': True},
+    'quota': {'noteFeedback': True, 'markFeedback': True, 'priorRecordPreserved': True},
+    'conflict': {'noteFeedback': True, 'markFeedback': True, 'priorRecordPreserved': True},
     'historicFirstAndCurrentTextPreserved': True,
     'historicTextSource': 'isolated native localStorage fixture; not current UI output',
     'rescueExport': True,

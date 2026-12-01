@@ -1,6 +1,7 @@
 {
-  "modules": 28,
+  "modules": 26,
   "cycles": 0,
+  "actionsVerified": 38,
   "checks": [
     "imports resolve",
     "no runtime package imports",
@@ -10,90 +11,78 @@
     "literal dynamic imports and re-exports respect boundaries",
     "no legacy global coupling",
     "all source modules reachable",
-    "no legacy curriculum entries"
+    "no legacy curriculum entries",
+    "all static data-actions have handlers"
   ],
   "dependencies": {
+    "src/app/backup-controller.js": [
+      "src/infrastructure/storage.js",
+      "src/domain/session.js"
+    ],
     "src/app/bootstrap.js": [
       "src/shared/theme.js",
       "src/shared/english.js",
+      "src/shared/ui.js",
       "src/domain/learning.js",
-      "src/features/welcome/motion.js",
-      "src/features/library/motion.js",
+      "src/domain/session.js",
       "src/infrastructure/catalog.js",
       "src/infrastructure/storage.js",
+      "src/infrastructure/practice-store.js",
       "src/infrastructure/player.js",
       "src/infrastructure/recorder.js",
-      "src/domain/session.js",
-      "src/features/welcome/views.js",
-      "src/features/commute/views.js",
-      "src/domain/session.js",
-      "src/app/mascot.js",
       "src/features/library/views.js",
-      "src/features/room/views.js",
+      "src/features/listen/views.js",
+      "src/features/study/views.js",
       "src/features/notebook/views.js",
       "src/features/about/views.js",
-      "src/shared/ui.js",
       "src/app/shell.js",
       "src/app/router.js",
-      "src/app/dock.js"
+      "src/app/word-controller.js",
+      "src/app/backup-controller.js"
     ],
-    "src/app/dock.js": [],
-    "src/app/mascot.js": [],
     "src/app/router.js": [
       "src/domain/library.js"
     ],
     "src/app/shell.js": [
-      "src/shared/ui.js",
-      "src/infrastructure/player.js"
+      "src/shared/ui.js"
     ],
-    "src/domain/commute.js": [],
+    "src/app/word-controller.js": [
+      "src/shared/ui.js",
+      "src/domain/learning.js"
+    ],
     "src/domain/learning.js": [],
     "src/domain/library.js": [],
     "src/domain/session.js": [
       "src/domain/learning.js"
     ],
+    "src/domain/study-dialogues.js": [],
+    "src/domain/study-patterns.js": [],
+    "src/domain/study.js": [
+      "src/domain/study-patterns.js",
+      "src/domain/study-dialogues.js"
+    ],
     "src/features/about/views.js": [
       "src/shared/ui.js"
     ],
-    "src/features/commute/views.js": [
-      "src/shared/ui.js",
-      "src/shared/mascot.js",
-      "src/domain/commute.js",
-      "src/domain/session.js",
-      "src/domain/learning.js"
-    ],
-    "src/features/library/illustration.js": [
-      "src/shared/ui.js"
-    ],
-    "src/features/library/motion.js": [],
     "src/features/library/views.js": [
-      "src/features/library/illustration.js",
       "src/shared/ui.js",
-      "src/domain/session.js",
-      "src/shared/mascot.js",
       "src/domain/library.js"
+    ],
+    "src/features/listen/views.js": [
+      "src/shared/ui.js",
+      "src/domain/learning.js"
     ],
     "src/features/notebook/views.js": [
-      "src/shared/ui.js",
-      "src/domain/session.js",
-      "src/domain/library.js",
-      "src/shared/mascot.js"
+      "src/shared/ui.js"
     ],
-    "src/features/room/views.js": [
+    "src/features/study/views.js": [
       "src/shared/ui.js",
-      "src/domain/session.js",
-      "src/shared/mascot.js",
-      "src/domain/learning.js"
-    ],
-    "src/features/welcome/motion.js": [],
-    "src/features/welcome/views.js": [
-      "src/shared/ui.js",
-      "src/shared/mascot.js",
-      "src/domain/library.js"
+      "src/domain/study.js"
     ],
     "src/infrastructure/catalog.js": [],
     "src/infrastructure/files.js": [],
     "src/infrastructure/player.js": [],
+    "src/infrastructure/practice-store.js": [],
     "src/infrastructure/recorder.js": [
       "src/infrastructure/files.js"
     ],
@@ -108,7 +97,6 @@
     "src/shared/english.js": [
       "src/shared/ui.js"
     ],
-    "src/shared/mascot.js": [],
     "src/shared/theme.js": [],
     "src/shared/ui.js": []
   }

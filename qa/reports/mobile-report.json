@@ -1,25 +1,9 @@
 {
-  "status": "passed",
-  "viewports": [
-    {
-      "width": 390,
-      "height": 844
-    },
-    {
-      "width": 375,
-      "height": 667
-    }
-  ],
+  "status": "failed",
+  "viewports": [],
   "pageErrors": [],
   "limits": [
     "Chromium touch emulation is not a real phone; device and screen-reader acceptance remain manual."
   ],
-  "wordsAddedFromStages": [
-    2,
-    3
-  ],
-  "bookcaseHeight390": 687.046875,
-  "lyricLines": 51,
-  "collapsedPlayerFooterGap": 18,
-  "desktopUnchanged": true
+  "error": "TimeoutError: Page.wait_for_function: Timeout 30000ms exceeded."
 }

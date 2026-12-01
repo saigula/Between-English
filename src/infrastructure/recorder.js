@@ -1,7 +1,7 @@
 import { downloadFile } from "./files.js";
 
 // Personal recitations stay on this device; each save adds an immutable take.
-export function createRecorder(catalog, onChange) {
+export function createRecorder(catalog, onChange, previous = []) {
   const state = {
     status: "idle",
     error: "",
@@ -29,13 +29,14 @@ export function createRecorder(catalog, onChange) {
   };
   function valid(take) {
     const c = catalog.find((c) => c.id === take?.chapter);
+    const old = previous.find((c) => c.id === take?.chapter);
     return (
       c &&
       typeof take.id === "string" &&
       /^[a-z0-9-]{1,100}$/.test(take.id) &&
       Number.isInteger(take.paragraph) &&
       take.paragraph >= 0 &&
-      take.paragraph < c.paragraphCount &&
+      take.paragraph < Math.max(c.paragraphCount, old?.paragraphCount ?? 0) &&
       typeof take.isFirst === "boolean" &&
       Number.isFinite(take.createdAt) &&
       take.createdAt > 0 &&
@@ -290,8 +291,10 @@ export function createRecorder(catalog, onChange) {
     pause() {
       playbackRequest++;
       playback?.pause();
-      state.activeId = null;
-      changed();
+      if (state.activeId !== null) {
+        state.activeId = null;
+        changed();
+      }
     },
     async play(id) {
       const take = state.records.find((r) => r.id === id);
