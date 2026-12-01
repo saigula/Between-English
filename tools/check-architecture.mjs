@@ -136,6 +136,26 @@ for (const old of [
   "tools/audio-plugin.mjs",
 ])
   assert(!fs.existsSync(old), `Legacy entry remains: ${old}`);
+const emittedActions = new Set();
+for (const file of files) {
+  const source = fs.readFileSync(file, "utf8");
+  for (const [, name] of source.matchAll(/data-action="([a-z0-9-]+)"/g))
+    emittedActions.add(name);
+  for (const [, name] of source.matchAll(/\baction\(\s*["']([a-z0-9-]+)["']/g))
+    emittedActions.add(name);
+}
+const bootSource = fs.readFileSync("src/app/bootstrap.js", "utf8");
+const handledActions = new Set(["word", "seek-sentence"]);
+for (const [, name] of bootSource.matchAll(/act === "([a-z0-9-]+)"/g))
+  handledActions.add(name);
+const unhandledActions = [...emittedActions].filter(
+  (name) => !handledActions.has(name),
+);
+assert.deepEqual(
+  unhandledActions,
+  [],
+  `Unhandled data-action in views: ${unhandledActions.join(", ")}`,
+);
 fs.mkdirSync("qa/reports", { recursive: true });
 fs.writeFileSync(
   "qa/reports/architecture-report.json",
@@ -143,6 +163,7 @@ fs.writeFileSync(
     {
       modules: files.length,
       cycles: 0,
+      actionsVerified: emittedActions.size,
       checks: [
         "imports resolve",
         "no runtime package imports",
@@ -153,6 +174,7 @@ fs.writeFileSync(
         "no legacy global coupling",
         "all source modules reachable",
         "no legacy curriculum entries",
+        "all static data-actions have handlers",
       ],
       dependencies: Object.fromEntries(graph),
     },
@@ -160,4 +182,6 @@ fs.writeFileSync(
     2,
   ),
 );
-console.log(`Architecture passed: ${files.length} modules, no import cycles.`);
+console.log(
+  `Architecture passed: ${files.length} modules, ${emittedActions.size} actions verified, no import cycles.`,
+);

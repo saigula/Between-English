@@ -17,6 +17,10 @@ const editorial = json("data/learning-editorial.json");
 const timings = json("data/timings.json");
 assert.equal(manifest.version, 1);
 assert.deepEqual(manifest.collections, json("data/collections.json"));
+assert.deepEqual(
+  manifest.legacyCatalog,
+  json("data/legacy-chapter-bounds.json").chapters,
+);
 assert.equal(artwork.version, 2);
 assert.match(
   artwork.publishedPath,
@@ -76,6 +80,19 @@ assert.deepEqual(manifest.art, {
   width: artwork.dimensions[0],
   height: artwork.dimensions[1],
 });
+const desktopArtwork = {
+  "library-cover": manifest.libraryCover,
+  "maple-mist": manifest.desktopBackdrops.light,
+  "rain-window": manifest.desktopBackdrops.dark,
+};
+for (const [name, artwork] of Object.entries(desktopArtwork)) {
+  const digest = hash(`assets/art/${name}.webp`);
+  assert.equal(artwork.path, `build/art/${name}.${digest.slice(0, 16)}.webp`);
+  assert.equal(artwork.sha256, digest);
+  assert.equal(hash(artwork.path), digest);
+  assert.equal(bytes(artwork.path), artwork.bytes);
+  assert(artwork.bytes <= 180 * 1024, `${name} exceeded 180 KiB`);
+}
 assert.equal(manifest.catalog.length, chapters.length);
 assert.deepEqual(
   Object.keys(manifest.chapters),
@@ -98,6 +115,8 @@ function load(spec) {
 for (const [i, chapter] of chapters.entries()) {
   const { paragraphs, ...metadata } = chapter;
   metadata.paragraphCount = paragraphs.length;
+  metadata.sentenceCount = timings[chapter.id].sentences.length;
+  metadata.textSha256 = timings[chapter.id].textSha256;
   if (i === 0) metadata.preview = paragraphs[0];
   assert.deepEqual(manifest.catalog[i], metadata);
   const payload = load(manifest.chapters[chapter.id]);
@@ -130,7 +149,16 @@ for (const [i, chapter] of chapters.entries()) {
     },
   });
 }
-assert.deepEqual(load(manifest.dictionary), json("data/dictionary.json"));
+const mergedDictionary = {};
+for (const [letter, spec] of Object.entries(manifest.dictionaryShards)) {
+  assert.match(letter, /^[a-z]$/);
+  const shard = load(spec);
+  for (const [k, v] of Object.entries(shard)) {
+    assert.equal(k[0], letter, `Word ${k} in wrong dictionary shard ${letter}`);
+    mergedDictionary[k] = v;
+  }
+}
+assert.deepEqual(mergedDictionary, json("data/dictionary.json"));
 
 for (const [key, extension] of [
   ["script", "js"],
@@ -182,7 +210,8 @@ const expectedFiles = [
   "build/release-files.json",
   artwork.publishedPath,
   ...artwork.variants.map((variant) => variant.path),
-  manifest.dictionary.path,
+  ...Object.values(desktopArtwork).map((artwork) => artwork.path),
+  ...Object.values(manifest.dictionaryShards).map((spec) => spec.path),
   "data/sources.json",
   "docs/CONTENT.md",
   ...Object.values(manifest.chapters).map((spec) => spec.path),
@@ -223,7 +252,11 @@ const summary = {
     bytes,
     path,
   })),
-  dictionaryBytes: bytes(manifest.dictionary.path),
+  dictionaryShards: Object.keys(manifest.dictionaryShards).length,
+  dictionaryBytes: Object.values(manifest.dictionaryShards).reduce(
+    (total, spec) => total + bytes(spec.path),
+    0,
+  ),
   chapterChunksBytes: Object.values(manifest.chapters).reduce(
     (total, spec) => total + bytes(spec.path),
     0,
@@ -239,7 +272,8 @@ fs.writeFileSync(
     {
       version: 1,
       chapters: chapters.length,
-      contentHashesVerified: chapters.length + 1,
+      contentHashesVerified:
+        chapters.length + Object.keys(manifest.dictionaryShards).length,
       portableFilesVerified: release.length,
       budgets: {
         htmlBytes: 4096,

@@ -33,7 +33,12 @@ const ctx = await context({
               "timings.json",
               "sources.json",
             ].map((name) => path.resolve("data", name)),
-            path.resolve("assets/art/listening-portal.png"),
+            ...[
+              "listening-portal.png",
+              "library-cover.webp",
+              "maple-mist.webp",
+              "rain-window.webp",
+            ].map((name) => path.resolve("assets/art", name)),
           ],
         }));
       },

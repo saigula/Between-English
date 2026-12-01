@@ -78,3 +78,8 @@ assets/吉祥物/
 assets/老友记/
 # WebP exports of the mascot art pack (tools/mascot_assets.py); the shipped mascot is inline SVG
 assets/art/mascot/
+
+# Original 192k master audio archive and compression A/B test samples (keep local only)
+assets/audio/listening-master-192k/
+assets/audio/compression_ab_test/
+

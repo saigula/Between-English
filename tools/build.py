@@ -82,6 +82,13 @@ def optimize_art():
  return {'src':variants[1]['path'],'srcset':', '.join(f'{v["path"]} {v["width"]}w' for v in variants),
          'width':original[0][0],'height':original[0][1]}
 
+def publish_webp(name):
+ payload=(R/f'assets/art/{name}.webp').read_bytes()
+ digest=hashlib.sha256(payload).hexdigest()
+ path=f'build/art/{name}.{digest[:16]}.webp'
+ write_changed(R/path,payload)
+ return {'path':path,'sha256':digest,'bytes':len(payload)}
+
 def validate_review(review,boundary):
  assert isinstance(review,dict) and review.get('version')==REVIEW_VERSION, 'Missing timing review version'
  assert review.get('rangeSha256')==range_hash(boundary), 'Stale timing review range'
@@ -129,6 +136,14 @@ def validate_editorial(chapter,entry,timing):
   assert len(context['inlineMeaning'])<=12, 'Inline context meaning must be within 12 characters'
   assert re.fullmatch(r"[a-z]+(?:'[a-z]+)?",context['word']) and context['quote'] in chapter['paragraphs'][p], 'Unbound context annotation'
   assert context['word'] in [w.lower().replace('’',"'") for w in re.findall(r"[A-Za-z]+(?:[’'][A-Za-z]+)?",context['quote'])], 'Context word missing from quote'
+ if 'dialogue' in entry and entry['dialogue'] is not None:
+  dlg=entry['dialogue']
+  assert isinstance(dlg,dict) and isinstance(dlg.get('title'),str) and dlg['title'].strip(), 'Invalid dialogue title'
+  assert isinstance(dlg.get('turns'),list) and len(dlg['turns'])>=4, 'Dialogue needs at least 4 turns'
+  for turn in dlg['turns']:
+   assert isinstance(turn,dict) and all(isinstance(turn.get(k),str) and turn[k].strip() for k in ('speaker','avatar','en','zh')), 'Incomplete dialogue turn'
+   if turn.get('isUser'):
+    assert isinstance(turn.get('intent'),str) and turn['intent'].strip(), 'User dialogue turn missing intent'
 
 def content():
  self_check()
@@ -212,10 +227,15 @@ def content():
   if subtitle_hash:
    assert hashlib.sha256((R/subtitle).read_bytes()).hexdigest()==subtitle_hash, 'Subtitle source hash changed'
 
- manifest={'version':1,'catalog':[],'collections':books,'art':optimize_art(),'chapters':{}}
+ previous=json.loads((R/'data/legacy-chapter-bounds.json').read_text())['chapters']
+ manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'art':optimize_art(),'chapters':{}}
+ manifest['libraryCover']=publish_webp('library-cover')
+ manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
  for c in catalog:
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
   metadata['paragraphCount']=len(c['paragraphs'])
+  metadata['sentenceCount']=len(timings[c['id']]['sentences'])
+  metadata['textSha256']=timings[c['id']]['textSha256']
   if c is catalog[0]:metadata['preview']=c['paragraphs'][0]
   manifest['catalog'].append(metadata)
   learning={**editorial[c['id']], 'groups':[
@@ -237,7 +257,10 @@ def content():
   manifest['chapters'][c['id']]=content_chunk(c['id'],f'chapter:{c["id"]}:',
    {'id':c['id'],'paragraphs':c['paragraphs'],'timing':timings[c['id']],'learning':learning,
     'meanings':meaning['paragraphs'],'meaningSource':{'kind':meaning['kind'],'textSha256':meaning['textSha256']}})
- manifest['dictionary']=content_chunk('dictionary','dictionary:',dictionary)
+ dict_buckets={}
+ for word,entry in sorted(dictionary.items()):
+  dict_buckets.setdefault(word[0],{})[word]=entry
+ manifest['dictionaryShards']={letter:content_chunk(f'dict-{letter}',f'dict:{letter}:',bucket) for letter,bucket in sorted(dict_buckets.items())}
  write_changed(R/'build/content-manifest.json',(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n').encode())
  return manifest
 
@@ -253,10 +276,13 @@ def build():
  write_changed(R/'index.dev.html',entry('build/app.js','build/app.css').encode())
  files=['index.html',assets['script'],assets['style'],'build/content-manifest.json',
         'build/asset-manifest.json','build/art-manifest.json','build/release-files.json',
-        'data/sources.json','docs/CONTENT.md',manifest['dictionary']['path']]
+        'data/sources.json','docs/CONTENT.md']
+ files += [item['path'] for item in manifest['dictionaryShards'].values()]
  files += [item['path'] for item in manifest['chapters'].values()]
  artwork=json.loads((R/'build/art-manifest.json').read_text())
- files += [artwork['publishedPath']] + [variant['path'] for variant in artwork['variants']]
+ files += [artwork['publishedPath'],manifest['libraryCover']['path']]
+ files += [variant['path'] for variant in artwork['variants']]
+ files += [scene['path'] for scene in manifest['desktopBackdrops'].values()]
  files += [c['audio'] for c in manifest['catalog']]
  files += [Path(c['audio']).with_suffix('.srt').as_posix() for c in manifest['catalog']]
  files += [str(p.relative_to(R)) for p in (R/'docs/licenses').rglob('*') if p.is_file() and p.name!='.DS_Store']
