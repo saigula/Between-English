@@ -1,4 +1,5 @@
 import { esc, icon, pad, time, routeLink, action } from "../../shared/ui.js";
+import { vocabularyDefinition } from "../../shared/vocabulary.js";
 
 function emptyNote(symbol, title, link = "") {
   return `<div class="glass-soft notebook-empty">
@@ -26,6 +27,9 @@ export function notebookView({
   );
   const words = state.wordContexts || [];
   const legacy = state.words || [];
+  const archivedWords = (state.retired?.wordContexts || []).filter(
+    (record) => typeof record?.word === "string" && record.word,
+  );
   const notes = catalog.filter((c) => state.sessions[c.id]?.note?.trim());
   const attempts = catalog.flatMap((c) =>
     Object.entries(state.sessions[c.id]?.drafts || {})
@@ -35,11 +39,7 @@ export function notebookView({
 
   const tabs = [
     ["marks", "标疑难句", allMarks.length],
-    [
-      "words",
-      "生词本",
-      words.length + legacy.length + (state.retired?.wordContexts?.length || 0),
-    ],
+    ["words", "生词本", words.length + legacy.length + archivedWords.length],
     ["clips", "摘录与造句", state.clips.length + practice.length],
     ["notes", "手记与历史", notes.length + attempts.length],
   ];
@@ -88,21 +88,12 @@ export function notebookView({
               .map((x) => {
                 const c = catalog.find((item) => item.id === x.chapter);
                 if (!c) return "";
-                const entry = Object.hasOwn(dictionary, x.word)
-                  ? dictionary[x.word]
-                  : null;
                 return `<article class="note-card glass-soft">
+                  ${vocabularyDefinition(x, dictionary)}
                   <div class="article-meta">
-                    <span>${esc(c.titleZh)} · 段落 ${pad(x.paragraph + 1)}</span>
+                    <span>原文 · ${esc(c.titleZh)} · 第 ${x.paragraph + 1} 段</span>
                   </div>
-                  <h3 class="en-serif notebook-word" lang="en">${esc(x.word)}</h3>
-                  <p class="fine notebook-meaning">${x.meaning ? `${x.partOfSpeech ? `${esc(x.partOfSpeech)} · ` : ""}${esc(x.meaning)}` : "未选义项"}</p>
                   <blockquote class="en-serif notebook-quote" lang="en">${english(x.sourceQuote, { chapter: c, paragraph: x.paragraph })}</blockquote>
-                  ${
-                    entry?.senses?.length
-                      ? `<details class="lesson-disclosure"><summary class="fine">离线词典完整义项</summary><p class="fine notebook-senses">${esc(entry.senses.join("\n"))}</p></details>`
-                      : ""
-                  }
                   <div class="article-actions">
                     ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn seal-outline")}
                     ${routeLink(`study/${c.id}?tab=read&paragraph=${x.paragraph}`, "回到原文 ↗", "pill-btn")}
@@ -111,23 +102,21 @@ export function notebookView({
               })
               .join("")}
             ${legacy
-              .map((word) => {
-                const entry = Object.hasOwn(dictionary, word)
-                  ? dictionary[word]
-                  : null;
-                return `<article class="note-card glass-soft">
-                  <h3 class="en-serif notebook-word" lang="en">${esc(word)}</h3>
-                  <p class="fine">历史生词：当时未记录来源句</p>
-                  ${entry?.senses?.length ? `<p class="fine">${esc(entry.senses.slice(0, 2).join("；"))}</p>` : ""}
-                </article>`;
-              })
+              .map(
+                (word) => `<article class="note-card glass-soft">
+                  ${vocabularyDefinition({ word }, dictionary)}
+                  <p class="fine">历史生词</p>
+                </article>`,
+              )
               .join("")}
           </div>`
-        : emptyNote(
-            "book",
-            "生词本还是空的",
-            routeLink("library", "选一篇文章", "pill-btn primary"),
-          );
+        : archivedWords.length
+          ? ""
+          : emptyNote(
+              "book",
+              "生词本还是空的",
+              routeLink("library", "选一篇文章", "pill-btn primary"),
+            );
   } else if (view === "clips") {
     body =
       state.clips.length || practice.length
@@ -201,7 +190,6 @@ export function notebookView({
         : emptyNote("notebook", "还没有手记记录");
   }
 
-  const archivedWords = state.retired?.wordContexts || [];
   const archivedAttempts = Object.entries(
     state.retired?.sessions || {},
   ).flatMap(([id, session]) =>
@@ -214,13 +202,15 @@ export function notebookView({
   );
   if (view === "words" && archivedWords.length)
     body += `<details class="lesson-disclosure lesson-card"><summary>旧版生词 · ${archivedWords.length} 条</summary>
-      <dl class="expression-list">${archivedWords
-        .filter((word) => word?.word)
+      <div class="notebook-grid">${archivedWords
         .map(
           (word) =>
-            `<div><dt class="en-serif">${esc(word.word)}</dt><dd>${esc(word.meaning || "待选词义")}</dd><dd lang="en">${esc(word.sourceQuote || "")}</dd></div>`,
+            `<article class="note-card glass-soft">
+              ${vocabularyDefinition(word, dictionary)}
+              ${typeof word.sourceQuote === "string" && word.sourceQuote ? `<blockquote class="en-serif notebook-quote" lang="en">${esc(word.sourceQuote)}</blockquote>` : ""}
+            </article>`,
         )
-        .join("")}</dl>
+        .join("")}</div>
     </details>`;
   if (view === "notes" && archivedAttempts.length)
     body += `<details class="lesson-disclosure lesson-card"><summary>旧版背诵记录 · ${archivedAttempts.length} 条</summary>

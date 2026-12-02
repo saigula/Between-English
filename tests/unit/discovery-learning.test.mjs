@@ -107,10 +107,24 @@ test("context words retain selected meaning and legacy words never invent a sour
   ];
   const html = notebookView({
     ...context(state, "#/notebook?view=words"),
-    dictionary: { bank: { short: "银行", senses: ["银行", "河岸"] } },
+    dictionary: {
+      bank: {
+        phonetic: "bæŋk",
+        senses: ["银行", "河岸", "堤岸", "排成一列"],
+        definition: "land alongside a river\na financial institution",
+      },
+    },
     practice: [],
   });
-  assert(html.includes("河岸"));
-  assert(html.includes("历史生词"));
-  assert(!html.includes("bank · 银行"));
+  const cards = [...html.matchAll(/<article\b[^>]*>(.*?)<\/article>/gs)].map(
+    (match) => match[1],
+  );
+  assert.equal(cards.length, 2);
+  assert.match(cards[0], /bæŋk[\s\S]*河岸[\s\S]*银行[\s\S]*on the bank/);
+  assert.match(
+    cards[0],
+    /更多词典释义[\s\S]*排成一列[\s\S]*land alongside a river/,
+  );
+  assert.match(cards[1], /bæŋk[\s\S]*银行[\s\S]*历史生词/);
+  assert.doesNotMatch(cards[1], /<blockquote/);
 });

@@ -9,6 +9,7 @@ import {
   time,
   updatePlayControl,
 } from "../../shared/ui.js";
+import { vocabularyDefinition } from "../../shared/vocabulary.js";
 import {
   buildDialogueScenario,
   extractTransferPatterns,
@@ -232,6 +233,7 @@ export function studyView({
   session,
   state,
   english,
+  dictionary = {},
   recording = {},
   practice = [],
   studyOpts = {},
@@ -288,15 +290,15 @@ export function studyView({
       <div class="lesson-row"><h2>本篇生词本</h2>${routeLink("notebook?view=words", "全部生词", "pill-btn seal-outline")}</div>
       ${
         words.length
-          ? `<dl class="expression-list">${words
+          ? `<div class="notebook-grid">${words
               .map(
-                (word) => `<div>
-        <dt class="en-serif" lang="en">${esc(word.word)}</dt>
-        <dd>${esc(word.meaning || "待选词义")}</dd>
-        <dd class="en-serif" lang="en">${esc(word.sourceQuote)}</dd>
-      </div>`,
+                (word) => `<article class="note-card glass-soft">
+        ${vocabularyDefinition(word, dictionary)}
+        <p class="article-meta">原文 · 第 ${word.paragraph + 1} 段</p>
+        <blockquote class="en-serif notebook-quote" lang="en">${esc(word.sourceQuote)}</blockquote>
+      </article>`,
               )
-              .join("")}</dl>`
+              .join("")}</div>`
           : '<p class="fine">暂无生词</p>'
       }
     </section>

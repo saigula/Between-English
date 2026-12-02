@@ -320,6 +320,7 @@ export async function bootstrap() {
         session: sessionFor(state, chapter.id),
         state,
         english,
+        dictionary,
         recording: recorder.state,
         practice: practice.sentences,
         studyOpts,
@@ -415,6 +416,43 @@ export async function bootstrap() {
     updateMiniPlayer(playback);
   }
 
+  function readingVocabulary() {
+    return (
+      (route.name === "notebook" && route.view === "words") ||
+      (route.name === "study" && studyOpts.tab === "words")
+    );
+  }
+
+  function refreshVocabulary() {
+    if (!readingVocabulary()) return;
+    const words =
+      route.name === "study"
+        ? (state.wordContexts || [])
+            .filter((entry) => entry.chapter === chapter?.id)
+            .map((entry) => entry.word)
+        : [
+            ...(state.words || []),
+            ...(state.wordContexts || []).map((entry) => entry.word),
+            ...(state.retired?.wordContexts || []).map((entry) => entry?.word),
+          ];
+    const missing = words.filter(
+      (word) =>
+        typeof word === "string" && word && !Object.hasOwn(dictionary, word),
+    );
+    if (!missing.length) return;
+    const req = navId;
+    loadDictionary(missing)
+      .then(() => {
+        if (
+          req === navId &&
+          readingVocabulary() &&
+          missing.some((word) => Object.hasOwn(dictionary, word))
+        )
+          renderCurrent();
+      })
+      .catch(() => {});
+  }
+
   async function navigate() {
     const req = ++navId;
     const prevName = route?.name;
@@ -459,6 +497,7 @@ export async function bootstrap() {
           player.load(chapter, s.position || 0);
         }
         renderCurrent();
+        refreshVocabulary();
       } catch (err) {
         if (req !== navId) return;
         document.body.classList.remove("practice-open", "study-open");
@@ -489,23 +528,11 @@ export async function bootstrap() {
           /* ignore single missing chapter in overview */
         }
       }
-      if (route.view === "words") {
-        const savedWords = [
-          ...(state.words || []),
-          ...(state.wordContexts || []).map((w) => w.word),
-        ];
-        if (savedWords.some((w) => !Object.hasOwn(dictionary, w))) {
-          loadDictionary(savedWords)
-            .then(() => {
-              if (req === navId) renderCurrent();
-            })
-            .catch(() => {});
-        }
-      }
       if (req !== navId) return;
     }
 
     renderCurrent();
+    refreshVocabulary();
   }
 
   function seekListening(position, repeat = playback?.rangeLoop) {
@@ -657,6 +684,7 @@ export async function bootstrap() {
     if (act === "study-tab") {
       studyOpts.tab = actEl.dataset.tab || "read";
       renderCurrent();
+      refreshVocabulary();
       return;
     }
     if (act === "toggle-recitation" && chapter) {

@@ -4,7 +4,7 @@ from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 import json, os, shutil, subprocess, sys
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 R = Path(__file__).resolve().parents[2]
 DIST = R / 'dist'
@@ -254,13 +254,37 @@ def context_and_review_check(browser, base):
     route(page, 'notebook?view=words')
     no_overflow(page, '390/contextual-word-records')
     card = page.locator('.note-card').filter(has=page.get_by_role('heading', name='sun', exact=True))
+    expect(card.locator('.notebook-phonetic')).to_have_text(f"[{DICTIONARY['sun']['phonetic']}]")
+    senses = card.locator(':scope > .notebook-senses')
+    expect(senses.locator('li')).to_have_text(DICTIONARY['sun']['senses'][:3])
+    quote = card.locator('blockquote')
+    assert senses.bounding_box()['y'] < quote.bounding_box()['y']
+    assert book_record['sourceQuote'] in quote.text_content().replace('已选义', '')
+    details = card.locator('.vocabulary-more')
+    expect(details.locator('ol')).to_be_hidden()
+    details.locator('summary').click()
+    expect(details.locator('ol li')).to_have_text(DICTIONARY['sun']['definition'].splitlines())
+    details.locator('summary').click()
+    expect(page.locator('#toast')).to_be_hidden()
+    page.screenshot(path=str(R / 'qa/screenshots/vocabulary-phone.png'))
     card.locator('[data-action="review-range"]').click()
     page.wait_for_function('() => document.querySelector("#mini-title")?.getAttribute("href") === "#/listen/c04-19" && document.querySelector("#mini-play")?.getAttribute("aria-label") === "暂停"')
     page.locator('#mini-play').click()
     card.get_by_role('link', name='回到原文 ↗').click()
     wait_route(page, 'study')
+    page.locator('.study-tab[data-tab="words"]').click()
+    expect(page.locator('#study-body .note-card').first.locator('.notebook-phonetic')).to_be_visible()
+    route(page, 'study/c04-19?tab=words')
+    page.reload()
+    expect(page.locator('#study-body .note-card .notebook-phonetic').first).to_be_visible()
+    route(page, 'about')
+    expect(page.locator('#main')).to_contain_text('词典数据使用 ECDICT（MIT 许可）')
+    expect(page.get_by_role('link', name='ECDICT')).to_have_count(0)
+    expect(page.get_by_role('button', name='ECDICT')).to_have_count(0)
+    response = page.request.get(urljoin(base, 'docs/licenses/ECDICT.txt'))
+    assert response.ok and response.text() == (R / 'docs/licenses/ECDICT.txt').read_text()
     assert not errors, errors
-    REPORT['interaction'].update({'explicitDictionarySensePersists': True, 'sameParagraphWordUsesSaveAndRemoveIndependently': True, 'recordReturnsToOriginalParagraph': True})
+    REPORT['interaction'].update({'explicitDictionarySensePersists': True, 'sameParagraphWordUsesSaveAndRemoveIndependently': True, 'recordReturnsToOriginalParagraph': True, 'dictionaryAndPhoneticsPrecedeOriginalQuote': True})
     context.close()
 
 

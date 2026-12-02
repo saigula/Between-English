@@ -15,11 +15,8 @@ export function aboutView({ catalog, scene = "" }) {
     <div class="about-grid">
       <section class="catalog-panel paper-panel">
         <h2>内容与声源说明</h2>
-        <p class="fine">当前共收录 ${catalog.length} 篇双语长音频（C01–C09 九大分类），附完整英文原文、逐段中文对照、句级时间轴、精选背诵段落/金句与离线 ECDICT（MIT）词典。</p>
+        <p class="fine">当前共收录 ${catalog.length} 篇双语长音频（C01–C09 九大分类），附完整英文原文、逐段中文对照、句级时间轴、精选背诵段落/金句与离线词典。词典数据使用 ECDICT（MIT 许可）。</p>
         <p class="fine">正文与译文由句间 Between English 编写。当前音频由 Google Gemini TTS 在制作时合成，和字幕一并离线提供。逐篇声线、来源、署名及地区备注见随包附带的 sources.json。发行前须按地区核实合成语音的再分发条款。</p>
-        <div class="article-actions">
-          <a class="pill-btn seal-outline" href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noopener noreferrer">ECDICT 授权 ↗</a>
-        </div>
       </section>
 
       <section class="catalog-panel paper-panel">

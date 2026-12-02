@@ -861,8 +861,43 @@ blockquote.lesson-prose {
   white-space: pre-wrap;
 }
 
+.notebook-word-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.notebook-phonetic {
+  color: var(--muted);
+  font-size: var(--fs-1);
+}
+
 .notebook-senses {
-  white-space: pre-line;
+  margin: 0;
+  padding-inline-start: var(--space-5);
+  color: var(--ink);
+  font-size: var(--fs-1);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.notebook-senses li + li {
+  margin-block-start: var(--space-1);
+}
+
+.vocabulary-more > summary {
+  color: var(--ink-2);
+  font-size: var(--fs-0);
+}
+
+.vocabulary-more h4 {
+  margin: var(--space-2) 0 var(--space-1);
+  font-size: var(--fs-0);
+}
+
+.notebook-meaning {
+  font-size: var(--fs-1);
 }
 
 .notebook-meaning,
