@@ -1,3 +1,11 @@
+function compareChapterNumber(a, b) {
+  return (
+    (a.collection || "").localeCompare(b.collection || "") ||
+    a.number - b.number ||
+    a.id.localeCompare(b.id)
+  );
+}
+
 export function filterChapters(
   catalog,
   {
@@ -26,11 +34,15 @@ export function filterChapters(
           .toLocaleLowerCase()
           .includes(query)),
   );
-  return sort === "shortest"
-    ? result.sort((a, b) => a.duration - b.duration)
-    : sort === "longest"
-      ? result.sort((a, b) => b.duration - a.duration)
-      : result;
+  return result.sort((a, b) => {
+    const durationOrder =
+      sort === "shortest"
+        ? a.duration - b.duration
+        : sort === "longest"
+          ? b.duration - a.duration
+          : 0;
+    return durationOrder || compareChapterNumber(a, b);
+  });
 }
 export function startedChapters(catalog, state) {
   const chapters = catalog.filter((c) => state.sessions[c.id]);

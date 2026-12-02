@@ -1,9 +1,9 @@
 import { esc, icon, pad, time, routeLink, action } from "../../shared/ui.js";
 
-function emptyNote(symbol, title, detail, link = "") {
+function emptyNote(symbol, title, link = "") {
   return `<div class="glass-soft notebook-empty">
     <span class="notebook-empty-icon">${icon(symbol)}</span>
-    <h3>${title}</h3><p class="muted">${detail}</p>${link}
+    <h3>${title}</h3>${link}
   </div>`;
 }
 
@@ -50,7 +50,6 @@ export function notebookView({
       ? `<div class="review-banner notebook-review">
           <div>
             <strong>难句连播磨耳电台 · 共 ${allMarks.length} 处</strong>
-            <p class="fine notebook-copy">把「纯听」和「精读」里随手标下的难点集中回听，也可以回到本篇查看要点。</p>
           </div>
           ${action("play-marked-radio", "▶ 连续听第一处难句", "", "pill-btn primary")}
         </div>
@@ -79,7 +78,6 @@ export function notebookView({
       : emptyNote(
           "bookmark",
           "还没有标疑的句子",
-          "在「纯听」或「精读」点「标疑」，这里就能集中回听。",
           routeLink("library", "去选一篇开始听", "pill-btn primary"),
         );
   } else if (view === "words") {
@@ -128,7 +126,6 @@ export function notebookView({
         : emptyNote(
             "book",
             "生词本还是空的",
-            "在「精学」页轻点英文单词，就能查看语境释义并收进这里。",
             routeLink("library", "选一篇文章", "pill-btn primary"),
           );
   } else if (view === "clips") {
@@ -174,7 +171,6 @@ export function notebookView({
         : emptyNote(
             "pen",
             "还没有摘录与自造句",
-            "在「精学 → 应用」保存的造句会收在这里。",
             routeLink("library", "去选篇", "pill-btn primary"),
           );
   } else {
@@ -202,11 +198,7 @@ export function notebookView({
               )
               .join("")}
           </div>`
-        : emptyNote(
-            "notebook",
-            "还没有手记记录",
-            "在精学页写下并保存的篇目笔记会显示在这里。",
-          );
+        : emptyNote("notebook", "还没有手记记录");
   }
 
   const archivedWords = state.retired?.wordContexts || [];

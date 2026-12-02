@@ -24,7 +24,13 @@ const context = (state = emptyState(), hash = "#/library") => ({
 test("library lists a compact resume entry and paginates each board without duplicates", () => {
   const fresh = library(context());
   assert.doesNotMatch(fresh, /编辑精选|resume-banner/);
-  assert.equal((fresh.match(/data-chapter=/g) || []).length, 10);
+  assert.deepEqual(
+    [...fresh.matchAll(/data-chapter="([^"]+)"/g)].map((match) => match[1]),
+    Array.from(
+      { length: 10 },
+      (_, index) => `c01-${String(index + 1).padStart(2, "0")}`,
+    ),
+  );
   const ids = [1, 2, 3].flatMap((page) =>
     [
       ...library(
@@ -34,7 +40,10 @@ test("library lists a compact resume entry and paginates each board without dupl
   );
   assert.deepEqual(
     ids,
-    catalog.filter((c) => c.collection === "c04").map((c) => c.id),
+    Array.from(
+      { length: 30 },
+      (_, index) => `c04-${String(index + 1).padStart(2, "0")}`,
+    ),
   );
 
   const state = emptyState();

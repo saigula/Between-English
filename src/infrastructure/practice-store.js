@@ -1,3 +1,5 @@
+import { SLEEP_MINUTES } from "../domain/playback.js";
+
 export const PRACTICE_KEY = "between_practice_v1";
 
 export function createPracticeStore(storage) {
@@ -20,7 +22,7 @@ export function createPracticeStore(storage) {
             !item.text.trim() ||
             item.text.length > 500,
         ) ||
-        ![0, 15, 30].includes(saved.sleepMinutes)
+        !SLEEP_MINUTES.includes(saved.sleepMinutes)
       )
         throw Error("Invalid writing practice data");
       data = saved;
@@ -76,6 +78,7 @@ export function createPracticeStore(storage) {
       });
     },
     setSleepMinutes(minutes) {
+      if (!SLEEP_MINUTES.includes(minutes)) return false;
       return persist({ ...data, sleepMinutes: minutes });
     },
   };

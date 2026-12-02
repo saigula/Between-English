@@ -431,7 +431,7 @@
     padding-block-start: 10px;
   }
 
-  #listen-play {
+  .transport-main .play-control {
     width: 48px;
     height: 48px;
     font-size: var(--fs-2);

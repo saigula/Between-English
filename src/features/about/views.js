@@ -10,12 +10,10 @@ export function aboutView({ catalog, scene = "" }) {
         </div>
         ${routeLink("library", "回到全部篇目 ↗", "pill-btn")}
       </div>
-      <p class="muted">句间是离线英语听读应用。听一篇文章，学习原文里的重点句和常用表达，再背诵或试着用到自己的口语里。</p>
     </section>
 
     <div class="about-grid">
       <section class="catalog-panel paper-panel">
-        <span class="eyebrow">MATERIAL &amp; LICENSE</span>
         <h2>内容与声源说明</h2>
         <p class="fine">当前共收录 ${catalog.length} 篇双语长音频（C01–C09 九大分类），附完整英文原文、逐段中文对照、句级时间轴、精选背诵段落/金句与离线 ECDICT（MIT）词典。</p>
         <p class="fine">正文与译文由句间 Between English 编写。当前音频由 Google Gemini TTS 在制作时合成，和字幕一并离线提供。逐篇声线、来源、署名及地区备注见随包附带的 sources.json。发行前须按地区核实合成语音的再分发条款。</p>
@@ -25,7 +23,6 @@ export function aboutView({ catalog, scene = "" }) {
       </section>
 
       <section class="catalog-panel paper-panel">
-        <span class="eyebrow">YOURS, LOCALLY</span>
         <h2>本机数据主权与备份</h2>
         <p class="fine">学习记录保存在当前设备。可导出 JSON 备份，背诵录音可在「背诵 → 我的录音」里单独下载。</p>
         <div class="article-actions">

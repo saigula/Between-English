@@ -7,6 +7,7 @@ import {
 import { english as englishMarkup } from "../shared/english.js";
 import { time, esc, updatePlayControl } from "../shared/ui.js";
 import { wordKey, toggleMark, activeSentence } from "../domain/learning.js";
+import { SLEEP_MINUTES } from "../domain/playback.js";
 import {
   sessionFor,
   toggleClip,
@@ -26,7 +27,7 @@ import {
   storedSourceChapters,
 } from "../infrastructure/storage.js";
 import { createPracticeStore } from "../infrastructure/practice-store.js";
-import { createPlayer, SPEEDS } from "../infrastructure/player.js";
+import { createPlayer } from "../infrastructure/player.js";
 import { createRecorder } from "../infrastructure/recorder.js";
 import { library } from "../features/library/views.js";
 import { listenView, updateListenPlayback } from "../features/listen/views.js";
@@ -71,7 +72,6 @@ export async function bootstrap() {
 
   // Listen & Study ephemeral UI state
   let listenSubMode = "en";
-  let singleLoop = false;
   const studyOpts = {
     tab: "read",
     sourceParagraph: null,
@@ -175,7 +175,6 @@ export async function bootstrap() {
           chapter,
           sessionFor(state, chapter.id),
           status,
-          singleLoop,
         );
         subtitles.sync(status);
       }
@@ -200,11 +199,8 @@ export async function bootstrap() {
   function setSleep(minutes) {
     clearTimeout(sleepTimer);
     sleepMinutes = minutes;
-    const button = $("listen-sleep");
-    if (button) {
-      button.textContent = minutes ? `定时 ${minutes}分` : "定时 关";
-      button.setAttribute("aria-pressed", String(minutes > 0));
-    }
+    const select = $("listen-sleep");
+    if (select) select.value = String(minutes);
     if (minutes > 0) {
       sleepTimer = setTimeout(() => {
         player.pause();
@@ -282,7 +278,7 @@ export async function bootstrap() {
     const sameLocation = main.dataset.location === locationKey;
     const hadRoute = !!main.dataset.route;
     const wasLibrary = !!main.querySelector("#library-filter");
-    const boardScroll = main.querySelector(".board-grid")?.scrollLeft;
+    const boardScroll = main.querySelector(".board-picker")?.scrollTop;
     const paragraphNavScroll = main.querySelector(".paragraph-nav")?.scrollLeft;
     const scrollPane = main.querySelector("#listen-stream, #study-body");
     const paneScroll = scrollPane?.scrollTop || 0;
@@ -315,7 +311,6 @@ export async function bootstrap() {
         catalog,
         session: sessionFor(state, chapter.id),
         subMode: listenSubMode,
-        singleLoop,
         sleepMinutes,
         playback,
       });
@@ -356,8 +351,17 @@ export async function bootstrap() {
     main.dataset.route = route.name;
     main.dataset.location = locationKey;
     main.setAttribute("aria-busy", "false");
-    const boardPicker = main.querySelector(".board-grid");
-    if (boardPicker && boardScroll) boardPicker.scrollLeft = boardScroll;
+    const boardPicker = main.querySelector(".board-picker");
+    if (boardPicker) {
+      const selected = boardPicker.querySelector('[aria-current="page"]');
+      boardPicker.scrollTop =
+        boardScroll ??
+        Math.max(
+          0,
+          (selected ? selected.offsetTop + selected.offsetHeight : 0) -
+            boardPicker.clientHeight,
+        );
+    }
     if (sameLocation) {
       for (const [id, open] of openPanels) {
         const panel = $(id);
@@ -504,6 +508,19 @@ export async function bootstrap() {
     renderCurrent();
   }
 
+  function seekListening(position, repeat = playback?.rangeLoop) {
+    const sentences = chapter?.timing?.sentences;
+    const sentence = repeat
+      ? (sentences?.find((item) => position < item.end) ?? sentences?.at(-1))
+      : null;
+    player.seek(position, sentence);
+  }
+
+  function jumpPlayback(delta) {
+    if (route.name === "listen") seekListening(player.position + delta);
+    else player.jump(delta);
+  }
+
   function stepSentence(delta) {
     if (!chapter?.timing?.sentences?.length) {
       player.jump(delta * 8);
@@ -517,15 +534,13 @@ export async function bootstrap() {
           ? 0
           : list.length - 1
         : (cur + delta + list.length) % list.length;
-    const item = list[nextIdx];
-    if (singleLoop) {
-      player.playRange(item.start, item.end);
-    } else {
-      player.seek(item.start);
-    }
+    if (route.name === "listen") seekListening(list[nextIdx].start);
+    else player.seek(list[nextIdx].start);
   }
 
   document.addEventListener("click", async (e) => {
+    if (!e.target.closest("#listen-options"))
+      $("listen-options")?.removeAttribute("open");
     if (e.target.closest(".skip-link")) {
       e.preventDefault();
       $("main").focus();
@@ -548,15 +563,9 @@ export async function bootstrap() {
       (!sentenceButton || sentenceButton.dataset.action === "seek-sentence")
     ) {
       const start = Number(sentCard.dataset.start);
-      const end = Number(sentCard.dataset.end);
       if (Number.isFinite(start)) {
-        if (singleLoop && Number.isFinite(end) && end > start) {
-          player.playRange(start, end);
-          if (!playback?.rangeLoop) player.toggleRangeLoop();
-        } else {
-          player.seek(start);
-          if (playback?.paused) player.toggle();
-        }
+        seekListening(start);
+        if (playback?.paused) player.toggle();
       }
       return;
     }
@@ -588,11 +597,11 @@ export async function bootstrap() {
       return;
     }
     if (act === "back") {
-      player.jump(-10);
+      jumpPlayback(-10);
       return;
     }
     if (act === "forward") {
-      player.jump(10);
+      jumpPlayback(10);
       return;
     }
     if (act === "prev-sentence") {
@@ -601,36 +610,6 @@ export async function bootstrap() {
     }
     if (act === "next-sentence") {
       stepSentence(1);
-      return;
-    }
-    if (act === "loop") {
-      player.loop();
-      return;
-    }
-    if (act === "toggle-single-loop") {
-      singleLoop = !singleLoop;
-      if (singleLoop && chapter?.timing?.sentences?.length) {
-        const idx = Math.max(0, activeSentence(chapter, player.position));
-        const item = chapter.timing.sentences[idx];
-        await player.playRange(item.start, item.end);
-        if (!playback?.rangeLoop) player.toggleRangeLoop();
-      } else {
-        player.clearRange();
-      }
-      renderCurrent();
-      return;
-    }
-    if (act === "cycle-rate") {
-      const cur = playback?.rate || 1;
-      const next = SPEEDS[(SPEEDS.indexOf(cur) + 1) % SPEEDS.length];
-      player.rate(next);
-      return;
-    }
-    if (act === "cycle-sleep") {
-      const seq = [0, 15, 30];
-      const next = seq[(seq.indexOf(sleepMinutes) + 1) % seq.length];
-      setSleep(next);
-      notify(next ? `睡眠定时：${next} 分钟后暂停` : "已关闭睡眠定时");
       return;
     }
     if (act === "close-player") {
@@ -648,7 +627,6 @@ export async function bootstrap() {
       const s = sessionFor(state, chapter.id);
       const added = toggleMark(s, chapter, player.position);
       recordEvent(added ? "mark-add" : "mark-remove");
-      notify(added ? "已抓住这句，可在「精学」和「笔记本」查看" : "已取消标记");
       renderCurrent();
       return;
     }
@@ -861,7 +839,7 @@ export async function bootstrap() {
 
   document.addEventListener("input", (e) => {
     if (e.target.id === "listen-seek") {
-      player.seek(Number(e.target.value));
+      seekListening(Number(e.target.value));
       return;
     }
     if (e.target.id === "note" && chapter) {
@@ -871,6 +849,22 @@ export async function bootstrap() {
   });
 
   document.addEventListener("change", (e) => {
+    if (e.target.id === "listen-repeat") {
+      const { value } = e.target;
+      if (value === "sentence") seekListening(player.position, true);
+      else if (value === "chapter" || value === "once")
+        player.setWholeLoop(value === "chapter");
+      return;
+    }
+    if (e.target.id === "listen-rate") {
+      player.rate(Number(e.target.value));
+      return;
+    }
+    if (e.target.id === "listen-sleep") {
+      const minutes = Number(e.target.value);
+      if (SLEEP_MINUTES.includes(minutes)) setSleep(minutes);
+      return;
+    }
     if (e.target.id === "study-paragraph" && chapter) {
       studyOpts.sourceParagraph = Number(e.target.value);
       renderCurrent();
@@ -890,6 +884,15 @@ export async function bootstrap() {
     ) {
       e.target.closest("form").requestSubmit();
     }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const options = e.target.closest("#listen-options[open]");
+    if (!options || e.defaultPrevented) return;
+    e.preventDefault();
+    options.open = false;
+    options.querySelector("summary").focus();
   });
 
   $("word-dialog").addEventListener("close", () => wordCtrl.close());

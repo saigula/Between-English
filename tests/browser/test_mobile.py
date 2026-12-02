@@ -56,6 +56,7 @@ def check_transport(page, selector, width, height):
 
 def phone_layout(page, width, height):
     open_route(page, "library")
+    brand = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
     no_horizontal_scroll(page)
     expect(page.locator(".ambient-backdrop")).to_be_hidden()
     in_viewport(page.locator("#library-search"), width, height, touch=True)
@@ -65,10 +66,11 @@ def phone_layout(page, width, height):
     expect(board_choices).to_have_count(9)
     board = page.locator(".board-picker").bounding_box()
     article = page.locator(".article-card").first.bounding_box()
-    assert board["y"] + board["height"] < article["y"], (board, article)
+    assert board["x"] + board["width"] < article["x"], (board, article)
     bounds = [choice.bounding_box() for choice in board_choices.all()]
     assert all(box["height"] >= 44 and box["width"] >= 44 for box in bounds)
-    assert [box["x"] for box in bounds] == sorted({box["x"] for box in bounds})
+    assert all(abs(box["x"] - bounds[0]["x"]) <= 1 for box in bounds)
+    assert [box["y"] for box in bounds] == sorted({box["y"] for box in bounds})
 
     board_choices.last.tap()
     expect(page.locator("#catalog-heading")).to_contain_text("神话、寓言与经典")
@@ -83,6 +85,7 @@ def phone_layout(page, width, height):
     expect(page.locator("#main")).to_have_css("padding-bottom", "0px")
     expect(page.locator('.mobile-nav [data-nav="listen"]')).to_have_attribute("aria-current", "page")
     title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    assert abs(title["x"] - brand["x"]) <= 1 and abs(title["y"] - brand["y"]) <= 1
     assert title["y"] + title["height"] <= page.locator(".stage-topbar").bounding_box()["y"] + 1
     no_horizontal_scroll(page)
     check_transport(page, ".listen-dock", width, height)
@@ -105,6 +108,7 @@ def phone_layout(page, width, height):
     open_route(page, f"study/{CHAPTER}")
     expect(page.locator('.mobile-nav [data-nav="study"]')).to_have_attribute("aria-current", "page")
     title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    assert abs(title["x"] - brand["x"]) <= 1 and abs(title["y"] - brand["y"]) <= 1
     assert title["y"] + title["height"] <= page.locator(".study-header").bounding_box()["y"] + 1
     for tab in page.locator(".study-tab").all():
         in_viewport(tab, width, height, touch=True)
@@ -115,6 +119,8 @@ def phone_layout(page, width, height):
         check_transport(page, ".study-transport", width, height)
 
     open_route(page, "notebook")
+    title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    assert abs(title["x"] - brand["x"]) <= 1 and abs(title["y"] - brand["y"]) <= 1
     no_horizontal_scroll(page)
     mini = in_viewport(page.locator("#mini-player"), width, height)
     nav = in_viewport(page.locator(".mobile-nav"), width, height)
@@ -138,7 +144,7 @@ def phone_interactions(page):
             expect(page.locator(f'#main[data-location$="page={number}"]')).to_be_visible()
         expect(page.locator(".article-card")).to_have_count(10)
         visited.extend(page.locator(".article-card").evaluate_all("els => els.map(el => el.dataset.chapter)"))
-    assert visited == [chapter["id"] for chapter in CHAPTERS if chapter["collection"] == "c04"]
+    assert visited == sorted(chapter["id"] for chapter in CHAPTERS if chapter["collection"] == "c04")
     page.locator("#catalog-filter-toggle").tap()
     page.locator("#sort-filter").select_option("shortest")
     expect(page.locator('#main[data-location$="sort=shortest"]')).to_be_visible()
@@ -154,12 +160,15 @@ def phone_interactions(page):
     page.get_by_role("button", name="同类篇目").tap()
     queue = page.locator("#listen-playlist")
     expect(queue.locator(".playlist-item[aria-current=page]")).to_be_visible()
+    queue_ids = queue.locator(".playlist-item").evaluate_all("els => els.map(el => el.hash)")
+    assert queue_ids == sorted(queue_ids)
     queue.get_by_role("button", name="关闭").tap()
 
     page.locator("#listen-options summary").tap()
-    expect(page.locator("#listen-whole-loop")).to_have_attribute("aria-pressed", "true")
-    page.locator("#listen-rate").tap()
-    expect(page.locator("#listen-rate")).not_to_have_text("倍速 1.0×")
+    expect(page.get_by_label("播放方式")).to_have_value("chapter")
+    page.get_by_label("播放速度").select_option("0.8")
+    expect(page.get_by_label("播放速度")).to_have_value("0.8")
+    expect(page.get_by_role("button", name="后退 10 秒")).to_be_visible()
     page.locator("#listen-options summary").tap()
 
     stream = page.locator("#listen-stream")

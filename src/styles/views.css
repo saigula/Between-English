@@ -171,8 +171,7 @@
   font-size: var(--fs-0);
 }
 
-.filter-fields,
-.option-panel {
+.filter-fields {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
@@ -377,10 +376,6 @@
   padding-right: 4px;
 }
 
-.listen-hint {
-  margin: 0;
-}
-
 .sent-card {
   min-width: 0;
   border-radius: var(--radius-xs);
@@ -409,9 +404,7 @@
 }
 
 .sent-en:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--seal);
-  text-underline-offset: 0.18em;
+  background: var(--paper-shade);
 }
 
 .sentence-mark {
@@ -465,7 +458,7 @@
   line-height: 1.65;
 }
 
-.mobile-player-option {
+.mobile-player-options {
   display: none;
 }
 
@@ -525,7 +518,29 @@
   position: absolute;
   z-index: 2;
   inset: auto 0 calc(100% + 4px) auto;
-  width: min(100%, 22rem);
+  width: min(100%, 20rem);
+  max-height: 46dvh;
+  overflow: auto;
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.playback-setting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-1);
+}
+
+.playback-setting .filter-select {
+  min-height: 44px;
+  border-radius: var(--radius-sm);
 }
 
 /* ============================================================
@@ -830,7 +845,6 @@ blockquote.lesson-prose {
   margin-bottom: var(--space-3);
 }
 
-.notebook-copy,
 .notebook-meaning,
 .notebook-word,
 .about-view h2,
@@ -1128,6 +1142,11 @@ blockquote.lesson-prose {
     background: transparent;
   }
 
+  .board-picker {
+    background: var(--panel);
+    border: 1px solid var(--line);
+  }
+
   .article-card {
     border: 1px solid var(--line);
     background: var(--panel);
@@ -1219,13 +1238,11 @@ blockquote.lesson-prose {
   }
 }
 
-.word-alignment-note {
-  grid-column: 1 / -1;
-  margin: 0;
-}
-
 .w {
-  transition: color var(--duration-fast) linear;
+  display: inline-block;
+  transition:
+    color var(--duration-fast) linear,
+    scale var(--duration-fast) ease;
 }
 
 .w--past {
@@ -1234,9 +1251,7 @@ blockquote.lesson-prose {
 
 .w--now {
   color: var(--seal);
-  text-decoration: underline solid var(--seal);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.15em;
+  scale: 1.06;
 }
 
 .w--next {

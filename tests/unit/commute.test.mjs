@@ -58,7 +58,9 @@ test("listen view renders subtitle toggles, sentence stream, sleep timer and cap
       'data-action="listen-submode" data-mode="blind" aria-pressed="true"',
     ),
   );
-  assert(html.includes("定时 15分"));
+  assert(html.includes('<option value="15" selected>15 分钟</option>'));
+  assert(html.includes('<option value="chapter" selected>整篇循环</option>'));
+  assert(!html.includes("词级高亮为近似"));
   assert(html.includes('id="listen-capture"'));
 });
 

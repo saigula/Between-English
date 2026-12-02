@@ -5,11 +5,26 @@ import {
   pad,
   playControl,
   routeLink,
+  sentenceStep,
   time,
   updatePlayControl,
 } from "../../shared/ui.js";
 import { activeSentence, markAt } from "../../domain/learning.js";
+import { filterChapters } from "../../domain/library.js";
+import { SLEEP_MINUTES, SPEEDS } from "../../domain/playback.js";
 import { subtitleWords } from "./subtitles.js";
+
+function repeatMode(playback) {
+  return playback?.rangeLoop
+    ? "sentence"
+    : playback?.loop === false
+      ? "once"
+      : "chapter";
+}
+
+function option(value, label, selected) {
+  return `<option value="${value}"${selected ? " selected" : ""}>${label}</option>`;
+}
 
 function sentenceList(chapter) {
   if (chapter.timing?.sentences?.length) {
@@ -38,11 +53,10 @@ export function listenView({
   catalog,
   session: s,
   subMode = "en",
-  singleLoop = false,
   sleepMinutes = 0,
   playback = null,
 }) {
-  const boardChapters = catalog.filter((x) => x.collection === c.collection);
+  const boardChapters = filterChapters(catalog, { collection: c.collection });
   const boardTitle = esc(c.book?.title || c.collection);
   const sentences = sentenceList(c);
   const marks = s.marks || [];
@@ -53,12 +67,7 @@ export function listenView({
   const currentIdx = activeSentence(c, position);
   const paused = playback?.chapter?.id === c.id ? playback.paused : true;
   const rate = playback?.rate || 1;
-  const wholeLoop = playback ? playback.loop : true;
-  const alignment = c.wordTiming
-    ? c.wordTiming.sentences.some((words) => !words.length)
-      ? "本篇使用机器对齐，未对齐的句子按字数估算。"
-      : "本篇使用机器对齐，尚待人工听审。"
-    : "本篇按句内单词的字符数估算。";
+  const repeat = repeatMode(playback);
   const captureLabel =
     markAt(s, position, c.duration) >= 0 ? "已标疑" : "标疑当前句";
 
@@ -151,7 +160,6 @@ export function listenView({
       </header>
 
       <div id="listen-stream" class="sentence-stream ${subMode === "blind" ? "is-blind" : ""}" role="region" aria-label="字幕" tabindex="0" data-mode="${subMode}">
-        ${subMode === "blind" ? '<p id="listen-hint" class="fine listen-hint">按住句子可查看英文。</p>' : ""}
         ${subtitles}
       </div>
 
@@ -165,23 +173,36 @@ export function listenView({
         <div class="transport-row">
           <div class="transport-main" role="group" aria-label="播放控制">
             ${action("back", '<span aria-hidden="true">−10<small>秒</small></span>', 'aria-label="后退十秒"', "icon-btn skip-button")}
-            ${action("prev-sentence", icon("previous"), 'aria-label="上一句"', "icon-btn")}
+            ${sentenceStep("prev")}
             ${playControl("listen-play", paused)}
-            ${action("next-sentence", icon("next"), 'aria-label="下一句"', "icon-btn")}
+            ${sentenceStep("next")}
             ${action("forward", '<span aria-hidden="true">+10<small>秒</small></span>', 'aria-label="前进十秒"', "icon-btn skip-button")}
           </div>
           <div class="transport-extra">
             ${action("mark-current", `${icon("bookmark")}<span>${captureLabel}</span>`, `id="listen-capture" aria-label="${captureLabel}" aria-pressed="${captureLabel === "已标疑"}"`, "pill-btn")}
             <details id="listen-options" class="listen-options">
               <summary class="pill-btn" aria-label="播放设置">${icon("settings")}<span>播放设置</span></summary>
-              <div class="option-panel paper-panel">
-                <p class="fine word-alignment-note">词级高亮为近似。<br />${alignment}</p>
-                ${action("back", "后退 10 秒", "", "pill-btn seal-outline mobile-player-option")}
-                ${action("forward", "前进 10 秒", "", "pill-btn seal-outline mobile-player-option")}
-                ${action("toggle-single-loop", "单句循环", `id="listen-single-loop" aria-pressed="${singleLoop}"`, "pill-btn seal-outline")}
-                ${action("loop", "整篇循环", `id="listen-whole-loop" aria-pressed="${wholeLoop}"`, "pill-btn seal-outline")}
-                ${action("cycle-rate", `倍速 ${rate.toFixed(1)}×`, 'id="listen-rate"', "pill-btn seal-outline")}
-                ${action("cycle-sleep", sleepMinutes ? `定时 ${sleepMinutes}分` : "定时 关", `id="listen-sleep" aria-pressed="${sleepMinutes > 0}"`, "pill-btn seal-outline")}
+              <div class="option-panel paper-panel" role="group" aria-label="播放设置">
+                <label class="playback-setting" for="listen-repeat">
+                  <span>播放方式</span>
+                  <select id="listen-repeat" class="filter-select">
+                    ${option("once", "播放一遍", repeat === "once")}
+                    ${option("chapter", "整篇循环", repeat === "chapter")}
+                    ${c.timing?.sentences?.length ? option("sentence", "单句循环", repeat === "sentence") : ""}
+                  </select>
+                </label>
+                <label class="playback-setting" for="listen-rate">
+                  <span>播放速度</span>
+                  <select id="listen-rate" class="filter-select">${SPEEDS.map((value) => option(value, value === 1 ? "1.0×（原速）" : `${value.toFixed(1)}×`, rate === value)).join("")}</select>
+                </label>
+                <label class="playback-setting" for="listen-sleep">
+                  <span>睡眠定时</span>
+                  <select id="listen-sleep" class="filter-select">${SLEEP_MINUTES.map((value) => option(value, value ? `${value} 分钟` : "关闭", sleepMinutes === value)).join("")}</select>
+                </label>
+                <div class="mobile-player-options" role="group" aria-label="快进与后退">
+                  ${action("back", "后退 10 秒", "", "pill-btn")}
+                  ${action("forward", "前进 10 秒", "", "pill-btn")}
+                </div>
               </div>
             </details>
           </div>
@@ -196,13 +217,7 @@ export function listenView({
   </div>`;
 }
 
-export function updateListenPlayback(
-  root,
-  chapter,
-  session,
-  status,
-  singleLoop,
-) {
+export function updateListenPlayback(root, chapter, session, status) {
   updatePlayControl(root.querySelector("#listen-play"), status.paused);
   const seek = root.querySelector("#listen-seek");
   if (seek && document.activeElement !== seek) {
@@ -213,12 +228,12 @@ export function updateListenPlayback(
   if (elapsed) elapsed.textContent = time(status.position || 0);
   const dur = root.querySelector("#listen-duration");
   if (dur) dur.textContent = time(status.duration || chapter.duration || 0);
-  const rateBtn = root.querySelector("#listen-rate");
-  if (rateBtn) rateBtn.textContent = `倍速 ${(status.rate || 1).toFixed(1)}×`;
-  const sl = root.querySelector("#listen-single-loop");
-  if (sl) sl.setAttribute("aria-pressed", String(!!singleLoop));
-  const wl = root.querySelector("#listen-whole-loop");
-  if (wl) wl.setAttribute("aria-pressed", String(!!status.loop));
+  const rate = root.querySelector("#listen-rate");
+  const nextRate = String(status.rate || 1);
+  if (rate && rate.value !== nextRate) rate.value = nextRate;
+  const repeat = root.querySelector("#listen-repeat");
+  const nextRepeat = repeatMode(status);
+  if (repeat && repeat.value !== nextRepeat) repeat.value = nextRepeat;
   const capture = root.querySelector("#listen-capture");
   const marked = markAt(session, status.position || 0, chapter.duration) >= 0;
   if (capture && capture.getAttribute("aria-pressed") !== String(marked)) {

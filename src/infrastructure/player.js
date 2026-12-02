@@ -1,5 +1,5 @@
-// 速度只给七档，围绕原速上下各三档。
-export const SPEEDS = [0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3];
+import { SPEEDS } from "../domain/playback.js";
+
 export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   const audio = new Audio();
   audio.preload = "metadata";
@@ -333,19 +333,22 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       clearRange();
       update();
     },
-    toggleRangeLoop() {
-      if (!range) return;
-      rangeLoop = !rangeLoop;
-      message = rangeLoop ? "重复当前片段" : "片段播放，到结尾自动停止";
-      guardRange();
-      update();
-    },
     get position() {
       return ready ? audio.currentTime : pending;
     },
-    seek(position) {
-      clearRange();
+    seek(position, repeat = null) {
       if (!Number.isFinite(position)) return;
+      clearRange();
+      if (repeat && chapter) {
+        const limit = ready ? audio.duration : chapter.duration;
+        const end = Math.min(repeat.end, limit);
+        if (repeat.start < end) {
+          range = { start: repeat.start, end };
+          rangeLoop = true;
+          if (position < range.start || position >= range.end)
+            position = range.start;
+        }
+      }
       if (!ready && chapter) {
         pending = Math.max(0, Math.min(position, chapter.duration));
         update();
@@ -353,6 +356,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
         seekNative(Math.max(0, Math.min(position, audio.duration)));
         if (chapter && audio.readyState >= 1)
           onSave(chapter.id, audio.currentTime);
+        guardRange();
         update();
       }
     },
@@ -376,9 +380,9 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
         if (listenSample) listenSample.rate = value;
       }
     },
-    loop() {
-      clearRange();
-      wholeLoop = !wholeLoop;
+    setWholeLoop(enabled) {
+      if (rangeLoop) clearRange();
+      wholeLoop = enabled;
       update();
     },
     reset() {

@@ -106,7 +106,7 @@ def matching(filters):
         if length == 'medium' and not 300 < c['duration'] <= 450: continue
         if length == 'long' and c['duration'] <= 450: continue
         result.append(c['id'])
-    return result
+    return sorted(result)
 
 
 def check_categories(page):

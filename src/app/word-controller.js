@@ -104,7 +104,7 @@ export function createWordController({
                 })
                 .join("")}
             </div></details>`
-          : `<p class="fine">也可以先保存这个词，稍后再补释义。</p>`
+          : ""
       }
     `;
   }

@@ -122,7 +122,7 @@ export function library({
             ${selectOptions({ all: "全部体裁", ...TOPICS }, route.topic || "all")}
           </select>
           <select id="sort-filter" class="filter-select" name="sort" aria-label="排序方式">
-            ${selectOptions({ default: "默认排序", shortest: "最短优先", longest: "最长优先" }, route.sort || "default")}
+            ${selectOptions({ default: "按编号", shortest: "最短优先", longest: "最长优先" }, route.sort || "default")}
           </select>
           <label class="started-toggle"><input type="checkbox" name="started" ${route.started ? "checked" : ""} />只看已开启</label>
         </div>
@@ -162,7 +162,7 @@ export function library({
             <p class="article-en en-serif" lang="en">${esc(c.title)}</p>
             ${c.description ? `<p class="article-excerpt">${esc(c.description)}</p>` : ""}
             <div class="article-meta">
-              <span class="mono">${time(c.duration)}</span>
+              <span class="mono">${esc(c.id.toUpperCase())} · ${time(c.duration)}</span>
               ${!board && c.book ? `<span class="collection-chip" data-tone="${esc(c.book.tone)}">${esc(c.book.title)}</span>` : ""}
               ${state.sessions[c.id]?.position > 0 ? `<span>已听 ${time(state.sessions[c.id].position)}</span>` : ""}
             </div>

@@ -63,6 +63,6 @@ export function shell(backdrops, theme) {
       </form>
     </dialog>
     <input id="import-file" type="file" accept="application/json,.json" hidden />
-    ${modal("confirm-import", "替换当前学习记录？", `<p id="import-summary"></p><p class="fine">建议先导出当前备份。替换仅影响本机此版本记录。</p><div class="dialog-actions">${action("cancel-import", "保留当前", "", "pill-btn seal-outline")}${action("confirm-import", "确认替换", "", "pill-btn primary")}</div>`)}
+    ${modal("confirm-import", "替换当前学习记录？", `<p id="import-summary"></p><div class="dialog-actions">${action("cancel-import", "保留当前", "", "pill-btn seal-outline")}${action("confirm-import", "确认替换", "", "pill-btn primary")}</div>`)}
   `;
 }

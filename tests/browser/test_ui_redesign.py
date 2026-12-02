@@ -122,13 +122,28 @@ def commentary(page, width):
     expect(page.locator('[id^="recite-paragraph-"] .lesson-prose').first).to_be_hidden()
 
 
-def word_playback(page):
+def word_playback(page, setting_screenshot):
     route(page, LISTEN)
     expect(page.locator(".subtitle-section h2").first).to_have_text(EDITORIAL["groups"][0]["gist"])
     expect(page.locator("#listen-seek")).to_have_count(1)
     expect(page.locator("#main .primary")).to_have_count(1)
+    page.locator('[data-mode="blind"]').click()
+    expect(page.locator("#listen-stream")).to_have_attribute("data-mode", "blind")
+    assert "按住句子可查看英文" not in page.locator("#listen-stream").inner_text()
+    page.locator('[data-mode="en"]').click()
+    expect(page.locator("#listen-stream")).to_have_attribute("data-mode", "en")
     page.locator("#listen-options summary").click()
-    expect(page.locator(".word-alignment-note")).to_contain_text("词级高亮为近似")
+    settings = page.locator(".option-panel")
+    expect(settings.locator("select")).to_have_count(3)
+    assert "词级高亮为近似" not in settings.inner_text()
+    assert "尚待人工听审" not in settings.inner_text()
+    panel = settings.bounding_box()
+    viewport = page.viewport_size
+    assert panel["x"] >= 0 and panel["y"] >= 0
+    assert panel["x"] + panel["width"] <= viewport["width"] + 1
+    assert panel["y"] + panel["height"] <= viewport["height"]
+    assert all(select.bounding_box()["height"] >= 44 for select in settings.locator("select").all())
+    screenshot(page, setting_screenshot)
     page.locator("#listen-options summary").click()
     sentence = page.locator(".sent-en").first
     first_paragraph = page.locator(".subtitle-paragraph").first
@@ -145,7 +160,11 @@ def word_playback(page):
         arg=initial,
     )
     assert first_node.evaluate("(word) => word === document.querySelector('#listen-stream .w')")
-    assert current.evaluate("(el) => getComputedStyle(el).textDecorationLine.includes('underline')")
+    assert current.evaluate("""(el) => {
+        const style = getComputedStyle(el);
+        return style.textDecorationLine === 'none' && Number(style.scale) > 1
+            && style.color !== getComputedStyle(el.closest('.sent-en')).color;
+    }""")
     page.locator("#listen-play").click()
     expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
 
@@ -248,11 +267,11 @@ with sync_playwright() as playwright:
                 assert page.locator("#main").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
                 screenshot(page, f"{form}-{theme}-{name}")
             commentary(page, width)
-            word_playback(page)
+            word_playback(page, f"{form}-{theme}-playback-settings")
             packaged_word_clock(page)
             screenshot(page, f"{form}-{theme}-word-highlight")
             assert not errors, errors
             context.close()
-            print(f"{form}/{theme}: {len(ROUTES) + 1} screenshots and UI checks passed", flush=True)
+            print(f"{form}/{theme}: {len(ROUTES) + 2} screenshots and UI checks passed", flush=True)
     special_preferences(browser)
     browser.close()

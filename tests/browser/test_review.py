@@ -166,6 +166,8 @@ def layout_check(browser, base):
 
 def interaction_check(browser, base):
     context = browser.new_context(viewport={'width': 1440, 'height': 1000})
+    context.add_init_script('''const NativeAudio = window.Audio;
+        window.Audio = function (...args) { return window.qaAudio = new NativeAudio(...args); };''')
     page = context.new_page()
     page.set_default_timeout(15000)
     errors = []
@@ -177,11 +179,22 @@ def interaction_check(browser, base):
     page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.value) > 0.3')
     page.locator('#listen-play').click()
     page.locator('#listen-options summary').click()
-    page.locator('#listen-rate').click()
-    page.wait_for_function('() => document.querySelector("#listen-rate")?.innerText.includes("1.1")')
-    page.locator('#listen-single-loop').click()
-    page.wait_for_function('() => document.querySelector("#listen-single-loop")?.getAttribute("aria-pressed") === "true"')
-    page.locator('#listen-single-loop').click()
+    page.get_by_label('播放速度').select_option('1.2')
+    page.wait_for_function('() => qaAudio.playbackRate === 1.2')
+    repeat = page.get_by_label('播放方式')
+    assert repeat.input_value() == 'chapter'
+    repeat.select_option('sentence')
+    assert repeat.input_value() == 'sentence' and page.evaluate('() => qaAudio.paused')
+    repeat.select_option('once')
+    assert repeat.input_value() == 'once' and page.evaluate('() => qaAudio.paused')
+    sleep = page.get_by_label('睡眠定时')
+    sleep.select_option('30')
+    assert page.evaluate('() => JSON.parse(localStorage.getItem("between_practice_v1")).sleepMinutes') == 30
+    sleep.select_option('0')
+    assert page.evaluate('() => JSON.parse(localStorage.getItem("between_practice_v1")).sleepMinutes') == 0
+    sleep.press('Escape')
+    assert page.locator('#listen-options[open]').count() == 0
+    assert page.locator('#listen-options summary').evaluate('(el) => el === document.activeElement')
     page.locator('[data-action="toggle-sent-mark"]').first.click()
     assert len(state(page)['sessions']['c04-19']['marks']) == 1
 
@@ -195,7 +208,7 @@ def interaction_check(browser, base):
     page.locator('[data-action="remove-custom-sentence"]').first.click()
     assert page.locator('#study-body .recording-row').count() == 0
     assert not errors, errors
-    REPORT['interaction'].update({'listenControlsAndSingleLoop': True, 'studyTransferAndDialogue': True})
+    REPORT['interaction'].update({'listenControlsAndSingleLoop': True, 'playbackSettings': True, 'studyTransferAndDialogue': True})
     context.close()
 
 

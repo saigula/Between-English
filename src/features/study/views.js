@@ -4,6 +4,7 @@ import {
   icon,
   playControl,
   routeLink,
+  sentenceStep,
   textArea,
   time,
   updatePlayControl,
@@ -115,7 +116,6 @@ function recorderPanel(chapter, paragraph, recording) {
   );
   return `<details id="recite-recordings" class="lesson-disclosure" ${busy ? "open" : ""}>
     <summary>我的录音 ${icon("down")}</summary>
-    <p class="fine">录音保存在本机。每次录音会单独保存。</p>
     <div class="article-actions">
       ${
         status === "recording"
@@ -168,12 +168,13 @@ function readingCollectionTools(chapter, paragraph, state) {
 
 function paragraphTransport(chapter, paragraph, passage, playback) {
   const range = chapter.timing?.paragraphs?.[paragraph];
+  const playing = range && paragraphPlaying(range, playback);
   const play = range
     ? action(
         "play-study-paragraph",
-        `${icon("play")} <span>播放本段</span>`,
-        `id="study-paragraph-play" data-start="${range.start}" data-end="${range.end}" aria-pressed="${paragraphPlaying(range, playback)}"`,
-        "pill-btn seal-outline",
+        `${icon("play")}${icon("pause")}<span>${playing ? "暂停本段" : "播放本段"}</span>`,
+        `id="study-paragraph-play" data-start="${range.start}" data-end="${range.end}" data-state="${playing ? "playing" : "paused"}" aria-pressed="${playing}"`,
+        "pill-btn seal-outline play-control",
       )
     : "";
   const output = passage?.output;
@@ -264,7 +265,7 @@ export function studyView({
         .join("")}
     </section>
     <section class="lesson-section"><h2>我收藏的</h2>
-      ${saved.length ? saved.map((item) => recitationCard(c, state, english, item.kind, item.index, "", true)).join("") : '<p class="fine">在要点或原文里点「加入背诵」，就能在这里练习。</p>'}
+      ${saved.length ? saved.map((item) => recitationCard(c, state, english, item.kind, item.index, "", true)).join("") : '<p class="fine">暂无背诵收藏</p>'}
     </section>
     ${sourcePicker(c, state, english, paragraph)}
     ${recorderPanel(c, selection?.paragraph ?? paragraph, recording)}`;
@@ -296,7 +297,7 @@ export function studyView({
       </div>`,
               )
               .join("")}</dl>`
-          : '<p class="fine">轻点原文里的英文单词，再点「加入生词本」。</p>'
+          : '<p class="fine">暂无生词</p>'
       }
     </section>
     ${sourcePicker(c, state, english, paragraph)}`;
@@ -327,9 +328,11 @@ export function studyView({
       tab === "read"
         ? paragraphTransport(c, paragraph, passage, playback)
         : `<div class="study-transport paper-panel" role="group" aria-label="精学播放控制">
-      ${action("prev-sentence", `${icon("previous")} 上一句`, "", "pill-btn")}
-      ${playControl("study-play", paused, true, tab === "recite")}
-      ${action("next-sentence", `下一句 ${icon("next")}`, "", "pill-btn")}
+      <div class="transport-main">
+        ${sentenceStep("prev")}
+        ${playControl("study-play", paused, false, tab === "recite")}
+        ${sentenceStep("next")}
+      </div>
     </div>`
     }
   </div>`;
@@ -346,6 +349,7 @@ export function updateStudyPlayback(root, status) {
     },
     status,
   );
+  paragraph.dataset.state = playing ? "playing" : "paused";
   paragraph.setAttribute("aria-pressed", String(playing));
   paragraph.querySelector("span").textContent = playing
     ? "暂停本段"
