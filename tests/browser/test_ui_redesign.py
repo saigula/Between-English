@@ -114,6 +114,8 @@ def word_playback(page):
     expect(page.locator(".word-alignment-note")).to_contain_text("词级高亮为近似")
     page.locator("#listen-options summary").click()
     sentence = page.locator(".sent-en").first
+    first_paragraph = page.locator(".subtitle-paragraph").first
+    assert sentence.bounding_box()["width"] >= first_paragraph.bounding_box()["width"] * 0.7
     expect(sentence).to_have_accessible_name(TIMING["sentences"][0]["text"])
     assert sentence.locator('.w:not([aria-hidden="true"])').count() == 0
     first_node = sentence.locator(".w").first.element_handle()
@@ -194,10 +196,11 @@ def special_preferences(browser):
     }""")
     page.emulate_media(forced_colors="active", reduced_motion="reduce")
     page.locator(".paragraph-cell").first.focus()
-    expect(page.locator(".paragraph-cell").first).to_be_focused()
-    assert page.locator(".paragraph-cell").first.evaluate(
-        "(el) => getComputedStyle(el).outlineWidth === '2px'"
-    )
+    page.keyboard.press("Tab")
+    focused = page.locator(".paragraph-cell").nth(1)
+    expect(focused).to_be_focused()
+    expect(focused).to_have_css("outline-width", "2px")
+    expect(focused).to_have_css("outline-style", "solid")
     page.close()
 
 

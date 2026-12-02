@@ -416,7 +416,7 @@
   }
 
   @container subtitle (min-width: 43rem) {
-    .subtitle-paragraph {
+    .sentence-stream[data-mode="bilingual"] .subtitle-paragraph {
       grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
       gap: 20px;
     }
