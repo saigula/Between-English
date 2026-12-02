@@ -94,16 +94,18 @@ export function listenView({
     if (!byParagraph.has(item.paragraph)) byParagraph.set(item.paragraph, []);
     byParagraph.get(item.paragraph).push(item);
   }
-  const renderParagraph = (
-    paragraph,
-    items,
-  ) => `<div class="subtitle-paragraph" data-paragraph="${paragraph}">
+  const renderParagraph = (paragraph, items) => {
+    const source = c.paragraphs[paragraph] || "";
+    let cursor = 0;
+    return `<div class="subtitle-paragraph" data-paragraph="${paragraph}"${subMode === "blind" ? ' tabindex="0"' : ""}>
     <div class="subtitle-english">
       ${items
         .map((item) => {
           const marked = isMarked(item);
+          const offset = source.indexOf(item.text, cursor);
+          if (offset >= 0) cursor = offset + item.text.length;
           return `<div class="sent-card ${bilingual ? "" : "sent-line"}${item.index === currentIdx ? " is-current" : ""}" ${sentenceAttrs(item)}>
-          ${action("seek-sentence", subtitleWords(item.text), `lang="en" aria-label="${esc(item.text)}"`, "sent-en en-serif")}
+          <div class="sent-en en-serif" role="group" lang="en" aria-label="${esc(item.text)}">${subtitleWords(item.text, c.id, paragraph, offset)}</div>
           ${bilingual ? "" : action("toggle-sent-mark", marked ? "已标疑" : "标疑", `data-start="${item.start}" data-end="${item.end}" data-paragraph="${item.paragraph}" aria-pressed="${marked}"`, "pill-btn sentence-mark")}
         </div>`;
         })
@@ -111,6 +113,7 @@ export function listenView({
     </div>
     ${bilingual ? `<p class="sent-zh">${esc(c.meanings?.[paragraph] || "")}</p>` : ""}
   </div>`;
+  };
   const sections = c.learning?.groups?.length
     ? c.learning.groups
     : [{ from: 0, to: c.paragraphs.length }];
@@ -199,10 +202,6 @@ export function listenView({
                   <span>睡眠定时</span>
                   <select id="listen-sleep" class="filter-select">${SLEEP_MINUTES.map((value) => option(value, value ? `${value} 分钟` : "关闭", sleepMinutes === value)).join("")}</select>
                 </label>
-                <div class="mobile-player-options" role="group" aria-label="快进与后退">
-                  ${action("back", "后退 10 秒", "", "pill-btn")}
-                  ${action("forward", "前进 10 秒", "", "pill-btn")}
-                </div>
               </div>
             </details>
           </div>

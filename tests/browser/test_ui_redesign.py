@@ -151,7 +151,7 @@ def word_playback(page, setting_screenshot):
     expect(sentence).to_have_accessible_name(TIMING["sentences"][0]["text"])
     assert sentence.locator('.w:not([aria-hidden="true"])').count() == 0
     first_node = sentence.locator(".w").first.element_handle()
-    sentence.click()
+    page.locator("#listen-play").click()
     current = page.locator(".sent-card.is-current .w--now")
     expect(current).to_have_count(1)
     initial = current.inner_text()
@@ -160,7 +160,9 @@ def word_playback(page, setting_screenshot):
         arg=initial,
     )
     assert first_node.evaluate("(word) => word === document.querySelector('#listen-stream .w')")
-    assert current.evaluate("""(el) => {
+    page.wait_for_function("""() => {
+        const el = document.querySelector('.sent-card.is-current .w--now');
+        if (!el) return false;
         const style = getComputedStyle(el);
         return style.textDecorationLine === 'none' && Number(style.scale) > 1
             && style.color !== getComputedStyle(el.closest('.sent-en')).color;

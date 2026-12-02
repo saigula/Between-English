@@ -145,7 +145,7 @@ for (const file of files) {
     emittedActions.add(name);
 }
 const bootSource = fs.readFileSync("src/app/bootstrap.js", "utf8");
-const handledActions = new Set(["word", "seek-sentence"]);
+const handledActions = new Set(["word"]);
 for (const [, name] of bootSource.matchAll(/act === "([a-z0-9-]+)"/g))
   handledActions.add(name);
 const unhandledActions = [...emittedActions].filter(

@@ -120,11 +120,11 @@ test("context words retain selected meaning and legacy words never invent a sour
     (match) => match[1],
   );
   assert.equal(cards.length, 2);
-  assert.match(cards[0], /bæŋk[\s\S]*河岸[\s\S]*银行[\s\S]*on the bank/);
+  assert.match(cards[0], /bæŋk[\s\S]*河岸[\s\S]*银行/);
   assert.match(
     cards[0],
     /更多词典释义[\s\S]*排成一列[\s\S]*land alongside a river/,
   );
-  assert.match(cards[1], /bæŋk[\s\S]*银行[\s\S]*历史生词/);
-  assert.doesNotMatch(cards[1], /<blockquote/);
+  assert.match(cards[1], /bæŋk[\s\S]*银行/);
+  assert.doesNotMatch(html, /<blockquote|on the bank/);
 });

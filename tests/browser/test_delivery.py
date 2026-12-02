@@ -157,7 +157,7 @@ def check_initial_and_player(browser, base):
     route(page, 'study/c04-19', 'study')
     page.locator('.word-token[data-word="sun"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.wait_for_selector('#word-content .lesson-disclosure')
+    page.wait_for_selector('#word-content .word-dictionary')
     assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c04-19'], DICT_S])
     page.get_by_role('button', name='关闭释义', exact=True).click()
     for path in requests:
@@ -239,7 +239,7 @@ def check_resource_failure(browser, base, kind, resource):
         page.unroute(pattern)
         page.get_by_role('button', name='关闭释义', exact=True).click()
         page.locator('.word-token[data-word^="s" i]').first.click()
-        page.wait_for_selector('#word-content .lesson-disclosure')
+        page.wait_for_selector('#word-content .word-dictionary')
     else:
         route(page, 'listen/c08-18')
         page.wait_for_selector('[data-action="retry-load"]')

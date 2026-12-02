@@ -403,8 +403,8 @@
   color: var(--ink);
 }
 
-.sent-en:hover {
-  background: var(--paper-shade);
+.sent-en .word-token:hover {
+  color: var(--seal);
 }
 
 .sentence-mark {
@@ -437,10 +437,15 @@
   transition: filter var(--duration-normal) ease;
 }
 
-.is-blind .sent-card:hover .sent-en,
-.is-blind .sent-card:active .sent-en,
-.is-blind .sent-card.is-peeking .sent-en {
-  filter: blur(0px);
+.is-blind .subtitle-paragraph.is-peeking .sent-en,
+.is-blind .subtitle-paragraph:focus-visible .sent-en {
+  filter: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .is-blind .subtitle-paragraph:hover .sent-en {
+    filter: none;
+  }
 }
 
 .subtitle-paragraph {
@@ -456,10 +461,6 @@
   margin: 10px 6px 0;
   font-size: var(--fs-1);
   line-height: 1.65;
-}
-
-.mobile-player-options {
-  display: none;
 }
 
 /* Listen Dock */
@@ -768,27 +769,6 @@ blockquote.lesson-prose {
   gap: 14px;
 }
 
-.word-senses {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin: 10px 0;
-}
-
-.sense-choice {
-  text-align: left;
-  padding: 9px 12px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line-strong);
-  background: var(--paper-shade);
-  font-size: var(--fs-0);
-}
-
-.sense-choice[aria-pressed="true"] {
-  border-color: var(--seal);
-  background: var(--seal-wash);
-}
-
 /* Responsive Breakpoints */
 @media (max-width: 960px) {
   .listen-shell {
@@ -905,31 +885,56 @@ blockquote.lesson-prose {
   color: var(--seal);
 }
 
-.notebook-quote,
-.word-source {
-  margin: var(--space-2) 0;
-  padding: var(--space-2) var(--space-3);
-  border-inline-start: 2px solid var(--seal);
-  border-radius: var(--radius-xs);
-  background: var(--paper-shade);
-  font-size: var(--fs-1);
+#word-dialog {
+  width: min(30rem, calc(100% - 32px));
+  padding: var(--space-5);
+  border-block-start: var(--space-1) solid var(--seal);
+  background: var(--panel);
+}
+
+.word-close {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-end: var(--space-4);
+  margin: 0;
+}
+
+.word-close .icon-btn {
+  background: var(--panel);
+}
+
+#word-content {
+  display: grid;
+  gap: var(--space-3);
 }
 
 .word-dialog-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-2);
+  display: grid;
+  align-content: center;
+  gap: var(--space-1);
+  min-block-size: var(--space-11);
+  padding: 0 calc(var(--space-11) + var(--space-2)) var(--space-3) 0;
+  border-block-end: 1px solid var(--line);
 }
 
 .word-dialog-header h2 {
   margin: 0;
-  font-size: var(--fs-3);
+  font-size: var(--fs-5);
+  font-weight: 400;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+}
+
+.word-phonetic,
+.word-availability {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-1);
 }
 
 .word-context {
-  margin-block: var(--space-2);
   padding: var(--space-2) var(--space-3);
+  border-inline-start: 2px solid var(--seal);
   border-radius: var(--radius-sm);
   background: var(--seal-wash);
 }
@@ -939,7 +944,68 @@ blockquote.lesson-prose {
 }
 
 .word-context p {
-  margin: var(--space-1) 0 var(--space-2);
+  margin: var(--space-1) 0 0;
+  font-size: var(--fs-1);
+  line-height: 1.6;
+}
+
+.word-dictionary h3,
+.word-more h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--muted);
+  font-size: var(--fs-0);
+}
+
+.word-senses {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sense-choice {
+  width: 100%;
+  min-block-size: var(--space-11);
+  padding: var(--space-2) var(--space-3);
+  text-align: start;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: var(--fs-1);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.sense-choice:hover,
+.sense-choice[aria-pressed="true"] {
+  border-color: var(--seal);
+  background: var(--seal-wash);
+}
+
+.sense-choice[aria-pressed="true"] span {
+  font-weight: 600;
+}
+
+.word-more {
+  border-block: 1px solid var(--line);
+}
+
+.word-more .word-senses,
+.word-explanations {
+  margin-block: 0 var(--space-2);
+}
+
+.word-explanations {
+  padding-inline-start: var(--space-5);
+  font-size: var(--fs-1);
+  line-height: 1.6;
+}
+
+.word-actions {
+  display: flex;
+  justify-content: flex-end;
 }
 
 .heading-scene {

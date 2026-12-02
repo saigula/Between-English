@@ -35,6 +35,55 @@ def in_viewport(locator, width, height, touch=False):
     return box
 
 
+def blind_touch_lookup(page):
+    open_route(page, f"listen/{CHAPTER}")
+    page.locator('[data-mode="blind"]').tap()
+    stream = page.locator("#listen-stream")
+    first = stream.locator(".subtitle-paragraph").first
+    adjacent = stream.locator(".subtitle-paragraph").nth(1)
+    word = first.locator('[data-word="sun"]').first
+    box = word.bounding_box()
+    points = [{"x": box["x"] + box["width"] / 2, "y": box["y"] + box["height"] / 2}]
+    cdp = page.context.new_cdp_session(page)
+
+    def touch(kind, locations):
+        cdp.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": locations})
+
+    touch("touchStart", points)
+    expect(first).to_have_class("subtitle-paragraph is-peeking")
+    for sentence in first.locator(".sent-en").all():
+        expect(sentence).to_have_css("filter", "none")
+    expect(adjacent.locator(".sent-en").first).to_have_css("filter", "blur(6.5px)")
+    assert page.evaluate("getSelection().toString()") == ""
+    touch("touchEnd", [])
+    expect(first.locator(".sent-en").first).to_have_css("filter", "blur(6.5px)")
+    expect(page.locator("#word-dialog")).to_be_hidden()
+
+    word.tap()
+    dialog = page.locator("#word-dialog")
+    expect(dialog.get_by_role("heading", name="sun", exact=True)).to_be_visible()
+    expect(dialog.locator(".word-phonetic")).to_have_text("sʌn")
+    expect(dialog.locator(".word-dictionary")).to_contain_text("太阳")
+    expect(dialog.locator("blockquote")).to_have_count(0)
+    expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
+    page.screenshot(path=str(ROOT / "qa/screenshots/word-dialog-phone-light.png"))
+    dialog.get_by_role("button", name="加入生词本").tap()
+    record = next(item for item in saved(page)["wordContexts"] if item["word"] == "sun")
+    paragraph = next(item for item in CHAPTERS if item["id"] == CHAPTER)["paragraphs"][0]
+    assert paragraph[record["offset"]:].startswith("sun") and record["sourceQuote"] in paragraph
+    page.touchscreen.tap(8, 8)
+    expect(dialog).to_be_hidden()
+
+    scale = page.evaluate("visualViewport.scale")
+    x, y = points[0]["x"], points[0]["y"] + 26
+    touch("touchStart", [{"x": x - 12, "y": y, "id": 1}, {"x": x + 12, "y": y, "id": 2}])
+    touch("touchMove", [{"x": x - 40, "y": y, "id": 1}, {"x": x + 40, "y": y, "id": 2}])
+    touch("touchEnd", [])
+    assert page.evaluate("visualViewport.scale") == scale
+    expect(first.locator(".sent-en").first).to_have_css("filter", "blur(6.5px)")
+    expect(dialog).to_be_hidden()
+
+
 def no_horizontal_scroll(page):
     sizes = page.locator("html, #main, #listen-stream, #study-body").evaluate_all(
         "els => els.map(e => [e.scrollWidth, e.clientWidth])"
@@ -168,8 +217,10 @@ def phone_interactions(page):
     expect(page.get_by_label("播放方式")).to_have_value("chapter")
     page.get_by_label("播放速度").select_option("0.8")
     expect(page.get_by_label("播放速度")).to_have_value("0.8")
-    expect(page.get_by_role("button", name="后退 10 秒")).to_be_visible()
+    expect(page.locator(".option-panel").get_by_role("button")).to_have_count(0)
     page.locator("#listen-options summary").tap()
+    for label in ("后退十秒", "前进十秒"):
+        expect(page.locator(".transport-main").get_by_role("button", name=label)).to_be_visible()
 
     stream = page.locator("#listen-stream")
     mark = stream.locator(".sent-card").nth(7).get_by_role("button", name="标疑", exact=True)
@@ -188,7 +239,7 @@ def phone_interactions(page):
     ]
     line = stream.locator(".sent-card").first
     start = float(line.get_attribute("data-start"))
-    line.locator(".sent-en").tap()
+    page.locator("#listen-play").tap()
     page.wait_for_function("start => Number(document.querySelector('#listen-seek').value) > start + 0.15", arg=start)
     page.locator('.mobile-nav [data-nav="study"]').tap()
     page.locator('.study-tab[data-tab="recite"]').tap()
@@ -236,6 +287,7 @@ def phone_interactions(page):
     expect(card.get_by_role("heading", name="sun")).to_be_visible()
     expect(card.locator(".notebook-phonetic")).to_have_text("[sʌn]")
     expect(card.locator(".notebook-senses li").first).to_contain_text("太阳")
+    expect(page.locator("#study-body blockquote, #study-source")).to_have_count(0)
     page.locator('.study-tab[data-tab="recite"]').tap()
     expect(page.locator("#recite-saved-sentence-0")).to_be_visible()
     open_route(page, "notebook?view=notes")
@@ -381,7 +433,7 @@ if __name__ == "__main__":
             for theme in ("light", "dark"):
                 run_case(browser, size, lambda page: phone_layout(page, *size), theme=theme)
             print(f"PASS: {size[0]}×{size[1]} light and dark", flush=True)
-        for check in (phone_interactions, legacy_recovery, protected_import):
+        for check in (blind_touch_lookup, phone_interactions, legacy_recovery, protected_import):
             run_case(browser, (390, 844), check)
             print(f"PASS: {check.__name__}", flush=True)
         for size in ((820, 900), (1024, 768), (1440, 1000), (1920, 1080)):

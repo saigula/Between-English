@@ -57,9 +57,8 @@ with sync_playwright() as p:
             page.locator('#study-source > summary').click()
             assert event_count(page, 'word-open') == 0
             open_word(page)
-            page.wait_for_selector('#word-content .lesson-disclosure summary')
+            page.wait_for_selector('#word-content .word-dictionary')
             assert event_count(page, 'word-open') == 1
-            page.locator('#word-content .lesson-disclosure summary').click()
             page.locator('#word-content .sense-choice').first.click()
             page.wait_for_function('() => JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
             assert event_count(page, 'word-add') == 1

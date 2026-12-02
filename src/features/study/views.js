@@ -294,15 +294,12 @@ export function studyView({
               .map(
                 (word) => `<article class="note-card glass-soft">
         ${vocabularyDefinition(word, dictionary)}
-        <p class="article-meta">原文 · 第 ${word.paragraph + 1} 段</p>
-        <blockquote class="en-serif notebook-quote" lang="en">${esc(word.sourceQuote)}</blockquote>
       </article>`,
               )
               .join("")}</div>`
           : '<p class="fine">暂无生词</p>'
       }
-    </section>
-    ${sourcePicker(c, state, english, paragraph)}`;
+    </section>`;
   } else {
     panel = readingPanel(
       c,

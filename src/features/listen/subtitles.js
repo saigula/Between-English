@@ -5,17 +5,32 @@ import {
 } from "../../domain/word-timings.js";
 import { esc } from "../../shared/ui.js";
 
-export function subtitleWords(text) {
+export function subtitleWords(text, chapter, paragraph, sourceOffset) {
   let cursor = 0;
   const words = timingWords(text).map(({ w, offset }) => {
     const leading = esc(text.slice(cursor, offset));
     cursor = offset + w.length;
-    return `${leading}<span class="w" aria-hidden="true">${esc(w)}</span>`;
+    let partOffset = sourceOffset + offset;
+    const content =
+      sourceOffset < 0
+        ? esc(w)
+        : w
+            .split(/(\p{L}[\p{L}\p{M}]*(?:[’']\p{L}[\p{L}\p{M}]*)?)/gu)
+            .map((part, index) => {
+              const start = partOffset;
+              partOffset += part.length;
+              return index % 2
+                ? `<span class="word-token" data-action="word" data-word="${esc(part.toLowerCase())}" data-chapter="${esc(chapter)}" data-paragraph="${paragraph}" data-offset="${start}">${esc(part)}</span>`
+                : esc(part);
+            })
+            .join("");
+    return `${leading}<span class="w" aria-hidden="true">${content}</span>`;
   });
   return `<span aria-hidden="true">${words.join("")}${esc(text.slice(cursor))}</span>`;
 }
 
 export function alignCurrentSubtitle(stream, smooth = false) {
+  if (stream.querySelector(".is-peeking")) return;
   const next = stream.querySelector(".sent-card.is-current");
   if (!next) return;
   const group =

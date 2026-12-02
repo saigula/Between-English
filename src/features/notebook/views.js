@@ -84,28 +84,10 @@ export function notebookView({
     body =
       words.length || legacy.length
         ? `<div class="notebook-grid">
-            ${words
-              .map((x) => {
-                const c = catalog.find((item) => item.id === x.chapter);
-                if (!c) return "";
-                return `<article class="note-card glass-soft">
-                  ${vocabularyDefinition(x, dictionary)}
-                  <div class="article-meta">
-                    <span>原文 · ${esc(c.titleZh)} · 第 ${x.paragraph + 1} 段</span>
-                  </div>
-                  <blockquote class="en-serif notebook-quote" lang="en">${english(x.sourceQuote, { chapter: c, paragraph: x.paragraph })}</blockquote>
-                  <div class="article-actions">
-                    ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn seal-outline")}
-                    ${routeLink(`study/${c.id}?tab=read&paragraph=${x.paragraph}`, "回到原文 ↗", "pill-btn")}
-                  </div>
-                </article>`;
-              })
-              .join("")}
-            ${legacy
+            ${[...words, ...legacy.map((word) => ({ word }))]
               .map(
                 (word) => `<article class="note-card glass-soft">
-                  ${vocabularyDefinition({ word }, dictionary)}
-                  <p class="fine">历史生词</p>
+                  ${vocabularyDefinition(word, dictionary)}
                 </article>`,
               )
               .join("")}
@@ -207,7 +189,6 @@ export function notebookView({
           (word) =>
             `<article class="note-card glass-soft">
               ${vocabularyDefinition(word, dictionary)}
-              ${typeof word.sourceQuote === "string" && word.sourceQuote ? `<blockquote class="en-serif notebook-quote" lang="en">${esc(word.sourceQuote)}</blockquote>` : ""}
             </article>`,
         )
         .join("")}</div>

@@ -56,11 +56,11 @@ export function shell(backdrops, theme) {
     </div>
 
     <div class="toast" id="toast" role="status" hidden></div>
-    <dialog id="word-dialog" aria-labelledby="word-title" aria-modal="false">
-      <div id="word-content"></div>
-      <form method="dialog" class="dialog-actions">
-        <button class="pill-btn seal-outline">关闭释义</button>
+    <dialog id="word-dialog" aria-labelledby="word-title">
+      <form method="dialog" class="word-close">
+        <button class="icon-btn" aria-label="关闭释义" autofocus>${icon("close")}</button>
       </form>
+      <div id="word-content"></div>
     </dialog>
     <input id="import-file" type="file" accept="application/json,.json" hidden />
     ${modal("confirm-import", "替换当前学习记录？", `<p id="import-summary"></p><div class="dialog-actions">${action("cancel-import", "保留当前", "", "pill-btn seal-outline")}${action("confirm-import", "确认替换", "", "pill-btn primary")}</div>`)}

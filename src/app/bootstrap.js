@@ -35,6 +35,7 @@ import {
   alignCurrentSubtitle,
   createSubtitlePlayback,
 } from "../features/listen/subtitles.js";
+import { bindBlindHold } from "../features/listen/hold-to-reveal.js";
 import { studyView, updateStudyPlayback } from "../features/study/views.js";
 import { notebookView } from "../features/notebook/views.js";
 import { aboutView } from "../features/about/views.js";
@@ -119,9 +120,9 @@ export async function bootstrap() {
     return ok;
   }
 
-  function recordEvent(type, next = state) {
-    if (!chapter) return false;
-    const s = sessionFor(next, chapter.id);
+  function recordEvent(type, next = state, target = chapter) {
+    if (!target) return false;
+    const s = sessionFor(next, target.id);
     s.events.push({ type, at: Date.now(), stage: s.stage || 0 });
     return save(next);
   }
@@ -229,7 +230,7 @@ export async function bootstrap() {
   const wordCtrl = createWordController({
     $,
     getState: () => state,
-    getChapter: () => chapter,
+    getChapter: (id) => catalog.find((entry) => entry.id === id),
     dictionary,
     loadDictionary,
     notify,
@@ -582,21 +583,6 @@ export async function bootstrap() {
       return;
     }
 
-    // Sentence card tap inside Pure Listen
-    const sentCard = e.target.closest("#listen-stream .sent-card");
-    const sentenceButton = e.target.closest("button");
-    if (
-      sentCard &&
-      (!sentenceButton || sentenceButton.dataset.action === "seek-sentence")
-    ) {
-      const start = Number(sentCard.dataset.start);
-      if (Number.isFinite(start)) {
-        seekListening(start);
-        if (playback?.paused) player.toggle();
-      }
-      return;
-    }
-
     const actEl = e.target.closest("[data-action]");
     if (!actEl) return;
     const act = actEl.dataset.action;
@@ -923,7 +909,29 @@ export async function bootstrap() {
     options.querySelector("summary").focus();
   });
 
-  $("word-dialog").addEventListener("close", () => wordCtrl.close());
+  bindBlindHold($("main"));
+  const wordDialog = $("word-dialog");
+  wordDialog.addEventListener("click", (e) => {
+    if (e.target !== wordDialog) return;
+    const { left, right, top, bottom } = wordDialog.getBoundingClientRect();
+    if (
+      e.clientX < left ||
+      e.clientX > right ||
+      e.clientY < top ||
+      e.clientY > bottom
+    )
+      wordDialog.close();
+  });
+  wordDialog.addEventListener("close", wordCtrl.close);
+  document.addEventListener("contextmenu", (e) => {
+    if (
+      (e.pointerType === "touch" || matchMedia("(pointer: coarse)").matches) &&
+      e.target.closest(
+        ".sentence-stream, .word-token, .commentary-prose, .lesson-prose, #word-dialog",
+      )
+    )
+      e.preventDefault();
+  });
   window.addEventListener("hashchange", navigate);
   window.addEventListener("pagehide", () => {
     player.flush();

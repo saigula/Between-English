@@ -40,11 +40,9 @@ with sync_playwright() as p:
 
     def word_dialog(key):
         assert page.locator('#word-title').inner_text() == key
-        details = page.locator('#word-content .lesson-disclosure')
-        if not details.evaluate('e => e.open'):
-            details.locator('summary').click()
-        senses_text = page.locator('#word-content .word-senses').inner_text()
+        senses_text = page.locator('#word-content .word-dictionary').inner_text()
         assert DICTIONARY[key]['senses'][0] in senses_text
+        assert page.locator('#word-content blockquote').count() == 0
 
     meaning_paragraphs = 0
     synced_paragraphs = 0
@@ -97,14 +95,14 @@ with sync_playwright() as p:
     route(f'study/{MAIN}?tab=read')
     page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.wait_for_selector('#word-content .lesson-disclosure')
+    page.wait_for_selector('#word-content .word-dictionary')
     word_dialog(WORD)
     page.locator('#word-content .sense-choice').first.click()
     page.wait_for_function('() => JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
     page.get_by_role('button', name='关闭释义', exact=True).click()
     page.locator(f'.commentary-prose .word-token[data-word="{LONG_WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.wait_for_selector('#word-content .lesson-disclosure')
+    page.wait_for_selector('#word-content .word-dictionary')
     word_dialog(LONG_WORD)
     page.get_by_role('button', name='关闭释义', exact=True).click()
 
@@ -144,7 +142,7 @@ with sync_playwright() as p:
     route(f'study/{MAIN}?tab=read')
     page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.locator('#word-content [data-action="toggle-context-word"]').first.click()
+    page.locator('.word-actions button').click()
     page.get_by_role('button', name='关闭释义', exact=True).click()
     assert page.evaluate(f"() => JSON.parse(localStorage.getItem('{KEY}')).wordContexts") == []
 

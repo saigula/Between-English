@@ -1,4 +1,4 @@
-import { esc, action } from "../shared/ui.js";
+import { esc, action, icon } from "../shared/ui.js";
 import {
   wordKey,
   contextFor,
@@ -6,6 +6,9 @@ import {
   toggleWordContext,
   wordContextKey,
 } from "../domain/learning.js";
+
+const isStorableWord = (word) =>
+  word.length <= 80 && /^[a-z]+(?:'[a-z]+)?$/.test(word);
 
 export function createWordController({
   $,
@@ -21,6 +24,7 @@ export function createWordController({
   let selectedContext = null;
   let wordOpener = null;
   let wordLocation = "";
+  let loading = false;
 
   function findContext(key, chapter, paragraph, offset) {
     return (
@@ -34,9 +38,9 @@ export function createWordController({
     );
   }
 
-  function renderDialog() {
-    if (!selectedWord) return;
-    const chapter = getChapter();
+  function renderDialog(keepFocus = false) {
+    if (!selectedWord || !selectedContext) return;
+    const chapter = getChapter(selectedContext.chapter);
     const entry = Object.hasOwn(dictionary, selectedWord)
       ? dictionary[selectedWord]
       : null;
@@ -61,52 +65,83 @@ export function createWordController({
 
     const editorialSenseId = annotation ? `editorial:${annotation.id}` : null;
     const senses = entry?.senses || [];
+    const definition =
+      entry?.definition?.trim().split(/\n+/).filter(Boolean) || [];
     const quickSense = saved || {
       senseId: editorialSenseId,
       meaning: annotation?.meaning,
       partOfSpeech: annotation?.partOfSpeech,
     };
 
-    $("word-content").innerHTML = `
+    const content = $("word-content");
+    const active = document.activeElement;
+    const focusAction =
+      keepFocus && content.contains(active) && active.matches("button");
+    const chosen =
+      focusAction && active.matches(".sense-choice")
+        ? active.dataset.senseId
+        : null;
+    const keepMoreOpen = keepFocus && content.querySelector(".word-more")?.open;
+    const senseList = (items, offset = 0) => `<ul class="word-senses">
+      ${items
+        .map((sense, index) => {
+          const sid = `dict:${index + offset}`;
+          const checked = saved?.senseId === sid;
+          return `<li><button type="button" class="sense-choice" data-action="toggle-context-word" data-sense-id="${sid}" data-meaning="${esc(sense)}" data-pos="" aria-pressed="${checked}"><span>${esc(sense)}</span></button></li>`;
+        })
+        .join("")}
+    </ul>`;
+
+    content.innerHTML = `
       <div class="word-dialog-header">
         <h2 id="word-title" class="en-serif" lang="en">${esc(selectedWord)}</h2>
-        ${entry?.phonetic ? `<span class="mono fine">[${esc(entry.phonetic)}]</span>` : ""}
+        ${entry?.phonetic ? `<span class="word-phonetic mono">${esc(entry.phonetic)}</span>` : ""}
       </div>
-      ${
-        selectedContext?.sourceQuote
-          ? `<blockquote class="en-serif word-source" lang="en">${esc(selectedContext.sourceQuote)}</blockquote>`
-          : ""
-      }
       ${
         annotation
           ? `<div class="word-context">
-              <strong class="word-context-label">本句语境释义 · ${esc(annotation.partOfSpeech)}</strong>
+              <strong class="word-context-label">语境释义 · ${esc(annotation.partOfSpeech)}</strong>
               <p>${esc(annotation.meaning)}</p>
             </div>`
           : ""
       }
-      ${saved?.meaning ? `<p class="fine">已保存词义 · ${esc(saved.meaning)}</p>` : ""}
-      ${action(
-        "toggle-context-word",
-        saved ? "移出生词本" : "加入生词本",
-        `data-sense-id="${esc(quickSense.senseId || "")}" data-meaning="${esc(quickSense.meaning || "")}" data-pos="${esc(quickSense.partOfSpeech || "")}"`,
-        saved ? "pill-btn seal-outline" : "pill-btn primary",
-      )}
       ${
         senses.length
-          ? `<details class="lesson-disclosure"><summary>选择词义</summary><div class="word-senses">
-              ${senses
-                .slice(0, 6)
-                .map((sense, i) => {
-                  const sid = `dict:${i}`;
-                  const active = saved?.senseId === sid;
-                  return `<button type="button" class="sense-choice" data-action="toggle-context-word" data-sense-id="${sid}" data-meaning="${esc(sense)}" data-pos="" aria-pressed="${active}">${active ? "✓ " : ""}${esc(sense)}</button>`;
-                })
-                .join("")}
-            </div></details>`
+          ? `<section class="word-dictionary" aria-label="词典释义"><h3>词典释义</h3>${senseList(senses.slice(0, 3))}</section>`
+          : !annotation
+            ? `<p class="word-availability" role="status">${loading ? "正在载入释义…" : "暂无离线释义"}</p>`
+            : ""
+      }
+      ${
+        senses.length > 3 || definition.length
+          ? `<details class="lesson-disclosure word-more"${keepMoreOpen ? " open" : ""}>
+              <summary>${senses.length > 3 ? "更多义项" : "英文释义"}${icon("down")}</summary>
+              ${senses.length > 3 ? senseList(senses.slice(3), 3) : ""}
+              ${definition.length ? `${senses.length > 3 ? "<h3>英文释义</h3>" : ""}<ol class="word-explanations" lang="en">${definition.map((line) => `<li>${esc(line)}</li>`).join("")}</ol>` : ""}
+            </details>`
+          : ""
+      }
+      ${
+        isStorableWord(selectedWord)
+          ? `<div class="word-actions">
+        ${action(
+          "toggle-context-word",
+          saved ? "移出生词本" : "加入生词本",
+          `data-sense-id="${esc(quickSense.senseId || "")}" data-meaning="${esc(quickSense.meaning || "")}" data-pos="${esc(quickSense.partOfSpeech || "")}"`,
+          saved ? "pill-btn seal-outline" : "pill-btn primary",
+        )}
+      </div>`
           : ""
       }
     `;
+    if (focusAction)
+      content
+        .querySelector(
+          chosen
+            ? `.sense-choice[data-sense-id="${chosen}"]`
+            : ".word-actions button",
+        )
+        ?.focus({ preventScroll: true });
   }
 
   async function openWord(target) {
@@ -114,15 +149,21 @@ export function createWordController({
     const chapterId = target.dataset.chapter;
     const paragraph = Number(target.dataset.paragraph);
     const offset = Number(target.dataset.offset);
-    const chapter = getChapter();
-    if (!word || !chapter || chapter.id !== chapterId) return;
+    const chapter = getChapter(chapterId);
+    const sourceText = chapter?.paragraphs?.[paragraph];
+    if (
+      !word ||
+      !sourceText ||
+      !Number.isInteger(offset) ||
+      offset < 0 ||
+      offset >= sourceText.length
+    )
+      return;
 
     wordOpener = target;
     wordLocation = location.hash;
     selectedWord = wordKey(word, dictionary);
-    const sourceText = chapter.paragraphs?.[paragraph] || "";
-    const sourceQuote =
-      sourceQuoteFor(sourceText, offset) || sourceText.slice(0, 140);
+    const sourceQuote = sourceQuoteFor(sourceText, offset);
     selectedContext = {
       chapter: chapter.id,
       paragraph,
@@ -131,27 +172,38 @@ export function createWordController({
       sourceSentence: sourceQuote,
     };
 
+    loading = !Object.hasOwn(dictionary, selectedWord);
     renderDialog();
     const dlg = $("word-dialog");
     if (!dlg.open) dlg.showModal();
-    recordEvent?.("word-open");
+    recordEvent?.("word-open", undefined, chapter);
 
-    if (!Object.hasOwn(dictionary, selectedWord)) {
+    if (loading) {
       const selection = selectedContext;
       try {
         await loadDictionary(word);
         if (selectedContext !== selection || !dlg.open) return;
         selectedWord = wordKey(word, dictionary);
-        renderDialog();
+        loading = false;
+        renderDialog(true);
       } catch {
+        if (selectedContext !== selection || !dlg.open) return;
+        loading = false;
+        renderDialog(true);
         notify("离线词典读取失败");
       }
     }
   }
 
   function toggleSense(button) {
-    const chapter = getChapter();
-    if (!selectedWord || !selectedContext || !chapter) return;
+    const chapter = getChapter(selectedContext?.chapter);
+    if (
+      !selectedWord ||
+      !isStorableWord(selectedWord) ||
+      !selectedContext ||
+      !chapter
+    )
+      return;
     const senseId = button.dataset.senseId || null;
     const meaning = button.dataset.meaning || null;
     const partOfSpeech = button.dataset.pos || null;
@@ -178,24 +230,28 @@ export function createWordController({
         addedAt: Date.now(),
       });
     }
-    if (!recordEvent(removing ? "word-remove" : "word-add", state)) {
+    if (!recordEvent(removing ? "word-remove" : "word-add", state, chapter)) {
       notify("保存失败，生词本未改变");
       return;
     }
     notify(
       removing ? `已移除 ${selectedWord}` : `已加入生词本 · ${selectedWord}`,
     );
-    renderDialog();
+    renderDialog(true);
     onWordsChanged?.();
   }
 
   function close() {
     const dlg = $("word-dialog");
-    if (dlg.open) dlg.close();
-    if (wordOpener && location.hash === wordLocation) {
-      wordOpener.focus?.();
+    if (dlg.open) return;
+    if (wordOpener?.isConnected && location.hash === wordLocation) {
+      (wordOpener.closest("[tabindex]") || wordOpener).focus({
+        preventScroll: true,
+      });
     }
     selectedWord = null;
+    selectedContext = null;
+    wordOpener = null;
   }
 
   return { openWord, toggleSense, close };

@@ -222,8 +222,7 @@ def context_and_review_check(browser, base):
     wait_route(page, 'study')
     page.locator('.commentary-prose .word-token[data-word="sun"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.wait_for_selector('#word-content .lesson-disclosure summary')
-    page.locator('#word-content .lesson-disclosure summary').click()
+    page.wait_for_selector('#word-content .word-dictionary')
     page.locator('#word-content .sense-choice').first.click()
     page.wait_for_function('() => JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
     page.get_by_role('button', name='关闭释义', exact=True).click()
@@ -237,8 +236,7 @@ def context_and_review_check(browser, base):
     for index, sense in [(0, 2), (1, 1)]:
         rights.nth(index).click()
         page.wait_for_selector('#word-dialog[open]')
-        page.wait_for_selector('#word-content .lesson-disclosure summary')
-        page.locator('#word-content .lesson-disclosure summary').click()
+        page.wait_for_selector('#word-content .word-dictionary')
         page.locator('#word-content .sense-choice').nth(sense).click()
         page.get_by_role('button', name='关闭释义', exact=True).click()
     right_records = [item for item in state(page)['wordContexts'] if item['word'] == 'light']
@@ -246,20 +244,19 @@ def context_and_review_check(browser, base):
     assert len({item['offset'] for item in right_records}) == 2
     rights.first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.locator('#word-content [data-action="toggle-context-word"]').first.click()
+    page.locator('.word-actions button').click()
     page.get_by_role('button', name='关闭释义', exact=True).click()
     assert len([item for item in state(page)['wordContexts'] if item['word'] == 'light']) == 1
 
-    # Notebook words view: navigate back to source and replay original paragraph range.
+    # Notebook words view shows lexical information without source excerpts.
     route(page, 'notebook?view=words')
     no_overflow(page, '390/contextual-word-records')
     card = page.locator('.note-card').filter(has=page.get_by_role('heading', name='sun', exact=True))
     expect(card.locator('.notebook-phonetic')).to_have_text(f"[{DICTIONARY['sun']['phonetic']}]")
     senses = card.locator(':scope > .notebook-senses')
     expect(senses.locator('li')).to_have_text(DICTIONARY['sun']['senses'][:3])
-    quote = card.locator('blockquote')
-    assert senses.bounding_box()['y'] < quote.bounding_box()['y']
-    assert book_record['sourceQuote'] in quote.text_content().replace('已选义', '')
+    expect(card.locator('blockquote, .article-actions')).to_have_count(0)
+    assert book_record['sourceQuote'] not in card.inner_text()
     details = card.locator('.vocabulary-more')
     expect(details.locator('ol')).to_be_hidden()
     details.locator('summary').click()
@@ -267,16 +264,10 @@ def context_and_review_check(browser, base):
     details.locator('summary').click()
     expect(page.locator('#toast')).to_be_hidden()
     page.screenshot(path=str(R / 'qa/screenshots/vocabulary-phone.png'))
-    card.locator('[data-action="review-range"]').click()
-    page.wait_for_function('() => document.querySelector("#mini-title")?.getAttribute("href") === "#/listen/c04-19" && document.querySelector("#mini-play")?.getAttribute("aria-label") === "暂停"')
-    page.locator('#mini-play').click()
-    card.get_by_role('link', name='回到原文 ↗').click()
-    wait_route(page, 'study')
-    page.locator('.study-tab[data-tab="words"]').click()
-    expect(page.locator('#study-body .note-card').first.locator('.notebook-phonetic')).to_be_visible()
     route(page, 'study/c04-19?tab=words')
     page.reload()
     expect(page.locator('#study-body .note-card .notebook-phonetic').first).to_be_visible()
+    expect(page.locator('#study-body blockquote, #study-source')).to_have_count(0)
     route(page, 'about')
     expect(page.locator('#main')).to_contain_text('词典数据使用 ECDICT（MIT 许可）')
     expect(page.get_by_role('link', name='ECDICT')).to_have_count(0)
@@ -284,7 +275,7 @@ def context_and_review_check(browser, base):
     response = page.request.get(urljoin(base, 'docs/licenses/ECDICT.txt'))
     assert response.ok and response.text() == (R / 'docs/licenses/ECDICT.txt').read_text()
     assert not errors, errors
-    REPORT['interaction'].update({'explicitDictionarySensePersists': True, 'sameParagraphWordUsesSaveAndRemoveIndependently': True, 'recordReturnsToOriginalParagraph': True, 'dictionaryAndPhoneticsPrecedeOriginalQuote': True})
+    REPORT['interaction'].update({'explicitDictionarySensePersists': True, 'sameParagraphWordUsesSaveAndRemoveIndependently': True, 'vocabularyCardsShowDefinitionsWithoutExcerpts': True})
     context.close()
 
 
