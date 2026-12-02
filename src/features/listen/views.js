@@ -54,6 +54,11 @@ export function listenView({
   const paused = playback?.chapter?.id === c.id ? playback.paused : true;
   const rate = playback?.rate || 1;
   const wholeLoop = playback ? playback.loop : true;
+  const alignment = c.wordTiming
+    ? c.wordTiming.sentences.some((words) => !words.length)
+      ? "本篇使用机器对齐，未对齐的句子按字数估算。"
+      : "本篇使用机器对齐，尚待人工听审。"
+    : "本篇按句内单词的字符数估算。";
   const captureLabel =
     markAt(s, position, c.duration) >= 0 ? "已标疑" : "标疑当前句";
 
@@ -170,7 +175,7 @@ export function listenView({
             <details id="listen-options" class="listen-options">
               <summary class="pill-btn" aria-label="播放设置">${icon("settings")}<span>播放设置</span></summary>
               <div class="option-panel paper-panel">
-                <p class="fine word-alignment-note">词级高亮为近似</p>
+                <p class="fine word-alignment-note">词级高亮为近似。<br />${alignment}</p>
                 ${action("back", "后退 10 秒", "", "pill-btn seal-outline mobile-player-option")}
                 ${action("forward", "前进 10 秒", "", "pill-btn seal-outline mobile-player-option")}
                 ${action("toggle-single-loop", "单句循环", `id="listen-single-loop" aria-pressed="${singleLoop}"`, "pill-btn seal-outline")}

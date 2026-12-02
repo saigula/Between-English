@@ -59,3 +59,17 @@ Create one original wide landscape (16:9 or wider) premium still image for the l
 ```text
 Create one original wide landscape (16:9 or wider) premium fine-art editorial photograph for the dark mode of a Chinese bilingual literature reading website, full-bleed nighttime atmospheric web backdrop. A secluded warm tea desk with a single charcoal celadon teacup on a dark wood ledge beside rain-streaked old wavy-glass window, tactile hand-finished bronze, outside a few copper orange and translucent persimmon maple leaves hang in soft focus from a lateral branch. Natural cinematic side light from a single round amber paper lantern outside the pane, a faint luminous patch and long streaks of raindrops to the right. Expansive charcoal-ink negative space across the left half, fading into sepia and deep tobacco wood with rich but very soft midtones so desktop UI text can occupy the left. Compose the detailed teacup near the lower right and organically silhouetted tiny maple clusters at upper right, both entirely in the rightmost 38 percent of the image. Keep the surrounding lower/right texture fine and understated; nostalgic intimate low light, subdued amber in the glass, umber, black plum wood, deep soot brown with cool charcoal contrast, no purple, no neon, no glossy plastic. Photograph and organic material textures, fine silver-grain tonal finish, side light that softly moves from shadow into atmosphere without blowout. Only the quiet interior moment, no other props, no people, no books, no writing, no words, no illustration of a user interface, no borders, no logos or watermark.
 ```
+
+## 纯听逐词时间轴
+
+`data/word-timings.json` 记录 270 篇的离线强制对齐结果，包含模型、方法、音频和正文的 SHA-256。每篇的词数组按 `data/timings.json` 的句子顺序排列。构建核对原始音频和正文哈希、词序、时点顺序及句界。词时点分篇打包，并沿用现有的按篇加载。
+
+当前版本在 7,166 句中取得 6,998 句词时点，共 139,398 个词。168 句的词数组为空，播放时按句内字数比例估算。整篇缺少词时点时也采用同样的估算。估算时点只存在于运行时，机器对齐记录的 `humanReviewed` 均为 `false`。
+
+按已知英文字幕，将随包 MP3 解码为 16 kHz 单声道，在原句区间内运行 [Sherpa-ONNX 的 Montreal Forced Aligner 模型](https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.3/scripts/mfa/README.md)。工具会对部分失败句重试并核对结果是否仍在原句范围。模型是 [english-mfa-v2.2.1](https://github.com/k2-fsa/sherpa-onnx/releases/tag/fa-models)，模型说明列出 CC BY 4.0。模型仅用于制作，离线包包含词时点。
+
+复现需要 Python 3.11 或以上、本机 FFmpeg、Node.js 和 `sherpa-onnx==2.0.3`、`numpy`。解包模型后，在项目目录运行：
+
+```sh
+python tools/align_word_timings.py --model-dir /path/to/english-mfa-v2.2.1 --workers 4
+```

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { createHash } from "node:crypto";
+import { validateChapterWordTimings } from "../src/domain/word-timings.js";
 
 const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 const hash = (file) =>
@@ -14,6 +15,17 @@ const metafile = json("build/metafile.json");
 const chapters = json("data/chapters.json");
 const editorial = json("data/learning-editorial.json");
 const timings = json("data/timings.json");
+const wordFile = "data/word-timings.json";
+const wordTimings = fs.existsSync(wordFile) ? json(wordFile) : {};
+assert(
+  wordTimings && typeof wordTimings === "object" && !Array.isArray(wordTimings),
+);
+for (const [id, entry] of Object.entries(wordTimings)) {
+  assert(
+    validateChapterWordTimings(entry, timings[id]),
+    `${id}: invalid or stale word timings`,
+  );
+}
 assert.equal(manifest.version, 1);
 assert.deepEqual(manifest.collections, json("data/collections.json"));
 assert.deepEqual(
@@ -68,6 +80,9 @@ for (const [i, chapter] of chapters.entries()) {
       textSha256: timings[chapter.id].textSha256,
     },
     timing: timings[chapter.id],
+    ...(Object.hasOwn(wordTimings, chapter.id)
+      ? { wordTiming: wordTimings[chapter.id] }
+      : {}),
     learning: {
       ...editorial[chapter.id],
       groups: editorial[chapter.id].groups.map((group, index) => ({
@@ -204,6 +219,12 @@ const summary = {
     assets.fonts.map((file) => [file, bytes(file)]),
   ),
   startupCodeBytes,
+  alignedWordTimingChapters: Object.keys(wordTimings).length,
+  alignedWordTimingSentences: Object.values(wordTimings).reduce(
+    (total, entry) =>
+      total + entry.sentences.filter((words) => words.length).length,
+    0,
+  ),
   dictionaryShards: Object.keys(manifest.dictionaryShards).length,
   dictionaryBytes: Object.values(manifest.dictionaryShards).reduce(
     (total, spec) => total + bytes(spec.path),

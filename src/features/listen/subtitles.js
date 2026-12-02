@@ -1,5 +1,8 @@
 import { activeSentence } from "../../domain/learning.js";
-import { estimateWordTimings, timingWords } from "../../domain/word-timings.js";
+import {
+  wordTimingsForSentence,
+  timingWords,
+} from "../../domain/word-timings.js";
 import { esc } from "../../shared/ui.js";
 
 export function subtitleWords(text) {
@@ -50,10 +53,7 @@ export function createSubtitlePlayback(position) {
       const next = cards[index];
       next?.classList.add("is-current");
       words = next ? [...next.querySelectorAll(".w")] : [];
-      const range = chapter.timing?.sentences?.[index];
-      timings = range
-        ? estimateWordTimings(range.text, range.start, range.end)
-        : [];
+      timings = wordTimingsForSentence(chapter, index);
       past = -1;
       now = -1;
       if (next) {

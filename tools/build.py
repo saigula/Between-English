@@ -97,6 +97,9 @@ def content():
  assert all((R/c['audio']).resolve().is_relative_to((R/'assets/audio/listening').resolve()) for c in catalog), 'Unsafe audio path'
  editorial=json.loads((R/'data/learning-editorial.json').read_text())
  timings=json.loads((R/'data/timings.json').read_text())
+ word_file=R/'data/word-timings.json'
+ word_timings=json.loads(word_file.read_text()) if word_file.exists() else {}
+ assert isinstance(word_timings,dict) and set(word_timings)<=set(timings), 'Unknown word timing chapter'
  assert set(editorial)=={c['id'] for c in catalog}, 'Editorial coverage mismatch'
  assert set(timings)==set(editorial), 'Alignment coverage mismatch'
  for c in catalog:
@@ -192,9 +195,10 @@ def content():
   assert meaning.get('textSha256')==timings[c['id']]['textSha256'], 'Stale Chinese paragraph meaning source'
   assert isinstance(meaning.get('paragraphs'),list) and len(meaning['paragraphs'])==len(c['paragraphs']), 'Chinese paragraph meaning coverage mismatch'
   assert all(isinstance(p,str) and p.strip() and len(p)<=20000 and re.search(r'[\u3400-\u9fff]',p) for p in meaning['paragraphs']), 'Empty Chinese paragraph meaning'
-  manifest['chapters'][c['id']]=content_chunk(c['id'],f'chapter:{c["id"]}:',
-   {'id':c['id'],'paragraphs':c['paragraphs'],'timing':timings[c['id']],'learning':learning,
-    'meanings':meaning['paragraphs'],'meaningSource':{'kind':meaning['kind'],'textSha256':meaning['textSha256']}})
+  payload={'id':c['id'],'paragraphs':c['paragraphs'],'timing':timings[c['id']],'learning':learning,
+    'meanings':meaning['paragraphs'],'meaningSource':{'kind':meaning['kind'],'textSha256':meaning['textSha256']}}
+  if c['id'] in word_timings:payload['wordTiming']=word_timings[c['id']]
+  manifest['chapters'][c['id']]=content_chunk(c['id'],f'chapter:{c["id"]}:',payload)
  dict_buckets={}
  for word,entry in sorted(dictionary.items()):
   dict_buckets.setdefault(word[0],{})[word]=entry

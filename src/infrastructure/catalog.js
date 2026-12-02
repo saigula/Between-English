@@ -1,3 +1,4 @@
+import { validateChapterWordTimings } from "../domain/word-timings.js";
 import manifest from "../../build/content-manifest.json";
 
 export const desktopBackdrops = manifest.desktopBackdrops;
@@ -262,6 +263,9 @@ export async function loadChapter(id) {
     learning: payload.learning,
     meanings: payload.meanings,
     meaningSource: payload.meaningSource,
+    wordTiming: validateChapterWordTimings(payload.wordTiming, payload.timing)
+      ? payload.wordTiming
+      : undefined,
   });
   return chapter;
 }

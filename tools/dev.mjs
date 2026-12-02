@@ -31,6 +31,7 @@ const ctx = await context({
               "dictionary.json",
               "learning-editorial.json",
               "timings.json",
+              "word-timings.json",
               "sources.json",
             ].map((name) => path.resolve("data", name)),
             ...["maple-mist.webp", "rain-window.webp"].map((name) =>

@@ -16,6 +16,7 @@ READ = f"study/{CHAPTER}?tab=read&paragraph=0"
 LISTEN = f"listen/{CHAPTER}"
 TIMING = json.loads((ROOT / "data/timings.json").read_text())[CHAPTER]
 EDITORIAL = json.loads((ROOT / "data/learning-editorial.json").read_text())[CHAPTER]
+WORD_TIMINGS = ROOT / "data/word-timings.json"
 MEANING = json.loads((ROOT / f"data/meanings/{CHAPTER}.json").read_text())["paragraphs"]
 ROUTES = {
     "welcome": "welcome",
@@ -130,6 +131,30 @@ def word_playback(page):
     expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
 
 
+def packaged_word_clock(page):
+    if not WORD_TIMINGS.is_file():
+        return
+    entry = json.loads(WORD_TIMINGS.read_text())[CHAPTER]
+    sentence = TIMING["sentences"][0]
+    words = entry["sentences"][0]
+    weights = [sum(letter.isalnum() for letter in word["w"]) for word in words]
+    total = sum(weights)
+    duration = sentence["end"] - sentence["start"]
+    for index, word in enumerate(words):
+        sample = round((word["start"] + word["end"]) / 2, 1)
+        approximate_start = sentence["start"] + duration * sum(weights[:index]) / total
+        approximate_end = approximate_start + duration * weights[index] / total
+        if word["start"] + 0.02 < sample < word["end"] - 0.02 and not approximate_start <= sample < approximate_end:
+            break
+    else:
+        raise AssertionError("Need a sample where the model clock and the estimate differ")
+    page.locator("#listen-seek").evaluate("""(el, time) => {
+        el.value = String(time);
+        el.dispatchEvent(new Event('input', {bubbles: true}));
+    }""", sample)
+    expect(page.locator(".sent-card.is-current .w--now")).to_have_text(word["w"])
+
+
 def local_fonts(page):
     loaded = page.evaluate("""async () => {
         const [latin, headings] = await Promise.all([
@@ -201,6 +226,7 @@ with sync_playwright() as playwright:
                 screenshot(page, f"{form}-{theme}-{name}")
             commentary(page, width)
             word_playback(page)
+            packaged_word_clock(page)
             screenshot(page, f"{form}-{theme}-word-highlight")
             assert not errors, errors
             context.close()
