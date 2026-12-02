@@ -31,7 +31,7 @@ def event_count(page, event_type):
 
 
 def open_word(page):
-    page.locator('.word-token[data-word="picture"]').first.click()
+    page.locator('#study-source .word-token[data-word="picture"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
 
 

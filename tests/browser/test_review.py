@@ -147,19 +147,21 @@ def resource_check(browser, base, width, dpr):
 
 def layout_check(browser, base):
     for width, height in [(1440, 1000), (390, 844), (320, 568)]:
-        context = browser.new_context(viewport={'width': width, 'height': height}, color_scheme='light', reduced_motion='reduce')
-        page = context.new_page()
-        page.set_default_timeout(15000)
-        page.goto(base + '#/library')
-        wait_route(page, 'library')
         for theme in ('light', 'dark'):
-            if theme == 'dark':
-                page.locator('#theme-toggle').click()
+            context = browser.new_context(
+                viewport={'width': width, 'height': height},
+                color_scheme=theme, reduced_motion='reduce',
+            )
+            page = context.new_page()
+            page.set_default_timeout(15000)
+            page.goto(base + '#/library')
+            wait_route(page, 'library')
+            assert page.locator('html').get_attribute('data-theme') == theme
             for path in ['library', 'listen/c04-19', 'study/c04-19', 'notebook', 'about']:
                 route(page, path)
                 no_overflow(page, f'{width}/{theme}/{path}')
                 contrast(page, f'{width}/{theme}/{path}')
-        context.close()
+            context.close()
 
 
 def interaction_check(browser, base):
@@ -216,7 +218,7 @@ def context_and_review_check(browser, base):
     assert book_record['senseId'] == 'dict:0' and book_record['meaning'] == DICTIONARY['sun']['senses'][0]
 
     # Select paragraph 3 which has two occurrences of 'light'.
-    route('study/c04-19?tab=read&paragraph=3')
+    route(page, 'study/c04-19?tab=read&paragraph=3')
     rights = page.locator('.commentary-prose .word-token[data-word="light"]')
     assert rights.count() == 2
     for index, sense in [(0, 2), (1, 1)]:

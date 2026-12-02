@@ -186,8 +186,11 @@ def special_preferences(browser):
     page.locator("#theme-toggle").click()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     assert page.locator("html").evaluate("(el) => getComputedStyle(el).colorScheme") == "dark"
+    route(page, "library")
+    expect(page.locator("#main h1")).to_have_css("color", "rgb(241, 231, 214)")
     page.reload()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    route(page, READ)
     page.emulate_media(contrast="more", reduced_motion="reduce")
     assert page.locator("html").evaluate("""(el) => {
         const s = getComputedStyle(el);

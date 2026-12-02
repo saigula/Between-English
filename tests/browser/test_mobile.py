@@ -21,6 +21,8 @@ TIMINGS = json.loads((ROOT / "data/timings.json").read_text())
 def open_route(page, path):
     page.goto(f"{ENTRY}#/{path}")
     expect(page.locator(f'#main[data-location="#/{path}"]')).to_have_attribute("aria-busy", "false")
+    page.evaluate("() => document.fonts.ready")
+    page.evaluate("() => new Promise(resolve => requestAnimationFrame(resolve))")
 
 
 def in_viewport(locator, width, height, touch=False):
@@ -89,7 +91,8 @@ def phone_layout(page, width, height):
     assert page.locator(".stage-topbar").bounding_box()["height"] <= 115
     stream.evaluate("el => { el.scrollTop = el.scrollHeight }")
     assert stream.evaluate("el => el.scrollHeight > el.clientHeight && el.scrollTop > 0")
-    assert abs(page.locator(".listen-dock").bounding_box()["y"] - transport["y"]) <= 1
+    after_scroll = page.locator(".listen-dock").bounding_box()
+    assert abs(after_scroll["y"] - transport["y"]) <= 1, (width, height, transport, after_scroll)
 
     open_route(page, f"study/{CHAPTER}")
     expect(page.locator('.mobile-nav [data-nav="study"]')).to_have_attribute("aria-current", "page")
