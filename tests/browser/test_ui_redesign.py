@@ -45,11 +45,15 @@ def screenshot(page, name):
 
 def commentary(page, width):
     route(page, READ)
+    page.evaluate("() => document.fonts.ready")
     body = page.locator("#study-body")
     tabs = page.locator(".study-rail")
-    top, last = tabs.locator("button").first.bounding_box(), tabs.locator("button").last.bounding_box()
-    assert abs(top["y"] - last["y"]) < 2, (top, last)
-    assert tabs.bounding_box()["y"] + tabs.bounding_box()["height"] <= body.bounding_box()["y"] + 1
+    tab_positions = tabs.locator("button").evaluate_all(
+        "(buttons) => buttons.map(button => button.getBoundingClientRect().top)"
+    )
+    assert max(tab_positions) - min(tab_positions) < 2, tab_positions
+    assert tabs.evaluate("""(el) => el.getBoundingClientRect().bottom
+        <= document.querySelector('#study-body').getBoundingClientRect().top + 1""")
     passage = EDITORIAL["passages"][0]
     expect(body.locator(".passage-overview h2")).to_have_text(passage["title"])
     assert body.locator(".passage-overview li").all_text_contents() == [
@@ -65,8 +69,8 @@ def commentary(page, width):
         assert body.locator(".margin-note").get_by_text(kind, exact=True).count() > 0
     assert body.locator(".commentary-prose .hl").count() >= len(passage["phrases"])
     row = body.locator(".commentary-row").filter(has=page.locator(".commentary-notes")).first
-    prose = row.locator(".commentary-prose").bounding_box()
-    note = row.locator(".commentary-notes").bounding_box()
+    prose, note = row.evaluate("""(el) => [".commentary-prose", ".commentary-notes"]
+        .map(selector => el.querySelector(selector).getBoundingClientRect().toJSON())""")
     if width >= 1000:
         assert abs(prose["y"] - note["y"]) < 2 and note["x"] > prose["x"], (prose, note)
     else:
@@ -79,16 +83,29 @@ def commentary(page, width):
     expect(transport.locator(".primary")).to_have_count(1)
     expect(transport.get_by_text(passage["output"]["prompt"], exact=True)).to_be_visible()
     expect(transport.get_by_text(passage["output"]["purpose"], exact=True)).to_be_visible()
-    fixed = transport.bounding_box()
     body.locator("#reading-answer summary").click()
     expect(body.locator("#reading-answer p")).to_have_text(passage["question"]["answer"])
     assert body.locator("#reading-answer li").all_text_contents() == passage["question"]["evidence"]
     body.locator("#reading-meaning summary").click()
     expect(body.locator("#reading-meaning p")).to_have_text(MEANING[0])
-    body.evaluate("(el) => el.scrollTop = el.scrollHeight")
-    assert abs(transport.bounding_box()["y"] - fixed["y"]) <= 1
-    rect = body.bounding_box()
-    assert rect["y"] + rect["height"] <= fixed["y"] + 1
+    layout = body.evaluate("""async (el) => {
+        const dock = document.querySelector('.reading-transport');
+        const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
+        await nextFrame();
+        const before = dock.getBoundingClientRect().top;
+        const initialScroll = el.scrollTop;
+        el.scrollTop = 0;
+        el.scrollTop = initialScroll === 0 ? el.scrollHeight : 0;
+        await nextFrame();
+        const after = dock.getBoundingClientRect();
+        return {before, after: after.top, dockBottom: after.bottom,
+            bodyBottom: el.getBoundingClientRect().bottom, viewport: innerHeight,
+            initialScroll, lastScroll: el.scrollTop};
+    }""")
+    assert layout["lastScroll"] != layout["initialScroll"] or layout["initialScroll"] == 0, layout
+    assert abs(layout["after"] - layout["before"]) <= 1, layout
+    assert layout["bodyBottom"] <= layout["after"] + 1, layout
+    assert layout["dockBottom"] <= layout["viewport"] + 1, layout
 
     nav.locator('a[href$="paragraph=1"]').click()
     expect(nav.locator('[aria-current="page"]')).to_have_attribute("href", f"#/study/{CHAPTER}?tab=read&paragraph=1")
