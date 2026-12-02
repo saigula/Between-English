@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Between Serif";
+  src: url("../../assets/fonts/between-serif-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Between Headings";
+  src: url("../../assets/fonts/between-serif-headings.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
   --paper: light-dark(#f4eee1, #1b1814);
@@ -49,9 +65,11 @@
     -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
     "Microsoft YaHei", "Segoe UI", sans-serif;
   --font-serif:
-    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    "Between Serif", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
     "Times New Roman", serif;
-  --font-title: "Songti SC", "Noto Serif CJK SC", SimSun, var(--font-serif);
+  --font-title:
+    "Between Headings", "Songti SC", "Noto Serif CJK SC", SimSun,
+    var(--font-serif);
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 

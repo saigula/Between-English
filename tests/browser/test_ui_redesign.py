@@ -45,6 +45,10 @@ def screenshot(page, name):
 def commentary(page, width):
     route(page, READ)
     body = page.locator("#study-body")
+    tabs = page.locator(".study-rail")
+    top, last = tabs.locator("button").first.bounding_box(), tabs.locator("button").last.bounding_box()
+    assert abs(top["y"] - last["y"]) < 2, (top, last)
+    assert tabs.bounding_box()["y"] + tabs.bounding_box()["height"] <= body.bounding_box()["y"] + 1
     passage = EDITORIAL["passages"][0]
     expect(body.locator(".passage-overview h2")).to_have_text(passage["title"])
     assert body.locator(".passage-overview li").all_text_contents() == [
@@ -126,6 +130,17 @@ def word_playback(page):
     expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
 
 
+def local_fonts(page):
+    loaded = page.evaluate("""async () => {
+        const [latin, headings] = await Promise.all([
+            document.fonts.load('400 1rem "Between Serif"', "Reykjavík"),
+            document.fonts.load('400 1rem "Between Headings"', "句间"),
+        ]);
+        return [latin[0]?.status, headings[0]?.status];
+    }""")
+    assert loaded == ["loaded", "loaded"]
+
+
 def special_preferences(browser):
     for width in (999, 1000):
         page = browser.new_page(viewport={"width": width, "height": 900})
@@ -136,6 +151,7 @@ def special_preferences(browser):
     page = browser.new_page(viewport={"width": 1280, "height": 900})
     page.goto(ENTRY + "#/" + READ)
     route(page, READ)
+    local_fonts(page)
     assert page.locator('meta[name="theme-color"]').count() == 2
     assert sorted(page.locator('meta[name="theme-color"]').evaluate_all(
         "(tags) => tags.map(tag => tag.content.toLowerCase())"

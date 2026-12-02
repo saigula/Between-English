@@ -221,6 +221,7 @@ def build():
  files=['index.html',assets['script'],assets['style'],'build/content-manifest.json',
         'build/asset-manifest.json','build/release-files.json',
         'data/sources.json','docs/CONTENT.md','LICENSE']
+ files += assets['fonts']
  files += [item['path'] for item in manifest['dictionaryShards'].values()]
  files += [item['path'] for item in manifest['chapters'].values()]
  files += [scene['path'] for scene in manifest['desktopBackdrops'].values()]

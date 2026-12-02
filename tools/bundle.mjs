@@ -1,6 +1,7 @@
 import { build } from "esbuild";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import path from "node:path";
 
 const compactManifestPlugin = {
   name: "compact-manifest",
@@ -80,6 +81,8 @@ export const options = {
   charset: "utf8",
   legalComments: "none",
   metafile: true,
+  loader: { ".woff2": "file" },
+  assetNames: "fonts/[name]-[hash]",
   plugins: [compactManifestPlugin],
 };
 if (process.argv[1]?.endsWith("bundle.mjs")) {
@@ -90,18 +93,27 @@ if (process.argv[1]?.endsWith("bundle.mjs")) {
     minify: true,
     write: false,
   });
-  const assets = { version: 1 };
+  const assets = { version: 1, fonts: [] };
   for (const output of result.outputFiles) {
+    if (output.path.endsWith(".woff2")) {
+      await mkdir(path.dirname(output.path), { recursive: true });
+      await writeFile(output.path, output.contents);
+      assets.fonts.push(
+        path.relative(process.cwd(), output.path).split(path.sep).join("/"),
+      );
+      continue;
+    }
     const extension = output.path.endsWith(".css") ? "css" : "js";
     const digest = createHash("sha256")
       .update(output.contents)
       .digest("hex")
       .slice(0, 16);
-    const path = `build/app.${digest}.${extension}`;
-    await writeFile(path, output.contents);
+    const filename = `build/app.${digest}.${extension}`;
+    await writeFile(filename, output.contents);
     await writeFile(`build/app.${extension}`, output.contents);
-    assets[extension === "js" ? "script" : "style"] = path;
+    assets[extension === "js" ? "script" : "style"] = filename;
   }
+  assets.fonts.sort();
   await writeFile(
     "build/asset-manifest.json",
     JSON.stringify(assets, null, 2) + "\n",

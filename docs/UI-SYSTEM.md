@@ -21,3 +21,9 @@
 [精学阅读样式](../src/styles/study.css)将操作栏放在独立于正文的底部区域。正文独立滚动，手机保留全局底部导航。触控目标至少 44 × 44 px。键盘焦点环使用 2 px 朱砂描边，强制颜色模式使用系统色。
 
 高对比偏好增强分隔线和辅助文字。减少动态效果偏好缩短动画与过渡，并使用即时滚动。浅深主题均检查正文至少 4.5:1 和控件边框至少 3:1。[架构检查](../tools/check-architecture.mjs)校验颜色来源、最小字号及本文的文件路径。[验收说明](TESTING.md)记录自动测试和设备验收范围。
+
+## 本地字体
+
+原样式所用的 Noto Serif CJK SC 现随离线包提供两个 WOFF2 子集。英文衬线正文的[拉丁子集](../assets/fonts/between-serif-latin.woff2)为 14,540 字节。中文标题的[标题子集](../assets/fonts/between-serif-headings.woff2)为 310,560 字节。合计 325,100 字节，约 317.5 KiB。中文界面正文继续使用系统字体，子集外的字形使用系统回退。
+
+字体来自 [Noto Serif CJK 2.003 的简体中文 Regular](https://github.com/notofonts/noto-cjk/blob/Serif2.003/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf)。版权归 Adobe，许可为 [SIL Open Font License 1.1](licenses/Noto-Serif-CJK.txt)。[子集脚本](../tools/subset_ui_fonts.py)从现有稿件抽取字形。复现需要 Python 3.11 或以上、`fonttools[woff]==4.69.1` 以及上述 OTF。

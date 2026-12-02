@@ -109,6 +109,23 @@ for (const [key, extension] of [
   assert(fs.readFileSync("index.html", "utf8").includes(file));
 }
 assert(bytes("index.html") <= 4096, "HTML entry exceeded 4 KiB budget");
+assert.equal(
+  assets.fonts.length,
+  2,
+  "Portable release needs both font subsets",
+);
+const styles = fs.readFileSync(assets.style, "utf8");
+for (const font of assets.fonts) {
+  assert.match(
+    font,
+    /^build\/fonts\/between-serif-(?:latin|headings)-[A-Z0-9]+\.woff2$/,
+  );
+  assert(
+    styles.includes(path.posix.relative("build", font)),
+    `Missing CSS reference for ${font}`,
+  );
+  assert.equal(fs.readFileSync(font).subarray(0, 4).toString(), "wOF2");
+}
 const startupScriptBytes = bytes(assets.script);
 const catalogIndexBytes =
   metafile.outputs["build/app.js"].inputs["build/content-manifest.json"]
@@ -143,6 +160,7 @@ const expectedFiles = [
   "index.html",
   assets.script,
   assets.style,
+  ...assets.fonts,
   "build/content-manifest.json",
   "build/asset-manifest.json",
   "build/release-files.json",
@@ -182,6 +200,9 @@ const summary = {
   catalogIndexBytes,
   startupApplicationBytes,
   stylesheetBytes: bytes(assets.style),
+  fontBytes: Object.fromEntries(
+    assets.fonts.map((file) => [file, bytes(file)]),
+  ),
   startupCodeBytes,
   dictionaryShards: Object.keys(manifest.dictionaryShards).length,
   dictionaryBytes: Object.values(manifest.dictionaryShards).reduce(
