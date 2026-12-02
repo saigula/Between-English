@@ -148,10 +148,10 @@ with sync_playwright() as p:
     control = page.locator('#import-file')
     control.set_input_files({'name': 'slow-A.json', 'mimeType': 'application/json',
                              'buffer': json.dumps(first).encode()})
-    page.wait_for_function('window.fileAReading === true')
+    page.wait_for_function('() => window.fileAReading === true')
     control.set_input_files({'name': 'fast-B.json', 'mimeType': 'application/json',
                              'buffer': json.dumps(second).encode()})
-    page.wait_for_function("document.querySelector('#confirm-import').open")
+    page.locator("#confirm-import[open]").wait_for()
     assert '1 段摘录' in page.locator('#import-summary').inner_text()
     page.locator('[data-action="confirm-import"]').click()
     page.wait_for_function('''key => {
@@ -161,7 +161,7 @@ with sync_playwright() as p:
     }''', arg=KEY)
     expected = stored(page)
     page.evaluate('window.releaseFileA()')
-    page.wait_for_function('window.fileAReleased === true')
+    page.wait_for_function('() => window.fileAReleased === true')
     assert not page.locator('#confirm-import').evaluate('dialog => dialog.open')
     assert stored(page) == expected, 'late file A replaced confirmed file B'
     assert json.loads(expected)['clips'] == second['clips']
