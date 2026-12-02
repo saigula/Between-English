@@ -1,3 +1,5 @@
+import { esc } from "./ui.js";
+
 const KEY = "between:theme";
 const read = () => {
   try {
@@ -11,11 +13,22 @@ export function currentTheme() {
   if (saved === "light" || saved === "dark") return saved;
   return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 }
+export function desktopScene({ light, dark }, theme, className) {
+  return `<picture class="${className}" aria-hidden="true">
+    <source data-scene-source
+      media="(min-width: 769px) and (min-height: 501px), (min-width: 769px) and (hover: hover), (min-width: 769px) and (pointer: fine)"
+      data-light="${esc(light)}" data-dark="${esc(dark)}"
+      srcset="${esc(theme === "dark" ? dark : light)}" />
+    <img alt="" />
+  </picture>`;
+}
+
 export function applyTheme(theme = currentTheme()) {
   document.documentElement.dataset.theme = theme;
-  const source = document.getElementById("ambient-source");
-  if (source && source.getAttribute("srcset") !== source.dataset[theme]) {
-    source.srcset = source.dataset[theme];
+  for (const source of document.querySelectorAll("[data-scene-source]")) {
+    if (source.getAttribute("srcset") !== source.dataset[theme]) {
+      source.srcset = source.dataset[theme];
+    }
   }
   const button = document.getElementById("theme-toggle");
   if (button) {

@@ -1,15 +1,11 @@
-import { esc, action, icon, modal, playControl } from "../shared/ui.js";
+import { action, icon, modal, playControl } from "../shared/ui.js";
 
-export function shell({ light, dark }, theme) {
+import { desktopScene } from "../shared/theme.js";
+
+export function shell(backdrops, theme) {
   return `
     <div class="app-shell">
-      <picture class="ambient-backdrop" aria-hidden="true">
-        <source id="ambient-source"
-          media="(min-width: 769px) and (min-height: 501px), (min-width: 769px) and (hover: hover), (min-width: 769px) and (pointer: fine)"
-          data-light="${esc(light)}" data-dark="${esc(dark)}"
-          srcset="${esc(theme === "dark" ? dark : light)}" />
-        <img alt="" />
-      </picture>
+      ${desktopScene(backdrops, theme, "ambient-backdrop")}
       <header class="site-header paper-panel">
         <a class="brand" href="#/library" aria-label="句间首页">
           <span class="brand-mark" aria-hidden="true">句</span>

@@ -318,8 +318,8 @@ def desktop_layout(page, width):
     open_route(page, "notebook")
     expect(page.locator(".notebook-empty")).to_be_visible()
     expect(page.locator("#mini-player")).to_be_visible()
-    assert scene_name in page.locator(".notebook-view .section-bar").evaluate(
-        "el => getComputedStyle(el).backgroundImage"
+    assert scene_name in page.locator(".notebook-view .heading-scene img").evaluate(
+        "async image => { await image.decode(); return image.currentSrc; }"
     )
     no_horizontal_scroll(page)
 

@@ -1,4 +1,9 @@
-import { applyTheme, currentTheme, toggleTheme } from "../shared/theme.js";
+import {
+  applyTheme,
+  currentTheme,
+  desktopScene,
+  toggleTheme,
+} from "../shared/theme.js";
 import { english as englishMarkup } from "../shared/english.js";
 import { time, esc, updatePlayControl } from "../shared/ui.js";
 import { wordKey, toggleMark, activeSentence } from "../domain/learning.js";
@@ -73,11 +78,18 @@ export async function bootstrap() {
     chapterId: null,
   };
 
+  const backdropPaths = {
+    light: desktopBackdrops.light.path,
+    dark: desktopBackdrops.dark.path,
+  };
+  const headingScene = () =>
+    desktopScene(
+      backdropPaths,
+      document.documentElement.dataset.theme || currentTheme(),
+      "heading-scene",
+    );
   document.getElementById("app").innerHTML = shell(
-    {
-      light: desktopBackdrops.light.path,
-      dark: desktopBackdrops.dark.path,
-    },
+    backdropPaths,
     currentTheme(),
   );
   applyTheme();
@@ -327,9 +339,10 @@ export async function bootstrap() {
         english,
         dictionary,
         practice: practice.sentences,
+        scene: headingScene(),
       });
     } else if (route.name === "about") {
-      main.innerHTML = aboutView({ catalog });
+      main.innerHTML = aboutView({ catalog, scene: headingScene() });
     } else {
       main.innerHTML = `<section class="catalog-panel paper-panel route-message">
         <h1>没有找到这个页面</h1>

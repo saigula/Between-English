@@ -521,9 +521,35 @@
   .notebook-view > .catalog-panel > .section-bar,
   .about-view > .catalog-panel > .section-bar {
     align-items: center;
-    min-height: 80px;
+    min-height: clamp(98px, 10vw, 124px);
     padding: 16px clamp(20px, 3vw, 36px);
     border-radius: var(--radius-lg);
+  }
+
+  .notebook-view > .catalog-panel > .section-bar,
+  .about-view > .catalog-panel > .section-bar {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+
+  .heading-scene {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  .heading-scene img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right 40%;
+  }
+
+  :root[data-theme="dark"] .heading-scene img {
+    object-position: right 79%;
   }
 
   .notebook-tabs a {

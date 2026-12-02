@@ -14,6 +14,7 @@ export function notebookView({
   english,
   dictionary = {},
   practice = [],
+  scene = "",
 }) {
   const view = route.view === "attempts" ? "notes" : route.view || "marks";
   const allMarks = catalog.flatMap((c) =>
@@ -237,6 +238,7 @@ export function notebookView({
   return `<div class="library-view notebook-view">
     <section class="catalog-panel paper-panel">
       <div class="section-bar">
+        ${scene}
         <div>
           <h1 tabindex="-1">笔记本</h1>
         </div>
