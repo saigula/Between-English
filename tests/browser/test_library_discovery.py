@@ -161,7 +161,7 @@ def check_catalog_scroll(page):
         ('.catalog-pages [aria-label="下一页"]', '#/library?collection=c07&page=2'),
         ('.catalog-pages [aria-label="上一页"]', '#/library?collection=c07'),
         ('#library-page', '#/library?collection=c07&page=2'),
-        ('.next-catalog-page', '#/library?collection=c07&page=3'),
+        ('.catalog-pages [aria-label="下一页"]', '#/library?collection=c07&page=3'),
         ('.board-choice[data-category="c01"]', '#/library?collection=c01'),
     ]
     for selector, destination in steps:

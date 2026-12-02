@@ -6,14 +6,15 @@
 
 | 范围 | 工程检查 | 输出 |
 | --- | --- | --- |
-| 构建与分层 | 核对内容、来源、音频哈希、时间轴和词典，检查依赖方向、模块可达性、发布文件、首屏体积与插画派生结果 | `build-report.json`、`architecture-report.json` |
-| 单元测试 | 存储版本兼容、坏档和冲突保护、首次尝试保留、备份确认、播放和片段边界、查词，以及 Cloudflare 音频范围响应 | `npm test` 终端日志 |
+| 构建与分层 | 核对内容、来源、音频哈希、时间轴和词典，检查依赖方向、模块可达性、发布文件、首屏体积、调色板对比度与界面文档链接 | `build-report.json`、`architecture-report.json` |
+| 单元测试 | 存储版本兼容、坏档和冲突保护、首次尝试保留、备份确认、播放和片段边界、评点正文与查词、词时长比例估算，以及 Cloudflare 音频范围响应 | `npm test` 终端日志 |
 | 全篇回归 | 在 `file://` 用原生存储逐篇打开 270 篇纯听与精学，核对双语内容、五个精学标签、备份和桌面及窄屏路由。代表篇目启动原生音频并观察播放推进 | `browser-report.json` |
 | 离线与 HTTP 交付 | 真实本机静态服务和搬移到含空格路径的离线包，检查按需加载、跨页播放、缓存重新验证与历史备份 | `delivery-report.json` |
 | 故障与竞态 | 注入资源错误、存储失败和迟到请求，检查恢复、写保护、帮助事件和跨篇回听边界 | `failure-feedback-report.json`、`review-integrity-report.json` |
 | 选篇与阅读 | 核对九类完整目录、搜索和筛选、翻页与滚动位置，以及本机静态服务的音频 Range、阅读布局和键盘交互 | `library-discovery-report.json`、`review-report.json` |
 | 本机背诵 | 以合成麦克风输入运行原生 MediaRecorder 与 IndexedDB，检查录音保存、首次保留、回放、下载、重开和导航停止录音 | `learning-flow-report.json` |
 | 手机与桌面布局 | 在隔离 Chromium 中检查触屏与桌面视口、深浅主题、固定播放区、导航、记录保护及备份确认 | `test_mobile.py` 终端日志 |
+| 评点与逐词高亮 | 检查 999 / 1000 px 断点、同一行的正文和旁批、折叠答案、固定操作栏、系统无障碍偏好、音频播放时词节点持续存在 | `test_ui_redesign.py`，截图在 `qa/screenshots/ui-redesign/after/` |
 
 报告在 `qa/reports/`，截图在 `qa/screenshots/`。GitHub Actions 上传当前验证证据与 `dist/` 发布包。测试记录由隔离浏览器临时创建，实际覆盖数以当次报告为准。
 

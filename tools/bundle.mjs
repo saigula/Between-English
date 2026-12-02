@@ -55,8 +55,6 @@ const compactManifestPlugin = {
         version: m.version,
         legacyCatalog: m.legacyCatalog,
         collections: m.collections,
-        art: m.art,
-        libraryCover: m.libraryCover,
         desktopBackdrops: m.desktopBackdrops,
       };
       const contents = `const P=${JSON.stringify(pool)};

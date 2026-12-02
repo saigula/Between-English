@@ -134,7 +134,7 @@ def finish(context, errors):
 
 def check_initial_and_player(browser, base):
     context, page, requests, errors = open_page(browser, base)
-    page.wait_for_selector('.library-cover')
+    page.wait_for_selector('.library-header')
     assert saved(page) is None
     assert content_requests(requests) == [], content_requests(requests)
     assert page.locator('.board-choice').count() == 9
@@ -155,7 +155,6 @@ def check_initial_and_player(browser, base):
     page.locator('#listen-play').click()
     # Dictionary shard 's' loads lazily only when looking up a 's*' word.
     route(page, 'study/c04-19', 'study')
-    page.locator('#study-source > summary').click()
     page.locator('.word-token[data-word="sun"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .lesson-disclosure')
@@ -233,7 +232,6 @@ def check_resource_failure(browser, base, kind, resource):
     if resource in DICT_SHARDS:
         # Dictionary shard failure happens lazily on word lookup or notebook?view=words.
         route(page, 'study/c08-18', 'study')
-        page.locator('#study-source > summary').click()
         page.locator('.word-token[data-word^="s" i]').first.click()
         page.wait_for_selector('#toast:not([hidden])')
         assert '离线词典读取失败' in page.locator('#toast').inner_text()
@@ -414,7 +412,7 @@ def check_moved_file(browser):
         context, page, requests, errors = open_page(browser, (moved / 'index.html').as_uri())
         urls = page.evaluate('performance.getEntriesByType("resource").map(entry=>entry.name)')
         page.on('request', lambda request: urls.append(request.url))
-        page.wait_for_selector('.library-cover')
+        page.wait_for_selector('.library-header')
         assert saved(page) is None and content_requests(requests) == []
         route(page, 'listen/c04-19', 'listen')
         assert content_requests(requests) == [CHAPTER_PATHS['c04-19']]
@@ -426,7 +424,6 @@ def check_moved_file(browser):
         page.locator('#note-form button[type="submit"]').click()
         page.wait_for_function("() => document.querySelector('#note-status')?.textContent.includes('已保存')")
         route(page, 'study/c04-19?tab=read', 'study')
-        page.locator('#study-source > summary').click()
         page.locator('.word-token[data-word="sun"]').first.click()
         page.wait_for_selector('#word-dialog[open]')
         assert page.locator('#word-title').inner_text() == 'sun'

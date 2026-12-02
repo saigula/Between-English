@@ -13,12 +13,10 @@ export function currentTheme() {
 }
 export function applyTheme(theme = currentTheme()) {
   document.documentElement.dataset.theme = theme;
-  const background = getComputedStyle(document.documentElement)
-    .getPropertyValue("--bg")
-    .trim();
-  document
-    .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", background);
+  const source = document.getElementById("ambient-source");
+  if (source && source.getAttribute("srcset") !== source.dataset[theme]) {
+    source.srcset = source.dataset[theme];
+  }
   const button = document.getElementById("theme-toggle");
   if (button) {
     document.getElementById("theme-label").textContent =
@@ -30,7 +28,8 @@ export function applyTheme(theme = currentTheme()) {
   }
 }
 export function toggleTheme() {
-  const next = currentTheme() === "dark" ? "light" : "dark";
+  const theme = document.documentElement.dataset.theme || currentTheme();
+  const next = theme === "dark" ? "light" : "dark";
   try {
     localStorage.setItem(KEY, next);
   } catch {

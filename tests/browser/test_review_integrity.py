@@ -67,18 +67,17 @@ with sync_playwright() as p:
             assert not page.locator('#word-dialog').evaluate('e => e.open')
             # Recitation disclosure toggles cleanly without fabricating study events.
             recite_box = page.locator('.lesson-disclosure[id^="recite-paragraph-"]').first
-            assert recite_box.evaluate('e => e.open')
-            recite_box.locator('summary').click()
             assert not recite_box.evaluate('e => e.open')
             recite_box.locator('summary').click()
             assert recite_box.evaluate('e => e.open')
+            recite_box.locator('summary').click()
+            assert not recite_box.evaluate('e => e.open')
         elif case == 'panel-history':
             wait_route(page, 'library?collection=c02')
             first_study = page.locator('.article-card a[href^="#/study/"]').first
             target_id = first_study.get_attribute('href').split('/')[-1]
             first_study.click()
             wait_route(page, f'study/{target_id}')
-            page.locator('#study-source > summary').click()
             page.locator('.word-token').first.click()
             page.wait_for_selector('#word-dialog[open]')
             page.get_by_role('button', name='关闭释义', exact=True).click()

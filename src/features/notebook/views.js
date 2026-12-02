@@ -46,10 +46,10 @@ export function notebookView({
   let body = "";
   if (view === "marks") {
     body = allMarks.length
-      ? `<div class="review-banner" style="margin-bottom:12px;">
+      ? `<div class="review-banner notebook-review">
           <div>
             <strong>难句连播磨耳电台 · 共 ${allMarks.length} 处</strong>
-            <p class="fine" style="margin:2px 0 0;">把「纯听」和「精读」里随手标下的难点集中回听，也可以回到本篇查看要点。</p>
+            <p class="fine notebook-copy">把「纯听」和「精读」里随手标下的难点集中回听，也可以回到本篇查看要点。</p>
           </div>
           ${action("play-marked-radio", "▶ 连续听第一处难句", "", "pill-btn primary")}
         </div>
@@ -65,11 +65,11 @@ export function notebookView({
                   <span>${esc(c.titleZh)}</span>
                   <span class="mono">· ${time(m.start)}—${time(m.end)}</span>
                 </div>
-                ${snippet ? `<p class="en-serif" lang="en" style="margin:4px 0;font-size:15px;">${esc(snippet)}${c.paragraphs[m.paragraph].length > 140 ? "…" : ""}</p>` : ""}
+                ${snippet ? `<p class="en-serif notebook-excerpt" lang="en">${esc(snippet)}${c.paragraphs[m.paragraph].length > 140 ? "…" : ""}</p>` : ""}
                 <div class="article-actions">
-                  ${action("review-range", "▶ 回听这段", `data-chapter="${c.id}" data-start="${m.start}" data-end="${m.end}"`, "pill-btn soft")}
+                  ${action("review-range", "▶ 回听这段", `data-chapter="${c.id}" data-start="${m.start}" data-end="${m.end}"`, "pill-btn seal-outline")}
                   ${routeLink(`study/${c.id}?tab=read${m.paragraph !== null ? `&paragraph=${m.paragraph}` : ""}`, "查看要点", "pill-btn primary")}
-                  ${action("remove-mark-global", "取消标疑", `data-chapter="${c.id}" data-index="${index}"`, "pill-btn soft")}
+                  ${action("remove-mark-global", "取消标疑", `data-chapter="${c.id}" data-index="${index}"`, "pill-btn seal-outline")}
                 </div>
               </article>`;
             })
@@ -96,16 +96,16 @@ export function notebookView({
                   <div class="article-meta">
                     <span>${esc(c.titleZh)} · 段落 ${pad(x.paragraph + 1)}</span>
                   </div>
-                  <h3 class="en-serif" lang="en" style="margin:0;font-size:19px;">${esc(x.word)}</h3>
-                  <p style="margin:0;font-size:13px;color:var(--accent);">${x.meaning ? `${x.partOfSpeech ? `${esc(x.partOfSpeech)} · ` : ""}${esc(x.meaning)}` : "未选义项"}</p>
-                  <blockquote class="en-serif" lang="en" style="margin:4px 0;padding-left:10px;border-left:2px solid var(--accent);font-size:14px;">${english(x.sourceQuote, { chapter: c, paragraph: x.paragraph })}</blockquote>
+                  <h3 class="en-serif notebook-word" lang="en">${esc(x.word)}</h3>
+                  <p class="fine notebook-meaning">${x.meaning ? `${x.partOfSpeech ? `${esc(x.partOfSpeech)} · ` : ""}${esc(x.meaning)}` : "未选义项"}</p>
+                  <blockquote class="en-serif notebook-quote" lang="en">${english(x.sourceQuote, { chapter: c, paragraph: x.paragraph })}</blockquote>
                   ${
                     entry?.senses?.length
-                      ? `<details><summary class="fine" style="cursor:pointer;">离线词典完整义项</summary><p class="fine" style="white-space:pre-line;">${esc(entry.senses.join("\n"))}</p></details>`
+                      ? `<details class="lesson-disclosure"><summary class="fine">离线词典完整义项</summary><p class="fine notebook-senses">${esc(entry.senses.join("\n"))}</p></details>`
                       : ""
                   }
                   <div class="article-actions">
-                    ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn soft")}
+                    ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn seal-outline")}
                     ${routeLink(`study/${c.id}?tab=read&paragraph=${x.paragraph}`, "回到原文 ↗", "pill-btn")}
                   </div>
                 </article>`;
@@ -117,7 +117,7 @@ export function notebookView({
                   ? dictionary[word]
                   : null;
                 return `<article class="note-card glass-soft">
-                  <h3 class="en-serif" lang="en" style="margin:0;">${esc(word)}</h3>
+                  <h3 class="en-serif notebook-word" lang="en">${esc(word)}</h3>
                   <p class="fine">历史生词：当时未记录来源句</p>
                   ${entry?.senses?.length ? `<p class="fine">${esc(entry.senses.slice(0, 2).join("；"))}</p>` : ""}
                 </article>`;
@@ -142,11 +142,11 @@ export function notebookView({
                     <span class="eyebrow">自造迁移句</span>
                     <span>${esc(c?.titleZh || item.chapter)}</span>
                   </div>
-                  <p class="en-serif" lang="en" style="margin:2px 0;font-size:15px;">${esc(item.text)}</p>
+                  <p class="en-serif notebook-excerpt" lang="en">${esc(item.text)}</p>
                   ${item.pattern ? `<span class="fine">句型：${esc(item.pattern)}</span>` : ""}
                   <div class="article-actions">
-                    ${c ? routeLink(`study/${c.id}?tab=transfer`, "继续练这个句型 ↗", "pill-btn soft") : ""}
-                    ${action("remove-custom-sentence", "删除", `data-id="${esc(item.id)}"`, "pill-btn soft")}
+                    ${c ? routeLink(`study/${c.id}?tab=transfer`, "继续练这个句型 ↗", "pill-btn seal-outline") : ""}
+                    ${action("remove-custom-sentence", "删除", `data-id="${esc(item.id)}"`, "pill-btn seal-outline")}
                   </div>
                 </article>`;
               })
@@ -160,11 +160,11 @@ export function notebookView({
                     <span class="eyebrow">原文摘录</span>
                     <span>${esc(c.titleZh)} · 段落 ${pad(x.paragraph + 1)}</span>
                   </div>
-                  <p class="en-serif" lang="en" style="margin:2px 0;font-size:14px;">${english(c.paragraphs[x.paragraph], { chapter: c, paragraph: x.paragraph })}</p>
+                  <p class="en-serif notebook-excerpt" lang="en">${english(c.paragraphs[x.paragraph], { chapter: c, paragraph: x.paragraph })}</p>
                   <div class="article-actions">
-                    ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn soft")}
+                    ${action("review-range", "▶ 回听原段", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn seal-outline")}
                     ${routeLink(`study/${c.id}?tab=read&paragraph=${x.paragraph}`, "去精学 ↗", "pill-btn")}
-                    ${action("remove-clip", "移除", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn soft")}
+                    ${action("remove-clip", "移除", `data-chapter="${c.id}" data-paragraph="${x.paragraph}"`, "pill-btn seal-outline")}
                   </div>
                 </article>`;
               })
@@ -184,9 +184,9 @@ export function notebookView({
               .map(
                 (c) => `<article class="note-card glass-soft">
                   <div class="article-meta"><span>篇目手记 · ${esc(c.titleZh)}</span></div>
-                  <p style="margin:2px 0;white-space:pre-wrap;">${esc(state.sessions[c.id].note)}</p>
+                  <p class="notebook-personal">${esc(state.sessions[c.id].note)}</p>
                   <div class="article-actions">
-                    ${routeLink(`study/${c.id}?tab=notes`, "继续编辑 ↗", "pill-btn soft")}
+                    ${routeLink(`study/${c.id}?tab=notes`, "继续编辑 ↗", "pill-btn seal-outline")}
                   </div>
                 </article>`,
               )
@@ -195,7 +195,7 @@ export function notebookView({
               .map(
                 ({ c, p, d }) => `<article class="note-card glass-soft">
                   <div class="article-meta"><span>保留的首次尝试 · ${esc(c.titleZh)} · 段落 ${p + 1}</span></div>
-                  <p class="en-serif" lang="en" style="margin:2px 0;white-space:pre-wrap;">${esc(d.first)}</p>
+                  <p class="en-serif notebook-personal" lang="en">${esc(d.first)}</p>
 
                 </article>`,
               )
@@ -235,12 +235,12 @@ export function notebookView({
     </details>`;
 
   return `<div class="library-view notebook-view">
-    <section class="catalog-panel glass">
+    <section class="catalog-panel paper-panel">
       <div class="section-bar">
         <div>
           <h1 tabindex="-1">笔记本</h1>
         </div>
-        ${action("export-notes", "导出完整备份 ↓", "", "pill-btn soft")}
+        ${action("export-notes", "导出完整备份 ↓", "", "pill-btn seal-outline")}
       </div>
       <nav class="notebook-tabs" aria-label="笔记分类">
         ${tabs

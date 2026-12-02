@@ -1,4 +1,4 @@
-import { applyTheme, toggleTheme } from "../shared/theme.js";
+import { applyTheme, currentTheme, toggleTheme } from "../shared/theme.js";
 import { english as englishMarkup } from "../shared/english.js";
 import { time, esc, updatePlayControl } from "../shared/ui.js";
 import { wordKey, toggleMark, activeSentence } from "../domain/learning.js";
@@ -12,7 +12,6 @@ import {
   legacyCatalog,
   collections,
   desktopBackdrops,
-  libraryCover,
   dictionary,
   loadChapter,
   loadDictionary,
@@ -25,11 +24,11 @@ import { createPracticeStore } from "../infrastructure/practice-store.js";
 import { createPlayer, SPEEDS } from "../infrastructure/player.js";
 import { createRecorder } from "../infrastructure/recorder.js";
 import { library } from "../features/library/views.js";
+import { listenView, updateListenPlayback } from "../features/listen/views.js";
 import {
   alignCurrentSubtitle,
-  listenView,
-  updateListenPlayback,
-} from "../features/listen/views.js";
+  createSubtitlePlayback,
+} from "../features/listen/subtitles.js";
 import { studyView, updateStudyPlayback } from "../features/study/views.js";
 import { notebookView } from "../features/notebook/views.js";
 import { aboutView } from "../features/about/views.js";
@@ -71,15 +70,16 @@ export async function bootstrap() {
   const studyOpts = {
     tab: "read",
     sourceParagraph: null,
-    sourceOpen: false,
     chapterId: null,
   };
 
-  // The bundled stylesheet lives one directory below the document.
-  document.querySelector("#app").innerHTML = shell({
-    light: new URL(desktopBackdrops.light.path, document.baseURI).href,
-    dark: new URL(desktopBackdrops.dark.path, document.baseURI).href,
-  });
+  document.getElementById("app").innerHTML = shell(
+    {
+      light: desktopBackdrops.light.path,
+      dark: desktopBackdrops.dark.path,
+    },
+    currentTheme(),
+  );
   applyTheme();
 
   const $ = (id) => document.getElementById(id);
@@ -116,8 +116,8 @@ export async function bootstrap() {
 
   const english = (text, source = {}) => {
     const paraText = source.chapter?.paragraphs?.[source.paragraph] || "";
-    const offset = paraText.indexOf(text);
-    if (offset < 0) return esc(text);
+    const offset = source.offset ?? paraText.indexOf(text);
+    if (offset < 0 || !paraText.startsWith(text, offset)) return esc(text);
     return englishMarkup(
       text,
       state.words || [],
@@ -150,6 +150,7 @@ export async function bootstrap() {
     legacyCatalog,
   );
 
+  const subtitles = createSubtitlePlayback(() => player.position);
   const player = createPlayer(
     (status) => {
       playback = status;
@@ -164,6 +165,7 @@ export async function bootstrap() {
           status,
           singleLoop,
         );
+        subtitles.sync(status);
       }
       if (route?.name === "study" && chapter?.id === status.chapter?.id) {
         updateStudyPlayback($("main"), status);
@@ -268,7 +270,8 @@ export async function bootstrap() {
     const sameLocation = main.dataset.location === locationKey;
     const hadRoute = !!main.dataset.route;
     const wasLibrary = !!main.querySelector("#library-filter");
-    const boardScroll = main.querySelector(".board-picker")?.scrollTop;
+    const boardScroll = main.querySelector(".board-grid")?.scrollLeft;
+    const paragraphNavScroll = main.querySelector(".paragraph-nav")?.scrollLeft;
     const scrollPane = main.querySelector("#listen-stream, #study-body");
     const paneScroll = scrollPane?.scrollTop || 0;
     const openPanels = sameLocation
@@ -280,6 +283,10 @@ export async function bootstrap() {
         : null;
     const isPractice = ["listen", "study"].includes(route.name) && !!chapter;
     document.body.classList.toggle("practice-open", isPractice);
+    document.body.classList.toggle(
+      "study-open",
+      route.name === "study" && !!chapter,
+    );
 
     if (["library", "catalog", "welcome"].includes(route.name)) {
       main.innerHTML = library({
@@ -287,7 +294,6 @@ export async function bootstrap() {
         collections,
         state,
         route,
-        coverPath: libraryCover?.path,
         filtersOpen:
           $("catalog-filter-toggle")?.getAttribute("aria-expanded") === "true",
       });
@@ -325,17 +331,20 @@ export async function bootstrap() {
     } else if (route.name === "about") {
       main.innerHTML = aboutView({ catalog });
     } else {
-      main.innerHTML = `<section class="catalog-panel glass" style="text-align:center;padding:36px;">
+      main.innerHTML = `<section class="catalog-panel paper-panel route-message">
         <h1>没有找到这个页面</h1>
         <p class="muted">链接可能已变更，回到全部篇目继续听读。</p>
         <a class="pill-btn primary" href="#/library">回到全部篇目</a>
       </section>`;
     }
+    const listenStream = $("listen-stream");
+    subtitles.attach(listenStream, chapter);
+    if (listenStream && playback) subtitles.sync(playback, false);
     main.dataset.route = route.name;
     main.dataset.location = locationKey;
     main.setAttribute("aria-busy", "false");
-    const boardPicker = main.querySelector(".board-picker");
-    if (boardPicker && boardScroll) boardPicker.scrollTop = boardScroll;
+    const boardPicker = main.querySelector(".board-grid");
+    if (boardPicker && boardScroll) boardPicker.scrollLeft = boardScroll;
     if (sameLocation) {
       for (const [id, open] of openPanels) {
         const panel = $(id);
@@ -372,12 +381,27 @@ export async function bootstrap() {
       if (stream) alignCurrentSubtitle(stream);
       if (hadRoute) main.querySelector("h1")?.focus({ preventScroll: true });
     }
+    const paragraphNav = main.querySelector(".paragraph-nav");
+    if (paragraphNav) {
+      if (sameLocation && paragraphNavScroll !== undefined) {
+        paragraphNav.scrollLeft = paragraphNavScroll;
+      } else {
+        paragraphNav.querySelector('[aria-current="page"]')?.scrollIntoView({
+          inline: "nearest",
+          block: "nearest",
+        });
+      }
+    }
+    if (route.name === "study" && playback?.chapter?.id === chapter?.id) {
+      updateStudyPlayback(main, playback);
+    }
     updateMiniPlayer(playback);
   }
 
   async function navigate() {
     const req = ++navId;
     const prevName = route?.name;
+    subtitles.attach(null);
     route = parseRoute(location.hash, catalog);
     const main = $("main");
     main.setAttribute("aria-busy", "true");
@@ -390,7 +414,7 @@ export async function bootstrap() {
     updateNavLinks();
 
     if (["listen", "study"].includes(route.name) && route.id) {
-      main.innerHTML = `<section class="catalog-panel glass" style="padding:36px;text-align:center;">
+      main.innerHTML = `<section class="catalog-panel paper-panel route-message">
         <p class="muted">正在载入《${esc(catalog.find((c) => c.id === route.id)?.titleZh || "")}》…</p>
       </section>`;
       try {
@@ -403,14 +427,12 @@ export async function bootstrap() {
           if (studyOpts.chapterId !== chapter.id) {
             studyOpts.chapterId = chapter.id;
             studyOpts.sourceParagraph = null;
-            studyOpts.sourceOpen = false;
             studyOpts.tab = "read";
           }
           if (route.tab) studyOpts.tab = route.tab;
           const paragraph = route.paragraph ?? route.passage;
           if (paragraph !== null && paragraph < chapter.paragraphCount) {
             studyOpts.sourceParagraph = paragraph;
-            studyOpts.sourceOpen = true;
           }
           await recorder.load();
           if (req !== navId) return;
@@ -422,14 +444,14 @@ export async function bootstrap() {
         renderCurrent();
       } catch (err) {
         if (req !== navId) return;
-        document.body.classList.remove("practice-open");
+        document.body.classList.remove("practice-open", "study-open");
         main.setAttribute("aria-busy", "false");
-        main.innerHTML = `<section class="catalog-panel glass" style="padding:36px;text-align:center;">
+        main.innerHTML = `<section class="catalog-panel paper-panel route-message">
           <h2>暂时无法打开这篇内容</h2>
           <p class="muted">${esc(err.message || "请检查应用文件后重试。")}</p>
-          <div class="article-actions" style="justify-content:center;">
+          <div class="article-actions route-message-actions">
             <button class="pill-btn primary" data-action="retry-load">重试</button>
-            <a class="pill-btn soft" href="#/library">回到选篇</a>
+            <a class="pill-btn seal-outline" href="#/library">回到选篇</a>
           </div>
         </section>`;
       }
@@ -643,7 +665,6 @@ export async function bootstrap() {
     }
     if (act === "study-tab") {
       studyOpts.tab = actEl.dataset.tab || "read";
-      studyOpts.sourceOpen = false;
       renderCurrent();
       return;
     }
@@ -669,6 +690,15 @@ export async function bootstrap() {
         notify(existing ? "已移出背诵收藏" : "已加入背诵");
         renderCurrent();
       }
+      return;
+    }
+    if (act === "play-study-paragraph") {
+      if (actEl.getAttribute("aria-pressed") === "true") player.pause();
+      else
+        player.playRange(
+          Number(actEl.dataset.start),
+          Number(actEl.dataset.end),
+        );
       return;
     }
     if (act === "play-range") {

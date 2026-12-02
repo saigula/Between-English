@@ -48,7 +48,7 @@ test("every chapter renders all five study tabs cleanly", () => {
       });
       assert.match(html, /id="study-body"/);
       const sections = {
-        read: "文章要点",
+        read: c.learning.passages[0].title,
         recite: "精选背诵",
         transfer: "句式和例句",
         notes: "保存笔记",

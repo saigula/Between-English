@@ -51,7 +51,7 @@ with sync_playwright() as p:
     study_tabs_checked = 0
 
     page.goto(url)
-    page.wait_for_selector('.library-cover h1')
+    page.wait_for_selector('.library-header h1')
     assert page.evaluate(f"() => localStorage.getItem('{KEY}')") is None
     (R / 'qa/screenshots').mkdir(parents=True, exist_ok=True)
     page.screenshot(path=str(R / 'qa/screenshots/library-desktop.png'), full_page=True)
@@ -95,15 +95,14 @@ with sync_playwright() as p:
 
     # Vocabulary, word lookup, and removal on c04-19.
     route(f'study/{MAIN}?tab=read')
-    page.locator('#study-source > summary').click()
-    page.locator(f'#study-source .word-token[data-word="{WORD}"]').first.click()
+    page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .lesson-disclosure')
     word_dialog(WORD)
     page.locator('#word-content .sense-choice').first.click()
     page.wait_for_function('() => JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
     page.get_by_role('button', name='关闭释义', exact=True).click()
-    page.locator(f'#study-source .word-token[data-word="{LONG_WORD}"]').first.click()
+    page.locator(f'.commentary-prose .word-token[data-word="{LONG_WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .lesson-disclosure')
     word_dialog(LONG_WORD)
@@ -143,8 +142,7 @@ with sync_playwright() as p:
 
     # Remove saved word and verify gloss is gone.
     route(f'study/{MAIN}?tab=read')
-    page.locator('#study-source > summary').click()
-    page.locator(f'#study-source .word-token[data-word="{WORD}"]').first.click()
+    page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.locator('#word-content [data-action="toggle-context-word"]').first.click()
     page.get_by_role('button', name='关闭释义', exact=True).click()

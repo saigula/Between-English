@@ -11,7 +11,6 @@ const bytes = (file) => fs.statSync(file).size;
 const manifest = json("build/content-manifest.json");
 const assets = json("build/asset-manifest.json");
 const metafile = json("build/metafile.json");
-const artwork = json("build/art-manifest.json");
 const chapters = json("data/chapters.json");
 const editorial = json("data/learning-editorial.json");
 const timings = json("data/timings.json");
@@ -21,67 +20,7 @@ assert.deepEqual(
   manifest.legacyCatalog,
   json("data/legacy-chapter-bounds.json").chapters,
 );
-assert.equal(artwork.version, 2);
-assert.match(
-  artwork.publishedPath,
-  /^build\/art\/listening-portal\.[a-f0-9]{16}\.webp$/,
-);
-assert.equal(artwork.sourcePath, "assets/art/listening-portal.png");
-assert.equal(artwork.sourceSha256, hash(artwork.sourcePath));
-assert.equal(artwork.publishedSha256, hash(artwork.publishedPath));
-assert(
-  artwork.publishedPath.endsWith(
-    `.${artwork.publishedSha256.slice(0, 16)}.webp`,
-  ),
-);
-assert.equal(artwork.sourceBytes, bytes(artwork.sourcePath));
-assert.equal(artwork.publishedBytes, bytes(artwork.publishedPath));
-assert(artwork.pixelEquality, "Artwork must preserve source RGBA pixels");
-assert.match(artwork.rgbaSha256, /^[a-f0-9]{64}$/);
-const sourceImage = fs.readFileSync(artwork.sourcePath);
-assert.deepEqual(artwork.dimensions, [
-  sourceImage.readUInt32BE(16),
-  sourceImage.readUInt32BE(20),
-]);
-assert.equal(artwork.resize, "lanczos");
-assert.deepEqual(
-  artwork.variants.map((variant) => variant.width),
-  [480, 800, 1200],
-);
-for (const variant of artwork.variants) {
-  assert.match(
-    variant.path,
-    new RegExp(
-      `^build/art/listening-portal-${variant.width}\\.[a-f0-9]{16}\\.webp$`,
-    ),
-  );
-  assert.equal(variant.sha256, hash(variant.path));
-  assert(variant.path.endsWith(`.${variant.sha256.slice(0, 16)}.webp`));
-  assert.equal(variant.bytes, bytes(variant.path));
-  assert.equal(
-    variant.height,
-    Math.round((variant.width * artwork.dimensions[1]) / artwork.dimensions[0]),
-  );
-  assert(
-    variant.resizedPixelEquality,
-    "Responsive artwork must match reference resized pixels",
-  );
-  assert.match(variant.rgbaSha256, /^[a-f0-9]{64}$/);
-  assert(
-    variant.bytes <= { 480: 204800, 800: 563200, 1200: 1228800 }[variant.width],
-    "Responsive artwork exceeded its size budget",
-  );
-}
-assert.deepEqual(manifest.art, {
-  src: artwork.variants[1].path,
-  srcset: artwork.variants
-    .map((variant) => `${variant.path} ${variant.width}w`)
-    .join(", "),
-  width: artwork.dimensions[0],
-  height: artwork.dimensions[1],
-});
 const desktopArtwork = {
-  "library-cover": manifest.libraryCover,
   "maple-mist": manifest.desktopBackdrops.light,
   "rain-window": manifest.desktopBackdrops.dark,
 };
@@ -206,10 +145,7 @@ const expectedFiles = [
   assets.style,
   "build/content-manifest.json",
   "build/asset-manifest.json",
-  "build/art-manifest.json",
   "build/release-files.json",
-  artwork.publishedPath,
-  ...artwork.variants.map((variant) => variant.path),
   ...Object.values(desktopArtwork).map((artwork) => artwork.path),
   ...Object.values(manifest.dictionaryShards).map((spec) => spec.path),
   "data/sources.json",
@@ -247,12 +183,6 @@ const summary = {
   startupApplicationBytes,
   stylesheetBytes: bytes(assets.style),
   startupCodeBytes,
-  portalFullImageBytes: bytes(artwork.publishedPath),
-  portalResponsiveImages: artwork.variants.map(({ width, bytes, path }) => ({
-    width,
-    bytes,
-    path,
-  })),
   dictionaryShards: Object.keys(manifest.dictionaryShards).length,
   dictionaryBytes: Object.values(manifest.dictionaryShards).reduce(
     (total, spec) => total + bytes(spec.path),
@@ -282,7 +212,7 @@ fs.writeFileSync(
         startupCodeBytes: 400 * 1024,
         stylesheetBytes: 140 * 1024,
       },
-      artwork,
+      artwork: desktopArtwork,
       summary,
     },
     null,

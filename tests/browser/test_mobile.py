@@ -63,10 +63,10 @@ def phone_layout(page, width, height):
     expect(board_choices).to_have_count(9)
     board = page.locator(".board-picker").bounding_box()
     article = page.locator(".article-card").first.bounding_box()
-    assert board["x"] + board["width"] < article["x"], (board, article)
+    assert board["y"] + board["height"] < article["y"], (board, article)
     bounds = [choice.bounding_box() for choice in board_choices.all()]
-    assert all(box["height"] >= 44 and abs(box["x"] - bounds[0]["x"]) <= 1 for box in bounds)
-    assert [box["y"] for box in bounds] == sorted({box["y"] for box in bounds})
+    assert all(box["height"] >= 44 and box["width"] >= 44 for box in bounds)
+    assert [box["x"] for box in bounds] == sorted({box["x"] for box in bounds})
 
     board_choices.last.tap()
     expect(page.locator("#catalog-heading")).to_contain_text("神话、寓言与经典")
@@ -163,33 +163,34 @@ def phone_interactions(page):
     full_translation = json.loads((ROOT / "data/meanings/c04-19.json").read_text())["paragraphs"]
     blocks = stream.locator(".subtitle-paragraph")
     assert blocks.locator(".sent-zh").all_text_contents() == full_translation
-    assert stream.locator(".sent-line").all_text_contents() == [
+    assert stream.locator(".sent-en").all_text_contents() == [
         sentence["text"] for sentence in TIMINGS[CHAPTER]["sentences"]
     ]
-    line = stream.locator(".sent-line").first
+    line = stream.locator(".sent-card").first
     start = float(line.get_attribute("data-start"))
-    line.tap()
+    line.locator(".sent-en").tap()
     page.wait_for_function("start => Number(document.querySelector('#listen-seek').value) > start + 0.15", arg=start)
     page.locator('.mobile-nav [data-nav="study"]').tap()
+    page.locator('.study-tab[data-tab="recite"]').tap()
     expect(page.locator("#study-play")).to_have_attribute("data-state", "playing")
     page.locator("#study-play").tap()
-    expect(page.get_by_text("文章要点", exact=True)).to_be_visible()
-    assert page.locator(".lesson-section").first.locator(".lesson-card").count() <= 3
-    source = page.locator("#study-source")
-    source.locator("summary").tap()
-    page.locator("#study-paragraph").select_option("0")
-    word = source.locator('.word-token[data-word="sun"]').first
+    page.locator('.study-tab[data-tab="read"]').tap()
+    expect(page.locator(".passage-overview h2")).to_have_text("午夜的日落")
+    source = page.locator("#reading-tools")
+    word = page.locator('.commentary-prose .word-token[data-word="sun"]').first
     word.tap()
     expect(page.locator("#word-dialog")).to_be_visible()
     page.get_by_role("button", name="加入生词本", exact=True).tap()
     expect(page.get_by_role("button", name="移出生词本", exact=True)).to_be_visible()
     page.get_by_role("button", name="关闭释义").tap()
 
+    source.locator("summary").tap()
     source.locator('[data-kind="sentence"]').first.tap()
     source.locator('[data-kind="paragraph"]').tap()
     page.locator('.study-tab[data-tab="recite"]').tap()
-    page.locator("#recite-saved-sentence-0 summary").tap()
     expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_hidden()
+    page.locator("#recite-saved-sentence-0 summary").tap()
+    expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_visible()
     expect(page.locator("#recite-saved-paragraph-0")).to_be_visible()
     assert "回声跟读" not in page.locator("#study-body").inner_text()
 
@@ -277,17 +278,12 @@ def protected_import(page):
 def desktop_layout(page, width):
     open_route(page, "library")
     expect(page.locator("h1")).to_have_text("听读书架", use_inner_text=True)
-    expect(page.locator(".library-cover-art")).to_be_visible()
     backdrop = page.locator(".ambient-backdrop")
     expect(backdrop).to_be_visible()
     scene_name = "rain-window" if page.locator("html").get_attribute("data-theme") == "dark" else "maple-mist"
-    assert backdrop.evaluate(r"""async (element, name) => {
-        const source = getComputedStyle(element).backgroundImage.match(/url\("(.*?)"\)/)?.[1];
-        if (!source?.includes(`/build/art/${name}.`)) return false;
-        const image = new Image();
-        image.src = source;
+    assert backdrop.locator("img").evaluate("""async (image, name) => {
         await image.decode();
-        return image.naturalWidth > 1000;
+        return image.currentSrc.includes(`/build/art/${name}.`) && image.naturalWidth > 1000;
     }""", scene_name)
     expect(page.locator(".board-choice")).to_have_count(9)
     assert page.locator(".site-header").bounding_box()["x"] == 0

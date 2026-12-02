@@ -13,9 +13,6 @@ export const action = (name, label, extra = "", kind = "button") =>
   `<button type="button" class="${kind}" data-action="${name}" ${extra}>${label}</button>`;
 export const routeLink = (to, label, kind = "text-link") =>
   `<a class="${kind}" href="#/${to}">${label}</a>`;
-export const heading = (kicker, title, description = "") =>
-  `<div class="page-heading"><span class="eyebrow">${kicker}</span><h1 tabindex="-1">${title}</h1>${description ? `<p>${description}</p>` : ""}</div>`;
-
 // Only trusted application templates may supply markup/attributes; text is escaped.
 const iconPaths = {
   arrow: '<path d="M5 12h14m-6-6 6 6-6 6"/>',
@@ -45,15 +42,18 @@ export function icon(name) {
   return `<svg class="ui-icon icon-${name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name] || iconPaths.arrow}</svg>`;
 }
 
-export function playControl(id, paused = true, showLabel = false) {
+export function playControl(
+  id,
+  paused = true,
+  showLabel = false,
+  primary = true,
+) {
   const label = paused ? "播放" : "暂停";
   return action(
     "play",
     `${icon("play")}${icon("pause")}${showLabel ? `<span class="play-label">${label}</span>` : ""}`,
     `id="${id}" data-state="${paused ? "paused" : "playing"}" aria-label="${label}"`,
-    showLabel
-      ? "pill-btn primary play-control"
-      : "icon-btn primary play-control",
+    `${showLabel ? "pill-btn" : "icon-btn"} play-control${primary ? " primary" : ""}`,
   );
 }
 
@@ -68,18 +68,5 @@ export function updatePlayControl(button, paused) {
 }
 export const textArea = (id, value, placeholder, extra = "") =>
   `<textarea class="ui-input" id="${id}" maxlength="20000" placeholder="${esc(placeholder)}" ${extra}>${esc(value)}</textarea>`;
-export const panel = (content, extra = "") =>
-  `<section class="ui-card" ${extra}>${content}</section>`;
-export const navigation = (items, label, kind = "") =>
-  `<nav class="${kind}" aria-label="${esc(label)}">${items.map(([to, label, current]) => `<a href="#/${to}" aria-current="${current ? "page" : "false"}">${label}</a>`).join("")}</nav>`;
 export const modal = (id, title, content) =>
   `<dialog id="${id}" aria-labelledby="${id}-title"><h2 id="${id}-title">${esc(title)}</h2>${content}</dialog>`;
-// 每部作品对应一组传统色；只用于呈现，不表达难度或进度。
-export const tone = (chapter) =>
-  chapter?.book?.tone === "dianlan" ? "dianlan" : "yanzhi";
-export const seal = (text = "句<br>间", extra = "") =>
-  `<span class="seal" aria-hidden="true" ${extra}>${text}</span>`;
-export const wave = (count = 32, seed = 1) =>
-  `<span class="wave" aria-hidden="true">${Array.from({ length: count }, (_, i) => `<i style="--h:${Math.round(28 + 40 * Math.abs(Math.sin((i + seed) * 1.7)) + 28 * Math.abs(Math.sin((i + seed) * 0.43)))};--i:${i}"></i>`).join("")}</span>`;
-export const minutes = (seconds) =>
-  `${Math.floor(seconds / 60)}<small>分</small>${pad(Math.floor(seconds % 60))}<small>秒</small>`;

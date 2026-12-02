@@ -64,8 +64,8 @@ def immediate_text_check(browser, base):
     page = context.new_page()
     page.set_default_timeout(15000)
     page.goto(base, wait_until='domcontentloaded')
-    page.wait_for_selector('.library-cover h1')
-    assert page.locator('.library-cover h1').evaluate('el => getComputedStyle(el).opacity') == '1'
+    page.wait_for_selector('.library-header h1')
+    assert page.locator('.library-header h1').evaluate('el => getComputedStyle(el).opacity') == '1'
     assert page.locator('.board-choice').count() == 9
     REPORT['interaction']['coreTextVisibleImmediate'] = True
     context.close()
@@ -196,8 +196,7 @@ def context_and_review_check(browser, base):
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(base + '#/study/c04-19?tab=read')
     wait_route(page, 'study')
-    page.locator('#study-source > summary').click()
-    page.locator('#study-source .word-token[data-word="sun"]').first.click()
+    page.locator('.commentary-prose .word-token[data-word="sun"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .lesson-disclosure summary')
     page.locator('#word-content .lesson-disclosure summary').click()
@@ -208,8 +207,8 @@ def context_and_review_check(browser, base):
     assert book_record['senseId'] == 'dict:0' and book_record['meaning'] == DICTIONARY['sun']['senses'][0]
 
     # Select paragraph 3 which has two occurrences of 'light'.
-    page.locator('#study-paragraph').select_option('3')
-    rights = page.locator('#study-source .word-token[data-word="light"]')
+    route('study/c04-19?tab=read&paragraph=3')
+    rights = page.locator('.commentary-prose .word-token[data-word="light"]')
     assert rights.count() == 2
     for index, sense in [(0, 2), (1, 1)]:
         rights.nth(index).click()

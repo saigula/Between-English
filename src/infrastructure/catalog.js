@@ -1,8 +1,6 @@
 import manifest from "../../build/content-manifest.json";
 
-export const art = manifest.art;
 export const desktopBackdrops = manifest.desktopBackdrops;
-export const libraryCover = manifest.libraryCover;
 export const collections = manifest.collections;
 export const legacyCatalog = manifest.legacyCatalog;
 export const catalog = manifest.catalog.map((c) => ({

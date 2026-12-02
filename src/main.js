@@ -3,6 +3,7 @@ import "./styles/layout.css";
 import "./styles/views.css";
 import "./styles/desktop.css";
 import "./styles/phone.css";
+import "./styles/study.css";
 import { applyTheme } from "./shared/theme.js";
 applyTheme();
 import { bootstrap } from "./app/bootstrap.js";

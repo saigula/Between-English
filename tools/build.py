@@ -21,67 +21,6 @@ def content_chunk(name,key,payload):
  write_changed(R/path,code)
  return {'path':path,'key':key+digest}
 
-def optimize_art():
- import imageio_ffmpeg
- ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
- source=R/'assets/art/listening-portal.png'
- source_hash=hashlib.sha256(source.read_bytes()).hexdigest()
- cache_path=R/'build/art-manifest.json'
- try:cache=json.loads(cache_path.read_text())
- except (OSError,ValueError):cache={}
- if not isinstance(cache,dict):cache={}
- path=cache.get('publishedPath','')
- reusable=(isinstance(path,str) and cache.get('sourceSha256')==source_hash and
-           re.fullmatch(r'build/art/listening-portal\.[a-f0-9]{16}\.webp',path) and
-           (R/path).is_file() and hashlib.sha256((R/path).read_bytes()).hexdigest()==cache.get('publishedSha256') and
-           path.endswith('.'+cache['publishedSha256'][:16]+'.webp'))
- def decoded(path,width=None):
-  transform=(f'scale={width}:-1:flags=lanczos,' if width else '')+'format=rgba,showinfo'
-  result=subprocess.run([ffmpeg,'-v','info','-i',str(path),'-frames:v','1',
-   '-vf',transform,'-f','rawvideo','-pix_fmt','rgba','pipe:1'],capture_output=True,check=True)
-  dimensions=[int(v) for v in re.search(rb'\bs:(\d+)x(\d+)',result.stderr).groups()]
-  assert len(result.stdout)==dimensions[0]*dimensions[1]*4, 'Incomplete artwork decode'
-  return dimensions,hashlib.sha256(result.stdout).hexdigest()
- if not reusable:
-  with tempfile.TemporaryDirectory(prefix='between-art-') as temporary:
-   output=Path(temporary)/'portal.webp'
-   subprocess.run([ffmpeg,'-v','error','-i',str(source),'-frames:v','1','-c:v','libwebp',
-    '-lossless','1','-compression_level','6',str(output)],check=True)
-   assert decoded(source)==decoded(output), 'Artwork conversion changed source pixels'
-   payload=output.read_bytes()
-   path=f'build/art/listening-portal.{hashlib.sha256(payload).hexdigest()[:16]}.webp'
-   write_changed(R/path,payload)
- original=decoded(source)
- assert original==decoded(R/path), 'Published artwork changed source dimensions or RGBA pixels'
- variants=[]
- for width in (480,800,1200):
-  cached=next((item for item in cache.get('variants',[]) if item.get('width')==width),{})
-  variant=cached.get('path','')
-  if not (cache.get('sourceSha256')==source_hash and isinstance(variant,str) and
-          re.fullmatch(rf'build/art/listening-portal-{width}\.[a-f0-9]{{16}}\.webp',variant) and
-          (R/variant).is_file() and hashlib.sha256((R/variant).read_bytes()).hexdigest()==cached.get('sha256')):
-   with tempfile.TemporaryDirectory(prefix='between-art-') as temporary:
-    output=Path(temporary)/'portal.webp'
-    subprocess.run([ffmpeg,'-v','error','-i',str(source),'-frames:v','1',
-     '-vf',f'scale={width}:-1:flags=lanczos,format=rgba','-c:v','libwebp',
-     '-lossless','1','-compression_level','6',str(output)],check=True)
-    payload=output.read_bytes()
-    variant=f'build/art/listening-portal-{width}.{hashlib.sha256(payload).hexdigest()[:16]}.webp'
-    write_changed(R/variant,payload)
-  pixels=decoded(source,width)
-  assert pixels==decoded(R/variant), 'Responsive artwork changed the reference resized RGBA pixels'
-  variants.append({'width':width,'height':pixels[0][1],'path':variant,
-   'sha256':hashlib.sha256((R/variant).read_bytes()).hexdigest(),
-   'rgbaSha256':pixels[1],'bytes':(R/variant).stat().st_size,'resizedPixelEquality':True})
- report={'version':2,'sourcePath':'assets/art/listening-portal.png','sourceSha256':source_hash,
-         'publishedPath':path,'publishedSha256':hashlib.sha256((R/path).read_bytes()).hexdigest(),
-         'dimensions':original[0],'rgbaSha256':original[1],'pixelEquality':True,
-         'sourceBytes':source.stat().st_size,'publishedBytes':(R/path).stat().st_size,
-         'resize':'lanczos','variants':variants}
- write_changed(cache_path,(json.dumps(report,indent=2)+'\n').encode())
- return {'src':variants[1]['path'],'srcset':', '.join(f'{v["path"]} {v["width"]}w' for v in variants),
-         'width':original[0][0],'height':original[0][1]}
-
 def publish_webp(name):
  payload=(R/f'assets/art/{name}.webp').read_bytes()
  digest=hashlib.sha256(payload).hexdigest()
@@ -228,8 +167,7 @@ def content():
    assert hashlib.sha256((R/subtitle).read_bytes()).hexdigest()==subtitle_hash, 'Subtitle source hash changed'
 
  previous=json.loads((R/'data/legacy-chapter-bounds.json').read_text())['chapters']
- manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'art':optimize_art(),'chapters':{}}
- manifest['libraryCover']=publish_webp('library-cover')
+ manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'chapters':{}}
  manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
  for c in catalog:
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
@@ -270,18 +208,21 @@ def build():
  subprocess.run(['node','tools/bundle.mjs'],cwd=R,check=True)
  assets=json.loads((R/'build/asset-manifest.json').read_text())
  shell=(R/'src/app/document.html').read_text()
+ tokens=(R/'src/styles/tokens.css').read_text()
+ for token in ('paper','seal','on-seal'):
+  values=re.search(rf'--{token}:\s*light-dark\((#[a-fA-F0-9]{{6}}),\s*(#[a-fA-F0-9]{{6}})\)',tokens).groups()
+  for theme,value in zip(('light','dark'), values):
+   placeholder=f'{token}-{theme}'.upper().replace('-','_')
+   shell=shell.replace(f'__{placeholder}__',value).replace(f'__{placeholder}_HEX__',value[1:])
  def entry(script,style):
   return shell.replace('<!-- STYLES -->',f'<link rel="stylesheet" href="{style}">').replace('<!-- SCRIPTS -->',f'<script defer src="{script}"></script>')
  write_changed(R/'index.html',entry(assets['script'],assets['style']).encode())
  write_changed(R/'index.dev.html',entry('build/app.js','build/app.css').encode())
  files=['index.html',assets['script'],assets['style'],'build/content-manifest.json',
-        'build/asset-manifest.json','build/art-manifest.json','build/release-files.json',
+        'build/asset-manifest.json','build/release-files.json',
         'data/sources.json','docs/CONTENT.md','LICENSE']
  files += [item['path'] for item in manifest['dictionaryShards'].values()]
  files += [item['path'] for item in manifest['chapters'].values()]
- artwork=json.loads((R/'build/art-manifest.json').read_text())
- files += [artwork['publishedPath'],manifest['libraryCover']['path']]
- files += [variant['path'] for variant in artwork['variants']]
  files += [scene['path'] for scene in manifest['desktopBackdrops'].values()]
  files += [c['audio'] for c in manifest['catalog']]
  files += [Path(c['audio']).with_suffix('.srt').as_posix() for c in manifest['catalog']]

@@ -44,7 +44,7 @@ function pager(route, page, pages) {
     const content = `${icon("back")}<span>${label}</span>`;
     if (destination < 1 || destination > pages)
       return `<span class="fine page-turn" aria-hidden="true">${content}</span>`;
-    return `<a class="pill-btn quiet page-turn" href="#/${esc(libraryHref(route, { page: destination }))}" aria-label="${label}">${content}</a>`;
+    return `<a class="pill-btn page-turn" href="#/${esc(libraryHref(route, { page: destination }))}" aria-label="${label}">${content}</a>`;
   }
   return `<nav class="catalog-pages" aria-label="篇目分页">
     ${turn(-1, "上一页")}
@@ -63,7 +63,6 @@ export function library({
   collections,
   state,
   route,
-  coverPath = "",
   filtersOpen = false,
 }) {
   const started = startedChapters(catalog, state);
@@ -85,8 +84,7 @@ export function library({
 
   const resume = continued && state.sessions[continued.id];
   return `<div class="library-view library-overview">
-    <header class="library-cover">
-      ${coverPath ? `<div class="library-cover-art" aria-hidden="true" style="background-image:url('${esc(coverPath)}')"></div>` : ""}
+    <header class="library-header">
       <div class="library-heading">
         <h1 tabindex="-1"><span class="library-title-phone">选篇</span><span class="library-title-web">听读书架</span></h1>
         <p class="fine">${catalog.length} 篇双语听读 · ${collections.length} 个板块</p>
@@ -94,7 +92,7 @@ export function library({
     </header>
     ${
       resume
-        ? `<section class="resume-banner glass" aria-label="接着上次">
+        ? `<section class="resume-banner paper-panel" aria-label="接着上次">
       <div class="resume-copy">
         <span class="fine">接着上次 · <span class="mono">${time(resume.position || 0)}</span></span>
         <strong>${esc(continued.titleZh)}</strong>
@@ -104,7 +102,7 @@ export function library({
         : ""
     }
 
-    <section class="catalog-panel glass" aria-labelledby="catalog-heading">
+    <section class="catalog-panel paper-panel" aria-labelledby="catalog-heading">
       <form id="library-filter" class="filter-row">
         <input type="hidden" name="collection" value="${esc(currentBoard)}" />
         <div class="search-field">
@@ -112,7 +110,7 @@ export function library({
           <input id="library-search" class="search-box" name="q" type="search" enterkeyhint="search" maxlength="120" value="${esc(route.q || "")}" placeholder="搜索中英文篇名" aria-label="搜索篇目" />
           <button class="pill-btn" type="submit">搜索</button>
         </div>
-        <button type="button" class="pill-btn soft" id="catalog-filter-toggle" data-action="toggle-filters" aria-controls="catalog-filter-fields" aria-expanded="${filtersOpen}">筛选${advanced ? ` (${advanced})` : ""}${icon("down")}</button>
+        <button type="button" class="pill-btn seal-outline" id="catalog-filter-toggle" data-action="toggle-filters" aria-controls="catalog-filter-fields" aria-expanded="${filtersOpen}">筛选${advanced ? ` (${advanced})` : ""}${icon("down")}</button>
         <div class="filter-fields" id="catalog-filter-fields" ${filtersOpen ? "" : "hidden"}>
           <select id="length-filter" class="filter-select" name="length" aria-label="按时长筛选">
             ${selectOptions({ all: "全部时长", ...LENGTHS }, route.length || "all")}
@@ -133,13 +131,13 @@ export function library({
       <div class="board-picker">
         <h2 class="board-heading">板块目录</h2>
         <nav class="board-grid" aria-label="板块目录">
-          <a class="board-clear pill-btn quiet" href="#/${esc(libraryHref(route, { collection: "all", page: 1 }))}" aria-current="${board ? "false" : "page"}">全部篇目</a>
+          <a class="board-clear pill-btn" href="#/${esc(libraryHref(route, { collection: "all", page: 1 }))}" aria-current="${board ? "false" : "page"}">全部篇目</a>
           ${collections
             .map((entry) => {
               const count = catalog.filter(
                 (c) => c.collection === entry.id,
               ).length;
-              return `<a class="board-choice" data-category="${esc(entry.id)}" href="#/${esc(libraryHref(route, { collection: entry.id, page: 1 }))}" aria-current="${currentBoard === entry.id ? "page" : "false"}"><strong>${esc(entry.title)}</strong><span class="fine">${count} 篇</span></a>`;
+              return `<a class="board-choice" data-tone="${esc(entry.tone)}" data-category="${esc(entry.id)}" href="#/${esc(libraryHref(route, { collection: entry.id, page: 1 }))}" aria-current="${currentBoard === entry.id ? "page" : "false"}"><strong>${esc(entry.title)}</strong><span class="fine">${count} 篇</span></a>`;
             })
             .join("")}
         </nav>
@@ -149,7 +147,7 @@ export function library({
         <div class="results-header">
           <div class="section-bar results-heading">
             <h2 id="catalog-heading" tabindex="-1">${board ? esc(board.title) : "全部篇目"} <span class="fine">${matching.length} 篇</span></h2>
-            ${route.q || advanced ? routeLink(libraryHref({}, { collection: currentBoard, page: 1 }), "重置筛选", "pill-btn quiet") : ""}
+            ${route.q || advanced ? routeLink(libraryHref({}, { collection: currentBoard, page: 1 }), "重置筛选", "pill-btn") : ""}
           </div>
           ${pager(route, page, pageCount)}
         </div>
@@ -165,12 +163,12 @@ export function library({
             ${c.description ? `<p class="article-excerpt">${esc(c.description)}</p>` : ""}
             <div class="article-meta">
               <span class="mono">${time(c.duration)}</span>
-              ${!board && c.book ? `<span class="article-book">${esc(c.book.title)}</span>` : ""}
+              ${!board && c.book ? `<span class="collection-chip" data-tone="${esc(c.book.tone)}">${esc(c.book.title)}</span>` : ""}
               ${state.sessions[c.id]?.position > 0 ? `<span>已听 ${time(state.sessions[c.id].position)}</span>` : ""}
             </div>
           </div>
           <div class="article-actions">
-            ${routeLink(`listen/${c.id}`, "纯听", "pill-btn soft")}
+            ${routeLink(`listen/${c.id}`, "纯听", "pill-btn seal-outline")}
             ${routeLink(`study/${c.id}`, "精学", "pill-btn")}
           </div>
         </article>`,
@@ -179,7 +177,6 @@ export function library({
       </div>`
           : '<p class="catalog-empty muted">没有符合条件的篇目。</p>'
       }
-      ${page < pageCount ? routeLink(libraryHref(route, { page: page + 1 }), "下一页", "pill-btn soft next-catalog-page") : ""}
       </div>
     </section>
   </div>`;

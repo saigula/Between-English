@@ -156,6 +156,205 @@ assert.deepEqual(
   [],
   `Unhandled data-action in views: ${unhandledActions.join(", ")}`,
 );
+// Check source before esbuild's minification and color rewrites.
+const tokenFile = "src/styles/tokens.css";
+const cssFiles = walk("src/styles").filter((file) => file.endsWith(".css"));
+const documents = walk("src").filter((file) => file.endsWith(".html"));
+const declarations = (css) =>
+  Array.from(
+    css
+      .replace(/\/\*[\s\S]*?\*\//g, "")
+      .matchAll(/(?:^|[;{])\s*([a-z-][\w-]*)\s*:\s*([^;{}]+)(?=[;}])/gi),
+    ([, name, value]) => [name, value.trim()],
+  );
+const colorLiteral =
+  /(?:#|%23)(?:[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{4}|[0-9a-f]{3})(?![0-9a-z_-])|\b(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch|color|device-cmyk)\s*\(/i;
+const colorKeywords =
+  /\b(?:aliceblue|antiquewhite|aqua|aquamarine|azure|beige|bisque|black|blanchedalmond|blue|blueviolet|brown|burlywood|cadetblue|chartreuse|chocolate|coral|cornflowerblue|cornsilk|crimson|cyan|darkblue|darkcyan|darkgoldenrod|darkgr[ae]y|darkgreen|darkkhaki|darkmagenta|darkolivegreen|darkorange|darkorchid|darkred|darksalmon|darkseagreen|darkslateblue|darkslategr[ae]y|darkturquoise|darkviolet|deeppink|deepskyblue|dimgr[ae]y|dodgerblue|firebrick|floralwhite|forestgreen|fuchsia|gainsboro|ghostwhite|gold|goldenrod|gr[ae]y|green|greenyellow|honeydew|hotpink|indianred|indigo|ivory|khaki|lavender|lavenderblush|lawngreen|lemonchiffon|lightblue|lightcoral|lightcyan|lightgoldenrodyellow|lightgr[ae]y|lightgreen|lightpink|lightsalmon|lightseagreen|lightskyblue|lightslategr[ae]y|lightsteelblue|lightyellow|lime|limegreen|linen|magenta|maroon|mediumaquamarine|mediumblue|mediumorchid|mediumpurple|mediumseagreen|mediumslateblue|mediumspringgreen|mediumturquoise|mediumvioletred|midnightblue|mintcream|mistyrose|moccasin|navajowhite|navy|oldlace|olive|olivedrab|orange|orangered|orchid|palegoldenrod|palegreen|paleturquoise|palevioletred|papayawhip|peachpuff|peru|pink|plum|powderblue|purple|rebeccapurple|red|rosybrown|royalblue|saddlebrown|salmon|sandybrown|seagreen|seashell|sienna|silver|skyblue|slateblue|slategr[ae]y|snow|springgreen|steelblue|tan|teal|thistle|tomato|turquoise|violet|wheat|white|whitesmoke|yellow|yellowgreen|Canvas|CanvasText|ButtonFace|ButtonText|ButtonBorder|Field|FieldText|GrayText|Highlight|HighlightText|LinkText|VisitedText|ActiveText|AccentColor|AccentColorText|Mark|MarkText|SelectedItem|SelectedItemText)\b/i;
+const fontSize =
+  /^var\(--fs-[0-5]\)$|^clamp\(var\(--fs-[0-5]\),\s*[\d.]+(?:vw|cqi),\s*var\(--fs-[0-5]\)\)$|^(?:inherit|100%)$/;
+const colorValue =
+  /^(?:--|color$|background|border(?!-radius)|box-shadow|text-shadow|text-decoration|outline|fill|stroke|mask|accent-color|caret-color)/;
+for (const file of cssFiles) {
+  for (const [name, value] of declarations(fs.readFileSync(file, "utf8"))) {
+    const literals = value
+      .replace(/var\(--[\w-]+\)/g, "")
+      .replace(/url\([^)]+\)/g, "");
+    if (file !== tokenFile) {
+      assert(
+        !colorLiteral.test(value) &&
+          !(colorValue.test(name) && colorKeywords.test(literals)),
+        `${file}: use a color token in ${name}: ${value}`,
+      );
+    }
+    if (name === "font-size") {
+      assert(
+        fontSize.test(value),
+        `${file}: use a font size token with a 13px minimum: ${value}`,
+      );
+    }
+    if (name === "font") {
+      assert(
+        /^var\(--fs-[0-5]\)(?:\/\S+)?\s+var\(--font-[\w-]+\)$|^inherit$/.test(
+          value,
+        ),
+        `${file}: font shorthand must use size and family tokens: ${value}`,
+      );
+    }
+    if (/^--fs-\d+$/.test(name)) {
+      assert(
+        /^\d*\.?\d+rem$/.test(value) && Number.parseFloat(value) * 16 >= 13,
+        `${file}: ${name} is below 13px at the default root size`,
+      );
+    }
+    if (/\/(desktop|phone)\.css$/.test(file)) {
+      assert(
+        !colorValue.test(name) ||
+          name.startsWith("--") ||
+          name.startsWith("border-radius"),
+        `${file}: keep surface styles in the shared CSS (${name})`,
+      );
+    }
+  }
+}
+for (const file of [...files, ...documents]) {
+  const source = fs.readFileSync(file, "utf8");
+  assert(
+    !/\bstyle\s*=|\.style\b|\[\s*["']style["']\s*\]|setAttribute\s*\(\s*["']style["']/i.test(
+      source,
+    ),
+    `${file}: inline styles must move to CSS classes`,
+  );
+  assert(
+    !colorLiteral.test(source),
+    `${file}: color literals belong in ${tokenFile}`,
+  );
+  for (const [, value] of source.matchAll(
+    /\b(?:fill|stroke|color)\s*=\s*["']([^"']+)["']/gi,
+  ))
+    assert(
+      !colorKeywords.test(value),
+      `${file}: use a color token for ${value}`,
+    );
+}
+
+const css = fs.readFileSync(tokenFile, "utf8");
+const palette = new Map(
+  declarations(`{${css.match(/:root\s*\{([^}]+)\}/s)[1]}}`),
+);
+const tones = new Map(
+  declarations(`{${css.match(/^\[data-tone\]\s*\{([^}]+)\}/ms)[1]}}`),
+);
+
+function argumentsOf(value) {
+  const args = [];
+  let depth = 0;
+  let start = 0;
+  for (let i = 0; i < value.length; i++) {
+    if (value[i] === "(") depth++;
+    if (value[i] === ")") depth--;
+    if (value[i] === "," && depth === 0) {
+      args.push(value.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  return [...args, value.slice(start).trim()];
+}
+
+function rgbFor(value, tokens, scheme, stack = []) {
+  if (/^#[\da-f]{6}$/i.test(value)) {
+    return [1, 3, 5].map(
+      (i) => Number.parseInt(value.slice(i, i + 2), 16) / 255,
+    );
+  }
+  const [, fn, content] = value.match(/^([a-z-]+)\(([\s\S]*)\)$/i) || [];
+  if (fn === "var") {
+    assert(
+      tokens.has(content) && !stack.includes(content),
+      `Unknown or circular token ${content}`,
+    );
+    return rgbFor(tokens.get(content), tokens, scheme, [...stack, content]);
+  }
+  if (fn === "light-dark")
+    return rgbFor(argumentsOf(content)[scheme], tokens, scheme, stack);
+  if (fn === "color-mix") {
+    const [space, a, b] = argumentsOf(content);
+    const [, second, percent] = b.match(/^(.*)\s+([\d.]+)%$/s) || [];
+    assert(
+      space === "in srgb" && second && Number(percent) <= 100,
+      `Unsupported contrast color mix: ${value}`,
+    );
+    const weight = Number(percent) / 100;
+    const next = rgbFor(second, tokens, scheme, stack);
+    return rgbFor(a, tokens, scheme, stack).map(
+      (c, i) => c * (1 - weight) + next[i] * weight,
+    );
+  }
+  throw Error(`Unsupported contrast color: ${value}`);
+}
+
+function luminance(color) {
+  const linear = (c) =>
+    c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  const [r, g, b] = color.map(linear);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+let weakestText = Infinity;
+let weakestBorder = Infinity;
+for (const [scheme, mode] of ["light", "dark"].entries()) {
+  function contrast(foreground, background, threshold, tokens = palette) {
+    const get = (token) => luminance(rgbFor(`var(${token})`, tokens, scheme));
+    const a = get(foreground);
+    const b = get(background);
+    const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    assert(
+      ratio >= threshold,
+      `Contrast ${mode} ${foreground} on ${background}: ${ratio.toFixed(2)}:1 < ${threshold}:1`,
+    );
+    if (threshold === 4.5) weakestText = Math.min(weakestText, ratio);
+    else weakestBorder = Math.min(weakestBorder, ratio);
+  }
+  for (const surface of [
+    "--paper",
+    "--panel",
+    "--paper-shade",
+    "--seal-wash",
+  ]) {
+    for (const foreground of ["--ink", "--ink-2", "--muted", "--seal"])
+      contrast(foreground, surface, 4.5);
+    for (const border of ["--line-strong", "--seal"])
+      contrast(border, surface, 3);
+  }
+  for (const seal of ["--seal", "--seal-hover"])
+    contrast("--on-seal", seal, 4.5);
+  contrast("--paper", "--ink", 4.5);
+  for (const tone of ["--tone-dianlan", "--tone-yanzhi"]) {
+    const tokens = new Map([...palette, ...tones, ["--c", `var(${tone})`]]);
+    contrast("--on-tone", "--tone-fill", 4.5, tokens);
+    contrast("--tone-fill", "--panel", 3, tokens);
+  }
+}
+
+const uiDoc = "docs/UI-SYSTEM.md";
+const markdown = fs.readFileSync(uiDoc, "utf8");
+function existingPath(candidate, relativeTo) {
+  const file = candidate.split("#")[0];
+  if (!file || /^(?:\w+:|\/\/)/.test(file)) return;
+  const decoded = decodeURIComponent(file);
+  const target = path.resolve(relativeTo, decoded);
+  assert(
+    fs.existsSync(target),
+    `${uiDoc}: missing documented path ${candidate}`,
+  );
+}
+for (const [, link] of markdown.matchAll(/\]\(([^)]+)\)/g))
+  existingPath(link.replace(/^<|>$/g, ""), path.dirname(uiDoc));
+for (const [, code] of markdown.matchAll(/`([^`\n]+)`/g)) {
+  if (/^(?:[\w.-]+\/)+[\w./-]+$/.test(code))
+    existingPath(code, code.startsWith(".") ? path.dirname(uiDoc) : ".");
+}
+
 fs.mkdirSync("qa/reports", { recursive: true });
 fs.writeFileSync(
   "qa/reports/architecture-report.json",
@@ -175,7 +374,15 @@ fs.writeFileSync(
         "all source modules reachable",
         "no legacy curriculum entries",
         "all static data-actions have handlers",
+        "single color source and responsive layout-only styles",
+        "no inline styles and 13px minimum font sizes",
+        "light and dark text and control contrast",
+        "UI documentation paths resolve",
       ],
+      contrast: {
+        minimumText: weakestText,
+        minimumControlBorder: weakestBorder,
+      },
       dependencies: Object.fromEntries(graph),
     },
     null,
@@ -184,4 +391,7 @@ fs.writeFileSync(
 );
 console.log(
   `Architecture passed: ${files.length} modules, ${emittedActions.size} actions verified, no import cycles.`,
+);
+console.log(
+  `UI styles passed: text ≥ ${weakestText.toFixed(2)}:1, control borders ≥ ${weakestBorder.toFixed(2)}:1 across both themes.`,
 );

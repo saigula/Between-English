@@ -44,16 +44,6 @@
 - `data/timings.json` 保存段落、分组与句级范围，并与正文及音频 SHA-256 绑定。每个可播放范围保存复核状态、版本与范围哈希。只有实际耳听确认首尾词完整后，审核者才能填写姓名、时间和确认值。
 - 素材来源、合成语音说明、许可待确认事项及发行地区备注见 `data/sources.json`。ECDICT 许可和署名见 [`docs/licenses/ECDICT.txt`](licenses/ECDICT.txt)。
 
-## 网页书架封面
-
-封面由句间项目使用内置 ImageGen 生成，并压缩为 `assets/art/library-cover.webp`。它用于书架页装饰，离线包内附带散列命名的 WebP。
-
-**生成提示词**
-
-```text
-Use case: photorealistic-natural. Original editorial still-life photograph for the reading-library header of a literary English listening app. Landscape, designed for a wide shallow 2.4:1 crop through the center. A single open, lightly aged cream-page book sits at a diagonal in the right half of a pale warm limestone writing table. A narrow muted vermilion cloth bookmark crosses the gutter. A modest glazed celadon tea cup is partly in frame behind the book and an ink-black pen lies parallel to the lower page edge. Quiet dark leaf shadows from daylight, fine material textures and high-end book-jacket photography. Use muted bamboo green, warm ivory, charcoal and a restrained touch of red. Allow some plain warm tabletop on the left for a gentle fade into an adjacent ivory layout. Keep all significant objects in the center height band. No readable letters, logo, extra text, hands, screens, framing border or graphic overlay.
-```
-
 ## 网页场景背景
 
 浅色主题使用 `assets/art/maple-mist.webp`「雾水红叶」，深色主题使用 `assets/art/rain-window.webp`「雨窗茶席」。两幅图由句间项目使用内置 ImageGen 原创生成，参考用户提供的红叶雾水和静室暖光构图。素材用于句间界面装饰，随本地资源包分发，发行地区的生成内容适用条件以当地规则为准。

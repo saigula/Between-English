@@ -68,20 +68,20 @@ export function createWordController({
     };
 
     $("word-content").innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;">
-        <h2 id="word-title" class="en-serif" lang="en" style="margin:0;font-size:22px;">${esc(selectedWord)}</h2>
+      <div class="word-dialog-header">
+        <h2 id="word-title" class="en-serif" lang="en">${esc(selectedWord)}</h2>
         ${entry?.phonetic ? `<span class="mono fine">[${esc(entry.phonetic)}]</span>` : ""}
       </div>
       ${
         selectedContext?.sourceQuote
-          ? `<blockquote class="en-serif" lang="en" style="margin:8px 0;padding:8px 12px;border-left:3px solid var(--accent);background:var(--glass-soft);border-radius:8px;font-size:14px;">${esc(selectedContext.sourceQuote)}</blockquote>`
+          ? `<blockquote class="en-serif word-source" lang="en">${esc(selectedContext.sourceQuote)}</blockquote>`
           : ""
       }
       ${
         annotation
-          ? `<div style="margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--accent-soft);">
-              <strong style="font-size:12px;color:var(--accent);">本句语境释义 · ${esc(annotation.partOfSpeech)}</strong>
-              <p style="margin:4px 0 8px;font-size:14px;">${esc(annotation.meaning)}</p>
+          ? `<div class="word-context">
+              <strong class="word-context-label">本句语境释义 · ${esc(annotation.partOfSpeech)}</strong>
+              <p>${esc(annotation.meaning)}</p>
             </div>`
           : ""
       }
@@ -90,7 +90,7 @@ export function createWordController({
         "toggle-context-word",
         saved ? "移出生词本" : "加入生词本",
         `data-sense-id="${esc(quickSense.senseId || "")}" data-meaning="${esc(quickSense.meaning || "")}" data-pos="${esc(quickSense.partOfSpeech || "")}"`,
-        saved ? "pill-btn soft" : "pill-btn primary",
+        saved ? "pill-btn seal-outline" : "pill-btn primary",
       )}
       ${
         senses.length

@@ -1,0 +1,193 @@
+"""Verify the commentary layout, theme overrides, and native word highlighting."""
+
+import json
+import os
+from pathlib import Path
+import shutil
+
+from playwright.sync_api import expect, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[2]
+ENTRY = (ROOT / "dist/index.html").as_uri()
+OUTPUT = ROOT / "qa/screenshots/ui-redesign/after"
+OUTPUT.mkdir(parents=True, exist_ok=True)
+CHAPTER = "c04-19"
+READ = f"study/{CHAPTER}?tab=read&paragraph=0"
+LISTEN = f"listen/{CHAPTER}"
+TIMING = json.loads((ROOT / "data/timings.json").read_text())[CHAPTER]
+EDITORIAL = json.loads((ROOT / "data/learning-editorial.json").read_text())[CHAPTER]
+MEANING = json.loads((ROOT / f"data/meanings/{CHAPTER}.json").read_text())["paragraphs"]
+ROUTES = {
+    "welcome": "welcome",
+    "library": "library",
+    "board": "library?collection=c04&page=2",
+    "listen": LISTEN,
+    "study": READ,
+    "recite": f"study/{CHAPTER}?tab=recite",
+    "transfer": f"study/{CHAPTER}?tab=transfer",
+    "notes": f"study/{CHAPTER}?tab=notes",
+    "words": f"study/{CHAPTER}?tab=words",
+    "notebook": "notebook",
+    "about": "about",
+}
+
+
+def route(page, destination):
+    page.evaluate("(path) => location.hash = path", "#/" + destination)
+    expect(page.locator(f'#main[data-location="#/{destination}"]')).to_have_attribute("aria-busy", "false")
+
+
+def screenshot(page, name):
+    page.evaluate("() => document.fonts.ready")
+    page.screenshot(path=str(OUTPUT / f"{name}.png"), animations="disabled")
+
+
+def commentary(page, width):
+    route(page, READ)
+    body = page.locator("#study-body")
+    passage = EDITORIAL["passages"][0]
+    expect(body.locator(".passage-overview h2")).to_have_text(passage["title"])
+    assert body.locator(".passage-overview li").all_text_contents() == [
+        step.strip() for step in passage["structure"].split("→")
+    ]
+    expect(body.get_by_text(passage["objective"], exact=True)).to_be_visible()
+    expect(body.get_by_text(passage["rationale"], exact=True)).to_be_visible()
+    expect(body.locator(".reading-question h3")).to_have_text(passage["question"]["prompt"])
+    expect(body.locator("#reading-answer")).not_to_have_attribute("open", "")
+    expect(body.locator("#reading-meaning")).not_to_have_attribute("open", "")
+    expect(body.locator("#reading-answer ul")).to_be_hidden()
+    for kind in ("词语语境", "短语", "听"):
+        assert body.locator(".margin-note").get_by_text(kind, exact=True).count() > 0
+    assert body.locator(".commentary-prose .hl").count() >= len(passage["phrases"])
+    row = body.locator(".commentary-row").filter(has=page.locator(".commentary-notes")).first
+    prose = row.locator(".commentary-prose").bounding_box()
+    note = row.locator(".commentary-notes").bounding_box()
+    if width >= 1000:
+        assert abs(prose["y"] - note["y"]) < 2 and note["x"] > prose["x"], (prose, note)
+    else:
+        assert note["y"] >= prose["y"] + prose["height"], (prose, note)
+
+    nav = body.locator(".paragraph-nav")
+    expect(nav.locator(":scope > *")).to_have_count(20)
+    expect(nav.locator('[aria-current="page"]')).to_have_attribute("aria-label", "第 1 段，有词语语境")
+    transport = page.locator(".reading-transport")
+    expect(transport.locator(".primary")).to_have_count(1)
+    expect(transport.get_by_text(passage["output"]["prompt"], exact=True)).to_be_visible()
+    expect(transport.get_by_text(passage["output"]["purpose"], exact=True)).to_be_visible()
+    fixed = transport.bounding_box()
+    body.locator("#reading-answer summary").click()
+    expect(body.locator("#reading-answer p")).to_have_text(passage["question"]["answer"])
+    assert body.locator("#reading-answer li").all_text_contents() == passage["question"]["evidence"]
+    body.locator("#reading-meaning summary").click()
+    expect(body.locator("#reading-meaning p")).to_have_text(MEANING[0])
+    body.evaluate("(el) => el.scrollTop = el.scrollHeight")
+    assert abs(transport.bounding_box()["y"] - fixed["y"]) <= 1
+    rect = body.bounding_box()
+    assert rect["y"] + rect["height"] <= fixed["y"] + 1
+
+    nav.locator('a[href$="paragraph=1"]').click()
+    expect(nav.locator('[aria-current="page"]')).to_have_attribute("href", f"#/study/{CHAPTER}?tab=read&paragraph=1")
+    expect(body.locator(".passage-overview, .reading-question, .reading-output")).to_have_count(0)
+    expect(body.locator(".commentary-prose").first).to_be_visible()
+    assert body.locator(".margin-note-heading strong").all_text_contents() == [
+        "词语语境"
+    ] * body.locator(".margin-note").count()
+    assert body.locator(".study-preview").first.locator(".preview-copy").evaluate(
+        "(el) => getComputedStyle(el).maskImage !== 'none'"
+    )
+
+    route(page, f"study/{CHAPTER}?tab=recite")
+    expect(page.locator('[id^="recite-paragraph-"] .lesson-prose').first).to_be_hidden()
+
+
+def word_playback(page):
+    route(page, LISTEN)
+    expect(page.locator(".subtitle-section h2").first).to_have_text(EDITORIAL["groups"][0]["gist"])
+    expect(page.locator("#listen-seek")).to_have_count(1)
+    expect(page.locator("#main .primary")).to_have_count(1)
+    page.locator("#listen-options summary").click()
+    expect(page.locator(".word-alignment-note")).to_contain_text("词级高亮为近似")
+    page.locator("#listen-options summary").click()
+    sentence = page.locator(".sent-en").first
+    expect(sentence).to_have_accessible_name(TIMING["sentences"][0]["text"])
+    assert sentence.locator('.w:not([aria-hidden="true"])').count() == 0
+    first_node = sentence.locator(".w").first.element_handle()
+    sentence.click()
+    current = page.locator(".sent-card.is-current .w--now")
+    expect(current).to_have_count(1)
+    initial = current.inner_text()
+    page.wait_for_function(
+        "(word) => document.querySelector('.sent-card.is-current .w--now')?.textContent !== word && document.querySelector('.w--past')",
+        arg=initial,
+    )
+    assert first_node.evaluate("(word) => word === document.querySelector('#listen-stream .w')")
+    assert current.evaluate("(el) => getComputedStyle(el).textDecorationLine.includes('underline')")
+    page.locator("#listen-play").click()
+    expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
+
+
+def special_preferences(browser):
+    for width in (999, 1000):
+        page = browser.new_page(viewport={"width": width, "height": 900})
+        page.goto(ENTRY + "#/" + READ)
+        commentary(page, width)
+        page.close()
+
+    page = browser.new_page(viewport={"width": 1280, "height": 900})
+    page.goto(ENTRY + "#/" + READ)
+    route(page, READ)
+    assert page.locator('meta[name="theme-color"]').count() == 2
+    assert sorted(page.locator('meta[name="theme-color"]').evaluate_all(
+        "(tags) => tags.map(tag => tag.content.toLowerCase())"
+    )) == ["#1b1814", "#f4eee1"]
+    page.locator("#theme-toggle").click()
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    assert page.locator("html").evaluate("(el) => getComputedStyle(el).colorScheme") == "dark"
+    page.reload()
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    page.emulate_media(contrast="more", reduced_motion="reduce")
+    assert page.locator("html").evaluate("""(el) => {
+        const s = getComputedStyle(el);
+        return s.getPropertyValue('--line').trim() === s.getPropertyValue('--line-strong').trim()
+          && s.getPropertyValue('--muted').trim() === s.getPropertyValue('--ink-2').trim();
+    }""")
+    page.emulate_media(forced_colors="active", reduced_motion="reduce")
+    page.locator(".paragraph-cell").first.focus()
+    expect(page.locator(".paragraph-cell").first).to_be_focused()
+    assert page.locator(".paragraph-cell").first.evaluate(
+        "(el) => getComputedStyle(el).outlineWidth === '2px'"
+    )
+    page.close()
+
+
+with sync_playwright() as playwright:
+    executables = [os.environ.get("BETWEEN_BROWSER"), shutil.which("chromium"),
+                   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
+    executable = next((x for x in executables if x and Path(x).is_file()), None)
+    browser = playwright.chromium.launch(
+        **({"executable_path": executable} if executable else {}), args=["--no-sandbox"]
+    )
+    for form, width, height in (("desktop", 1440, 1000), ("phone", 390, 844)):
+        for theme in ("light", "dark"):
+            touch = form == "phone"
+            context = browser.new_context(
+                viewport={"width": width, "height": height},
+                is_mobile=touch, has_touch=touch, color_scheme=theme, reduced_motion="reduce",
+            )
+            page = context.new_page()
+            errors = []
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            page.goto(ENTRY)
+            for name, destination in ROUTES.items():
+                route(page, destination)
+                assert page.locator("#main .primary:visible").count() <= 1, destination
+                assert page.locator("#main").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
+                screenshot(page, f"{form}-{theme}-{name}")
+            commentary(page, width)
+            word_playback(page)
+            screenshot(page, f"{form}-{theme}-word-highlight")
+            assert not errors, errors
+            context.close()
+            print(f"{form}/{theme}: {len(ROUTES) + 1} screenshots and UI checks passed", flush=True)
+    special_preferences(browser)
+    browser.close()
