@@ -79,20 +79,28 @@ def phone_layout(page, width, height):
     expect(page.locator(".board-clear")).to_have_attribute("aria-current", "page")
 
     open_route(page, f"listen/{CHAPTER}")
+    expect(page.locator("#main")).to_have_css("padding-left", "0px")
+    expect(page.locator("#main")).to_have_css("padding-bottom", "0px")
     expect(page.locator('.mobile-nav [data-nav="listen"]')).to_have_attribute("aria-current", "page")
     title = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
     assert title["y"] + title["height"] <= page.locator(".stage-topbar").bounding_box()["y"] + 1
     no_horizontal_scroll(page)
-    transport = check_transport(page, ".listen-dock", width, height)
+    check_transport(page, ".listen-dock", width, height)
     for control in page.locator(".transport-main button:visible").all():
         in_viewport(control, width, height, touch=True)
     stream = page.locator("#listen-stream")
     assert stream.bounding_box()["height"] >= (145 if height < 500 else 185)
     assert page.locator(".stage-topbar").bounding_box()["height"] <= 115
-    stream.evaluate("el => { el.scrollTop = el.scrollHeight }")
-    assert stream.evaluate("el => el.scrollHeight > el.clientHeight && el.scrollTop > 0")
-    after_scroll = page.locator(".listen-dock").bounding_box()
-    assert abs(after_scroll["y"] - transport["y"]) <= 1, (width, height, transport, after_scroll)
+    after_scroll = stream.evaluate("""async (el) => {
+        const dock = document.querySelector('.listen-dock');
+        const before = dock.getBoundingClientRect().top;
+        el.scrollTop = el.scrollHeight;
+        await new Promise(resolve => requestAnimationFrame(resolve));
+        return {before, after: dock.getBoundingClientRect().top, scrolled: el.scrollTop};
+    }""")
+    assert after_scroll["scrolled"] > 0 and abs(after_scroll["after"] - after_scroll["before"]) <= 1, (
+        width, height, after_scroll
+    )
 
     open_route(page, f"study/{CHAPTER}")
     expect(page.locator('.mobile-nav [data-nav="study"]')).to_have_attribute("aria-current", "page")
