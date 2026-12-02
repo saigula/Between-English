@@ -85,12 +85,22 @@ def no_overflow(page, label):
 
 
 def contrast(page, label):
+    # Read the rendered palette after Chromium has repainted the new route and theme.
+    page.evaluate("() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
     values = page.locator('''main h1, main h2, main h3, main .pill-btn, main .fine, main .muted,
       main .lesson-prose, main .lesson-translation, main .article-title,
       .site-header nav a, #word-content h2, #word-content p''').evaluate_all('''elements => {
+      const context = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
+      const colors = new Map();
       const rgb = value => {
-        const v = value.match(/[\\d.]+/g).map(Number);
-        return value.startsWith('color(srgb') ? v.map((x,i) => i < 3 ? x*255 : x) : v;
+        if (!colors.has(value)) {
+          context.clearRect(0, 0, 1, 1);
+          context.fillStyle = value;
+          context.fillRect(0, 0, 1, 1);
+          const [r, g, b, a] = context.getImageData(0, 0, 1, 1).data;
+          colors.set(value, [r, g, b, a / 255]);
+        }
+        return colors.get(value);
       };
       const over = (a,b) => a.slice(0,3).map((v,i) => v*(a[3]??1)+b[i]*(1-(a[3]??1)));
       const lum = color => color.map(v => {
@@ -137,7 +147,7 @@ def resource_check(browser, base, width, dpr):
 
 def layout_check(browser, base):
     for width, height in [(1440, 1000), (390, 844), (320, 568)]:
-        context = browser.new_context(viewport={'width': width, 'height': height})
+        context = browser.new_context(viewport={'width': width, 'height': height}, color_scheme='light', reduced_motion='reduce')
         page = context.new_page()
         page.set_default_timeout(15000)
         page.goto(base + '#/library')
@@ -148,8 +158,7 @@ def layout_check(browser, base):
             for path in ['library', 'listen/c04-19', 'study/c04-19', 'notebook', 'about']:
                 route(page, path)
                 no_overflow(page, f'{width}/{theme}/{path}')
-                if theme == 'light':
-                    contrast(page, f'{width}/{theme}/{path}')
+                contrast(page, f'{width}/{theme}/{path}')
         context.close()
 
 

@@ -1139,6 +1139,12 @@ blockquote.lesson-prose {
     border-top: 1px solid var(--line);
   }
 
+  .listen-dock {
+    border: 0;
+    border-block-start: 1px solid var(--line);
+    background: var(--panel);
+  }
+
   .option-panel {
     box-shadow: var(--shadow);
   }
