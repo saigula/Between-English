@@ -31,7 +31,7 @@ def event_count(page, event_type):
 
 
 def open_word(page):
-    page.locator('#recite-full-text .word-token[data-word="picture"]').first.click()
+    page.locator('.recitation-item .word-token').first.click()
     page.wait_for_selector('#word-dialog[open]')
 
 
@@ -54,7 +54,6 @@ with sync_playwright() as p:
         if case == 'help-actions':
             wait_route(page, 'study/c02-19?tab=recite')
             assert page.locator('#draft, [data-action="attempt"]').count() == 0
-            page.locator('#recite-full-text > summary').click()
             assert event_count(page, 'word-open') == 0
             open_word(page)
             page.wait_for_selector('#word-content .word-dictionary')
@@ -64,20 +63,20 @@ with sync_playwright() as p:
             assert event_count(page, 'word-add') == 1
             page.get_by_role('button', name='关闭释义', exact=True).click()
             assert not page.locator('#word-dialog').evaluate('e => e.open')
-            # Recitation disclosure toggles cleanly without fabricating study events.
-            recite_box = page.locator('.lesson-disclosure[id^="recite-paragraph-"]').first
-            assert not recite_box.evaluate('e => e.open')
-            recite_box.locator('summary').click()
-            assert recite_box.evaluate('e => e.open')
-            recite_box.locator('summary').click()
-            assert not recite_box.evaluate('e => e.open')
+            # Changing the reading language never fabricates study events.
+            before_language = state(page)['sessions']['c02-19']['events']
+            page.get_by_role('button', name='中英对照', exact=True).click()
+            assert page.locator('.recitation-translation').first.is_visible()
+            page.get_by_role('button', name='英文', exact=True).click()
+            assert not page.locator('.recitation-translation').first.is_visible()
+            assert state(page)['sessions']['c02-19']['events'] == before_language
         elif case == 'panel-history':
             wait_route(page, 'library?collection=c02')
             first_study = page.locator('.article-card a[href^="#/study/"]').first
             target_id = first_study.get_attribute('href').split('/')[-1]
             first_study.click()
             wait_route(page, f'study/{target_id}')
-            page.locator('.word-token').first.click()
+            page.locator('.study-point details[open] .word-token').first.click()
             page.wait_for_selector('#word-dialog[open]')
             page.get_by_role('button', name='关闭释义', exact=True).click()
             assert not page.locator('#word-dialog').evaluate('e => e.open')

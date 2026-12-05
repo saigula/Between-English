@@ -1,55 +1,56 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import {
-  analyzeSentence,
-  selectGoldenSentences,
-  extractTransferPatterns,
-  buildDialogueScenario,
-} from "../../src/domain/study.js";
+import { parseRoute } from "../../src/app/router.js";
+import { validStudyPoints } from "../../src/domain/study-guide.js";
 
-const chapters = JSON.parse(readFileSync("data/chapters.json", "utf8"));
-const lessons = JSON.parse(
-  readFileSync("data/learning-editorial.json", "utf8"),
-);
-const timings = JSON.parse(readFileSync("data/timings.json", "utf8"));
-
-test("analyzeSentence decomposes structural roles and acoustic linking without modifying source words", () => {
-  const res = analyzeSentence(
-    "The sun goes down slowly, at a low angle, sliding along the edge of the sky rather than dropping out of it.",
-  );
-  assert(res.parts.length >= 3);
-  assert(res.parts.some((p) => p.role.includes("对比")));
-  assert(res.linkingText.includes("‿"));
+test("old expression links open the unified points while preserving their paragraph anchor", () => {
+  const catalog = [{ id: "c01-01" }];
+  for (const legacy of ["transfer", "dialogue"]) {
+    const route = parseRoute(
+      `#/study/c01-01?tab=${legacy}&paragraph=2`,
+      catalog,
+    );
+    assert.equal(route.tab, "read");
+    assert.equal(route.paragraph, 2);
+  }
 });
 
-test("all chapters produce grounded focus sentences, application material and dialogues", () => {
-  for (const raw of chapters) {
-    const c = {
-      ...raw,
-      learning: lessons[raw.id],
-      timing: timings[raw.id],
-    };
-    const golden = selectGoldenSentences(c, 4);
-    assert(golden.length >= 1 && golden.length <= 4, `${c.id} golden count`);
-    for (const g of golden) {
-      assert(g.text && g.reason && Number.isFinite(g.start));
-    }
-
-    const patterns = extractTransferPatterns(c);
-    assert(patterns.length >= 1, `${c.id} transfer patterns`);
-    for (const pattern of patterns) {
-      assert(
-        c.timing.sentences.some(
-          (sentence) => sentence.text === pattern.sourceSentence,
-        ),
-      );
-      if (pattern.sourceExcerpt)
-        assert(pattern.sourceSentence.includes(pattern.sourceExcerpt));
-    }
-
-    const dlg = buildDialogueScenario(c);
-    assert(dlg.turns.length >= 4, `${c.id} dialogue turns`);
-    assert(dlg.turns.some((t) => t.isUser && t.intent));
+test("study points require distinct original quotations and source glosses", () => {
+  const examples = Array.from(
+    { length: 15 },
+    (_, n) => `The test word ${n + 1}.`,
+  );
+  const paragraphs = [examples.join(" ")];
+  const meanings = ["这里用作一个词汇测试。"];
+  const points = examples.map((example) => ({
+    paragraph: 0,
+    kind: "vocabulary",
+    quote: example,
+    example,
+    meaning: "词汇",
+  }));
+  assert(validStudyPoints(points, paragraphs, meanings, "lighter"));
+  assert(!validStudyPoints(points.slice(1), paragraphs, meanings, "lighter"));
+  assert(
+    !validStudyPoints(
+      [...points.slice(1), points[1]],
+      paragraphs,
+      meanings,
+      "lighter",
+    ),
+  );
+  for (const invalid of [
+    { quote: "another article" },
+    { meaning: "另一个义项" },
+    { transfer: { en: "In another example." } },
+  ]) {
+    assert(
+      !validStudyPoints(
+        [{ ...points[0], ...invalid }, ...points.slice(1)],
+        paragraphs,
+        meanings,
+        "lighter",
+      ),
+    );
   }
 });

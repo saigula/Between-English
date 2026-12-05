@@ -78,18 +78,15 @@ def favorite_recite_and_review(browser, base):
 
     route(page, f"study/{CHAPTER}?tab=read")
     for word, definition in [("sun", False), ("sets", True)]:
-        page.locator(f'.commentary-prose [data-word="{word}"]').first.click()
+        page.locator(f'.study-point details[open] .study-quote [data-word="{word}"]').first.click()
         popup = page.locator("#word-dialog")
         expect(popup.locator(".word-dictionary")).to_be_visible()
         expect(popup.locator(".word-context")).to_have_count(1 if definition else 0)
         popup.get_by_role("button", name="加入生词本", exact=True).click()
         popup.get_by_role("button", name="关闭释义").click()
     # A second source for the same word stays one notebook headword.
-    route(page, f"study/{CHAPTER}?tab=read&paragraph=1")
-    word = page.locator('.commentary-prose [data-word="sun"]').first
-    if word.count() == 0:
-        route(page, f"study/{CHAPTER}?tab=read&paragraph=3")
-        word = page.locator('.commentary-prose [data-word="sun"]').first
+    route(page, f"study/{CHAPTER}?tab=recite")
+    word = page.locator('.recitation-item[data-paragraph="3"] [data-word="sun"]').first
     word.click()
     popup = page.locator("#word-dialog")
     popup.get_by_role("button", name="加入生词本", exact=True).click()
@@ -122,14 +119,17 @@ def favorite_recite_and_review(browser, base):
     expect(page.locator(".notebook-personal")).to_have_text("Isolated learning note")
 
     route(page, f"study/{CHAPTER}?tab=recite")
-    assert page.locator("#recommended-paragraphs .recitation-card").count() >= 2
-    assert page.locator("#recommended-sentences .recitation-card").count() >= 2
+    expect(page.locator("#recitation-heading")).to_have_text("推荐背诵")
+    assert page.locator(".recitation-item").count() >= 2
     expect(page.locator("#record-elapsed, [data-action^='record-']")).to_have_count(0)
     assert page.evaluate("qaMicCalls") == 0
-    final = page.locator("#study-body .study-section").last
-    expect(final.locator("summary h2")).to_have_text("全篇原文")
-    expect(final.locator(".lesson-prose").first).to_be_hidden()
-    selected = page.locator('.recitation-card [data-kind="sentence"]').first
+    expect(page.locator(".recitation-original").first).to_be_visible()
+    expect(page.locator(".recitation-translation").first).to_be_hidden()
+    page.get_by_role("button", name="中英对照", exact=True).click()
+    expect(page.locator(".recitation-translation").first).to_be_visible()
+    page.get_by_role("button", name="英文", exact=True).click()
+    expect(page.locator(".recitation-translation").first).to_be_hidden()
+    selected = page.locator('.recitation-item [data-kind="paragraph"]').first
     selected.click()
     index = int(selected.get_attribute("data-index"))
     expect(selected).to_have_attribute("aria-pressed", "true")

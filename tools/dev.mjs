@@ -36,6 +36,7 @@ const ctx = await context({
               "sources.json",
             ].map((name) => path.resolve("data", name)),
             path.resolve("tools/study_guides.py"),
+            path.resolve("tools/study-patterns.mjs"),
             ...["maple-mist.webp", "rain-window.webp"].map((name) =>
               path.resolve("assets/art", name),
             ),

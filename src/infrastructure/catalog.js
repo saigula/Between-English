@@ -244,27 +244,16 @@ export async function loadChapter(id) {
     const guide = learning.guide;
     if (
       !record(guide) ||
-      !Array.isArray(guide.focus) ||
-      guide.focus.length !== 2 ||
-      new Set(guide.focus).size !== 2 ||
-      guide.focus.some((p) => !Number.isInteger(p) || !timing.paragraphs[p]) ||
-      !Array.isArray(guide.outline) ||
-      guide.outline.some((step) => !filled(step)) ||
-      !Array.isArray(guide.expressions) ||
-      !guide.expressions.length ||
-      guide.expressions.some(
-        (item) =>
-          !record(item) ||
-          !Number.isInteger(item.paragraph) ||
-          !filled(item.quote) ||
-          !data.paragraphs[item.paragraph]?.includes(item.quote) ||
-          !filled(item.meaning),
-      ) ||
       !Array.isArray(guide.contexts) ||
       guide.contexts.length > 3 ||
       new Set(guide.contexts).size !== guide.contexts.length ||
       guide.contexts.some((id) => !contextIds.has(id)) ||
-      !validStudyPoints(guide.points, data.paragraphs, chapter.difficulty) ||
+      !validStudyPoints(
+        guide.points,
+        data.paragraphs,
+        data.meanings,
+        chapter.difficulty,
+      ) ||
       !validRecitation(guide.recitation, data.paragraphs, timing)
     )
       throw Error("精学要点与背诵选材无效。");

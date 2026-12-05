@@ -174,7 +174,18 @@ def content():
  manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'chapters':{}}
  explanations=json.loads((R/'data/study-explanations.json').read_text())
  assert set(explanations)<={c['id'] for c in catalog}, 'Unknown explanation chapter'
- guides=compile_guides(R,catalog,editorial,timings,explanations)
+ chapter_meanings={}
+ for c in catalog:
+  meaning_path=R/'data/meanings'/f'{c["id"]}.json'
+  assert meaning_path.is_file(), f'Missing full Chinese paragraph meanings: {c["id"]}'
+  meaning=json.loads(meaning_path.read_text())
+  assert isinstance(meaning,dict), 'Invalid paragraph meanings file'
+  assert meaning.get('chapter')==c['id'] and meaning.get('kind')=='project-paragraph-meaning', 'Invalid paragraph meaning source'
+  assert meaning.get('textSha256')==timings[c['id']]['textSha256'], 'Stale Chinese paragraph meaning source'
+  assert isinstance(meaning.get('paragraphs'),list) and len(meaning['paragraphs'])==len(c['paragraphs']), 'Chinese paragraph meaning coverage mismatch'
+  assert all(isinstance(p,str) and p.strip() and len(p)<=20000 and re.search(r'[\u3400-\u9fff]',p) for p in meaning['paragraphs']), 'Empty Chinese paragraph meaning'
+  chapter_meanings[c['id']]=meaning
+ guides=compile_guides(R,catalog,editorial,timings,explanations,dictionary,chapter_meanings)
  manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
  for c in catalog:
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
@@ -191,14 +202,7 @@ def content():
                           'audioSha256':timings[c['id']]['audioSha256'],
                           'textSha256':timings[c['id']]['textSha256']}}
                for p in editorial[c['id']]['passages']]}
-  meaning_path=R/'data/meanings'/f'{c["id"]}.json'
-  assert meaning_path.is_file(), f'Missing full Chinese paragraph meanings: {c["id"]}'
-  meaning=json.loads(meaning_path.read_text())
-  assert isinstance(meaning,dict), 'Invalid paragraph meanings file'
-  assert meaning.get('chapter')==c['id'] and meaning.get('kind')=='project-paragraph-meaning', 'Invalid paragraph meaning source'
-  assert meaning.get('textSha256')==timings[c['id']]['textSha256'], 'Stale Chinese paragraph meaning source'
-  assert isinstance(meaning.get('paragraphs'),list) and len(meaning['paragraphs'])==len(c['paragraphs']), 'Chinese paragraph meaning coverage mismatch'
-  assert all(isinstance(p,str) and p.strip() and len(p)<=20000 and re.search(r'[\u3400-\u9fff]',p) for p in meaning['paragraphs']), 'Empty Chinese paragraph meaning'
+  meaning=chapter_meanings[c['id']]
   payload={'id':c['id'],'paragraphs':c['paragraphs'],'timing':timings[c['id']],'learning':learning,
     'meanings':meaning['paragraphs'],'meaningSource':{'kind':meaning['kind'],'textSha256':meaning['textSha256']}}
   if c['id'] in word_timings:payload['wordTiming']=word_timings[c['id']]

@@ -199,12 +199,11 @@ def interaction_check(browser, base):
     assert len(state(page)['sessions']['c04-19']['marks']) == 1
 
     route(page, 'study/c04-19?tab=transfer')
-    page.locator('#study-dialogue summary').click()
-    assert page.locator('#study-dialogue h3').is_visible()
-    expect(page.locator('#transfer-form')).to_have_count(0)
-    expect(page.locator('.study-section h2').first).to_have_text('可迁移表达')
+    expect(page.locator('#study-body')).to_have_attribute('data-study-tab', 'read')
+    expect(page.locator('#study-points-heading')).to_have_text('本篇要点')
+    assert page.locator('.point-transfer').count() > 0
     assert not errors, errors
-    REPORT['interaction'].update({'listenControlsAndSingleLoop': True, 'playbackSettings': True, 'studyTransferAndDialogue': True})
+    REPORT['interaction'].update({'listenControlsAndSingleLoop': True, 'playbackSettings': True, 'legacyExpressionRouteAndExamples': True})
     context.close()
 
 
@@ -216,7 +215,7 @@ def context_and_review_check(browser, base):
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(base + '#/study/c04-19?tab=read')
     wait_route(page, 'study')
-    page.locator('.commentary-prose .word-token[data-word="sun"]').first.click()
+    page.locator('.study-point details[open] .word-token[data-word="sun"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .word-dictionary')
     page.locator('#word-content .sense-choice').first.click()
@@ -226,8 +225,8 @@ def context_and_review_check(browser, base):
     assert book_record['senseId'] == 'dict:0' and book_record['meaning'] == DICTIONARY['sun']['senses'][0]
 
     # Select paragraph 3 which has two occurrences of 'light'.
-    route(page, 'study/c04-19?tab=read&paragraph=3')
-    rights = page.locator('.commentary-prose .word-token[data-word="light"]')
+    route(page, 'study/c04-19?tab=recite')
+    rights = page.locator('.recitation-item[data-paragraph="3"] .word-token[data-word="light"]')
     assert rights.count() == 2
     for index, sense in [(0, 2), (1, 1)]:
         rights.nth(index).click()

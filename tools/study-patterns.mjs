@@ -1,5 +1,5 @@
 /**
- * Curated reusable spoken patterns for transfer practice.
+ * Source patterns and bilingual examples compiled into the chapter study points.
  */
 
 export const PATTERNS = [

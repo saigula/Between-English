@@ -725,11 +725,6 @@ blockquote.lesson-prose {
   padding-inline-start: 1.25rem;
 }
 
-.lesson-disclosure:not([open]) .recite-hide,
-.lesson-disclosure[open] .recite-show {
-  display: none;
-}
-
 .expression-list {
   margin: 0;
 }

@@ -19,11 +19,11 @@ domain → domain only
 - `app/word-controller.js` / `app/backup-controller.js`：分别负责查词弹窗/语境生词切换，以及 JSON 备份导入导出与覆盖确认。
 - `app/router.js`：纯 hash 路由解析，支持离线文件、前进后退、`library / listen / study / notebook / about` 主路由及历史路由兼容映射。
 - `app/shell.js`：顶部/底部导航、常驻迷你播放器、存储保护提示条、查词与备份确认对话框。
-- `domain/session.js`：状态结构、边界校验、旧版迁移、改版归档、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键与个人语境生词增删；`domain/library.js`：目录筛选与实际继续记录；`domain/study.js`：纯句子结构拆解、连读标注、金句筛选、可迁移句型与情景对话生成。
+- `domain/session.js`：状态结构、边界校验、旧版迁移、改版归档、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键与个人语境生词增删；`domain/library.js`：目录筛选与实际继续记录；`domain/study-guide.js`：核对要点原文与背诵范围。
 - `infrastructure/player.js`：唯一 `HTMLAudioElement` 实例；跨页保留播放，切篇暂停并保存，MediaSession 联动、片段循环与真实连续播放区间采样。
 - `infrastructure/storage.js` 管理 `localStorage`、写入冲突、配额失败与坏档保护。`infrastructure/practice-store.js` 读取历史造句并保存睡眠定时。`infrastructure/files.js` 导出备份文件。
 - `infrastructure/catalog.js`：目录、音频、主视觉的唯一接入点；按篇加载原文、时间轴、编辑语境注释与中文释义，按需加载离线词典，加载时严格校验 SHA-256 与结构边界。
-- `features/` 放置选篇、纯听、精学、笔记本与关于五个视图。`study` 组织要点、背诵、表达、笔记和生词。`notebook` 汇总收藏、标疑、生词、摘录及历史。功能模块由 `app` 组合。
+- `features/` 放置选篇、纯听、精学、笔记本与关于五个视图。`study` 组织要点、背诵、笔记和生词。旧表达链接进入要点，句式及例句随篇目构建。`notebook` 汇总收藏、标疑、生词、摘录及历史。功能模块由 `app` 组合。
 - `shared/ui.js` / `shared/english.js` / `shared/theme.js`：统一转义、时间格式、SVG 图标与通用控件、英文词 span 渲染及亮暗主题切换。
 - `styles/`：精简为 5 个样式文件——`tokens.css`（传统色与主题变量）、`layout.css`（基础与框架布局）、`views.css`（各功能视图样式）、`desktop.css`（桌面端适配）、`phone.css`（手机竖屏适配）。规范见 `docs/UI-SYSTEM.md`。
 

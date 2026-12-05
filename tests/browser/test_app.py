@@ -1,6 +1,6 @@
 """Regression for the shipped file, using an isolated browser with native storage."""
 from pathlib import Path
-import json, os, shutil
+import json, os, re, shutil
 from playwright.sync_api import sync_playwright
 
 R = Path(__file__).resolve().parents[2]
@@ -10,6 +10,7 @@ EDITORIAL = json.loads((R / 'data/learning-editorial.json').read_text())
 TIMINGS = json.loads((R / 'data/timings.json').read_text())
 DICTIONARY = json.loads((R / 'data/dictionary.json').read_text())
 MEANINGS = {c['id']: json.loads((R / f"data/meanings/{c['id']}.json").read_text())['paragraphs'] for c in CHAPTERS}
+WORD_COUNT = re.compile(r"[^\W_]+(?:(?:[’'‐‑-]|(?<=\d)[.,](?=\d))[^\W_]+)*")
 MAIN = 'c04-19'
 WORD = 'sun'
 LONG_WORD = 'sets'
@@ -67,7 +68,7 @@ with sync_playwright() as p:
     assert page.locator('.article-card').count() == 0
     route('library')
 
-    # Verify all 270 chapters: listen (audio + bilingual meanings) and study (all 5 tabs).
+    # Verify all 270 chapters: listen and all four study tabs.
     for n, c in enumerate(CHAPTERS, 1):
         route(f"listen/{c['id']}")
         page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.max) > 1')
@@ -87,32 +88,38 @@ with sync_playwright() as p:
         route(f"study/{c['id']}")
         if n == 1:
             page.screenshot(path=str(R / 'qa/screenshots/study-desktop.png'), full_page=True)
-        for tab in ('read', 'recite', 'transfer', 'notes', 'words'):
+        for tab in ('read', 'recite', 'notes', 'words'):
             page.locator(f'.study-tab[data-tab="{tab}"]').click()
             assert page.locator('#study-body').get_attribute('data-study-tab') == tab
             if tab == 'read':
-                expected = {'lighter': 8, 'layered': 12, 'challenging': 15}[c['difficulty']]
-                assert page.locator('.study-point').count() == expected, c['id']
-                assert '听辨与自查' not in page.locator('#study-body').inner_text()
+                minimum = {'lighter': 15, 'layered': 20, 'challenging': 25}[c['difficulty']]
+                assert page.locator('.study-point').count() >= minimum, c['id']
+                assert page.locator('#study-body h2').all_text_contents() == ['本篇要点']
             if tab == 'recite':
-                coverage = int(page.locator('.recitation-intro strong').inner_text().rstrip('%'))
-                assert 50 <= coverage <= 70, c['id']
-                assert page.locator('#recommended-paragraphs .recitation-card').count() > 0, c['id']
-                assert page.locator('#recommended-sentences .recitation-card').count() > 0, c['id']
-                assert page.locator('.recitation-full .recitation-passage').count() == len(c['paragraphs'])
-                assert page.locator('#recite-full-text').get_attribute('open') is None
+                excerpts = page.locator('.recitation-item').evaluate_all('rows => rows.map(el => ({paragraph: +el.dataset.paragraph, text: el.querySelector(".recitation-original").textContent}))')
+                indices = [ex['paragraph'] for ex in excerpts]
+                assert indices and indices == list(range(indices[0], indices[-1] + 1)), c['id']
+                assert [ex['text'] for ex in excerpts] == [c['paragraphs'][p] for p in indices], c['id']
+                total = sum(len(WORD_COUNT.findall(text)) for text in c['paragraphs'])
+                covered = sum(len(WORD_COUNT.findall(ex['text'])) for ex in excerpts)
+                assert total * 50 <= covered * 100 <= total * 70, c['id']
+                assert page.locator('#study-body details').count() == 0
+                if n <= 3 or n == len(CHAPTERS):
+                    page.get_by_role('button', name='中英对照', exact=True).click()
+                    assert page.locator('.recitation-translation:visible').all_text_contents() == [MEANINGS[c['id']][p] for p in indices]
+                    page.get_by_role('button', name='英文', exact=True).click()
             study_tabs_checked += 1
 
     # Vocabulary, word lookup, and removal on c04-19.
     route(f'study/{MAIN}?tab=read')
-    page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
+    page.locator(f'.study-point details[open] .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .word-dictionary')
     word_dialog(WORD)
     page.locator('#word-content .sense-choice').first.click()
     page.wait_for_function('() => JSON.parse(localStorage.between_listening_v2).wordContexts.length === 1')
     page.get_by_role('button', name='关闭释义', exact=True).click()
-    page.locator(f'.commentary-prose .word-token[data-word="{LONG_WORD}"]').first.click()
+    page.locator(f'.study-point details[open] .word-token[data-word="{LONG_WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.wait_for_selector('#word-content .word-dictionary')
     word_dialog(LONG_WORD)
@@ -152,7 +159,7 @@ with sync_playwright() as p:
 
     # Remove saved word and verify gloss is gone.
     route(f'study/{MAIN}?tab=read')
-    page.locator(f'.commentary-prose .word-token[data-word="{WORD}"]').first.click()
+    page.locator(f'.study-point details[open] .word-token[data-word="{WORD}"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
     page.locator('.word-actions button').click()
     page.get_by_role('button', name='关闭释义', exact=True).click()
@@ -214,4 +221,4 @@ with sync_playwright() as p:
         'humanListeningApproved': False
     }, indent=2) + '\n')
     browser.close()
-print(f'PASS: {len(CHAPTERS)} chapters verified across listen & 5 study tabs, {meaning_paragraphs} meanings, {synced_paragraphs} synced paragraphs, protected imports, offline and responsive checks.')
+print(f'PASS: {len(CHAPTERS)} chapters verified across listen & 4 study tabs, {meaning_paragraphs} meanings, {synced_paragraphs} synced paragraphs, protected imports, offline and responsive checks.')

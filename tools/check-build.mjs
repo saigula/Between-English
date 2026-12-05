@@ -7,6 +7,7 @@ import {
   validRecitation,
   validStudyPoints,
 } from "../src/domain/study-guide.js";
+import { PATTERNS } from "./study-patterns.mjs";
 import { validateChapterWordTimings } from "../src/domain/word-timings.js";
 
 const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
@@ -78,22 +79,24 @@ for (const [i, chapter] of chapters.entries()) {
   const payload = load(manifest.chapters[chapter.id]);
   const guide = payload.learning.guide;
   const timing = timings[chapter.id];
-  assert.equal(new Set(guide.focus).size, 2);
+  const meanings = json(`data/meanings/${chapter.id}.json`).paragraphs;
   assert(
-    guide.focus.every((paragraph) => timings[chapter.id].paragraphs[paragraph]),
-  );
-  assert.equal(guide.focus[0], editorial[chapter.id].passages[0].paragraph);
-  assert(
-    guide.expressions.length &&
-      guide.expressions.every(
-        ({ paragraph, quote, meaning }) =>
-          paragraphs[paragraph]?.includes(quote) && meaning.trim(),
-      ),
-  );
-  assert(
-    validStudyPoints(guide.points, paragraphs, chapter.difficulty),
+    validStudyPoints(guide.points, paragraphs, meanings, chapter.difficulty),
     `${chapter.id}: invalid study points`,
   );
+  for (const point of guide.points.filter((item) => item.transfer)) {
+    assert(
+      PATTERNS.some(
+        (pattern) =>
+          pattern.regex.test(point.example) &&
+          pattern.examples.some(
+            ({ en, zh }) =>
+              en === point.transfer.en && zh === point.transfer.zh,
+          ),
+      ),
+      `${chapter.id}: example outside the original teaching material`,
+    );
+  }
   const closeReadings = guide.points.filter((item) => item.kind === "close");
   assert.equal(closeReadings.length, (detailedStudy[chapter.id] || []).length);
   for (const note of detailedStudy[chapter.id] || []) {
@@ -130,7 +133,7 @@ for (const [i, chapter] of chapters.entries()) {
   assert.deepEqual(payload, {
     id: chapter.id,
     paragraphs,
-    meanings: json(`data/meanings/${chapter.id}.json`).paragraphs,
+    meanings,
     meaningSource: {
       kind: "project-paragraph-meaning",
       textSha256: timings[chapter.id].textSha256,

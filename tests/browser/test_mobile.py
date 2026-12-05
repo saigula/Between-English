@@ -13,7 +13,7 @@ CHAPTER = "c04-19"
 KEY = "between_listening_v2"
 ARCHIVE = "between_listening_v2_before_270"
 PHONE_SIZES = ((320, 568), (375, 667), (390, 844), (430, 932), (667, 375), (852, 393))
-STUDY_TABS = ("read", "recite", "transfer", "notes", "words")
+STUDY_TABS = ("read", "recite", "notes", "words")
 CHAPTERS = json.loads((ROOT / "data/chapters.json").read_text())
 TIMINGS = json.loads((ROOT / "data/timings.json").read_text())
 
@@ -88,7 +88,7 @@ def mobile_text_selection(page):
     cdp = page.context.new_cdp_session(page)
     for path, target in [
         ("library", "#catalog-heading"),
-        (f"study/{CHAPTER}?tab=read", ".study-original .commentary-prose"),
+        (f"study/{CHAPTER}?tab=read", ".study-point details[open] .study-quote"),
         ("notebook?view=words", "#notebook-heading"),
         ("about", ".about-grid h2"),
     ]:
@@ -275,31 +275,23 @@ def phone_interactions(page):
     expect(page.locator("#study-play")).to_have_attribute("data-state", "playing")
     page.locator("#study-play").tap()
     page.locator('.study-tab[data-tab="read"]').tap()
-    expect(page.locator(".study-original h2")).to_have_text("第 1 段原文")
-    word = page.locator('.commentary-prose .word-token[data-word="sun"]').first
+    expect(page.locator("#study-points-heading")).to_have_text("本篇要点")
+    word = page.locator('.study-point details[open] .word-token[data-word="sun"]').first
     word.tap()
     expect(page.locator("#word-dialog")).to_be_visible()
     page.get_by_role("button", name="加入生词本", exact=True).tap()
     expect(page.get_by_role("button", name="移出生词本", exact=True)).to_be_visible()
     page.get_by_role("button", name="关闭释义").tap()
 
-    page.locator('.study-original [data-kind="paragraph"]').tap()
     page.locator('.study-tab[data-tab="recite"]').tap()
     assert page.locator('#study-body [data-action="record-start"]').count() == 0
-    full = page.locator("#recite-full-text")
-    full.locator(":scope > summary").tap()
-    full.locator("#recite-full-0 summary").tap()
-    full.locator('#recite-full-0 [data-kind="sentence"]').first.tap()
-    page.locator("#recite-my-saves > summary").tap()
-    expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_hidden()
-    page.locator("#recite-saved-sentence-0 summary").tap()
-    expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_visible()
-    expect(page.locator("#recite-saved-paragraph-0")).to_be_visible()
-
-    page.locator('.study-tab[data-tab="transfer"]').tap()
-    page.locator("#study-dialogue summary").tap()
-    expect(page.locator("#study-dialogue dt").first).to_be_visible()
-    expect(page.locator("#transfer-form")).to_have_count(0)
+    expect(page.locator(".recitation-original").first).to_be_visible()
+    expect(page.locator(".recitation-translation").first).to_be_hidden()
+    page.get_by_role("button", name="中英对照", exact=True).tap()
+    expect(page.locator(".recitation-translation").first).to_be_visible()
+    first_bookmark = page.locator(".recitation-bookmark").first
+    first_bookmark.tap()
+    expect(first_bookmark).to_have_attribute("aria-pressed", "true")
 
     page.locator('.study-tab[data-tab="notes"]').tap()
     text = "手机布局回归测试"
@@ -322,8 +314,7 @@ def phone_interactions(page):
     page.get_by_role("button", name="撤销").tap()
     expect(card.get_by_role("heading", name="sun")).to_be_visible()
     page.locator('.study-tab[data-tab="recite"]').tap()
-    page.locator("#recite-my-saves > summary").tap()
-    expect(page.locator("#recite-saved-sentence-0")).to_be_visible()
+    expect(first_bookmark).to_have_attribute("aria-pressed", "true")
     open_route(page, "notebook?view=notes")
     expect(page.locator(".note-card")).to_contain_text(text)
     open_route(page, "notebook?view=words")
@@ -425,7 +416,7 @@ def desktop_layout(page, width):
 
     open_route(page, f"study/{CHAPTER}")
     expect(page.locator(".study-rail")).to_be_visible()
-    expect(page.locator(".study-tab")).to_have_count(5)
+    expect(page.locator(".study-tab")).to_have_count(4)
     no_horizontal_scroll(page)
     open_route(page, "notebook")
     expect(page.locator(".notebook-empty")).to_be_visible()

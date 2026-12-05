@@ -41,7 +41,11 @@ import {
   createSubtitlePlayback,
 } from "../features/listen/subtitles.js";
 import { bindBlindHold } from "../features/listen/hold-to-reveal.js";
-import { studyView, updateStudyPlayback } from "../features/study/views.js";
+import {
+  studyView,
+  updateRecitationLanguage,
+  updateStudyPlayback,
+} from "../features/study/views.js";
 import { notebookView } from "../features/notebook/views.js";
 import { aboutView } from "../features/about/views.js";
 import { shell } from "./shell.js";
@@ -83,6 +87,7 @@ export async function bootstrap() {
     tab: "read",
     sourceParagraph: null,
     chapterId: null,
+    reciteLanguage: "en",
   };
 
   const backdropPaths = {
@@ -394,7 +399,12 @@ export async function bootstrap() {
       window.scrollTo(0, 0);
       const stream = $("listen-stream");
       if (stream) alignCurrentSubtitle(stream);
-      if (hadRoute) main.querySelector("h1")?.focus({ preventScroll: true });
+      const point = main.querySelector(
+        ".study-point details[data-target] > summary",
+      );
+      point?.scrollIntoView({ block: "nearest" });
+      if (hadRoute)
+        (point || main.querySelector("h1"))?.focus({ preventScroll: true });
     }
     if (route.name === "study" && playback?.chapter?.id === chapter?.id) {
       updateStudyPlayback(main, playback);
@@ -465,9 +475,10 @@ export async function bootstrap() {
           }
           if (route.tab) studyOpts.tab = route.tab;
           const paragraph = route.paragraph ?? route.passage;
-          if (paragraph !== null && paragraph < chapter.paragraphCount) {
-            studyOpts.sourceParagraph = paragraph;
-          }
+          studyOpts.sourceParagraph =
+            paragraph !== null && paragraph < chapter.paragraphCount
+              ? paragraph
+              : null;
         }
         save();
         if (playback?.chapter?.id !== chapter.id) {
@@ -652,6 +663,12 @@ export async function bootstrap() {
       refreshVocabulary();
       return;
     }
+    if (act === "recite-language") {
+      studyOpts.reciteLanguage =
+        actEl.dataset.language === "bilingual" ? "bilingual" : "en";
+      updateRecitationLanguage($("study-body"), studyOpts.reciteLanguage);
+      return;
+    }
     if (act === "toggle-favorite") {
       const id = actEl.dataset.chapter;
       if (!catalog.some((entry) => entry.id === id)) return;
@@ -721,22 +738,6 @@ export async function bootstrap() {
       } else notify("背诵收藏保存失败");
       return;
     }
-    if (act === "play-study-paragraph") {
-      if (actEl.getAttribute("aria-pressed") === "true") player.pause();
-      else
-        player.playRange(
-          Number(actEl.dataset.start),
-          Number(actEl.dataset.end),
-        );
-      return;
-    }
-    if (act === "play-range") {
-      const start = Number(actEl.dataset.start);
-      const end = Number(actEl.dataset.end);
-      await player.whenReady().catch(() => {});
-      player.playRange(start, end);
-      return;
-    }
     if (act === "review-range") {
       const cid = actEl.dataset.chapter;
       const request = navId;
@@ -776,12 +777,6 @@ export async function bootstrap() {
       player.load(loaded, firstMarked.m.start);
       await player.whenReady().catch(() => {});
       player.playRange(firstMarked.m.start, firstMarked.m.end);
-      return;
-    }
-    if (act === "collect" && chapter) {
-      toggleClip(state, chapter.id, Number(actEl.dataset.paragraph));
-      save();
-      renderCurrent();
       return;
     }
     if (act === "remove-clip") {
@@ -885,10 +880,6 @@ export async function bootstrap() {
     if (e.target.id === "listen-sleep") {
       const minutes = Number(e.target.value);
       if (SLEEP_MINUTES.includes(minutes)) setSleep(minutes);
-      return;
-    }
-    if (e.target.id === "study-paragraph" && chapter) {
-      location.hash = `#/study/${chapter.id}?tab=read&paragraph=${Number(e.target.value)}`;
       return;
     }
     if (e.target.id === "library-page") {

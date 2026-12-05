@@ -1,4 +1,4 @@
-"""Verify the commentary layout, theme overrides, and native word highlighting."""
+"""Verify the study sheets, theme overrides, and native word highlighting."""
 
 import json
 import os
@@ -23,9 +23,8 @@ ROUTES = {
     "library": "library",
     "board": "library?collection=c04&page=2",
     "listen": LISTEN,
-    "study": READ,
+    "study": f"study/{CHAPTER}?tab=read",
     "recite": f"study/{CHAPTER}?tab=recite",
-    "transfer": f"study/{CHAPTER}?tab=transfer",
     "notes": f"study/{CHAPTER}?tab=notes",
     "words": f"study/{CHAPTER}?tab=words",
     "notebook": "notebook",
@@ -54,38 +53,22 @@ def commentary(page, width):
     assert max(tab_positions) - min(tab_positions) < 2, tab_positions
     assert tabs.evaluate("""(el) => el.getBoundingClientRect().bottom
         <= document.querySelector('#study-body').getBoundingClientRect().top + 1""")
-    passage = EDITORIAL["passages"][0]
-    expect(body.locator(".study-chapter-intro > h2")).to_have_text("篇章脉络")
-    expect(body.locator(".study-original > h2")).to_have_text("第 1 段原文")
+    expect(tabs.locator("button")).to_have_count(4)
+    expect(body.locator("h2")).to_have_count(1)
     expect(body.locator("#study-points-heading")).to_have_text("本篇要点")
-    expect(body.locator(".study-point")).to_have_count(12)
-    assert "听辨与自查" not in body.inner_text()
-    expect(body.get_by_text(passage["objective"], exact=True)).to_be_visible()
-    expect(body.locator("#reading-meaning")).not_to_have_attribute("open", "")
-    assert body.locator(".commentary-prose .hl").count() >= len(passage["phrases"])
-    spread = body.locator(".study-guide")
-    prose, note = spread.evaluate("""(el) => [".study-original", ".study-usage"]
-        .map(selector => el.querySelector(selector).getBoundingClientRect().toJSON())""")
-    if width >= 1000:
-        assert abs(prose["y"] - note["y"]) < 2 and note["x"] > prose["x"], (prose, note)
-    else:
-        assert note["y"] >= prose["y"] + prose["height"], (prose, note)
-
-    nav = body.locator('nav[aria-label="重点段"]')
-    expect(nav.locator("a")).to_have_count(2)
-    expect(nav.locator('[aria-current="page"]')).to_have_text("第 1 段")
-    transport = page.locator(".reading-transport")
-    expect(transport.locator(".primary")).to_have_count(1)
-    expect(transport.get_by_role("link", name="下一个重点段")).to_be_visible()
+    expect(body.locator(".study-point")).to_have_count(20)
+    assert body.locator(".study-guide").evaluate("el => el.getBoundingClientRect().width") <= min(width, 52 * 16)
+    assert body.locator(".study-point-number").all_text_contents() == [f"{index:02}" for index in range(1, 21)]
+    transport = page.locator(".study-transport")
+    expect(transport.locator("#study-play")).to_be_visible()
     explanation = body.locator('.study-point[data-kind="close"]')
     expect(explanation.locator("blockquote")).to_be_hidden()
     explanation.locator("summary").click()
     expect(explanation.get_by_text("主句 The sun goes down slowly", exact=False)).to_be_visible()
     expect(explanation.locator("blockquote .hl")).to_have_text("sliding along the edge of the sky rather than dropping out of it")
-    body.locator("#reading-meaning summary").click()
-    expect(body.locator("#reading-meaning p")).to_have_text(MEANING[0])
+    expect(explanation.locator(".point-transfer")).to_contain_text("迁移例句")
     layout = body.evaluate("""async (el) => {
-        const dock = document.querySelector('.reading-transport');
+        const dock = document.querySelector('.study-transport');
         const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
         await nextFrame();
         const before = dock.getBoundingClientRect().top;
@@ -103,15 +86,23 @@ def commentary(page, width):
     assert layout["bodyBottom"] <= layout["after"] + 1, layout
     assert layout["dockBottom"] <= layout["viewport"] + 1, layout
 
-    second_paragraph = body.locator('.study-point[data-paragraph="1"]').first
-    second_paragraph.locator("summary").click()
-    second_paragraph.get_by_role("link", name="读第 2 段").click()
-    expect(body.locator(".study-original h2")).to_have_text("第 2 段原文")
-    expect(body.locator(".commentary-prose").first).to_be_visible()
+    route(page, f"study/{CHAPTER}?tab=read&paragraph=1")
+    expect(body.locator('.study-point[data-paragraph="1"] details[data-target]')).to_have_attribute("open", "")
 
     route(page, f"study/{CHAPTER}?tab=recite")
-    expect(page.locator('[id^="recite-paragraph-"] .lesson-prose').first).to_be_hidden()
-    expect(page.locator(".recitation-intro strong")).to_have_text("60%")
+    expect(body.locator("h2")).to_have_text("推荐背诵")
+    expect(body.locator("details")).to_have_count(0)
+    expect(body.locator(".recitation-original").first).to_be_visible()
+    expect(body.locator(".recitation-translation").first).to_be_hidden()
+    body.locator(".recitation-original").first.evaluate("el => el.dataset.sentenceRendered = 'yes'")
+    body.evaluate("el => el.scrollTop = el.scrollHeight / 3")
+    page.get_by_role("button", name="中英对照", exact=True).click()
+    expect(body.locator(".recitation-original").first).to_have_attribute("data-sentence-rendered", "yes")
+    assert body.evaluate("el => el.scrollTop") > 0
+    first = int(body.locator(".recitation-item").first.get_attribute("data-paragraph"))
+    expect(body.locator(".recitation-translation").first).to_have_text(MEANING[first])
+    expect(body.locator(".recitation-translation").first).to_be_visible()
+    body.evaluate("el => el.scrollTop = 0")
 
 
 def word_playback(page, setting_screenshot):
@@ -228,7 +219,7 @@ def special_preferences(browser):
           && s.getPropertyValue('--muted').trim() === s.getPropertyValue('--ink-2').trim();
     }""")
     page.emulate_media(forced_colors="active", reduced_motion="reduce")
-    focus_links = page.locator(".study-guide-nav nav a")
+    focus_links = page.locator(".study-point summary")
     focus_links.first.focus()
     page.keyboard.press("Tab")
     focused = focus_links.nth(1)
@@ -262,11 +253,12 @@ with sync_playwright() as playwright:
                 assert page.locator("#main").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
                 screenshot(page, f"{form}-{theme}-{name}")
             commentary(page, width)
+            screenshot(page, f"{form}-{theme}-recite-bilingual")
             word_playback(page, f"{form}-{theme}-playback-settings")
             packaged_word_clock(page)
             screenshot(page, f"{form}-{theme}-word-highlight")
             assert not errors, errors
             context.close()
-            print(f"{form}/{theme}: {len(ROUTES) + 2} screenshots and UI checks passed", flush=True)
+            print(f"{form}/{theme}: {len(ROUTES) + 3} screenshots and UI checks passed", flush=True)
     special_preferences(browser)
     browser.close()

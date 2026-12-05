@@ -1,12 +1,6 @@
 import { TOPICS } from "../domain/library.js";
 
-const VALID_STUDY_TABS = new Set([
-  "read",
-  "recite",
-  "transfer",
-  "notes",
-  "words",
-]);
+const VALID_STUDY_TABS = new Set(["read", "recite", "notes", "words"]);
 
 export function parseRoute(hash, catalog) {
   const [path, query = ""] = hash.replace(/^#\/?/, "").split("?");
@@ -88,8 +82,11 @@ export function parseRoute(hash, catalog) {
     const paragraph = readIndex("paragraph");
     const passage = readIndex("passage");
     const raw = params.get("tab");
-    const rawTab =
-      raw === "dialogue" ? "transfer" : raw === "retell" ? "recite" : raw;
+    const rawTab = ["transfer", "dialogue"].includes(raw)
+      ? "read"
+      : raw === "retell"
+        ? "recite"
+        : raw;
     const stage = params.get("stage");
     const tab = VALID_STUDY_TABS.has(rawTab)
       ? rawTab
