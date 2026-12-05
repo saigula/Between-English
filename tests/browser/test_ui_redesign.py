@@ -55,37 +55,33 @@ def commentary(page, width):
     assert tabs.evaluate("""(el) => el.getBoundingClientRect().bottom
         <= document.querySelector('#study-body').getBoundingClientRect().top + 1""")
     passage = EDITORIAL["passages"][0]
-    expect(body.locator(".passage-overview h2")).to_have_text(passage["title"])
-    assert body.locator(".passage-overview li").all_text_contents() == [
-        step.strip() for step in passage["structure"].split("→")
-    ]
+    expect(body.locator(".study-chapter-intro > h2")).to_have_text("篇章脉络")
+    expect(body.locator(".study-original > h2")).to_have_text("第 1 段原文")
+    expect(body.locator("#study-points-heading")).to_have_text("本篇要点")
+    expect(body.locator(".study-point")).to_have_count(12)
+    assert "听辨与自查" not in body.inner_text()
     expect(body.get_by_text(passage["objective"], exact=True)).to_be_visible()
-    expect(body.get_by_text(passage["rationale"], exact=True)).to_be_visible()
-    expect(body.locator(".reading-question h3")).to_have_text(passage["question"]["prompt"])
-    expect(body.locator("#reading-answer")).not_to_have_attribute("open", "")
     expect(body.locator("#reading-meaning")).not_to_have_attribute("open", "")
-    expect(body.locator("#reading-answer ul")).to_be_hidden()
-    for kind in ("词语语境", "短语", "听"):
-        assert body.locator(".margin-note").get_by_text(kind, exact=True).count() > 0
     assert body.locator(".commentary-prose .hl").count() >= len(passage["phrases"])
-    row = body.locator(".commentary-row").filter(has=page.locator(".commentary-notes")).first
-    prose, note = row.evaluate("""(el) => [".commentary-prose", ".commentary-notes"]
+    spread = body.locator(".study-guide")
+    prose, note = spread.evaluate("""(el) => [".study-original", ".study-usage"]
         .map(selector => el.querySelector(selector).getBoundingClientRect().toJSON())""")
     if width >= 1000:
         assert abs(prose["y"] - note["y"]) < 2 and note["x"] > prose["x"], (prose, note)
     else:
         assert note["y"] >= prose["y"] + prose["height"], (prose, note)
 
-    nav = body.locator(".paragraph-nav")
-    expect(nav.locator(":scope > *")).to_have_count(20)
-    expect(nav.locator('[aria-current="page"]')).to_have_attribute("aria-label", "第 1 段，有词语语境")
+    nav = body.locator('nav[aria-label="重点段"]')
+    expect(nav.locator("a")).to_have_count(2)
+    expect(nav.locator('[aria-current="page"]')).to_have_text("第 1 段")
     transport = page.locator(".reading-transport")
     expect(transport.locator(".primary")).to_have_count(1)
-    expect(transport.get_by_text(passage["output"]["prompt"], exact=True)).to_be_visible()
-    expect(transport.get_by_text(passage["output"]["purpose"], exact=True)).to_be_visible()
-    body.locator("#reading-answer summary").click()
-    expect(body.locator("#reading-answer p")).to_have_text(passage["question"]["answer"])
-    assert body.locator("#reading-answer li").all_text_contents() == passage["question"]["evidence"]
+    expect(transport.get_by_role("link", name="下一个重点段")).to_be_visible()
+    explanation = body.locator('.study-point[data-kind="close"]')
+    expect(explanation.locator("blockquote")).to_be_hidden()
+    explanation.locator("summary").click()
+    expect(explanation.get_by_text("主句 The sun goes down slowly", exact=False)).to_be_visible()
+    expect(explanation.locator("blockquote .hl")).to_have_text("sliding along the edge of the sky rather than dropping out of it")
     body.locator("#reading-meaning summary").click()
     expect(body.locator("#reading-meaning p")).to_have_text(MEANING[0])
     layout = body.evaluate("""async (el) => {
@@ -107,19 +103,15 @@ def commentary(page, width):
     assert layout["bodyBottom"] <= layout["after"] + 1, layout
     assert layout["dockBottom"] <= layout["viewport"] + 1, layout
 
-    nav.locator('a[href$="paragraph=1"]').click()
-    expect(nav.locator('[aria-current="page"]')).to_have_attribute("href", f"#/study/{CHAPTER}?tab=read&paragraph=1")
-    expect(body.locator(".passage-overview, .reading-question, .reading-output")).to_have_count(0)
+    second_paragraph = body.locator('.study-point[data-paragraph="1"]').first
+    second_paragraph.locator("summary").click()
+    second_paragraph.get_by_role("link", name="读第 2 段").click()
+    expect(body.locator(".study-original h2")).to_have_text("第 2 段原文")
     expect(body.locator(".commentary-prose").first).to_be_visible()
-    assert body.locator(".margin-note-heading strong").all_text_contents() == [
-        "词语语境"
-    ] * body.locator(".margin-note").count()
-    assert body.locator(".study-preview").first.locator(".preview-copy").evaluate(
-        "(el) => getComputedStyle(el).maskImage !== 'none'"
-    )
 
     route(page, f"study/{CHAPTER}?tab=recite")
     expect(page.locator('[id^="recite-paragraph-"] .lesson-prose').first).to_be_hidden()
+    expect(page.locator(".recitation-intro strong")).to_have_text("60%")
 
 
 def word_playback(page, setting_screenshot):
@@ -220,12 +212,12 @@ def special_preferences(browser):
     assert page.locator('meta[name="theme-color"]').count() == 2
     assert sorted(page.locator('meta[name="theme-color"]').evaluate_all(
         "(tags) => tags.map(tag => tag.content.toLowerCase())"
-    )) == ["#1b1814", "#f4eee1"]
+    )) == ["#141c28", "#f2efe7"]
     page.locator("#theme-toggle").click()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     assert page.locator("html").evaluate("(el) => getComputedStyle(el).colorScheme") == "dark"
     route(page, "library")
-    expect(page.locator("#main h1")).to_have_css("color", "rgb(241, 231, 214)")
+    expect(page.locator("#main h1")).to_have_css("color", "rgb(243, 238, 229)")
     page.reload()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     route(page, READ)
@@ -236,9 +228,10 @@ def special_preferences(browser):
           && s.getPropertyValue('--muted').trim() === s.getPropertyValue('--ink-2').trim();
     }""")
     page.emulate_media(forced_colors="active", reduced_motion="reduce")
-    page.locator(".paragraph-cell").first.focus()
+    focus_links = page.locator(".study-guide-nav nav a")
+    focus_links.first.focus()
     page.keyboard.press("Tab")
-    focused = page.locator(".paragraph-cell").nth(1)
+    focused = focus_links.nth(1)
     expect(focused).to_be_focused()
     expect(focused).to_have_css("outline-width", "2px")
     expect(focused).to_have_css("outline-style", "solid")

@@ -21,7 +21,7 @@ export function aboutView({ catalog, scene = "" }) {
 
       <section class="catalog-panel paper-panel">
         <h2>本机数据主权与备份</h2>
-        <p class="fine">学习记录保存在当前设备。可导出 JSON 备份，背诵录音可在「背诵 → 我的录音」里单独下载。</p>
+        <p class="fine">篇目收藏、背诵收藏、生词与学习记录保存在当前设备。可导出 JSON 备份。</p>
         <div class="article-actions">
           ${action("export", "导出记录备份 ↓", "", "pill-btn primary")}
           ${action("import", "导入恢复备份 ↑", "", "pill-btn")}

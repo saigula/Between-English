@@ -55,7 +55,7 @@ export function shell(backdrops, theme) {
       </div>
     </div>
 
-    <div class="toast" id="toast" role="status" hidden></div>
+    <div class="toast" id="toast" hidden></div>
     <dialog id="word-dialog" aria-labelledby="word-title">
       <form method="dialog" class="word-close">
         <button class="icon-btn" aria-label="关闭释义" autofocus>${icon("close")}</button>

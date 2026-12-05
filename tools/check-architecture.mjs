@@ -302,6 +302,12 @@ function luminance(color) {
 
 let weakestText = Infinity;
 let weakestBorder = Infinity;
+const viewStyles = fs.readFileSync("src/styles/views.css", "utf8");
+const boardStyles = new Map(
+  declarations(viewStyles.match(/\.board-choice\s*\{([^}]+)\}/)[1]).filter(
+    ([key]) => key.startsWith("--board-"),
+  ),
+);
 for (const [scheme, mode] of ["light", "dark"].entries()) {
   function contrast(foreground, background, threshold, tokens = palette) {
     const get = (token) => luminance(rgbFor(`var(${token})`, tokens, scheme));
@@ -318,8 +324,13 @@ for (const [scheme, mode] of ["light", "dark"].entries()) {
   for (const surface of [
     "--paper",
     "--panel",
+    "--chrome",
+    "--index-paper",
     "--paper-shade",
     "--seal-wash",
+    "--difficulty-lighter",
+    "--difficulty-layered",
+    "--difficulty-challenging",
   ]) {
     for (const foreground of ["--ink", "--ink-2", "--muted", "--seal"])
       contrast(foreground, surface, 4.5);
@@ -328,11 +339,31 @@ for (const [scheme, mode] of ["light", "dark"].entries()) {
   }
   for (const seal of ["--seal", "--seal-hover"])
     contrast("--on-seal", seal, 4.5);
+  for (const surface of ["--panel", "--index-paper"])
+    contrast("--index-ink", surface, 4.5);
   contrast("--paper", "--ink", 4.5);
   for (const tone of ["--tone-dianlan", "--tone-yanzhi"]) {
     const tokens = new Map([...palette, ...tones, ["--c", `var(${tone})`]]);
     contrast("--on-tone", "--tone-fill", 4.5, tokens);
     contrast("--tone-fill", "--panel", 3, tokens);
+  }
+  const boardColors = [
+    "--tone-dianlan",
+    "--tone-yanzhi",
+    ...[...palette.keys()].filter((key) => key.startsWith("--board-")),
+  ];
+  for (const pigment of boardColors) {
+    const tokens = new Map([
+      ...palette,
+      ...boardStyles,
+      ["--board-pigment", `var(${pigment})`],
+    ]);
+    for (const surface of ["--board-wash", "--board-active-wash"]) {
+      contrast("--ink", surface, 4.5, tokens);
+      contrast("--muted", surface, 4.5, tokens);
+    }
+    contrast("--line-strong", "--board-wash", 3, tokens);
+    contrast("--seal", "--board-active-wash", 3, tokens);
   }
 }
 

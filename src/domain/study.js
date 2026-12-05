@@ -279,9 +279,8 @@ export function selectGoldenSentences(chapter, limit = 4) {
   return picked.sort((a, b) => a.sentenceIndex - b.sentenceIndex);
 }
 
-export function extractTransferPatterns(chapter) {
-  const sentences = chapter?.timing?.sentences || [];
-  const matched = PATTERNS.flatMap((p) => {
+function matchedPatterns(sentences) {
+  return PATTERNS.flatMap((p) => {
     const source = sentences.find((s) => p.regex.test(s.text));
     if (!source) return [];
     return [
@@ -296,6 +295,11 @@ export function extractTransferPatterns(chapter) {
       },
     ];
   });
+}
+
+export function extractTransferPatterns(chapter) {
+  const sentences = chapter?.timing?.sentences || [];
+  const matched = matchedPatterns(sentences);
   const lesson = chapter?.learning?.passages?.[0];
   const phrases = (lesson?.phrases || []).filter(
     (p) => p.meaning !== "开篇核心表达",

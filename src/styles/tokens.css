@@ -16,25 +16,38 @@
 
 :root {
   color-scheme: light dark;
-  --paper: light-dark(#f4eee1, #1b1814);
-  --panel: light-dark(#fbf7ee, #25201a);
-  --ink: light-dark(#2b2620, #f1e7d6);
-  --ink-2: light-dark(#4f473c, #cfc3ad);
-  --muted: light-dark(#655a4c, #b9ab93);
-  --line: light-dark(#ded2bc, #3a332a);
-  --line-strong: light-dark(#857760, #8c7e68);
-  --seal: light-dark(#983028, #efa894);
-  --on-seal: light-dark(#fff8ed, #1b1814);
+  --paper: light-dark(#f2efe7, #141c28);
+  --panel: light-dark(#fffbf3, #202b3a);
+  --chrome: light-dark(#eaece3, #1a2330);
+  --ink: light-dark(#202e2c, #f3eee5);
+  --ink-2: light-dark(#414f4c, #d2dce5);
+  --muted: light-dark(#565c56, #b4c4d6);
+  --line: light-dark(#dcd3c1, #3d4c62);
+  --line-strong: light-dark(#756b5b, #96a8bd);
+  --seal: light-dark(#9e332b, #ffb9a6);
+  --on-seal: light-dark(#fffbf3, #252036);
+  --index-paper: light-dark(#e7efe8, #293a4d);
+  --index-ink: light-dark(#35645d, #a3d7d4);
 
   --paper-shade: color-mix(in srgb, var(--paper), var(--line) 16%);
   --seal-wash: color-mix(in srgb, var(--panel), var(--seal) 8%);
   --seal-hover: color-mix(in srgb, var(--seal), var(--ink) 12%);
   --tone-dianlan: #465c76;
   --tone-yanzhi: #823b53;
+  --board-jade: light-dark(#397454, #94c7a5);
+  --board-aqua: light-dark(#357177, #8fc3c5);
+  --board-ochre: light-dark(#895b32, #d9a979);
+  --board-olive: light-dark(#79641f, #d9c47f);
+  --board-smoke: light-dark(#58668d, #a7b4dd);
+  --board-violet: light-dark(#714f84, #c5a3d4);
+  --board-clay: light-dark(#944f42, #db9e8c);
+  --difficulty-lighter: light-dark(#e9f2e9, #233935);
+  --difficulty-layered: light-dark(#f7ebd4, #3a322e);
+  --difficulty-challenging: light-dark(#f4e6ec, #3f3044);
   --tone-lightener: #fff8ed;
   --on-tone: light-dark(var(--tone-lightener), var(--paper));
-  --shadow: 0 8px 24px light-dark(#2b262014, #00000033);
-  --scrim: #1b181480;
+  --shadow: 0 8px 24px light-dark(#23343114, #0c12213d);
+  --scrim: #10192986;
 
   --fs-0: 0.8125rem;
   --fs-1: 0.9375rem;
@@ -104,6 +117,7 @@
   :root {
     --paper: Canvas;
     --panel: Canvas;
+    --chrome: Canvas;
     --ink: CanvasText;
     --ink-2: CanvasText;
     --muted: CanvasText;
@@ -111,6 +125,8 @@
     --line-strong: ButtonText;
     --seal: LinkText;
     --on-seal: HighlightText;
+    --index-paper: Canvas;
+    --index-ink: CanvasText;
     --paper-shade: Canvas;
     --seal-wash: Canvas;
     --seal-hover: Highlight;

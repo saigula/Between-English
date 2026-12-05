@@ -19,7 +19,6 @@
   .sentence-stream,
   .study-body,
   .board-picker,
-  .paragraph-nav,
   dialog {
     touch-action: pan-x pan-y;
   }
@@ -348,7 +347,6 @@
 
   .search-box,
   .filter-select,
-  .transfer-form input,
   .ui-input {
     font-size: var(--fs-1);
   }
@@ -379,8 +377,8 @@
 
   .article-card .article-actions {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+    gap: var(--space-1);
   }
 
   .article-card .pill-btn {
@@ -395,19 +393,6 @@
     font-size: var(--fs-0);
   }
 
-  .notebook-tabs {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .notebook-tabs a {
-    justify-content: center;
-    white-space: normal;
-    font-size: var(--fs-0);
-    text-align: center;
-  }
-
-  .notebook-grid,
   .about-grid {
     grid-template-columns: 1fr;
   }
@@ -509,16 +494,6 @@
   .sent-en {
     font-size: var(--fs-2);
     line-height: 1.52;
-  }
-
-  .sentence-stream,
-  .word-token,
-  .commentary-prose,
-  .lesson-prose,
-  #word-dialog {
-    -webkit-touch-callout: none;
-    -webkit-user-select: none;
-    user-select: none;
   }
 
   .word-token {
@@ -627,6 +602,20 @@
     width: min(100%, 30rem);
     padding: var(--space-5) var(--gutter-right)
       calc(var(--space-5) + var(--safe-bottom)) var(--gutter-left);
+  }
+}
+
+@media (any-pointer: coarse) {
+  #app {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  #app :is(input, textarea, [contenteditable="true"]) {
+    -webkit-touch-callout: default;
+    -webkit-user-select: text;
+    user-select: text;
   }
 }
 

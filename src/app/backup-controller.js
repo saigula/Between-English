@@ -70,7 +70,7 @@ export function createBackupController({
       const wordsCount =
         (validated.wordContexts?.length || 0) + (validated.words?.length || 0);
       $("import-summary").textContent =
-        `将导入 ${sessionsCount} 篇学习进度、${validated.clips.length} 段摘录与 ${wordsCount} 条生词记录。`;
+        `将导入 ${sessionsCount} 篇学习进度、${validated.clips.length} 段摘录、${wordsCount} 条生词、${validated.favorites?.length || 0} 篇篇目收藏和 ${validated.recitations?.length || 0} 条背诵收藏。`;
       $("confirm-import").showModal();
     } catch (error) {
       pendingImport = null;

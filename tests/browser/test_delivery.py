@@ -364,11 +364,12 @@ def check_history_views(browser, base):
     notes_text = page.locator('#main').inner_text()
     assert 'personal note' in notes_text
     assert 'first saved attempt' in notes_text
-    assert content_requests(requests) == [CHAPTER_PATHS['c09-01']]
+    assert content_requests(requests) == []
     route(page, 'notebook?view=words', 'notebook')
     page.wait_for_function("() => document.querySelector('#main')?.innerText.includes('太阳')")
-    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c09-01'], DICT_S])
+    assert content_requests(requests) == [DICT_S]
     route(page, 'notebook?view=clips', 'notebook')
+    assert sorted(content_requests(requests)) == sorted([CHAPTER_PATHS['c09-01'], DICT_S])
     assert BY_ID['c09-01']['paragraphs'][0][:40] in page.locator('#main').inner_text()
     assert saved(page) == original
     with page.expect_download() as pending:

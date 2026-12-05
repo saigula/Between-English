@@ -1,3 +1,5 @@
+import { studyContexts } from "./learning.js";
+
 function sourceRows(text, sentences, paragraph) {
   const starts = [0];
   let cursor = 0;
@@ -64,7 +66,7 @@ export function readingParagraph(chapter, paragraph) {
   );
   const rows = sourceRows(text, chapter.timing?.sentences || [], paragraph);
   const notes = [];
-  for (const entry of chapter.learning.contexts) {
+  for (const entry of studyContexts(chapter)) {
     if (entry.paragraph !== paragraph) continue;
     const matches = [
       ...entry.quote.matchAll(/[A-Za-z]+(?:[’'][A-Za-z]+)?/g),
@@ -83,7 +85,12 @@ export function readingParagraph(chapter, paragraph) {
       }
     }
   }
-  for (const { quote, meaning } of passage?.phrases || []) {
+  const phrases = chapter.learning.guide
+    ? chapter.learning.guide.expressions.filter(
+        (item) => item.paragraph === paragraph,
+      )
+    : passage?.phrases || [];
+  for (const { quote, meaning } of phrases) {
     for (const start of quoteOccurrences(text, quote)) {
       notes.push({
         type: "phrase",

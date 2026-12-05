@@ -52,6 +52,17 @@ export function sentenceStep(direction) {
   );
 }
 
+export function favoriteControl(chapter, state) {
+  const saved = state.favorites?.includes(chapter.id) || false;
+  const label = saved ? "取消收藏" : "收藏篇目";
+  return action(
+    "toggle-favorite",
+    icon("bookmark"),
+    `aria-label="${label} ${esc(chapter.titleZh)}" title="${label}" aria-pressed="${saved}" data-chapter="${esc(chapter.id)}"`,
+    "icon-btn favorite-control",
+  );
+}
+
 export function playControl(
   id,
   paused = true,

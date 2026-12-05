@@ -34,6 +34,7 @@
   gap: 12px;
   padding: 8px 12px;
   border-radius: var(--radius-md);
+  background: var(--index-paper);
 }
 
 .resume-copy {
@@ -90,6 +91,13 @@
 }
 
 .board-choice {
+  --board-pigment: var(--tone-dianlan);
+  --board-wash: color-mix(in srgb, var(--panel), var(--board-pigment) 13%);
+  --board-active-wash: color-mix(
+    in srgb,
+    var(--panel),
+    var(--board-pigment) 17%
+  );
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -98,16 +106,53 @@
   padding: 5px 8px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-md);
-  background: var(--panel);
+  background: var(--board-wash);
   font-size: var(--fs-0);
   line-height: 1.25;
 }
 
-.board-choice[aria-current="page"],
 .board-clear[aria-current="page"] {
   background: var(--seal-wash);
   border-color: var(--seal);
   color: var(--seal);
+}
+
+.board-choice[aria-current="page"] {
+  background: var(--board-active-wash);
+  border-color: var(--seal);
+  color: var(--ink);
+}
+
+.board-choice[data-category="c02"] {
+  --board-pigment: var(--board-ochre);
+}
+
+.board-choice[data-category="c03"] {
+  --board-pigment: var(--board-aqua);
+}
+
+.board-choice[data-category="c04"] {
+  --board-pigment: var(--board-jade);
+}
+
+.board-choice[data-category="c05"] {
+  --board-pigment: var(--tone-yanzhi);
+}
+
+.board-choice[data-category="c06"] {
+  --board-pigment: var(--board-olive);
+}
+
+.board-choice[data-category="c07"] {
+  --board-pigment: var(--board-smoke);
+}
+
+.board-choice[data-category="c08"] {
+  --board-pigment: var(--board-violet);
+}
+
+.board-choice[data-category="c09"] {
+  --board-pigment: var(--board-clay);
 }
 
 .catalog-pages {
@@ -136,8 +181,7 @@
 
 .search-box,
 .filter-select,
-.started-toggle,
-.transfer-form input {
+.started-toggle {
   min-block-size: var(--space-11);
 }
 
@@ -225,6 +269,27 @@
   gap: 8px;
   padding: 10px 0;
   border-top: 1px solid var(--line);
+  background: var(--article-paper, var(--panel));
+}
+
+.article-card[data-difficulty="lighter"] {
+  --article-paper: var(--difficulty-lighter);
+}
+
+.article-card[data-difficulty="layered"] {
+  --article-paper: var(--difficulty-layered);
+}
+
+.article-card[data-difficulty="challenging"] {
+  --article-paper: var(--difficulty-challenging);
+}
+
+.difficulty-label {
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--panel);
+  color: var(--ink-2);
+  font-weight: 600;
 }
 
 .article-copy {
@@ -259,6 +324,26 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.stage-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.favorite-control {
+  flex: 0 0 auto;
+  background: var(--panel);
+}
+
+.favorite-control[aria-pressed="true"] {
+  border-color: var(--seal);
+  color: var(--seal);
+}
+
+.favorite-control[aria-pressed="true"] .ui-icon {
+  fill: var(--seal);
 }
 
 /* ============================================================
@@ -696,22 +781,6 @@ blockquote.lesson-prose {
   gap: 10px;
 }
 
-.transfer-form {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.transfer-form input {
-  flex: 1 1 240px;
-  min-width: 0;
-  padding: 9px 14px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line-strong);
-  background: var(--panel);
-  font-size: var(--fs-0);
-}
-
 .ui-input {
   width: 100%;
   min-height: 110px;
@@ -722,37 +791,125 @@ blockquote.lesson-prose {
   resize: vertical;
 }
 
-.recording-row {
-  padding: 10px 12px;
-  border-radius: var(--radius-md);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
 /* ============================================================
    4. NOTEBOOK & ABOUT
    ============================================================ */
-.notebook-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.notebook-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4);
 }
 
-.notebook-grid {
+.notebook-tabs {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.notebook-tabs a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--space-11);
+  gap: var(--space-1);
+  min-width: 0;
+  padding: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+  font-size: var(--fs-0);
+  line-height: 1.25;
+}
+
+.notebook-tabs a[aria-current="page"] {
+  border-color: var(--seal);
+  background: var(--seal-wash);
+  color: var(--seal);
+  font-weight: 650;
+}
+
+.notebook-tabs .mono {
+  color: var(--muted);
+}
+
+.notebook-sheet {
+  min-width: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.notebook-section-title,
+.journal-entry-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.notebook-section-title {
+  align-items: baseline;
+  padding-block-end: var(--space-2);
+  border-block-end: 1px solid var(--line);
+}
+
+.notebook-section-title h2 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--fs-3);
+}
+
+.notebook-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.vocabulary-tools .search-field {
+  flex: 1 1 13rem;
+}
+
+.notebook-records {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.journal-entry,
+.vocabulary-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  background: var(--panel);
+}
+
+.journal-entry :is(h3, p) {
+  margin: 0;
+}
+
+.journal-entry h3 {
+  font-size: var(--fs-2);
 }
 
 .notebook-empty {
-  padding: 28px;
-  border-radius: var(--radius-lg);
-  text-align: center;
+  display: grid;
+  place-items: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--paper-shade);
+}
+
+.notebook-empty h3 {
+  margin: 0;
+  font-size: var(--fs-2);
+}
+
+.toast-undo {
+  margin-inline-start: var(--space-2);
+  pointer-events: auto;
 }
 
 .note-card {
@@ -807,7 +964,7 @@ blockquote.lesson-prose {
   width: var(--space-2);
   height: var(--space-3);
   border-radius: var(--radius-xs);
-  background: var(--tone-fill);
+  background: var(--board-pigment);
   content: "";
 }
 
@@ -843,9 +1000,22 @@ blockquote.lesson-prose {
 
 .notebook-word-heading {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-2);
+}
+
+.vocabulary-headword {
+  display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: var(--space-1) var(--space-2);
+  min-width: 0;
+}
+
+.notebook-word {
+  font-size: var(--fs-3);
+  overflow-wrap: anywhere;
 }
 
 .notebook-phonetic {
@@ -1036,6 +1206,10 @@ blockquote.lesson-prose {
   content: "";
 }
 
+:root[data-theme="dark"] .ambient-backdrop img {
+  filter: grayscale(0.82) brightness(0.62);
+}
+
 /* Surface adjustments at the desktop and touch breakpoints. */
 @media (min-width: 769px) and (min-height: 501px),
   (min-width: 769px) and (hover: hover),
@@ -1043,7 +1217,7 @@ blockquote.lesson-prose {
   .site-header {
     border: 0;
     border-inline-end: 1px solid var(--line);
-    background: var(--panel);
+    background: var(--chrome);
   }
 
   .brand-mark::before {
@@ -1095,7 +1269,8 @@ blockquote.lesson-prose {
   }
 
   .board-choice:hover {
-    background: var(--paper-shade);
+    border-color: var(--seal);
+    background: var(--board-active-wash);
   }
 
   .search-field {
@@ -1104,7 +1279,7 @@ blockquote.lesson-prose {
 
   .article-card {
     border: 1px solid var(--line);
-    background: var(--panel);
+    background: var(--article-paper, var(--panel));
     box-shadow: var(--shadow);
   }
 
@@ -1174,7 +1349,15 @@ blockquote.lesson-prose {
     border-color: var(--seal);
   }
 
-  .notebook-view .note-card,
+  .notebook-sheet {
+    border: 1px solid var(--line);
+    background: var(--panel);
+  }
+
+  .notebook-view .note-card {
+    background: var(--paper-shade);
+  }
+
   .about-grid .catalog-panel {
     background: var(--panel);
   }
@@ -1201,7 +1384,7 @@ blockquote.lesson-prose {
   .site-header,
   .bottom-dock {
     border: 0;
-    background: var(--panel);
+    background: var(--chrome);
   }
 
   .site-header {
@@ -1250,7 +1433,7 @@ blockquote.lesson-prose {
 
   .article-card {
     border: 1px solid var(--line);
-    background: var(--panel);
+    background: var(--article-paper, var(--panel));
   }
 
   .about-grid > section,

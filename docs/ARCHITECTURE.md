@@ -15,22 +15,23 @@ domain → domain only
 
 `infrastructure/catalog.js` 还读取构建生成的 `build/content-manifest.json`（打包时由 `tools/bundle.mjs` 紧凑编码以控制首屏体积）；这是唯一允许的生成清单依赖。清单只包含目录元数据、段落总数、入口预览摘录及资源地址。架构检查（`tools/check-architecture.mjs`）递归检查静态导入、重新导出与动态导入，拒绝表达式导入路径，验证模块可达、无循环，并静态校验所有视图 `data-action` 均有对应处理器。入口 HTML（`src/app/document.html`）配置了严格的离线 Content-Security-Policy（CSP）。领域层不访问浏览器、存储或系统时钟；事件时间由应用层明确传入。
 
-- `app/bootstrap.js`：组合数据、路由、播放器、录音器与五大视图，全局事件委托并协调迷你播放器与睡眠定时。
+- `app/bootstrap.js` 组合数据、路由、播放器与五大视图，协调迷你播放器、睡眠定时和本机收藏。
 - `app/word-controller.js` / `app/backup-controller.js`：分别负责查词弹窗/语境生词切换，以及 JSON 备份导入导出与覆盖确认。
 - `app/router.js`：纯 hash 路由解析，支持离线文件、前进后退、`library / listen / study / notebook / about` 主路由及历史路由兼容映射。
 - `app/shell.js`：顶部/底部导航、常驻迷你播放器、存储保护提示条、查词与备份确认对话框。
 - `domain/session.js`：状态结构、边界校验、旧版迁移、改版归档、摘录和不可覆盖的首次尝试；`domain/learning.js`：时间轴定位、可取消标记、词条键与个人语境生词增删；`domain/library.js`：目录筛选与实际继续记录；`domain/study.js`：纯句子结构拆解、连读标注、金句筛选、可迁移句型与情景对话生成。
 - `infrastructure/player.js`：唯一 `HTMLAudioElement` 实例；跨页保留播放，切篇暂停并保存，MediaSession 联动、片段循环与真实连续播放区间采样。
-- `infrastructure/storage.js` / `infrastructure/practice-store.js`：原生 `localStorage`、写入冲突检测、配额失败与坏档只读保护、造句与睡眠定时偏好持久化。
-- `infrastructure/recorder.js` / `infrastructure/files.js`：原生 `MediaRecorder` + IndexedDB 本机背诵录音与离线文件导出。
+- `infrastructure/storage.js` 管理 `localStorage`、写入冲突、配额失败与坏档保护。`infrastructure/practice-store.js` 读取历史造句并保存睡眠定时。`infrastructure/files.js` 导出备份文件。
 - `infrastructure/catalog.js`：目录、音频、主视觉的唯一接入点；按篇加载原文、时间轴、编辑语境注释与中文释义，按需加载离线词典，加载时严格校验 SHA-256 与结构边界。
-- `features/`：五大独立视图模块——`library`（选篇与筛选）、`listen`（纯听沉浸与逐句字幕流）、`study`（精读/拆解/造句/对话/背诵五标签页）、`notebook`（标记/生词/摘录/造句/手记汇总）、`about`（使用说明与备份入口）。功能模块不互相导入，由 `app` 组合。
+- `features/` 放置选篇、纯听、精学、笔记本与关于五个视图。`study` 组织要点、背诵、表达、笔记和生词。`notebook` 汇总收藏、标疑、生词、摘录及历史。功能模块由 `app` 组合。
 - `shared/ui.js` / `shared/english.js` / `shared/theme.js`：统一转义、时间格式、SVG 图标与通用控件、英文词 span 渲染及亮暗主题切换。
 - `styles/`：精简为 5 个样式文件——`tokens.css`（传统色与主题变量）、`layout.css`（基础与框架布局）、`views.css`（各功能视图样式）、`desktop.css`（桌面端适配）、`phone.css`（手机竖屏适配）。规范见 `docs/UI-SYSTEM.md`。
 
 ## 数据合同
 
 `between_listening_v2` 继续使用 schema 2，不改历史 key。每篇独立保存 position、stage、note、passage、drafts、events、marks、companion 和 showTranscript；clips 只引用合法篇目与段落。旧 v2 缺少新增字段时兼容读取。`drafts.first` 第一次保存后不再覆盖，后续修改只进入 current；自主复习也沿用这个合同。
+
+可选 `favorites` 保存去重的篇目编号。`recitations` 保存篇目、段或句的索引及原文。二者随听读 JSON 导入、导出。生词按单词合并展示，当前记录仍以原有的语境键区分。笔记本的移除按词处理，精学内的移除仅涉及当前篇目。
 
 旧全局 words 保留历史生词键，不补造来源或义项。可选 wordContexts 保存 chapter、paragraph、sourceQuote、word、meaning、partOfSpeech、senseId、addedAt，以及可选 sourceSentence、offset；新记录用原段字符位置区分同句同词，旧无位置记录保持可读。来源篇目／段落／词／引句／可用时的位置组成独立记录键，同词不同来源互不覆盖。来源、选义和时间字段经过边界校验；正文可用时还检查引句确实属于原段。词典、编辑注释、个人选义分别保存在内容层和用户状态中，不互相改写。
 
@@ -59,11 +60,11 @@ domain → domain only
 GitHub Actions 执行 `npm run verify`，成功后上传完整静态发布包，另上传验证证据。测试涵盖全部篇目和阶段、原生持久化与导入保护，以及 HTTP 和搬移后的离线包。构建产物不导入任何旧课程／测评模块。
 
 
-## 2026-10-04 听读与本机录音
+## 听读记录与背诵收藏
 
 `session.listenRanges` 是可选 v2 字段，保存原生播放器实际连续播放区间。领域层仅做有限值/边界校验、排序与 union；seek、历史 position、跳到 ended 均不能产生完整播放证据。进入原文的共用阶段入口负责未完整播放确认。内部 gap 不被抹平；首尾仅容许 0.25 秒采样误差。
 
-`infrastructure/recorder.js` 使用浏览器 MediaRecorder 与 IndexedDB。只在用户点录音后请求麦克风，停止、离开或进入后台释放 tracks；授权迟到不能在已离开的页面启动录制。每次录音以 add 保存到独立的 `between_recitations_v1/takes`，附篇目/段落/原音与文本哈希；首次标记在同一个原生事务中决定，追加不会覆盖首次。quota/损坏/不可用保留旧库，新录音只暂存在内存并可下载；卸载前使用浏览器原生未保存提醒。JSON 听读备份不包含录音 Blob，录音须另行下载。没有云存储、ASR 或发音分。
+背诵页使用原音、原文遮盖与本机收藏。历史录音的 `between_recitations_v1` 数据库保留在原浏览器，当前流程停止访问该库与麦克风。
 
 启动脚本的预算随用户指定的完整录音与学习流程调整为 128 KiB（此前100 KiB），2026-10-16 又随用户要求新增的「途中」板块与色谱页调整为 144 KiB；2026-10-17 用户要求书斋、行舟、万卷、札记四个板块各有独立的古风视觉与动效，样式表预算由 100 KiB 调整为 120 KiB；实际大小仍在构建报告核验，不将正文、释义、词典或声音打进启动脚本。每篇中文释义随原章按需读取，源文本哈希变更会使构建和读取失败；不会拿简介补位成完整释义。
 

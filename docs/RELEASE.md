@@ -37,4 +37,4 @@
 
 当前验证生成的报告和截图保存在本地 `qa/`，GitHub Actions 将它们打包为 `verification-evidence`。README 展示图保存在 `docs/screenshots/`。
 
-背诵录音需要支持 MediaRecorder 的浏览器、HTTPS 或受信任的本机地址，以及用户主动授权的麦克风权限。迁移浏览器前，分别导出听读 JSON 和需要保存的背诵录音。
+篇目和背诵收藏随听读 JSON 备份迁移。

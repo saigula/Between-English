@@ -31,7 +31,7 @@ def event_count(page, event_type):
 
 
 def open_word(page):
-    page.locator('#study-source .word-token[data-word="picture"]').first.click()
+    page.locator('#recite-full-text .word-token[data-word="picture"]').first.click()
     page.wait_for_selector('#word-dialog[open]')
 
 
@@ -54,7 +54,7 @@ with sync_playwright() as p:
         if case == 'help-actions':
             wait_route(page, 'study/c02-19?tab=recite')
             assert page.locator('#draft, [data-action="attempt"]').count() == 0
-            page.locator('#study-source > summary').click()
+            page.locator('#recite-full-text > summary').click()
             assert event_count(page, 'word-open') == 0
             open_word(page)
             page.wait_for_selector('#word-content .word-dictionary')

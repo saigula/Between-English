@@ -3,6 +3,10 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { createHash } from "node:crypto";
+import {
+  validRecitation,
+  validStudyPoints,
+} from "../src/domain/study-guide.js";
 import { validateChapterWordTimings } from "../src/domain/word-timings.js";
 
 const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
@@ -14,6 +18,7 @@ const assets = json("build/asset-manifest.json");
 const metafile = json("build/metafile.json");
 const chapters = json("data/chapters.json");
 const editorial = json("data/learning-editorial.json");
+const detailedStudy = json("data/study-explanations.json");
 const timings = json("data/timings.json");
 const wordFile = "data/word-timings.json";
 const wordTimings = fs.existsSync(wordFile) ? json(wordFile) : {};
@@ -71,6 +76,57 @@ for (const [i, chapter] of chapters.entries()) {
   if (i === 0) metadata.preview = paragraphs[0];
   assert.deepEqual(manifest.catalog[i], metadata);
   const payload = load(manifest.chapters[chapter.id]);
+  const guide = payload.learning.guide;
+  const timing = timings[chapter.id];
+  assert.equal(new Set(guide.focus).size, 2);
+  assert(
+    guide.focus.every((paragraph) => timings[chapter.id].paragraphs[paragraph]),
+  );
+  assert.equal(guide.focus[0], editorial[chapter.id].passages[0].paragraph);
+  assert(
+    guide.expressions.length &&
+      guide.expressions.every(
+        ({ paragraph, quote, meaning }) =>
+          paragraphs[paragraph]?.includes(quote) && meaning.trim(),
+      ),
+  );
+  assert(
+    validStudyPoints(guide.points, paragraphs, chapter.difficulty),
+    `${chapter.id}: invalid study points`,
+  );
+  const closeReadings = guide.points.filter((item) => item.kind === "close");
+  assert.equal(closeReadings.length, (detailedStudy[chapter.id] || []).length);
+  for (const note of detailedStudy[chapter.id] || []) {
+    assert(
+      closeReadings.some((item) =>
+        Object.keys(note).every((key) => item[key] === note[key]),
+      ),
+      `${chapter.id}: omitted authored explanation`,
+    );
+  }
+  assert(
+    guide.contexts.length <= 3 &&
+      guide.contexts.every((id) =>
+        editorial[chapter.id].contexts.some((entry) => entry.id === id),
+      ),
+  );
+  assert(
+    validRecitation(guide.recitation, paragraphs, timing),
+    `${chapter.id}: invalid recitation coverage`,
+  );
+  const sentenceEnds = new Map();
+  for (const sentence of timing.sentences) {
+    const { paragraph, text } = sentence;
+    const start = paragraphs[paragraph].indexOf(
+      text,
+      sentenceEnds.get(paragraph) || 0,
+    );
+    assert(
+      start >= 0,
+      `${chapter.id}: overlapping or out-of-order sentence text`,
+    );
+    sentenceEnds.set(paragraph, start + text.length);
+  }
   assert.deepEqual(payload, {
     id: chapter.id,
     paragraphs,
@@ -85,6 +141,7 @@ for (const [i, chapter] of chapters.entries()) {
       : {}),
     learning: {
       ...editorial[chapter.id],
+      guide,
       groups: editorial[chapter.id].groups.map((group, index) => ({
         ...group,
         start: timings[chapter.id].groups[index].start,

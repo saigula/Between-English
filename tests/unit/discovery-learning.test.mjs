@@ -4,7 +4,17 @@ import { readFileSync } from "node:fs";
 import { library } from "../../src/features/library/views.js";
 import { notebookView } from "../../src/features/notebook/views.js";
 import { filterChapters, DIFFICULTIES } from "../../src/domain/library.js";
-import { emptyState, emptySession } from "../../src/domain/session.js";
+import {
+  emptyState,
+  emptySession,
+  retireMissing,
+  toggleFavorite,
+  validateState,
+} from "../../src/domain/session.js";
+import {
+  groupedVocabulary,
+  removeVocabulary,
+} from "../../src/domain/learning.js";
 import { parseRoute } from "../../src/app/router.js";
 import { esc } from "../../src/shared/ui.js";
 
@@ -25,7 +35,11 @@ test("library lists a compact resume entry and paginates each board without dupl
   const fresh = library(context());
   assert.doesNotMatch(fresh, /编辑精选|resume-banner/);
   assert.deepEqual(
-    [...fresh.matchAll(/data-chapter="([^"]+)"/g)].map((match) => match[1]),
+    [
+      ...fresh.matchAll(
+        /<article class="article-card" data-chapter="([^"]+)"/g,
+      ),
+    ].map((match) => match[1]),
     Array.from(
       { length: 10 },
       (_, index) => `c01-${String(index + 1).padStart(2, "0")}`,
@@ -35,7 +49,7 @@ test("library lists a compact resume entry and paginates each board without dupl
     [
       ...library(
         context(emptyState(), `#/library?collection=c04&page=${page}`),
-      ).matchAll(/data-chapter="([^"]+)"/g),
+      ).matchAll(/<article class="article-card" data-chapter="([^"]+)"/g),
     ].map((match) => match[1]),
   );
   assert.deepEqual(
@@ -66,6 +80,8 @@ test("catalog categories cover all nine boards and difficulty filters cleanly", 
     chips,
     collections.map((b) => b.id),
   );
+  assert.doesNotMatch(html, /全部体裁|按编号/);
+  assert.match(html, /data-difficulty="(?:lighter|layered|challenging)"/);
   for (const b of collections) {
     const matches = filterChapters(catalog, { collection: b.id });
     for (const c of matches) assert.equal(c.collection, b.id);
@@ -119,12 +135,31 @@ test("context words retain selected meaning and legacy words never invent a sour
   const cards = [...html.matchAll(/<article\b[^>]*>(.*?)<\/article>/gs)].map(
     (match) => match[1],
   );
-  assert.equal(cards.length, 2);
+  assert.equal(cards.length, 1);
   assert.match(cards[0], /bæŋk[\s\S]*河岸[\s\S]*银行/);
   assert.match(
     cards[0],
     /更多词典释义[\s\S]*排成一列[\s\S]*land alongside a river/,
   );
-  assert.match(cards[1], /bæŋk[\s\S]*银行/);
   assert.doesNotMatch(html, /<blockquote|on the bank/);
+  assert.match(html, /aria-label="移除生词 bank"/);
+  assert.equal(groupedVocabulary(state)[0].records.length, 2);
+  assert.deepEqual(removeVocabulary(state, "bank", "c01-23").words, ["bank"]);
+  assert.deepEqual(groupedVocabulary(removeVocabulary(state, "bank")), []);
+});
+
+test("favorite selection is validated and withdrawn favorites are archived", () => {
+  const initial = emptyState();
+  const picked = { ...initial, favorites: toggleFavorite(initial, "c01-01") };
+  assert.strictEqual(validateState(picked, catalog), picked);
+  assert.deepEqual(toggleFavorite(picked, "c01-01"), []);
+  assert.throws(() =>
+    validateState({ ...picked, favorites: ["c01-01", "c01-01"] }, catalog),
+  );
+  const archived = retireMissing(
+    { ...picked, favorites: ["c01-01", "old-01"] },
+    catalog,
+  );
+  assert.deepEqual(archived.favorites, ["c01-01"]);
+  assert.deepEqual(archived.retired.favorites, ["old-01"]);
 });

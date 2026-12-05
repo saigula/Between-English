@@ -100,7 +100,7 @@ export function createWordController({
       ${
         annotation
           ? `<div class="word-context">
-              <strong class="word-context-label">语境释义 · ${esc(annotation.partOfSpeech)}</strong>
+              <strong class="word-context-label">文中用法 · ${esc(annotation.partOfSpeech)}</strong>
               <p>${esc(annotation.meaning)}</p>
             </div>`
           : ""

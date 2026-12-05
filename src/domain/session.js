@@ -26,6 +26,21 @@ const record = (value) =>
 const text = (value) => typeof value === "string" && value.length <= 20000;
 const index = (value, max) =>
   Number.isInteger(value) && value >= 0 && value < max;
+const validFavorites = (value) =>
+  value === undefined ||
+  (Array.isArray(value) &&
+    value.length <= 10000 &&
+    new Set(value).size === value.length &&
+    value.every(
+      (id) => typeof id === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id),
+    ));
+
+export function toggleFavorite(state, id) {
+  const favorites = state.favorites || [];
+  return favorites.includes(id)
+    ? favorites.filter((chapter) => chapter !== id)
+    : [...favorites, id];
+}
 export function paragraphCount(chapter) {
   const count = chapter?.paragraphCount ?? chapter?.paragraphs?.length;
   return Number.isInteger(count) && count >= 0 ? count : 0;
@@ -48,12 +63,18 @@ export function validateState(value, catalog) {
       !Array.isArray(r.clips) ||
       !Array.isArray(r.wordContexts) ||
       (r.recitations !== undefined && !Array.isArray(r.recitations)) ||
+      !validFavorites(r.favorites) ||
       !(r.active === null || typeof r.active === "string")
     )
       throw Error("归档记录无效");
   }
   if (value.active !== null && !ids.includes(value.active))
     throw Error("备份中的篇目不可用");
+  if (
+    !validFavorites(value.favorites) ||
+    value.favorites?.some((id) => !ids.includes(id))
+  )
+    throw Error("篇目收藏无效");
   if (
     value.reviewPrompts !== undefined &&
     typeof value.reviewPrompts !== "boolean"
@@ -302,6 +323,7 @@ export function retireMissing(value, catalog) {
     !(value.active === null || typeof value.active === "string") ||
     !record(value.sessions) ||
     !Array.isArray(value.clips) ||
+    !validFavorites(value.favorites) ||
     (value.wordContexts !== undefined && !Array.isArray(value.wordContexts)) ||
     (value.recitations !== undefined && !Array.isArray(value.recitations))
   )
@@ -325,6 +347,7 @@ export function retireMissing(value, catalog) {
     !record(prior.sessions) ||
     !Array.isArray(prior.clips) ||
     !Array.isArray(prior.wordContexts) ||
+    !validFavorites(prior.favorites) ||
     (prior.recitations !== undefined && !Array.isArray(prior.recitations))
   )
     return null;
@@ -334,11 +357,13 @@ export function retireMissing(value, catalog) {
   const clips = value.clips.filter(gone);
   const contexts = (value.wordContexts || []).filter(gone);
   const recitations = (value.recitations || []).filter(gone);
+  const favorites = (value.favorites || []).filter((id) => !listed.has(id));
   if (
     (!moved.length &&
       !clips.length &&
       !contexts.length &&
       !recitations.length &&
+      !favorites.length &&
       active === null) ||
     moved.some((id) => id in prior.sessions)
   )
@@ -356,6 +381,9 @@ export function retireMissing(value, catalog) {
     ...(value.recitations && {
       recitations: value.recitations.filter((e) => !gone(e)),
     }),
+    ...(favorites.length && {
+      favorites: value.favorites.filter((id) => listed.has(id)),
+    }),
     retired: {
       ...prior,
       sessions: {
@@ -366,6 +394,9 @@ export function retireMissing(value, catalog) {
       wordContexts: [...(prior.wordContexts || []), ...contexts],
       ...(recitations.length && {
         recitations: [...(prior.recitations || []), ...recitations],
+      }),
+      ...(favorites.length && {
+        favorites: [...new Set([...(prior.favorites || []), ...favorites])],
       }),
       active: active ?? prior.active ?? null,
     },

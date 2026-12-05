@@ -1,10 +1,15 @@
-import { esc, icon, time, routeLink } from "../../shared/ui.js";
+import {
+  esc,
+  favoriteControl,
+  icon,
+  time,
+  routeLink,
+} from "../../shared/ui.js";
 import {
   filterChapters,
   startedChapters,
   DIFFICULTIES,
   LENGTHS,
-  TOPICS,
 } from "../../domain/library.js";
 
 const PAGE_SIZE = 10;
@@ -118,12 +123,6 @@ export function library({
           <select id="difficulty-filter" class="filter-select" name="difficulty" aria-label="按难度筛选">
             ${selectOptions({ all: "全部难度", ...DIFFICULTIES }, route.difficulty || "all")}
           </select>
-          <select id="topic-filter" class="filter-select" name="topic" aria-label="按体裁筛选">
-            ${selectOptions({ all: "全部体裁", ...TOPICS }, route.topic || "all")}
-          </select>
-          <select id="sort-filter" class="filter-select" name="sort" aria-label="排序方式">
-            ${selectOptions({ default: "按编号", shortest: "最短优先", longest: "最长优先" }, route.sort || "default")}
-          </select>
           <label class="started-toggle"><input type="checkbox" name="started" ${route.started ? "checked" : ""} />只看已开启</label>
         </div>
       </form>
@@ -156,13 +155,16 @@ export function library({
           ? `<div class="article-grid">
         ${items
           .map(
-            (c) => `<article class="article-card" data-chapter="${esc(c.id)}">
+            (
+              c,
+            ) => `<article class="article-card" data-chapter="${esc(c.id)}" data-difficulty="${esc(c.difficulty)}">
           <div class="article-copy">
             <h3 class="article-title">${esc(c.titleZh)}</h3>
             <p class="article-en en-serif" lang="en">${esc(c.title)}</p>
             ${c.description ? `<p class="article-excerpt">${esc(c.description)}</p>` : ""}
             <div class="article-meta">
               <span class="mono">${esc(c.id.toUpperCase())} · ${time(c.duration)}</span>
+              <span class="difficulty-label">${DIFFICULTIES[c.difficulty] || ""}</span>
               ${!board && c.book ? `<span class="collection-chip" data-tone="${esc(c.book.tone)}">${esc(c.book.title)}</span>` : ""}
               ${state.sessions[c.id]?.position > 0 ? `<span>已听 ${time(state.sessions[c.id].position)}</span>` : ""}
             </div>
@@ -170,6 +172,7 @@ export function library({
           <div class="article-actions">
             ${routeLink(`listen/${c.id}`, "纯听", "pill-btn seal-outline")}
             ${routeLink(`study/${c.id}`, "精学", "pill-btn")}
+            ${favoriteControl(c, state)}
           </div>
         </article>`,
           )

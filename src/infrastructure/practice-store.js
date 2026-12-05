@@ -55,22 +55,6 @@ export function createPracticeStore(storage) {
     get sleepMinutes() {
       return data.sleepMinutes;
     },
-    addSentence({ chapter, pattern, text, createdAt }) {
-      const clean = String(text || "")
-        .trim()
-        .slice(0, 500);
-      if (!clean || data.sentences.length >= 500) return null;
-      const entry = {
-        id: `${chapter}-${createdAt}-${data.sentences.length}`,
-        chapter,
-        pattern: String(pattern || "").slice(0, 120),
-        text: clean,
-        createdAt,
-      };
-      return persist({ ...data, sentences: [entry, ...data.sentences] })
-        ? entry
-        : null;
-    },
     removeSentence(id) {
       return persist({
         ...data,

@@ -54,12 +54,13 @@ with sync_playwright() as p:
     (R / 'qa/screenshots').mkdir(parents=True, exist_ok=True)
     page.screenshot(path=str(R / 'qa/screenshots/library-desktop.png'), full_page=True)
 
-    # Filters and sorting on library.
+    # Visible filters keep the catalogue ordering and old filter URLs still open.
     page.locator('#catalog-filter-toggle').click()
-    true_stories = [c for c in CHAPTERS if c['topic'] == 'true']
-    page.locator('#topic-filter').select_option('true')
-    page.wait_for_function('() => location.hash.includes("topic=true")')
-    assert str(len(true_stories)) in page.locator('#catalog-heading').inner_text()
+    assert page.locator('#topic-filter,#sort-filter').count() == 0
+    lighter = [c for c in CHAPTERS if c['difficulty'] == 'lighter']
+    page.locator('#difficulty-filter').select_option('lighter')
+    page.wait_for_function('() => location.hash.includes("difficulty=lighter")')
+    assert str(len(lighter)) in page.locator('#catalog-heading').inner_text()
     route('library?sort=shortest')
     assert page.locator('.article-card').first.get_attribute('data-chapter') == SHORTEST
     route('library?started=yes')
@@ -89,6 +90,17 @@ with sync_playwright() as p:
         for tab in ('read', 'recite', 'transfer', 'notes', 'words'):
             page.locator(f'.study-tab[data-tab="{tab}"]').click()
             assert page.locator('#study-body').get_attribute('data-study-tab') == tab
+            if tab == 'read':
+                expected = {'lighter': 8, 'layered': 12, 'challenging': 15}[c['difficulty']]
+                assert page.locator('.study-point').count() == expected, c['id']
+                assert '听辨与自查' not in page.locator('#study-body').inner_text()
+            if tab == 'recite':
+                coverage = int(page.locator('.recitation-intro strong').inner_text().rstrip('%'))
+                assert 50 <= coverage <= 70, c['id']
+                assert page.locator('#recommended-paragraphs .recitation-card').count() > 0, c['id']
+                assert page.locator('#recommended-sentences .recitation-card').count() > 0, c['id']
+                assert page.locator('.recitation-full .recitation-passage').count() == len(c['paragraphs'])
+                assert page.locator('#recite-full-text').get_attribute('open') is None
             study_tabs_checked += 1
 
     # Vocabulary, word lookup, and removal on c04-19.

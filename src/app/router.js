@@ -44,11 +44,19 @@ export function parseRoute(hash, catalog) {
   if (name === "notebook") {
     return {
       name: "notebook",
-      view: ["marks", "words", "clips", "notes", "attempts"].includes(
-        params.get("view"),
-      )
+      view: [
+        "marks",
+        "words",
+        "favorites",
+        "recitations",
+        "clips",
+        "notes",
+        "attempts",
+      ].includes(params.get("view"))
         ? params.get("view")
         : "marks",
+      q: (params.get("q") || "").slice(0, 80),
+      recall: params.get("recall") === "yes",
     };
   }
 

@@ -5,13 +5,19 @@ import {
   toggleTheme,
 } from "../shared/theme.js";
 import { english as englishMarkup } from "../shared/english.js";
-import { time, esc, updatePlayControl } from "../shared/ui.js";
-import { wordKey, toggleMark, activeSentence } from "../domain/learning.js";
+import { action, time, esc, updatePlayControl } from "../shared/ui.js";
+import {
+  wordKey,
+  toggleMark,
+  activeSentence,
+  removeVocabulary,
+} from "../domain/learning.js";
 import { SLEEP_MINUTES } from "../domain/playback.js";
 import {
   sessionFor,
   toggleClip,
   mergeListeningRange,
+  toggleFavorite,
 } from "../domain/session.js";
 import {
   catalog,
@@ -28,7 +34,6 @@ import {
 } from "../infrastructure/storage.js";
 import { createPracticeStore } from "../infrastructure/practice-store.js";
 import { createPlayer } from "../infrastructure/player.js";
-import { createRecorder } from "../infrastructure/recorder.js";
 import { library } from "../features/library/views.js";
 import { listenView, updateListenPlayback } from "../features/listen/views.js";
 import {
@@ -67,6 +72,7 @@ export async function bootstrap() {
   let playback = null;
   let navId = 0;
   let toastTimer = null;
+  let vocabularyUndo = null;
   let sleepTimer = null;
   let sleepMinutes = practice.sleepMinutes;
   const noteDrafts = new Map();
@@ -97,14 +103,22 @@ export async function bootstrap() {
 
   const $ = (id) => document.getElementById(id);
 
-  function notify(message) {
+  function notify(message, undo = null) {
     if (!message) return;
-    $("toast").textContent = message;
-    $("toast").hidden = false;
+    vocabularyUndo = undo;
+    const toast = $("toast");
+    toast.innerHTML = `<span role="status">${esc(message)}</span>${
+      undo ? action("undo-word-removal", "撤销", "", "pill-btn toast-undo") : ""
+    }`;
+    toast.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      $("toast").hidden = true;
-    }, 3200);
+    toastTimer = setTimeout(
+      () => {
+        toast.hidden = true;
+        vocabularyUndo = null;
+      },
+      undo ? 6000 : 3200,
+    );
   }
 
   function showStorageWarning() {
@@ -149,27 +163,10 @@ export async function bootstrap() {
     );
   };
 
-  const recorder = createRecorder(
-    catalog,
-    (rec, tick) => {
-      if (route?.name !== "study" || !chapter) return;
-      if (tick) {
-        if ($("record-elapsed"))
-          $("record-elapsed").textContent = time(rec.elapsed);
-      } else if (studyOpts.tab === "recite") {
-        renderCurrent();
-      }
-    },
-    legacyCatalog,
-  );
-
   const subtitles = createSubtitlePlayback(() => player.position);
   const player = createPlayer(
     (status) => {
       playback = status;
-      if (status.chapter && !status.paused) {
-        recorder.pause();
-      }
       if (route?.name === "listen" && chapter?.id === status.chapter?.id) {
         updateListenPlayback(
           $("main"),
@@ -247,6 +244,7 @@ export async function bootstrap() {
     setState: (next) => {
       state = next;
       noteDrafts.clear();
+      vocabularyUndo = null;
     },
     loadChapter,
     notify,
@@ -280,7 +278,6 @@ export async function bootstrap() {
     const hadRoute = !!main.dataset.route;
     const wasLibrary = !!main.querySelector("#library-filter");
     const boardScroll = main.querySelector(".board-picker")?.scrollTop;
-    const paragraphNavScroll = main.querySelector(".paragraph-nav")?.scrollLeft;
     const scrollPane = main.querySelector("#listen-stream, #study-body");
     const paneScroll = scrollPane?.scrollTop || 0;
     const openPanels = sameLocation
@@ -314,6 +311,7 @@ export async function bootstrap() {
         subMode: listenSubMode,
         sleepMinutes,
         playback,
+        state,
       });
     } else if (route.name === "study" && chapter) {
       main.innerHTML = studyView({
@@ -322,8 +320,6 @@ export async function bootstrap() {
         state,
         english,
         dictionary,
-        recording: recorder.state,
-        practice: practice.sentences,
         studyOpts,
         noteDraft: noteDrafts.get(chapter.id),
         playback,
@@ -400,17 +396,6 @@ export async function bootstrap() {
       if (stream) alignCurrentSubtitle(stream);
       if (hadRoute) main.querySelector("h1")?.focus({ preventScroll: true });
     }
-    const paragraphNav = main.querySelector(".paragraph-nav");
-    if (paragraphNav) {
-      if (sameLocation && paragraphNavScroll !== undefined) {
-        paragraphNav.scrollLeft = paragraphNavScroll;
-      } else {
-        paragraphNav.querySelector('[aria-current="page"]')?.scrollIntoView({
-          inline: "nearest",
-          block: "nearest",
-        });
-      }
-    }
     if (route.name === "study" && playback?.chapter?.id === chapter?.id) {
       updateStudyPlayback(main, playback);
     }
@@ -456,17 +441,10 @@ export async function bootstrap() {
 
   async function navigate() {
     const req = ++navId;
-    const prevName = route?.name;
     subtitles.attach(null);
     route = parseRoute(location.hash, catalog);
     const main = $("main");
     main.setAttribute("aria-busy", "true");
-    if (
-      prevName === "study" &&
-      (route.name !== "study" || route.id !== chapter?.id)
-    ) {
-      recorder.leave();
-    }
     updateNavLinks();
 
     if (["listen", "study"].includes(route.name) && route.id) {
@@ -490,8 +468,6 @@ export async function bootstrap() {
           if (paragraph !== null && paragraph < chapter.paragraphCount) {
             studyOpts.sourceParagraph = paragraph;
           }
-          await recorder.load();
-          if (req !== navId) return;
         }
         save();
         if (playback?.chapter?.id !== chapter.id) {
@@ -516,12 +492,15 @@ export async function bootstrap() {
     }
 
     if (route.name === "notebook") {
-      const needed = new Set([
-        ...state.clips.map((x) => x.chapter),
-        ...catalog
-          .filter((c) => (state.sessions[c.id]?.marks || []).length)
-          .map((c) => c.id),
-      ]);
+      const needed = new Set(
+        route.view === "clips"
+          ? state.clips.map((x) => x.chapter)
+          : route.view === "marks"
+            ? catalog
+                .filter((c) => state.sessions[c.id]?.marks?.length)
+                .map((c) => c.id)
+            : [],
+      );
       for (const id of needed) {
         try {
           await loadChapter(id);
@@ -673,28 +652,73 @@ export async function bootstrap() {
       refreshVocabulary();
       return;
     }
-    if (act === "toggle-recitation" && chapter) {
+    if (act === "toggle-favorite") {
+      const id = actEl.dataset.chapter;
+      if (!catalog.some((entry) => entry.id === id)) return;
+      const favorites = toggleFavorite(state, id);
+      if (save({ ...state, favorites })) {
+        notify(favorites.includes(id) ? "已收藏篇目" : "已取消收藏");
+        renderCurrent();
+      } else notify("篇目收藏保存失败");
+      return;
+    }
+    if (act === "remove-vocabulary") {
+      const previous = state;
+      const next = removeVocabulary(
+        state,
+        actEl.dataset.word,
+        actEl.dataset.chapter,
+      );
+      if (next === previous) return;
+      if (save(next)) {
+        notify(`已移除 ${actEl.dataset.word}`, { previous, next });
+        renderCurrent();
+        ($("notebook-heading") || $("study-vocabulary-heading"))?.focus({
+          preventScroll: true,
+        });
+      } else notify("移除失败，生词仍保留");
+      return;
+    }
+    if (act === "undo-word-removal") {
+      if (vocabularyUndo?.next === state && save(vocabularyUndo.previous)) {
+        notify("已恢复生词");
+        renderCurrent();
+      } else notify("暂时无法恢复，请刷新后查看生词本");
+      return;
+    }
+    if (act === "toggle-recitation") {
+      const target = actEl.dataset.chapter
+        ? catalog.find((item) => item.id === actEl.dataset.chapter)
+        : chapter;
       const kind = actEl.dataset.kind;
       const index = Number(actEl.dataset.index);
-      const quote =
-        kind === "sentence"
-          ? chapter.timing?.sentences?.[index]?.text
-          : chapter.paragraphs?.[index];
-      if (!quote) return;
+      if (
+        !target ||
+        !["sentence", "paragraph"].includes(kind) ||
+        !Number.isInteger(index) ||
+        index < 0
+      )
+        return;
       const saved = state.recitations || [];
       const existing = saved.find(
         (entry) =>
-          entry.chapter === chapter.id &&
+          entry.chapter === target.id &&
           entry.kind === kind &&
           entry.index === index,
       );
+      const quote =
+        existing?.quote ||
+        (kind === "sentence"
+          ? target.timing?.sentences?.[index]?.text
+          : target.paragraphs?.[index]);
+      if (!quote) return;
       const recitations = existing
         ? saved.filter((entry) => entry !== existing)
-        : [...saved, { chapter: chapter.id, kind, index, quote }];
+        : [...saved, { chapter: target.id, kind, index, quote }];
       if (save({ ...state, recitations })) {
         notify(existing ? "已移出背诵收藏" : "已加入背诵");
         renderCurrent();
-      }
+      } else notify("背诵收藏保存失败");
       return;
     }
     if (act === "play-study-paragraph") {
@@ -715,19 +739,27 @@ export async function bootstrap() {
     }
     if (act === "review-range") {
       const cid = actEl.dataset.chapter;
+      const request = navId;
       const loaded = await loadChapter(cid).catch(() => null);
-      if (!loaded) return;
+      if (!loaded || request !== navId) return;
       chapter = loaded;
       player.load(loaded, 0);
       await player.whenReady().catch(() => {});
+      if (request !== navId) return;
+      const range =
+        actEl.dataset.kind === "sentence"
+          ? loaded.timing?.sentences?.[Number(actEl.dataset.index)]
+          : loaded.timing?.paragraphs?.[
+              Number(actEl.dataset.index ?? actEl.dataset.paragraph)
+            ];
       const start =
         actEl.dataset.start !== undefined
           ? Number(actEl.dataset.start)
-          : loaded.timing?.paragraphs?.[Number(actEl.dataset.paragraph)]?.start;
+          : range?.start;
       const end =
         actEl.dataset.end !== undefined
           ? Number(actEl.dataset.end)
-          : loaded.timing?.paragraphs?.[Number(actEl.dataset.paragraph)]?.end;
+          : range?.end;
       if (Number.isFinite(start) && Number.isFinite(end)) {
         player.playRange(start, end);
       }
@@ -761,22 +793,6 @@ export async function bootstrap() {
     if (act === "remove-custom-sentence") {
       if (practice.removeSentence(actEl.dataset.id)) renderCurrent();
       else notify("移除失败，原句仍保留");
-      return;
-    }
-    if (act === "record-start" && chapter) {
-      recorder.start(chapter, Number(actEl.dataset.paragraph));
-      return;
-    }
-    if (act === "record-stop") {
-      recorder.stop();
-      return;
-    }
-    if (act === "record-play") {
-      recorder.play(actEl.dataset.id);
-      return;
-    }
-    if (act === "record-download") {
-      recorder.download(actEl.dataset.id);
       return;
     }
     if (act === "toggle-context-word") {
@@ -833,21 +849,13 @@ export async function bootstrap() {
         : "保存失败，输入内容仍在本页";
       return;
     }
-    if (e.target.id === "transfer-form" && chapter) {
+    if (e.target.id === "notebook-word-search") {
       e.preventDefault();
-      const input = $("transfer-input");
-      const val = input?.value?.trim();
-      if (!val) return;
-      const added = practice.addSentence({
-        chapter: chapter.id,
-        pattern: e.target.dataset.pattern || "",
-        text: val,
-        createdAt: Date.now(),
-      });
-      if (added) {
-        notify("已保存造句");
-        renderCurrent();
-      } else notify("保存失败，请保留输入内容");
+      const params = new URLSearchParams({ view: "words" });
+      const query = $("vocabulary-query").value.trim();
+      if (query) params.set("q", query);
+      if (route.recall) params.set("recall", "yes");
+      location.hash = `#/notebook?${params}`;
     }
   });
 
@@ -880,8 +888,7 @@ export async function bootstrap() {
       return;
     }
     if (e.target.id === "study-paragraph" && chapter) {
-      studyOpts.sourceParagraph = Number(e.target.value);
-      renderCurrent();
+      location.hash = `#/study/${chapter.id}?tab=read&paragraph=${Number(e.target.value)}`;
       return;
     }
     if (e.target.id === "library-page") {
@@ -925,17 +932,16 @@ export async function bootstrap() {
   wordDialog.addEventListener("close", wordCtrl.close);
   document.addEventListener("contextmenu", (e) => {
     if (
-      (e.pointerType === "touch" || matchMedia("(pointer: coarse)").matches) &&
-      e.target.closest(
-        ".sentence-stream, .word-token, .commentary-prose, .lesson-prose, #word-dialog",
-      )
+      (e.pointerType === "touch" ||
+        (!e.pointerType && matchMedia("(any-pointer: coarse)").matches)) &&
+      e.target.closest("#app") &&
+      !e.target.closest('input, textarea, [contenteditable="true"]')
     )
       e.preventDefault();
   });
   window.addEventListener("hashchange", navigate);
   window.addEventListener("pagehide", () => {
     player.flush();
-    recorder.leave();
   });
 
   const recovered = storage.recoveryPending && save();

@@ -552,15 +552,19 @@
     object-position: right 79%;
   }
 
-  .notebook-tabs a {
-    min-height: var(--space-11);
-    padding-inline: 14px;
-    border-radius: var(--radius-md);
-    font-size: var(--fs-0);
+  .notebook-spread {
+    grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+    padding-inline: clamp(var(--space-4), 3vw, var(--space-9));
+    padding-block-end: var(--space-6);
   }
 
-  .notebook-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  .notebook-tabs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .notebook-sheet {
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
   }
 
   .notebook-view .note-card,

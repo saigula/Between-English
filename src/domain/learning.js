@@ -102,10 +102,18 @@ export function wordKey(word, dictionary) {
       : key;
 }
 
+export function studyContexts(chapter) {
+  const contexts = chapter.learning?.contexts || [];
+  const selected = chapter.learning?.guide?.contexts;
+  return selected
+    ? contexts.filter((entry) => selected.includes(entry.id))
+    : contexts;
+}
+
 export function contextFor(chapter, paragraph, word, offset = null) {
   const key = word.toLowerCase().replaceAll("’", "'");
   const text = chapter.paragraphs?.[paragraph] || "";
-  const matches = (chapter.learning?.contexts || []).filter((entry) => {
+  const matches = studyContexts(chapter).filter((entry) => {
     if (entry.paragraph !== paragraph || entry.word !== key) return false;
     if (offset === null) return true;
     let start = text.indexOf(entry.quote);
@@ -120,6 +128,54 @@ export function contextFor(chapter, paragraph, word, offset = null) {
 
 export const wordContextKey = (entry) =>
   `${entry.chapter}:${entry.paragraph}:${entry.word}:${entry.sourceQuote}:${entry.offset ?? ""}`;
+
+export function groupedVocabulary(state, chapter) {
+  const groups = new Map();
+  function add(record) {
+    if (typeof record?.word !== "string" || !record.word) return;
+    if (!groups.has(record.word)) groups.set(record.word, []);
+    groups.get(record.word).push(record);
+  }
+  for (const record of state.wordContexts || []) {
+    if (!chapter || record.chapter === chapter) add(record);
+  }
+  if (!chapter) {
+    for (const word of state.words || []) add({ word });
+    for (const record of state.retired?.wordContexts || []) add(record);
+  }
+  return [...groups]
+    .sort(([a], [b]) => a.localeCompare(b, "en"))
+    .map(([word, records]) => ({
+      word,
+      records: records.sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)),
+    }));
+}
+
+export function removeVocabulary(state, word, chapter) {
+  const matches = (record) =>
+    record?.word === word && (!chapter || record.chapter === chapter);
+  const contexts = state.wordContexts || [];
+  const legacy = state.words || [];
+  const archived = state.retired?.wordContexts || [];
+  if (
+    !contexts.some(matches) &&
+    (chapter || (!legacy.includes(word) && !archived.some(matches)))
+  )
+    return state;
+  return {
+    ...state,
+    wordContexts: contexts.filter((record) => !matches(record)),
+    ...(!chapter && {
+      words: legacy.filter((item) => item !== word),
+      ...(state.retired && {
+        retired: {
+          ...state.retired,
+          wordContexts: archived.filter((record) => !matches(record)),
+        },
+      }),
+    }),
+  };
+}
 
 export function sourceQuoteFor(text, offset) {
   if (

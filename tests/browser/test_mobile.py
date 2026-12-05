@@ -84,6 +84,35 @@ def blind_touch_lookup(page):
     expect(dialog).to_be_hidden()
 
 
+def mobile_text_selection(page):
+    cdp = page.context.new_cdp_session(page)
+    for path, target in [
+        ("library", "#catalog-heading"),
+        (f"study/{CHAPTER}?tab=read", ".study-original .commentary-prose"),
+        ("notebook?view=words", "#notebook-heading"),
+        ("about", ".about-grid h2"),
+    ]:
+        open_route(page, path)
+        text = page.locator(target).first
+        text.scroll_into_view_if_needed()
+        expect(text).to_have_css("user-select", "none")
+        assert text.evaluate("""el => !el.dispatchEvent(new PointerEvent('contextmenu', {
+            bubbles: true, cancelable: true, pointerType: 'touch'
+        }))""")
+        box = text.bounding_box()
+        point = {"x": box["x"] + min(box["width"] / 2, 40),
+                 "y": box["y"] + min(box["height"] / 2, 12)}
+        cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [point]})
+        page.wait_for_timeout(450)
+        cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
+        assert page.evaluate("getSelection().toString()") == ""
+    open_route(page, f"study/{CHAPTER}?tab=notes")
+    note = page.locator("#note")
+    expect(note).to_have_css("user-select", "text")
+    note.fill("Editable note")
+    assert note.evaluate("el => { el.setSelectionRange(0, 8); return el.selectionEnd === 8; }")
+
+
 def no_horizontal_scroll(page):
     sizes = page.locator("html, #main, #listen-stream, #study-body").evaluate_all(
         "els => els.map(e => [e.scrollWidth, e.clientWidth])"
@@ -195,8 +224,8 @@ def phone_interactions(page):
         visited.extend(page.locator(".article-card").evaluate_all("els => els.map(el => el.dataset.chapter)"))
     assert visited == sorted(chapter["id"] for chapter in CHAPTERS if chapter["collection"] == "c04")
     page.locator("#catalog-filter-toggle").tap()
-    page.locator("#sort-filter").select_option("shortest")
-    expect(page.locator('#main[data-location$="sort=shortest"]')).to_be_visible()
+    expect(page.locator("#topic-filter, #sort-filter")).to_have_count(0)
+    expect(page.get_by_label("按难度筛选")).to_be_visible()
     page.locator("#catalog-filter-toggle").tap()
     page.locator("#library-search").fill("冰岛")
     page.get_by_role("button", name="搜索", exact=True).tap()
@@ -246,8 +275,7 @@ def phone_interactions(page):
     expect(page.locator("#study-play")).to_have_attribute("data-state", "playing")
     page.locator("#study-play").tap()
     page.locator('.study-tab[data-tab="read"]').tap()
-    expect(page.locator(".passage-overview h2")).to_have_text("午夜的日落")
-    source = page.locator("#reading-tools")
+    expect(page.locator(".study-original h2")).to_have_text("第 1 段原文")
     word = page.locator('.commentary-prose .word-token[data-word="sun"]').first
     word.tap()
     expect(page.locator("#word-dialog")).to_be_visible()
@@ -255,22 +283,23 @@ def phone_interactions(page):
     expect(page.get_by_role("button", name="移出生词本", exact=True)).to_be_visible()
     page.get_by_role("button", name="关闭释义").tap()
 
-    source.locator("summary").tap()
-    source.locator('[data-kind="sentence"]').first.tap()
-    source.locator('[data-kind="paragraph"]').tap()
+    page.locator('.study-original [data-kind="paragraph"]').tap()
     page.locator('.study-tab[data-tab="recite"]').tap()
+    assert page.locator('#study-body [data-action="record-start"]').count() == 0
+    full = page.locator("#recite-full-text")
+    full.locator(":scope > summary").tap()
+    full.locator("#recite-full-0 summary").tap()
+    full.locator('#recite-full-0 [data-kind="sentence"]').first.tap()
+    page.locator("#recite-my-saves > summary").tap()
     expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_hidden()
     page.locator("#recite-saved-sentence-0 summary").tap()
     expect(page.locator("#recite-saved-sentence-0 .lesson-prose")).to_be_visible()
     expect(page.locator("#recite-saved-paragraph-0")).to_be_visible()
-    assert "回声跟读" not in page.locator("#study-body").inner_text()
 
     page.locator('.study-tab[data-tab="transfer"]').tap()
     page.locator("#study-dialogue summary").tap()
     expect(page.locator("#study-dialogue dt").first).to_be_visible()
-    page.locator("#transfer-input").fill("This is my practice sentence.")
-    page.get_by_role("button", name="保存造句").tap()
-    expect(page.get_by_text("This is my practice sentence.", exact=True)).to_be_visible()
+    expect(page.locator("#transfer-form")).to_have_count(0)
 
     page.locator('.study-tab[data-tab="notes"]').tap()
     text = "手机布局回归测试"
@@ -288,10 +317,18 @@ def phone_interactions(page):
     expect(card.locator(".notebook-phonetic")).to_have_text("[sʌn]")
     expect(card.locator(".notebook-senses li").first).to_contain_text("太阳")
     expect(page.locator("#study-body blockquote, #study-source")).to_have_count(0)
+    card.get_by_role("button", name="移除生词 sun").tap()
+    expect(page.locator("#study-body .vocabulary-card")).to_have_count(0)
+    page.get_by_role("button", name="撤销").tap()
+    expect(card.get_by_role("heading", name="sun")).to_be_visible()
     page.locator('.study-tab[data-tab="recite"]').tap()
+    page.locator("#recite-my-saves > summary").tap()
     expect(page.locator("#recite-saved-sentence-0")).to_be_visible()
     open_route(page, "notebook?view=notes")
     expect(page.locator(".note-card")).to_contain_text(text)
+    open_route(page, "notebook?view=words")
+    expect(page.locator(".vocabulary-card")).to_have_count(1)
+    page.screenshot(path=str(ROOT / "qa/screenshots/notebook-vocabulary-phone.png"))
 
 
 def seed(page, raw):
@@ -433,7 +470,7 @@ if __name__ == "__main__":
             for theme in ("light", "dark"):
                 run_case(browser, size, lambda page: phone_layout(page, *size), theme=theme)
             print(f"PASS: {size[0]}×{size[1]} light and dark", flush=True)
-        for check in (blind_touch_lookup, phone_interactions, legacy_recovery, protected_import):
+        for check in (blind_touch_lookup, mobile_text_selection, phone_interactions, legacy_recovery, protected_import):
             run_case(browser, (390, 844), check)
             print(f"PASS: {check.__name__}", flush=True)
         for size in ((820, 900), (1024, 768), (1440, 1000), (1920, 1080)):

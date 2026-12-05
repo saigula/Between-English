@@ -5,6 +5,7 @@ import { studyView } from "../../src/features/study/views.js";
 import { english } from "../../src/shared/english.js";
 import { emptyState, emptySession } from "../../src/domain/session.js";
 import { contextFor } from "../../src/domain/learning.js";
+import { validRecitation } from "../../src/domain/study-guide.js";
 
 const chapters = JSON.parse(
   readFileSync(new URL("../../data/chapters.json", import.meta.url)),
@@ -18,8 +19,44 @@ const timings = JSON.parse(
 
 function hydrate(c) {
   const copy = structuredClone(c);
+  copy.meanings = JSON.parse(
+    readFileSync(new URL(`../../data/meanings/${c.id}.json`, import.meta.url)),
+  ).paragraphs;
+  const anchor = lessons[c.id].passages[0];
+  const focus = [anchor.paragraph, anchor.paragraph === 0 ? 1 : 0];
+  const sentences = new Map(
+    timings[c.id].sentences.map((sentence, index) => [
+      sentence.paragraph,
+      index,
+    ]),
+  );
   copy.learning = {
     ...lessons[c.id],
+    guide: {
+      focus,
+      outline: [],
+      contexts: [],
+      expressions: anchor.phrases.map((phrase) => ({
+        ...phrase,
+        paragraph: anchor.paragraph,
+      })),
+      points: [
+        {
+          kind: "paragraph",
+          paragraph: anchor.paragraph,
+          quote: copy.paragraphs[anchor.paragraph],
+          example: copy.paragraphs[anchor.paragraph],
+        },
+      ],
+      recitation: {
+        paragraphs: focus,
+        sentences: [...sentences.values()]
+          .slice(0, 3)
+          .map((index) => ({ index })),
+        coveredWords: 60,
+        totalWords: 100,
+      },
+    },
     groups: lessons[c.id].groups.map((g, i) => ({
       ...g,
       ...timings[c.id].groups[i],
@@ -48,14 +85,14 @@ test("every chapter renders all five study tabs cleanly", () => {
       });
       assert.match(html, /id="study-body"/);
       const sections = {
-        read: c.learning.passages[0].title,
-        recite: "精选背诵",
-        transfer: "句式和例句",
+        read: "本篇要点",
+        recite: "背诵段落",
+        transfer: "可迁移表达",
         notes: "保存笔记",
-        words: "本篇生词本",
+        words: "本篇生词",
       };
       assert(html.includes(sections[tab]), `${c.id} ${tab}`);
-      assert.doesNotMatch(html, /回声跟读|脱稿复述/);
+      assert.doesNotMatch(html, /回声跟读|脱稿复述|听辨与自查/);
     }
   }
 });
@@ -77,44 +114,80 @@ test("ordinary prose has no token tab stops and contextual glosses never use glo
   assert.doesNotMatch(other, /<rt>/);
 });
 
-test("recording UI allows append, marks real first records and explains unsaved audio", () => {
+test("recitation includes selected material and a final collapsed full text without a recorder", () => {
   const c = hydrate(chapters[0]);
   const paragraph = c.learning.passages[0].paragraph;
   const s = { ...emptySession(), passage: paragraph };
-  const recording = {
-    status: "idle",
-    records: [
-      {
-        id: "first",
-        chapter: c.id,
-        paragraph,
-        createdAt: 1,
-        duration: 6,
-        isFirst: true,
-        saved: true,
-      },
-      {
-        id: "later",
-        chapter: c.id,
-        paragraph,
-        createdAt: 2,
-        duration: 7,
-        isFirst: false,
-        saved: false,
-      },
-    ],
-  };
   const result = studyView({
     chapter: c,
     session: s,
     state: emptyState(),
     english: (text) => english(text),
-    recording,
     studyOpts: { tab: "recite" },
   });
-  assert.match(result, /再录一次/);
-  assert.match(result, /首次录音/);
-  assert.match(result, /请下载保存/);
-  assert.match(result, /data-action="record-play" data-id="first"/);
-  assert.match(result, /data-action="record-download" data-id="later"/);
+  assert.match(result, /背诵段落[\s\S]+背诵句子[\s\S]+全篇原文/);
+  assert.match(result, /60%/);
+  assert.doesNotMatch(
+    result,
+    /id="recite-full-text"[^>]*\sopen|data-action="record-/,
+  );
+});
+
+test("recommended recitation counts disjoint original words and enforces its coverage bounds", () => {
+  const paragraphs = [
+    "A bird took flight.",
+    "The heron stayed. It did not leave.",
+    "The air was cold.",
+  ];
+  const timing = {
+    paragraphs: [{}, {}, {}],
+    sentences: [
+      { paragraph: 0, text: "A bird took flight." },
+      { paragraph: 1, text: "The heron stayed." },
+      { paragraph: 1, text: "It did not leave." },
+      { paragraph: 2, text: "The air was cold." },
+    ],
+  };
+  const selection = {
+    paragraphs: [0],
+    sentences: [{ index: 2, cue: "did not leave" }],
+    coveredWords: 8,
+    totalWords: 15,
+  };
+  assert(validRecitation(selection, paragraphs, timing));
+  assert(
+    !validRecitation(
+      { ...selection, sentences: [{ index: 0 }] },
+      paragraphs,
+      timing,
+    ),
+  );
+  assert(
+    !validRecitation({ ...selection, coveredWords: 7 }, paragraphs, timing),
+  );
+  assert(
+    !validRecitation(
+      { ...selection, sentences: [{ index: 1 }], coveredWords: 7 },
+      paragraphs,
+      timing,
+    ),
+  );
+  assert(
+    !validRecitation(
+      {
+        ...selection,
+        sentences: [{ index: 1 }, { index: 2 }],
+        coveredWords: 11,
+      },
+      paragraphs,
+      timing,
+    ),
+  );
+  assert(
+    !validRecitation(
+      { ...selection, sentences: [{ index: 2, cue: "made-up cue" }] },
+      paragraphs,
+      timing,
+    ),
+  );
 });

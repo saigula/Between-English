@@ -1,6 +1,7 @@
 import {
   action,
   esc,
+  favoriteControl,
   icon,
   pad,
   playControl,
@@ -55,6 +56,7 @@ export function listenView({
   subMode = "en",
   sleepMinutes = 0,
   playback = null,
+  state = {},
 }) {
   const boardChapters = filterChapters(catalog, { collection: c.collection });
   const boardTitle = esc(c.book?.title || c.collection);
@@ -151,7 +153,10 @@ export function listenView({
           <h1 tabindex="-1">${esc(c.titleZh)}</h1>
           <p class="stage-subtitle en-serif" lang="en">${esc(c.title)}</p>
         </div>
-        ${action("open-playlist", icon("list"), 'aria-label="同类篇目" aria-haspopup="dialog"', "icon-btn playlist-trigger")}
+        <div class="stage-actions">
+          ${favoriteControl(c, state)}
+          ${action("open-playlist", icon("list"), 'aria-label="同类篇目" aria-haspopup="dialog"', "icon-btn playlist-trigger")}
+        </div>
         <div class="submode-group" role="group" aria-label="字幕显示">
             ${subModes
               .map(

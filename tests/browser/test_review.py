@@ -201,12 +201,8 @@ def interaction_check(browser, base):
     route(page, 'study/c04-19?tab=transfer')
     page.locator('#study-dialogue summary').click()
     assert page.locator('#study-dialogue h3').is_visible()
-    page.locator('#transfer-input').fill('I watched the sun dip below the horizon.')
-    page.locator('#transfer-form button[type="submit"]').click()
-    page.wait_for_selector('#study-body .recording-row')
-    assert 'I watched the sun dip below the horizon.' in page.locator('#study-body').inner_text()
-    page.locator('[data-action="remove-custom-sentence"]').first.click()
-    assert page.locator('#study-body .recording-row').count() == 0
+    expect(page.locator('#transfer-form')).to_have_count(0)
+    expect(page.locator('.study-section h2').first).to_have_text('可迁移表达')
     assert not errors, errors
     REPORT['interaction'].update({'listenControlsAndSingleLoop': True, 'playbackSettings': True, 'studyTransferAndDialogue': True})
     context.close()

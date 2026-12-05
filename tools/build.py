@@ -2,6 +2,7 @@
 from pathlib import Path
 import subprocess,json,hashlib,re,math,shutil,tempfile,sys
 from align_content import self_check,range_hash,REVIEW_VERSION
+from study_guides import compile_guides
 R=Path(__file__).resolve().parents[1]
 def write_changed(path,content):
  path.parent.mkdir(parents=True,exist_ok=True)
@@ -171,6 +172,9 @@ def content():
 
  previous=json.loads((R/'data/legacy-chapter-bounds.json').read_text())['chapters']
  manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'chapters':{}}
+ explanations=json.loads((R/'data/study-explanations.json').read_text())
+ assert set(explanations)<={c['id'] for c in catalog}, 'Unknown explanation chapter'
+ guides=compile_guides(R,catalog,editorial,timings,explanations)
  manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
  for c in catalog:
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
@@ -179,7 +183,7 @@ def content():
   metadata['textSha256']=timings[c['id']]['textSha256']
   if c is catalog[0]:metadata['preview']=c['paragraphs'][0]
   manifest['catalog'].append(metadata)
-  learning={**editorial[c['id']], 'groups':[
+  learning={**editorial[c['id']], 'guide':guides[c['id']], 'groups':[
    {**g,'start':t['start'],'end':t['end'],'review':review}
    for g,t,review in zip(editorial[c['id']]['groups'],timings[c['id']]['groups'],timings[c['id']]['groupReviews'])],
    'passages':[{**p,**timings[c['id']]['paragraphs'][p['paragraph']],
