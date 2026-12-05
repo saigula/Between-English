@@ -1370,6 +1370,15 @@ blockquote.lesson-prose {
 
 @media (max-width: 768px),
   (hover: none) and (pointer: coarse) and (max-height: 500px) {
+  html,
+  body {
+    background: var(--chrome);
+  }
+
+  .main-wrap {
+    background: var(--paper);
+  }
+
   button,
   a,
   summary {

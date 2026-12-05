@@ -52,6 +52,7 @@ import { shell } from "./shell.js";
 import { parseRoute } from "./router.js";
 import { createWordController } from "./word-controller.js";
 import { createBackupController } from "./backup-controller.js";
+import { bindMobileViewport } from "./mobile-viewport.js";
 
 export async function bootstrap() {
   let local;
@@ -105,6 +106,7 @@ export async function bootstrap() {
     currentTheme(),
   );
   applyTheme();
+  bindMobileViewport();
 
   const $ = (id) => document.getElementById(id);
 

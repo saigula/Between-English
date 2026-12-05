@@ -120,6 +120,97 @@ def no_horizontal_scroll(page):
     assert all(actual <= visible + 1 for actual, visible in sizes), sizes
 
 
+def phone_edges(page):
+    measurements = page.evaluate("""() => {
+        const header = document.querySelector('.site-header');
+        const dock = document.querySelector('.bottom-dock');
+        const body = document.body;
+        return {
+            top: header.getBoundingClientRect().top,
+            bottom: dock.getBoundingClientRect().bottom,
+            height: visualViewport.height,
+            rootScroll: scrollY,
+            edgesMatch: [header, dock].every(el =>
+                getComputedStyle(el).backgroundColor === getComputedStyle(body).backgroundColor),
+        };
+    }""")
+    assert abs(measurements["top"]) <= 1 and measurements["rootScroll"] == 0, measurements
+    assert abs(measurements["bottom"] - measurements["height"]) <= 1, measurements
+    assert measurements["edgesMatch"], measurements
+
+
+def phone_keyboard(page):
+    seed(page, json.dumps({"version": 2, "active": None, "sessions": {}, "clips": [], "words": ["sun"]}))
+    cdp = page.context.new_cdp_session(page)
+    cdp.send("Emulation.setSafeAreaInsetsOverride", {
+        "insets": {"top": 59, "topMax": 59, "bottom": 34, "bottomMax": 34}
+    })
+    # Simulate Safari's visual-only viewport resize, including delayed recovery after blur.
+    page.add_init_script("""(() => {
+        const viewport = visualViewport;
+        const native = Object.getOwnPropertyDescriptor(VisualViewport.prototype, 'height').get;
+        let visible = null;
+        Object.defineProperty(viewport, 'height', {get: () => visible ?? native.call(viewport)});
+        window.setKeyboardViewport = height => {
+            visible = height;
+            viewport.dispatchEvent(new Event('resize'));
+        };
+    })()""")
+    root = page.locator("html")
+    dock = page.locator(".bottom-dock")
+    for path, selector in [
+        ("library", "#library-search"),
+        ("notebook?view=words", "#vocabulary-query"),
+        (f"study/{CHAPTER}?tab=notes", "#note"),
+    ]:
+        open_route(page, path)
+        phone_edges(page)
+        assert page.locator(".site-header .brand").bounding_box()["y"] >= 59
+        nav = page.locator(".mobile-nav").bounding_box()
+        assert nav["y"] + nav["height"] <= 844 - 34 + 1
+        field = page.locator(selector)
+        assert field.evaluate("el => parseFloat(getComputedStyle(el).fontSize)") >= 16
+        field.tap()
+        field.fill("keyboard draft")
+        page.evaluate("setKeyboardViewport(380)")
+        expect(root).to_have_attribute("data-soft-keyboard", "open")
+        expect(dock).to_be_hidden()
+        bounds = field.bounding_box()
+        assert bounds["y"] + bounds["height"] <= 380, (path, bounds)
+        expect(field).to_be_focused()
+        # Android's keyboard can close while the input retains focus.
+        page.evaluate("setKeyboardViewport(null)")
+        expect(dock).to_be_visible()
+        expect(field).to_be_focused()
+        expect(field).to_have_value("keyboard draft")
+        phone_edges(page)
+
+        page.evaluate("setKeyboardViewport(300)")
+        expect(root).to_have_attribute("data-soft-keyboard", "compact")
+        expect(page.locator(".site-header")).to_be_hidden()
+        field.evaluate("el => el.blur()")
+        expect(dock).to_be_hidden()
+        page.evaluate("setKeyboardViewport(null)")
+        expect(dock).to_be_visible()
+        expect(page.locator(".site-header")).to_be_visible()
+        expect(field).to_have_value("keyboard draft")
+        phone_edges(page)
+        no_horizontal_scroll(page)
+
+    # Android-style layout resizing uses the same controls and restores the shell.
+    note = page.locator("#note")
+    note.tap()
+    page.set_viewport_size({"width": 390, "height": 470})
+    expect(root).to_have_attribute("data-soft-keyboard", "open")
+    expect(dock).to_be_hidden()
+    in_viewport(page.get_by_role("button", name="保存笔记"), 390, 470, touch=True)
+    page.set_viewport_size({"width": 390, "height": 844})
+    expect(dock).to_be_visible()
+    page.get_by_role("button", name="保存笔记").tap()
+    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    phone_edges(page)
+
+
 def saved(page):
     raw = page.evaluate("key => localStorage.getItem(key)", KEY)
     return json.loads(raw) if raw else None
@@ -134,6 +225,7 @@ def check_transport(page, selector, width, height):
 
 def phone_layout(page, width, height):
     open_route(page, "library")
+    phone_edges(page)
     brand = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
     no_horizontal_scroll(page)
     expect(page.locator(".ambient-backdrop")).to_be_hidden()
@@ -461,7 +553,7 @@ if __name__ == "__main__":
             for theme in ("light", "dark"):
                 run_case(browser, size, lambda page: phone_layout(page, *size), theme=theme)
             print(f"PASS: {size[0]}×{size[1]} light and dark", flush=True)
-        for check in (blind_touch_lookup, mobile_text_selection, phone_interactions, legacy_recovery, protected_import):
+        for check in (blind_touch_lookup, mobile_text_selection, phone_keyboard, phone_interactions, legacy_recovery, protected_import):
             run_case(browser, (390, 844), check)
             print(f"PASS: {check.__name__}", flush=True)
         for size in ((820, 900), (1024, 768), (1440, 1000), (1920, 1080)):

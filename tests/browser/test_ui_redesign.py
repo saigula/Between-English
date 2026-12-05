@@ -203,9 +203,10 @@ def special_preferences(browser):
     assert page.locator('meta[name="theme-color"]').count() == 2
     assert sorted(page.locator('meta[name="theme-color"]').evaluate_all(
         "(tags) => tags.map(tag => tag.content.toLowerCase())"
-    )) == ["#141c28", "#f2efe7"]
+    )) == ["#1a2330", "#eaece3"]
     page.locator("#theme-toggle").click()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    expect(page.locator('meta[name="theme-color"][media="all"]')).to_have_attribute("content", "#1a2330")
     assert page.locator("html").evaluate("(el) => getComputedStyle(el).colorScheme") == "dark"
     route(page, "library")
     expect(page.locator("#main h1")).to_have_css("color", "rgb(243, 238, 229)")

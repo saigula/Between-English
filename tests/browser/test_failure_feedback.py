@@ -1,12 +1,24 @@
 """Unsaved actions must say so, with real localStorage in isolated contexts."""
+from contextlib import contextmanager
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import json, os, shutil
+import json, os, shutil, subprocess, sys
 from playwright.sync_api import sync_playwright
 
 R = Path(__file__).resolve().parents[2]
 KEY = 'between_listening_v2'
 URL = (R / 'index.html').as_uri()
+
+
+@contextmanager
+def served_entry():
+    with subprocess.Popen([sys.executable, 'tools/serve.py', 'dist', '--port', '0'],
+                          cwd=R, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True) as server:
+        try:
+            port = int(server.stdout.readline())
+            yield f'http://127.0.0.1:{port}/index.html'
+        finally:
+            server.terminate()
 
 
 def route(page, path):
@@ -34,7 +46,7 @@ def legacy_fixture():
                     'current': 'The historic text revision, also preserved.'}}}}}
 
 
-with sync_playwright() as p:
+with served_entry() as http_entry, sync_playwright() as p:
     candidates = [os.environ.get('BETWEEN_BROWSER'), shutil.which('chromium'),
                   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
     executable = next((x for x in candidates if x and Path(x).exists()), None)
@@ -47,7 +59,9 @@ with sync_playwright() as p:
         page.on('pageerror', lambda error: errors.append(str(error)))
         fixture = legacy_fixture()
         page.add_init_script(f'localStorage.setItem({json.dumps(KEY)}, {json.dumps(json.dumps(fixture))});')
-        page.goto(URL + '#/study/c01-23?tab=notes')
+        # An HTTP origin gives both tabs the same native storage across browsers.
+        entry = http_entry if fault == 'conflict' else URL
+        page.goto(entry + '#/study/c01-23?tab=notes')
         page.wait_for_selector('#note')
         assert page.locator('#note').input_value() == fixture['sessions']['c01-23']['note']
         expected = stored(page)
@@ -71,8 +85,9 @@ with sync_playwright() as p:
             # Another page writes an independently changed valid record using
             # the browser's actual storage, so the first page must reject it.
             peer = context.new_page()
-            peer.goto(URL + '#/library')
+            peer.goto(entry + '#/library')
             peer.wait_for_selector('.article-card')
+            assert stored(peer) == expected
             expected = peer.evaluate('''key => {
               const value = JSON.parse(localStorage.getItem(key));
               value.sessions['c01-23'].note = 'Saved by the other isolated page.';

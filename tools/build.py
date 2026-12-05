@@ -221,7 +221,7 @@ def build():
  assets=json.loads((R/'build/asset-manifest.json').read_text())
  shell=(R/'src/app/document.html').read_text()
  tokens=(R/'src/styles/tokens.css').read_text()
- for token in ('paper','seal','on-seal'):
+ for token in ('chrome','seal','on-seal'):
   values=re.search(rf'--{token}:\s*light-dark\((#[a-fA-F0-9]{{6}}),\s*(#[a-fA-F0-9]{{6}})\)',tokens).groups()
   for theme,value in zip(('light','dark'), values):
    placeholder=f'{token}-{theme}'.upper().replace('-','_')

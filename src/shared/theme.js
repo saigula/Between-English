@@ -1,6 +1,8 @@
 import { esc } from "./ui.js";
 
 const KEY = "between:theme";
+const systemTheme = () =>
+  matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 const read = () => {
   try {
     return localStorage.getItem(KEY);
@@ -11,7 +13,7 @@ const read = () => {
 export function currentTheme() {
   const saved = read();
   if (saved === "light" || saved === "dark") return saved;
-  return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  return systemTheme();
 }
 export function desktopScene({ light, dark }, theme, className) {
   return `<picture class="${className}" aria-hidden="true">
@@ -25,6 +27,17 @@ export function desktopScene({ light, dark }, theme, className) {
 
 export function applyTheme(theme = currentTheme()) {
   document.documentElement.dataset.theme = theme;
+  const followsSystem = theme === systemTheme();
+  for (const meta of document.querySelectorAll(
+    'meta[name="theme-color"][data-scheme]',
+  )) {
+    const scheme = meta.dataset.scheme;
+    meta.media = followsSystem
+      ? `(prefers-color-scheme: ${scheme})`
+      : scheme === theme
+        ? "all"
+        : "not all";
+  }
   for (const source of document.querySelectorAll("[data-scene-source]")) {
     if (source.getAttribute("srcset") !== source.dataset[theme]) {
       source.srcset = source.dataset[theme];
