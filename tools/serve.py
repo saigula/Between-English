@@ -2,7 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import argparse, re, signal, sys
+import argparse, errno, re, signal, sys
 
 class RangeFiles(SimpleHTTPRequestHandler):
     # ponytail: browser single ranges only; add suffix/multipart if a real client needs them.
@@ -54,13 +54,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', nargs='?', default='.')
     parser.add_argument('--port', type=int, default=8000)
+    parser.add_argument('--fallback', action='store_true', help='Use an available port if the requested port is busy')
+    parser.add_argument('--show-url', action='store_true', help='Print the preview URL instead of the port number')
     args = parser.parse_args()
     folder = Path(args.directory).resolve()
     if not folder.is_dir() or not 0 <= args.port <= 65535:
         parser.error('Expected an existing directory and a port from 0 to 65535')
-    server = ThreadingHTTPServer(('127.0.0.1', args.port), partial(RangeFiles, directory=str(folder)))
+    handler = partial(RangeFiles, directory=str(folder))
+    try:
+        server = ThreadingHTTPServer(('127.0.0.1', args.port), handler)
+    except OSError as error:
+        if error.errno != errno.EADDRINUSE:
+            raise
+        if not args.fallback:
+            parser.error(f'Port {args.port} is already in use. Choose another port or use --fallback.')
+        server = ThreadingHTTPServer(('127.0.0.1', 0), handler)
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
-    print(server.server_port, flush=True)
+    address = f'http://127.0.0.1:{server.server_port}/index.html' if args.show_url else server.server_port
+    print(address, flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

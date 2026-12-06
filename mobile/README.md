@@ -4,30 +4,42 @@
 
 ## 准备离线包
 
-安装依赖后，从仓库根目录开始执行以下命令。 [依赖安装](../README.md#本地开发与构建)
+从仓库根目录开始，先安装 JavaScript 依赖并生成 Web 离线包。 [克隆及依赖安装](../README.md#本地开发与构建)
 
 ```sh
-npm run verify
+npm ci
+npm run build
 cd mobile
 npm ci
-npm run sync
 ```
 
-`npm run sync` 从已验证的 Web 发布包生成 `www/` 并同步到原生工程。音频清单和逐篇哈希写入 `artifacts/bundled-content.json`。
+下方命令从 `mobile/` 执行。`prepare:web` 将 Web 包复制到 `www/`，并写入音频清单。每次重新构建 Web 包后，还需要同步目标平台。
 
 ## Android
 
-需要 Java 21 和与项目配置匹配的 Android SDK。在 `mobile/` 内运行构建命令。 [Gradle 配置](android/variables.gradle)
+安装 Java 21 和 Android SDK Platform 36，并确认命令中的路径指向本机安装位置。可用 Android Studio 的 SDK Manager 安装 SDK。 [Gradle 配置](android/variables.gradle)
 
 ```sh
+npm run prepare:web
+npm exec -- cap sync android
 JAVA_HOME=/你的/Java21 ANDROID_HOME=/你的/AndroidSDK npm run build:android
 ```
+
+Windows PowerShell 中用 `$env:JAVA_HOME` 和 `$env:ANDROID_HOME` 设置路径，再运行 `npm run build:android`。
 
 调试 APK 输出在 `android/app/build/outputs/apk/debug/app-debug.apk`。将 APK 复制到手机打开，或使用 `adb install -r` 覆盖安装。覆盖安装需要相同应用标识和签名。使用仓库内本机工具链的构建由 `.cache/mobile-toolchain/debug.keystore` 提供调试签名，请妥善保存该密钥。
 
 ## iOS
 
-完成 Xcode 首次启动和 SDK 授权，在 Xcode 的 Accounts 登录 Apple ID。同步内容后，在 `mobile/` 内运行 `npm run open:ios`。在 App target 的 Signing & Capabilities 选择开发 Team，连接并信任 iPhone，按系统要求开启开发者模式后构建运行。首次解析原生依赖时需要网络。
+在 macOS 上完成 Xcode 首次启动和 SDK 授权，然后执行以下命令。
+
+```sh
+npm run prepare:web
+npm exec -- cap sync ios
+npm run open:ios
+```
+
+在 Xcode 的 Accounts 登录 Apple ID，在 App target 的 Signing & Capabilities 选择自己的开发 Team。连接并信任 iPhone，按系统要求开启开发者模式，在 Xcode 里选中设备并运行。首次解析原生依赖需要网络。
 
 ## 本机数据与验收
 

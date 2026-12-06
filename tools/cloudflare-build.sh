@@ -48,4 +48,5 @@ python3 -m venv .venv
 .venv/bin/python -m playwright install chromium
 export LD_LIBRARY_PATH="$qa/runtime/usr/lib/x86_64-linux-gnu:$qa/runtime/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export FONTCONFIG_FILE="$qa/fonts.conf"
+npm run check:public
 npm run verify

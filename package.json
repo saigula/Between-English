@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "node tools/dev.mjs",
+    "preview": "node tools/python.mjs tools/serve.py dist --fallback --show-url",
     "build": "node tools/python.mjs tools/build.py",
     "check": "node tools/check-architecture.mjs && npm run format:check",
+    "check:public": "node tools/check-public.mjs",
     "test": "node --test tests/unit/*.test.mjs",
     "test:browser": "node tools/python.mjs tools/verify.py --browser-only",
     "verify": "node tools/python.mjs tools/verify.py",

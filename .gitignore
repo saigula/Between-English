@@ -36,8 +36,46 @@ temp/
 # Environment and local configuration
 .env
 .env.*
+*.env
+.dev.vars
+.dev.vars.*
 !.env.example
 !.env.template
+!.dev.vars.example
+!.dev.vars.template
+.npmrc
+.netrc
+.aws/
+.ssh/
+id_rsa
+id_ed25519
+local.properties
+
+# Signing keys, profiles and local app exports
+*.[pP]8
+*.[pP]12
+*.[pP][eE][mM]
+*.[pP][fF][xX]
+*.key
+*.ppk
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+*.ipa
+*.apk
+*.aab
+*.xcarchive/
+*.xcresult/
+/mobile/ios/ExportOptions.plist
+
+# Learning records and local device backups
+between-listening-backup*.json
+between-listening-raw*.json
+between-backup*.json
+backups/
+device-backups/
+WebsiteData/
 
 # Editors and IDEs
 .idea/
@@ -68,9 +106,29 @@ qa/tmp/
 
 # Local production sources and personal-use audio
 content-private/
+/pipeline/
 /assets/九大分类内容创作规范/
 /assets/audio/listening/*.timeline.json
 /assets/audio/listening/batch_report.json
+/docs/CONTENT-ENRICHMENT-GUIDE.md
+/data/study-explanations.json
+/tools/study_guides.py
+/tools/study-patterns.mjs
+/tools/tts_pipeline/
+/tools/synthesize_listening.py
+/tools/import_completed_listening.py
+/tools/import_dictionary_words.py
+/tools/import_new_nine.py
+/tools/integrate_270_gemini.py
+/tools/merge_editorial_enrichment.py
+/tools/mascot_assets.py
+制作说明.md
+选题目录270篇/
+全部270篇目录.*
+*.numbers
+*.fig
+*.psd
+*.sketch
 
 # Mascot design sources live in the sibling project ../吉祥物 (moved out 2026-10-25)
 assets/吉祥物/

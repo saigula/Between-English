@@ -1,4 +1,4 @@
-import { pythonExecutable } from "./python.mjs";
+import { pythonEnv, pythonExecutable } from "./python.mjs";
 import { context } from "esbuild";
 import { execFileSync, spawn } from "node:child_process";
 import { once } from "node:events";
@@ -7,6 +7,7 @@ import path from "node:path";
 import { options } from "./bundle.mjs";
 execFileSync(pythonExecutable, ["tools/build.py"], {
   stdio: "inherit",
+  env: pythonEnv,
 });
 const ctx = await context({
   ...options,
@@ -19,6 +20,7 @@ const ctx = await context({
         build.onStart(() => {
           execFileSync(pythonExecutable, ["tools/build.py", "--content-only"], {
             stdio: "inherit",
+            env: pythonEnv,
           });
         });
         build.onLoad({ filter: /content-manifest\.json$/ }, async (args) => ({
@@ -45,11 +47,19 @@ const ctx = await context({
   ],
 });
 await ctx.watch();
+const requestedPort = process.env.PORT;
 const server = spawn(
   pythonExecutable,
-  ["tools/serve.py", ".", "--port", String(Number(process.env.PORT || 8000))],
+  [
+    "tools/serve.py",
+    ".",
+    "--port",
+    requestedPort || "8000",
+    ...(!requestedPort ? ["--fallback"] : []),
+  ],
   {
     stdio: ["ignore", "pipe", "inherit"],
+    env: pythonEnv,
   },
 );
 server.once("error", (error) => {

@@ -12,7 +12,7 @@
 [![Offline First](https://img.shields.io/badge/Offline-First-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
 [![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-2f3e46?style=flat-square)](mobile/README.md)
 
-[**在线预览**](https://between.saigula.com/) · [核心特性](#核心特性) · [界面预览](#界面预览) · [网页版使用](#网页版下载与使用) · [手机版使用](#手机版下载与使用) · [本地开发](#本地开发与构建) · [MIT 许可证全文](./LICENSE) · [内容授权](#开源协议与内容声明)
+[**在线使用**](https://between.saigula.com/) · [从零运行](#本地开发与构建) · [离线与部署](#网页版下载与使用) · [手机版](#手机版下载与使用) · [界面预览](#界面预览) · [内容授权](#开源协议与内容声明)
 
 </div>
 
@@ -26,9 +26,9 @@
 
 ## 内容与能力概览
 
-| 270 篇长音频 | 7,166 条句级字幕 | 14,743 词条词典 | 100% 本机主权 |
+| 270 篇长音频 | 7,166 条句级字幕 | 14,743 词条词典 | 本机学习记录 |
 | :--- | :--- | :--- | :--- |
-| `C01`–`C09` 九大板块各 30 篇<br/>总时长约 **16.58 小时**（994.5 分钟）<br/>15 位 Google Gemini TTS 音色 | `stable-ts` 强制对齐时间轴<br/>逐段中文对照<br/>270 篇精学与背诵材料 | 离线 ECDICT 词库<br/>按首字母分片加载<br/>语境释义匹配具体原文 | `localStorage`<br/>首次尝试不可覆盖<br/>坏档与冲突写入保护 |
+| 九大板块各 30 篇<br/>总时长约 **16.58 小时**<br/>15 种 Google Gemini TTS 音色 | 句级与逐词播放时间轴<br/>逐段中文对照<br/>270 篇精学与背诵材料 | 离线 ECDICT 词库<br/>按首字母分片加载<br/>语境释义匹配具体原文 | `localStorage`<br/>JSON 备份与恢复<br/>坏档与冲突写入保护 |
 
 ---
 
@@ -54,7 +54,7 @@
     </td>
     <td align="center" width="38%">
       <img src="docs/screenshots/study-desktop.png" alt="精学页桌面端" />
-      <br /><sub><b>精学拆解（Desktop）</b> · 五标签页精读</sub>
+      <br /><sub><b>精学（Desktop）</b> · 本篇要点与背诵</sub>
     </td>
     <td align="center" width="24%">
       <img src="docs/screenshots/learning-first-listen-390.png" alt="纯听页手机端" />
@@ -77,30 +77,28 @@
 
 ### 构建离线包后直接打开
 
-1. 按[本地开发与构建](#本地开发与构建)安装依赖，再运行 `npm run build` 生成自包含的 `dist/`。
-2. 双击 `dist/index.html`，即可在浏览器中离线听读。
+按[本地开发与构建](#本地开发与构建)完成克隆和 `npm ci`。在仓库根目录运行 `npm run build`，然后用 Chrome 或 Edge 打开 `dist/index.html`。构建完成后可以断网听读。
 
 > [!IMPORTANT]
 > 移动离线包时请复制整个 `dist/` 文件夹，脚本、插画、词典和音频均通过相对路径加载。
 
 ### 本机静态服务打开
 
-```sh
-# 生成 dist/
-npm run build
+完成 `npm ci` 后，在仓库根目录执行以下命令。
 
-# 启动自带的轻量静态服务（原生支持音频 Range 跳转与 127.0.0.1 安全上下文）
-python3 tools/serve.py dist --port 8000
+```sh
+npm run build
+npm run preview
 ```
 
-在浏览器访问 `http://127.0.0.1:8000/index.html`。
+打开终端显示的 `http://127.0.0.1:端口/index.html`。服务支持音频字节范围请求。默认端口为 8000，端口占用时会另选可用端口。按 `Ctrl+C` 可停止。
 
 ### 自行部署到静态托管
 
 上传整个 `dist/` 到支持 HTTPS 和 MP3 字节范围请求的静态托管服务。官方在线预览使用 Cloudflare Workers Static Assets，部署配置见 `wrangler.jsonc`。详见[静态发布说明](docs/RELEASE.md#更新官方在线预览)。
 
 > [!TIP]
-> 网页版记录存于当前浏览器。清理站点数据之前，可在「关于句间」导出含收藏与学习记录的 JSON 备份。
+> 网页版记录跟当前浏览器和页面地址绑定。日常使用时请沿用同一个地址。更换端口或清理站点数据前，可在「关于句间」导出含收藏与学习记录的 JSON 备份。
 
 ---
 
@@ -119,44 +117,60 @@ python3 tools/serve.py dist --port 8000
 
 ### iOS（iPhone / iPad）
 
-由于苹果签名分发限制，开源仓库默认不提供通用 `.ipa`，推荐以下两种方式：
-
-- **方式 A · 免编译（推荐日常使用）**：用 iPhone Safari 打开[在线预览](https://between.saigula.com/) → 点击底部「**分享**」→「**添加到主屏幕**」。
-- **方式 B · Xcode 真机编译（完整原生离线包）**：使用 macOS + Xcode 登录个人 Apple ID Team 签名真机运行（已配置 `UIBackgroundModes: audio` 与 `AVAudioSession` 播放类别）：
-
-```sh
-npm run build
-cd mobile
-npm ci
-npm run sync
-npx cap open ios
-```
-
-详细构建环境变量（Java 21 / Android SDK / 调试签名）请查阅 [mobile/README.md](mobile/README.md)。
+- 日常在线使用可在 Safari 打开[句间网页版](https://between.saigula.com/)，再从分享菜单选择「添加到主屏幕」。
+- 原生离线使用需要 macOS、Xcode 和适用于设备的开发签名。按[移动端构建说明](mobile/README.md#ios)同步资源并安装。
 
 ---
 
 ## 本地开发与构建
 
-> [!NOTE]
-> 本仓库内置 270 篇逐篇存放的 96 kbps 单声道 MP3（约 683 MiB）。浅克隆可以节省下载历史版本所需的时间和空间。
-> ```sh
-> git clone --depth 1 https://github.com/saigula/Between-English.git
-> ```
+安装 Git、Node.js 22.12 或以上、Python 3.10 或以上，并确保它们可以在终端运行。macOS 和 Linux 使用 `python3`，Windows PowerShell 使用 `python`。首次克隆和 `npm ci` 需要联网，课程音频约 683 MiB。
 
-公开仓内置完整构建所需的课程成品、时间轴与本地资源。安装依赖后，运行 `npm run verify` 生成可部署的 `dist/`，或运行 `npm run dev` 启动本地开发。
-
-**前置环境**：`Node.js ≥ 22.12` · `Python ≥ 3.10`
+从终端执行以下命令，Windows PowerShell 也可使用同一组命令。
 
 ```sh
+git clone --depth 1 https://github.com/saigula/Between-English.git
+cd Between-English
 npm ci
-python3 -m venv .venv
-.venv/bin/python -m pip install -r tools/requirements-qa.txt
-.venv/bin/python -m playwright install chromium
 npm run dev
 ```
 
-启动后访问 `http://127.0.0.1:8000/index.dev.html`（可通过 `PORT=9000 npm run dev` 修改端口；Windows 请使用 `.venv\Scripts\python.exe`）。
+用浏览器打开终端显示的 `http://127.0.0.1:端口/index.dev.html`。服务优先使用 8000，忙时会另选可用端口。日常使用到这里就可以开始选篇和播放。要生成可独立使用的离线包，在同一仓库根目录运行 `npm run build`。
+
+### 跑完整回归（维护时使用）
+
+完整回归额外使用 Playwright。建议使用与 CI 一致的 Python 3.12，或已安装的兼容版本。以下命令从仓库根目录执行。
+
+macOS / Linux
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r tools/requirements-qa.txt
+.venv/bin/python -m playwright install chromium
+npm run verify
+```
+
+Windows PowerShell
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r tools/requirements-qa.txt
+.\.venv\Scripts\python.exe -m playwright install chromium
+npm run verify
+```
+
+Linux 如果缺少 Chromium 的系统依赖，可在支持的发行版上用 `.venv/bin/python -m playwright install --with-deps chromium` 安装。
+
+### 提交到公开仓前
+
+维护者可在自己的 clone 中启用仓库钩子，并随时手工检查 Git 暂存区。
+
+```sh
+git config --local core.hooksPath .githooks
+npm run check:public
+```
+
+钩子检查提交和推送中的制作资料、签名文件、备份和常见凭证。GitHub Actions 与 Cloudflare 构建也检查公开快照。请将制作原稿、账户令牌、签名密钥和学习备份保存在仓库外或被忽略的本地目录。
 
 <details>
 <summary><b>展开查看全部构建/测试命令、目录结构与常见问题（FAQ）</b></summary>
@@ -168,7 +182,8 @@ npm run dev
 | 命令 | 说明 |
 | :--- | :--- |
 | `npm run build` | 校验正文/时间轴/词典/音频哈希，构建 `dist/` 发布包 |
-| `npm run check` | AST 架构分层检查（无循环依赖、38+ `data-action` 覆盖）与 Prettier 校验 |
+| `npm run check` | 架构分层、界面规范与 Prettier 校验 |
+| `npm run check:public` | 检查 Git 暂存区中的私有文件、学习备份与常见凭证 |
 | `npm test` | 运行全部单元测试 |
 | `npm run test:browser` | 运行 Playwright 浏览器回归（HTTP、`file://`、本机收藏和响应式布局） |
 | `npm run verify` | 完整执行构建、静态检查、单元测试与全部浏览器回归，刷新 `qa/reports/` |
@@ -179,12 +194,12 @@ npm run dev
 ```text
 between/
 ├── src/                    # 前端源码（app → features / infrastructure / domain / shared）
-├── data/                   # 篇目元数据、段落译文、句级时间轴、精修内容、离线词典
-├── assets/                 # 270 篇 96k 单声道 MP3、字幕与无损 WebP 插画
+├── data/                   # 正文、段落译文、时间轴、精学成品与离线词典
+├── assets/                 # 270 篇 96k 单声道 MP3、字幕与成品插画和字体
 ├── mobile/                 # Capacitor 8 Android / iOS 原生工程与后台音频保活配置
-├── tools/                  # esbuild 打包、架构检查、音频/时间轴校验与内容合并脚本
+├── tools/                  # 打包、静态预览、架构检查与内容校验
 ├── tests/                  # 单元测试（tests/unit）与 Playwright 回归（tests/browser）
-└── docs/                   # 架构、设计、UI 规范、内容规范、测试与发布文档
+└── docs/                   # 界面维护、测试、发布与内容授权文档
 ```
 
 ### 常见问题（FAQ）
