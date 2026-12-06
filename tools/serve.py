@@ -2,7 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import argparse, errno, re, signal, sys
+import argparse, errno, re, signal
 
 class RangeFiles(SimpleHTTPRequestHandler):
     # ponytail: browser single ranges only; add suffix/multipart if a real client needs them.
@@ -69,10 +69,17 @@ def main():
         if not args.fallback:
             parser.error(f'Port {args.port} is already in use. Choose another port or use --fallback.')
         server = ThreadingHTTPServer(('127.0.0.1', 0), handler)
-    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
     address = f'http://127.0.0.1:{server.server_port}/index.html' if args.show_url else server.server_port
-    print(address, flush=True)
+
+    def stop(*_):
+        signal.signal(signal.SIGINT, signal.SIG_IGN)
+        signal.signal(signal.SIGTERM, signal.SIG_IGN)
+        raise KeyboardInterrupt
+
     try:
+        signal.signal(signal.SIGINT, stop)
+        signal.signal(signal.SIGTERM, stop)
+        print(address, flush=True)
         server.serve_forever()
     except KeyboardInterrupt:
         pass
