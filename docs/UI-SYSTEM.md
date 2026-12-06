@@ -1,33 +1,11 @@
-# 句间界面规范
+# 界面维护
 
-## 颜色与排版
+[颜色与排版变量](../src/styles/tokens.css)是浅深样式的共同入口。页面底色用 `--paper`，内容面板用 `--panel`，导航用 `--chrome`。正文和辅助文字使用 `--ink`、`--ink-2` 和 `--muted`。使用 `--line-strong` 标识可操作控件边界，主按钮用 `--seal` 和 `--on-seal`。[板块数据](../data/collections.json)中的 `tone` 用于板块标识。
 
-[设计变量](../src/styles/tokens.css)集中定义浅色和深色。页面底色用 `--paper`，内容面板用 `--panel`，正文、次要正文和辅助文字依次使用 `--ink`、`--ink-2`、`--muted`。分隔线用 `--line`，控件边框用 `--line-strong`。朱印主按钮使用 `--seal` 和 `--on-seal`。按钮共有朱印、朱砂描边和中性描边三种。
+[通用布局](../src/styles/layout.css)和 [页面控件](../src/styles/views.css)提供公共样式。宽度变化由 [桌面布局](../src/styles/desktop.css)和 [手机布局](../src/styles/phone.css)处理。[精学布局](../src/styles/study.css)管理阅读区和底栏。[手机视口处理](../src/app/mobile-viewport.js)跟随软键盘开合并恢复导航。
 
-浅色用象牙纸面、青墨与朱砂，深色用靛墨底、月白正文与暖珊瑚。`--chrome` 区分导航和正文，`--index-paper` 与 `--index-ink` 标示要点的展开状态、迁移例句和背诵编号。深色桌面背景图降低饱和度和亮度。
+字号使用 `--fs-0` 至 `--fs-5`，最小 0.8125 rem。手机搜索和笔记输入使用 `--fs-2`。触控目标至少 44 × 44 px，键盘焦点环为 2 px。每屏最多一个实心主操作。样式支持高对比、强制颜色与减少动态效果。
 
-[板块目录数据](../data/collections.json)中的 `tone` 映射到靛蓝或胭脂。目录小色块和篇目板块标签使用这组颜色。深色主题将标识色与象牙白混合，再配墨色文字。
+版本随包提供 Noto Serif CJK SC 的 [拉丁子集](../assets/fonts/between-serif-latin.woff2)和 [标题子集](../assets/fonts/between-serif-headings.woff2)，合计 325,100 字节。字体许可见 [SIL Open Font License](licenses/Noto-Serif-CJK.txt)，子集工具见 [字体脚本](../tools/subset_ui_fonts.py)。
 
-字号使用 `--fs-0` 至 `--fs-5`，范围为 0.8125–2.5 rem。中文 UI 使用系统字族，英文长文使用衬线字族，时间与段落编号使用等宽字族。间距以 4 px 为步进，主要圆角为 4、8、10、14 px。响应式样式分别定义[桌面布局](../src/styles/desktop.css)和[手机布局](../src/styles/phone.css)。通用控件见[布局样式](../src/styles/layout.css)和[页面样式](../src/styles/views.css)。
-
-## 页面与操作
-
-| 页面 | 布局与交互 |
-| --- | --- |
-| 选篇 `#/library` | 九个板块、搜索、时长与难度筛选、分页和篇目收藏。默认按编号排列。手机左侧为板块目录，右侧篇目单列。板块以色条和淡色底区分，难度同时使用文字与底色。 |
-| 纯听 `#/listen/:id` | 盲听、英文、中英双语使用同一播放器。手机盲听长按显示整段字幕，松手恢复模糊。单点单词查看释义，上一句、下一句及前后十秒都在播放控件中。当前词以朱砂色和轻微放大标识。 |
-| 精学 `#/study/:id` | 「本篇要点」用一份单栏清单呈现原句、文中用法和适用的迁移例句。按原文顺序编号，简单、较难与困难篇目分别至少 15、20、25 条。背诵直接显示顺序编号的推荐原文，滚动时可以随时切换英文和中英对照。 |
-| 笔记本 `#/notebook` | 分类导航与内容分栏，窄屏将分类放在内容上方。生词按词合并，可搜索、遮住释义、移除和撤销。篇目和背诵收藏可回看与取消。 |
-| 关于 `#/about` | 提供内容及声源信息，备份通过校验后可以明确确认覆盖。 |
-
-[精学阅读样式](../src/styles/study.css)将操作栏放在独立于正文的底部区域。正文独立滚动，手机保留全局底部导航。触屏页面统一关闭正文选字与长按菜单，输入框和笔记保留选字。盲听保留应用内长按显字手势。触控目标至少 44 × 44 px。键盘焦点环使用 2 px 朱砂描边，强制颜色模式使用系统色。
-
-手机页头与底栏用导航底色铺至可用屏幕边缘，按钮避开设备安全区，内容在两者之间滚动。手机输入文字使用 `--fs-2`。[键盘视口处理](../src/app/mobile-viewport.js)在软键盘弹出时暂收底栏和当前页面的辅助导航，给编辑区留出空间，关闭键盘后恢复。
-
-高对比偏好增强分隔线和辅助文字。减少动态效果偏好缩短动画与过渡，并使用即时滚动。浅深主题均检查正文至少 4.5:1 和控件边框至少 3:1。[架构检查](../tools/check-architecture.mjs)校验颜色来源、最小字号及本文的文件路径。[验收说明](TESTING.md)记录自动测试和设备验收范围。
-
-## 本地字体
-
-原样式所用的 Noto Serif CJK SC 现随离线包提供两个 WOFF2 子集。英文衬线正文的[拉丁子集](../assets/fonts/between-serif-latin.woff2)为 14,540 字节。中文标题的[标题子集](../assets/fonts/between-serif-headings.woff2)为 310,560 字节。合计 325,100 字节，约 317.5 KiB。中文界面正文继续使用系统字体，子集外的字形使用系统回退。
-
-字体来自 [Noto Serif CJK 2.003 的简体中文 Regular](https://github.com/notofonts/noto-cjk/blob/Serif2.003/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf)。版权归 Adobe，许可为 [SIL Open Font License 1.1](licenses/Noto-Serif-CJK.txt)。[子集脚本](../tools/subset_ui_fonts.py)从现有稿件抽取字形。复现需要 Python 3.11 或以上、`fonttools[woff]==4.69.1` 以及上述 OTF。
+[架构检查](../tools/check-architecture.mjs)检查颜色来源、字号、两种主题的对比度和本文文件路径。浏览器覆盖见 [验证说明](TESTING.md)。

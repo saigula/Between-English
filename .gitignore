@@ -66,8 +66,11 @@ qa/tmp/
 /qa/screenshots/
 /qa/reports/*
 
-# Personal-use audio candidates (never committed or shipped)
+# Local production sources and personal-use audio
 content-private/
+/assets/九大分类内容创作规范/
+/assets/audio/listening/*.timeline.json
+/assets/audio/listening/batch_report.json
 
 # Mascot design sources live in the sibling project ../吉祥物 (moved out 2026-10-25)
 assets/吉祥物/

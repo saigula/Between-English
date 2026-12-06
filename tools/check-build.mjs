@@ -7,7 +7,6 @@ import {
   validRecitation,
   validStudyPoints,
 } from "../src/domain/study-guide.js";
-import { PATTERNS } from "./study-patterns.mjs";
 import { validateChapterWordTimings } from "../src/domain/word-timings.js";
 
 const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
@@ -19,7 +18,7 @@ const assets = json("build/asset-manifest.json");
 const metafile = json("build/metafile.json");
 const chapters = json("data/chapters.json");
 const editorial = json("data/learning-editorial.json");
-const detailedStudy = json("data/study-explanations.json");
+const guides = json("data/study-guides.json").chapters;
 const timings = json("data/timings.json");
 const wordFile = "data/word-timings.json";
 const wordTimings = fs.existsSync(wordFile) ? json(wordFile) : {};
@@ -84,29 +83,11 @@ for (const [i, chapter] of chapters.entries()) {
     validStudyPoints(guide.points, paragraphs, meanings, chapter.difficulty),
     `${chapter.id}: invalid study points`,
   );
-  for (const point of guide.points.filter((item) => item.transfer)) {
-    assert(
-      PATTERNS.some(
-        (pattern) =>
-          pattern.regex.test(point.example) &&
-          pattern.examples.some(
-            ({ en, zh }) =>
-              en === point.transfer.en && zh === point.transfer.zh,
-          ),
-      ),
-      `${chapter.id}: example outside the original teaching material`,
-    );
-  }
-  const closeReadings = guide.points.filter((item) => item.kind === "close");
-  assert.equal(closeReadings.length, (detailedStudy[chapter.id] || []).length);
-  for (const note of detailedStudy[chapter.id] || []) {
-    assert(
-      closeReadings.some((item) =>
-        Object.keys(note).every((key) => item[key] === note[key]),
-      ),
-      `${chapter.id}: omitted authored explanation`,
-    );
-  }
+  assert.deepEqual(
+    guide,
+    guides[chapter.id].guide,
+    `${chapter.id}: packaged guide differs from the published guide data`,
+  );
   assert(
     guide.contexts.length <= 3 &&
       guide.contexts.every((id) =>

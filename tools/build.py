@@ -2,7 +2,6 @@
 from pathlib import Path
 import subprocess,json,hashlib,re,math,shutil,tempfile,sys
 from align_content import self_check,range_hash,REVIEW_VERSION
-from study_guides import compile_guides
 R=Path(__file__).resolve().parents[1]
 def write_changed(path,content):
  path.parent.mkdir(parents=True,exist_ok=True)
@@ -172,8 +171,9 @@ def content():
 
  previous=json.loads((R/'data/legacy-chapter-bounds.json').read_text())['chapters']
  manifest={'version':1,'catalog':[],'legacyCatalog':previous,'collections':books,'chapters':{}}
- explanations=json.loads((R/'data/study-explanations.json').read_text())
- assert set(explanations)<={c['id'] for c in catalog}, 'Unknown explanation chapter'
+ study=json.loads((R/'data/study-guides.json').read_text(encoding='utf-8'))
+ assert study['version']==1 and set(study['chapters'])==set(timings), 'Study guide coverage mismatch'
+ guides=study['chapters']
  chapter_meanings={}
  for c in catalog:
   meaning_path=R/'data/meanings'/f'{c["id"]}.json'
@@ -185,16 +185,17 @@ def content():
   assert isinstance(meaning.get('paragraphs'),list) and len(meaning['paragraphs'])==len(c['paragraphs']), 'Chinese paragraph meaning coverage mismatch'
   assert all(isinstance(p,str) and p.strip() and len(p)<=20000 and re.search(r'[\u3400-\u9fff]',p) for p in meaning['paragraphs']), 'Empty Chinese paragraph meaning'
   chapter_meanings[c['id']]=meaning
- guides=compile_guides(R,catalog,editorial,timings,explanations,dictionary,chapter_meanings)
  manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
  for c in catalog:
+  study_record=guides[c['id']]
+  assert all(study_record[k]==timings[c['id']][k] for k in ('audioSha256','textSha256')), f'Stale study guide: {c["id"]}'
   metadata={k:v for k,v in c.items() if k!='paragraphs'}
   metadata['paragraphCount']=len(c['paragraphs'])
   metadata['sentenceCount']=len(timings[c['id']]['sentences'])
   metadata['textSha256']=timings[c['id']]['textSha256']
   if c is catalog[0]:metadata['preview']=c['paragraphs'][0]
   manifest['catalog'].append(metadata)
-  learning={**editorial[c['id']], 'guide':guides[c['id']], 'groups':[
+  learning={**editorial[c['id']], 'guide':study_record['guide'], 'groups':[
    {**g,'start':t['start'],'end':t['end'],'review':review}
    for g,t,review in zip(editorial[c['id']]['groups'],timings[c['id']]['groups'],timings[c['id']]['groupReviews'])],
    'passages':[{**p,**timings[c['id']]['paragraphs'][p['paragraph']],

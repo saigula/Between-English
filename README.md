@@ -144,6 +144,8 @@ npx cap open ios
 > git clone --depth 1 https://github.com/saigula/Between-English.git
 > ```
 
+公开仓内置完整构建所需的课程成品、时间轴与本地资源。安装依赖后，运行 `npm run verify` 生成可部署的 `dist/`，或运行 `npm run dev` 启动本地开发。
+
 **前置环境**：`Node.js ≥ 22.12` · `Python ≥ 3.10`
 
 ```sh
@@ -201,10 +203,10 @@ between/
 | **应用源码** | 基于 [MIT License](LICENSE) 开源 |
 | **离线词典** | 采用开源词库 [ECDICT](https://github.com/skywind3000/ECDICT)（MIT License） |
 | **正文与译文** | 由句间 Between English 编写 |
-| **合成音频** | 由 Google Gemini TTS 在制作时离线合成；逐篇声线、来源与地区再分发提示见 `data/sources.json` 与 [CONTENT.md](docs/CONTENT.md)，商业或公开再分发前请按目标地区核实合成语音条款 |
+| **合成音频** | 由 Google Gemini TTS 在制作阶段合成。逐篇声线、来源与地区再分发提示见 [来源清单](data/sources.json) 和 [内容授权](docs/CONTENT.md)，商业或公开再分发前请按目标地区核实合成语音条款 |
 
 ---
 
-## 进阶文档
+## 项目文档
 
-[架构与模块边界](docs/ARCHITECTURE.md) · [界面规范](docs/UI-SYSTEM.md) · [内容精修手册](docs/CONTENT-ENRICHMENT-GUIDE.md) · [内容来源与授权](docs/CONTENT.md) · [测试证据与限制](docs/TESTING.md) · [发布与离线交付](docs/RELEASE.md) · [移动端工程](mobile/README.md)
+[代码结构](docs/ARCHITECTURE.md) · [界面维护](docs/UI-SYSTEM.md) · [内容来源与授权](docs/CONTENT.md) · [测试证据与限制](docs/TESTING.md) · [发布与离线交付](docs/RELEASE.md) · [移动端工程](mobile/README.md)
