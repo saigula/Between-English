@@ -20,7 +20,7 @@
 
 > **免账号，学习记录只保存在当前设备。**
 >
-> 在线版从本站按需加载音频、原文和词典。自包含的离线包和手机版内置全部内容。进度、笔记、生词、篇目收藏与背诵收藏保存在浏览器或 App 本机。
+> 在线版从本站按需加载音频、原文和词典。自包含的离线包和手机版内置全部内容。进度、逐句批注、生词和收藏保存在浏览器或 App 本机。
 
 ---
 
@@ -28,7 +28,7 @@
 
 | 270 篇长音频 | 7,166 条句级字幕 | 14,743 词条词典 | 本机学习记录 |
 | :--- | :--- | :--- | :--- |
-| 九大板块各 30 篇<br/>总时长约 **16.58 小时**<br/>15 种 Google Gemini TTS 音色 | 句级与逐词播放时间轴<br/>逐段中文对照<br/>270 篇精学与背诵材料 | 离线 ECDICT 词库<br/>按首字母分片加载<br/>语境释义匹配具体原文 | `localStorage`<br/>JSON 备份与恢复<br/>坏档与冲突写入保护 |
+| 九大板块各 30 篇<br/>总时长约 **16.58 小时**<br/>15 种 Google Gemini TTS 音色 | 句级与逐词播放时间轴<br/>逐段中文对照<br/>270 篇研读与背诵材料 | 离线 ECDICT 词库<br/>按首字母分片加载<br/>语境释义匹配具体原文 | `localStorage`<br/>JSON 备份与恢复<br/>坏档与冲突写入保护 |
 
 ---
 
@@ -36,10 +36,10 @@
 
 | 视图 | 路由 | 核心能力 |
 | :--- | :--- | :--- |
-| **选篇库** | `#/library` | 九大板块、时长和难度筛选、中英文检索、断点续听与篇目收藏 |
-| **纯听沉浸** | `#/listen/:id` | 盲听 / 英文 / 中英双语切换、句级高亮跟随、单句循环、倍速、睡眠定时、随时标疑 |
-| **精学** | `#/study/:id` | 按难度编排的原文要点与迁移例句，推荐背诵按原文编号，可切换英文和中英对照 |
-| **笔记本** | `#/notebook` | 标疑回听、生词复习、篇目与背诵收藏、摘录及手记 |
+| **文库** | `#/library` | 九大板块、时长和难度筛选、中英文检索、断点续听与篇目收藏 |
+| **聆听** | `#/listen/:id` | 盲听、英文与中英双语切换，句级高亮、单句循环、倍速、睡眠定时和回听书签 |
+| **研读** | `#/study/:id` | 本篇要点、英文原文与逐段译文、逐句播放和批注，以及接近全文 70% 的推荐背诵与片段播放 |
+| **札记** | `#/notebook` | 按篇目查找批注、手记和生词，复习收藏生词、回听书签与背诵片段 |
 | **关于句间** | `#/about` | 内容与声源授权说明、JSON 备份导出与校验导入（覆盖前需二次确认） |
 
 ---
@@ -49,16 +49,16 @@
 <table>
   <tr>
     <td align="center" width="38%">
-      <img src="docs/screenshots/library-desktop.png" alt="选篇库桌面端" />
-      <br /><sub><b>选篇库（Desktop）</b> · 九大板块与筛选</sub>
+      <img src="docs/screenshots/library-desktop.png" alt="文库桌面端" />
+      <br /><sub><b>文库（桌面端）</b> · 九大板块与筛选</sub>
     </td>
     <td align="center" width="38%">
-      <img src="docs/screenshots/study-desktop.png" alt="精学页桌面端" />
-      <br /><sub><b>精学（Desktop）</b> · 本篇要点与背诵</sub>
+      <img src="docs/screenshots/study-desktop.png" alt="研读页桌面端" />
+      <br /><sub><b>研读（桌面端）</b> · 双语原文、逐句播放与批注</sub>
     </td>
     <td align="center" width="24%">
-      <img src="docs/screenshots/learning-first-listen-390.png" alt="纯听页手机端" />
-      <br /><sub><b>纯听沉浸（Mobile）</b> · 竖屏适配</sub>
+      <img src="docs/screenshots/learning-first-listen-390.png" alt="聆听页手机端" />
+      <br /><sub><b>聆听（手机端）</b> · 竖屏适配</sub>
     </td>
   </tr>
 </table>
@@ -118,7 +118,7 @@ npm run preview
 ### iOS（iPhone / iPad）
 
 - 日常在线使用可在 Safari 打开[句间网页版](https://between.saigula.com/)，再从分享菜单选择「添加到主屏幕」。
-- 原生离线使用需要 macOS、Xcode 和适用于设备的开发签名。按[移动端构建说明](mobile/README.md#ios)同步资源并安装。
+- 原生离线版可通过 Xcode 或终端覆盖安装。更新前先在旧版导出学习备份，保持原来的开发 Team 和应用标识。 [iPhone 真机覆盖安装命令](mobile/README.md#ios)
 
 ---
 
@@ -194,7 +194,7 @@ npm run check:public
 ```text
 between/
 ├── src/                    # 前端源码（app → features / infrastructure / domain / shared）
-├── data/                   # 正文、段落译文、时间轴、精学成品与离线词典
+├── data/                   # 正文、段落译文、时间轴、研读成品与离线词典
 ├── assets/                 # 270 篇 96k 单声道 MP3、字幕与成品插画和字体
 ├── mobile/                 # Capacitor 8 Android / iOS 原生工程与后台音频保活配置
 ├── tools/                  # 打包、静态预览、架构检查与内容校验

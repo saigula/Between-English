@@ -1,4 +1,4 @@
-import { wordContextKey } from "./learning.js";
+import { isVocabularyWord, wordContextKey } from "./learning.js";
 
 export const STAGES = ["先听", "读懂", "再听", "背诵"];
 export const emptyState = () => ({
@@ -45,6 +45,50 @@ export function paragraphCount(chapter) {
   const count = chapter?.paragraphCount ?? chapter?.paragraphs?.length;
   return Number.isInteger(count) && count >= 0 ? count : 0;
 }
+
+function validateSentenceNotes(notes, chapter) {
+  if (notes === undefined) return;
+  if (!Array.isArray(notes) || notes.length > 5000) throw Error("原文批注无效");
+  const max =
+    chapter?.sentenceCount ?? chapter?.timing?.sentences?.length ?? Infinity;
+  const seen = new Set();
+  for (const note of notes) {
+    const source = chapter?.timing?.sentences?.[note?.index]?.text;
+    if (
+      !record(note) ||
+      !index(note.index, max) ||
+      !text(note.quote) ||
+      !note.quote.trim() ||
+      !text(note.text) ||
+      !note.text.trim() ||
+      (source !== undefined && note.quote !== source) ||
+      seen.has(note.index)
+    )
+      throw Error("原文批注与篇目不匹配");
+    seen.add(note.index);
+  }
+}
+
+export function reviseSentenceNote(state, chapter, sentence, content) {
+  const cue = chapter.timing?.sentences?.[sentence];
+  if (!cue) return state;
+  const session = state.sessions[chapter.id] || emptySession();
+  const notes = (session.sentenceNotes || []).filter(
+    (note) => note.index !== sentence,
+  );
+  if (content) {
+    notes.push({ index: sentence, quote: cue.text, text: content });
+    notes.sort((a, b) => a.index - b.index);
+  }
+  return {
+    ...state,
+    sessions: {
+      ...state.sessions,
+      [chapter.id]: { ...session, sentenceNotes: notes },
+    },
+  };
+}
+
 export function validateState(value, catalog) {
   if (
     !record(value) ||
@@ -67,6 +111,8 @@ export function validateState(value, catalog) {
       !(r.active === null || typeof r.active === "string")
     )
       throw Error("归档记录无效");
+    for (const session of Object.values(r.sessions))
+      validateSentenceNotes(session?.sentenceNotes);
   }
   if (value.active !== null && !ids.includes(value.active))
     throw Error("备份中的篇目不可用");
@@ -105,6 +151,7 @@ export function validateState(value, catalog) {
       !Array.isArray(s.events)
     )
       throw Error("学习记录无效");
+    validateSentenceNotes(s.sentenceNotes, c);
     if (
       (s.companion !== undefined && typeof s.companion !== "boolean") ||
       (s.showTranscript !== undefined && typeof s.showTranscript !== "boolean")
@@ -184,12 +231,7 @@ export function validateState(value, catalog) {
     (!Array.isArray(value.words) ||
       value.words.length > 10000 ||
       new Set(value.words).size !== value.words.length ||
-      value.words.some(
-        (w) =>
-          typeof w !== "string" ||
-          !/^[a-z]+(?:'[a-z]+)?$/.test(w) ||
-          w.length > 80,
-      ))
+      value.words.some((word) => !isVocabularyWord(word)))
   )
     throw Error("生词记录无效");
   if (value.wordContexts !== undefined) {
@@ -203,9 +245,7 @@ export function validateState(value, catalog) {
       if (
         !chapter ||
         !index(entry.paragraph, paragraphCount(chapter)) ||
-        typeof entry.word !== "string" ||
-        !/^[a-z]+(?:'[a-z]+)?$/.test(entry.word) ||
-        entry.word.length > 80 ||
+        !isVocabularyWord(entry.word) ||
         (entry.offset !== undefined &&
           (!Number.isInteger(entry.offset) ||
             entry.offset < 0 ||
@@ -269,6 +309,22 @@ export function validateState(value, catalog) {
       }
       seenContexts.add(key);
     }
+  }
+  if (value.wordFavorites !== undefined) {
+    const vocabulary = new Set([
+      ...(value.words || []),
+      ...(value.wordContexts || []).map((entry) => entry.word),
+      ...(value.retired?.wordContexts || []).map((entry) => entry?.word),
+    ]);
+    if (
+      !Array.isArray(value.wordFavorites) ||
+      value.wordFavorites.length > 10000 ||
+      new Set(value.wordFavorites).size !== value.wordFavorites.length ||
+      value.wordFavorites.some(
+        (word) => !isVocabularyWord(word) || !vocabulary.has(word),
+      )
+    )
+      throw Error("生词收藏无效");
   }
   const seen = new Set();
   for (const c of value.clips) {
@@ -469,11 +525,23 @@ export function recoverUpdatedContent(value, catalog, previous) {
     if (session) {
       if (Object.hasOwn(archive.sessions, id)) return null;
       archive.sessions[id] = session;
+      const sentenceNotes =
+        sameText &&
+        session.sentenceNotes?.filter((note) =>
+          valid(
+            {
+              ...emptyState(),
+              sessions: { [id]: { ...emptySession(), sentenceNotes: [note] } },
+            },
+            [current],
+          ),
+        );
       next.sessions[id] = {
         ...emptySession(),
         note: session.note,
         events: session.events,
         ...(sameText && { passage: session.passage, drafts: session.drafts }),
+        ...(sentenceNotes?.length && { sentenceNotes }),
       };
     }
     if (!sameText) {

@@ -91,7 +91,7 @@ export function library({
   return `<div class="library-view library-overview">
     <header class="library-header">
       <div class="library-heading">
-        <h1 tabindex="-1"><span class="library-title-phone">选篇</span><span class="library-title-web">听读书架</span></h1>
+        <h1 tabindex="-1">文库</h1>
         <p class="fine">${catalog.length} 篇双语听读 · ${collections.length} 个板块</p>
       </div>
     </header>
@@ -170,8 +170,8 @@ export function library({
             </div>
           </div>
           <div class="article-actions">
-            ${routeLink(`listen/${c.id}`, "纯听", "pill-btn seal-outline")}
-            ${routeLink(`study/${c.id}`, "精学", "pill-btn")}
+            ${routeLink(`listen/${c.id}`, "聆听", "pill-btn seal-outline")}
+            ${routeLink(`study/${c.id}`, "研读", "pill-btn")}
             ${favoriteControl(c, state)}
           </div>
         </article>`,

@@ -7,15 +7,15 @@ export function shell(backdrops, theme) {
     <div class="app-shell">
       ${desktopScene(backdrops, theme, "ambient-backdrop")}
       <header class="site-header paper-panel">
-        <a class="brand" href="#/library" aria-label="句间首页">
+        <a class="brand" href="#/library" aria-label="句间 Between 首页">
           <span class="brand-mark" aria-hidden="true">句</span>
           <span class="brand-name">句间<small lang="en">Between</small></span>
         </a>
         <nav class="top-nav" aria-label="主导航">
-          <a href="#/library" data-nav="library">${icon("book")}<span>选篇</span></a>
-          <a href="#/listen" data-nav="listen" id="nav-listen">${icon("headphones")}<span>纯听</span></a>
-          <a href="#/study" data-nav="study" id="nav-study">${icon("pen")}<span>精学</span></a>
-          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>笔记本</span></a>
+          <a href="#/library" data-nav="library">${icon("book")}<span>文库</span></a>
+          <a href="#/listen" data-nav="listen" id="nav-listen">${icon("headphones")}<span>聆听</span></a>
+          <a href="#/study" data-nav="study" id="nav-study">${icon("pen")}<span>研读</span></a>
+          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>札记</span></a>
         </nav>
         <div class="header-actions">
           <a class="site-info icon-btn" href="#/about" aria-label="关于与备份" data-nav="about">${icon("info")}<span>关于与备份</span></a>
@@ -47,10 +47,10 @@ export function shell(backdrops, theme) {
         </section>
 
         <nav class="mobile-nav" aria-label="手机底部导航">
-          <a href="#/library" data-nav="library">${icon("book")}<span>选篇</span></a>
-          <a href="#/listen" data-nav="listen" id="mnav-listen">${icon("headphones")}<span>纯听</span></a>
-          <a href="#/study" data-nav="study" id="mnav-study">${icon("pen")}<span>精学</span></a>
-          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>笔记本</span></a>
+          <a href="#/library" data-nav="library">${icon("book")}<span>文库</span></a>
+          <a href="#/listen" data-nav="listen" id="mnav-listen">${icon("headphones")}<span>聆听</span></a>
+          <a href="#/study" data-nav="study" id="mnav-study">${icon("pen")}<span>研读</span></a>
+          <a href="#/notebook" data-nav="notebook">${icon("notebook")}<span>札记</span></a>
         </nav>
       </div>
     </div>

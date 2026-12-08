@@ -10,7 +10,10 @@ import {
   wordKey,
   toggleMark,
   activeSentence,
+  groupedVocabulary,
+  hasVocabularyWord,
   removeVocabulary,
+  toggleVocabularyFavorite,
 } from "../domain/learning.js";
 import { SLEEP_MINUTES } from "../domain/playback.js";
 import {
@@ -18,6 +21,7 @@ import {
   toggleClip,
   mergeListeningRange,
   toggleFavorite,
+  reviseSentenceNote,
 } from "../domain/session.js";
 import {
   catalog,
@@ -43,7 +47,7 @@ import {
 import { bindBlindHold } from "../features/listen/hold-to-reveal.js";
 import {
   studyView,
-  updateRecitationLanguage,
+  updateStudyLanguage,
   updateStudyPlayback,
 } from "../features/study/views.js";
 import { notebookView } from "../features/notebook/views.js";
@@ -76,6 +80,7 @@ export async function bootstrap() {
   let chapter = null;
   let playback = null;
   let navId = 0;
+  let studyRangeId = 0;
   let toastTimer = null;
   let vocabularyUndo = null;
   let sleepTimer = null;
@@ -87,9 +92,13 @@ export async function bootstrap() {
   const studyOpts = {
     tab: "read",
     sourceParagraph: null,
+    sourceSentence: null,
     chapterId: null,
+    noteIndex: null,
+    originalLanguage: "en",
     reciteLanguage: "en",
   };
+  const noteKey = () => `${chapter.id}:${studyOpts.noteIndex}`;
 
   const backdropPaths = {
     light: desktopBackdrops.light.path,
@@ -238,6 +247,7 @@ export async function bootstrap() {
     dictionary,
     loadDictionary,
     notify,
+    save,
     recordEvent,
     onWordsChanged: () => renderCurrent(),
   });
@@ -328,7 +338,7 @@ export async function bootstrap() {
         english,
         dictionary,
         studyOpts,
-        noteDraft: noteDrafts.get(chapter.id),
+        noteDraft: noteDrafts.get(noteKey()),
         playback,
       });
     } else if (route.name === "notebook") {
@@ -401,12 +411,14 @@ export async function bootstrap() {
       window.scrollTo(0, 0);
       const stream = $("listen-stream");
       if (stream) alignCurrentSubtitle(stream);
-      const point = main.querySelector(
-        ".study-point details[data-target] > summary",
+      const target = main.querySelector(
+        ".study-point details[data-target] > summary, .original-sentence[data-target]",
       );
-      point?.scrollIntoView({ block: "nearest" });
+      target?.scrollIntoView({
+        block: target.matches(".original-sentence") ? "start" : "nearest",
+      });
       if (hadRoute)
-        (point || main.querySelector("h1"))?.focus({ preventScroll: true });
+        (target || main.querySelector("h1"))?.focus({ preventScroll: true });
     }
     if (route.name === "study" && playback?.chapter?.id === chapter?.id) {
       updateStudyPlayback(main, playback);
@@ -423,20 +435,18 @@ export async function bootstrap() {
 
   function refreshVocabulary() {
     if (!readingVocabulary()) return;
-    const words =
-      route.name === "study"
-        ? (state.wordContexts || [])
-            .filter((entry) => entry.chapter === chapter?.id)
-            .map((entry) => entry.word)
-        : [
-            ...(state.words || []),
-            ...(state.wordContexts || []).map((entry) => entry.word),
-            ...(state.retired?.wordContexts || []).map((entry) => entry?.word),
-          ];
-    const missing = words.filter(
-      (word) =>
-        typeof word === "string" && word && !Object.hasOwn(dictionary, word),
-    );
+    const missing = groupedVocabulary(
+      state,
+      route.name === "study" ? chapter.id : undefined,
+    )
+      .filter(
+        ({ word, favorite, records }) =>
+          !Object.hasOwn(dictionary, word) &&
+          (!route.saved || favorite) &&
+          (!route.chapter ||
+            records.some((record) => record.chapter === route.chapter)),
+      )
+      .map(({ word }) => word);
     if (!missing.length) return;
     const req = navId;
     loadDictionary(missing)
@@ -481,6 +491,13 @@ export async function bootstrap() {
             paragraph !== null && paragraph < chapter.paragraphCount
               ? paragraph
               : null;
+          studyOpts.sourceSentence =
+            studyOpts.tab === "original" &&
+            route.sentence !== null &&
+            chapter.timing?.sentences?.[route.sentence]
+              ? route.sentence
+              : null;
+          studyOpts.noteIndex = studyOpts.sourceSentence;
         }
         save();
         if (playback?.chapter?.id !== chapter.id) {
@@ -497,7 +514,7 @@ export async function bootstrap() {
           <p class="muted">${esc(err.message || "请检查应用文件后重试。")}</p>
           <div class="article-actions route-message-actions">
             <button class="pill-btn primary" data-action="retry-load">重试</button>
-            <a class="pill-btn seal-outline" href="#/library">回到选篇</a>
+            <a class="pill-btn seal-outline" href="#/library">回到文库</a>
           </div>
         </section>`;
       }
@@ -558,6 +575,29 @@ export async function bootstrap() {
     else player.seek(list[nextIdx].start);
   }
 
+  function updateNotebookFilter(key, value) {
+    const params = new URLSearchParams(location.hash.split("?")[1]);
+    params.set("view", route.view);
+    if (value) params.set(key, value);
+    else params.delete(key);
+    location.hash = `#/notebook?${params}`;
+  }
+
+  function saveSentenceNote(content) {
+    const index = studyOpts.noteIndex;
+    if (!chapter?.timing?.sentences?.[index]) return;
+    const next = reviseSentenceNote(state, chapter, index, content);
+    if (!save(next)) {
+      $("sentence-note-status").textContent = "保存失败，原有批注仍保留";
+      return;
+    }
+    noteDrafts.delete(noteKey());
+    renderCurrent();
+    $("sentence-note-status").textContent = content
+      ? "已保存到本机"
+      : "已删除批注";
+  }
+
   document.addEventListener("click", async (e) => {
     if (!e.target.closest("#listen-options"))
       $("listen-options")?.removeAttribute("open");
@@ -598,6 +638,13 @@ export async function bootstrap() {
       return;
     }
     if (act === "play") {
+      if (
+        actEl.id === "study-play" &&
+        playback?.paused &&
+        playback.range &&
+        !playback.rangeLoop
+      )
+        player.clearRange();
       player.toggle();
       return;
     }
@@ -665,10 +712,43 @@ export async function bootstrap() {
       refreshVocabulary();
       return;
     }
-    if (act === "recite-language") {
-      studyOpts.reciteLanguage =
+    if (act === "study-language") {
+      const language =
         actEl.dataset.language === "bilingual" ? "bilingual" : "en";
-      updateRecitationLanguage($("study-body"), studyOpts.reciteLanguage);
+      if (studyOpts.tab === "original") studyOpts.originalLanguage = language;
+      else studyOpts.reciteLanguage = language;
+      updateStudyLanguage($("study-body"), language);
+      return;
+    }
+    if (act === "open-sentence-note" && route.name === "study") {
+      const index = Number(actEl.dataset.index);
+      studyOpts.noteIndex = studyOpts.noteIndex === index ? null : index;
+      renderCurrent();
+      $("sentence-note-form")?.scrollIntoView({ block: "nearest" });
+      return;
+    }
+    if (act === "delete-sentence-note" && route.name === "study") {
+      saveSentenceNote("");
+      $("sentence-note")?.focus({ preventScroll: true });
+      return;
+    }
+    if (act === "study-range" && chapter && route.name === "study") {
+      const index = Number(actEl.dataset.index);
+      const span =
+        actEl.dataset.kind === "sentence"
+          ? chapter.timing.sentences?.[index]
+          : chapter.timing.paragraphs?.[index];
+      if (!span) return;
+      const request = ++studyRangeId;
+      const view = navId;
+      if (actEl.dataset.state === "playing") {
+        player.pause();
+        return;
+      }
+      player.load(chapter, span.start);
+      const played = await player.playRange(span.start, span.end);
+      if (played === false && request === studyRangeId && view === navId)
+        notify("暂时无法播放这个片段，请重试");
       return;
     }
     if (act === "toggle-favorite") {
@@ -687,6 +767,7 @@ export async function bootstrap() {
         state,
         actEl.dataset.word,
         actEl.dataset.chapter,
+        route.name === "notebook",
       );
       if (next === previous) return;
       if (save(next)) {
@@ -696,6 +777,22 @@ export async function bootstrap() {
           preventScroll: true,
         });
       } else notify("移除失败，生词仍保留");
+      return;
+    }
+    if (act === "toggle-word-favorite") {
+      if (actEl.closest("#word-dialog")) {
+        wordCtrl.toggleFavorite();
+        return;
+      }
+      const word = actEl.dataset.word;
+      if (!hasVocabularyWord(state, word)) return;
+      if (save(toggleVocabularyFavorite(state, word))) {
+        renderCurrent();
+        if (!document.activeElement?.closest(".vocabulary-card"))
+          ($("notebook-heading") || $("study-vocabulary-heading"))?.focus({
+            preventScroll: true,
+          });
+      } else notify("生词收藏保存失败");
       return;
     }
     if (act === "undo-word-removal") {
@@ -834,25 +931,16 @@ export async function bootstrap() {
       location.hash = `#/library${params.size ? `?${params}` : ""}`;
       return;
     }
-    if (e.target.id === "note-form" && chapter && route.name === "study") {
+    if (e.target.id === "sentence-note-form" && route.name === "study") {
       e.preventDefault();
-      const note = $("note").value;
-      const next = JSON.parse(JSON.stringify(state));
-      sessionFor(next, chapter.id).note = note;
-      const saved = save(next);
-      if (saved) noteDrafts.delete(chapter.id);
-      $("note-status").textContent = saved
-        ? "已保存到本机"
-        : "保存失败，输入内容仍在本页";
+      const content = $("sentence-note").value.trim();
+      if (content) saveSentenceNote(content);
+      else $("sentence-note-status").textContent = "请输入批注内容";
       return;
     }
     if (e.target.id === "notebook-word-search") {
       e.preventDefault();
-      const params = new URLSearchParams({ view: "words" });
-      const query = $("vocabulary-query").value.trim();
-      if (query) params.set("q", query);
-      if (route.recall) params.set("recall", "yes");
-      location.hash = `#/notebook?${params}`;
+      updateNotebookFilter("q", $("vocabulary-query").value.trim());
     }
   });
 
@@ -861,9 +949,9 @@ export async function bootstrap() {
       seekListening(Number(e.target.value));
       return;
     }
-    if (e.target.id === "note" && chapter) {
-      noteDrafts.set(chapter.id, e.target.value);
-      $("note-status").textContent = "有未保存的修改";
+    if (e.target.id === "sentence-note" && chapter) {
+      noteDrafts.set(noteKey(), e.target.value);
+      $("sentence-note-status").textContent = "有未保存的修改";
     }
   });
 
@@ -886,6 +974,10 @@ export async function bootstrap() {
     }
     if (e.target.id === "library-page") {
       location.hash = e.target.value;
+      return;
+    }
+    if (e.target.id === "notebook-chapter") {
+      updateNotebookFilter("chapter", e.target.value);
       return;
     }
     if (e.target.id === "import-file") {

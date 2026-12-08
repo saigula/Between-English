@@ -420,10 +420,10 @@ def check_moved_file(browser):
         page.locator('#listen-play').click()
         page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.value) > 0.3')
         page.locator('#listen-play').click()
-        route(page, 'study/c04-19?tab=notes', 'study')
-        page.locator('#note').fill('Moved offline record')
-        page.locator('#note-form button[type="submit"]').click()
-        page.wait_for_function("() => document.querySelector('#note-status')?.textContent.includes('已保存')")
+        route(page, 'study/c04-19?tab=original&sentence=0', 'study')
+        page.locator('#sentence-note').fill('Moved offline record')
+        page.locator('#sentence-note-form button[type="submit"]').click()
+        page.wait_for_function("() => document.querySelector('#sentence-note-status')?.textContent.includes('已保存')")
         route(page, 'study/c04-19?tab=read', 'study')
         page.locator('.word-token[data-word="sun"]').first.click()
         page.wait_for_selector('#word-dialog[open]')
@@ -432,8 +432,9 @@ def check_moved_file(browser):
         page.get_by_role('button', name='关闭释义', exact=True).click()
         page.reload()
         wait_route(page, 'study')
-        page.locator('.study-tab[data-tab="notes"]').click()
-        assert page.locator('#note').input_value() == 'Moved offline record'
+        page.locator('.study-tab[data-tab="original"]').click()
+        page.locator('#annotation-toggle-0').click()
+        assert page.locator('#sentence-note').input_value() == 'Moved offline record'
         assert not [url for url in urls if url.startswith(('http:', 'https:'))]
         # Every file request is resolved against the copied artifact, never the source checkout.
         assert all(str(R) not in url for url in urls)

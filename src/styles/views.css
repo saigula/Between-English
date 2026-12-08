@@ -21,7 +21,6 @@
   margin: 0;
 }
 
-.library-title-web,
 .notebook-empty-icon,
 .article-excerpt {
   display: none;
@@ -865,6 +864,19 @@ blockquote.lesson-prose {
   flex: 1 1 13rem;
 }
 
+.notebook-chapter-field {
+  display: grid;
+  gap: var(--space-1);
+  width: min(100%, 24rem);
+  color: var(--ink-2);
+  font-size: var(--fs-1);
+}
+
+.notebook-chapter-field .filter-select {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
 .notebook-records {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -998,6 +1010,46 @@ blockquote.lesson-prose {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-1) var(--space-2);
+}
+
+.vocabulary-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.chapter-history ul {
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.history-entry {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.history-entry-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.history-entry-header h4 {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-1);
+}
+
+.history-entry blockquote {
+  margin: 0;
+  padding-inline-start: var(--space-3);
+  border-inline-start: 2px solid var(--index-ink);
+  color: var(--ink-2);
 }
 
 .vocabulary-headword {
@@ -1170,6 +1222,7 @@ blockquote.lesson-prose {
 
 .word-actions {
   display: flex;
+  gap: var(--space-2);
   justify-content: flex-end;
 }
 

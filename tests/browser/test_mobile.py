@@ -13,7 +13,8 @@ CHAPTER = "c04-19"
 KEY = "between_listening_v2"
 ARCHIVE = "between_listening_v2_before_270"
 PHONE_SIZES = ((320, 568), (375, 667), (390, 844), (430, 932), (667, 375), (852, 393))
-STUDY_TABS = ("read", "recite", "notes", "words")
+STUDY_TABS = ("read", "original", "recite", "words")
+ANNOTATION = f"study/{CHAPTER}?tab=original&sentence=0"
 CHAPTERS = json.loads((ROOT / "data/chapters.json").read_text())
 TIMINGS = json.loads((ROOT / "data/timings.json").read_text())
 
@@ -106,8 +107,8 @@ def mobile_text_selection(page):
         page.wait_for_timeout(450)
         cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
         assert page.evaluate("getSelection().toString()") == ""
-    open_route(page, f"study/{CHAPTER}?tab=notes")
-    note = page.locator("#note")
+    open_route(page, ANNOTATION)
+    note = page.locator("#sentence-note")
     expect(note).to_have_css("user-select", "text")
     note.fill("Editable note")
     assert note.evaluate("el => { el.setSelectionRange(0, 8); return el.selectionEnd === 8; }")
@@ -161,7 +162,7 @@ def phone_keyboard(page):
     for path, selector in [
         ("library", "#library-search"),
         ("notebook?view=words", "#vocabulary-query"),
-        (f"study/{CHAPTER}?tab=notes", "#note"),
+        (f"study/{CHAPTER}?tab=original&sentence={len(TIMINGS[CHAPTER]['sentences']) - 1}", "#sentence-note"),
     ]:
         open_route(page, path)
         phone_edges(page)
@@ -198,16 +199,16 @@ def phone_keyboard(page):
         no_horizontal_scroll(page)
 
     # Android-style layout resizing uses the same controls and restores the shell.
-    note = page.locator("#note")
+    note = page.locator("#sentence-note")
     note.tap()
     page.set_viewport_size({"width": 390, "height": 470})
     expect(root).to_have_attribute("data-soft-keyboard", "open")
     expect(dock).to_be_hidden()
-    in_viewport(page.get_by_role("button", name="保存笔记"), 390, 470, touch=True)
+    in_viewport(page.get_by_role("button", name="保存批注"), 390, 470, touch=True)
     page.set_viewport_size({"width": 390, "height": 844})
     expect(dock).to_be_visible()
-    page.get_by_role("button", name="保存笔记").tap()
-    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    page.get_by_role("button", name="保存批注").tap()
+    expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
     phone_edges(page)
 
 
@@ -227,6 +228,9 @@ def phone_layout(page, width, height):
     open_route(page, "library")
     phone_edges(page)
     brand = in_viewport(page.locator(".site-header .brand"), width, height, touch=True)
+    expect(page.locator(".site-header .brand small")).to_have_text("Between")
+    expect(page.locator(".site-header .brand small")).to_be_visible()
+    expect(page.locator(".mobile-nav a")).to_have_text(["文库", "聆听", "研读", "札记"])
     no_horizontal_scroll(page)
     expect(page.locator(".ambient-backdrop")).to_be_hidden()
     in_viewport(page.locator("#library-search"), width, height, touch=True)
@@ -324,7 +328,7 @@ def phone_interactions(page):
     article = page.locator(f'.article-card[data-chapter="{CHAPTER}"]')
     expect(article).to_be_visible()
     assert saved(page) is None
-    article.get_by_role("link", name="纯听", exact=True).tap()
+    article.get_by_role("link", name="聆听", exact=True).tap()
     expect(page.locator(".listen-stage")).to_be_visible()
 
     page.get_by_role("button", name="同类篇目").tap()
@@ -344,11 +348,11 @@ def phone_interactions(page):
         expect(page.locator(".transport-main").get_by_role("button", name=label)).to_be_visible()
 
     stream = page.locator("#listen-stream")
-    mark = stream.locator(".sent-card").nth(7).get_by_role("button", name="标疑", exact=True)
+    mark = stream.locator(".sent-card").nth(7).get_by_role("button", name="留待回听", exact=True)
     mark.scroll_into_view_if_needed()
     previous = stream.evaluate("el => el.scrollTop")
     mark.tap()
-    expect(stream.locator(".sent-card").nth(7).get_by_role("button", name="已标疑")).to_be_visible()
+    expect(stream.locator(".sent-card").nth(7).get_by_role("button", name="已留待回听")).to_be_visible()
     assert previous > 0 and abs(stream.evaluate("el => el.scrollTop") - previous) <= 2
 
     page.locator('[data-action="listen-submode"][data-mode="bilingual"]').tap()
@@ -378,23 +382,25 @@ def phone_interactions(page):
     page.locator('.study-tab[data-tab="recite"]').tap()
     assert page.locator('#study-body [data-action="record-start"]').count() == 0
     expect(page.locator(".recitation-original").first).to_be_visible()
-    expect(page.locator(".recitation-translation").first).to_be_hidden()
+    expect(page.locator(".recitation-sheet .study-translation").first).to_be_hidden()
     page.get_by_role("button", name="中英对照", exact=True).tap()
-    expect(page.locator(".recitation-translation").first).to_be_visible()
+    expect(page.locator(".recitation-sheet .study-translation").first).to_be_visible()
     first_bookmark = page.locator(".recitation-bookmark").first
     first_bookmark.tap()
     expect(first_bookmark).to_have_attribute("aria-pressed", "true")
 
-    page.locator('.study-tab[data-tab="notes"]').tap()
+    page.locator('.study-tab[data-tab="original"]').tap()
+    page.locator("#annotation-toggle-0").tap()
     text = "手机布局回归测试"
-    page.locator("#note").fill(text)
-    assert saved(page)["sessions"][CHAPTER]["note"] != text
-    page.get_by_role("button", name="保存笔记").tap()
-    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    page.locator("#sentence-note").fill(text)
+    assert not saved(page)["sessions"][CHAPTER].get("sentenceNotes")
+    page.get_by_role("button", name="保存批注").tap()
+    expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
     page.reload()
     expect(page.locator(".study-shell")).to_be_visible()
-    page.locator('.study-tab[data-tab="notes"]').tap()
-    expect(page.locator("#note")).to_have_value(text)
+    page.locator('.study-tab[data-tab="original"]').tap()
+    page.locator("#annotation-toggle-0").tap()
+    expect(page.locator("#sentence-note")).to_have_value(text)
     page.locator('.study-tab[data-tab="words"]').tap()
     card = page.locator("#study-body .note-card")
     expect(card.get_by_role("heading", name="sun")).to_be_visible()
@@ -442,11 +448,13 @@ def legacy_recovery(page):
     assert record["retired"]["sessions"][old["id"]] == session
     assert record["sessions"][old["id"]]["position"] == 0
     assert record["sessions"][old["id"]]["listenRanges"] == []
-    open_route(page, f"study/{old['id']}?tab=notes")
-    expect(page.locator("#note")).to_have_value(session["note"])
-    page.locator("#note").fill("已在新版保存")
-    page.get_by_role("button", name="保存笔记").tap()
-    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    open_route(page, f"notebook?view=notes&chapter={old['id']}")
+    expect(page.get_by_text(session["note"], exact=True)).to_have_count(1)
+    open_route(page, f"study/{old['id']}?tab=original&sentence=0")
+    page.locator("#sentence-note").fill("已在新版保存")
+    page.get_by_role("button", name="保存批注").tap()
+    expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
+    assert saved(page)["sessions"][old["id"]]["note"] == session["note"]
     assert page.evaluate("key => localStorage.getItem(key)", ARCHIVE) == raw
 
 
@@ -472,7 +480,7 @@ def protected_import(page):
 
 def desktop_layout(page, width):
     open_route(page, "library")
-    expect(page.locator("h1")).to_have_text("听读书架", use_inner_text=True)
+    expect(page.locator("h1")).to_have_text("文库", use_inner_text=True)
     backdrop = page.locator(".ambient-backdrop")
     expect(backdrop).to_be_visible()
     scene_name = "rain-window" if page.locator("html").get_attribute("data-theme") == "dark" else "maple-mist"

@@ -1,14 +1,15 @@
 import { esc, action, icon } from "../shared/ui.js";
+import { vocabularyFavoriteControl } from "../shared/vocabulary.js";
 import {
   wordKey,
   contextFor,
+  isVocabularyWord,
   sourceQuoteFor,
   toggleWordContext,
   wordContextKey,
+  clearUnlistedVocabularyFavorite,
+  toggleVocabularyFavorite,
 } from "../domain/learning.js";
-
-const isStorableWord = (word) =>
-  word.length <= 80 && /^[a-z]+(?:'[a-z]+)?$/.test(word);
 
 export function createWordController({
   $,
@@ -17,6 +18,7 @@ export function createWordController({
   dictionary,
   loadDictionary,
   notify,
+  save,
   recordEvent,
   onWordsChanged,
 }) {
@@ -81,6 +83,8 @@ export function createWordController({
       focusAction && active.matches(".sense-choice")
         ? active.dataset.senseId
         : null;
+    const focusFavorite =
+      focusAction && active.dataset.action === "toggle-word-favorite";
     const keepMoreOpen = keepFocus && content.querySelector(".word-more")?.open;
     const senseList = (items, offset = 0) => `<ul class="word-senses">
       ${items
@@ -122,8 +126,9 @@ export function createWordController({
           : ""
       }
       ${
-        isStorableWord(selectedWord)
+        isVocabularyWord(selectedWord)
           ? `<div class="word-actions">
+        ${vocabularyFavoriteControl(selectedWord, getState().wordFavorites?.includes(selectedWord) || false)}
         ${action(
           "toggle-context-word",
           saved ? "移出生词本" : "加入生词本",
@@ -139,7 +144,7 @@ export function createWordController({
         .querySelector(
           chosen
             ? `.sense-choice[data-sense-id="${chosen}"]`
-            : ".word-actions button",
+            : `.word-actions [data-action="${focusFavorite ? "toggle-word-favorite" : "toggle-context-word"}"]`,
         )
         ?.focus({ preventScroll: true });
   }
@@ -199,7 +204,7 @@ export function createWordController({
     const chapter = getChapter(selectedContext?.chapter);
     if (
       !selectedWord ||
-      !isStorableWord(selectedWord) ||
+      !isVocabularyWord(selectedWord) ||
       !selectedContext ||
       !chapter
     )
@@ -230,13 +235,46 @@ export function createWordController({
         addedAt: Date.now(),
       });
     }
-    if (!recordEvent(removing ? "word-remove" : "word-add", state, chapter)) {
+    const next = removing
+      ? clearUnlistedVocabularyFavorite(state, selectedWord)
+      : state;
+    if (!recordEvent(removing ? "word-remove" : "word-add", next, chapter)) {
       notify("保存失败，生词本未改变");
       return;
     }
     notify(
       removing ? `已移除 ${selectedWord}` : `已加入生词本 · ${selectedWord}`,
     );
+    renderDialog(true);
+    onWordsChanged?.();
+  }
+
+  function toggleFavorite() {
+    const chapter = getChapter(selectedContext?.chapter);
+    if (!isVocabularyWord(selectedWord) || !chapter) return;
+    const current = getState();
+    const favorite = current.wordFavorites?.includes(selectedWord);
+    const { paragraph, offset } = selectedContext;
+    const attach =
+      !favorite && !findContext(selectedWord, chapter, paragraph, offset);
+    const state = attach ? JSON.parse(JSON.stringify(current)) : current;
+    if (attach) {
+      const annotation = contextFor(chapter, paragraph, selectedWord, offset);
+      toggleWordContext(state, {
+        ...selectedContext,
+        word: selectedWord,
+        meaning: annotation?.meaning ?? null,
+        partOfSpeech: annotation?.partOfSpeech ?? null,
+        senseId: annotation ? `editorial:${annotation.id}` : null,
+        addedAt: Date.now(),
+      });
+    }
+    const next = toggleVocabularyFavorite(state, selectedWord);
+    if (!(attach ? recordEvent("word-add", next, chapter) : save(next))) {
+      notify("生词收藏保存失败");
+      return;
+    }
+    notify(favorite ? "已取消收藏生词" : "已收藏生词");
     renderDialog(true);
     onWordsChanged?.();
   }
@@ -254,5 +292,5 @@ export function createWordController({
     wordOpener = null;
   }
 
-  return { openWord, toggleSense, close };
+  return { openWord, toggleSense, toggleFavorite, close };
 }

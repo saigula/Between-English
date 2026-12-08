@@ -10,21 +10,23 @@ import {
 } from "../../shared/ui.js";
 import { vocabularyCard } from "../../shared/vocabulary.js";
 
-function wordRoute(query, recall) {
+function wordRoute({ q, recall, chapter, saved }) {
   const params = new URLSearchParams({ view: "words" });
-  if (query) params.set("q", query);
+  if (q) params.set("q", q);
   if (recall) params.set("recall", "yes");
+  if (chapter) params.set("chapter", chapter);
+  if (saved) params.set("saved", "yes");
   return `notebook?${params}`;
 }
 
 function empty(title, offerLibrary = false) {
   return `<div class="notebook-empty"><h3>${title}</h3>
-    ${offerLibrary ? routeLink("library", "去选篇", "pill-btn seal-outline") : ""}
+    ${offerLibrary ? routeLink("library", "前往文库", "pill-btn seal-outline") : ""}
   </div>`;
 }
 
 function marksView(marks) {
-  if (!marks.length) return empty("暂无标疑难句", true);
+  if (!marks.length) return empty("暂无回听书签", true);
   return `<div class="notebook-tools">
     ${action("play-marked-radio", `${icon("play")} 回听第一处`, "", "pill-btn primary")}
   </div><div class="notebook-records">${marks
@@ -37,45 +39,93 @@ function marksView(marks) {
       <div class="article-actions">
         ${action("review-range", "回听这段", `data-chapter="${chapter.id}" data-start="${mark.start}" data-end="${mark.end}"`, "pill-btn seal-outline")}
         ${routeLink(`study/${chapter.id}?tab=read${mark.paragraph !== null ? `&paragraph=${mark.paragraph}` : ""}`, "查看要点", "pill-btn")}
-        ${action("remove-mark-global", "取消标疑", `data-chapter="${chapter.id}" data-index="${index}"`, "pill-btn")}
+        ${action("remove-mark-global", "移除书签", `data-chapter="${chapter.id}" data-index="${index}"`, "pill-btn")}
       </div>
     </article>`;
     })
     .join("")}</div>`;
 }
 
-function wordsView(words, dictionary, route) {
-  if (!words.length) return empty("暂无生词", true);
+function chapterFilter(ids, catalog, selected) {
+  const titles = new Map(
+    catalog.map((chapter) => [chapter.id, chapter.titleZh]),
+  );
+  const options = [...new Set([...ids, selected].filter(Boolean))].sort(
+    (a, b) => a.localeCompare(b, "en", { numeric: true }),
+  );
+  if (!options.length) return "";
+  return `<label class="notebook-chapter-field" for="notebook-chapter">
+    <span>按篇目筛选</span>
+    <select id="notebook-chapter" class="filter-select">
+      <option value="">全部篇目</option>
+      ${options.map((id) => `<option value="${esc(id)}"${selected === id ? " selected" : ""}>${esc(id.toUpperCase())}${titles.has(id) ? ` · ${esc(titles.get(id))}` : ""}</option>`).join("")}
+    </select>
+  </label>`;
+}
+
+function wordsView(words, dictionary, route, catalog) {
   const q = route.q?.trim() || "";
   const query = q.toLocaleLowerCase();
-  const results = words.filter(
-    ({ word, records }) =>
-      !query ||
-      [
-        word,
-        ...records.map((record) => record.meaning),
-        ...(dictionary[word]?.senses || []),
-      ].some(
-        (item) =>
-          typeof item === "string" && item.toLocaleLowerCase().includes(query),
-      ),
+  const chapterIds = words.flatMap(({ records }) =>
+    records.map((record) => record.chapter),
   );
-  return `<div class="notebook-tools vocabulary-tools">
+  const scoped = route.chapter
+    ? words
+        .map((group) => ({
+          ...group,
+          records: group.records.filter(
+            (record) => record.chapter === route.chapter,
+          ),
+        }))
+        .filter(({ records }) => records.length)
+    : words;
+  const results = scoped
+    .filter(({ favorite }) => !route.saved || favorite)
+    .filter(
+      ({ word, records }) =>
+        !query ||
+        [
+          word,
+          ...records.map((record) => record.meaning),
+          ...(dictionary[word]?.senses || []),
+        ].some(
+          (item) =>
+            typeof item === "string" &&
+            item.toLocaleLowerCase().includes(query),
+        ),
+    );
+  return `${chapterFilter(chapterIds, catalog, route.chapter)}
+  ${
+    words.length
+      ? `<div class="notebook-tools vocabulary-tools">
     <form id="notebook-word-search" class="search-field">
       ${icon("search")}<input id="vocabulary-query" class="search-box" type="search" name="q" value="${esc(q)}" maxlength="80" aria-label="搜索生词" placeholder="搜索生词" />
       <button type="submit" class="pill-btn">搜索</button>
     </form>
-    ${routeLink(wordRoute(q, !route.recall), route.recall ? "显示释义" : "遮住释义", "pill-btn seal-outline")}
-    ${q ? routeLink(wordRoute("", route.recall), "清除搜索", "pill-btn") : ""}
-  </div>
+    ${routeLink(wordRoute({ ...route, saved: !route.saved }), route.saved ? "显示全部生词" : "只看收藏", "pill-btn seal-outline")}
+    ${routeLink(wordRoute({ ...route, recall: !route.recall }), route.recall ? "显示释义" : "遮住释义", "pill-btn")}
+    ${q ? routeLink(wordRoute({ ...route, q: "" }), "清除搜索", "pill-btn") : ""}
+  </div>`
+      : ""
+  }
   ${
     results.length
       ? `<div class="notebook-records">${results
           .map((group) =>
-            vocabularyCard(group, dictionary, { recall: route.recall }),
+            vocabularyCard(group, dictionary, {
+              recall: route.recall,
+              chapter: route.chapter || "",
+            }),
           )
           .join("")}</div>`
-      : empty("没有找到匹配的生词")
+      : empty(
+          !words.length
+            ? "暂无生词"
+            : route.saved && !q
+              ? "当前筛选下暂无收藏生词"
+              : "没有找到匹配的生词",
+          !words.length,
+        )
   }`;
 }
 
@@ -91,8 +141,8 @@ function favoritesView(favorites, archived, state) {
         <p class="muted en-serif" lang="en">${esc(chapter.title)}</p>
       </div>${favoriteControl(chapter, state)}</header>
       <div class="article-actions">
-        ${routeLink(`listen/${chapter.id}`, "纯听", "pill-btn seal-outline")}
-        ${routeLink(`study/${chapter.id}`, "精学", "pill-btn")}
+        ${routeLink(`listen/${chapter.id}`, "聆听", "pill-btn seal-outline")}
+        ${routeLink(`study/${chapter.id}`, "研读", "pill-btn")}
       </div>
     </article>`,
     )
@@ -144,59 +194,106 @@ function clipsView(clips, catalog, english) {
     .join("")}</div>`;
 }
 
-function notesView(notes, attempts, state, catalog, practice) {
-  const archived = Object.entries(state.retired?.sessions || {}).flatMap(
-    ([id, session]) =>
-      Object.values(session?.drafts || {})
-        .filter((draft) => typeof draft?.first === "string")
-        .map((draft) => ({
-          title: catalog.find((chapter) => chapter.id === id)?.titleZh || id,
-          text: draft.first,
-        })),
+function chapterHistory(state, practice) {
+  const chapters = new Map();
+  function add(id, entry, key) {
+    if (!chapters.has(id)) chapters.set(id, new Map());
+    const records = chapters.get(id);
+    if (!records.has(key)) records.set(key, entry);
+  }
+  for (const [sessions, archived] of [
+    [state.sessions, false],
+    [state.retired?.sessions || {}, true],
+  ]) {
+    for (const [id, session] of Object.entries(sessions)) {
+      for (const note of session?.sentenceNotes || [])
+        add(
+          id,
+          { ...note, type: "annotation", archived },
+          JSON.stringify(["sentence", note.index, note.quote, note.text]),
+        );
+      if (typeof session?.note === "string" && session.note.trim())
+        add(
+          id,
+          { type: "legacy-note", text: session.note },
+          JSON.stringify(["note", session.note]),
+        );
+      for (const [paragraph, draft] of Object.entries(session?.drafts || {})) {
+        if (typeof draft?.first !== "string" || !draft.first.trim()) continue;
+        add(
+          id,
+          {
+            type: "recall",
+            paragraph: Number(paragraph),
+            text: draft.first,
+            archived,
+          },
+          JSON.stringify(["recall", paragraph, draft.first]),
+        );
+      }
+    }
+  }
+  for (const { chapter, id, text } of practice)
+    add(
+      chapter,
+      { type: "practice", id, text },
+      JSON.stringify(["practice", id]),
+    );
+  return [...chapters].sort(([a], [b]) =>
+    a.localeCompare(b, "en", { numeric: true }),
   );
-  if (!notes.length && !attempts.length && !archived.length && !practice.length)
-    return empty("暂无手记");
-  return `<div class="notebook-records">
-    ${notes
-      .map(
-        (chapter) => `<article class="note-card journal-entry">
-      <h3>${esc(chapter.titleZh)}</h3><p class="notebook-personal">${esc(state.sessions[chapter.id].note)}</p>
-      <div class="article-actions">${routeLink(`study/${chapter.id}?tab=notes`, "编辑手记", "pill-btn seal-outline")}</div>
-    </article>`,
-      )
+}
+
+function historyEntry(chapterId, entry) {
+  if (entry.type === "annotation")
+    return `<li class="history-entry">
+      <div class="history-entry-header">
+        <h4>${entry.archived ? "旧版批注" : "原文批注"} · 第 ${entry.index + 1} 句</h4>
+        ${entry.archived ? "" : routeLink(`study/${esc(chapterId)}?tab=original&sentence=${entry.index}`, "回到原句", "pill-btn seal-outline")}
+      </div>
+      <blockquote class="notebook-excerpt en-serif" lang="en">${esc(entry.quote)}</blockquote>
+      <p class="notebook-personal">${esc(entry.text)}</p>
+    </li>`;
+  const label =
+    entry.type === "recall"
+      ? `${entry.archived ? "旧版" : ""}首次背诵 · 第 ${entry.paragraph + 1} 段`
+      : entry.type === "practice"
+        ? "过往造句"
+        : "旧版篇目笔记";
+  const english = entry.type === "recall" || entry.type === "practice";
+  return `<li class="history-entry">
+    <div class="history-entry-header">
+      <h4>${label}</h4>
+      ${entry.type === "practice" ? action("remove-custom-sentence", "移除", `data-id="${esc(entry.id)}"`, "pill-btn") : ""}
+    </div>
+    <p class="notebook-personal${english ? " en-serif" : ""}"${english ? ' lang="en"' : ""}>${esc(entry.text)}</p>
+  </li>`;
+}
+
+function notesView(history, catalog, selected) {
+  const scoped = selected ? history.filter(([id]) => id === selected) : history;
+  return `${chapterFilter(
+    history.map(([id]) => id),
+    catalog,
+    selected,
+  )}
+  ${
+    scoped.length
+      ? `<div class="notebook-records">
+    ${scoped
+      .map(([id, records]) => {
+        const title =
+          catalog.find((chapter) => chapter.id === id)?.titleZh ||
+          id.toUpperCase();
+        return `<article class="note-card journal-entry chapter-history" data-chapter="${esc(id)}">
+        <header><span class="mono fine muted">${esc(id.toUpperCase())}</span><h3>${esc(title)}</h3></header>
+        <ul role="list">${[...records.values()].map((entry) => historyEntry(id, entry)).join("")}</ul>
+      </article>`;
+      })
       .join("")}
-    ${attempts
-      .map(
-        ({
-          chapter,
-          paragraph,
-          first,
-        }) => `<article class="note-card journal-entry">
-      <h3>${esc(chapter.titleZh)}</h3><p class="fine">第 ${paragraph + 1} 段 · 首次背诵记录</p>
-      <p class="en-serif notebook-personal" lang="en">${esc(first)}</p>
-    </article>`,
-      )
-      .join("")}
-    ${
-      archived.length
-        ? `<details id="notebook-archived" class="lesson-disclosure journal-entry"><summary>旧版背诵记录 · ${archived.length}</summary>
-      ${archived.map((entry) => `<div><strong>${esc(entry.title)}</strong><p>${esc(entry.text)}</p></div>`).join("")}</details>`
-        : ""
-    }
-    ${
-      practice.length
-        ? `<details id="notebook-old-writing" class="lesson-disclosure journal-entry"><summary>过往造句 · ${practice.length}</summary>
-      ${practice
-        .map(
-          (
-            entry,
-          ) => `<div class="lesson-row"><span class="en-serif" lang="en">${esc(entry.text)}</span>
-        ${action("remove-custom-sentence", "移除", `data-id="${esc(entry.id)}"`, "pill-btn")}</div>`,
-        )
-        .join("")}</details>`
-        : ""
-    }
-  </div>`;
+  </div>`
+      : empty(selected ? "本篇暂无手记" : "暂无手记")
+  }`;
 }
 
 export function notebookView({
@@ -222,25 +319,14 @@ export function notebookView({
   );
   const archivedFavorites = state.retired?.favorites || [];
   const saved = state.recitations || [];
-  const notes = catalog.filter((chapter) =>
-    state.sessions[chapter.id]?.note?.trim(),
-  );
-  const attempts = catalog.flatMap((chapter) =>
-    Object.entries(state.sessions[chapter.id]?.drafts || {})
-      .filter(([, draft]) => typeof draft.first === "string")
-      .map(([paragraph, draft]) => ({
-        chapter,
-        paragraph: Number(paragraph),
-        first: draft.first,
-      })),
-  );
+  const history = chapterHistory(state, practice);
   const tabs = [
-    ["marks", "标疑难句", marks.length, () => marksView(marks)],
+    ["marks", "回听书签", marks.length, () => marksView(marks)],
     [
       "words",
       "生词本",
       words.length,
-      () => wordsView(words, dictionary, route),
+      () => wordsView(words, dictionary, route, catalog),
     ],
     [
       "favorites",
@@ -263,18 +349,18 @@ export function notebookView({
     [
       "notes",
       "手记与历史",
-      notes.length + attempts.length + practice.length,
-      () => notesView(notes, attempts, state, catalog, practice),
+      history.reduce((total, [, records]) => total + records.size, 0),
+      () => notesView(history, catalog, route.chapter),
     ],
   ];
-  const [, title, count, render] = tabs.find(([id]) => id === view) || tabs[0];
+  const [, title, , render] = tabs.find(([id]) => id === view) || tabs[0];
   return `<div class="library-view notebook-view">
     <section class="catalog-panel paper-panel">
-      <header class="section-bar notebook-cover">${scene}<div><h1 tabindex="-1">笔记本</h1></div>
+      <header class="section-bar notebook-cover">${scene}<div><h1 tabindex="-1">札记</h1></div>
         ${action("export-notes", "导出备份", "", "pill-btn seal-outline")}
       </header>
       <div class="notebook-spread">
-        <nav class="notebook-tabs" aria-label="笔记分类">${tabs
+        <nav class="notebook-tabs" aria-label="札记分类">${tabs
           .map(
             ([id, label, total]) =>
               `<a href="#/notebook?view=${id}" aria-current="${view === id ? "page" : "false"}">
@@ -282,7 +368,7 @@ export function notebookView({
           )
           .join("")}</nav>
         <section class="notebook-sheet" aria-labelledby="notebook-heading">
-          <div class="notebook-section-title"><h2 id="notebook-heading" tabindex="-1">${title}</h2><span class="fine mono">${count} ${view === "favorites" ? "篇" : "条"}</span></div>
+          <div class="notebook-section-title"><h2 id="notebook-heading" tabindex="-1">${title}</h2></div>
           ${render()}
         </section>
       </div>

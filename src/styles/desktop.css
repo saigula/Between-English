@@ -147,14 +147,6 @@
     gap: 20px;
   }
 
-  .library-title-phone {
-    display: none;
-  }
-
-  .library-title-web {
-    display: inline;
-  }
-
   .library-heading h1 {
     font-family: var(--font-title);
     letter-spacing: 0.02em;

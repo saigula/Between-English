@@ -5,7 +5,10 @@ import { studyView } from "../../src/features/study/views.js";
 import { english } from "../../src/shared/english.js";
 import { emptyState, emptySession } from "../../src/domain/session.js";
 import { contextFor } from "../../src/domain/learning.js";
-import { validRecitation } from "../../src/domain/study-guide.js";
+import {
+  recitationItems,
+  validRecitation,
+} from "../../src/domain/study-guide.js";
 
 const chapters = JSON.parse(
   readFileSync(new URL("../../data/chapters.json", import.meta.url)),
@@ -16,6 +19,9 @@ const lessons = JSON.parse(
 const timings = JSON.parse(
   readFileSync(new URL("../../data/timings.json", import.meta.url)),
 );
+const guides = JSON.parse(
+  readFileSync(new URL("../../data/study-guides.json", import.meta.url)),
+).chapters;
 
 function hydrate(c) {
   const copy = structuredClone(c);
@@ -35,11 +41,7 @@ function hydrate(c) {
           example: copy.paragraphs[anchor.paragraph],
         },
       ],
-      recitation: {
-        paragraphs: [0, 1],
-        coveredWords: 60,
-        totalWords: 100,
-      },
+      recitation: guides[c.id].guide.recitation,
     },
     groups: lessons[c.id].groups.map((g, i) => ({
       ...g,
@@ -59,7 +61,7 @@ test("every chapter renders all four study tabs cleanly", () => {
   for (const raw of chapters) {
     const c = hydrate(raw);
     const s = { ...emptySession(), passage: c.learning.passages[0].paragraph };
-    for (const tab of ["read", "recite", "notes", "words"]) {
+    for (const tab of ["read", "original", "recite", "words"]) {
       const html = studyView({
         chapter: c,
         session: s,
@@ -71,7 +73,7 @@ test("every chapter renders all four study tabs cleanly", () => {
       const sections = {
         read: "本篇要点",
         recite: "推荐背诵",
-        notes: "保存笔记",
+        original: "添加第 1 句批注",
         words: "本篇生词",
       };
       assert(html.includes(sections[tab]), `${c.id} ${tab}`);
@@ -99,6 +101,8 @@ test("ordinary prose has no token tab stops and contextual glosses never use glo
 
 test("recitation displays one numbered list and switches the translation as a whole", () => {
   const c = hydrate(chapters[0]);
+  const excerpts = recitationItems(c);
+  const translations = new Set(excerpts.map(({ paragraph }) => paragraph)).size;
   const paragraph = c.learning.passages[0].paragraph;
   const s = { ...emptySession(), passage: paragraph };
   for (const reciteLanguage of ["en", "bilingual"]) {
@@ -112,12 +116,11 @@ test("recitation displays one numbered list and switches the translation as a wh
     assert.match(result, /推荐背诵[\s\S]+class="recitation-list"/);
     assert.equal(
       result.match(/class="recitation-original en-serif"/g).length,
-      2,
+      excerpts.length,
     );
     assert.equal(
-      result.match(/class="recitation-translation" lang="zh-CN" hidden/g)
-        ?.length || 0,
-      reciteLanguage === "en" ? 2 : 0,
+      result.match(/class="study-translation" hidden/g)?.length || 0,
+      reciteLanguage === "en" ? translations : 0,
     );
     assert.doesNotMatch(result, /<details\b|data-action="record-/);
   }

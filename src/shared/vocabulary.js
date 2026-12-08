@@ -1,7 +1,17 @@
 import { action, esc, icon } from "./ui.js";
 
+export function vocabularyFavoriteControl(word, favorite) {
+  const label = favorite ? "取消收藏生词" : "收藏生词";
+  return action(
+    "toggle-word-favorite",
+    icon("bookmark"),
+    `aria-label="${label} ${esc(word)}" title="${label}" data-word="${esc(word)}" aria-pressed="${favorite}"`,
+    "icon-btn favorite-control",
+  );
+}
+
 export function vocabularyCard(
-  { word, records },
+  { word, records, favorite = false },
   dictionary,
   { chapter = "", recall = false } = {},
 ) {
@@ -57,7 +67,10 @@ export function vocabularyCard(
       <h3 class="en-serif notebook-word" lang="en">${esc(word)}</h3>
       ${entry?.phonetic ? `<span class="notebook-phonetic mono">[${esc(entry.phonetic)}]</span>` : ""}
       </div>
-      ${action("remove-vocabulary", "移除", `aria-label="移除生词 ${esc(word)}" data-word="${esc(word)}" data-chapter="${esc(chapter)}"`, "pill-btn")}
+      <div class="vocabulary-actions">
+        ${vocabularyFavoriteControl(word, favorite)}
+        ${action("remove-vocabulary", "移除", `aria-label="移除生词 ${esc(word)}" data-word="${esc(word)}" data-chapter="${esc(chapter)}"`, "pill-btn")}
+      </div>
     </header>
     ${recall ? `<details id="${detailsId}-recall" class="lesson-disclosure vocabulary-recall"><summary>查看释义${icon("down")}</summary>${meanings}</details>` : meanings}
   </article>`;

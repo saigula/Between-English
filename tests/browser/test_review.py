@@ -225,8 +225,8 @@ def context_and_review_check(browser, base):
     assert book_record['senseId'] == 'dict:0' and book_record['meaning'] == DICTIONARY['sun']['senses'][0]
 
     # Select paragraph 3 which has two occurrences of 'light'.
-    route(page, 'study/c04-19?tab=recite')
-    rights = page.locator('.recitation-item[data-paragraph="3"] .word-token[data-word="light"]')
+    route(page, 'study/c04-19?tab=original')
+    rights = page.locator('.original-paragraph[data-paragraph="3"] .word-token[data-word="light"]')
     assert rights.count() == 2
     for index, sense in [(0, 2), (1, 1)]:
         rights.nth(index).click()
@@ -239,7 +239,7 @@ def context_and_review_check(browser, base):
     assert len({item['offset'] for item in right_records}) == 2
     rights.first.click()
     page.wait_for_selector('#word-dialog[open]')
-    page.locator('.word-actions button').click()
+    page.locator('.word-actions [data-action="toggle-context-word"]').click()
     page.get_by_role('button', name='关闭释义', exact=True).click()
     assert len([item for item in state(page)['wordContexts'] if item['word'] == 'light']) == 1
 

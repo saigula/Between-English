@@ -1,4 +1,5 @@
-import { esc, icon } from "../../shared/ui.js";
+import { sourceSentences } from "../../domain/study-guide.js";
+import { action, esc, icon, textArea } from "../../shared/ui.js";
 
 const pointLabels = {
   close: "细读",
@@ -72,5 +73,102 @@ export function readingPanel(chapter, english, sourceParagraph) {
         )
         .join("")}
     </ol>
+  </section>`;
+}
+
+export function studyRangeControl(kind, index, label, range) {
+  if (!range) return "";
+  return action(
+    "study-range",
+    `${icon("play")}${icon("pause")}`,
+    `data-kind="${kind}" data-index="${index}" data-start="${range.start}" data-range-label="${label}" data-state="paused" aria-label="播放${label}"`,
+    "icon-btn play-control study-range",
+  );
+}
+
+export function languageControl(language, label) {
+  return `<div class="study-languages" role="group" aria-label="${label}">
+    ${[
+      ["en", "英文"],
+      ["bilingual", "中英对照"],
+    ]
+      .map(([key, text]) =>
+        action(
+          "study-language",
+          text,
+          `data-language="${key}" aria-pressed="${key === language}"`,
+          "pill-btn",
+        ),
+      )
+      .join("")}
+  </div>`;
+}
+
+export function paragraphTranslation(text, language, label = "") {
+  return `<div class="study-translation"${language === "en" ? " hidden" : ""}>
+    ${label ? `<span class="fine muted">${label}</span>` : ""}
+    <p lang="zh-CN">${esc(text)}</p>
+  </div>`;
+}
+
+function sentenceEditor(index, note, draft) {
+  return `<form id="sentence-note-form" data-index="${index}">
+    <label for="sentence-note">第 ${index + 1} 句批注</label>
+    ${textArea("sentence-note", draft ?? note?.text ?? "", "写下你的批注", 'name="annotation" required')}
+    <div class="lesson-row">
+      <span id="sentence-note-status" class="fine muted" role="status">${draft !== undefined ? "有未保存的修改" : ""}</span>
+      <div class="article-actions">
+        ${note ? action("delete-sentence-note", "删除批注", "", "pill-btn") : ""}
+        <button type="submit" class="pill-btn seal-outline">保存批注</button>
+      </div>
+    </div>
+  </form>`;
+}
+
+export function originalPanel(chapter, session, english, opts, draft) {
+  const { originalLanguage: language = "en", noteIndex, sourceSentence } = opts;
+  const notes = new Map(
+    (session?.sentenceNotes || []).map((note) => [note.index, note]),
+  );
+  const groups = sourceSentences(chapter);
+  return `<section class="study-guide study-section original-sheet" aria-labelledby="original-heading">
+    <header class="study-section-heading">
+      <h2 id="original-heading">原文</h2>
+      ${languageControl(language, "原文语言")}
+    </header>
+    ${groups
+      .map(
+        (
+          group,
+          paragraph,
+        ) => `<section class="original-paragraph" data-paragraph="${paragraph}" aria-label="第 ${paragraph + 1} 段">
+      ${
+        group.length
+          ? `<ol class="original-sentences" role="list">
+        ${group
+          .map((sentence) => {
+            const { text, offset, index } = sentence;
+            const note = notes.get(index);
+            const open = index === noteIndex;
+            const label = `第 ${index + 1} 句`;
+            return `<li class="original-sentence" id="original-sentence-${index}" data-index="${index}" tabindex="-1"${index === sourceSentence ? " data-target" : ""}>
+            <p class="original-text en-serif" lang="en">${english(text, { chapter, paragraph, offset })}</p>
+            <div class="original-tools">
+              ${studyRangeControl("sentence", index, label, sentence)}
+              ${action("open-sentence-note", icon("pen"), `id="annotation-toggle-${index}" data-index="${index}" aria-expanded="${open}" aria-controls="annotation-${index}" aria-label="${note ? "查看" : "添加"}${label}批注" title="${note ? "查看批注" : "添加批注"}"`, `icon-btn sentence-note-toggle${note ? " is-noted" : ""}`)}
+            </div>
+            <div class="sentence-note-region" id="annotation-${index}"${open ? "" : " hidden"}>
+              ${open ? sentenceEditor(index, note, draft) : ""}
+            </div>
+          </li>`;
+          })
+          .join("")}
+      </ol>`
+          : `<p class="original-text en-serif" lang="en">${english(chapter.paragraphs[paragraph], { chapter, paragraph })}</p>`
+      }
+      ${paragraphTranslation(chapter.meanings[paragraph], language, "本段译文")}
+    </section>`,
+      )
+      .join("")}
   </section>`;
 }

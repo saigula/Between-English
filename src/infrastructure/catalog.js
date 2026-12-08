@@ -123,17 +123,30 @@ export async function loadChapter(id) {
     if (data.timing.sentences !== undefined) {
       if (!Array.isArray(data.timing.sentences))
         throw Error("篇目逐句时间轴无效。");
+      const offsets = data.paragraphs.map(() => 0);
+      let previousParagraph = -1;
       for (const s of data.timing.sentences) {
         if (
           !range(s, chapter.duration) ||
           s.start < end ||
           !Number.isInteger(s.paragraph) ||
+          s.paragraph < previousParagraph ||
           !filled(s.text) ||
           !data.paragraphs[s.paragraph]?.includes(s.text)
         )
           throw Error("篇目逐句时间轴无效。");
+        const paragraph = data.paragraphs[s.paragraph];
+        const offset = paragraph.indexOf(s.text, offsets[s.paragraph]);
+        if (offset < 0 || paragraph.slice(offsets[s.paragraph], offset).trim())
+          throw Error("篇目逐句原文位置无效。");
+        offsets[s.paragraph] = offset + s.text.length;
+        previousParagraph = s.paragraph;
         end = s.end;
       }
+      if (
+        data.paragraphs.some((text, index) => text.slice(offsets[index]).trim())
+      )
+        throw Error("篇目逐句原文不完整。");
     }
     end = 0;
     for (const g of data.learning.groups) {
@@ -256,7 +269,7 @@ export async function loadChapter(id) {
       ) ||
       !validRecitation(guide.recitation, data.paragraphs, timing)
     )
-      throw Error("精学要点与背诵选材无效。");
+      throw Error("研读要点与背诵选材无效。");
     if (learning.dialogue !== undefined && learning.dialogue !== null) {
       const dlg = learning.dialogue;
       if (

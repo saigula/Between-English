@@ -14,6 +14,7 @@ import {
 import {
   groupedVocabulary,
   removeVocabulary,
+  toggleVocabularyFavorite,
 } from "../../src/domain/learning.js";
 import { parseRoute } from "../../src/app/router.js";
 import { esc } from "../../src/shared/ui.js";
@@ -102,7 +103,7 @@ test("notebook renders marks, words, clips, custom sentences, notes and escapes 
       ...context(state, "#/notebook?view=notes"),
       practice: [],
     });
-    assert(htmlNotes.includes("笔记本"));
+    assert(htmlNotes.includes("札记"));
     assert(!htmlNotes.includes("<script>"));
     assert(htmlNotes.includes("first &lt;script&gt;attempt&lt;/script&gt;"));
   }
@@ -146,6 +147,41 @@ test("context words retain selected meaning and legacy words never invent a sour
   assert.equal(groupedVocabulary(state)[0].records.length, 2);
   assert.deepEqual(removeVocabulary(state, "bank", "c01-23").words, ["bank"]);
   assert.deepEqual(groupedVocabulary(removeVocabulary(state, "bank")), []);
+});
+
+test("word favorites belong to the headword and survive removing a different article's entry", () => {
+  const articles = ["c01-01", "c01-02"].map((id) => ({
+    id,
+    paragraphs: ["The bank opens."],
+  }));
+  const state = emptyState();
+  state.wordContexts = articles.map(({ id }) => ({
+    chapter: id,
+    paragraph: 0,
+    word: "bank",
+    sourceQuote: "The bank opens.",
+    meaning: null,
+    partOfSpeech: null,
+    senseId: null,
+    addedAt: 1,
+  }));
+  const starred = toggleVocabularyFavorite(state, "bank");
+  assert.strictEqual(validateState(starred, articles), starred);
+  assert.equal(groupedVocabulary(starred, articles[1].id)[0].favorite, true);
+  const remaining = removeVocabulary(starred, "bank", articles[0].id);
+  assert.deepEqual(remaining.wordFavorites, ["bank"]);
+  assert.deepEqual(
+    remaining.wordContexts.map((entry) => entry.chapter),
+    [articles[1].id],
+  );
+  assert.deepEqual(
+    removeVocabulary(remaining, "bank", articles[1].id).wordFavorites,
+    [],
+  );
+  assert.throws(
+    () => validateState({ ...starred, wordFavorites: ["missing"] }, articles),
+    /生词收藏/,
+  );
 });
 
 test("favorite selection is validated and withdrawn favorites are archived", () => {

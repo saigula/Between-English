@@ -1,6 +1,6 @@
 import { TOPICS } from "../domain/library.js";
 
-const VALID_STUDY_TABS = new Set(["read", "recite", "notes", "words"]);
+const VALID_STUDY_TABS = new Set(["read", "original", "recite", "words"]);
 
 export function parseRoute(hash, catalog) {
   const [path, query = ""] = hash.replace(/^#\/?/, "").split("?");
@@ -36,6 +36,7 @@ export function parseRoute(hash, catalog) {
   }
 
   if (name === "notebook") {
+    const chapter = params.get("chapter");
     return {
       name: "notebook",
       view: [
@@ -51,6 +52,13 @@ export function parseRoute(hash, catalog) {
         : "marks",
       q: (params.get("q") || "").slice(0, 80),
       recall: params.get("recall") === "yes",
+      saved: params.get("saved") === "yes",
+      chapter:
+        chapter &&
+        chapter.length <= 80 &&
+        /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(chapter)
+          ? chapter
+          : null,
     };
   }
 
@@ -86,7 +94,9 @@ export function parseRoute(hash, catalog) {
       ? "read"
       : raw === "retell"
         ? "recite"
-        : raw;
+        : raw === "notes"
+          ? "original"
+          : raw;
     const stage = params.get("stage");
     const tab = VALID_STUDY_TABS.has(rawTab)
       ? rawTab
@@ -98,6 +108,7 @@ export function parseRoute(hash, catalog) {
       id,
       paragraph,
       passage,
+      sentence: readIndex("sentence"),
       tab,
     };
   }

@@ -13,10 +13,31 @@ export function bindMobileViewport() {
   let layoutWidth = 0;
   let restingHeight = 0;
   let lastEditor = null;
+  let lastHeight = 0;
+  let lastOffset = 0;
 
   function editor() {
     const element = document.activeElement;
     return element?.matches(textEntry) && !element.readOnly ? element : null;
+  }
+
+  function revealEditor(field, top, height) {
+    const scrollport = field.closest("#study-body, #main");
+    if (!scrollport) return field.scrollIntoView({ block: "nearest" });
+    const area = scrollport.getBoundingClientRect();
+    const upper = Math.max(top, area.top);
+    const lower = Math.min(top + height, area.bottom);
+    const form = field.closest("#sentence-note-form");
+    const formBounds = form?.getBoundingClientRect();
+    const padding = 8;
+    const bounds =
+      formBounds && formBounds.height + padding * 2 <= lower - upper
+        ? formBounds
+        : field.getBoundingClientRect();
+    if (bounds.bottom > lower - padding)
+      scrollport.scrollTop += bounds.bottom - lower + padding;
+    else if (bounds.top < upper + padding)
+      scrollport.scrollTop += bounds.top - upper - padding;
   }
 
   function sync() {
@@ -42,12 +63,14 @@ export function bindMobileViewport() {
     if (keyboardOpen) {
       const mode = height < 340 ? "compact" : "open";
       root.dataset.softKeyboard = mode;
-      if (activeEditor && (mode !== previous || activeEditor !== lastEditor)) {
-        const bounds = activeEditor.getBoundingClientRect();
-        if (bounds.bottom > offsetTop + height || bounds.top < offsetTop) {
-          activeEditor.scrollIntoView({ block: "nearest", inline: "nearest" });
-        }
-      }
+      if (
+        activeEditor &&
+        (mode !== previous ||
+          activeEditor !== lastEditor ||
+          height !== lastHeight ||
+          offsetTop !== lastOffset)
+      )
+        revealEditor(activeEditor, offsetTop, height);
     } else {
       delete root.dataset.softKeyboard;
       if (!activeEditor) restingHeight = height;
@@ -56,6 +79,8 @@ export function bindMobileViewport() {
       }
     }
     lastEditor = activeEditor;
+    lastHeight = height;
+    lastOffset = offsetTop;
   }
 
   function scheduleSync() {

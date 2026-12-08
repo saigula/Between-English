@@ -66,9 +66,9 @@ with sync_playwright() as p:
             # Changing the reading language never fabricates study events.
             before_language = state(page)['sessions']['c02-19']['events']
             page.get_by_role('button', name='中英对照', exact=True).click()
-            assert page.locator('.recitation-translation').first.is_visible()
+            assert page.locator('.recitation-sheet .study-translation').first.is_visible()
             page.get_by_role('button', name='英文', exact=True).click()
-            assert not page.locator('.recitation-translation').first.is_visible()
+            assert not page.locator('.recitation-sheet .study-translation').first.is_visible()
             assert state(page)['sessions']['c02-19']['events'] == before_language
         elif case == 'panel-history':
             wait_route(page, 'library?collection=c02')

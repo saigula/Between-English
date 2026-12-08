@@ -8,6 +8,8 @@ from playwright.sync_api import sync_playwright
 R = Path(__file__).resolve().parents[2]
 KEY = 'between_listening_v2'
 URL = (R / 'index.html').as_uri()
+ANNOTATION = 'study/c01-23?tab=original&sentence=0'
+FIRST_SENTENCE = json.loads((R / 'data/timings.json').read_text())['c01-23']['sentences'][0]['text']
 
 
 @contextmanager
@@ -40,6 +42,7 @@ def legacy_fixture():
     return {'version': 2, 'active': 'c01-23', 'words': [], 'clips': [],
             'sessions': {'c01-23': {
                 'position': 0, 'stage': 0, 'note': 'The original isolated record.',
+                'sentenceNotes': [{'index': 0, 'quote': FIRST_SENTENCE, 'text': 'The saved sentence note.'}],
                 'passage': 0, 'events': [], 'marks': [], 'companion': False,
                 'showTranscript': True, 'drafts': {'0': {
                     'first': 'The immutable first historic text attempt.',
@@ -61,9 +64,9 @@ with served_entry() as http_entry, sync_playwright() as p:
         page.add_init_script(f'localStorage.setItem({json.dumps(KEY)}, {json.dumps(json.dumps(fixture))});')
         # An HTTP origin gives both tabs the same native storage across browsers.
         entry = http_entry if fault == 'conflict' else URL
-        page.goto(entry + '#/study/c01-23?tab=notes')
-        page.wait_for_selector('#note')
-        assert page.locator('#note').input_value() == fixture['sessions']['c01-23']['note']
+        page.goto(entry + '#/' + ANNOTATION)
+        page.wait_for_selector('#sentence-note')
+        assert page.locator('#sentence-note').input_value() == 'The saved sentence note.'
         expected = stored(page)
         assert json.loads(expected)['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
 
@@ -97,12 +100,12 @@ with served_entry() as http_entry, sync_playwright() as p:
             }''', KEY)
 
         unsaved_note = 'My unsaved study note, entered in this isolated test.'
-        page.locator('#note').fill(unsaved_note)
-        page.locator('#note-form button[type="submit"]').click()
+        page.locator('#sentence-note').fill(unsaved_note)
+        page.locator('#sentence-note-form button[type="submit"]').click()
         warning = page.locator('#storage-warning')
         assert warning.is_visible() and '导出' in warning.inner_text() and '备份' in warning.inner_text(), fault
-        assert '保存失败' in page.locator('#note-status').inner_text(), fault
-        assert page.locator('#note').input_value() == unsaved_note
+        assert '保存失败' in page.locator('#sentence-note-status').inner_text(), fault
+        assert page.locator('#sentence-note').input_value() == unsaved_note
         assert stored(page) == expected, (fault, 'note', 'existing records were overwritten')
 
         # Mark a sentence in listen view; persistence failure must keep localStorage intact.
@@ -124,6 +127,7 @@ with served_entry() as http_entry, sync_playwright() as p:
             rescued = json.loads(target.read_text())
         assert rescued['sessions']['c01-23']['drafts'] == fixture['sessions']['c01-23']['drafts']
         assert rescued['sessions']['c01-23']['note'] == fixture['sessions']['c01-23']['note']
+        assert rescued['sessions']['c01-23']['sentenceNotes'] == fixture['sessions']['c01-23']['sentenceNotes']
         assert stored(page) == expected
         assert not errors, (fault, errors)
         context.close()
@@ -132,18 +136,17 @@ with served_entry() as http_entry, sync_playwright() as p:
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
-    page.goto(URL + '#/study/c01-23?tab=notes')
-    page.wait_for_selector('#note')
-    page.locator('#note').fill('The original isolated record.')
-    page.locator('#note-form button[type="submit"]').click()
+    page.goto(URL + '#/' + ANNOTATION)
+    page.locator('#sentence-note').fill('The original isolated record.')
+    page.locator('#sentence-note-form button[type="submit"]').click()
     page.wait_for_function('''key => {
       const state = JSON.parse(localStorage.getItem(key) || '{}');
-      return state.sessions?.['c01-23']?.note === 'The original isolated record.';
+      return state.sessions?.['c01-23']?.sentenceNotes?.[0]?.text === 'The original isolated record.';
     }''', arg=KEY)
     first = json.loads(stored(page))
     second = json.loads(stored(page))
-    first['sessions']['c01-23']['note'] = 'Slow file A must never replace the latest choice.'
-    second['sessions']['c01-23']['note'] = 'Latest file B was confirmed.'
+    first['sessions']['c01-23']['sentenceNotes'][0]['text'] = 'Slow file A must never replace the latest choice.'
+    second['sessions']['c01-23']['sentenceNotes'][0]['text'] = 'Latest file B was confirmed.'
     second['clips'] = [{'chapter': 'c01-23', 'paragraph': 1}]
     route(page, 'about')
     # Read the actual File data; delay only the result of the named first file.
@@ -171,7 +174,7 @@ with served_entry() as http_entry, sync_playwright() as p:
     page.locator('[data-action="confirm-import"]').click()
     page.wait_for_function('''key => {
       const state = JSON.parse(localStorage.getItem(key));
-      return state.sessions['c01-23'].note === 'Latest file B was confirmed.' &&
+      return state.sessions['c01-23'].sentenceNotes[0].text === 'Latest file B was confirmed.' &&
         !document.querySelector('#confirm-import').open;
     }''', arg=KEY)
     expected = stored(page)

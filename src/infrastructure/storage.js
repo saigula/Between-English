@@ -19,6 +19,9 @@ export function referencedChapters(value, catalog) {
         : [],
     ),
   );
+  for (const [id, session] of Object.entries(value?.sessions || {}))
+    if (Array.isArray(session?.sentenceNotes) && session.sentenceNotes.length)
+      ids.add(id);
   return catalog.filter((chapter) => ids.has(chapter.id)).map((c) => c.id);
 }
 

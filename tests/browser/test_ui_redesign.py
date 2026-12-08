@@ -25,7 +25,7 @@ ROUTES = {
     "listen": LISTEN,
     "study": f"study/{CHAPTER}?tab=read",
     "recite": f"study/{CHAPTER}?tab=recite",
-    "notes": f"study/{CHAPTER}?tab=notes",
+    "original": f"study/{CHAPTER}?tab=original",
     "words": f"study/{CHAPTER}?tab=words",
     "notebook": "notebook",
     "about": "about",
@@ -93,16 +93,36 @@ def commentary(page, width):
     expect(body.locator("h2")).to_have_text("推荐背诵")
     expect(body.locator("details")).to_have_count(0)
     expect(body.locator(".recitation-original").first).to_be_visible()
-    expect(body.locator(".recitation-translation").first).to_be_hidden()
+    translation = body.locator(".recitation-sheet .study-translation p").first
+    expect(translation).to_be_hidden()
     body.locator(".recitation-original").first.evaluate("el => el.dataset.sentenceRendered = 'yes'")
     body.evaluate("el => el.scrollTop = el.scrollHeight / 3")
     page.get_by_role("button", name="中英对照", exact=True).click()
     expect(body.locator(".recitation-original").first).to_have_attribute("data-sentence-rendered", "yes")
     assert body.evaluate("el => el.scrollTop") > 0
     first = int(body.locator(".recitation-item").first.get_attribute("data-paragraph"))
-    expect(body.locator(".recitation-translation").first).to_have_text(MEANING[first])
-    expect(body.locator(".recitation-translation").first).to_be_visible()
+    expect(translation).to_have_text(MEANING[first])
+    expect(translation).to_be_visible()
     body.evaluate("el => el.scrollTop = 0")
+
+
+def original_and_annotation(page, form, theme):
+    route(page, f"study/{CHAPTER}?tab=original")
+    expect(page.locator("#original-heading")).to_have_text("原文")
+    translation = page.locator(".original-sheet .study-translation")
+    expect(translation.first).to_be_hidden()
+    english_count = page.locator(".original-sentence").count()
+    assert page.locator(".original-tools .study-range").count() == english_count
+    page.get_by_role("button", name="中英对照", exact=True).click()
+    expect(translation.locator("p")).to_have_text(MEANING)
+    expect(translation.first).to_be_visible()
+    assert page.locator(".original-tools button").first.evaluate("el => el.getBoundingClientRect().width") >= 44
+    screenshot(page, f"{form}-{theme}-original-bilingual")
+    page.locator("#annotation-toggle-0").click()
+    expect(page.locator("#sentence-note")).to_be_visible()
+    expect(page.locator("#annotation-toggle-0")).to_have_attribute("aria-expanded", "true")
+    assert page.locator("#study-body").evaluate("el => el.scrollWidth <= el.clientWidth + 1")
+    screenshot(page, f"{form}-{theme}-original-annotation")
 
 
 def word_playback(page, setting_screenshot):
@@ -255,11 +275,12 @@ with sync_playwright() as playwright:
                 screenshot(page, f"{form}-{theme}-{name}")
             commentary(page, width)
             screenshot(page, f"{form}-{theme}-recite-bilingual")
+            original_and_annotation(page, form, theme)
             word_playback(page, f"{form}-{theme}-playback-settings")
             packaged_word_clock(page)
             screenshot(page, f"{form}-{theme}-word-highlight")
             assert not errors, errors
             context.close()
-            print(f"{form}/{theme}: {len(ROUTES) + 3} screenshots and UI checks passed", flush=True)
+            print(f"{form}/{theme}: {len(ROUTES) + 5} screenshots and UI checks passed", flush=True)
     special_preferences(browser)
     browser.close()

@@ -129,6 +129,32 @@ export function contextFor(chapter, paragraph, word, offset = null) {
 export const wordContextKey = (entry) =>
   `${entry.chapter}:${entry.paragraph}:${entry.word}:${entry.sourceQuote}:${entry.offset ?? ""}`;
 
+export const isVocabularyWord = (word) =>
+  typeof word === "string" &&
+  word.length <= 80 &&
+  /^[a-z]+(?:'[a-z]+)?$/.test(word);
+
+export function hasVocabularyWord(state, word) {
+  return (
+    state.words?.includes(word) ||
+    state.wordContexts?.some((entry) => entry.word === word) ||
+    state.retired?.wordContexts?.some((entry) => entry?.word === word)
+  );
+}
+
+export function toggleVocabularyFavorite(state, word) {
+  const favorites = state.wordFavorites || [];
+  return favorites.includes(word)
+    ? { ...state, wordFavorites: favorites.filter((item) => item !== word) }
+    : { ...state, wordFavorites: [...favorites, word] };
+}
+
+export function clearUnlistedVocabularyFavorite(state, word) {
+  return state.wordFavorites?.includes(word) && !hasVocabularyWord(state, word)
+    ? toggleVocabularyFavorite(state, word)
+    : state;
+}
+
 export function groupedVocabulary(state, chapter) {
   const groups = new Map();
   function add(record) {
@@ -148,10 +174,16 @@ export function groupedVocabulary(state, chapter) {
     .map(([word, records]) => ({
       word,
       records: records.sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)),
+      favorite: state.wordFavorites?.includes(word) || false,
     }));
 }
 
-export function removeVocabulary(state, word, chapter) {
+export function removeVocabulary(
+  state,
+  word,
+  chapter,
+  includeArchived = !chapter,
+) {
   const matches = (record) =>
     record?.word === word && (!chapter || record.chapter === chapter);
   const contexts = state.wordContexts || [];
@@ -159,22 +191,25 @@ export function removeVocabulary(state, word, chapter) {
   const archived = state.retired?.wordContexts || [];
   if (
     !contexts.some(matches) &&
-    (chapter || (!legacy.includes(word) && !archived.some(matches)))
+    (chapter || !legacy.includes(word)) &&
+    !(includeArchived && archived.some(matches))
   )
     return state;
-  return {
-    ...state,
-    wordContexts: contexts.filter((record) => !matches(record)),
-    ...(!chapter && {
-      words: legacy.filter((item) => item !== word),
-      ...(state.retired && {
-        retired: {
-          ...state.retired,
-          wordContexts: archived.filter((record) => !matches(record)),
-        },
-      }),
-    }),
-  };
+  return clearUnlistedVocabularyFavorite(
+    {
+      ...state,
+      wordContexts: contexts.filter((record) => !matches(record)),
+      ...(!chapter && { words: legacy.filter((item) => item !== word) }),
+      ...(includeArchived &&
+        state.retired && {
+          retired: {
+            ...state.retired,
+            wordContexts: archived.filter((record) => !matches(record)),
+          },
+        }),
+    },
+    word,
+  );
 }
 
 export function sourceQuoteFor(text, offset) {

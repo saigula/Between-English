@@ -145,7 +145,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   }
   function guardRange() {
     clearTimeout(rangeTimer);
-    if (!range || audio.paused) return;
+    if (!ready || !range || audio.paused) return;
     const remaining = range.end - audio.currentTime;
     if (remaining <= 0.025) {
       if (rangeLoop) {
@@ -168,7 +168,16 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
   audio.addEventListener("loadedmetadata", () => {
     ready = audio.readyState >= 1;
     if (!ready) return;
+    if (range && Number.isFinite(audio.duration)) {
+      range.end = Math.min(range.end, audio.duration);
+      if (range.start >= range.end) {
+        clearRange();
+        audio.pause();
+        message = "片段在音频范围之外";
+      }
+    }
     seekNative(Math.min(pending, audio.duration));
+    guardRange();
     update();
   });
   audio.addEventListener("playing", beginListening);
@@ -302,19 +311,21 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
         !Number.isFinite(end) ||
         start < 0 ||
         end <= start ||
-        end > chapter.duration + 2
+        end > chapter.duration + 2 ||
+        audio.error
       )
-        return;
-      if (!ready || audio.readyState < 1) {
-        message = "音频仍在加载，请稍后重试分段播放。";
-        update();
-        return;
-      }
+        return false;
+      const duration =
+        ready && Number.isFinite(audio.duration)
+          ? audio.duration
+          : chapter.duration;
+      const nextRange = { start, end: Math.min(end, duration) };
+      if (start >= nextRange.end) return false;
       clearRange();
-      const nextRange = { start, end: Math.min(end, audio.duration) };
-      if (start >= nextRange.end) return;
       range = nextRange;
-      seekNative(start);
+      // Enter play() during the gesture even if metadata is still loading.
+      if (ready) seekNative(start);
+      else pending = start;
       let played = false;
       try {
         await audio.play();

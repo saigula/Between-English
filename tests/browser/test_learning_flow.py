@@ -12,6 +12,8 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 KEY = "between_listening_v2"
 CHAPTER = "c04-19"
+OTHER = "c01-23"
+TIMINGS = json.loads((ROOT / "data/timings.json").read_text())
 REPORT = {"pageErrors": [], "externalRequests": [], "viewports": [], "workflows": []}
 
 
@@ -32,6 +34,10 @@ def context_page(browser, base, path, viewport=None):
     context = browser.new_context(viewport=viewport or {"width": 1440, "height": 1000},
                                   accept_downloads=True, reduced_motion="reduce")
     context.add_init_script("""window.qaMicCalls = 0;
+      const NativeAudio = window.Audio;
+      window.Audio = class extends NativeAudio {
+        constructor(...args) { super(...args); window.qaAudio = this; }
+      };
       if (navigator.mediaDevices) navigator.mediaDevices.getUserMedia = async () => {
         window.qaMicCalls++;
         throw new Error('Unexpected microphone request');
@@ -62,7 +68,7 @@ def favorite_recite_and_review(browser, base):
     expect(control).to_have_attribute("aria-pressed", "true")
     route(page, "notebook?view=favorites")
     expect(page.locator(".journal-entry h3")).to_have_text("冰岛的夏夜为什么这么亮？")
-    page.locator(".journal-entry").get_by_role("link", name="纯听", exact=True).click()
+    page.locator(".journal-entry").get_by_role("link", name="聆听", exact=True).click()
     ready(page, f"listen/{CHAPTER}")
     page.locator("#listen-play").click()
     page.wait_for_function('() => Number(document.querySelector("#listen-seek")?.value) > 1')
@@ -85,8 +91,8 @@ def favorite_recite_and_review(browser, base):
         popup.get_by_role("button", name="加入生词本", exact=True).click()
         popup.get_by_role("button", name="关闭释义").click()
     # A second source for the same word stays one notebook headword.
-    route(page, f"study/{CHAPTER}?tab=recite")
-    word = page.locator('.recitation-item[data-paragraph="3"] [data-word="sun"]').first
+    route(page, f"study/{CHAPTER}?tab=original")
+    word = page.locator('.original-paragraph[data-paragraph="3"] [data-word="sun"]').first
     word.click()
     popup = page.locator("#word-dialog")
     popup.get_by_role("button", name="加入生词本", exact=True).click()
@@ -98,7 +104,7 @@ def favorite_recite_and_review(browser, base):
     ready(page, "notebook?view=words&recall=yes")
     page.locator("#vocabulary-query").fill("sun")
     page.locator("#notebook-word-search").get_by_role("button", name="搜索").click()
-    ready(page, "notebook?view=words&q=sun&recall=yes")
+    ready(page, "notebook?view=words&recall=yes&q=sun")
     expect(page.locator(".vocabulary-card")).to_have_count(1)
     expect(page.locator(".notebook-senses").first).to_be_hidden()
     page.locator(".vocabulary-recall > summary").click()
@@ -111,10 +117,10 @@ def favorite_recite_and_review(browser, base):
     expect(page.locator("#toast")).to_be_hidden()
     page.screenshot(path=str(ROOT / "qa/screenshots/notebook-vocabulary-desktop.png"))
 
-    route(page, f"study/{CHAPTER}?tab=notes")
-    page.locator("#note").fill("Isolated learning note")
-    page.locator("#note-form button").click()
-    expect(page.locator("#note-status")).to_have_text("已保存到本机")
+    route(page, f"study/{CHAPTER}?tab=original&sentence=0")
+    page.locator("#sentence-note").fill("Isolated learning note")
+    page.get_by_role("button", name="保存批注").click()
+    expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
     route(page, "notebook?view=notes")
     expect(page.locator(".notebook-personal")).to_have_text("Isolated learning note")
 
@@ -124,12 +130,18 @@ def favorite_recite_and_review(browser, base):
     expect(page.locator("#record-elapsed, [data-action^='record-']")).to_have_count(0)
     assert page.evaluate("qaMicCalls") == 0
     expect(page.locator(".recitation-original").first).to_be_visible()
-    expect(page.locator(".recitation-translation").first).to_be_hidden()
+    translation = page.locator(".recitation-sheet .study-translation").first
+    expect(translation).to_be_hidden()
     page.get_by_role("button", name="中英对照", exact=True).click()
-    expect(page.locator(".recitation-translation").first).to_be_visible()
+    expect(translation).to_be_visible()
     page.get_by_role("button", name="英文", exact=True).click()
-    expect(page.locator(".recitation-translation").first).to_be_hidden()
-    selected = page.locator('.recitation-item [data-kind="paragraph"]').first
+    expect(translation).to_be_hidden()
+    clip = page.locator('.recitation-item .study-range[data-kind="paragraph"]').first
+    index = int(clip.get_attribute("data-index"))
+    play_fragment(page, clip, TIMINGS[CHAPTER]["paragraphs"][index])
+    clip.click()
+    expect(clip).to_have_attribute("data-state", "paused")
+    selected = page.locator('.recitation-bookmark[data-kind="paragraph"]').first
     selected.click()
     index = int(selected.get_attribute("data-index"))
     expect(selected).to_have_attribute("aria-pressed", "true")
@@ -148,9 +160,82 @@ def favorite_recite_and_review(browser, base):
     page.locator(".favorite-control").click()
     assert state(page)["favorites"] == []
     context.close()
-    REPORT["workflows"] = ["playback across routes", "notes and marks", "source-based contextual vocabulary",
-                           "grouped word review and undo", "favorites and recitation save and reload",
-                           "backup includes both collections", "no microphone request"]
+    REPORT["workflows"].extend(["playback across routes", "notes and marks", "source-based contextual vocabulary",
+                                "grouped word review and undo", "recitation range, favorites and reload",
+                                "backup includes both collections", "no microphone request"])
+
+
+def play_fragment(page, control, cue):
+    control.click()
+    expect(control).to_have_attribute("data-state", "playing")
+    page.wait_for_function("""({start, end}) => !qaAudio.paused &&
+        qaAudio.currentTime > start + 0.1 && qaAudio.currentTime < end""", arg=cue)
+
+
+def article_notes_and_word_favorites(browser, base):
+    context, page = context_page(browser, base, f"study/{CHAPTER}?tab=original")
+    cues = TIMINGS[CHAPTER]["sentences"]
+    short = min(range(len(cues)), key=lambda i: cues[i]["end"] - cues[i]["start"])
+    control = page.locator(f"#original-sentence-{short} .study-range")
+    play_fragment(page, control, cues[short])
+    expect(control).to_have_attribute("data-state", "paused")
+    assert abs(page.evaluate("qaAudio.currentTime") - cues[short]["end"]) < 0.15
+    page.locator("#study-play").click()
+    page.wait_for_function("(end) => !qaAudio.paused && qaAudio.currentTime > end + 0.2", arg=cues[short]["end"])
+    page.locator("#study-play").click()
+
+    samples = [(CHAPTER, "sun", "One note for Iceland"), (OTHER, "doctor", "A different article's note")]
+    for chapter, word, note in samples:
+        route(page, f"study/{chapter}?tab=original")
+        page.locator("#annotation-toggle-0").click()
+        page.locator("#sentence-note").fill(note)
+        page.get_by_role("button", name="保存批注").click()
+        expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
+        assert state(page)["sessions"][chapter]["sentenceNotes"][0]["quote"] == TIMINGS[chapter]["sentences"][0]["text"]
+        page.locator(f'.original-paragraph [data-word="{word}"]').first.click()
+        dialog = page.locator("#word-dialog")
+        dialog.get_by_role("button", name=f"收藏生词 {word}", exact=True).click()
+        expect(dialog.get_by_role("button", name=f"取消收藏生词 {word}", exact=True)).to_have_attribute("aria-pressed", "true")
+        dialog.get_by_role("button", name="关闭释义").click()
+
+    route(page, "notebook?view=notes")
+    expect(page.locator(".chapter-history")).to_have_count(2)
+    page.get_by_label("按篇目筛选").select_option(CHAPTER)
+    ready(page, f"notebook?view=notes&chapter={CHAPTER}")
+    expect(page.locator(".chapter-history")).to_have_count(1)
+    expect(page.locator(".notebook-personal")).to_have_text(samples[0][2])
+    page.get_by_role("link", name="回到原句").click()
+    ready(page, f"study/{CHAPTER}?tab=original&sentence=0")
+    expect(page.locator("#sentence-note")).to_have_value(samples[0][2])
+    page.locator("#sentence-note").fill("An updated sentence note")
+    page.get_by_role("button", name="保存批注").click()
+    expect(page.locator("#sentence-note-status")).to_have_text("已保存到本机")
+    route(page, f"study/{OTHER}?tab=original&sentence=0")
+    page.get_by_role("button", name="删除批注").click()
+    assert state(page)["sessions"][OTHER]["sentenceNotes"] == []
+
+    route(page, "notebook?view=words")
+    expect(page.locator(".notebook-word")).to_have_text(["doctor", "sun"])
+    page.get_by_label("按篇目筛选").select_option(CHAPTER)
+    ready(page, f"notebook?view=words&chapter={CHAPTER}")
+    page.get_by_role("link", name="只看收藏").click()
+    ready(page, f"notebook?view=words&chapter={CHAPTER}&saved=yes")
+    expect(page.locator(".notebook-word")).to_have_text("sun")
+    page.reload()
+    expect(page.get_by_role("button", name="取消收藏生词 sun")).to_have_attribute("aria-pressed", "true")
+    page.get_by_role("button", name="取消收藏生词 sun").click()
+    expect(page.locator(".vocabulary-card")).to_have_count(0)
+    assert state(page)["wordFavorites"] == ["doctor"]
+    page.get_by_role("link", name="显示全部生词").click()
+    expect(page.locator(".notebook-word")).to_have_text("sun")
+    with page.expect_download() as pending:
+        page.locator('[data-action="export-notes"]').click()
+    backup = json.loads(Path(pending.value.path()).read_text())
+    assert backup["wordFavorites"] == ["doctor"]
+    assert backup["sessions"][CHAPTER]["sentenceNotes"][0]["text"] == "An updated sentence note"
+    context.close()
+    REPORT["workflows"].extend(["sentence range stops at source boundary", "annotations by article",
+                                "original sentence links", "word favorites by article"])
 
 
 server = subprocess.Popen([sys.executable, "tools/serve.py", str(ROOT / "dist"), "--port", "0"], cwd=ROOT,
@@ -164,6 +249,7 @@ try:
         browser = p.chromium.launch(**({"executable_path": executable} if executable else {}), args=["--no-sandbox"])
         base = f"http://127.0.0.1:{port}/index.html"
         favorite_recite_and_review(browser, base)
+        article_notes_and_word_favorites(browser, base)
         for width, height in [(1440, 1000), (390, 844), (320, 568), (667, 375)]:
             context, page = context_page(browser, base, f"listen/{CHAPTER}", {"width": width, "height": height})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")

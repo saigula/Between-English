@@ -69,7 +69,13 @@
     font-size: var(--fs-1);
   }
 
-  .brand small,
+  .brand-name {
+    display: inline-flex;
+    align-items: baseline;
+    gap: var(--space-1);
+    white-space: nowrap;
+  }
+
   .top-nav,
   #theme-label {
     display: none;
@@ -622,6 +628,7 @@
       .study-header,
       .study-rail,
       .study-transport,
+      .original-sheet > .study-section-heading,
       .notebook-cover,
       .notebook-tabs
     ) {
@@ -632,6 +639,16 @@
     grid-template-rows: minmax(0, 1fr);
   }
 
+  :root[data-soft-keyboard] .study-body[data-study-tab="original"] {
+    scroll-padding-block-start: var(--space-2);
+  }
+
+  /* Leave scroll room below the last note when only the visible viewport shrinks. */
+  :root[data-soft-keyboard] .study-body[data-study-tab="original"]::after {
+    flex: 0 0 100dvh;
+    content: "";
+  }
+
   :root[data-soft-keyboard="compact"] .site-header {
     display: none;
   }
@@ -640,12 +657,12 @@
     padding-block-start: var(--safe-top);
   }
 
-  :root[data-soft-keyboard="compact"] #note-form {
+  :root[data-soft-keyboard="compact"] #sentence-note-form {
     gap: var(--space-1);
     padding: var(--space-2);
   }
 
-  :root[data-soft-keyboard="compact"] #note {
+  :root[data-soft-keyboard="compact"] #sentence-note {
     min-block-size: 4rem;
     padding: var(--space-2);
   }

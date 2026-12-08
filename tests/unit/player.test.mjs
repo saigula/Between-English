@@ -169,8 +169,6 @@ test("chapter changes never save queued old media positions to new records", asy
 test("range playback stops at its end, replays, and rejects unavailable ranges", async (t) => {
   const { player, audio, updates } = fixture(t);
   player.load(chapter);
-  await player.playRange(10, 20);
-  assert.equal(audio.plays, 0);
   audio.metadata(100);
   for (const [start, end] of [
     [NaN, 20],
@@ -194,6 +192,21 @@ test("range playback stops at its end, replays, and rejects unavailable ranges",
   assert.equal(updates.at(-1).range, null);
   assert.equal(updates.at(-1).message, "");
   player.pause();
+});
+
+test("a fragment requested before metadata plays from its source boundary", async (t) => {
+  const { player, audio, updates } = fixture(t);
+  player.load(chapter, 1);
+  const playback = player.playRange(90, 100);
+  assert.equal(audio.plays, 1);
+  assert.equal(player.position, 90);
+  audio.metadata(99.8);
+  assert.equal(await playback, true);
+  assert.equal(audio.currentTime, 90);
+  assert.deepEqual(updates.at(-1).range, { start: 90, end: 99.8 });
+  audio.advance(10);
+  assert.equal(audio.paused, true);
+  assert.equal(audio.currentTime, 99.8);
 });
 
 test("repeat stays within the selected range and resets on full playback or chapter change", async (t) => {

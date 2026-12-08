@@ -70,8 +70,8 @@ export function listenView({
   const paused = playback?.chapter?.id === c.id ? playback.paused : true;
   const rate = playback?.rate || 1;
   const repeat = repeatMode(playback);
-  const captureLabel =
-    markAt(s, position, c.duration) >= 0 ? "已标疑" : "标疑当前句";
+  const captured = markAt(s, position, c.duration) >= 0;
+  const captureLabel = captured ? "已留待回听" : "留待回听";
 
   const isMarked = (item) =>
     marks.some(
@@ -108,7 +108,7 @@ export function listenView({
           if (offset >= 0) cursor = offset + item.text.length;
           return `<div class="sent-card ${bilingual ? "" : "sent-line"}${item.index === currentIdx ? " is-current" : ""}" ${sentenceAttrs(item)}>
           <div class="sent-en en-serif" role="group" lang="en" aria-label="${esc(item.text)}">${subtitleWords(item.text, c.id, paragraph, offset)}</div>
-          ${bilingual ? "" : action("toggle-sent-mark", marked ? "已标疑" : "标疑", `data-start="${item.start}" data-end="${item.end}" data-paragraph="${item.paragraph}" aria-pressed="${marked}"`, "pill-btn sentence-mark")}
+          ${bilingual ? "" : action("toggle-sent-mark", marked ? "已留待回听" : "留待回听", `data-start="${item.start}" data-end="${item.end}" data-paragraph="${item.paragraph}" aria-pressed="${marked}"`, "pill-btn sentence-mark")}
         </div>`;
         })
         .join("")}
@@ -147,7 +147,7 @@ export function listenView({
       <div class="playlist-items">${playlistItems}</div>
     </aside>
 
-    <section class="listen-stage paper-panel" aria-label="纯听播放器">
+    <section class="listen-stage paper-panel" aria-label="聆听播放器">
       <header class="stage-topbar">
         <div class="stage-title">
           <h1 tabindex="-1">${esc(c.titleZh)}</h1>
@@ -187,7 +187,7 @@ export function listenView({
             ${action("forward", '<span aria-hidden="true">+10<small>秒</small></span>', 'aria-label="前进十秒"', "icon-btn skip-button")}
           </div>
           <div class="transport-extra">
-            ${action("mark-current", `${icon("bookmark")}<span>${captureLabel}</span>`, `id="listen-capture" aria-label="${captureLabel}" aria-pressed="${captureLabel === "已标疑"}"`, "pill-btn")}
+            ${action("mark-current", `${icon("bookmark")}<span>${captureLabel}</span>`, `id="listen-capture" aria-label="${captureLabel}" aria-pressed="${captured}"`, "pill-btn")}
             <details id="listen-options" class="listen-options">
               <summary class="pill-btn" aria-label="播放设置">${icon("settings")}<span>播放设置</span></summary>
               <div class="option-panel paper-panel" role="group" aria-label="播放设置">
@@ -242,7 +242,7 @@ export function updateListenPlayback(root, chapter, session, status) {
   const marked = markAt(session, status.position || 0, chapter.duration) >= 0;
   if (capture && capture.getAttribute("aria-pressed") !== String(marked)) {
     capture.setAttribute("aria-pressed", String(marked));
-    const label = marked ? "已标疑" : "标疑当前句";
+    const label = marked ? "已留待回听" : "留待回听";
     capture.setAttribute("aria-label", label);
     capture.querySelector("span").textContent = label;
   }

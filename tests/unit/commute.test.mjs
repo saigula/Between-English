@@ -36,6 +36,7 @@ test("router maps listen, study, library, notebook, about and legacy aliases", (
       id: "c04-19",
       paragraph: 2,
       passage: null,
+      sentence: null,
       tab: "recite",
     },
   );
