@@ -12,7 +12,7 @@
 [![Offline First](https://img.shields.io/badge/Offline-First-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
 [![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-2f3e46?style=flat-square)](mobile/README.md)
 
-[**在线使用**](https://between.saigula.com/) · [从零运行](#本地开发与构建) · [离线与部署](#网页版下载与使用) · [手机版](#手机版下载与使用) · [界面预览](#界面预览) · [内容授权](#开源协议与内容声明)
+[**在线使用**](https://between.saigula.com/) · [手机怎么用](#手机版下载与使用) · [从零运行](#本地开发与构建) · [离线与部署](#网页版下载与使用) · [界面预览](#界面预览) · [内容授权](#开源协议与内容声明)
 
 </div>
 
@@ -20,7 +20,34 @@
 
 > **免账号，学习记录只保存在当前设备。**
 >
-> 在线版从本站按需加载音频、原文和词典。自包含的离线包和手机版内置全部内容。进度、逐句批注、生词和收藏保存在浏览器或 App 本机。
+> 在线版从本站按需加载音频、原文和词典。离线包和原生 App 内置全部内容。进度、逐句批注、生词和收藏保存在浏览器或 App 本机。
+
+---
+
+## 手机版下载与使用
+
+### iPhone / iPad 日常使用
+
+1. 用 Safari 打开[句间在线版](https://between.saigula.com/)。
+2. 点「共享」→「添加到主屏幕」。若看到「作为网页 App 打开」，将它打开，再点「添加」。
+3. 以后从主屏幕的「句间」图标进入，联网即可使用。 [Apple 主屏幕添加说明](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/27/ios/27)
+
+### iPhone / iPad 离线 App 覆盖更新
+
+离线 App 内置全部 270 篇内容。手机上已有旧版时，先在「关于句间」导出 JSON 备份并保留旧 App。在装有 Xcode 26 或更新版本的 Mac 上，从仓库根目录运行 `git pull --ff-only` 获取新版，再运行下面的一条命令。首次克隆及环境要求见[本地开发与构建](#本地开发与构建)。
+
+```sh
+npm run ios
+```
+
+命令会安装依赖、构建并同步离线内容，随后打开 Xcode。连接并解锁手机，在 Xcode 选中设备，沿用原来的签名 Team 和应用标识 `com.between.listening.dev`，按 **⌘R** 直接覆盖。 [首次签名设置与终端安装方式](mobile/README.md#ios)
+
+> 在线版和原生 App 各自保存记录。切换时可在「关于句间」导出备份，并在目标端确认替换后导入。
+
+### Android
+
+1. 在手机浏览器打开[句间在线版](https://between.saigula.com/)即可使用。
+2. 如需完整离线使用，按[移动端构建说明](mobile/README.md#android)从源码构建 APK。安装新版时保持相同包名和签名，也可用 `adb install -r <apk路径>` 覆盖。
 
 ---
 
@@ -99,26 +126,6 @@ npm run preview
 
 > [!TIP]
 > 网页版记录跟当前浏览器和页面地址绑定。日常使用时请沿用同一个地址。更换端口或清理站点数据前，可在「关于句间」导出含收藏与学习记录的 JSON 备份。
-
----
-
-## 手机版下载与使用
-
-手机端基于 **Capacitor 8** 打包同一套离线资源（270 篇音频、原文、字幕与词典全部内置），**安装后可完全断网使用**。
-
-### Android
-
-1. 按[移动端构建说明](mobile/README.md)从源码生成 `.apk` 安装包。
-2. 在手机文件管理器中点击安装包并允许安装未知来源应用，或通过 `adb install -r <apk路径>` 安装。
-3. **后台保活**：已接入 `MediaPlaybackService` 前台媒体播放服务（`FOREGROUND_SERVICE_MEDIA_PLAYBACK` + `WAKE_LOCK`），支持锁屏与切后台持续播放。
-
-> [!NOTE]
-> App 与手机浏览器数据各自独立存储，不自动同步；可通过「关于句间」导出/导入 JSON 备份迁移。覆盖升级新版 APK 需保持相同包名与签名。
-
-### iOS（iPhone / iPad）
-
-- 日常在线使用可在 Safari 打开[句间网页版](https://between.saigula.com/)，再从分享菜单选择「添加到主屏幕」。
-- 原生离线版可通过 Xcode 或终端覆盖安装。更新前先在旧版导出学习备份，保持原来的开发 Team 和应用标识。 [iPhone 真机覆盖安装命令](mobile/README.md#ios)
 
 ---
 

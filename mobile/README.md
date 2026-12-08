@@ -33,6 +33,8 @@ Windows PowerShell 中用 `$env:JAVA_HOME` 和 `$env:ANDROID_HOME` 设置路径�
 
 在 Mac 安装 Xcode 26 或以上版本并完成首次启动。若 iPhone 上已有句间，先在旧版的「关于句间」导出 JSON 备份，存到「文件」。保留旧 App，使用原来的开发 Team 和 Bundle Identifier `com.between.listening.dev` 直接覆盖安装。 [Capacitor 环境要求](https://capacitorjs.com/docs/v8/getting-started/environment-setup#ios-requirements)
 
+在 Mac 的仓库根目录运行 `npm run ios` 可完成构建、资源同步和打开 Xcode，再按下方的覆盖安装步骤操作。 [首页手机版说明](../README.md#手机版下载与使用)
+
 ### 更新并同步离线资源
 
 已克隆仓库的用户，从仓库的 `main` 分支运行 `git pull --ff-only` 获取新版。然后按上面的「准备离线包」在根目录构建最新 `dist/`，进入 `mobile/` 安装依赖。在 `mobile/` 运行以下命令。

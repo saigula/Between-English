@@ -7,6 +7,7 @@
     "dev": "node tools/dev.mjs",
     "preview": "node tools/python.mjs tools/serve.py dist --fallback --show-url",
     "build": "node tools/python.mjs tools/build.py",
+    "ios": "npm ci && npm run build && cd mobile && npm ci && npm run prepare:web && npm exec -- cap sync ios && npm run open:ios",
     "check": "node tools/check-architecture.mjs && npm run format:check",
     "check:public": "node tools/check-public.mjs",
     "test": "node --test tests/unit/*.test.mjs",
