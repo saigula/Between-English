@@ -6,11 +6,11 @@
 
 `选一段声音` → `先听` → `读懂` → `再听` → `背诵` → `回到自己的收藏`
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-8b5a2b?style=flat-square)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.12-4a7c59?style=flat-square)](package.json)
-[![Python](https://img.shields.io/badge/Python-%E2%89%A53.10-4b6b8a?style=flat-square)](tools/requirements-qa.txt)
-[![Offline First](https://img.shields.io/badge/Offline-First-b84a39?style=flat-square)](docs/ARCHITECTURE.md)
-[![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-2f3e46?style=flat-square)](mobile/README.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f172a?style=flat-square)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.12-0d9488?style=flat-square)](package.json)
+[![Python](https://img.shields.io/badge/Python-%E2%89%A53.10-4f46e5?style=flat-square)](tools/requirements-qa.txt)
+[![Offline First](https://img.shields.io/badge/Offline-First-1d4ed8?style=flat-square)](docs/ARCHITECTURE.md)
+[![Capacitor 8](https://img.shields.io/badge/Mobile-Capacitor%208-334155?style=flat-square)](mobile/README.md)
 
 [**在线使用**](https://between.saigula.com/) · [手机怎么用](#手机版下载与使用) · [从零运行](#本地开发与构建) · [离线与部署](#网页版下载与使用) · [界面预览](#界面预览) · [内容授权](#开源协议与内容声明)
 
@@ -63,10 +63,10 @@ npm run ios
 
 | 视图 | 路由 | 核心能力 |
 | :--- | :--- | :--- |
-| **文库** | `#/library` | 九大板块、时长和难度筛选、中英文检索、断点续听与篇目收藏 |
-| **聆听** | `#/listen/:id` | 盲听、英文与中英双语切换，句级高亮、单句循环、倍速、睡眠定时和回听书签 |
-| **研读** | `#/study/:id` | 本篇要点、英文原文与逐段译文、逐句播放和批注，以及接近全文 70% 的推荐背诵与片段播放 |
-| **札记** | `#/notebook` | 按篇目查找批注、手记和生词，复习收藏生词、回听书签与背诵片段 |
+| **文库** | `#/library` | 九大板块、时长（3 分钟内 / 3–5 分钟 / 5 分钟以上）与难度筛选、中英文检索、断点续听与篇目收藏 |
+| **聆听** | `#/listen/:id` | 盲听（按住暂看原文）、英文与中英双语切换，逐词高亮、逐句点播跳转、单句循环、倍速、睡眠定时、回听书签与桌面快捷键（`Space` / `←` `→` / `[` `]` / `R` / `M` / `B`） |
+| **研读** | `#/study/:id` | 本篇要点（每条可播原句原音）、英文原文与逐段译文、逐句播放和批注，以及接近全文 70% 的推荐背诵（支持「遮住英文背诵」自测模式） |
+| **札记** | `#/notebook` | 按篇目查找批注、手记和生词，复习收藏生词（折叠查看原句语境与原段音频）、连续回听书签队列与背诵片段 |
 | **关于句间** | `#/about` | 内容与声源授权说明、JSON 备份导出与校验导入（覆盖前需二次确认） |
 
 ---
@@ -107,7 +107,7 @@ npm run ios
 按[本地开发与构建](#本地开发与构建)完成克隆和 `npm ci`。在仓库根目录运行 `npm run build`，然后用 Chrome 或 Edge 打开 `dist/index.html`。构建完成后可以断网听读。
 
 > [!IMPORTANT]
-> 移动离线包时请复制整个 `dist/` 文件夹，脚本、插画、词典和音频均通过相对路径加载。
+> 移动离线包时请复制整个 `dist/` 文件夹，脚本、图标、字体、词典和音频均通过相对路径加载。
 
 ### 本机静态服务打开
 
@@ -202,7 +202,7 @@ npm run check:public
 between/
 ├── src/                    # 前端源码（app → features / infrastructure / domain / shared）
 ├── data/                   # 正文、段落译文、时间轴、研读成品与离线词典
-├── assets/                 # 270 篇 96k 单声道 MP3、字幕与成品插画和字体
+├── assets/                 # 270 篇 96k 单声道 MP3、字幕、PWA 图标与本地字体
 ├── mobile/                 # Capacitor 8 Android / iOS 原生工程与后台音频保活配置
 ├── tools/                  # 打包、静态预览、架构检查与内容校验
 ├── tests/                  # 单元测试（tests/unit）与 Playwright 回归（tests/browser）

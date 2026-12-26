@@ -144,9 +144,12 @@ for (const file of files) {
   for (const [, name] of source.matchAll(/\baction\(\s*["']([a-z0-9-]+)["']/g))
     emittedActions.add(name);
 }
-const bootSource = fs.readFileSync("src/app/bootstrap.js", "utf8");
+const appSources = files
+  .filter((file) => file.startsWith("src/app/"))
+  .map((file) => fs.readFileSync(file, "utf8"))
+  .join("\n");
 const handledActions = new Set(["word"]);
-for (const [, name] of bootSource.matchAll(/act === "([a-z0-9-]+)"/g))
+for (const [, name] of appSources.matchAll(/act === "([a-z0-9-]+)"/g))
   handledActions.add(name);
 const unhandledActions = [...emittedActions].filter(
   (name) => !handledActions.has(name),
@@ -239,12 +242,37 @@ for (const file of [...files, ...documents]) {
 }
 
 const css = fs.readFileSync(tokenFile, "utf8");
-const palette = new Map(
+assert(
+  !/\blight-dark\s*\(/i.test(css),
+  `${tokenFile}: avoid light-dark() for Safari 15 / iOS 15 WebView compatibility`,
+);
+const lightPalette = new Map(
   declarations(`{${css.match(/:root\s*\{([^}]+)\}/s)[1]}}`),
 );
-const tones = new Map(
-  declarations(`{${css.match(/^\[data-tone\]\s*\{([^}]+)\}/ms)[1]}}`),
+const darkOverrides = new Map(
+  declarations(
+    `{${css.match(/:root\[data-theme="dark"\]\s*\{([^}]+)\}/s)[1]}}`,
+  ),
 );
+const systemDarkBlock = css.match(
+  /@media\s*\(prefers-color-scheme:\s*dark\)\s*\{\s*:root:not\(\[data-theme="light"\]\)\s*\{([^}]+)\}/s,
+);
+assert(
+  systemDarkBlock,
+  `${tokenFile}: missing prefers-color-scheme dark tokens`,
+);
+const systemDarkOverrides = new Map(declarations(`{${systemDarkBlock[1]}}`));
+for (const [key, value] of darkOverrides) {
+  if (key.startsWith("--")) {
+    assert.equal(
+      systemDarkOverrides.get(key),
+      value,
+      `${tokenFile}: system dark token ${key} differs from [data-theme="dark"]`,
+    );
+  }
+}
+const darkPalette = new Map([...lightPalette, ...darkOverrides]);
+const palettes = [lightPalette, darkPalette];
 
 function argumentsOf(value) {
   const args = [];
@@ -302,13 +330,14 @@ function luminance(color) {
 
 let weakestText = Infinity;
 let weakestBorder = Infinity;
-const viewStyles = fs.readFileSync("src/styles/views.css", "utf8");
+const libraryStyles = fs.readFileSync("src/styles/library.css", "utf8");
 const boardStyles = new Map(
-  declarations(viewStyles.match(/\.board-choice\s*\{([^}]+)\}/)[1]).filter(
+  declarations(libraryStyles.match(/\.board-choice\s*\{([^}]+)\}/)[1]).filter(
     ([key]) => key.startsWith("--board-"),
   ),
 );
 for (const [scheme, mode] of ["light", "dark"].entries()) {
+  const palette = palettes[scheme];
   function contrast(foreground, background, threshold, tokens = palette) {
     const get = (token) => luminance(rgbFor(`var(${token})`, tokens, scheme));
     const a = get(foreground);
@@ -342,8 +371,8 @@ for (const [scheme, mode] of ["light", "dark"].entries()) {
   for (const surface of ["--panel", "--index-paper"])
     contrast("--index-ink", surface, 4.5);
   contrast("--paper", "--ink", 4.5);
-  for (const tone of ["--tone-dianlan", "--tone-yanzhi"]) {
-    const tokens = new Map([...palette, ...tones, ["--c", `var(${tone})`]]);
+  for (const toneFill of ["--tone-dianlan-fill", "--tone-yanzhi-fill"]) {
+    const tokens = new Map([...palette, ["--tone-fill", `var(${toneFill})`]]);
     contrast("--on-tone", "--tone-fill", 4.5, tokens);
     contrast("--tone-fill", "--panel", 3, tokens);
   }

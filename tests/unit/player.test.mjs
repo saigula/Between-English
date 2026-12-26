@@ -418,3 +418,74 @@ test("whole-chapter loop is on by default and keeps the final listening sample",
   await Promise.resolve();
   assert.equal(audio.paused, true);
 });
+
+test("media session and native bridge deduplicate repeated timeupdates and notify range end", async (t) => {
+  const nativeCalls = [];
+  let metadataConstructed = 0;
+  const prevCap = globalThis.Capacitor;
+  const prevMeta = globalThis.MediaMetadata;
+  const prevNav = globalThis.navigator;
+  globalThis.Capacitor = {
+    Plugins: {
+      BackgroundAudio: {
+        setPlaying(payload) {
+          nativeCalls.push(payload);
+        },
+      },
+    },
+  };
+  globalThis.MediaMetadata = class {
+    constructor(init) {
+      metadataConstructed++;
+      Object.assign(this, init);
+    }
+  };
+  const mediaSession = {
+    metadata: null,
+    playbackState: "none",
+    setActionHandler() {},
+    setPositionState() {},
+  };
+  Object.defineProperty(globalThis, "navigator", {
+    configurable: true,
+    value: { mediaSession },
+  });
+  const previousAudio = globalThis.Audio;
+  globalThis.Audio = AudioFixture;
+  let rangeEnded = 0;
+  let clock = 0;
+  t.mock.method(performance, "now", () => clock);
+  const player = createPlayer(
+    () => {},
+    () => {},
+    () => {},
+    () => rangeEnded++,
+  );
+  const audio = AudioFixture.current;
+  audio.clock = (s) => (clock += s * 1000);
+  t.after(() => {
+    player.reset();
+    globalThis.Audio = previousAudio;
+    if (prevCap === undefined) delete globalThis.Capacitor;
+    else globalThis.Capacitor = prevCap;
+    if (prevMeta === undefined) delete globalThis.MediaMetadata;
+    else globalThis.MediaMetadata = prevMeta;
+    Object.defineProperty(globalThis, "navigator", {
+      configurable: true,
+      value: prevNav,
+    });
+  });
+
+  player.load({ ...chapter, titleZh: "测试篇" });
+  audio.metadata(100);
+  await player.toggle();
+  const callsAfterPlay = nativeCalls.length;
+  const metaAfterPlay = metadataConstructed;
+  for (let i = 0; i < 10; i++) audio.advance(0.25);
+  assert.equal(nativeCalls.length, callsAfterPlay);
+  assert.equal(metadataConstructed, metaAfterPlay);
+
+  await player.playRange(5, 8);
+  audio.advance(3.1);
+  assert.equal(rangeEnded, 1);
+});

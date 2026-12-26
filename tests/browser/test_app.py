@@ -94,7 +94,7 @@ with sync_playwright() as p:
             page.locator(f'.study-tab[data-tab="{tab}"]').click()
             assert page.locator('#study-body').get_attribute('data-study-tab') == tab
             if tab == 'read':
-                minimum = {'lighter': 15, 'layered': 20, 'challenging': 25}[c['difficulty']]
+                minimum = {'lighter': 10, 'layered': 14, 'challenging': 20}[c['difficulty']]
                 assert page.locator('.study-point').count() >= minimum, c['id']
                 assert page.locator('#study-body h2').all_text_contents() == ['本篇要点']
             if tab == 'original':

@@ -1,6 +1,6 @@
 # 句间 Between Android 与 iOS 工程
 
-手机端由 Capacitor 8 封装，以同一份 `dist/` 打包 270 篇音频、正文、字幕、词典与插画。运行时可离线使用。应用标识 `com.between.listening.dev` 用于本地测试。
+手机端由 Capacitor 8 封装，以同一份 `dist/` 打包 270 篇音频、正文、字幕、词典、图标与字体。运行时可离线使用。应用标识 `com.between.listening.dev` 用于本地测试。
 
 ## 准备离线包
 
@@ -79,6 +79,6 @@ xcrun devicectl device process launch --device "$BETWEEN_IPHONE_UDID" com.betwee
 
 ## 本机数据与验收
 
-学习记录、原文批注与收藏保存在当前 App 或浏览器。迁移或卸载前，可从「关于句间」导出 JSON 备份。
+学习记录、原文批注与收藏保存在当前 App 或浏览器的 `between_listening_v2`；原生端同时镜像到应用沙盒 `Directory.Data` 以降低 WebView 缓存回收导致的数据丢失风险。迁移或卸载前，仍建议从「关于句间」导出 JSON 备份。
 
-Android 已配置前台媒体服务，iOS 已配置后台音频权限与播放会话。覆盖安装、离线播放、锁屏和后台、实际麦克风、系统分享与存储恢复需在手机上验证。发布时核对原生包的权限、签名及包内音频哈希。 [测试说明](../docs/TESTING.md)
+Android 已配置前台媒体服务（带状态去重与后台启动保护），iOS 已配置后台音频权限、播放会话与中断/耳机拔出恢复监听。覆盖安装、离线播放、锁屏和后台、系统分享与存储恢复需在手机上验证。发布时核对原生包的权限、签名及包内音频哈希。 [测试说明](../docs/TESTING.md)

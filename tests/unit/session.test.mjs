@@ -281,21 +281,21 @@ test("catalog filters keep real duration boundaries and resume actual sessions o
       collection: "alice",
       title: "Rabbit",
       titleZh: "兔子",
-      duration: 300,
+      duration: 180,
     },
     {
       id: "b",
       collection: "wilde",
       title: "Giant",
       titleZh: "巨人",
-      duration: 450,
+      duration: 300,
     },
     {
       id: "c",
       collection: "wilde",
       title: "Prince",
       titleZh: "王子",
-      duration: 451,
+      duration: 301,
     },
   ];
   assert.deepEqual(
@@ -339,7 +339,7 @@ test("editorial discovery filters combine without mutating the catalog", async (
   const { filterChapters } = await import("../../src/domain/library.js");
   const data = [
     { id: "a", duration: 301, topic: "fantasy", difficulty: "challenging" },
-    { id: "b", duration: 200, topic: "fable", difficulty: "lighter" },
+    { id: "b", duration: 150, topic: "fable", difficulty: "lighter" },
   ];
   assert.deepEqual(
     filterChapters(data, { sort: "shortest" }).map((c) => c.id),
@@ -782,4 +782,50 @@ test("records of withdrawn chapters move to an archive without losing a byte", (
   assert.equal(retireMissing(broken, live), null);
   assert.equal(retireMissing(emptyState(), live), null);
   assert.throws(() => validateState({ ...emptyState(), retired: [] }, live));
+});
+
+test("practice store expires stale sleep timers and persists playback/reading preferences", async () => {
+  const { createPracticeStore, PRACTICE_KEY } = await import(
+    "../../src/infrastructure/practice-store.js"
+  );
+  let clock = 1_000_000;
+  const disk = memory();
+  const first = createPracticeStore(disk, () => clock);
+  assert.equal(first.sleepMinutes, 0);
+  assert.equal(first.subMode, "en");
+  assert.equal(first.rate, 1);
+  assert.equal(first.wholeLoop, true);
+
+  assert(first.setSleepMinutes(15));
+  assert(first.setSubMode("blind"));
+  assert(first.setRate(1.2));
+  assert(first.setWholeLoop(false));
+  assert(first.setLanguage("originalLanguage", "bilingual"));
+  assert(first.setLanguage("reciteLanguage", "bilingual"));
+
+  // Reload 5 minutes later: 10 minutes remain on sleep timer and prefs survive.
+  clock += 5 * 60_000;
+  const resumed = createPracticeStore(disk, () => clock);
+  assert.equal(resumed.sleepMinutes, 15);
+  assert.equal(resumed.sleepRemainingMs, 10 * 60_000);
+  assert.equal(resumed.subMode, "blind");
+  assert.equal(resumed.rate, 1.2);
+  assert.equal(resumed.wholeLoop, false);
+  assert.equal(resumed.originalLanguage, "bilingual");
+  assert.equal(resumed.reciteLanguage, "bilingual");
+
+  // Reload the next morning: expired sleep timer must not re-arm.
+  clock += 8 * 60 * 60_000;
+  const nextMorning = createPracticeStore(disk, () => clock);
+  assert.equal(nextMorning.sleepMinutes, 0);
+  assert.equal(nextMorning.sleepRemainingMs, 0);
+  assert.equal(nextMorning.subMode, "blind");
+
+  // Legacy payloads without sleepUntil must never silently arm on cold boot.
+  const legacyDisk = memory({
+    [PRACTICE_KEY]: JSON.stringify({ sentences: [], sleepMinutes: 30 }),
+  });
+  const legacy = createPracticeStore(legacyDisk, () => clock);
+  assert.equal(legacy.sleepMinutes, 0);
+  assert.equal(legacy.sleepRemainingMs, 0);
 });

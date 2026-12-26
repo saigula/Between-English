@@ -63,6 +63,8 @@ test("listen view renders subtitle toggles, sentence stream, sleep timer and cap
   assert(html.includes('<option value="chapter" selected>整篇循环</option>'));
   assert(!html.includes("词级高亮为近似"));
   assert(html.includes('id="listen-capture"'));
+  assert(html.includes('data-action="seek-sentence"'));
+  assert(html.includes('class="blind-hint'));
 });
 
 test("preferences remain validated cleanly", () => {

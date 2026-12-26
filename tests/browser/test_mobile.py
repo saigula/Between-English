@@ -232,7 +232,7 @@ def phone_layout(page, width, height):
     expect(page.locator(".site-header .brand small")).to_be_visible()
     expect(page.locator(".mobile-nav a")).to_have_text(["文库", "聆听", "研读", "札记"])
     no_horizontal_scroll(page)
-    expect(page.locator(".ambient-backdrop")).to_be_hidden()
+    expect(page.locator(".ambient-backdrop")).to_have_count(0)
     in_viewport(page.locator("#library-search"), width, height, touch=True)
     for tab in page.locator(".mobile-nav a").all():
         in_viewport(tab, width, height, touch=True)
@@ -481,13 +481,7 @@ def protected_import(page):
 def desktop_layout(page, width):
     open_route(page, "library")
     expect(page.locator("h1")).to_have_text("文库", use_inner_text=True)
-    backdrop = page.locator(".ambient-backdrop")
-    expect(backdrop).to_be_visible()
-    scene_name = "rain-window" if page.locator("html").get_attribute("data-theme") == "dark" else "maple-mist"
-    assert backdrop.locator("img").evaluate("""async (image, name) => {
-        await image.decode();
-        return image.currentSrc.includes(`/build/art/${name}.`) && image.naturalWidth > 1000;
-    }""", scene_name)
+    expect(page.locator(".ambient-backdrop")).to_have_count(0)
     expect(page.locator(".board-choice")).to_have_count(9)
     assert page.locator(".site-header").bounding_box()["x"] == 0
     page.locator('.board-choice[data-category="c04"]').click()
@@ -521,9 +515,7 @@ def desktop_layout(page, width):
     open_route(page, "notebook")
     expect(page.locator(".notebook-empty")).to_be_visible()
     expect(page.locator("#mini-player")).to_be_visible()
-    assert scene_name in page.locator(".notebook-view .heading-scene img").evaluate(
-        "async image => { await image.decode(); return image.currentSrc; }"
-    )
+    expect(page.locator(".heading-scene")).to_have_count(0)
     no_horizontal_scroll(page)
 
 
@@ -545,8 +537,7 @@ def run_case(browser, size, check, *, mobile=True, theme="light"):
         check(page)
         assert not errors, errors
         assert not network, network
-        if mobile:
-            assert not desktop_images, desktop_images
+        assert not desktop_images, desktop_images
     finally:
         context.close()
 

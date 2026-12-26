@@ -1,11 +1,8 @@
 import { action, icon, modal, playControl } from "../shared/ui.js";
 
-import { desktopScene } from "../shared/theme.js";
-
-export function shell(backdrops, theme) {
+export function shell() {
   return `
     <div class="app-shell">
-      ${desktopScene(backdrops, theme, "ambient-backdrop")}
       <header class="site-header paper-panel">
         <a class="brand" href="#/library" aria-label="句间 Between 首页">
           <span class="brand-mark" aria-hidden="true">句</span>

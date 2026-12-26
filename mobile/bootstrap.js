@@ -1,10 +1,40 @@
 import { Capacitor } from "@capacitor/core";
 import { App } from "@capacitor/app";
-import { Directory, Filesystem } from "@capacitor/filesystem";
+import { Directory, Encoding, Filesystem } from "@capacitor/filesystem";
 import { Share } from "@capacitor/share";
 
 if (Capacitor.isNativePlatform()) {
+  let mirrorChain = Promise.resolve();
+
   globalThis.__betweenNative = {
+    mirrorStorage(key, raw) {
+      const safeKey = String(key).replace(/[^a-zA-Z0-9._-]/g, "_");
+      mirrorChain = mirrorChain
+        .then(() =>
+          Filesystem.writeFile({
+            path: `storage-mirror/${safeKey}.json`,
+            data: raw,
+            directory: Directory.Data,
+            encoding: Encoding.UTF8,
+            recursive: true,
+          }),
+        )
+        .catch(() => {});
+      return mirrorChain;
+    },
+    async restoreStorage(key) {
+      const safeKey = String(key).replace(/[^a-zA-Z0-9._-]/g, "_");
+      try {
+        const result = await Filesystem.readFile({
+          path: `storage-mirror/${safeKey}.json`,
+          directory: Directory.Data,
+          encoding: Encoding.UTF8,
+        });
+        return typeof result?.data === "string" ? result.data : null;
+      } catch {
+        return null;
+      }
+    },
     async saveFile({ name, blob }) {
       const data = await new Promise((resolve, reject) => {
         const reader = new FileReader();

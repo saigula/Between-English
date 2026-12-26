@@ -106,7 +106,7 @@ details[open] > summary .icon-down,
   min-width: var(--space-11);
   min-height: var(--space-11);
   padding: var(--space-1) var(--space-3);
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--panel);
   color: var(--ink);
@@ -117,7 +117,8 @@ details[open] > summary .icon-down,
   text-decoration: none;
   transition:
     background-color var(--duration-normal) ease,
-    border-color var(--duration-normal) ease;
+    border-color var(--duration-normal) ease,
+    color var(--duration-normal) ease;
 }
 
 .icon-btn {
@@ -197,10 +198,6 @@ h1[tabindex="-1"]:focus,
 
 .skip-link:focus {
   left: 16px;
-}
-
-.ambient-backdrop {
-  display: none;
 }
 
 .app-shell {

@@ -21,20 +21,39 @@ public class MainActivity extends BridgeActivity {
 
     @CapacitorPlugin(name = "BackgroundAudio")
     public static class BackgroundAudioPlugin extends Plugin {
+        private boolean serviceActive = false;
+        private String lastTitle = "";
+
         @PluginMethod
         public void setPlaying(PluginCall call) {
             boolean playing = Boolean.TRUE.equals(call.getBoolean("playing", false));
             String title = call.getString("title", "句间 · 正在播放");
+            if (title == null || title.isEmpty()) {
+                title = "句间 · 正在播放";
+            }
+            if (playing == serviceActive && (!playing || title.equals(lastTitle))) {
+                call.resolve();
+                return;
+            }
             Intent intent = new Intent(getContext(), MediaPlaybackService.class);
-            if (playing) {
-                intent.putExtra(MediaPlaybackService.EXTRA_TITLE, title);
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    getContext().startForegroundService(intent);
+            try {
+                if (playing) {
+                    intent.putExtra(MediaPlaybackService.EXTRA_TITLE, title);
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                        getContext().startForegroundService(intent);
+                    } else {
+                        getContext().startService(intent);
+                    }
+                    serviceActive = true;
+                    lastTitle = title;
                 } else {
-                    getContext().startService(intent);
+                    getContext().stopService(intent);
+                    serviceActive = false;
+                    lastTitle = "";
                 }
-            } else {
-                getContext().stopService(intent);
+            } catch (RuntimeException ignored) {
+                // Android 12+ may reject foreground service starts while backgrounded.
+                serviceActive = false;
             }
             call.resolve();
         }

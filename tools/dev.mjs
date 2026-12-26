@@ -37,9 +37,6 @@ const ctx = await context({
               "word-timings.json",
               "sources.json",
             ].map((name) => path.resolve("data", name)),
-            ...["maple-mist.webp", "rain-window.webp"].map((name) =>
-              path.resolve("assets/art", name),
-            ),
           ],
         }));
       },

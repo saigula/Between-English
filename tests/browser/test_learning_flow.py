@@ -78,9 +78,21 @@ def favorite_recite_and_review(browser, base):
     expect(page.locator("#listen-play")).to_have_attribute("aria-label", "暂停")
     page.locator("#listen-play").click()
     assert state(page)["sessions"][CHAPTER]["listenRanges"]
+    # Desktop Space shortcut toggles play/pause, and per-sentence jump button seeks cleanly.
+    page.locator("#listen-stream").focus()
+    page.keyboard.press("Space")
+    expect(page.locator("#listen-play")).to_have_attribute("data-state", "playing")
+    page.keyboard.press("Space")
+    expect(page.locator("#listen-play")).to_have_attribute("data-state", "paused")
+    second_jump = page.locator('[data-action="seek-sentence"]').nth(1)
+    second_start = float(second_jump.get_attribute("data-start"))
+    second_jump.click()
+    page.wait_for_function("(start) => !qaAudio.paused && qaAudio.currentTime >= start - 0.1", arg=second_start)
+    page.locator("#listen-play").click()
     page.locator('[data-action="toggle-sent-mark"]').first.click()
     route(page, "notebook?view=marks")
     expect(page.locator(".journal-entry")).to_have_count(1)
+    expect(page.locator('.notebook-tabs a[href*="view=clips"]')).to_have_count(0)
 
     route(page, f"study/{CHAPTER}?tab=read")
     for word, definition in [("sun", False), ("sets", True)]:
@@ -136,6 +148,14 @@ def favorite_recite_and_review(browser, base):
     expect(translation).to_be_visible()
     page.get_by_role("button", name="英文", exact=True).click()
     expect(translation).to_be_hidden()
+    # Active recall mode masks English text and reveals individual items on demand without <details>.
+    page.get_by_role("button", name="遮住英文背诵", exact=True).click()
+    expect(page.locator(".recitation-original.is-masked")).to_have_count(page.locator(".recitation-item").count())
+    expect(page.locator("#study-body details")).to_have_count(0)
+    page.locator('[data-action="toggle-recite-item"]').first.click()
+    expect(page.locator(".recitation-original").first).not_to_have_class("recitation-original en-serif is-masked")
+    page.get_by_role("button", name="显示英文", exact=True).click()
+    expect(page.locator(".recitation-original.is-masked")).to_have_count(0)
     clip = page.locator('.recitation-item .study-range[data-kind="paragraph"]').first
     index = int(clip.get_attribute("data-index"))
     play_fragment(page, clip, TIMINGS[CHAPTER]["paragraphs"][index])

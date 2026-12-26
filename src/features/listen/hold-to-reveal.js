@@ -11,7 +11,7 @@ export function bindBlindHold(root) {
 
   root.addEventListener("pointerdown", (event) => {
     released = null;
-    if (event.pointerType !== "touch") return;
+    if (event.pointerType === "mouse" && event.button !== 0) return;
     if (!event.isPrimary) {
       clear();
       return;
@@ -22,6 +22,7 @@ export function bindBlindHold(root) {
     );
     if (!paragraph || event.target.closest("button")) return;
     const { pointerId, clientX, clientY } = event;
+    const delay = event.pointerType === "touch" ? 330 : 180;
     held = {
       paragraph,
       pointerId,
@@ -29,7 +30,7 @@ export function bindBlindHold(root) {
       clientY,
       timer: setTimeout(() => {
         if (paragraph.isConnected) paragraph.classList.add("is-peeking");
-      }, 330),
+      }, delay),
     };
   });
 
@@ -57,7 +58,7 @@ export function bindBlindHold(root) {
   for (const type of ["pointerup", "pointercancel", "lostpointercapture"])
     root.addEventListener(type, finish);
 
-  // A touch release can synthesize a click on the word beneath the held finger.
+  // A press-and-hold release can synthesize a click on the word beneath the pointer.
   root.addEventListener(
     "click",
     (event) => {

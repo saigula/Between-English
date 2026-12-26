@@ -1,6 +1,6 @@
 import { timingWords } from "./word-timings.js";
 
-const pointCounts = { lighter: 15, layered: 20, challenging: 25 };
+const pointCounts = { lighter: 10, layered: 14, challenging: 20 };
 const pointKinds = new Set([
   "close",
   "phrase",

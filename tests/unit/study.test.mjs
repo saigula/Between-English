@@ -71,7 +71,7 @@ test("notes attach to the exact occurrence of repeated source sentences", () => 
 
 test("study points require distinct original quotations and source glosses", () => {
   const examples = Array.from(
-    { length: 15 },
+    { length: 10 },
     (_, n) => `The test word ${n + 1}.`,
   );
   const paragraphs = [examples.join(" ")];

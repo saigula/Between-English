@@ -26,36 +26,50 @@ const TABS = [
   ["words", "生词本"],
 ];
 
-function recitationPanel(chapter, state, english, language) {
+function recitationPanel(
+  chapter,
+  state,
+  english,
+  language,
+  recall = false,
+  revealed = new Set(),
+) {
   const saved = new Set(
     (state.recitations || [])
       .filter((item) => item.chapter === chapter.id)
       .map((item) => `${item.kind}:${item.index}`),
   );
   const items = recitationItems(chapter);
+  const effectiveLanguage = recall ? "bilingual" : language;
   return `<section class="study-guide study-section recitation-sheet" aria-labelledby="recitation-heading">
     <header class="study-section-heading">
       <h2 id="recitation-heading">推荐背诵</h2>
-      ${languageControl(language, "背诵语言")}
+      <div class="recitation-controls">
+        ${action("toggle-recite-recall", recall ? "显示英文" : "遮住英文背诵", `aria-pressed="${recall}"`, "pill-btn")}
+        ${languageControl(effectiveLanguage, "背诵语言")}
+      </div>
     </header>
     <ol class="recitation-list" role="list">
       ${items
         .map(({ kind, index, paragraph, text, offset, range }, order) => {
-          const active = saved.has(`${kind}:${index}`);
+          const itemKey = `${kind}:${index}`;
+          const active = saved.has(itemKey);
           const number = `第 ${order + 1} 条`;
           const label = `${active ? "取消收藏" : "收藏"}${number}`;
+          const isHidden = recall && !revealed.has(itemKey);
           const showTranslation = items[order + 1]?.paragraph !== paragraph;
           return `<li class="recitation-item" data-paragraph="${paragraph}" data-kind="${kind}" data-index="${index}">
           <div class="recitation-margin">
             <span class="mono" aria-hidden="true">${String(order + 1).padStart(2, "0")}</span>
             <div class="recitation-actions">
+              ${recall ? action("toggle-recite-item", isHidden ? "核对英文" : "重新遮住", `data-item="${itemKey}" aria-pressed="${!isHidden}"`, "pill-btn recitation-reveal") : ""}
               ${studyRangeControl(kind, index, number, range)}
               ${action("toggle-recitation", icon("bookmark"), `data-kind="${kind}" data-index="${index}" aria-pressed="${active}" aria-label="${label}"`, "icon-btn recitation-bookmark")}
             </div>
           </div>
           <div class="recitation-text">
-            <p class="recitation-original en-serif" lang="en">${english(text, { chapter, paragraph, offset })}</p>
-            ${showTranslation ? paragraphTranslation(chapter.meanings[paragraph], language, kind === "sentence" ? "本段译文" : "") : ""}
+            <p class="recitation-original en-serif${isHidden ? " is-masked" : ""}" lang="en">${english(text, { chapter, paragraph, offset })}</p>
+            ${showTranslation ? paragraphTranslation(chapter.meanings[paragraph], effectiveLanguage, kind === "sentence" ? "本段译文" : "") : ""}
           </div>
         </li>`;
         })
@@ -78,18 +92,28 @@ export function studyView({
     tab = "read",
     sourceParagraph = null,
     reciteLanguage = "en",
+    reciteRecall = false,
+    reciteRevealed = new Set(),
   } = studyOpts;
   const paused = playback?.chapter?.id === c.id ? playback.paused : true;
   let panel;
   if (tab === "recite")
-    panel = recitationPanel(c, state, english, reciteLanguage);
+    panel = recitationPanel(
+      c,
+      state,
+      english,
+      reciteLanguage,
+      reciteRecall,
+      reciteRevealed,
+    );
   else if (tab === "original")
     panel = originalPanel(c, session, english, studyOpts, noteDraft);
   else if (tab === "words") {
     const words = groupedVocabulary(state, c.id);
+    const titles = new Map([[c.id, c.titleZh]]);
     panel = `<div class="study-guide"><section class="study-section">
       <div class="lesson-row"><h2 id="study-vocabulary-heading" tabindex="-1">本篇生词</h2>${routeLink(`notebook?view=words&chapter=${c.id}`, "在札记中查看", "pill-btn seal-outline")}</div>
-      ${words.length ? `<div class="notebook-records">${words.map((word) => vocabularyCard(word, dictionary, { chapter: c.id })).join("")}</div>` : '<p class="fine muted">暂无生词</p>'}
+      ${words.length ? `<div class="notebook-records">${words.map((word) => vocabularyCard(word, dictionary, { chapter: c.id, titles })).join("")}</div>` : '<p class="fine muted">暂无生词</p>'}
     </section></div>`;
   } else panel = readingPanel(c, english, sourceParagraph);
 

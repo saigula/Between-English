@@ -64,3 +64,51 @@ test("Cloudflare audio rejects unsatisfiable ranges and honors If-Range", async 
   assert.equal(head.headers.get("Accept-Ranges"), "bytes");
   assert.equal(await head.text(), "");
 });
+
+test("Cloudflare audio streams range slices and cancels upstream early", async () => {
+  const chunks = [
+    "0123",
+    "4567",
+    "89ab",
+    "cdef",
+    "ghij",
+    "klmn",
+    "opqr",
+    "stuv",
+  ].map((s) => new TextEncoder().encode(s));
+  let pulls = 0;
+  let cancelled = false;
+  const streamEnv = {
+    ASSETS: {
+      fetch() {
+        let idx = 0;
+        const body = new ReadableStream({
+          pull(controller) {
+            pulls++;
+            if (idx < chunks.length) controller.enqueue(chunks[idx++]);
+            else controller.close();
+          },
+          cancel() {
+            cancelled = true;
+          },
+        });
+        return new Response(body, {
+          headers: {
+            "Content-Type": "audio/mpeg",
+            "Content-Length": "32",
+            ETag: '"streamed"',
+          },
+        });
+      },
+    },
+  };
+  const response = await worker.fetch(
+    new Request(url, { headers: { range: "bytes=2-5" } }),
+    streamEnv,
+  );
+  assert.equal(response.status, 206);
+  assert.equal(response.headers.get("Content-Range"), "bytes 2-5/32");
+  assert.equal(await response.text(), "2345");
+  assert.equal(cancelled, true);
+  assert(pulls < chunks.length, `expected early cancel, pulled ${pulls}`);
+});

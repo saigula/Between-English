@@ -1,3 +1,36 @@
+function sliceStream(source, start, end) {
+  let offset = 0;
+  let reader = null;
+  return new ReadableStream({
+    async pull(controller) {
+      if (!reader) reader = source.getReader();
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) {
+          controller.close();
+          return;
+        }
+        const chunkStart = offset;
+        const chunkEnd = offset + value.byteLength;
+        offset = chunkEnd;
+        if (chunkEnd <= start) continue;
+        const from = Math.max(0, start - chunkStart);
+        const to = Math.min(value.byteLength, end - chunkStart + 1);
+        if (to > from) controller.enqueue(value.subarray(from, to));
+        if (chunkEnd > end) {
+          await reader.cancel().catch(() => {});
+          controller.close();
+          return;
+        }
+        return;
+      }
+    },
+    cancel(reason) {
+      return reader ? reader.cancel(reason) : source.cancel(reason);
+    },
+  });
+}
+
 export default {
   async fetch(request, env) {
     const asset = await env.ASSETS.fetch(request);
@@ -22,8 +55,16 @@ export default {
     )
       return new Response(asset.body, { status: asset.status, headers });
 
-    const bytes = await asset.arrayBuffer();
-    const size = bytes.byteLength;
+    const declaredLength = Number(headers.get("Content-Length"));
+    const hasLength =
+      Number.isSafeInteger(declaredLength) && declaredLength >= 0;
+    let size = declaredLength;
+    let buffered = null;
+    if (!hasLength || !asset.body) {
+      buffered = new Uint8Array(await asset.arrayBuffer());
+      size = buffered.byteLength;
+    }
+
     const start = range[1]
       ? Number(range[1])
       : Math.max(0, size - Number(range[2]));
@@ -32,12 +73,16 @@ export default {
 
     headers.delete("Content-Encoding");
     if (start > end || start >= size) {
+      if (!buffered && asset.body) await asset.body.cancel().catch(() => {});
       headers.set("Content-Range", `bytes */${size}`);
       headers.set("Content-Length", "0");
       return new Response(null, { status: 416, headers });
     }
     headers.set("Content-Range", `bytes ${start}-${end}/${size}`);
     headers.set("Content-Length", String(end - start + 1));
-    return new Response(bytes.slice(start, end + 1), { status: 206, headers });
+    const body = buffered
+      ? buffered.subarray(start, end + 1)
+      : sliceStream(asset.body, start, end);
+    return new Response(body, { status: 206, headers });
   },
 };

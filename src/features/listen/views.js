@@ -106,9 +106,21 @@ export function listenView({
           const marked = isMarked(item);
           const offset = source.indexOf(item.text, cursor);
           if (offset >= 0) cursor = offset + item.text.length;
-          return `<div class="sent-card ${bilingual ? "" : "sent-line"}${item.index === currentIdx ? " is-current" : ""}" ${sentenceAttrs(item)}>
+          const jumpBtn = action(
+            "seek-sentence",
+            icon("play"),
+            `data-start="${item.start}" data-end="${item.end}" aria-label="从第 ${item.index + 1} 句开始播放" title="从这句开始播放"`,
+            "icon-btn sentence-jump",
+          );
+          const markBtn = action(
+            "toggle-sent-mark",
+            icon("bookmark"),
+            `data-start="${item.start}" data-end="${item.end}" data-paragraph="${item.paragraph}" aria-label="${marked ? "已留待回听" : "留待回听"}" title="${marked ? "已留待回听" : "留待回听"}" aria-pressed="${marked}"`,
+            "icon-btn sentence-mark",
+          );
+          return `<div class="sent-card sent-line${item.index === currentIdx ? " is-current" : ""}" ${sentenceAttrs(item)}>
           <div class="sent-en en-serif" role="group" lang="en" aria-label="${esc(item.text)}">${subtitleWords(item.text, c.id, paragraph, offset)}</div>
-          ${bilingual ? "" : action("toggle-sent-mark", marked ? "已留待回听" : "留待回听", `data-start="${item.start}" data-end="${item.end}" data-paragraph="${item.paragraph}" aria-pressed="${marked}"`, "pill-btn sentence-mark")}
+          <div class="sent-tools">${jumpBtn}${bilingual ? "" : markBtn}</div>
         </div>`;
         })
         .join("")}
@@ -166,6 +178,12 @@ export function listenView({
               .join("")}
         </div>
       </header>
+
+      ${
+        subMode === "blind"
+          ? '<p class="blind-hint fine muted" role="note">按住段落可暂看原文，松手恢复盲听</p>'
+          : ""
+      }
 
       <div id="listen-stream" class="sentence-stream ${subMode === "blind" ? "is-blind" : ""}" role="region" aria-label="字幕" tabindex="0" data-mode="${subMode}">
         ${subtitles}

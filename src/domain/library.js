@@ -68,13 +68,13 @@ export function reviewPassages(catalog, state, limit = 3) {
     .slice(0, limit);
 }
 
-// 时长分档按实际音频秒数：短篇约 2–5 分钟，长篇约 6–9 分钟。
-export const SHORT_SECONDS = 300;
-export const LONG_SECONDS = 450;
+// 时长分档按实际 270 篇音频分布（中位数约 4 分钟）：3 分钟内、3–5 分钟、5 分钟以上。
+export const SHORT_SECONDS = 180;
+export const LONG_SECONDS = 300;
 export const LENGTHS = {
-  short: "5 分钟内",
-  medium: "5–7.5 分钟",
-  long: "7.5 分钟以上",
+  short: "3 分钟内",
+  medium: "3–5 分钟",
+  long: "5 分钟以上",
 };
 
 // 体裁取自各篇制作说明的虚构状态，不代表难度或学习效果。

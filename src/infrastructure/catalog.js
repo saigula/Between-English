@@ -2,7 +2,6 @@ import { validRecitation, validStudyPoints } from "../domain/study-guide.js";
 import { validateChapterWordTimings } from "../domain/word-timings.js";
 import manifest from "../../build/content-manifest.json";
 
-export const desktopBackdrops = manifest.desktopBackdrops;
 export const collections = manifest.collections;
 export const legacyCatalog = manifest.legacyCatalog;
 export const catalog = manifest.catalog.map((c) => ({
@@ -59,27 +58,6 @@ const range = (v, duration) =>
   v.end > v.start &&
   v.end <= duration;
 const filled = (v) => typeof v === "string" && v.trim().length > 0;
-const review = (v, available, version) =>
-  record(v) &&
-  v.version === version &&
-  Number.isFinite(v.boundaryToleranceSeconds) &&
-  v.boundaryToleranceSeconds >= 0 &&
-  v.boundaryToleranceSeconds <= 0.5 &&
-  (available
-    ? typeof v.rangeSha256 === "string" && /^[a-f0-9]{64}$/.test(v.rangeSha256)
-    : v.rangeSha256 === null) &&
-  (v.status === (available ? "pending" : "unavailable")
-    ? [v.reviewer, v.reviewedAt, v.firstWordComplete, v.lastWordComplete].every(
-        (field) => field === null,
-      )
-    : available &&
-      v.status === "reviewed" &&
-      filled(v.reviewer) &&
-      typeof v.reviewedAt === "string" &&
-      /(?:Z|[+-]\d{2}:\d{2})$/.test(v.reviewedAt) &&
-      Number.isFinite(Date.parse(v.reviewedAt)) &&
-      v.firstWordComplete === true &&
-      v.lastWordComplete === true);
 
 export async function loadChapter(id) {
   const chapter = catalog.find((c) => c.id === id);
@@ -101,9 +79,6 @@ export async function loadChapter(id) {
       data.meaningSource.kind !== "project-paragraph-meaning" ||
       data.meaningSource.textSha256 !== data.timing?.textSha256 ||
       !record(data.learning) ||
-      typeof data.learning.summary !== "string" ||
-      !data.learning.summary.length ||
-      data.learning.summary.length > 100 ||
       !Array.isArray(data.learning.groups) ||
       !data.learning.groups.length ||
       !record(data.timing) ||
@@ -176,67 +151,9 @@ export async function loadChapter(id) {
           !/^[a-f0-9]{64}$/.test(learning[key] || "") ||
           learning[key] !== timing[key],
       ) ||
-      !Array.isArray(learning.passages) ||
-      !learning.passages.length ||
       !Array.isArray(learning.contexts)
     )
       throw Error("学习注释来源不完整。");
-    for (const [ranges, reviews] of [
-      [timing.paragraphs, timing.paragraphReviews],
-      [timing.groups, timing.groupReviews],
-    ]) {
-      if (
-        !Array.isArray(ranges) ||
-        !Array.isArray(reviews) ||
-        ranges.length !== reviews.length ||
-        reviews.some(
-          (r, i) => !review(r, ranges[i] !== null, learning.sourceVersion),
-        )
-      )
-        throw Error("音频复核记录无效。");
-    }
-    const passageIds = new Set();
-    for (const p of learning.passages) {
-      const text = data.paragraphs[p?.paragraph],
-        anchor = timing.paragraphs[p?.paragraph];
-      if (
-        !record(p) ||
-        !filled(p.id) ||
-        passageIds.has(p.id) ||
-        !Number.isInteger(p.paragraph) ||
-        !text ||
-        !range(p, chapter.duration) ||
-        p.start !== anchor?.start ||
-        p.end !== anchor?.end ||
-        !review(p.review, true, learning.sourceVersion) ||
-        p.review.rangeSha256 !==
-          timing.paragraphReviews[p.paragraph].rangeSha256 ||
-        ["title", "objective", "rationale", "structure", "listening"].some(
-          (key) => !filled(p[key]),
-        ) ||
-        !Array.isArray(p.phrases) ||
-        !p.phrases.length ||
-        p.phrases.some(
-          (phrase) =>
-            !record(phrase) ||
-            !filled(phrase.quote) ||
-            !text.includes(phrase.quote) ||
-            !filled(phrase.meaning),
-        ) ||
-        !record(p.question) ||
-        !filled(p.question.prompt) ||
-        !filled(p.question.answer) ||
-        !Array.isArray(p.question.evidence) ||
-        !p.question.evidence.length ||
-        p.question.evidence.some((q) => !filled(q) || !text.includes(q)) ||
-        !record(p.output) ||
-        !["retell", "transfer", "shadow", "memorize"].includes(p.output.kind) ||
-        !filled(p.output.purpose) ||
-        !filled(p.output.prompt)
-      )
-        throw Error("教学片段无效。");
-      passageIds.add(p.id);
-    }
     const contextIds = new Set();
     for (const context of learning.contexts) {
       if (
@@ -270,22 +187,6 @@ export async function loadChapter(id) {
       !validRecitation(guide.recitation, data.paragraphs, timing)
     )
       throw Error("研读要点与背诵选材无效。");
-    if (learning.dialogue !== undefined && learning.dialogue !== null) {
-      const dlg = learning.dialogue;
-      if (
-        !record(dlg) ||
-        !filled(dlg.title) ||
-        !Array.isArray(dlg.turns) ||
-        dlg.turns.length < 4 ||
-        dlg.turns.some(
-          (t) =>
-            !record(t) ||
-            ["speaker", "avatar", "en", "zh"].some((k) => !filled(t[k])) ||
-            (t.isUser && !filled(t.intent)),
-        )
-      )
-        throw Error("情景对话数据无效。");
-    }
   });
   Object.assign(chapter, {
     paragraphs: payload.paragraphs,

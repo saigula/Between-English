@@ -102,9 +102,9 @@ def matching(filters):
     for c in CHAPTERS:
         if any(filters.get(k, 'all') not in ('all', c[k]) for k in ('topic', 'collection', 'difficulty')): continue
         length = filters.get('length', 'all')
-        if length == 'short' and c['duration'] > 300: continue
-        if length == 'medium' and not 300 < c['duration'] <= 450: continue
-        if length == 'long' and c['duration'] <= 450: continue
+        if length == 'short' and c['duration'] > 180: continue
+        if length == 'medium' and not 180 < c['duration'] <= 300: continue
+        if length == 'long' and c['duration'] <= 300: continue
         result.append(c['id'])
     return sorted(result)
 

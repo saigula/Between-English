@@ -1,10 +1,9 @@
 import { routeLink, action } from "../../shared/ui.js";
 
-export function aboutView({ catalog, scene = "" }) {
+export function aboutView({ catalog }) {
   return `<div class="library-view about-view">
     <section class="catalog-panel paper-panel">
       <div class="section-bar">
-        ${scene}
         <div>
           <h1 tabindex="-1">关于句间</h1>
         </div>

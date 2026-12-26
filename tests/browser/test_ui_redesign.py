@@ -56,9 +56,9 @@ def commentary(page, width):
     expect(tabs.locator("button")).to_have_count(4)
     expect(body.locator("h2")).to_have_count(1)
     expect(body.locator("#study-points-heading")).to_have_text("本篇要点")
-    expect(body.locator(".study-point")).to_have_count(20)
+    expect(body.locator(".study-point")).to_have_count(18)
     assert body.locator(".study-guide").evaluate("el => el.getBoundingClientRect().width") <= min(width, 52 * 16)
-    assert body.locator(".study-point-number").all_text_contents() == [f"{index:02}" for index in range(1, 21)]
+    assert body.locator(".study-point-number").all_text_contents() == [f"{index:02}" for index in range(1, 19)]
     transport = page.locator(".study-transport")
     expect(transport.locator("#study-play")).to_be_visible()
     explanation = body.locator('.study-point[data-kind="close"]')
@@ -223,13 +223,13 @@ def special_preferences(browser):
     assert page.locator('meta[name="theme-color"]').count() == 2
     assert sorted(page.locator('meta[name="theme-color"]').evaluate_all(
         "(tags) => tags.map(tag => tag.content.toLowerCase())"
-    )) == ["#1a2330", "#eaece3"]
+    )) == ["#0e0f13", "#f0f2f5"]
     page.locator("#theme-toggle").click()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
-    expect(page.locator('meta[name="theme-color"][media="all"]')).to_have_attribute("content", "#1a2330")
+    expect(page.locator('meta[name="theme-color"][media="all"]')).to_have_attribute("content", "#0e0f13")
     assert page.locator("html").evaluate("(el) => getComputedStyle(el).colorScheme") == "dark"
     route(page, "library")
-    expect(page.locator("#main h1")).to_have_css("color", "rgb(243, 238, 229)")
+    expect(page.locator("#main h1")).to_have_css("color", "rgb(250, 250, 250)")
     page.reload()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     route(page, READ)
@@ -242,6 +242,11 @@ def special_preferences(browser):
     page.emulate_media(forced_colors="active", reduced_motion="reduce")
     focus_links = page.locator(".study-point summary")
     focus_links.first.focus()
+    page.keyboard.press("Tab")
+    play_btn = page.locator(".study-point details[open] .study-range").first
+    expect(play_btn).to_be_focused()
+    expect(play_btn).to_have_css("outline-width", "2px")
+    expect(play_btn).to_have_css("outline-style", "solid")
     page.keyboard.press("Tab")
     focused = focus_links.nth(1)
     expect(focused).to_be_focused()

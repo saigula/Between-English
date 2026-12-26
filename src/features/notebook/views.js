@@ -28,7 +28,7 @@ function empty(title, offerLibrary = false) {
 function marksView(marks) {
   if (!marks.length) return empty("暂无回听书签", true);
   return `<div class="notebook-tools">
-    ${action("play-marked-radio", `${icon("play")} 回听第一处`, "", "pill-btn primary")}
+    ${action("play-marked-radio", `${icon("play")} ${marks.length > 1 ? "连续回听书签" : "回听书签"}`, "", "pill-btn primary")}
   </div><div class="notebook-records">${marks
     .map(({ chapter, mark, index }) => {
       const text = chapter.paragraphs?.[mark.paragraph] || "";
@@ -94,6 +94,9 @@ function wordsView(words, dictionary, route, catalog) {
             item.toLocaleLowerCase().includes(query),
         ),
     );
+  const titles = new Map(
+    catalog.map((chapter) => [chapter.id, chapter.titleZh]),
+  );
   return `${chapterFilter(chapterIds, catalog, route.chapter)}
   ${
     words.length
@@ -115,6 +118,7 @@ function wordsView(words, dictionary, route, catalog) {
             vocabularyCard(group, dictionary, {
               recall: route.recall,
               chapter: route.chapter || "",
+              titles,
             }),
           )
           .join("")}</div>`
@@ -303,7 +307,6 @@ export function notebookView({
   english,
   dictionary = {},
   practice = [],
-  scene = "",
 }) {
   const view = route.view === "attempts" ? "notes" : route.view || "marks";
   const marks = catalog.flatMap((chapter) =>
@@ -340,12 +343,16 @@ export function notebookView({
       saved.length,
       () => recitationsView(saved, catalog),
     ],
-    [
-      "clips",
-      "原文摘录",
-      state.clips.length,
-      () => clipsView(state.clips, catalog, english),
-    ],
+    ...(state.clips.length > 0 || view === "clips"
+      ? [
+          [
+            "clips",
+            "原文摘录",
+            state.clips.length,
+            () => clipsView(state.clips, catalog, english),
+          ],
+        ]
+      : []),
     [
       "notes",
       "手记与历史",
@@ -356,7 +363,7 @@ export function notebookView({
   const [, title, , render] = tabs.find(([id]) => id === view) || tabs[0];
   return `<div class="library-view notebook-view">
     <section class="catalog-panel paper-panel">
-      <header class="section-bar notebook-cover">${scene}<div><h1 tabindex="-1">札记</h1></div>
+      <header class="section-bar notebook-cover"><div><h1 tabindex="-1">札记</h1></div>
         ${action("export-notes", "导出备份", "", "pill-btn seal-outline")}
       </header>
       <div class="notebook-spread">

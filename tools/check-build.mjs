@@ -37,17 +37,17 @@ assert.deepEqual(
   manifest.legacyCatalog,
   json("data/legacy-chapter-bounds.json").chapters,
 );
-const desktopArtwork = {
-  "maple-mist": manifest.desktopBackdrops.light,
-  "rain-window": manifest.desktopBackdrops.dark,
+const pwaIcons = {
+  "apple-touch-icon": manifest.pwaIcons.appleTouch,
+  "icon-512": manifest.pwaIcons.icon512,
 };
-for (const [name, artwork] of Object.entries(desktopArtwork)) {
-  const digest = hash(`assets/art/${name}.webp`);
-  assert.equal(artwork.path, `build/art/${name}.${digest.slice(0, 16)}.webp`);
-  assert.equal(artwork.sha256, digest);
-  assert.equal(hash(artwork.path), digest);
-  assert.equal(bytes(artwork.path), artwork.bytes);
-  assert(artwork.bytes <= 180 * 1024, `${name} exceeded 180 KiB`);
+for (const [name, icon] of Object.entries(pwaIcons)) {
+  const digest = hash(`assets/art/${name}.png`);
+  assert.equal(icon.path, `build/art/${name}.${digest.slice(0, 16)}.png`);
+  assert.equal(icon.sha256, digest);
+  assert.equal(hash(icon.path), digest);
+  assert.equal(bytes(icon.path), icon.bytes);
+  assert(icon.bytes <= 64 * 1024, `${name} exceeded 64 KiB`);
 }
 assert.equal(manifest.catalog.length, chapters.length);
 assert.deepEqual(
@@ -111,35 +111,40 @@ for (const [i, chapter] of chapters.entries()) {
     );
     sentenceEnds.set(paragraph, start + text.length);
   }
+  const runtimeTiming = Object.fromEntries(
+    [
+      "audioSha256",
+      "textSha256",
+      "humanReviewed",
+      "paragraphs",
+      "sentences",
+      "groups",
+    ]
+      .filter((key) => Object.hasOwn(timing, key))
+      .map((key) => [key, timing[key]]),
+  );
   assert.deepEqual(payload, {
     id: chapter.id,
     paragraphs,
     meanings,
     meaningSource: {
       kind: "project-paragraph-meaning",
-      textSha256: timings[chapter.id].textSha256,
+      textSha256: timing.textSha256,
     },
-    timing: timings[chapter.id],
+    timing: runtimeTiming,
     ...(Object.hasOwn(wordTimings, chapter.id)
       ? { wordTiming: wordTimings[chapter.id] }
       : {}),
     learning: {
-      ...editorial[chapter.id],
+      sourceVersion: editorial[chapter.id].sourceVersion,
+      audioSha256: editorial[chapter.id].audioSha256,
+      textSha256: editorial[chapter.id].textSha256,
+      contexts: editorial[chapter.id].contexts,
       guide,
       groups: editorial[chapter.id].groups.map((group, index) => ({
         ...group,
-        start: timings[chapter.id].groups[index].start,
-        end: timings[chapter.id].groups[index].end,
-        review: timings[chapter.id].groupReviews[index],
-      })),
-      passages: editorial[chapter.id].passages.map((passage) => ({
-        ...passage,
-        ...timings[chapter.id].paragraphs[passage.paragraph],
-        review: {
-          ...timings[chapter.id].paragraphReviews[passage.paragraph],
-          audioSha256: timings[chapter.id].audioSha256,
-          textSha256: timings[chapter.id].textSha256,
-        },
+        start: timing.groups[index].start,
+        end: timing.groups[index].end,
       })),
     },
   });
@@ -212,15 +217,21 @@ const walk = (folder) =>
     const file = path.join(folder, entry.name);
     return entry.isDirectory() ? walk(file) : [file];
   });
+const pwaMapped = {
+  "manifest.webmanifest": "build/pwa/manifest.webmanifest",
+  "sw.js": "build/pwa/sw.js",
+  _headers: "build/pwa/_headers",
+};
 const expectedFiles = [
   "index.html",
+  ...Object.keys(pwaMapped),
   assets.script,
   assets.style,
   ...assets.fonts,
   "build/content-manifest.json",
   "build/asset-manifest.json",
   "build/release-files.json",
-  ...Object.values(desktopArtwork).map((artwork) => artwork.path),
+  ...Object.values(pwaIcons).map((icon) => icon.path),
   ...Object.values(manifest.dictionaryShards).map((spec) => spec.path),
   "data/sources.json",
   "docs/CONTENT.md",
@@ -242,10 +253,11 @@ assert.deepEqual(
   [...release].sort(),
   "Portable release contains stale or unlisted files",
 );
+const sourceOf = (file) => pwaMapped[file] || file;
 for (const file of release) {
   assert(!file.startsWith("src/") && !file.startsWith("tests/"));
   assert.equal(
-    hash(file),
+    hash(sourceOf(file)),
     hash(path.join(releaseDir, file)),
     `Release copy changed: ${file}`,
   );
@@ -277,7 +289,10 @@ const summary = {
   ),
   audioBytes: manifest.catalog.reduce((total, c) => total + bytes(c.audio), 0),
   subtitleBytes: subtitles.reduce((total, file) => total + bytes(file), 0),
-  publicationBytes: release.reduce((total, file) => total + bytes(file), 0),
+  publicationBytes: release.reduce(
+    (total, file) => total + bytes(sourceOf(file)),
+    0,
+  ),
 };
 fs.mkdirSync("qa/reports", { recursive: true });
 fs.writeFileSync(
@@ -295,7 +310,7 @@ fs.writeFileSync(
         startupCodeBytes: 400 * 1024,
         stylesheetBytes: 140 * 1024,
       },
-      artwork: desktopArtwork,
+      artwork: pwaIcons,
       summary,
     },
     null,

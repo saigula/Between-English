@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "postinstall": "node scripts/patch-capacitor-filesystem.mjs",
     "prepare:web": "node ../tools/prepare-mobile.mjs",
     "sync": "npm run prepare:web && cap sync",
     "build:android": "node ../tools/build-android.mjs",

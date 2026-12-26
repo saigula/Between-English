@@ -142,7 +142,11 @@ test("context words retain selected meaning and legacy words never invent a sour
     cards[0],
     /更多词典释义[\s\S]*排成一列[\s\S]*land alongside a river/,
   );
-  assert.doesNotMatch(html, /<blockquote|on the bank/);
+  assert.doesNotMatch(html, /<blockquote/);
+  assert.match(
+    cards[0],
+    /<details[^>]*class="lesson-disclosure vocabulary-context"[^>]*>[\s\S]*原句语境（1 处）[\s\S]*on the bank/,
+  );
   assert.match(html, /aria-label="移除生词 bank"/);
   assert.equal(groupedVocabulary(state)[0].records.length, 2);
   assert.deepEqual(removeVocabulary(state, "bank", "c01-23").words, ["bank"]);
@@ -198,4 +202,19 @@ test("favorite selection is validated and withdrawn favorites are archived", () 
   );
   assert.deepEqual(archived.favorites, ["c01-01"]);
   assert.deepEqual(archived.retired.favorites, ["old-01"]);
+});
+
+test("notebook hides empty legacy clips tab and shows it when clips exist", () => {
+  const emptyHtml = notebookView({
+    ...context(emptyState(), "#/notebook?view=marks"),
+    practice: [],
+  });
+  assert.doesNotMatch(emptyHtml, /view=clips/);
+  const withClips = emptyState();
+  withClips.clips.push({ chapter: catalog[0].id, paragraph: 0 });
+  const populatedHtml = notebookView({
+    ...context(withClips, "#/notebook?view=marks"),
+    practice: [],
+  });
+  assert.match(populatedHtml, /view=clips/);
 });

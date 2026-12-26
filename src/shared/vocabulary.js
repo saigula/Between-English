@@ -1,4 +1,4 @@
-import { action, esc, icon } from "./ui.js";
+import { action, esc, icon, routeLink } from "./ui.js";
 
 export function vocabularyFavoriteControl(word, favorite) {
   const label = favorite ? "取消收藏生词" : "收藏生词";
@@ -13,7 +13,7 @@ export function vocabularyFavoriteControl(word, favorite) {
 export function vocabularyCard(
   { word, records, favorite = false },
   dictionary,
-  { chapter = "", recall = false } = {},
+  { chapter = "", recall = false, titles = null } = {},
 ) {
   const entry = Object.hasOwn(dictionary, word) ? dictionary[word] : null;
   const dictionarySenses = entry?.senses || [];
@@ -45,7 +45,52 @@ export function vocabularyCard(
           `<p class="notebook-meaning"><strong>已存义项</strong> ${esc(meaning)}</p>`,
       )
       .join("");
+  const seenContexts = new Set();
+  const contexts = [];
+  for (const record of records) {
+    const quote = record.sourceSentence || record.sourceQuote;
+    if (
+      !record.chapter ||
+      !Number.isInteger(record.paragraph) ||
+      typeof quote !== "string" ||
+      !quote.trim()
+    )
+      continue;
+    const key = `${record.chapter}:${record.paragraph}:${quote}`;
+    if (seenContexts.has(key)) continue;
+    seenContexts.add(key);
+    contexts.push({
+      chapter: record.chapter,
+      paragraph: record.paragraph,
+      quote,
+      meaning: record.meaning,
+    });
+  }
   const detailsId = `vocab-${esc(word)}`;
+  const contextMarkup = contexts.length
+    ? `<details id="${detailsId}-context" class="lesson-disclosure vocabulary-context">
+        <summary>原句语境（${contexts.length} 处）${icon("down")}</summary>
+        <ul class="vocabulary-context-list" role="list">
+          ${contexts
+            .map((ctx) => {
+              const title =
+                titles?.get(ctx.chapter) || ctx.chapter.toUpperCase();
+              return `<li class="vocabulary-context-item">
+                <p class="vocabulary-context-quote en-serif" lang="en">${esc(ctx.quote)}</p>
+                <div class="vocabulary-context-meta">
+                  <span class="fine muted">${esc(title)} · 第 ${ctx.paragraph + 1} 段</span>
+                  <div class="vocabulary-context-actions">
+                    ${action("review-range", "听原段", `data-chapter="${esc(ctx.chapter)}" data-paragraph="${ctx.paragraph}"`, "pill-btn seal-outline")}
+                    ${routeLink(`study/${esc(ctx.chapter)}?tab=original`, "看原文", "pill-btn")}
+                  </div>
+                </div>
+              </li>`;
+            })
+            .join("")}
+        </ul>
+      </details>`
+    : "";
+
   const meanings = `
     ${savedMarkup(savedNotes.slice(0, 2))}
     ${visible.length ? `<ul class="notebook-senses">${visible.map((sense) => `<li>${esc(sense)}</li>`).join("")}</ul>` : ""}
@@ -59,7 +104,8 @@ export function vocabularyCard(
             ${definitions.length ? `${remaining.length ? "<h4>英文释义</h4>" : ""}<ol class="notebook-senses" lang="en">${definitions.map((line) => `<li>${esc(line)}</li>`).join("")}</ol>` : ""}
           </details>`
         : ""
-    }`;
+    }
+    ${contextMarkup}`;
 
   return `<article class="note-card vocabulary-card">
     <header class="notebook-word-heading">

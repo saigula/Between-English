@@ -1,6 +1,11 @@
 import { SPEEDS } from "../domain/playback.js";
 
-export function createPlayer(onUpdate, onSave, onListen = () => {}) {
+export function createPlayer(
+  onUpdate,
+  onSave,
+  onListen = () => {},
+  onRangeEnd = () => {},
+) {
   const audio = new Audio();
   audio.preload = "metadata";
   let chapter = null,
@@ -12,6 +17,10 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     rangeLoop = false,
     rangeTimer = null,
     listenSample = null,
+    lastNative = { playing: null, title: null },
+    lastMediaChapter = null,
+    lastMediaState = null,
+    lastPositionSync = -Infinity,
     // 整篇循环默认开启。不用原生 audio.loop：原生回绕会丢掉结尾最后一次采样，
     // 让完整播放证据永远差一点；改为在 ended 先记下收尾，再从头播放。
     wholeLoop = true;
@@ -63,14 +72,19 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     listenSample = null;
     audio.currentTime = position;
   }
-  const syncMediaSession = () => {
-    try {
-      globalThis.Capacitor?.Plugins?.BackgroundAudio?.setPlaying?.({
-        playing: !audio.paused && !!chapter,
-        title: chapter?.titleZh || chapter?.title || "句间 Between",
-      });
-    } catch {
-      /* ignore non-Capacitor environments */
+  const syncMediaSession = (forcePosition = false) => {
+    const playing = !audio.paused && !!chapter;
+    const title = chapter?.titleZh || chapter?.title || "句间 Between";
+    if (playing !== lastNative.playing || title !== lastNative.title) {
+      lastNative = { playing, title };
+      try {
+        globalThis.Capacitor?.Plugins?.BackgroundAudio?.setPlaying?.({
+          playing,
+          title,
+        });
+      } catch {
+        /* ignore non-Capacitor environments */
+      }
     }
     if (
       typeof navigator === "undefined" ||
@@ -79,16 +93,43 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     )
       return;
     try {
-      if (chapter && typeof MediaMetadata === "function") {
-        navigator.mediaSession.metadata = new MediaMetadata({
-          title: chapter.titleZh || chapter.title || "句间 Between",
-          artist: chapter.book?.title || "句间听读",
-          album: "句间 Between",
+      const chapterId = chapter?.id || null;
+      if (chapterId !== lastMediaChapter) {
+        lastMediaChapter = chapterId;
+        if (chapter && typeof MediaMetadata === "function") {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title,
+            artist: chapter.book?.title || "句间听读",
+            album: "句间 Between",
+          });
+        } else if (!chapter) {
+          navigator.mediaSession.metadata = null;
+        }
+      }
+      const nextState = !chapter ? "none" : audio.paused ? "paused" : "playing";
+      if (nextState !== lastMediaState) {
+        lastMediaState = nextState;
+        navigator.mediaSession.playbackState = nextState;
+      }
+      const duration = Number.isFinite(audio.duration)
+        ? audio.duration
+        : chapter?.duration || 0;
+      const now = performance.now();
+      if (
+        chapter &&
+        ready &&
+        duration > 0 &&
+        typeof navigator.mediaSession.setPositionState === "function" &&
+        (forcePosition || now - lastPositionSync >= 5000)
+      ) {
+        lastPositionSync = now;
+        const pos = Math.max(0, Math.min(audio.currentTime || 0, duration));
+        navigator.mediaSession.setPositionState({
+          duration,
+          playbackRate: audio.playbackRate || 1,
+          position: pos,
         });
       }
-      navigator.mediaSession.playbackState = audio.paused
-        ? "paused"
-        : "playing";
     } catch {
       /* ignore unsupported MediaSession fields */
     }
@@ -120,8 +161,8 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       /* ignore browser action handler restrictions */
     }
   }
-  const update = () => {
-    syncMediaSession();
+  const update = (forcePosition = false) => {
+    syncMediaSession(forcePosition);
     onUpdate({
       chapter,
       ready,
@@ -155,10 +196,14 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
           ((range.end - range.start) / audio.playbackRate) * 1000,
         );
       } else {
+        const finished = { chapter, range };
         audio.pause();
         seekNative(range.end);
+        update(true);
+        onRangeEnd(finished);
+        return;
       }
-      update();
+      update(true);
     } else
       rangeTimer = setTimeout(
         guardRange,
@@ -178,11 +223,14 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
     }
     seekNative(Math.min(pending, audio.duration));
     guardRange();
-    update();
+    update(true);
   });
   audio.addEventListener("playing", beginListening);
   audio.addEventListener("seeking", () => (listenSample = null));
-  audio.addEventListener("seeked", beginListening);
+  audio.addEventListener("seeked", () => {
+    beginListening();
+    syncMediaSession(true);
+  });
   audio.addEventListener("waiting", () => {
     sampleListening();
     listenSample = null;
@@ -212,7 +260,14 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       update();
       return;
     }
-    if (!range || !rangeLoop) return;
+    if (!range || !rangeLoop) {
+      if (range && !rangeLoop) {
+        const finished = { chapter, range };
+        update(true);
+        onRangeEnd(finished);
+      }
+      return;
+    }
     seekNative(range.start);
     try {
       await audio.play();
@@ -226,7 +281,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       if (event === "pause" || event === "ratechange") sampleListening();
       if (event === "pause") listenSample = null;
       guardRange();
-      update();
+      update(true);
       if (chapter && ready && audio.readyState >= 1)
         onSave(chapter.id, audio.currentTime);
     });
@@ -405,6 +460,7 @@ export function createPlayer(onUpdate, onSave, onListen = () => {}) {
       chapter = null;
       audio.removeAttribute("src");
       audio.load();
+      syncMediaSession(true);
     },
     pause() {
       sampleListening();

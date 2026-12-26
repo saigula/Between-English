@@ -10,6 +10,32 @@ const pointLabels = {
   paragraph: "段落大意",
 };
 
+function pointAudioTarget(chapter, item) {
+  const sentences = chapter.timing?.sentences || [];
+  const exact = sentences.findIndex(
+    (s) =>
+      s.paragraph === item.paragraph &&
+      (s.text.includes(item.example) || item.example.includes(s.text)),
+  );
+  if (exact >= 0) {
+    return { kind: "sentence", index: exact, range: sentences[exact] };
+  }
+  const containing = sentences.findIndex(
+    (s) => s.paragraph === item.paragraph && s.text.includes(item.quote),
+  );
+  if (containing >= 0) {
+    return {
+      kind: "sentence",
+      index: containing,
+      range: sentences[containing],
+    };
+  }
+  const paraRange = chapter.timing?.paragraphs?.[item.paragraph];
+  return paraRange
+    ? { kind: "paragraph", index: item.paragraph, range: paraRange }
+    : null;
+}
+
 function pointExample(chapter, item, english) {
   const { paragraph, example, quote } = item;
   const offset = chapter.paragraphs[paragraph].indexOf(example);
@@ -17,12 +43,23 @@ function pointExample(chapter, item, english) {
   const end = start + quote.length;
   const render = (text, startAt) =>
     english(text, { chapter, paragraph, offset: offset + startAt });
-  return `<blockquote class="study-quote en-serif" lang="en">${render(example.slice(0, start), 0)}<span class="hl">${render(quote, start)}</span>${render(example.slice(end), end)}</blockquote>`;
+  const target = pointAudioTarget(chapter, item);
+  const audioBtn = target
+    ? studyRangeControl(target.kind, target.index, "例句原音", target.range)
+    : "";
+  return `<div class="study-quote-row">
+    <blockquote class="study-quote en-serif" lang="en">${render(example.slice(0, start), 0)}<span class="hl">${render(quote, start)}</span>${render(example.slice(end), end)}</blockquote>
+    ${audioBtn}
+  </div>`;
 }
 
 function pointNote(chapter, item, english) {
   if (item.kind === "paragraph") {
-    return `<p>${esc(chapter.meanings[item.paragraph])}</p>`;
+    const paraRange = chapter.timing?.paragraphs?.[item.paragraph];
+    return `<div class="study-quote-row">
+      <p>${esc(chapter.meanings[item.paragraph])}</p>
+      ${paraRange ? studyRangeControl("paragraph", item.paragraph, "本段原音", paraRange) : ""}
+    </div>`;
   }
   const pronunciation = item.phonetic
     ? `<span class="fine muted mono" lang="en">[${esc(item.phonetic)}]</span> `

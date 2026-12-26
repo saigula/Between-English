@@ -33,6 +33,21 @@ export function storedSourceChapters(storage, catalog) {
   }
 }
 
+export async function hydrateNativeStorage(storage) {
+  if (!globalThis.__betweenNative?.restoreStorage) return false;
+  try {
+    if (storage.getItem(KEY) !== null) return false;
+    const restored = await globalThis.__betweenNative.restoreStorage(KEY);
+    if (typeof restored === "string" && restored.length > 0) {
+      storage.setItem(KEY, restored);
+      return true;
+    }
+  } catch {
+    /* keep normal Web storage behavior if native mirror is unavailable */
+  }
+  return false;
+}
+
 export function createStorage(catalog, storage, previous = []) {
   let blocked = false,
     message = "",
@@ -55,6 +70,11 @@ export function createStorage(catalog, storage, previous = []) {
     storage.setItem(KEY, serialized);
     raw = serialized;
     unarchived = null;
+    try {
+      globalThis.__betweenNative?.mirrorStorage?.(KEY, serialized);
+    } catch {
+      /* ignore mirror errors; Web storage remains authoritative */
+    }
   }
   function checkConflict() {
     if (storage.getItem(KEY) !== raw) throw Error(conflictMessage);

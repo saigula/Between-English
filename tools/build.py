@@ -21,10 +21,10 @@ def content_chunk(name,key,payload):
  write_changed(R/path,code)
  return {'path':path,'key':key+digest}
 
-def publish_webp(name):
- payload=(R/f'assets/art/{name}.webp').read_bytes()
+def publish_art(name,ext='webp'):
+ payload=(R/f'assets/art/{name}.{ext}').read_bytes()
  digest=hashlib.sha256(payload).hexdigest()
- path=f'build/art/{name}.{digest[:16]}.webp'
+ path=f'build/art/{name}.{digest[:16]}.{ext}'
  write_changed(R/path,payload)
  return {'path':path,'sha256':digest,'bytes':len(payload)}
 
@@ -185,7 +185,7 @@ def content():
   assert isinstance(meaning.get('paragraphs'),list) and len(meaning['paragraphs'])==len(c['paragraphs']), 'Chinese paragraph meaning coverage mismatch'
   assert all(isinstance(p,str) and p.strip() and len(p)<=20000 and re.search(r'[\u3400-\u9fff]',p) for p in meaning['paragraphs']), 'Empty Chinese paragraph meaning'
   chapter_meanings[c['id']]=meaning
- manifest['desktopBackdrops']={'light':publish_webp('maple-mist'),'dark':publish_webp('rain-window')}
+ manifest['pwaIcons']={'appleTouch':publish_art('apple-touch-icon','png'),'icon512':publish_art('icon-512','png')}
  for c in catalog:
   study_record=guides[c['id']]
   assert all(study_record[k]==timings[c['id']][k] for k in ('audioSha256','textSha256')), f'Stale study guide: {c["id"]}'
@@ -195,16 +195,18 @@ def content():
   metadata['textSha256']=timings[c['id']]['textSha256']
   if c is catalog[0]:metadata['preview']=c['paragraphs'][0]
   manifest['catalog'].append(metadata)
-  learning={**editorial[c['id']], 'guide':study_record['guide'], 'groups':[
-   {**g,'start':t['start'],'end':t['end'],'review':review}
-   for g,t,review in zip(editorial[c['id']]['groups'],timings[c['id']]['groups'],timings[c['id']]['groupReviews'])],
-   'passages':[{**p,**timings[c['id']]['paragraphs'][p['paragraph']],
-                'review':{**timings[c['id']]['paragraphReviews'][p['paragraph']],
-                          'audioSha256':timings[c['id']]['audioSha256'],
-                          'textSha256':timings[c['id']]['textSha256']}}
-               for p in editorial[c['id']]['passages']]}
+  timing=timings[c['id']]
+  runtime_timing={k:timing[k] for k in ('audioSha256','textSha256','humanReviewed','paragraphs','sentences','groups') if k in timing}
+  learning={
+   'sourceVersion':editorial[c['id']]['sourceVersion'],
+   'audioSha256':editorial[c['id']]['audioSha256'],
+   'textSha256':editorial[c['id']]['textSha256'],
+   'contexts':editorial[c['id']]['contexts'],
+   'guide':study_record['guide'],
+   'groups':[{**g,'start':t['start'],'end':t['end']} for g,t in zip(editorial[c['id']]['groups'],timing['groups'])],
+  }
   meaning=chapter_meanings[c['id']]
-  payload={'id':c['id'],'paragraphs':c['paragraphs'],'timing':timings[c['id']],'learning':learning,
+  payload={'id':c['id'],'paragraphs':c['paragraphs'],'timing':runtime_timing,'learning':learning,
     'meanings':meaning['paragraphs'],'meaningSource':{'kind':meaning['kind'],'textSha256':meaning['textSha256']}}
   if c['id'] in word_timings:payload['wordTiming']=word_timings[c['id']]
   manifest['chapters'][c['id']]=content_chunk(c['id'],f'chapter:{c["id"]}:',payload)
@@ -222,22 +224,102 @@ def build():
  assets=json.loads((R/'build/asset-manifest.json').read_text())
  shell=(R/'src/app/document.html').read_text()
  tokens=(R/'src/styles/tokens.css').read_text()
- for token in ('chrome','seal','on-seal'):
-  values=re.search(rf'--{token}:\s*light-dark\((#[a-fA-F0-9]{{6}}),\s*(#[a-fA-F0-9]{{6}})\)',tokens).groups()
-  for theme,value in zip(('light','dark'), values):
+ light_block=re.search(r':root\s*\{([^}]+)\}',tokens).group(1)
+ dark_block=re.search(r':root\[data-theme="dark"\]\s*\{([^}]+)\}',tokens).group(1)
+ theme_colors={}
+ for token in ('chrome','seal','on-seal','paper'):
+  light_val=re.search(rf'--{token}:\s*(#[a-fA-F0-9]{{6}})\b',light_block).group(1)
+  dark_val=re.search(rf'--{token}:\s*(#[a-fA-F0-9]{{6}})\b',dark_block).group(1)
+  theme_colors[token]=(light_val,dark_val)
+  for theme,value in zip(('light','dark'), (light_val, dark_val)):
    placeholder=f'{token}-{theme}'.upper().replace('-','_')
    shell=shell.replace(f'__{placeholder}__',value).replace(f'__{placeholder}_HEX__',value[1:])
+ shell=shell.replace('__APPLE_TOUCH_ICON__',manifest['pwaIcons']['appleTouch']['path'])
  def entry(script,style):
   return shell.replace('<!-- STYLES -->',f'<link rel="stylesheet" href="{style}">').replace('<!-- SCRIPTS -->',f'<script defer src="{script}"></script>')
  write_changed(R/'index.html',entry(assets['script'],assets['style']).encode())
  write_changed(R/'index.dev.html',entry('build/app.js','build/app.css').encode())
+
+ webmanifest=json.dumps({
+  'name':'句间 Between · 听读空间',
+  'short_name':'句间',
+  'description':'围绕长音频的离线英语听读应用',
+  'lang':'zh-CN',
+  'start_url':'./',
+  'scope':'./',
+  'display':'standalone',
+  'background_color':theme_colors['paper'][0],
+  'theme_color':theme_colors['chrome'][0],
+  'icons':[
+   {'src':manifest['pwaIcons']['appleTouch']['path'],'sizes':'180x180','type':'image/png'},
+   {'src':manifest['pwaIcons']['icon512']['path'],'sizes':'512x512','type':'image/png','purpose':'any maskable'},
+  ],
+ },ensure_ascii=False,indent=2)+'\n'
+ write_changed(R/'build/pwa/manifest.webmanifest',webmanifest.encode())
+
+ sw_version=hashlib.sha256((assets['script']+assets['style']).encode()).hexdigest()[:12]
+ precache=['./','./index.html','./'+assets['script'],'./'+assets['style'],
+           *('./'+f for f in assets['fonts']),
+           './'+manifest['pwaIcons']['appleTouch']['path']]
+ sw_code=(
+  f'const SHELL_CACHE = "between-shell-{sw_version}";\n'
+  'const CONTENT_CACHE = "between-content-v1";\n'
+  f'const PRECACHE = {json.dumps(precache,ensure_ascii=False)};\n'
+  'self.addEventListener("install", (event) => {\n'
+  '  event.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));\n'
+  '});\n'
+  'self.addEventListener("activate", (event) => {\n'
+  '  event.waitUntil(caches.keys().then((keys) => Promise.all(\n'
+  '    keys.filter((k) => k !== SHELL_CACHE && k !== CONTENT_CACHE).map((k) => caches.delete(k))\n'
+  '  )).then(() => self.clients.claim()));\n'
+  '});\n'
+  'self.addEventListener("fetch", (event) => {\n'
+  '  const { request } = event;\n'
+  '  if (request.method !== "GET" || request.headers.has("range")) return;\n'
+  '  const url = new URL(request.url);\n'
+  '  if (url.origin !== self.location.origin) return;\n'
+  '  if (url.pathname.includes("/build/")) {\n'
+  '    const target = url.pathname.includes("/build/content/") ? CONTENT_CACHE : SHELL_CACHE;\n'
+  '    event.respondWith(caches.match(request).then((hit) => hit || fetch(request).then((res) => {\n'
+  '      if (res.ok) { const copy = res.clone(); caches.open(target).then((c) => c.put(request, copy)); }\n'
+  '      return res;\n'
+  '    })));\n'
+  '    return;\n'
+  '  }\n'
+  '  if (request.mode === "navigate" || url.pathname.endsWith("/index.html") || url.pathname.endsWith("/")) {\n'
+  '    event.respondWith(fetch(request).then((res) => {\n'
+  '      if (res.ok) { const copy = res.clone(); caches.open(SHELL_CACHE).then((c) => c.put("./index.html", copy)); }\n'
+  '      return res;\n'
+  '    }).catch(() => caches.match("./index.html")));\n'
+  '  }\n'
+  '});\n'
+ )
+ write_changed(R/'build/pwa/sw.js',sw_code.encode())
+
+ cf_headers=(
+  '/\n  Cache-Control: no-cache\n'
+  '/index.html\n  Cache-Control: no-cache\n'
+  '/manifest.webmanifest\n  Cache-Control: no-cache\n'
+  '/sw.js\n  Cache-Control: no-cache\n'
+  '/build/*\n  Cache-Control: public, max-age=31536000, immutable\n'
+  '/assets/audio/*\n  Cache-Control: public, max-age=3600, must-revalidate\n'
+  '/data/sources.json\n  Cache-Control: no-cache\n'
+ )
+ write_changed(R/'build/pwa/_headers',cf_headers.encode())
+
+ pwa_mapped={
+  'manifest.webmanifest':'build/pwa/manifest.webmanifest',
+  'sw.js':'build/pwa/sw.js',
+  '_headers':'build/pwa/_headers',
+ }
  files=['index.html',assets['script'],assets['style'],'build/content-manifest.json',
         'build/asset-manifest.json','build/release-files.json',
-        'data/sources.json','docs/CONTENT.md','LICENSE']
+        'data/sources.json','docs/CONTENT.md','LICENSE',
+        *pwa_mapped.keys()]
  files += assets['fonts']
  files += [item['path'] for item in manifest['dictionaryShards'].values()]
  files += [item['path'] for item in manifest['chapters'].values()]
- files += [scene['path'] for scene in manifest['desktopBackdrops'].values()]
+ files += [icon['path'] for icon in manifest['pwaIcons'].values()]
  files += [c['audio'] for c in manifest['catalog']]
  files += [Path(c['audio']).with_suffix('.srt').as_posix() for c in manifest['catalog']]
  files += [str(p.relative_to(R)) for p in (R/'docs/licenses').rglob('*') if p.is_file() and p.name!='.DS_Store']
@@ -247,9 +329,10 @@ def build():
  with tempfile.TemporaryDirectory(prefix='between-release-',dir=R) as temporary:
   staged=Path(temporary)/'next'
   for name in files:
+   source=R/pwa_mapped.get(name,name)
    destination=staged/name
    destination.parent.mkdir(parents=True,exist_ok=True)
-   shutil.copy2(R/name,destination)
+   shutil.copy2(source,destination)
   subprocess.run(['node','tools/check-build.mjs',str(staged)],cwd=R,check=True)
   previous=Path(temporary)/'previous'
   if (R/'dist').exists():(R/'dist').rename(previous)

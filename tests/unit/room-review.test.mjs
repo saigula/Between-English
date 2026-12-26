@@ -124,6 +124,30 @@ test("recitation displays one numbered list and switches the translation as a wh
     );
     assert.doesNotMatch(result, /<details\b|data-action="record-/);
   }
+  const masked = studyView({
+    chapter: c,
+    session: s,
+    state: emptyState(),
+    english: (text) => english(text),
+    studyOpts: {
+      tab: "recite",
+      reciteLanguage: "en",
+      reciteRecall: true,
+      reciteRevealed: new Set(),
+    },
+  });
+  assert.match(masked, /data-action="toggle-recite-recall"/);
+  assert.match(masked, /class="recitation-original en-serif is-masked"/);
+  assert.match(masked, /data-action="toggle-recite-item"/);
+  assert.doesNotMatch(masked, /<details\b/);
+  const studyRead = studyView({
+    chapter: c,
+    session: s,
+    state: emptyState(),
+    english: (text) => english(text),
+    studyOpts: { tab: "read" },
+  });
+  assert.match(studyRead, /data-action="study-range"/);
 });
 
 test("recommended recitation uses one continuous source range and enforces its coverage bounds", () => {
