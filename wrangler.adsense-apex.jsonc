@@ -11,7 +11,8 @@
       "zone_name": "saigula.com",
     },
     {
-      "pattern": "saigula.com/ads.txt",
+      // Cloudflare includes the query string when matching a route.
+      "pattern": "saigula.com/ads.txt*",
       "zone_name": "saigula.com",
     },
   ],
