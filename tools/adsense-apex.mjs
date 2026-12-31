@@ -1,16 +1,8 @@
-const siteHome = "https://between.saigula.com/";
-
 export default {
   fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (request.method !== "GET" && request.method !== "HEAD") {
       return fetch(request);
-    }
-    if (pathname === "/") {
-      return new Response(null, {
-        status: 302,
-        headers: { Location: siteHome, "Cache-Control": "no-store" },
-      });
     }
     if (pathname !== "/ads.txt") return fetch(request);
 

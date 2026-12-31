@@ -16,7 +16,7 @@
 
 官方在线预览 `between.saigula.com` 使用 Cloudflare Workers Static Assets。运行 `npm run verify` 生成已验证的 `dist/`（含 `manifest.webmanifest`、`sw.js`、PNG 图标与 `_headers` 缓存头），然后登录项目所属的 Cloudflare 账号并在仓库根目录执行 `npx wrangler deploy`。配置见 `wrangler.jsonc`，音频的字节范围响应由同域流式 Worker 提供（避免整文件读入内存）。部署到自己的账号时，请将配置中的 Worker 名称和域名改为你的站点。
 
-`saigula.com` 首页跳转到官方在线预览，`/ads.txt` 提供 AdSense 验证。两条路由由 `wrangler.adsense-apex.jsonc` 管理。更新时，在已配置 `ADSENSE_PUBLISHER_ID` 的 Cloudflare 账号中执行 `npx wrangler deploy --config wrangler.adsense-apex.jsonc`。
+`saigula.com/ads.txt` 提供 AdSense 验证，路由由 `wrangler.adsense-apex.jsonc` 管理（不再拦截或跳转 `saigula.com/`）。更新时，在已配置 `ADSENSE_PUBLISHER_ID` 的 Cloudflare 账号中执行 `npx wrangler deploy --config wrangler.adsense-apex.jsonc`。
 
 ## 更新与缓存
 

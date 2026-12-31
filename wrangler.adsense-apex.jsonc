@@ -7,10 +7,6 @@
   "keep_vars": true,
   "routes": [
     {
-      "pattern": "saigula.com/",
-      "zone_name": "saigula.com",
-    },
-    {
       // Cloudflare includes the query string when matching a route.
       "pattern": "saigula.com/ads.txt*",
       "zone_name": "saigula.com",

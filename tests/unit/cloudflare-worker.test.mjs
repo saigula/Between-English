@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import adsenseApex from "../../tools/adsense-apex.mjs";
 import worker from "../../tools/cloudflare-worker.mjs";
 
 const url = "https://between.saigula.com/assets/audio/listening/c01-01.mp3";
@@ -111,4 +113,66 @@ test("Cloudflare audio streams range slices and cancels upstream early", async (
   assert.equal(await response.text(), "2345");
   assert.equal(cancelled, true);
   assert(pulls < chunks.length, `expected early cancel, pulled ${pulls}`);
+});
+
+test("adsense apex worker passes root through without redirecting", async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => {
+    globalThis.fetch = originalFetch;
+  });
+  let forwardedUrl = null;
+  globalThis.fetch = async (request) => {
+    forwardedUrl = request.url;
+    return new Response("origin", { status: 200 });
+  };
+
+  const response = await adsenseApex.fetch(
+    new Request("https://saigula.com/"),
+    { ADSENSE_PUBLISHER_ID: "ca-pub-1200579139252226" },
+  );
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get("Location"), null);
+  assert.equal(await response.text(), "origin");
+  assert.equal(forwardedUrl, "https://saigula.com/");
+});
+
+test("adsense apex worker serves ads.txt and guards publisher id", async () => {
+  const env = { ADSENSE_PUBLISHER_ID: "ca-pub-1200579139252226" };
+  const expected =
+    "google.com, pub-1200579139252226, DIRECT, f08c47fec0942fa0\n";
+
+  for (const target of [
+    "https://saigula.com/ads.txt",
+    "https://saigula.com/ads.txt?check=1",
+  ]) {
+    const get = await adsenseApex.fetch(new Request(target), env);
+    assert.equal(get.status, 200);
+    assert.equal(get.headers.get("Content-Type"), "text/plain; charset=utf-8");
+    assert.equal(get.headers.get("Cache-Control"), "no-cache");
+    assert.equal(await get.text(), expected);
+
+    const head = await adsenseApex.fetch(
+      new Request(target, { method: "HEAD" }),
+      env,
+    );
+    assert.equal(head.status, 200);
+    assert.equal(await head.text(), "");
+  }
+
+  for (const badEnv of [{}, { ADSENSE_PUBLISHER_ID: "invalid" }]) {
+    const response = await adsenseApex.fetch(
+      new Request("https://saigula.com/ads.txt"),
+      badEnv,
+    );
+    assert.equal(response.status, 503);
+  }
+});
+
+test("wrangler.adsense-apex.jsonc routes only ads.txt", () => {
+  const config = readFileSync(
+    new URL("../../wrangler.adsense-apex.jsonc", import.meta.url),
+    "utf8",
+  );
+  assert.match(config, /"saigula\.com\/ads\.txt\*"/);
+  assert.doesNotMatch(config, /"saigula\.com\/"/);
 });
